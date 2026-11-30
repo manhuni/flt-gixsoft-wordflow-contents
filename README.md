@@ -24,7 +24,7 @@ Mỗi **nghĩa** trong `senses` là một node. Link nối hai ID nghĩa, ví d�
 ## Cách CRUD
 
 - **Lĩnh vực trên app**. Thêm hoặc đổi tên lĩnh vực trong [topics.json](content/topics.json). Gán `topic_ids` cho các từ trong `content/words`. Hai lĩnh vực liên quan khi cùng chứa một từ hoặc các nghĩa của chúng nối với nhau trong [links.json](content/links.json). Khi xóa lĩnh vực, gỡ ID khỏi `topic_ids` của các từ trong cùng PR. Sau khi tải bản nội dung mới, kiểm tra tại **drawer → Fields**.
-- **My fields** lưu dữ liệu do người dùng tạo trên thiết bị. Để đề xuất bổ sung nội dung chung, mở **Fields** và bấm biểu tượng thư để soạn email.
+- **My fields** lưu dữ liệu do người dùng tạo trên thiết bị. Để đề xuất bổ sung nội dung chung, mở **Settings** rồi chọn **Support** trong mục **About** để soạn email.
 
 - **Thêm từ:** trong `content/words`, chọn **Add file → Create new file**. Dùng tên như `weekly_review.json`. Sao cấu trúc [meeting.json](content/words/meeting.json), tạo ID từ, nghĩa và ví dụ duy nhất, rồi thay nội dung. Thêm ít nhất một liên kết trong [links.json](content/links.json) nếu muốn đi tới nghĩa đó từ bản đồ.
 - **Thêm nghĩa hoặc ví dụ:** thêm một object trong `senses` hoặc `examples` của đúng nghĩa. `target` phải có nguyên văn và đúng chữ hoa/thường trong `sentence`. Tránh dùng lại ID từ record khác.
