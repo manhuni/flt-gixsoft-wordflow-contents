@@ -19,9 +19,12 @@ Mỗi **nghĩa** trong `senses` là một node. Link nối hai ID nghĩa, ví d�
 2. Chọn biểu tượng bút chì để sửa file. Nếu cần sửa cả từ lẫn link, tạo một nhánh rồi chỉnh cả hai file trên nhánh đó trước khi mở pull request.
 3. Ghi commit message, tạo pull request vào `main` và kiểm tra job **validate**. Nếu job báo lỗi, mở log để tìm ID hoặc tên file cần sửa.
 4. Merge pull request. Vào [Actions](https://github.com/manhuni/flt-gixsoft-wordflow-contents/actions/workflows/publish.yml), chọn run **Publish live WordFlow content** mới nhất và chờ job **publish** xanh.
-5. Mở [manifest](wordflow_core_en.manifest.json) để thấy `version` tăng. Trên app, bấm **chuông → Check for updates**. Khi thấy thông báo tải xong, đóng hẳn app rồi mở lại. Kiểm tra version qua chuông hoặc **Settings → Offline**.
+5. Mở [manifest](wordflow_core_en.manifest.json) để thấy `version` tăng. Trên app, bấm **Settings → Offline → Check for updates**. Khi thấy thông báo tải xong, đóng hẳn app rồi mở lại. Kiểm tra version trong **Settings → Offline**.
 
 ## Cách CRUD
+
+- **Lĩnh vực trên app**. Thêm hoặc đổi tên lĩnh vực trong [topics.json](content/topics.json). Gán `topic_ids` cho các từ trong `content/words`. Hai lĩnh vực liên quan khi cùng chứa một từ hoặc các nghĩa của chúng nối với nhau trong [links.json](content/links.json). Khi xóa lĩnh vực, gỡ ID khỏi `topic_ids` của các từ trong cùng PR. Sau khi tải bản nội dung mới, kiểm tra tại **drawer → Fields**.
+- **My fields** lưu dữ liệu do người dùng tạo trên thiết bị. Để đề xuất bổ sung nội dung chung, mở **Fields** và bấm biểu tượng thư để soạn email.
 
 - **Thêm từ:** trong `content/words`, chọn **Add file → Create new file**. Dùng tên như `weekly_review.json`. Sao cấu trúc [meeting.json](content/words/meeting.json), tạo ID từ, nghĩa và ví dụ duy nhất, rồi thay nội dung. Thêm ít nhất một liên kết trong [links.json](content/links.json) nếu muốn đi tới nghĩa đó từ bản đồ.
 - **Thêm nghĩa hoặc ví dụ:** thêm một object trong `senses` hoặc `examples` của đúng nghĩa. `target` phải có nguyên văn và đúng chữ hoa/thường trong `sentence`. Tránh dùng lại ID từ record khác.
