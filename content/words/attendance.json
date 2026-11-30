@@ -1,0 +1,35 @@
+{
+  "id": "lx_attendance",
+  "text": "attendance",
+  "type": "WORD",
+  "frequency": 500,
+  "ipa": "/əˈtɛndəns/",
+  "forms": [],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_attendance_1",
+      "pos": "noun",
+      "definition": "the fact of being present somewhere",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_attendance_1",
+          "sentence": "Attendance at the lecture is not compulsory.",
+          "target": "Attendance",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_attendance_2",
+          "sentence": "His attendance at work has been very good.",
+          "target": "attendance",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

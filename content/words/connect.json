@@ -1,0 +1,39 @@
+{
+  "id": "lx_connect",
+  "text": "connect",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/kəˈnɛkt/",
+  "forms": [
+    "connects",
+    "connected",
+    "connecting"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_connect_1",
+      "pos": "verb",
+      "definition": "to join one thing to another",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_connect_1",
+          "sentence": "Connect the cable to the blue port.",
+          "target": "Connect",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_connect_2",
+          "sentence": "The app cannot connect to the server.",
+          "target": "connect",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

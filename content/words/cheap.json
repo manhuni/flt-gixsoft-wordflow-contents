@@ -1,0 +1,38 @@
+{
+  "id": "lx_cheap",
+  "text": "cheap",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/tʃiːp/",
+  "forms": [
+    "cheaper",
+    "cheapest"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_cheap_1",
+      "pos": "adjective",
+      "definition": "not costing much money",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cheap_1",
+          "sentence": "The shop at the corner is cheaper.",
+          "target": "cheaper",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_cheap_2",
+          "sentence": "These shoes are cheap but they last.",
+          "target": "cheap",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

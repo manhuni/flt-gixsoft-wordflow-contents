@@ -1,0 +1,39 @@
+{
+  "id": "lx_tidy",
+  "text": "tidy",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/ˈtaɪdi/",
+  "forms": [
+    "tidies",
+    "tidied",
+    "tidying"
+  ],
+  "topic_ids": [
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_tidy_1",
+      "pos": "verb",
+      "definition": "to put things in the right place",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_tidy_1",
+          "sentence": "Tidy your desk before you go home.",
+          "target": "Tidy",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_tidy_2",
+          "sentence": "She tidied the room in ten minutes.",
+          "target": "tidied",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_account",
+  "text": "account",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/əˈkaʊnt/",
+  "forms": [
+    "accounts"
+  ],
+  "topic_ids": [
+    "topic_technology",
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_account_1",
+      "pos": "noun",
+      "definition": "a record of what belongs to one person",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_account_1",
+          "sentence": "I opened an account on the website.",
+          "target": "account",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_account_2",
+          "sentence": "She checks her bank account every Friday.",
+          "target": "account",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

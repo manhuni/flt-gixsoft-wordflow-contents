@@ -1,0 +1,29 @@
+{
+  "id": "lx_reach_a_decision",
+  "text": "reach a decision",
+  "type": "PHRASE",
+  "frequency": 400,
+  "ipa": "/riːtʃ ə dɪˈsɪʒn/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_reach_a_decision_1",
+      "pos": "phrase",
+      "definition": "to finally decide something",
+      "cefr": "B2",
+      "register": "formal",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_reach_a_decision_1",
+          "sentence": "The group reached a decision after two hours.",
+          "target": "reached a decision",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

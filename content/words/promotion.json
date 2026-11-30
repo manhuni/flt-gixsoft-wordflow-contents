@@ -1,0 +1,37 @@
+{
+  "id": "lx_promotion",
+  "text": "promotion",
+  "type": "WORD",
+  "frequency": 550,
+  "ipa": "/prəˈmoʊʃn/",
+  "forms": [
+    "promotions"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_promotion_1",
+      "pos": "noun",
+      "definition": "a move to a job with more responsibility and more pay",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_promotion_1",
+          "sentence": "She got a promotion and a bigger team.",
+          "target": "promotion",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_promotion_2",
+          "sentence": "The promotion came with more responsibility.",
+          "target": "promotion",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

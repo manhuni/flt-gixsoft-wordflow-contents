@@ -1,0 +1,38 @@
+{
+  "id": "lx_scholarship",
+  "text": "scholarship",
+  "type": "WORD",
+  "frequency": 500,
+  "ipa": "/ˈskɑːlərʃɪp/",
+  "forms": [
+    "scholarships"
+  ],
+  "topic_ids": [
+    "topic_study",
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_scholarship_1",
+      "pos": "noun",
+      "definition": "money that a student is given to study",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_scholarship_1",
+          "sentence": "She won a scholarship to study in Berlin.",
+          "target": "scholarship",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_scholarship_2",
+          "sentence": "The scholarship pays for the course and the books.",
+          "target": "scholarship",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

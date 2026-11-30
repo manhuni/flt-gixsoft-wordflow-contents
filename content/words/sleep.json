@@ -1,0 +1,49 @@
+{
+  "id": "lx_sleep",
+  "text": "sleep",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/sliːp/",
+  "forms": [
+    "sleeps",
+    "slept",
+    "sleeping"
+  ],
+  "topic_ids": [
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_sleep_1",
+      "pos": "verb",
+      "definition": "to rest with your eyes closed",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_sleep_1",
+          "sentence": "I did not sleep well last night.",
+          "target": "sleep",
+          "cefr": "A2"
+        }
+      ]
+    },
+    {
+      "id": "sn_sleep_2",
+      "pos": "noun",
+      "definition": "the rest you take at night",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_sleep_2",
+          "sentence": "A good night of sleep does wonders.",
+          "target": "sleep",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

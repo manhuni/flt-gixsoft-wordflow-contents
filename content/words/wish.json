@@ -1,0 +1,39 @@
+{
+  "id": "lx_wish",
+  "text": "wish",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/wɪʃ/",
+  "forms": [
+    "wishes",
+    "wished",
+    "wishing"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_wish_1",
+      "pos": "verb",
+      "definition": "to want something for yourself or for someone else",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wish_1",
+          "sentence": "I wish you a happy birthday.",
+          "target": "wish",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_wish_2",
+          "sentence": "She wished she had more time.",
+          "target": "wished",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lx_borrow",
+  "text": "borrow",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈbɑːroʊ/",
+  "forms": [
+    "borrows",
+    "borrowed",
+    "borrowing"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_borrow_1",
+      "pos": "verb",
+      "definition": "to take money and give it back later",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_borrow_1",
+          "sentence": "I borrowed some money from my brother.",
+          "target": "borrowed",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_borrow_2",
+          "sentence": "You can borrow a bike from the station.",
+          "target": "borrow",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

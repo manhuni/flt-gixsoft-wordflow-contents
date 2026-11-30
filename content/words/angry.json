@@ -1,0 +1,38 @@
+{
+  "id": "lx_angry",
+  "text": "angry",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/ˈæŋɡri/",
+  "forms": [
+    "angrier",
+    "angriest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_angry_1",
+      "pos": "adjective",
+      "definition": "feeling strong displeasure about something",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_angry_1",
+          "sentence": "My father was angry about the broken window.",
+          "target": "angry",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_angry_2",
+          "sentence": "She got angry when nobody answered the phone.",
+          "target": "angry",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

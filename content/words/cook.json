@@ -1,0 +1,39 @@
+{
+  "id": "lx_cook",
+  "text": "cook",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/kʊk/",
+  "forms": [
+    "cooks",
+    "cooked",
+    "cooking"
+  ],
+  "topic_ids": [
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_cook_1",
+      "pos": "verb",
+      "definition": "to make food",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cook_1",
+          "sentence": "We cook dinner together on Sundays.",
+          "target": "cook",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_cook_2",
+          "sentence": "He cooked rice and vegetables for the family.",
+          "target": "cooked",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

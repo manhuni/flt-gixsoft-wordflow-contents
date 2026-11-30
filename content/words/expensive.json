@@ -1,0 +1,35 @@
+{
+  "id": "lx_expensive",
+  "text": "expensive",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ɪkˈspɛnsɪv/",
+  "forms": [],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_expensive_1",
+      "pos": "adjective",
+      "definition": "costing a lot of money",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_expensive_1",
+          "sentence": "That restaurant is too expensive for me.",
+          "target": "expensive",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_expensive_2",
+          "sentence": "The repair was more expensive than the new machine.",
+          "target": "expensive",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

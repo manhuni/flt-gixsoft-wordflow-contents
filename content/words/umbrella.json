@@ -1,0 +1,38 @@
+{
+  "id": "lx_umbrella",
+  "text": "umbrella",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/ʌmˈbrɛlə/",
+  "forms": [
+    "umbrellas"
+  ],
+  "topic_ids": [
+    "topic_daily",
+    "topic_weather"
+  ],
+  "senses": [
+    {
+      "id": "sn_umbrella_1",
+      "pos": "noun",
+      "definition": "an object that keeps the rain off you",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_umbrella_1",
+          "sentence": "Take an umbrella, it is going to rain.",
+          "target": "umbrella",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_umbrella_2",
+          "sentence": "She put her umbrella in the bag by the door.",
+          "target": "umbrella",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

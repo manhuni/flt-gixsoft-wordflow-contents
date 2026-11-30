@@ -1,0 +1,37 @@
+{
+  "id": "lx_battery",
+  "text": "battery",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈbætəri/",
+  "forms": [
+    "batteries"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_battery_1",
+      "pos": "noun",
+      "definition": "the part of a device that stores its energy",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_battery_1",
+          "sentence": "The battery is almost empty.",
+          "target": "battery",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_battery_2",
+          "sentence": "A new battery lasts about a day.",
+          "target": "battery",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

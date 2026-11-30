@@ -1,0 +1,29 @@
+{
+  "id": "lx_book_a_flight",
+  "text": "book a flight",
+  "type": "PHRASE",
+  "frequency": 400,
+  "ipa": "/bʊk ə flaɪt/",
+  "forms": [],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_book_a_flight_1",
+      "pos": "phrase",
+      "definition": "to pay for a place on a plane",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_book_a_flight_1",
+          "sentence": "I booked a flight for the early morning.",
+          "target": "booked a flight",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

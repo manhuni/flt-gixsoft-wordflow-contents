@@ -1,0 +1,39 @@
+{
+  "id": "lx_upload",
+  "text": "upload",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈʌploʊd/",
+  "forms": [
+    "uploads",
+    "uploaded",
+    "uploading"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_upload_1",
+      "pos": "verb",
+      "definition": "to send a file from your device to a service",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_upload_1",
+          "sentence": "Upload the photo and send the link.",
+          "target": "Upload",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_upload_2",
+          "sentence": "The upload finished after ten minutes.",
+          "target": "upload",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

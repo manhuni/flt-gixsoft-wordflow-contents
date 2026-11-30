@@ -1,0 +1,29 @@
+{
+  "id": "lx_revise_hard",
+  "text": "revise hard",
+  "type": "PHRASE",
+  "frequency": 250,
+  "ipa": "/rɪˈvaɪz hɑːrd/",
+  "forms": [],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_revise_hard_1",
+      "pos": "phrase",
+      "definition": "to study your notes a lot before a test",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_revise_hard_1",
+          "sentence": "We revised hard for three weeks.",
+          "target": "revised hard",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

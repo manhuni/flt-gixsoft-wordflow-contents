@@ -1,0 +1,29 @@
+{
+  "id": "lx_make_a_reservation",
+  "text": "make a reservation",
+  "type": "PHRASE",
+  "frequency": 350,
+  "ipa": "/meɪk ə ˌrɛzərˈveɪʃn/",
+  "forms": [],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_make_a_reservation_1",
+      "pos": "phrase",
+      "definition": "to keep a place or a table for you",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_make_a_reservation_1",
+          "sentence": "Call the hotel to make a reservation.",
+          "target": "make a reservation",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

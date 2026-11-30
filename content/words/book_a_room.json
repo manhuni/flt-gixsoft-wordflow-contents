@@ -1,0 +1,29 @@
+{
+  "id": "lx_book_a_room",
+  "text": "book a room",
+  "type": "PHRASE",
+  "frequency": 400,
+  "ipa": "/bʊk ə ruːm/",
+  "forms": [],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_book_a_room_1",
+      "pos": "phrase",
+      "definition": "to pay for a room in a hotel",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_book_a_room_1",
+          "sentence": "We booked a room with a view of the sea.",
+          "target": "booked a room",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

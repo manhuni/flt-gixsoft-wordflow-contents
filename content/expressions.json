@@ -1,0 +1,330 @@
+[
+  {
+    "id": "eg_arranging_a_trip",
+    "intent_en": "to pay for and keep a place on a journey",
+    "description_en": "Three ways to say that you reserve a seat or a room.",
+    "topic_id": "topic_travel",
+    "level": "B1",
+    "aliases": [
+      "book a flight",
+      "book a room",
+      "make a reservation"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_book_a_flight_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "I booked a flight for the early morning.",
+        "contrast_en": "Book a flight is for a plane.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_book_a_room_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "We booked a room with a view of the sea.",
+        "contrast_en": "Book a room is for a hotel.",
+        "rank": 2,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_make_a_reservation_1",
+        "register": "formal",
+        "intensity": "medium",
+        "context_en": "Call the hotel to make a reservation.",
+        "contrast_en": "Make a reservation is the formal way and works for a table too.",
+        "rank": 3,
+        "access_tier": "premium"
+      }
+    ]
+  },
+  {
+    "id": "eg_leaving_the_country",
+    "intent_en": "to go and live or spend time in another country",
+    "description_en": "Three ways to say that you leave your own country.",
+    "topic_id": "topic_travel",
+    "level": "A2",
+    "aliases": [
+      "go abroad",
+      "travel abroad",
+      "work abroad"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_go_abroad_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "She wants to go abroad next summer.",
+        "contrast_en": "Go abroad is the simplest way to say it.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_travel_abroad_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "They travel abroad twice a year.",
+        "contrast_en": "Travel abroad is a little more formal.",
+        "rank": 2,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_work_abroad_1",
+        "register": "neutral",
+        "intensity": "low",
+        "context_en": "He worked abroad for three years.",
+        "contrast_en": "Work abroad says that you have a job there.",
+        "rank": 3,
+        "access_tier": "premium"
+      }
+    ]
+  },
+  {
+    "id": "eg_making_a_final_choice",
+    "intent_en": "to finally decide something",
+    "description_en": "Three ways to say that the thinking is over and you have chosen.",
+    "topic_id": "topic_people",
+    "level": "B1",
+    "aliases": [
+      "make up your mind",
+      "reach a decision",
+      "settle on"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_make_up_your_mind_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "You have to make up your mind by Friday.",
+        "contrast_en": "Make up your mind is the everyday way to say it.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_reach_a_decision_1",
+        "register": "formal",
+        "intensity": "medium",
+        "context_en": "The group reached a decision after two hours.",
+        "contrast_en": "Reach a decision is the formal way and is often used by a group.",
+        "rank": 2,
+        "access_tier": "premium"
+      },
+      {
+        "sense_id": "sn_settle_on_1",
+        "register": "neutral",
+        "intensity": "low",
+        "context_en": "We settled on the small blue one.",
+        "contrast_en": "Settle on is used when you pick one option after looking at several.",
+        "rank": 3,
+        "access_tier": "premium"
+      }
+    ]
+  },
+  {
+    "id": "eg_preparing_for_a_test",
+    "intent_en": "to learn your notes before a test",
+    "description_en": "Three ways to say that you work at home before an exam.",
+    "topic_id": "topic_study",
+    "level": "B1",
+    "aliases": [
+      "study for an exam",
+      "revise hard",
+      "study hard"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_study_for_an_exam_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "I study for an exam every evening this month.",
+        "contrast_en": "Use this when the test is in front of you.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_revise_hard_1",
+        "register": "neutral",
+        "intensity": "high",
+        "context_en": "We revised hard for three weeks.",
+        "contrast_en": "Revise means to go over what you already know.",
+        "rank": 2,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_study_hard_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "If you study hard, the exam will be easy.",
+        "contrast_en": "Study hard is the general way and does not name a test.",
+        "rank": 3,
+        "access_tier": "free"
+      }
+    ]
+  },
+  {
+    "id": "eg_saying_no",
+    "intent_en": "to say that you will not do what someone asks",
+    "description_en": "Three ways to say no, from the plainest to the one that also means turning a sound down.",
+    "topic_id": "topic_people",
+    "level": "B1",
+    "aliases": [
+      "say no",
+      "turn down",
+      "turn it down"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_say_no_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "It is fine to say no to a request like that.",
+        "contrast_en": "Say no is the plainest way and works with any request.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_turn_down_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "She turned down the offer of a new job.",
+        "contrast_en": "Turn down is used for an offer, a gift or a request.",
+        "rank": 2,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_turn_it_down_1",
+        "register": "neutral",
+        "intensity": "low",
+        "context_en": "Can you turn it down a little?",
+        "contrast_en": "Turn it down is about a sound or a price, not about refusing a person.",
+        "rank": 3,
+        "access_tier": "premium"
+      }
+    ]
+  },
+  {
+    "id": "eg_saying_you_are_very_glad",
+    "intent_en": "to say that you are very glad about something",
+    "description_en": "Three ways to say that you are extremely pleased.",
+    "topic_id": "topic_people",
+    "level": "B1",
+    "aliases": [
+      "be pleased",
+      "be delighted",
+      "be over the moon"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_be_pleased_1",
+        "register": "formal",
+        "intensity": "medium",
+        "context_en": "We were pleased with the way the team worked.",
+        "contrast_en": "Pleased is the polite and formal way.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_be_delighted_1",
+        "register": "formal",
+        "intensity": "high",
+        "context_en": "She was delighted by the news.",
+        "contrast_en": "Delighted is stronger than pleased.",
+        "rank": 2,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_be_over_the_moon_1",
+        "register": "informal",
+        "intensity": "high",
+        "context_en": "He was over the moon about the baby.",
+        "contrast_en": "Over the moon is a picture of happiness and is informal.",
+        "rank": 3,
+        "access_tier": "premium"
+      }
+    ]
+  },
+  {
+    "id": "eg_saying_you_are_very_tired",
+    "intent_en": "to say that you need rest",
+    "description_en": "Three ways to say that you are extremely tired.",
+    "topic_id": "topic_people",
+    "level": "B1",
+    "aliases": [
+      "be worn out",
+      "be exhausted",
+      "be shattered"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_be_worn_out_1",
+        "register": "informal",
+        "intensity": "high",
+        "context_en": "I am completely worn out after the move.",
+        "contrast_en": "Worn out is common in everyday speech.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_be_exhausted_1",
+        "register": "neutral",
+        "intensity": "high",
+        "context_en": "The runners were exhausted after the last hill.",
+        "contrast_en": "Exhausted is stronger and is common in writing too.",
+        "rank": 2,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_be_shattered_1",
+        "register": "informal",
+        "intensity": "high",
+        "context_en": "I was shattered after three night shifts.",
+        "contrast_en": "Shattered is very strong and informal.",
+        "rank": 3,
+        "access_tier": "premium"
+      }
+    ]
+  },
+  {
+    "id": "eg_taking_an_exam",
+    "intent_en": "to do a test",
+    "description_en": "Three everyday ways to say that you do a test.",
+    "topic_id": "topic_study",
+    "level": "A2",
+    "aliases": [
+      "take an exam",
+      "sit an exam",
+      "pass an exam"
+    ],
+    "variants": [
+      {
+        "sense_id": "sn_take_an_exam_1",
+        "register": "neutral",
+        "intensity": "medium",
+        "context_en": "Every June the whole school takes an exam.",
+        "contrast_en": "This is the plainest way to say it.",
+        "rank": 1,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_sit_an_exam_1",
+        "register": "formal",
+        "intensity": "medium",
+        "context_en": "She sat an exam in chemistry.",
+        "contrast_en": "Sit an exam is the formal British way.",
+        "rank": 2,
+        "access_tier": "free"
+      },
+      {
+        "sense_id": "sn_pass_an_exam_1",
+        "register": "neutral",
+        "intensity": "low",
+        "context_en": "He passed an exam with a high mark.",
+        "contrast_en": "Pass an exam says the result was good, not only that you did it.",
+        "rank": 3,
+        "access_tier": "premium"
+      }
+    ]
+  }
+]

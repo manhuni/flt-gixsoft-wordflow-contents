@@ -1,0 +1,39 @@
+{
+  "id": "lx_try",
+  "text": "try",
+  "type": "WORD",
+  "frequency": 900,
+  "ipa": "/traɪ/",
+  "forms": [
+    "tries",
+    "tried",
+    "trying"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_try_1",
+      "pos": "verb",
+      "definition": "to attempt something, to see what happens",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_try_1",
+          "sentence": "Try again if the door does not open.",
+          "target": "Try",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_try_2",
+          "sentence": "I tried the soup and it was great.",
+          "target": "tried",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

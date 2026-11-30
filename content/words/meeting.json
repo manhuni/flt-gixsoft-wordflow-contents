@@ -1,0 +1,43 @@
+{
+  "id": "lx_meeting",
+  "text": "meeting",
+  "type": "WORD",
+  "frequency": 900,
+  "ipa": "/ˈmiːtɪŋ/",
+  "forms": [
+    "meetings"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_meeting_1",
+      "pos": "noun",
+      "definition": "a time when people come together to talk about something",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_meeting_1",
+          "sentence": "The meeting starts at nine in the big room.",
+          "target": "meeting",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_meeting_2",
+          "sentence": "I had a short meeting with my manager today.",
+          "target": "meeting",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_meeting_3",
+          "sentence": "Could we move the meeting to Friday?",
+          "target": "meeting",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

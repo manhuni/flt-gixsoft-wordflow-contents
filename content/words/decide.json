@@ -1,0 +1,39 @@
+{
+  "id": "lx_decide",
+  "text": "decide",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/dɪˈsaɪd/",
+  "forms": [
+    "decides",
+    "decided",
+    "deciding"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_decide_1",
+      "pos": "verb",
+      "definition": "to choose something after thinking about it",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_decide_1",
+          "sentence": "We decided to walk instead of taking the bus.",
+          "target": "decided",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_decide_2",
+          "sentence": "It is hard to decide where to eat.",
+          "target": "decide",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

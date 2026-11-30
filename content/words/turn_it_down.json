@@ -1,0 +1,29 @@
+{
+  "id": "lx_turn_it_down",
+  "text": "turn it down",
+  "type": "PHRASE",
+  "frequency": 400,
+  "ipa": "/tɜːrn ɪt daʊn/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_turn_it_down_1",
+      "pos": "phrase",
+      "definition": "to make a sound or a request smaller",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_turn_it_down_1",
+          "sentence": "Can you turn it down a little?",
+          "target": "turn it down",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

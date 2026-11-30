@@ -1,0 +1,39 @@
+{
+  "id": "lx_lend",
+  "text": "lend",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/lɛnd/",
+  "forms": [
+    "lends",
+    "lent",
+    "lending"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_lend_1",
+      "pos": "verb",
+      "definition": "to give money to someone who will give it back",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_lend_1",
+          "sentence": "The bank lent the business money for two years.",
+          "target": "lent",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_lend_2",
+          "sentence": "Could you lend me your bike for an hour?",
+          "target": "lend",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

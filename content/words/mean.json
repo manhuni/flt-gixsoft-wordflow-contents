@@ -1,0 +1,49 @@
+{
+  "id": "lx_mean",
+  "text": "mean",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/miːn/",
+  "forms": [
+    "means",
+    "meant",
+    "meaning"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_mean_1",
+      "pos": "verb",
+      "definition": "to have a particular meaning",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_mean_1",
+          "sentence": "What does this word mean?",
+          "target": "mean",
+          "cefr": "A2"
+        }
+      ]
+    },
+    {
+      "id": "sn_mean_2",
+      "pos": "verb",
+      "definition": "to intend something",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_mean_2",
+          "sentence": "I did not mean to make you angry.",
+          "target": "mean",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

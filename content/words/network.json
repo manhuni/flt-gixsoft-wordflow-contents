@@ -1,0 +1,37 @@
+{
+  "id": "lx_network",
+  "text": "network",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈnɛtwɜːrk/",
+  "forms": [
+    "networks"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_network_1",
+      "pos": "noun",
+      "definition": "people or devices that are joined to each other",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_network_1",
+          "sentence": "The network is down in the whole building.",
+          "target": "network",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_network_2",
+          "sentence": "She built a network of small shops across the city.",
+          "target": "network",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

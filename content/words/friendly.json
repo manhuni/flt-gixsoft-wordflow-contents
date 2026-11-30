@@ -1,0 +1,38 @@
+{
+  "id": "lx_friendly",
+  "text": "friendly",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈfrɛndli/",
+  "forms": [
+    "friendlier",
+    "friendliest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_friendly_1",
+      "pos": "adjective",
+      "definition": "happy to meet and talk to other people",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_friendly_1",
+          "sentence": "The people here are friendly to newcomers.",
+          "target": "friendly",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_friendly_2",
+          "sentence": "She gave me a friendly smile.",
+          "target": "friendly",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

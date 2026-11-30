@@ -1,0 +1,35 @@
+{
+  "id": "lx_privacy",
+  "text": "privacy",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/ˈpraɪvəsi/",
+  "forms": [],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_privacy_1",
+      "pos": "noun",
+      "definition": "the right to keep your own life to yourself",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_privacy_1",
+          "sentence": "The app asks about privacy before it starts.",
+          "target": "privacy",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_privacy_2",
+          "sentence": "You can use the site without giving up any privacy.",
+          "target": "privacy",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

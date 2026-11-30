@@ -1,0 +1,38 @@
+{
+  "id": "lx_certificate",
+  "text": "certificate",
+  "type": "WORD",
+  "frequency": 550,
+  "ipa": "/sərˈtɪfɪkət/",
+  "forms": [
+    "certificates"
+  ],
+  "topic_ids": [
+    "topic_study",
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_certificate_1",
+      "pos": "noun",
+      "definition": "a document that shows that you have finished a course",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_certificate_1",
+          "sentence": "You get a certificate at the end of the course.",
+          "target": "certificate",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_certificate_2",
+          "sentence": "She framed her language certificate.",
+          "target": "certificate",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

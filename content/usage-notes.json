@@ -1,0 +1,134 @@
+[
+  {
+    "id": "un_agree_1",
+    "sense_id": "sn_agree_1",
+    "type": "PREPOSITION",
+    "title_en": "agree with a person, agree to a plan",
+    "explanation_en": "You agree with someone about an opinion. You agree to a plan, a price or an offer.",
+    "incorrect": "I agree with the plan of the team.",
+    "correct": "I agree to the plan of the team.",
+    "exception_en": "You can also agree with a document, but the common pairing is agree to a proposal.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_board_a_plane_1",
+    "sense_id": "sn_board_1",
+    "type": "PREPOSITION",
+    "title_en": "board a plane, not board on a plane",
+    "explanation_en": "The verb board takes the vehicle as its object directly. There is no preposition in the standard form.",
+    "incorrect": "We boarded on the plane at gate nine.",
+    "correct": "We boarded the plane at gate nine.",
+    "exception_en": "You can say board a flight or board a ship, and get on a bus or a train.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_cost_1",
+    "sense_id": "sn_cost_1",
+    "type": "GRAMMAR_PATTERN",
+    "title_en": "cost as a noun takes of, cost as a verb takes an object",
+    "explanation_en": "The cost of something is the money it needs. Something costs an amount. The two forms do not mix in one phrase.",
+    "incorrect": "The cost of the car was of two thousand euros.",
+    "correct": "The cost of the car was two thousand euros.",
+    "exception_en": "In a shop you often hear the price of something, which is the same idea.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_departure_arrival_1",
+    "sense_id": "sn_departure_1",
+    "type": "CONFUSION",
+    "title_en": "departure is leaving, arrival is coming",
+    "explanation_en": "Departure is the act of leaving a place. Arrival is the act of reaching it. On a ticket both are printed.",
+    "incorrect": "The arrival of the plane was at seven.",
+    "correct": "The departure of the plane was at seven.",
+    "exception_en": null,
+    "access_tier": "free"
+  },
+  {
+    "id": "un_grade_1",
+    "sense_id": "sn_grade_1",
+    "type": "GRAMMAR_PATTERN",
+    "title_en": "a good grade, not a good grades",
+    "explanation_en": "Grade is a countable noun here, so it takes a singular article and a singular form.",
+    "incorrect": "She got a good grades in history.",
+    "correct": "She got a good grade in history.",
+    "exception_en": "When grade means a school year, as in first grade, it is still singular.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_password_1",
+    "sense_id": "sn_password_1",
+    "type": "COLLOCATION",
+    "title_en": "set, choose or reset a password",
+    "explanation_en": "You set a password for the first time, you choose one that you like, and you reset it when you have forgotten it.",
+    "incorrect": "Please enter your account password for the system.",
+    "correct": "Please enter your password for the account.",
+    "exception_en": "In British English you can also say your PIN for a short number.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_refuse_1",
+    "sense_id": "sn_refuse_1",
+    "type": "GRAMMAR_PATTERN",
+    "title_en": "refuse to do, not refuse doing",
+    "explanation_en": "After refuse the verb comes with to. The same is true of decide and agree to.",
+    "incorrect": "She refused helping him with the move.",
+    "correct": "She refused to help him with the move.",
+    "exception_en": "Refuse is different from say no, which takes no to at all.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_reservation_1",
+    "sense_id": "sn_reservation_1",
+    "type": "COLLOCATION",
+    "title_en": "make a reservation, not do a reservation",
+    "explanation_en": "A reservation is something you make. You also make a booking or a phone call.",
+    "incorrect": "I did a reservation for a table for two.",
+    "correct": "I made a reservation for a table for two.",
+    "exception_en": "In British English you can also make a booking.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_revise_for_1",
+    "sense_id": "sn_revise_1",
+    "type": "GRAMMAR_PATTERN",
+    "title_en": "revise for an exam",
+    "explanation_en": "In British English the preposition for is used: revise for an exam. American English often says study for.",
+    "incorrect": "I am revising to my exam.",
+    "correct": "I am revising for my exam.",
+    "exception_en": "Some schools say revise for the exam, with the definite article.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_screen_1",
+    "sense_id": "sn_screen_1",
+    "type": "PREPOSITION",
+    "title_en": "on the screen, not in the screen",
+    "explanation_en": "A picture is shown on a screen. You look at it, and you read or watch something on it.",
+    "incorrect": "The picture is in the screen.",
+    "correct": "The picture is on the screen.",
+    "exception_en": "You can say into the screen when you mean the surface you touch.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_suggest_1",
+    "sense_id": "sn_suggest_1",
+    "type": "GRAMMAR_PATTERN",
+    "title_en": "suggest doing, not suggest to do",
+    "explanation_en": "After suggest the verb comes in the form that ends in -ing. There is no to in the standard form.",
+    "incorrect": "He suggested to go by train.",
+    "correct": "He suggested going by train.",
+    "exception_en": "You can say suggest that we go, with a full clause after that.",
+    "access_tier": "free"
+  },
+  {
+    "id": "un_take_an_exam_1",
+    "sense_id": "sn_exam_1",
+    "type": "COLLOCATION",
+    "title_en": "take an exam, not do an exam",
+    "explanation_en": "English pairs the act of sitting a test with take. You take an exam, and you pass it or you fail it.",
+    "incorrect": "I did the exam yesterday.",
+    "correct": "I took the exam yesterday.",
+    "exception_en": "In everyday speech some learners say do an exam, but take an exam is the standard form.",
+    "access_tier": "free"
+  }
+]

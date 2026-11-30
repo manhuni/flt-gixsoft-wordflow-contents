@@ -1,0 +1,40 @@
+{
+  "id": "lx_invoice",
+  "text": "invoice",
+  "type": "WORD",
+  "frequency": 500,
+  "ipa": "/ˈɪnvɔɪs/",
+  "forms": [
+    "invoices",
+    "invoiced",
+    "invoicing"
+  ],
+  "topic_ids": [
+    "topic_work",
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_invoice_1",
+      "pos": "noun",
+      "definition": "a document that asks a client to pay",
+      "cefr": "B2",
+      "register": "formal",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_invoice_1",
+          "sentence": "We sent the invoice on the first of the month.",
+          "target": "invoice",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_invoice_2",
+          "sentence": "Please pay this invoice within fourteen days.",
+          "target": "invoice",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

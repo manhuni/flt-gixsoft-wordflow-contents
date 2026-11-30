@@ -1,0 +1,38 @@
+{
+  "id": "lx_afford",
+  "text": "afford",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/əˈfɔːrd/",
+  "forms": [
+    "affords",
+    "afforded"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_afford_1",
+      "pos": "verb",
+      "definition": "to have enough money for something",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_afford_1",
+          "sentence": "I cannot afford a new laptop this year.",
+          "target": "afford",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_afford_2",
+          "sentence": "They saved for months so they could afford the trip.",
+          "target": "afford",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

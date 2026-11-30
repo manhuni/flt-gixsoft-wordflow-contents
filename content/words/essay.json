@@ -1,0 +1,37 @@
+{
+  "id": "lx_essay",
+  "text": "essay",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/ˈɛseɪ/",
+  "forms": [
+    "essays"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_essay_1",
+      "pos": "noun",
+      "definition": "a piece of writing on a subject that you give in",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_essay_1",
+          "sentence": "I have to write an essay about city life.",
+          "target": "essay",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_essay_2",
+          "sentence": "Her essay about the war won a prize.",
+          "target": "essay",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

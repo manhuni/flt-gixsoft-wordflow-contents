@@ -1,0 +1,39 @@
+{
+  "id": "lx_revise",
+  "text": "revise",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/rɪˈvaɪz/",
+  "forms": [
+    "revises",
+    "revised",
+    "revising"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_revise_1",
+      "pos": "verb",
+      "definition": "to study your notes again before a test",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_revise_1",
+          "sentence": "I am revising for my exam this weekend.",
+          "target": "revising",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_revise_2",
+          "sentence": "He revised the whole chapter before the test.",
+          "target": "revised",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

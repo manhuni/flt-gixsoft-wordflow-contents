@@ -1,0 +1,35 @@
+{
+  "id": "lx_laundry",
+  "text": "laundry",
+  "type": "WORD",
+  "frequency": 550,
+  "ipa": "/ˈlɔːndri/",
+  "forms": [],
+  "topic_ids": [
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_laundry_1",
+      "pos": "noun",
+      "definition": "clothes and sheets that need to be washed",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_laundry_1",
+          "sentence": "I still have to do the laundry today.",
+          "target": "laundry",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_laundry_2",
+          "sentence": "The laundry is dry and ready to fold.",
+          "target": "laundry",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

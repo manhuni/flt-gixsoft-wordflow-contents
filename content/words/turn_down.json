@@ -1,0 +1,29 @@
+{
+  "id": "lx_turn_down",
+  "text": "turn down",
+  "type": "PHRASE",
+  "frequency": 450,
+  "ipa": "/tɜːrn daʊn/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_turn_down_1",
+      "pos": "phrase",
+      "definition": "to refuse an offer or a request",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_turn_down_1",
+          "sentence": "She turned down the offer of a new job.",
+          "target": "turned down",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

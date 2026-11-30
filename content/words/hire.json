@@ -1,0 +1,39 @@
+{
+  "id": "lx_hire",
+  "text": "hire",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈhaɪər/",
+  "forms": [
+    "hires",
+    "hired",
+    "hiring"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_hire_1",
+      "pos": "verb",
+      "definition": "to pay someone to do a job",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_hire_1",
+          "sentence": "They hired two new engineers last year.",
+          "target": "hired",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_hire_2",
+          "sentence": "We will hire a designer for the website.",
+          "target": "hire",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

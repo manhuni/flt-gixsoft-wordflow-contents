@@ -1,0 +1,48 @@
+{
+  "id": "lx_cost",
+  "text": "cost",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/kɔːst/",
+  "forms": [
+    "costs",
+    "costing"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_cost_1",
+      "pos": "noun",
+      "definition": "the money that is needed for something",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cost_1",
+          "sentence": "The cost of the trip was about five hundred euros.",
+          "target": "cost",
+          "cefr": "B1"
+        }
+      ]
+    },
+    {
+      "id": "sn_cost_2",
+      "pos": "verb",
+      "definition": "to need a certain amount of money",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_cost_2",
+          "sentence": "The new car cost more than we expected.",
+          "target": "cost",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

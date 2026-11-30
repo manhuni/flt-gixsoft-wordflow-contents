@@ -1,0 +1,35 @@
+{
+  "id": "lx_income",
+  "text": "income",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/ˈɪnkʌm/",
+  "forms": [],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_income_1",
+      "pos": "noun",
+      "definition": "the money that comes in regularly",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_income_1",
+          "sentence": "She has a second income from teaching music.",
+          "target": "income",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_income_2",
+          "sentence": "Most of the income goes into the savings account.",
+          "target": "income",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

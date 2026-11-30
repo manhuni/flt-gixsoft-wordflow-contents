@@ -1,0 +1,38 @@
+{
+  "id": "lx_shy",
+  "text": "shy",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/ʃaɪ/",
+  "forms": [
+    "shier",
+    "shiest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_shy_1",
+      "pos": "adjective",
+      "definition": "quiet and not comfortable with new people",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_shy_1",
+          "sentence": "The shy boy stood near the door.",
+          "target": "shy",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_shy_2",
+          "sentence": "She is shy about speaking in front of a crowd.",
+          "target": "shy",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

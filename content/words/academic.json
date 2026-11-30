@@ -1,0 +1,38 @@
+{
+  "id": "lx_academic",
+  "text": "academic",
+  "type": "WORD",
+  "frequency": 550,
+  "ipa": "/ˌækəˈdɛmɪk/",
+  "forms": [
+    "academics",
+    "academically"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_academic_1",
+      "pos": "adjective",
+      "definition": "connected with school, university or study",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_academic_1",
+          "sentence": "She has a strong academic record.",
+          "target": "academic",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_academic_2",
+          "sentence": "The journal publishes academic research every month.",
+          "target": "academic",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

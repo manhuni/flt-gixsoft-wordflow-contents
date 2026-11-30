@@ -1,0 +1,41 @@
+{
+  "id": "lx_cancel",
+  "text": "cancel",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈkænsəl/",
+  "forms": [
+    "cancels",
+    "cancelled",
+    "canceled",
+    "cancelling"
+  ],
+  "topic_ids": [
+    "topic_travel",
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_cancel_1",
+      "pos": "verb",
+      "definition": "to call off something that was going to happen",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cancel_1",
+          "sentence": "The airline cancelled the flight because of the storm.",
+          "target": "cancelled",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_cancel_2",
+          "sentence": "You can cancel the booking up to two days before.",
+          "target": "cancel",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

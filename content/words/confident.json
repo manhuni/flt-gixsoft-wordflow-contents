@@ -1,0 +1,38 @@
+{
+  "id": "lx_confident",
+  "text": "confident",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈkɑːnfɪdənt/",
+  "forms": [
+    "more confident",
+    "most confident"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_confident_1",
+      "pos": "adjective",
+      "definition": "sure that you can do something well",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_confident_1",
+          "sentence": "She felt confident after the practice test.",
+          "target": "confident",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_confident_2",
+          "sentence": "He is confident that the plan will work.",
+          "target": "confident",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

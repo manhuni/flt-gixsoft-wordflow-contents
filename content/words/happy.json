@@ -1,0 +1,38 @@
+{
+  "id": "lx_happy",
+  "text": "happy",
+  "type": "WORD",
+  "frequency": 900,
+  "ipa": "/ˈhæpi/",
+  "forms": [
+    "happier",
+    "happiest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_happy_1",
+      "pos": "adjective",
+      "definition": "feeling good because something good happened",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_happy_1",
+          "sentence": "She was happy with the result of the exam.",
+          "target": "happy",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_happy_2",
+          "sentence": "The children looked happy when the ice cream came.",
+          "target": "happy",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

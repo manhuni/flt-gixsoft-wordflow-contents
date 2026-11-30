@@ -1,0 +1,30 @@
+{
+  "id": "lx_work_abroad",
+  "text": "work abroad",
+  "type": "PHRASE",
+  "frequency": 350,
+  "ipa": "/wɜːrk əˈbrɔːrd/",
+  "forms": [],
+  "topic_ids": [
+    "topic_travel",
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_work_abroad_1",
+      "pos": "phrase",
+      "definition": "to have a job in another country",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_work_abroad_1",
+          "sentence": "He worked abroad for three years.",
+          "target": "worked abroad",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_refund",
+  "text": "refund",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/ˈriːfʌnd/",
+  "forms": [
+    "refunds",
+    "refunded"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_refund_1",
+      "pos": "noun",
+      "definition": "money that is given back to the person who paid",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_refund_1",
+          "sentence": "They gave me a refund when the item was broken.",
+          "target": "refund",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_refund_2",
+          "sentence": "I asked for a refund and got the money back.",
+          "target": "refund",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_rude",
+  "text": "rude",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ruːd/",
+  "forms": [
+    "ruder",
+    "rudest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_rude_1",
+      "pos": "adjective",
+      "definition": "saying or doing things that do not respect other people",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_rude_1",
+          "sentence": "It is rude to read the phone during a meal.",
+          "target": "rude",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_rude_2",
+          "sentence": "The waiter was rude to the last table.",
+          "target": "rude",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

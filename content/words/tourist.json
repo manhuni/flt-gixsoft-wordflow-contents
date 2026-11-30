@@ -1,0 +1,37 @@
+{
+  "id": "lx_tourist",
+  "text": "tourist",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/ˈtʊrɪst/",
+  "forms": [
+    "tourists"
+  ],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_tourist_1",
+      "pos": "noun",
+      "definition": "a person who visits a place for pleasure",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_tourist_1",
+          "sentence": "The old town is full of tourists in summer.",
+          "target": "tourists",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_tourist_2",
+          "sentence": "He spoke to a tourist who had lost her way.",
+          "target": "tourist",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

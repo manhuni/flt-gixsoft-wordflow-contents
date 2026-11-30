@@ -1,0 +1,39 @@
+{
+  "id": "lx_download",
+  "text": "download",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/ˈdaʊnloʊd/",
+  "forms": [
+    "downloads",
+    "downloaded",
+    "downloading"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_download_1",
+      "pos": "verb",
+      "definition": "to get a file from a service onto your device",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_download_1",
+          "sentence": "Download the file before you leave the office.",
+          "target": "Download",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_download_2",
+          "sentence": "I downloaded three songs for the train.",
+          "target": "downloaded",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

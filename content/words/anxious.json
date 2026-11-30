@@ -1,0 +1,35 @@
+{
+  "id": "lx_anxious",
+  "text": "anxious",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈæŋkʃəs/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_anxious_1",
+      "pos": "adjective",
+      "definition": "worried and not able to relax",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_anxious_1",
+          "sentence": "He felt anxious before the interview.",
+          "target": "anxious",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_anxious_2",
+          "sentence": "We get anxious when the results arrive.",
+          "target": "anxious",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

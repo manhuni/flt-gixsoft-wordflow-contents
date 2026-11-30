@@ -1,0 +1,39 @@
+{
+  "id": "lx_believe",
+  "text": "believe",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/bɪˈliːv/",
+  "forms": [
+    "believes",
+    "believed",
+    "believing"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_believe_1",
+      "pos": "verb",
+      "definition": "to think that something is true",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_believe_1",
+          "sentence": "I believe he has told the truth.",
+          "target": "believe",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_believe_2",
+          "sentence": "Nobody believes that story any more.",
+          "target": "believes",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

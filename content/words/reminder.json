@@ -1,0 +1,37 @@
+{
+  "id": "lx_reminder",
+  "text": "reminder",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/rɪˈmaɪndər/",
+  "forms": [
+    "reminders"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_reminder_1",
+      "pos": "noun",
+      "definition": "something that tells you not to forget",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_reminder_1",
+          "sentence": "Set a reminder so you do not forget the appointment.",
+          "target": "reminder",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_reminder_2",
+          "sentence": "The calendar sent me a reminder about the payment.",
+          "target": "reminder",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

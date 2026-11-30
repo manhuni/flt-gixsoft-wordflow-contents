@@ -1,0 +1,35 @@
+{
+  "id": "lx_surprised",
+  "text": "surprised",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/sərˈpraɪzd/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_surprised_1",
+      "pos": "adjective",
+      "definition": "having a feeling you did not expect",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_surprised_1",
+          "sentence": "I was surprised by the size of the house.",
+          "target": "surprised",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_surprised_2",
+          "sentence": "She looked surprised when she saw the cake.",
+          "target": "surprised",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

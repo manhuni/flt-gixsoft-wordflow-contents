@@ -1,0 +1,35 @@
+{
+  "id": "lx_overtime",
+  "text": "overtime",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈoʊvərtaɪm/",
+  "forms": [],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_overtime_1",
+      "pos": "noun",
+      "definition": "work done after the normal working hours",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_overtime_1",
+          "sentence": "I worked overtime three nights this week.",
+          "target": "overtime",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_overtime_2",
+          "sentence": "The company pays extra money for overtime at the weekend.",
+          "target": "overtime",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

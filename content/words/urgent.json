@@ -1,0 +1,35 @@
+{
+  "id": "lx_urgent",
+  "text": "urgent",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈɜːrdʒənt/",
+  "forms": [],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_urgent_1",
+      "pos": "adjective",
+      "definition": "needing to be dealt with right away",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_urgent_1",
+          "sentence": "There is an urgent message from the office.",
+          "target": "urgent",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_urgent_2",
+          "sentence": "This repair is urgent, the pipe is leaking.",
+          "target": "urgent",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

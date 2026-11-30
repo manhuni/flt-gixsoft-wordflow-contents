@@ -1,0 +1,39 @@
+{
+  "id": "lx_wake",
+  "text": "wake",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/weɪk/",
+  "forms": [
+    "wakes",
+    "woke",
+    "waking"
+  ],
+  "topic_ids": [
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_wake_1",
+      "pos": "verb",
+      "definition": "to stop sleeping",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wake_1",
+          "sentence": "I wake up at six every morning.",
+          "target": "wake",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_wake_2",
+          "sentence": "She woke up late and missed the train.",
+          "target": "woke",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

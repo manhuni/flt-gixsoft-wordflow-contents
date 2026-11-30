@@ -1,0 +1,93 @@
+"""Validate editable WordFlow content or generate the next live pack."""
+from argparse import ArgumentParser
+import json
+from pathlib import Path
+import re
+import shutil
+from sqlite3 import Error as SqliteError
+from tempfile import TemporaryDirectory
+
+from build_pack import build
+
+ROOT = Path(__file__).resolve().parents[1]
+CONTENT = ROOT / "content"
+MANIFEST = "wordflow_core_en.manifest.json"
+DATABASE = "wordflow_core_en.sqlite"
+LINK_TYPES = set("""
+SYNONYM ANTONYM COLLOCATION PHRASAL_VERB IDIOM INFLECTION DERIVATION WORD_FAMILY
+HYPERNYM HYPONYM CONTEXTUAL TOPIC PARAPHRASE COMMON_CONFUSION GRAMMAR_PATTERN
+""".split())
+
+
+def read(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (ValueError, OSError) as error:
+        raise ValueError(f"{path.relative_to(ROOT)}: {error}") from error
+
+
+def assemble(version):
+    corpus = read(CONTENT / "pack.json")
+    corpus.update(content_version=version, lexemes=[], senses=[], examples=[])
+    for path in sorted((CONTENT / "words").glob("*.json")):
+        word = read(path)
+        senses = word.pop("senses")
+        if not senses or not word["text"].strip():
+            raise ValueError(f"{path.name}: a word needs text and at least one meaning")
+        if word["type"] not in {"WORD", "PHRASE", "IDIOM"}:
+            raise ValueError(f"{word['id']}: unsupported word type")
+        for sense in senses:
+            if not sense["definition"].strip():
+                raise ValueError(f"{sense['id']}: definition is required")
+            for example in sense.pop("examples"):
+                target = example.get("target")
+                if not isinstance(target, str) or not target or target not in example["sentence"]:
+                    raise ValueError(f"{example['id']}: target must appear verbatim in sentence")
+                corpus["examples"].append({**example, "sense_id": sense["id"]})
+            corpus["senses"].append({**sense, "lexeme_id": word["id"]})
+        corpus["lexemes"].append(word)
+    for key, filename in {
+        "topics": "topics", "relations": "links", "expressions": "expressions",
+        "usage_notes": "usage-notes", "comparisons": "comparisons",
+    }.items():
+        corpus[key] = read(CONTENT / f"{filename}.json")
+    if not corpus["lexemes"]:
+        raise ValueError("Content must have words")
+    sense_ids = {sense["id"] for sense in corpus["senses"]}
+    for edge in corpus["relations"]:
+        start, end = edge["source_sense_id"], edge["target_sense_id"]
+        if start not in sense_ids or end not in sense_ids or start == end:
+            raise ValueError(f"{edge['id']}: link must connect two distinct existing sense IDs")
+        if edge["type"] not in LINK_TYPES or not 0 <= edge["weight"] <= 1:
+            raise ValueError(f"{edge['id']}: unsupported link type or weight outside 0–1")
+        if edge.get("tier", "free") not in {"free", "premium"}:
+            raise ValueError(f"{edge['id']}: invalid tier")
+    return corpus
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--check", action="store_true")
+    mode.add_argument("--publish", action="store_true", help="Regenerate live files with the next version")
+    args = parser.parse_args()
+    try:
+        previous = read(ROOT / MANIFEST)["version"]
+        if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", previous):
+            raise ValueError(f"Unexpected published version: {previous}")
+        major, minor, patch = map(int, previous.split("."))
+        version = f"{major}.{minor}.{patch + 1}"
+        with TemporaryDirectory(prefix="wordflow-pack-") as directory:
+            output = Path(directory)
+            if build(assemble(version), output) != 0:
+                raise ValueError("SQLite integrity check failed")
+            if args.publish:
+                for name in (DATABASE, MANIFEST):
+                    shutil.copyfile(output / name, ROOT / name)
+    except (AttributeError, ValueError, KeyError, TypeError, OSError, SqliteError) as error:
+        parser.exit(1, f"Content validation failed: {error}\n")
+    print(f"Content {version}: {'generated' if args.publish else 'validation passed'}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,37 @@
+{
+  "id": "lx_assignment",
+  "text": "assignment",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/əˈsaɪnmənt/",
+  "forms": [
+    "assignments"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_assignment_1",
+      "pos": "noun",
+      "definition": "a piece of work that a teacher gives you to do",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_assignment_1",
+          "sentence": "The assignment is due on Tuesday morning.",
+          "target": "assignment",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_assignment_2",
+          "sentence": "She handed in her assignment before the bell.",
+          "target": "assignment",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

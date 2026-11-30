@@ -1,0 +1,39 @@
+{
+  "id": "lx_describe",
+  "text": "describe",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/dɪˈskraɪb/",
+  "forms": [
+    "describes",
+    "described",
+    "describing"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_describe_1",
+      "pos": "verb",
+      "definition": "to say what someone or something is like",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_describe_1",
+          "sentence": "Describe the house in three sentences.",
+          "target": "Describe",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_describe_2",
+          "sentence": "She described the room in great detail.",
+          "target": "described",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

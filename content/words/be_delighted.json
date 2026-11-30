@@ -1,0 +1,29 @@
+{
+  "id": "lx_be_delighted",
+  "text": "be delighted",
+  "type": "PHRASE",
+  "frequency": 300,
+  "ipa": "/bi dɪˈlaɪtɪd/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_be_delighted_1",
+      "pos": "phrase",
+      "definition": "to be very glad about something",
+      "cefr": "B2",
+      "register": "formal",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_be_delighted_1",
+          "sentence": "She was delighted by the news.",
+          "target": "delighted",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

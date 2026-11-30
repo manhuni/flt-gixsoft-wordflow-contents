@@ -1,0 +1,38 @@
+{
+  "id": "lx_tutor",
+  "text": "tutor",
+  "type": "WORD",
+  "frequency": 550,
+  "ipa": "/ˈtuːtər/",
+  "forms": [
+    "tutors",
+    "tutored"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_tutor_1",
+      "pos": "noun",
+      "definition": "a person who teaches a student privately",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_tutor_1",
+          "sentence": "My tutor helps me twice a week.",
+          "target": "tutor",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_tutor_2",
+          "sentence": "The school offers a free tutor for new students.",
+          "target": "tutor",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

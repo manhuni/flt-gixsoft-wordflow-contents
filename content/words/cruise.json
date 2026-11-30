@@ -1,0 +1,38 @@
+{
+  "id": "lx_cruise",
+  "text": "cruise",
+  "type": "WORD",
+  "frequency": 550,
+  "ipa": "/kruːz/",
+  "forms": [
+    "cruises",
+    "cruised"
+  ],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_cruise_1",
+      "pos": "noun",
+      "definition": "a trip on a ship that is taken for pleasure",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cruise_1",
+          "sentence": "We went on a short cruise along the coast.",
+          "target": "cruise",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_cruise_2",
+          "sentence": "The ship leaves on a Mediterranean cruise.",
+          "target": "cruise",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

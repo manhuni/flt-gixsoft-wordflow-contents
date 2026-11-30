@@ -1,0 +1,37 @@
+{
+  "id": "lx_journey",
+  "text": "journey",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈdʒɜːrni/",
+  "forms": [
+    "journeys"
+  ],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_journey_1",
+      "pos": "noun",
+      "definition": "the act of travelling from one place to another",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_journey_1",
+          "sentence": "The journey home took six hours.",
+          "target": "journey",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_journey_2",
+          "sentence": "It was a long journey but the view was worth it.",
+          "target": "journey",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

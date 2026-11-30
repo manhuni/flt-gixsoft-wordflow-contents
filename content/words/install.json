@@ -1,0 +1,39 @@
+{
+  "id": "lx_install",
+  "text": "install",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ɪnˈstɔːl/",
+  "forms": [
+    "installs",
+    "installed",
+    "installing"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_install_1",
+      "pos": "verb",
+      "definition": "to put a program onto a device",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_install_1",
+          "sentence": "Install the app and sign in.",
+          "target": "Install",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_install_2",
+          "sentence": "We installed the new program on ten computers.",
+          "target": "installed",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

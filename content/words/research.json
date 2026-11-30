@@ -1,0 +1,49 @@
+{
+  "id": "lx_research",
+  "text": "research",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/rɪˈsɜːrtʃ/",
+  "forms": [
+    "researches",
+    "researched",
+    "researching"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_research_1",
+      "pos": "noun",
+      "definition": "careful and detailed study of a subject",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_research_1",
+          "sentence": "The research on sleep took three years.",
+          "target": "research",
+          "cefr": "B1"
+        }
+      ]
+    },
+    {
+      "id": "sn_research_2",
+      "pos": "verb",
+      "definition": "to look for facts and answers in a careful way",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_research_2",
+          "sentence": "The team researched the problem for months.",
+          "target": "researched",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

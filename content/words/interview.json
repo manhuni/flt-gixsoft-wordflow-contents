@@ -1,0 +1,39 @@
+{
+  "id": "lx_interview",
+  "text": "interview",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈɪntərvjuː/",
+  "forms": [
+    "interviews",
+    "interviewed",
+    "interviewing"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_interview_1",
+      "pos": "noun",
+      "definition": "a formal meeting where a job is discussed",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_interview_1",
+          "sentence": "I have a job interview on Monday morning.",
+          "target": "interview",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_interview_2",
+          "sentence": "The interview lasted about thirty minutes.",
+          "target": "interview",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

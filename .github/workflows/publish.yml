@@ -1,0 +1,51 @@
+name: Publish live WordFlow content
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'tools/**', '.github/workflows/publish.yml']
+  pull_request:
+    branches: [main]
+    paths: ['content/**', 'tools/**', '.github/workflows/publish.yml']
+  workflow_dispatch:
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/publish.py --check
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: wordflow-live-content
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build and push SQLite and manifest together
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            git checkout --detach FETCH_HEAD
+            python3 tools/publish.py --publish
+            git add wordflow_core_en.sqlite wordflow_core_en.manifest.json
+            git commit -m 'Publish WordFlow content pack'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 2
+          done
+          exit 1

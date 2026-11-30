@@ -1,0 +1,50 @@
+{
+  "id": "lx_shop",
+  "text": "shop",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/ʃɑːp/",
+  "forms": [
+    "shops",
+    "shopped",
+    "shopping"
+  ],
+  "topic_ids": [
+    "topic_daily",
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_shop_1",
+      "pos": "verb",
+      "definition": "to go to a shop to buy things",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_shop_1",
+          "sentence": "We shop for vegetables on the market.",
+          "target": "shop",
+          "cefr": "A2"
+        }
+      ]
+    },
+    {
+      "id": "sn_shop_2",
+      "pos": "noun",
+      "definition": "a place where you can buy things",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_shop_2",
+          "sentence": "The shop on the corner sells bread.",
+          "target": "shop",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lx_refuse",
+  "text": "refuse",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/rɪˈfjuːz/",
+  "forms": [
+    "refuses",
+    "refused",
+    "refusing"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_refuse_1",
+      "pos": "verb",
+      "definition": "to say that you will not do or accept something",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_refuse_1",
+          "sentence": "He refused to pay for the damage.",
+          "target": "refused",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_refuse_2",
+          "sentence": "They refused our offer politely.",
+          "target": "refused",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

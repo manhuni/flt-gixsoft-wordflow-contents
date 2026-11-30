@@ -1,0 +1,39 @@
+{
+  "id": "lx_crash",
+  "text": "crash",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/kræʃ/",
+  "forms": [
+    "crashes",
+    "crashed",
+    "crashing"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_crash_1",
+      "pos": "verb",
+      "definition": "for a program to stop working suddenly",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_crash_1",
+          "sentence": "The app crashed twice while I was typing.",
+          "target": "crashed",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_crash_2",
+          "sentence": "The old program crashes on every large file.",
+          "target": "crashes",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

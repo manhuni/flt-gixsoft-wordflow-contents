@@ -1,0 +1,29 @@
+{
+  "id": "lx_be_pleased",
+  "text": "be pleased",
+  "type": "PHRASE",
+  "frequency": 350,
+  "ipa": "/bi pliːzd/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_be_pleased_1",
+      "pos": "phrase",
+      "definition": "to be glad about something",
+      "cefr": "B1",
+      "register": "formal",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_be_pleased_1",
+          "sentence": "We were pleased with the way the team worked.",
+          "target": "pleased",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

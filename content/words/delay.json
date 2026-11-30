@@ -1,0 +1,39 @@
+{
+  "id": "lx_delay",
+  "text": "delay",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/dɪˈleɪ/",
+  "forms": [
+    "delays",
+    "delayed",
+    "delaying"
+  ],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_delay_1",
+      "pos": "noun",
+      "definition": "a time when something happens later than it should",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_delay_1",
+          "sentence": "There is a two hour delay on all flights.",
+          "target": "delay",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_delay_2",
+          "sentence": "Rain caused the delay to the train.",
+          "target": "delay",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

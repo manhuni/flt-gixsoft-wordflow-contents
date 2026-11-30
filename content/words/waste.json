@@ -1,0 +1,40 @@
+{
+  "id": "lx_waste",
+  "text": "waste",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/weɪst/",
+  "forms": [
+    "wastes",
+    "wasted",
+    "wasting"
+  ],
+  "topic_ids": [
+    "topic_money",
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_waste_1",
+      "pos": "verb",
+      "definition": "to use time or money in a way that brings nothing",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_waste_1",
+          "sentence": "Do not waste your time on that old phone.",
+          "target": "waste",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_waste_2",
+          "sentence": "We wasted two hours on the wrong address.",
+          "target": "wasted",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

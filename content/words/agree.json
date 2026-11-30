@@ -1,0 +1,39 @@
+{
+  "id": "lx_agree",
+  "text": "agree",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/əˈɡriː/",
+  "forms": [
+    "agrees",
+    "agreed",
+    "agreeing"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_agree_1",
+      "pos": "verb",
+      "definition": "to have the same opinion as someone else",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_agree_1",
+          "sentence": "I agree with you about the plan.",
+          "target": "agree",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_agree_2",
+          "sentence": "We agreed to meet at eight.",
+          "target": "agreed",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

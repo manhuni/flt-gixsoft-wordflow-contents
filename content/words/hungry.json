@@ -1,0 +1,35 @@
+{
+  "id": "lx_hungry",
+  "text": "hungry",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/ˈhʌŋɡri/",
+  "forms": [],
+  "topic_ids": [
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_hungry_1",
+      "pos": "adjective",
+      "definition": "wanting to eat",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_hungry_1",
+          "sentence": "Are you hungry? There is soup in the kitchen.",
+          "target": "hungry",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_hungry_2",
+          "sentence": "The walk made everyone hungry.",
+          "target": "hungry",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

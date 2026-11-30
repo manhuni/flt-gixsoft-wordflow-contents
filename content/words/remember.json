@@ -1,0 +1,39 @@
+{
+  "id": "lx_remember",
+  "text": "remember",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/rɪˈmɛmbər/",
+  "forms": [
+    "remembers",
+    "remembered",
+    "remembering"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_remember_1",
+      "pos": "verb",
+      "definition": "to keep something in your mind",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_remember_1",
+          "sentence": "Remember to lock the door.",
+          "target": "Remember",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_remember_2",
+          "sentence": "I still remember her first day at work.",
+          "target": "remember",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

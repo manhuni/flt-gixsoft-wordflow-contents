@@ -1,0 +1,39 @@
+{
+  "id": "lx_report",
+  "text": "report",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/rɪˈpɔːrt/",
+  "forms": [
+    "reports",
+    "reported",
+    "reporting"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_report_1",
+      "pos": "noun",
+      "definition": "written information about a situation or a piece of work",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_report_1",
+          "sentence": "She wrote a short report about the accident.",
+          "target": "report",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_report_2",
+          "sentence": "The sales report comes out every Monday.",
+          "target": "report",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

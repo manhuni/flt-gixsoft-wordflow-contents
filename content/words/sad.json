@@ -1,0 +1,38 @@
+{
+  "id": "lx_sad",
+  "text": "sad",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/sæd/",
+  "forms": [
+    "sadder",
+    "saddest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_sad_1",
+      "pos": "adjective",
+      "definition": "not happy, often because of something bad",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_sad_1",
+          "sentence": "He felt sad when the old dog died.",
+          "target": "sad",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_sad_2",
+          "sentence": "It is a sad story but it has a good end.",
+          "target": "sad",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

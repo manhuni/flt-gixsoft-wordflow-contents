@@ -1,0 +1,29 @@
+{
+  "id": "lx_pass_an_exam",
+  "text": "pass an exam",
+  "type": "PHRASE",
+  "frequency": 350,
+  "ipa": "/pæs ən ɪɡˈzæm/",
+  "forms": [],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_pass_an_exam_1",
+      "pos": "phrase",
+      "definition": "to do a test and get a good mark",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_pass_an_exam_1",
+          "sentence": "He passed an exam with a high mark.",
+          "target": "passed an exam",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

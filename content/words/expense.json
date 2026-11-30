@@ -1,0 +1,37 @@
+{
+  "id": "lx_expense",
+  "text": "expense",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/ɪkˈspɛns/",
+  "forms": [
+    "expenses"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_expense_1",
+      "pos": "noun",
+      "definition": "money that is spent",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_expense_1",
+          "sentence": "Travel is the biggest expense for the team.",
+          "target": "expense",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_expense_2",
+          "sentence": "The company pays the expenses of the trip.",
+          "target": "expenses",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

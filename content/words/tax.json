@@ -1,0 +1,39 @@
+{
+  "id": "lx_tax",
+  "text": "tax",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/tæks/",
+  "forms": [
+    "taxes",
+    "taxed",
+    "taxing"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_tax_1",
+      "pos": "noun",
+      "definition": "an amount of money that the government takes from your income",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_tax_1",
+          "sentence": "Everyone has to pay tax on their income.",
+          "target": "tax",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_tax_2",
+          "sentence": "The shop added the tax to the price at the till.",
+          "target": "tax",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

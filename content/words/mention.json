@@ -1,0 +1,39 @@
+{
+  "id": "lx_mention",
+  "text": "mention",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈmɛnʃn/",
+  "forms": [
+    "mentions",
+    "mentioned",
+    "mentioning"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_mention_1",
+      "pos": "verb",
+      "definition": "to say that something exists without giving details",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_mention_1",
+          "sentence": "He mentioned the price but not the date.",
+          "target": "mentioned",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_mention_2",
+          "sentence": "She mentioned a new shop near the station.",
+          "target": "mentioned",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

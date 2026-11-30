@@ -1,0 +1,39 @@
+{
+  "id": "lx_charge",
+  "text": "charge",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/tʃɑːrdʒ/",
+  "forms": [
+    "charges",
+    "charged",
+    "charging"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_charge_1",
+      "pos": "verb",
+      "definition": "to put energy into a battery",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_charge_1",
+          "sentence": "Charge the phone every night.",
+          "target": "Charge",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_charge_2",
+          "sentence": "The shop charges ten euros to fit the part.",
+          "target": "charges",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

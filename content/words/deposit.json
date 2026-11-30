@@ -1,0 +1,38 @@
+{
+  "id": "lx_deposit",
+  "text": "deposit",
+  "type": "WORD",
+  "frequency": 500,
+  "ipa": "/dɪˈpɑːzɪt/",
+  "forms": [
+    "deposits",
+    "deposited"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_deposit_1",
+      "pos": "noun",
+      "definition": "money put into an account",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_deposit_1",
+          "sentence": "I left a deposit on the apartment.",
+          "target": "deposit",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_deposit_2",
+          "sentence": "The bank pays interest on your deposit.",
+          "target": "deposit",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

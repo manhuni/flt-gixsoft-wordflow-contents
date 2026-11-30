@@ -1,0 +1,36 @@
+{
+  "id": "lx_feedback",
+  "text": "feedback",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈfiːdbæk/",
+  "forms": [],
+  "topic_ids": [
+    "topic_work",
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_feedback_1",
+      "pos": "noun",
+      "definition": "advice or comments about how well something was done",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_feedback_1",
+          "sentence": "The teacher gave useful feedback on my essay.",
+          "target": "feedback",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_feedback_2",
+          "sentence": "We asked for feedback before we changed the plan.",
+          "target": "feedback",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

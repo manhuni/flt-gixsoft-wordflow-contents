@@ -1,0 +1,39 @@
+{
+  "id": "lx_postpone",
+  "text": "postpone",
+  "type": "WORD",
+  "frequency": 600,
+  "ipa": "/pəˈspoʊn/",
+  "forms": [
+    "postpones",
+    "postponed",
+    "postponing"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_postpone_1",
+      "pos": "verb",
+      "definition": "to change something to a later time",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_postpone_1",
+          "sentence": "They postponed the meeting until the next week.",
+          "target": "postponed",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_postpone_2",
+          "sentence": "Rain may postpone the flight to Vienna.",
+          "target": "postpone",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

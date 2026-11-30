@@ -1,0 +1,40 @@
+{
+  "id": "lx_fix",
+  "text": "fix",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/fɪks/",
+  "forms": [
+    "fixes",
+    "fixed",
+    "fixing"
+  ],
+  "topic_ids": [
+    "topic_daily",
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_fix_1",
+      "pos": "verb",
+      "definition": "to repair something or to solve a problem",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_fix_1",
+          "sentence": "Can you fix the tap in the kitchen?",
+          "target": "fix",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_fix_2",
+          "sentence": "They fixed the problem with a new update.",
+          "target": "fixed",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lx_update",
+  "text": "update",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈʌpdeɪt/",
+  "forms": [
+    "updates",
+    "updated",
+    "updating"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_update_1",
+      "pos": "noun",
+      "definition": "a new version of a program",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_update_1",
+          "sentence": "The app has a new update this morning.",
+          "target": "update",
+          "cefr": "B1"
+        }
+      ]
+    },
+    {
+      "id": "sn_update_2",
+      "pos": "verb",
+      "definition": "to change something to a newer version",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_update_2",
+          "sentence": "Update the program before you open it.",
+          "target": "Update",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

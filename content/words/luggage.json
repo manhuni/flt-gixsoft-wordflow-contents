@@ -1,0 +1,35 @@
+{
+  "id": "lx_luggage",
+  "text": "luggage",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/ˈlʌɡɪdʒ/",
+  "forms": [],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_luggage_1",
+      "pos": "noun",
+      "definition": "the bags and cases that you take on a trip",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_luggage_1",
+          "sentence": "Please put your luggage under the seat.",
+          "target": "luggage",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_luggage_2",
+          "sentence": "My luggage did not arrive with the flight.",
+          "target": "luggage",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

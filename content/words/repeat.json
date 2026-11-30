@@ -1,0 +1,39 @@
+{
+  "id": "lx_repeat",
+  "text": "repeat",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/rɪˈpiːt/",
+  "forms": [
+    "repeats",
+    "repeated",
+    "repeating"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_repeat_1",
+      "pos": "verb",
+      "definition": "to say or do something again",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_repeat_1",
+          "sentence": "Could you repeat the question?",
+          "target": "repeat",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_repeat_2",
+          "sentence": "The message repeated itself three times.",
+          "target": "repeated",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

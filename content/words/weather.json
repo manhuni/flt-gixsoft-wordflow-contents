@@ -1,0 +1,36 @@
+{
+  "id": "lx_weather",
+  "text": "weather",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/ˈwɛðər/",
+  "forms": [],
+  "topic_ids": [
+    "topic_daily",
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_weather_1",
+      "pos": "noun",
+      "definition": "the sun, the rain and the wind outside",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_weather_1",
+          "sentence": "The weather is warm and dry today.",
+          "target": "weather",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_weather_2",
+          "sentence": "Bad weather stopped the flight for two hours.",
+          "target": "weather",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

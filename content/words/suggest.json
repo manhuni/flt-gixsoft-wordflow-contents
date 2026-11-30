@@ -1,0 +1,40 @@
+{
+  "id": "lx_suggest",
+  "text": "suggest",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/səˈdʒɛst/",
+  "forms": [
+    "suggests",
+    "suggested",
+    "suggesting"
+  ],
+  "topic_ids": [
+    "topic_people",
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_suggest_1",
+      "pos": "verb",
+      "definition": "to say that something is a good idea",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_suggest_1",
+          "sentence": "I suggest starting with the easy part.",
+          "target": "suggest",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_suggest_2",
+          "sentence": "He suggested a walk in the park.",
+          "target": "suggested",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

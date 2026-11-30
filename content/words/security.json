@@ -1,0 +1,35 @@
+{
+  "id": "lx_security",
+  "text": "security",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/sɪˈkjʊrəti/",
+  "forms": [],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_security_1",
+      "pos": "noun",
+      "definition": "the work of keeping something safe from harm",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_security_1",
+          "sentence": "Security at the bank is very tight.",
+          "target": "Security",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_security_2",
+          "sentence": "The password is the first line of security.",
+          "target": "security",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

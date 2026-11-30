@@ -1,0 +1,50 @@
+{
+  "id": "lx_plan",
+  "text": "plan",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/plæn/",
+  "forms": [
+    "plans",
+    "planned",
+    "planning"
+  ],
+  "topic_ids": [
+    "topic_people",
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_plan_1",
+      "pos": "verb",
+      "definition": "to decide what you are going to do",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_plan_1",
+          "sentence": "We plan to leave after lunch.",
+          "target": "plan",
+          "cefr": "A2"
+        }
+      ]
+    },
+    {
+      "id": "sn_plan_2",
+      "pos": "noun",
+      "definition": "the way you intend to do something",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_plan_2",
+          "sentence": "What is your plan for the weekend?",
+          "target": "plan",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

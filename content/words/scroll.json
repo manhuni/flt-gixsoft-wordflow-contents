@@ -1,0 +1,39 @@
+{
+  "id": "lx_scroll",
+  "text": "scroll",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/skroʊl/",
+  "forms": [
+    "scrolls",
+    "scrolled",
+    "scrolling"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_scroll_1",
+      "pos": "verb",
+      "definition": "to move the content of a screen up or down",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_scroll_1",
+          "sentence": "Scroll down to see the rest of the list.",
+          "target": "Scroll",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_scroll_2",
+          "sentence": "I scrolled through the photos on the train.",
+          "target": "scrolled",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lx_resign",
+  "text": "resign",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/rɪˈzaɪn/",
+  "forms": [
+    "resigns",
+    "resigned",
+    "resigning"
+  ],
+  "topic_ids": [
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_resign_1",
+      "pos": "verb",
+      "definition": "to leave a job by choice and to say so officially",
+      "cefr": "B2",
+      "register": "formal",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_resign_1",
+          "sentence": "He resigned from the company last month.",
+          "target": "resigned",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_resign_2",
+          "sentence": "Two people resigned after the long meeting.",
+          "target": "resigned",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

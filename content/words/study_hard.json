@@ -1,0 +1,29 @@
+{
+  "id": "lx_study_hard",
+  "text": "study hard",
+  "type": "PHRASE",
+  "frequency": 350,
+  "ipa": "/ˈstʌdi hɑːrd/",
+  "forms": [],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_study_hard_1",
+      "pos": "phrase",
+      "definition": "to work a lot at your lessons",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_study_hard_1",
+          "sentence": "If you study hard, the exam will be easy.",
+          "target": "study hard",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

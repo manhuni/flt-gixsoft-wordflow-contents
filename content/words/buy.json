@@ -1,0 +1,40 @@
+{
+  "id": "lx_buy",
+  "text": "buy",
+  "type": "WORD",
+  "frequency": 900,
+  "ipa": "/baɪ/",
+  "forms": [
+    "buys",
+    "bought",
+    "buying"
+  ],
+  "topic_ids": [
+    "topic_daily",
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_buy_1",
+      "pos": "verb",
+      "definition": "to get something by paying for it",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_buy_1",
+          "sentence": "I bought bread and milk on the way home.",
+          "target": "bought",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_buy_2",
+          "sentence": "Where did you buy that chair?",
+          "target": "buy",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

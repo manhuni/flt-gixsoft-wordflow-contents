@@ -1,0 +1,39 @@
+{
+  "id": "lx_spend",
+  "text": "spend",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/spɛnd/",
+  "forms": [
+    "spends",
+    "spent",
+    "spending"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_spend_1",
+      "pos": "verb",
+      "definition": "to use money or time",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_spend_1",
+          "sentence": "We spent most of the evening on the report.",
+          "target": "spent",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_spend_2",
+          "sentence": "How much do you spend on food each week?",
+          "target": "spend",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

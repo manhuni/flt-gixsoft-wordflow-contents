@@ -1,0 +1,50 @@
+{
+  "id": "lx_note",
+  "text": "note",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/noʊt/",
+  "forms": [
+    "notes",
+    "noted",
+    "noting"
+  ],
+  "topic_ids": [
+    "topic_study",
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_note_1",
+      "pos": "noun",
+      "definition": "a short written message or record",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_note_1",
+          "sentence": "She left a short note on the kitchen table.",
+          "target": "note",
+          "cefr": "A2"
+        }
+      ]
+    },
+    {
+      "id": "sn_note_2",
+      "pos": "verb",
+      "definition": "to write down something so you do not forget it",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_note_2",
+          "sentence": "Note the names down while he is talking.",
+          "target": "Note",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

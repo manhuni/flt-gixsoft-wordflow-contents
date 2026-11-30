@@ -1,0 +1,29 @@
+{
+  "id": "lx_study_for_an_exam",
+  "text": "study for an exam",
+  "type": "PHRASE",
+  "frequency": 300,
+  "ipa": "/ˈstʌdi fər ən ɪɡˈzæm/",
+  "forms": [],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_study_for_an_exam_1",
+      "pos": "phrase",
+      "definition": "to learn your notes for a test",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_study_for_an_exam_1",
+          "sentence": "I study for an exam every evening this month.",
+          "target": "study for an exam",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_lonely",
+  "text": "lonely",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈloʊnli/",
+  "forms": [
+    "lonelier",
+    "loneliest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_lonely_1",
+      "pos": "adjective",
+      "definition": "feeling that you have no company",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_lonely_1",
+          "sentence": "New students often feel lonely in the first weeks.",
+          "target": "lonely",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_lonely_2",
+          "sentence": "The house feels lonely at night.",
+          "target": "lonely",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_proud",
+  "text": "proud",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/praʊd/",
+  "forms": [
+    "prouder",
+    "proudest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_proud_1",
+      "pos": "adjective",
+      "definition": "pleased with something that you or someone close to you did",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_proud_1",
+          "sentence": "I am proud of what we did together.",
+          "target": "proud",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_proud_2",
+          "sentence": "His parents were proud of the good news.",
+          "target": "proud",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

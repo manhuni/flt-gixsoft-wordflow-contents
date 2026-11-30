@@ -1,0 +1,35 @@
+{
+  "id": "lx_boarding",
+  "text": "boarding",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈbɔːrdɪŋ/",
+  "forms": [],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_boarding_1",
+      "pos": "noun",
+      "definition": "the act of getting onto a plane",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_boarding_1",
+          "sentence": "Boarding starts thirty minutes before the flight.",
+          "target": "Boarding",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_boarding_2",
+          "sentence": "The boarding gate has changed to number nine.",
+          "target": "boarding",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

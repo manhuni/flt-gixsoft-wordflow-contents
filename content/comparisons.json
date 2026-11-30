@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cp_cost_price_1",
+    "left_sense_id": "sn_cost_1",
+    "right_sense_id": "sn_price_1",
+    "summary_en": "A price is what you see on the label. A cost is what something needs in total.",
+    "left_rule_en": "A cost is often hidden, for example in the whole price of a trip.",
+    "right_rule_en": "A price is written down and is the same for everyone.",
+    "access_tier": "free"
+  },
+  {
+    "id": "cp_departure_arrival_1",
+    "left_sense_id": "sn_departure_1",
+    "right_sense_id": "sn_arrival_1",
+    "summary_en": "Departure is leaving a place. Arrival is reaching it.",
+    "left_rule_en": "Departure is used for the start of a trip, a flight or a train.",
+    "right_rule_en": "Arrival is used for the end of a trip, a flight or a train.",
+    "access_tier": "free"
+  },
+  {
+    "id": "cp_exam_grade_1",
+    "left_sense_id": "sn_exam_1",
+    "right_sense_id": "sn_grade_1",
+    "summary_en": "An exam is the test itself. A grade is the mark you get from it.",
+    "left_rule_en": "You sit, take or pass an exam. The exam is the event.",
+    "right_rule_en": "You get, earn or lose a grade. The grade is the result.",
+    "access_tier": "free"
+  },
+  {
+    "id": "cp_flight_journey_1",
+    "left_sense_id": "sn_flight_1",
+    "right_sense_id": "sn_journey_1",
+    "summary_en": "A flight is a trip by plane. A journey is the whole way from one place to another.",
+    "left_rule_en": "A flight has a number, an airline and a departure time.",
+    "right_rule_en": "A journey can be by plane, train, car or on foot.",
+    "access_tier": "premium"
+  },
+  {
+    "id": "cp_hope_wish_1",
+    "left_sense_id": "sn_hope_1",
+    "right_sense_id": "sn_wish_1",
+    "summary_en": "A hope is about what may happen. A wish is about what you want for someone.",
+    "left_rule_en": "You hope for the weather, for a result, for news.",
+    "right_rule_en": "You wish somebody a happy birthday, or wish you had more time.",
+    "access_tier": "premium"
+  },
+  {
+    "id": "cp_remember_forget_1",
+    "left_sense_id": "sn_remember_1",
+    "right_sense_id": "sn_forget_1",
+    "summary_en": "To remember is to keep a thing in your mind. To forget is to lose it.",
+    "left_rule_en": "Remember something that happened, or that you have to do.",
+    "right_rule_en": "Forget a name, a key or an appointment.",
+    "access_tier": "free"
+  },
+  {
+    "id": "cp_ticket_reservation_1",
+    "left_sense_id": "sn_ticket_1",
+    "right_sense_id": "sn_reservation_1",
+    "summary_en": "A ticket is the paper. A reservation is the place that is kept for you.",
+    "left_rule_en": "You buy, show and lose a ticket.",
+    "right_rule_en": "You make, change and cancel a reservation.",
+    "access_tier": "free"
+  },
+  {
+    "id": "cp_update_install_1",
+    "left_sense_id": "sn_update_1",
+    "right_sense_id": "sn_install_1",
+    "summary_en": "You install a program once. You update it again and again.",
+    "left_rule_en": "An update is a new version of something that is already installed.",
+    "right_rule_en": "An install puts the program on the device for the first time.",
+    "access_tier": "free"
+  }
+]

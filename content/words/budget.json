@@ -1,0 +1,39 @@
+{
+  "id": "lx_budget",
+  "text": "budget",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈbʌdʒɪt/",
+  "forms": [
+    "budgets",
+    "budgeted"
+  ],
+  "topic_ids": [
+    "topic_money",
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_budget_1",
+      "pos": "noun",
+      "definition": "the money that is planned and set aside for a purpose",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_budget_1",
+          "sentence": "The project went over budget by ten percent.",
+          "target": "budget",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_budget_2",
+          "sentence": "We set aside a small budget for tools.",
+          "target": "budget",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

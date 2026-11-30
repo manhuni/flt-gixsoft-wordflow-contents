@@ -1,0 +1,37 @@
+{
+  "id": "lx_hotel",
+  "text": "hotel",
+  "type": "WORD",
+  "frequency": 800,
+  "ipa": "/hoʊˈtɛl/",
+  "forms": [
+    "hotels"
+  ],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_hotel_1",
+      "pos": "noun",
+      "definition": "a building where you pay to stay when you travel",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_hotel_1",
+          "sentence": "The hotel is right next to the beach.",
+          "target": "hotel",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_hotel_2",
+          "sentence": "We left the hotel early to catch the train.",
+          "target": "hotel",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

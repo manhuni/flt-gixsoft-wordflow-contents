@@ -1,0 +1,38 @@
+{
+  "id": "lx_generous",
+  "text": "generous",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/ˈdʒɛnərəs/",
+  "forms": [
+    "more generous",
+    "most generous"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_generous_1",
+      "pos": "adjective",
+      "definition": "happy to give more than other people need",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_generous_1",
+          "sentence": "He was generous and shared his lunch.",
+          "target": "generous",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_generous_2",
+          "sentence": "The offer was generous for a first job.",
+          "target": "generous",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

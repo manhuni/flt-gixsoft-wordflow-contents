@@ -1,0 +1,40 @@
+{
+  "id": "lx_choose",
+  "text": "choose",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/tʃuːz/",
+  "forms": [
+    "chooses",
+    "chose",
+    "chosen",
+    "choosing"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_choose_1",
+      "pos": "verb",
+      "definition": "to pick one thing instead of others",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_choose_1",
+          "sentence": "Choose the blue one, it is cheaper.",
+          "target": "Choose",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_choose_2",
+          "sentence": "She chose a quiet table near the window.",
+          "target": "chose",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

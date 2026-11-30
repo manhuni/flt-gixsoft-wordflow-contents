@@ -1,0 +1,39 @@
+{
+  "id": "lx_save",
+  "text": "save",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/seɪv/",
+  "forms": [
+    "saves",
+    "saved",
+    "saving"
+  ],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_save_1",
+      "pos": "verb",
+      "definition": "to keep money for later",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_save_1",
+          "sentence": "I save a little money every month.",
+          "target": "save",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_save_2",
+          "sentence": "She saved enough to buy a second-hand bike.",
+          "target": "saved",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

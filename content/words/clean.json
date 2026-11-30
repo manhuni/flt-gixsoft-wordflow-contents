@@ -1,0 +1,39 @@
+{
+  "id": "lx_clean",
+  "text": "clean",
+  "type": "WORD",
+  "frequency": 850,
+  "ipa": "/kliːn/",
+  "forms": [
+    "cleans",
+    "cleaned",
+    "cleaning"
+  ],
+  "topic_ids": [
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_clean_1",
+      "pos": "verb",
+      "definition": "to wash or wipe something so that no dirt is left",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_clean_1",
+          "sentence": "Please clean the table after lunch.",
+          "target": "clean",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_clean_2",
+          "sentence": "We cleaned the kitchen before we left.",
+          "target": "cleaned",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

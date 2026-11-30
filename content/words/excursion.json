@@ -1,0 +1,37 @@
+{
+  "id": "lx_excursion",
+  "text": "excursion",
+  "type": "WORD",
+  "frequency": 350,
+  "ipa": "/ɪkˈskɜːrʒn/",
+  "forms": [
+    "excursions"
+  ],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_excursion_1",
+      "pos": "noun",
+      "definition": "a short journey that you take for pleasure",
+      "cefr": "B2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_excursion_1",
+          "sentence": "The school organized an excursion to the museum.",
+          "target": "excursion",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_excursion_2",
+          "sentence": "It was a day excursion to the old town.",
+          "target": "excursion",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

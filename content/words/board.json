@@ -1,0 +1,39 @@
+{
+  "id": "lx_board",
+  "text": "board",
+  "type": "WORD",
+  "frequency": 650,
+  "ipa": "/bɔːrd/",
+  "forms": [
+    "boards",
+    "boarded",
+    "boarding"
+  ],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_board_1",
+      "pos": "verb",
+      "definition": "to get onto a plane, a train or a bus",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_board_1",
+          "sentence": "Passengers board from gate twelve.",
+          "target": "board",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_board_2",
+          "sentence": "We boarded the plane in Paris.",
+          "target": "boarded",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

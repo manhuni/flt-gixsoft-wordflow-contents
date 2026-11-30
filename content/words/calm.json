@@ -1,0 +1,38 @@
+{
+  "id": "lx_calm",
+  "text": "calm",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/kɑːm/",
+  "forms": [
+    "calmer",
+    "calmest"
+  ],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_calm_1",
+      "pos": "adjective",
+      "definition": "quiet and not worried",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_calm_1",
+          "sentence": "Stay calm and follow the signs.",
+          "target": "calm",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_calm_2",
+          "sentence": "The sea was calm in the morning.",
+          "target": "calm",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

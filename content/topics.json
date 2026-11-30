@@ -1,0 +1,30 @@
+[
+  {
+    "id": "topic_work",
+    "name": "Work"
+  },
+  {
+    "id": "topic_money",
+    "name": "Money"
+  },
+  {
+    "id": "topic_study",
+    "name": "Study"
+  },
+  {
+    "id": "topic_travel",
+    "name": "Travel"
+  },
+  {
+    "id": "topic_technology",
+    "name": "Technology"
+  },
+  {
+    "id": "topic_daily",
+    "name": "Daily life"
+  },
+  {
+    "id": "topic_people",
+    "name": "People"
+  }
+]

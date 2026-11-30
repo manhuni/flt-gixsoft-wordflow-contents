@@ -1,0 +1,35 @@
+{
+  "id": "lx_grateful",
+  "text": "grateful",
+  "type": "WORD",
+  "frequency": 700,
+  "ipa": "/ˈɡreɪtfl/",
+  "forms": [],
+  "topic_ids": [
+    "topic_people"
+  ],
+  "senses": [
+    {
+      "id": "sn_grateful_1",
+      "pos": "adjective",
+      "definition": "thankful for something that someone did",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_grateful_1",
+          "sentence": "I am grateful for all the help you gave me.",
+          "target": "grateful",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_grateful_2",
+          "sentence": "She was grateful to her neighbour for the food.",
+          "target": "grateful",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

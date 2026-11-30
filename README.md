@@ -1,5 +1,36 @@
-# WordFlow English content
+# WordFlow English Content
 
-Gixsoft publishes the English WordFlow corpus here. Meanings are graph nodes and curated relationships are links. Examples are attached to individual meanings.
+Repo này là nguồn nội dung đang chạy của WordFlow. Sửa JSON trên GitHub rồi merge vào `main`. GitHub Actions tự phát hành bản nội dung mới. WordFlow **1.0.0+4** tải được gói mới mà không cần cập nhật APK hay AAB.
 
-The app reads the manifest and verifies the SHA-256 and size of the SQLite pack before caching it. Keep existing IDs stable and increment the content version when publishing an update.
+## Nội dung nằm ở đâu
+
+| Cần sửa | File |
+|---|---|
+| Từ, nghĩa và ví dụ | [content/words](content/words), mỗi từ một file. Xem [meeting.json](content/words/meeting.json) |
+| Liên kết giữa các node | [content/links.json](content/links.json) |
+| Chủ đề | [content/topics.json](content/topics.json) |
+| Cụm diễn đạt, ghi chú và so sánh | [content](content) |
+
+Mỗi **nghĩa** trong `senses` là một node. Link nối hai ID nghĩa, ví dụ `sn_meeting_1` và `sn_schedule_1`. File SQLite và manifest ở thư mục gốc do workflow tạo.
+
+## Sửa bằng giao diện GitHub
+
+1. Mở [thư mục từ](content/words). Nhấn **Go to file** và gõ tên từ như `meeting.json`.
+2. Chọn biểu tượng bút chì để sửa file. Nếu cần sửa cả từ lẫn link, tạo một nhánh rồi chỉnh cả hai file trên nhánh đó trước khi mở pull request.
+3. Ghi commit message, tạo pull request vào `main` và kiểm tra job **validate**. Nếu job báo lỗi, mở log để tìm ID hoặc tên file cần sửa.
+4. Merge pull request. Vào [Actions](https://github.com/manhuni/flt-gixsoft-wordflow-contents/actions/workflows/publish.yml), chọn run **Publish live WordFlow content** mới nhất và chờ job **publish** xanh.
+5. Mở [manifest](wordflow_core_en.manifest.json) để thấy `version` tăng. Trên app, bấm **chuông → Check for updates**. Khi thấy thông báo tải xong, đóng hẳn app rồi mở lại. Kiểm tra version qua chuông hoặc **Settings → Offline**.
+
+## Cách CRUD
+
+- **Thêm từ:** trong `content/words`, chọn **Add file → Create new file**. Dùng tên như `weekly_review.json`. Sao cấu trúc [meeting.json](content/words/meeting.json), tạo ID từ, nghĩa và ví dụ duy nhất, rồi thay nội dung. Thêm ít nhất một liên kết trong [links.json](content/links.json) nếu muốn đi tới nghĩa đó từ bản đồ.
+- **Thêm nghĩa hoặc ví dụ:** thêm một object trong `senses` hoặc `examples` của đúng nghĩa. `target` phải có nguyên văn và đúng chữ hoa/thường trong `sentence`. Tránh dùng lại ID từ record khác.
+- **Sửa:** đổi chữ, định nghĩa, ví dụ hoặc link tại chỗ và giữ nguyên ID. ID nghĩa được dùng trong mục đã lưu và lịch sử của người dùng.
+- **Xóa:** xóa ví dụ khỏi mảng `examples`. Khi xóa nghĩa hoặc từ, tìm từng ID `sn_...` trên GitHub và gỡ các link, variant của cụm diễn đạt, ghi chú hoặc so sánh tham chiếu tới ID đó trong cùng PR. Mục lưu cũ trỏ tới một nghĩa đã xóa sẽ không còn mở được. Nếu chỉ cần sửa sai, giữ ID và cập nhật record.
+- **Hoàn tác:** revert commit sửa nội dung rồi merge. Workflow sẽ phát hành nội dung đã khôi phục với version mới để app nhận được.
+
+## Dùng Git từ máy
+
+Sau khi clone repo và tạo nhánh, sửa các file nguồn rồi chạy `python tools/publish.py --check` với Python 3.10+. Lệnh kiểm tra JSON, tham chiếu giữa các record và tính toàn vẹn SQLite, không sửa file phát hành. Commit và push nhánh, sau đó mở pull request.
+
+Nếu publish thất bại, gói đã phát hành trước đó vẫn dùng được. Xem log, sửa nguồn rồi merge lại. Nếu lỗi tạm thời, chạy lại workflow từ Actions. Chi tiết trường dữ liệu ở [SCHEMA.md](SCHEMA.md).

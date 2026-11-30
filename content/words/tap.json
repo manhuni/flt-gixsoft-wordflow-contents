@@ -1,0 +1,39 @@
+{
+  "id": "lx_tap",
+  "text": "tap",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/tæp/",
+  "forms": [
+    "taps",
+    "tapped",
+    "tapping"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_tap_1",
+      "pos": "verb",
+      "definition": "to touch something quickly with a finger",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_tap_1",
+          "sentence": "Tap the icon twice to open the file.",
+          "target": "Tap",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_tap_2",
+          "sentence": "He tapped the button and the light came on.",
+          "target": "tapped",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

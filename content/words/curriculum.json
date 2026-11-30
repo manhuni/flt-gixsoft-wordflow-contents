@@ -1,0 +1,38 @@
+{
+  "id": "lx_curriculum",
+  "text": "curriculum",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/kəˈrɪkjələm/",
+  "forms": [
+    "curricula",
+    "curriculums"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_curriculum_1",
+      "pos": "noun",
+      "definition": "the plan of everything that a school teaches",
+      "cefr": "B2",
+      "register": "formal",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_curriculum_1",
+          "sentence": "The new curriculum adds a course in coding.",
+          "target": "curriculum",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_curriculum_2",
+          "sentence": "The curriculum covers maths, science and history.",
+          "target": "curriculum",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

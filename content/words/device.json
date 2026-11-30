@@ -1,0 +1,37 @@
+{
+  "id": "lx_device",
+  "text": "device",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/dɪˈvaɪs/",
+  "forms": [
+    "devices"
+  ],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_device_1",
+      "pos": "noun",
+      "definition": "a machine that does a job for you",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_device_1",
+          "sentence": "This device keeps the temperature of the room.",
+          "target": "device",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_device_2",
+          "sentence": "Every device in the office has the same password.",
+          "target": "device",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

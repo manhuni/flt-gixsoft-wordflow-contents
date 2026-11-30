@@ -1,0 +1,37 @@
+{
+  "id": "lx_library",
+  "text": "library",
+  "type": "WORD",
+  "frequency": 750,
+  "ipa": "/ˈlaɪbrəri/",
+  "forms": [
+    "libraries"
+  ],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_library_1",
+      "pos": "noun",
+      "definition": "a place where you can read and borrow books",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_library_1",
+          "sentence": "I borrowed three books from the library.",
+          "target": "library",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_library_2",
+          "sentence": "The library closes at nine in the evening.",
+          "target": "library",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}
