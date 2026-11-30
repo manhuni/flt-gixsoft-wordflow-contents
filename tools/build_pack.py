@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from contextlib import closing
 import hashlib
 import json
 import sqlite3
@@ -212,7 +213,33 @@ def build(corpus: dict, output: Path) -> int:
     if pack_file.exists():
         pack_file.unlink()
 
-    connection = sqlite3.connect(pack_file)
+    with closing(sqlite3.connect(pack_file)) as connection:
+        pack_id, meta = _write_database(connection, corpus)
+
+    digest = hashlib.sha256(pack_file.read_bytes()).hexdigest()
+    manifest = {
+        "packId": pack_id,
+        "version": meta["content_version"],
+        "schemaVersion": int(meta["schema_version"]),
+        "bytes": pack_file.stat().st_size,
+        "sha256": digest,
+        "locale": "en",
+        "license": meta["license"],
+        "attribution": meta["attribution"],
+        "minAppVersion": "1.0.0",
+        "dependencies": [],
+    }
+    (output / "wordflow_core_en.manifest.json").write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    print(f"OK {pack_file} ({manifest['bytes']} bytes)")
+    print(f"sha256 {digest}")
+    return 0
+
+
+def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, dict]:
     connection.executescript(SCHEMA)
     cursor = connection.cursor()
 
@@ -401,30 +428,6 @@ def build(corpus: dict, output: Path) -> int:
         raise ValueError(f"Broken reference: {broken_reference}")
     connection.commit()
     check = cursor.execute("PRAGMA integrity_check").fetchone()
-    connection.close()
-
     if not check or check[0] != "ok":
-        print(f"The pack is broken: {check}")
-        return 1
-
-    digest = hashlib.sha256(pack_file.read_bytes()).hexdigest()
-    manifest = {
-        "packId": pack_id,
-        "version": meta["content_version"],
-        "schemaVersion": int(meta["schema_version"]),
-        "bytes": pack_file.stat().st_size,
-        "sha256": digest,
-        "locale": "en",
-        "license": meta["license"],
-        "attribution": meta["attribution"],
-        "minAppVersion": "1.0.0",
-        "dependencies": [],
-    }
-    (output / "wordflow_core_en.manifest.json").write_text(
-        json.dumps(manifest, indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
-
-    print(f"OK {pack_file} ({manifest['bytes']} bytes)")
-    print(f"sha256 {digest}")
-    return 0
+        raise ValueError(f"The pack is broken: {check}")
+    return pack_id, meta
