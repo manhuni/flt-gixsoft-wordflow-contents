@@ -1,0 +1,60 @@
+{
+  "id": "lx_platform",
+  "text": "platform",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_travel",
+    "topic_technology",
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_platform_1",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "the raised area where passengers get on and off a train",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_platform_1_1",
+          "sentence": "The train leaves from platform five.",
+          "target": "platform",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_platform_1_2",
+          "sentence": "Passengers waited on the platform behind the line.",
+          "target": "platform",
+          "cefr": "A2"
+        }
+      ]
+    },
+    {
+      "id": "sn_platform_2",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "a system that allows people to use or provide software or services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_platform_2_1",
+          "sentence": "The school uses an online platform for assignments.",
+          "target": "platform",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_platform_2_2",
+          "sentence": "The platform lets learners share their practice recordings.",
+          "target": "platform",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

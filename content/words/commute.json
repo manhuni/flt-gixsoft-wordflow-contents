@@ -1,0 +1,59 @@
+{
+  "id": "lx_commute",
+  "text": "commute",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_work",
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_commute_1",
+      "pos": "verb",
+      "cefr": "B1",
+      "definition": "to travel regularly between home and work or school",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_commute_1_1",
+          "sentence": "I commute by train three days a week.",
+          "target": "commute",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_commute_1_2",
+          "sentence": "They commute together when their shifts start at the same time.",
+          "target": "commute",
+          "cefr": "B1"
+        }
+      ]
+    },
+    {
+      "id": "sn_commute_2",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "the regular journey between home and work or school",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_commute_2_1",
+          "sentence": "My commute takes forty minutes.",
+          "target": "commute",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_commute_2_2",
+          "sentence": "I read during my commute.",
+          "target": "commute",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

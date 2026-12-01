@@ -1,0 +1,35 @@
+{
+  "id": "lx_detour",
+  "text": "detour",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_detour_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "a different route used to avoid part of the usual route",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_detour_1_1",
+          "sentence": "We took a detour around the roadworks.",
+          "target": "detour",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_detour_1_2",
+          "sentence": "A short detour led us past the river.",
+          "target": "detour",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

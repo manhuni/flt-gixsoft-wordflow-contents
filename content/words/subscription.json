@@ -1,0 +1,36 @@
+{
+  "id": "lx_subscription",
+  "text": "subscription",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_money",
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_subscription_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "a regular payment for continued access to a service or publication",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_subscription_1_1",
+          "sentence": "The subscription renews every month.",
+          "target": "subscription",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_subscription_1_2",
+          "sentence": "I canceled my subscription before the free trial ended.",
+          "target": "subscription",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lx_outline",
+  "text": "outline",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_study",
+    "topic_work"
+  ],
+  "senses": [
+    {
+      "id": "sn_outline_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "a short plan that lists the main parts of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_outline_1_1",
+          "sentence": "I wrote an outline before starting the essay.",
+          "target": "outline",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_outline_1_2",
+          "sentence": "The outline shows what each section will cover.",
+          "target": "outline",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

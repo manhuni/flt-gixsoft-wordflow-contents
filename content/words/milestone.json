@@ -1,0 +1,36 @@
+{
+  "id": "lx_milestone",
+  "text": "milestone",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_work",
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_milestone_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "an important point in the progress of a project or activity",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_milestone_1_1",
+          "sentence": "Finishing the first chapter was a milestone for the team.",
+          "target": "milestone",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_milestone_1_2",
+          "sentence": "The next milestone is a working prototype.",
+          "target": "milestone",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

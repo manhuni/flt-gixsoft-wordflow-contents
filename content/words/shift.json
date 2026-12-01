@@ -1,0 +1,59 @@
+{
+  "id": "lx_shift",
+  "text": "shift",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_work",
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_shift_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "a scheduled period of work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_shift_1_1",
+          "sentence": "My shift starts at six in the morning.",
+          "target": "shift",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_shift_1_2",
+          "sentence": "Can you cover my shift tomorrow?",
+          "target": "shift",
+          "cefr": "B1"
+        }
+      ]
+    },
+    {
+      "id": "sn_shift_2",
+      "pos": "verb",
+      "cefr": "B2",
+      "definition": "to move something to a different position",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_shift_2_1",
+          "sentence": "Can you shift the chair a little to the left?",
+          "target": "shift",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_shift_2_2",
+          "sentence": "We need to shift the table away from the door.",
+          "target": "shift",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

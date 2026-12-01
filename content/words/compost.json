@@ -1,0 +1,36 @@
+{
+  "id": "lx_compost",
+  "text": "compost",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_environment",
+    "topic_food"
+  ],
+  "senses": [
+    {
+      "id": "sn_compost_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "decayed organic material used to improve soil",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_compost_1_1",
+          "sentence": "We added compost to the garden soil.",
+          "target": "compost",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_compost_1_2",
+          "sentence": "The leaves will break down into compost.",
+          "target": "compost",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

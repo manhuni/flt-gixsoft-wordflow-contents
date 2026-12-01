@@ -26,5 +26,17 @@
   {
     "id": "topic_people",
     "name": "People"
+  },
+  {
+    "id": "topic_food",
+    "name": "Food and cooking"
+  },
+  {
+    "id": "topic_health",
+    "name": "Health and well-being"
+  },
+  {
+    "id": "topic_environment",
+    "name": "Environment"
   }
 ]

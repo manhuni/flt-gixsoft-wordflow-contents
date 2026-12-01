@@ -1,0 +1,36 @@
+{
+  "id": "lx_leftovers",
+  "text": "leftovers",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_daily",
+    "topic_food"
+  ],
+  "senses": [
+    {
+      "id": "sn_leftovers_1",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "food that remains after a meal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_leftovers_1_1",
+          "sentence": "We ate the leftovers for lunch.",
+          "target": "leftovers",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_leftovers_1_2",
+          "sentence": "Store the leftovers in a covered container.",
+          "target": "leftovers",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "lx_hypothesis",
+  "text": "hypothesis",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_hypothesis_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "an idea that can be tested to see whether it explains something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_hypothesis_1_1",
+          "sentence": "The experiment tested our hypothesis about plant growth.",
+          "target": "hypothesis",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_hypothesis_1_2",
+          "sentence": "Collect more data before accepting the hypothesis.",
+          "target": "hypothesis",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

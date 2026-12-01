@@ -1,0 +1,36 @@
+{
+  "id": "lx_mentor",
+  "text": "mentor",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_work",
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_mentor_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "an experienced person who advises and supports someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_mentor_1_1",
+          "sentence": "My mentor helped me prepare for the interview.",
+          "target": "mentor",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_mentor_1_2",
+          "sentence": "The new teacher meets with a mentor every month.",
+          "target": "mentor",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "lx_drought",
+  "text": "drought",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_drought_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "a long period with very little rain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_drought_1_1",
+          "sentence": "The drought dried up the small streams.",
+          "target": "drought",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_drought_1_2",
+          "sentence": "Farmers changed how they used water during the drought.",
+          "target": "drought",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

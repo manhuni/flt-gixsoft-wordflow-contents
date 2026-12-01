@@ -1,0 +1,35 @@
+{
+  "id": "lx_layover",
+  "text": "layover",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_layover_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "a waiting period between parts of a journey, especially two flights",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_layover_1_1",
+          "sentence": "We had a two-hour layover before our next flight.",
+          "target": "layover",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_layover_1_2",
+          "sentence": "During the layover, I found a quiet place to read.",
+          "target": "layover",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

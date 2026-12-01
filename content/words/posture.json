@@ -1,0 +1,35 @@
+{
+  "id": "lx_posture",
+  "text": "posture",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_health"
+  ],
+  "senses": [
+    {
+      "id": "sn_posture_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "the position in which you hold your body while sitting or standing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_posture_1_1",
+          "sentence": "Change your posture if you have been sitting for a long time.",
+          "target": "posture",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_posture_1_2",
+          "sentence": "The instructor explained how posture affects balance.",
+          "target": "posture",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

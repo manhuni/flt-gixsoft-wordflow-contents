@@ -1,0 +1,36 @@
+{
+  "id": "lx_hydration",
+  "text": "hydration",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_health",
+    "topic_food"
+  ],
+  "senses": [
+    {
+      "id": "sn_hydration_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "the process of keeping enough water in the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_hydration_1_1",
+          "sentence": "Regular breaks help with hydration on long walks.",
+          "target": "hydration",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_hydration_1_2",
+          "sentence": "Carry water to maintain hydration during exercise.",
+          "target": "hydration",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "lx_receipt",
+  "text": "receipt",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_money"
+  ],
+  "senses": [
+    {
+      "id": "sn_receipt_1",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "a document that shows you paid for something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_receipt_1_1",
+          "sentence": "Keep the receipt in case you need a refund.",
+          "target": "receipt",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_receipt_1_2",
+          "sentence": "The shop sent a digital receipt after I paid.",
+          "target": "receipt",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

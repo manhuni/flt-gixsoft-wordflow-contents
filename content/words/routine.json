@@ -1,0 +1,36 @@
+{
+  "id": "lx_routine",
+  "text": "routine",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_daily",
+    "topic_health"
+  ],
+  "senses": [
+    {
+      "id": "sn_routine_1",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "a set of actions you do regularly and in the same order",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_routine_1_1",
+          "sentence": "Reading is part of my evening routine.",
+          "target": "routine",
+          "cefr": "A2"
+        },
+        {
+          "id": "ex_routine_1_2",
+          "sentence": "A short walk became part of her daily routine.",
+          "target": "routine",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

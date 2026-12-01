@@ -1,0 +1,35 @@
+{
+  "id": "lx_encrypt",
+  "text": "encrypt",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_technology"
+  ],
+  "senses": [
+    {
+      "id": "sn_encrypt_1",
+      "pos": "verb",
+      "cefr": "B2",
+      "definition": "to convert information into a form that requires a key to read",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_encrypt_1_1",
+          "sentence": "The app can encrypt files before sending them.",
+          "target": "encrypt",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_encrypt_1_2",
+          "sentence": "Please encrypt the backup before storing it online.",
+          "target": "encrypt",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

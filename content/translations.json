@@ -75,5 +75,1041 @@
     "locale": "es",
     "text": "cobrar",
     "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_1_vi_1",
+    "sense_id": "sn_commute_1",
+    "locale": "vi",
+    "text": "đi làm hoặc đi học hằng ngày",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_1_es_1",
+    "sense_id": "sn_commute_1",
+    "locale": "es",
+    "text": "desplazarse al trabajo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_1_fr_1",
+    "sense_id": "sn_commute_1",
+    "locale": "fr",
+    "text": "faire la navette",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_1_de_1",
+    "sense_id": "sn_commute_1",
+    "locale": "de",
+    "text": "pendeln",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_2_vi_1",
+    "sense_id": "sn_commute_2",
+    "locale": "vi",
+    "text": "quãng đường đi làm hoặc đi học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_2_es_1",
+    "sense_id": "sn_commute_2",
+    "locale": "es",
+    "text": "trayecto al trabajo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_2_fr_1",
+    "sense_id": "sn_commute_2",
+    "locale": "fr",
+    "text": "trajet domicile-travail",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_commute_2_de_1",
+    "sense_id": "sn_commute_2",
+    "locale": "de",
+    "text": "Arbeitsweg",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_handover_1_vi_1",
+    "sense_id": "sn_handover_1",
+    "locale": "vi",
+    "text": "bàn giao",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_handover_1_es_1",
+    "sense_id": "sn_handover_1",
+    "locale": "es",
+    "text": "traspaso",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_handover_1_fr_1",
+    "sense_id": "sn_handover_1",
+    "locale": "fr",
+    "text": "passation",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_handover_1_de_1",
+    "sense_id": "sn_handover_1",
+    "locale": "de",
+    "text": "Übergabe",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_1_vi_1",
+    "sense_id": "sn_shift_1",
+    "locale": "vi",
+    "text": "ca làm việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_1_es_1",
+    "sense_id": "sn_shift_1",
+    "locale": "es",
+    "text": "turno",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_1_fr_1",
+    "sense_id": "sn_shift_1",
+    "locale": "fr",
+    "text": "poste de travail",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_1_de_1",
+    "sense_id": "sn_shift_1",
+    "locale": "de",
+    "text": "Schicht",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_2_vi_1",
+    "sense_id": "sn_shift_2",
+    "locale": "vi",
+    "text": "dịch chuyển",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_2_es_1",
+    "sense_id": "sn_shift_2",
+    "locale": "es",
+    "text": "desplazar",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_2_fr_1",
+    "sense_id": "sn_shift_2",
+    "locale": "fr",
+    "text": "déplacer",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shift_2_de_1",
+    "sense_id": "sn_shift_2",
+    "locale": "de",
+    "text": "verschieben",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_workload_1_vi_1",
+    "sense_id": "sn_workload_1",
+    "locale": "vi",
+    "text": "khối lượng công việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_workload_1_es_1",
+    "sense_id": "sn_workload_1",
+    "locale": "es",
+    "text": "carga de trabajo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_workload_1_fr_1",
+    "sense_id": "sn_workload_1",
+    "locale": "fr",
+    "text": "charge de travail",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_workload_1_de_1",
+    "sense_id": "sn_workload_1",
+    "locale": "de",
+    "text": "Arbeitsbelastung",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_mentor_1_vi_1",
+    "sense_id": "sn_mentor_1",
+    "locale": "vi",
+    "text": "người cố vấn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_mentor_1_es_1",
+    "sense_id": "sn_mentor_1",
+    "locale": "es",
+    "text": "mentor",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_mentor_1_fr_1",
+    "sense_id": "sn_mentor_1",
+    "locale": "fr",
+    "text": "mentor",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_mentor_1_de_1",
+    "sense_id": "sn_mentor_1",
+    "locale": "de",
+    "text": "Mentor",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_milestone_1_vi_1",
+    "sense_id": "sn_milestone_1",
+    "locale": "vi",
+    "text": "cột mốc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_milestone_1_es_1",
+    "sense_id": "sn_milestone_1",
+    "locale": "es",
+    "text": "hito",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_milestone_1_fr_1",
+    "sense_id": "sn_milestone_1",
+    "locale": "fr",
+    "text": "jalon",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_milestone_1_de_1",
+    "sense_id": "sn_milestone_1",
+    "locale": "de",
+    "text": "Meilenstein",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_receipt_1_vi_1",
+    "sense_id": "sn_receipt_1",
+    "locale": "vi",
+    "text": "biên lai",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_receipt_1_es_1",
+    "sense_id": "sn_receipt_1",
+    "locale": "es",
+    "text": "recibo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_receipt_1_fr_1",
+    "sense_id": "sn_receipt_1",
+    "locale": "fr",
+    "text": "reçu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_receipt_1_de_1",
+    "sense_id": "sn_receipt_1",
+    "locale": "de",
+    "text": "Quittung",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_subscription_1_vi_1",
+    "sense_id": "sn_subscription_1",
+    "locale": "vi",
+    "text": "gói thuê bao",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_subscription_1_es_1",
+    "sense_id": "sn_subscription_1",
+    "locale": "es",
+    "text": "suscripción",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_subscription_1_fr_1",
+    "sense_id": "sn_subscription_1",
+    "locale": "fr",
+    "text": "abonnement",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_subscription_1_de_1",
+    "sense_id": "sn_subscription_1",
+    "locale": "de",
+    "text": "Abonnement",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_1_vi_1",
+    "sense_id": "sn_balance_1",
+    "locale": "vi",
+    "text": "số dư",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_1_es_1",
+    "sense_id": "sn_balance_1",
+    "locale": "es",
+    "text": "saldo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_1_fr_1",
+    "sense_id": "sn_balance_1",
+    "locale": "fr",
+    "text": "solde",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_1_de_1",
+    "sense_id": "sn_balance_1",
+    "locale": "de",
+    "text": "Kontostand",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_2_vi_1",
+    "sense_id": "sn_balance_2",
+    "locale": "vi",
+    "text": "thăng bằng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_2_es_1",
+    "sense_id": "sn_balance_2",
+    "locale": "es",
+    "text": "equilibrio",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_2_fr_1",
+    "sense_id": "sn_balance_2",
+    "locale": "fr",
+    "text": "équilibre",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_balance_2_de_1",
+    "sense_id": "sn_balance_2",
+    "locale": "de",
+    "text": "Gleichgewicht",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_discount_1_vi_1",
+    "sense_id": "sn_discount_1",
+    "locale": "vi",
+    "text": "giảm giá",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_discount_1_es_1",
+    "sense_id": "sn_discount_1",
+    "locale": "es",
+    "text": "descuento",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_discount_1_fr_1",
+    "sense_id": "sn_discount_1",
+    "locale": "fr",
+    "text": "réduction",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_discount_1_de_1",
+    "sense_id": "sn_discount_1",
+    "locale": "de",
+    "text": "Rabatt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_outline_1_vi_1",
+    "sense_id": "sn_outline_1",
+    "locale": "vi",
+    "text": "dàn ý",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_outline_1_es_1",
+    "sense_id": "sn_outline_1",
+    "locale": "es",
+    "text": "esquema",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_outline_1_fr_1",
+    "sense_id": "sn_outline_1",
+    "locale": "fr",
+    "text": "plan",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_outline_1_de_1",
+    "sense_id": "sn_outline_1",
+    "locale": "de",
+    "text": "Gliederung",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_paraphrase_1_vi_1",
+    "sense_id": "sn_paraphrase_1",
+    "locale": "vi",
+    "text": "diễn đạt lại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_paraphrase_1_es_1",
+    "sense_id": "sn_paraphrase_1",
+    "locale": "es",
+    "text": "parafrasear",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_paraphrase_1_fr_1",
+    "sense_id": "sn_paraphrase_1",
+    "locale": "fr",
+    "text": "reformuler",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_paraphrase_1_de_1",
+    "sense_id": "sn_paraphrase_1",
+    "locale": "de",
+    "text": "umformulieren",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hypothesis_1_vi_1",
+    "sense_id": "sn_hypothesis_1",
+    "locale": "vi",
+    "text": "giả thuyết",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hypothesis_1_es_1",
+    "sense_id": "sn_hypothesis_1",
+    "locale": "es",
+    "text": "hipótesis",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hypothesis_1_fr_1",
+    "sense_id": "sn_hypothesis_1",
+    "locale": "fr",
+    "text": "hypothèse",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hypothesis_1_de_1",
+    "sense_id": "sn_hypothesis_1",
+    "locale": "de",
+    "text": "Hypothese",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_layover_1_vi_1",
+    "sense_id": "sn_layover_1",
+    "locale": "vi",
+    "text": "thời gian chờ nối chuyến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_layover_1_es_1",
+    "sense_id": "sn_layover_1",
+    "locale": "es",
+    "text": "escala",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_layover_1_fr_1",
+    "sense_id": "sn_layover_1",
+    "locale": "fr",
+    "text": "escale",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_layover_1_de_1",
+    "sense_id": "sn_layover_1",
+    "locale": "de",
+    "text": "Zwischenaufenthalt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_1_vi_1",
+    "sense_id": "sn_platform_1",
+    "locale": "vi",
+    "text": "sân ga",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_1_es_1",
+    "sense_id": "sn_platform_1",
+    "locale": "es",
+    "text": "andén",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_1_fr_1",
+    "sense_id": "sn_platform_1",
+    "locale": "fr",
+    "text": "quai",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_1_de_1",
+    "sense_id": "sn_platform_1",
+    "locale": "de",
+    "text": "Bahnsteig",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_2_vi_1",
+    "sense_id": "sn_platform_2",
+    "locale": "vi",
+    "text": "nền tảng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_2_es_1",
+    "sense_id": "sn_platform_2",
+    "locale": "es",
+    "text": "plataforma",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_2_fr_1",
+    "sense_id": "sn_platform_2",
+    "locale": "fr",
+    "text": "plateforme",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_platform_2_de_1",
+    "sense_id": "sn_platform_2",
+    "locale": "de",
+    "text": "Plattform",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_detour_1_vi_1",
+    "sense_id": "sn_detour_1",
+    "locale": "vi",
+    "text": "đường vòng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_detour_1_es_1",
+    "sense_id": "sn_detour_1",
+    "locale": "es",
+    "text": "desvío",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_detour_1_fr_1",
+    "sense_id": "sn_detour_1",
+    "locale": "fr",
+    "text": "détour",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_detour_1_de_1",
+    "sense_id": "sn_detour_1",
+    "locale": "de",
+    "text": "Umleitung",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_backup_1_vi_1",
+    "sense_id": "sn_backup_1",
+    "locale": "vi",
+    "text": "bản sao lưu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_backup_1_es_1",
+    "sense_id": "sn_backup_1",
+    "locale": "es",
+    "text": "copia de seguridad",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_backup_1_fr_1",
+    "sense_id": "sn_backup_1",
+    "locale": "fr",
+    "text": "copie de sauvegarde",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_backup_1_de_1",
+    "sense_id": "sn_backup_1",
+    "locale": "de",
+    "text": "Sicherungskopie",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_1_vi_1",
+    "sense_id": "sn_shortcut_1",
+    "locale": "vi",
+    "text": "phím tắt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_1_es_1",
+    "sense_id": "sn_shortcut_1",
+    "locale": "es",
+    "text": "atajo de teclado",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_1_fr_1",
+    "sense_id": "sn_shortcut_1",
+    "locale": "fr",
+    "text": "raccourci clavier",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_1_de_1",
+    "sense_id": "sn_shortcut_1",
+    "locale": "de",
+    "text": "Tastenkürzel",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_2_vi_1",
+    "sense_id": "sn_shortcut_2",
+    "locale": "vi",
+    "text": "đường tắt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_2_es_1",
+    "sense_id": "sn_shortcut_2",
+    "locale": "es",
+    "text": "atajo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_2_fr_1",
+    "sense_id": "sn_shortcut_2",
+    "locale": "fr",
+    "text": "raccourci",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_shortcut_2_de_1",
+    "sense_id": "sn_shortcut_2",
+    "locale": "de",
+    "text": "Abkürzung",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_encrypt_1_vi_1",
+    "sense_id": "sn_encrypt_1",
+    "locale": "vi",
+    "text": "mã hóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_encrypt_1_es_1",
+    "sense_id": "sn_encrypt_1",
+    "locale": "es",
+    "text": "cifrar",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_encrypt_1_fr_1",
+    "sense_id": "sn_encrypt_1",
+    "locale": "fr",
+    "text": "chiffrer",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_encrypt_1_de_1",
+    "sense_id": "sn_encrypt_1",
+    "locale": "de",
+    "text": "verschlüsseln",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_leftovers_1_vi_1",
+    "sense_id": "sn_leftovers_1",
+    "locale": "vi",
+    "text": "đồ ăn còn lại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_leftovers_1_es_1",
+    "sense_id": "sn_leftovers_1",
+    "locale": "es",
+    "text": "sobras",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_leftovers_1_fr_1",
+    "sense_id": "sn_leftovers_1",
+    "locale": "fr",
+    "text": "restes",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_leftovers_1_de_1",
+    "sense_id": "sn_leftovers_1",
+    "locale": "de",
+    "text": "Essensreste",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_portion_1_vi_1",
+    "sense_id": "sn_portion_1",
+    "locale": "vi",
+    "text": "khẩu phần",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_portion_1_es_1",
+    "sense_id": "sn_portion_1",
+    "locale": "es",
+    "text": "ración",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_portion_1_fr_1",
+    "sense_id": "sn_portion_1",
+    "locale": "fr",
+    "text": "portion",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_portion_1_de_1",
+    "sense_id": "sn_portion_1",
+    "locale": "de",
+    "text": "Portion",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_simmer_1_vi_1",
+    "sense_id": "sn_simmer_1",
+    "locale": "vi",
+    "text": "đun liu riu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_simmer_1_es_1",
+    "sense_id": "sn_simmer_1",
+    "locale": "es",
+    "text": "cocer a fuego lento",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_simmer_1_fr_1",
+    "sense_id": "sn_simmer_1",
+    "locale": "fr",
+    "text": "mijoter",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_simmer_1_de_1",
+    "sense_id": "sn_simmer_1",
+    "locale": "de",
+    "text": "köcheln",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_communal_1_vi_1",
+    "sense_id": "sn_communal_1",
+    "locale": "vi",
+    "text": "dùng chung",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_communal_1_es_1",
+    "sense_id": "sn_communal_1",
+    "locale": "es",
+    "text": "comunitario",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_communal_1_fr_1",
+    "sense_id": "sn_communal_1",
+    "locale": "fr",
+    "text": "collectif",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_communal_1_de_1",
+    "sense_id": "sn_communal_1",
+    "locale": "de",
+    "text": "gemeinschaftlich",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_empathy_1_vi_1",
+    "sense_id": "sn_empathy_1",
+    "locale": "vi",
+    "text": "sự đồng cảm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_empathy_1_es_1",
+    "sense_id": "sn_empathy_1",
+    "locale": "es",
+    "text": "empatía",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_empathy_1_fr_1",
+    "sense_id": "sn_empathy_1",
+    "locale": "fr",
+    "text": "empathie",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_empathy_1_de_1",
+    "sense_id": "sn_empathy_1",
+    "locale": "de",
+    "text": "Einfühlungsvermögen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_boundary_1_vi_1",
+    "sense_id": "sn_boundary_1",
+    "locale": "vi",
+    "text": "ranh giới",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_boundary_1_es_1",
+    "sense_id": "sn_boundary_1",
+    "locale": "es",
+    "text": "límite",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_boundary_1_fr_1",
+    "sense_id": "sn_boundary_1",
+    "locale": "fr",
+    "text": "limite",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_boundary_1_de_1",
+    "sense_id": "sn_boundary_1",
+    "locale": "de",
+    "text": "Grenze",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hydration_1_vi_1",
+    "sense_id": "sn_hydration_1",
+    "locale": "vi",
+    "text": "việc bổ sung nước",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hydration_1_es_1",
+    "sense_id": "sn_hydration_1",
+    "locale": "es",
+    "text": "hidratación",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hydration_1_fr_1",
+    "sense_id": "sn_hydration_1",
+    "locale": "fr",
+    "text": "hydratation",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_hydration_1_de_1",
+    "sense_id": "sn_hydration_1",
+    "locale": "de",
+    "text": "Flüssigkeitszufuhr",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_routine_1_vi_1",
+    "sense_id": "sn_routine_1",
+    "locale": "vi",
+    "text": "thói quen hằng ngày",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_routine_1_es_1",
+    "sense_id": "sn_routine_1",
+    "locale": "es",
+    "text": "rutina",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_routine_1_fr_1",
+    "sense_id": "sn_routine_1",
+    "locale": "fr",
+    "text": "routine",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_routine_1_de_1",
+    "sense_id": "sn_routine_1",
+    "locale": "de",
+    "text": "Routine",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_posture_1_vi_1",
+    "sense_id": "sn_posture_1",
+    "locale": "vi",
+    "text": "tư thế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_posture_1_es_1",
+    "sense_id": "sn_posture_1",
+    "locale": "es",
+    "text": "postura",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_posture_1_fr_1",
+    "sense_id": "sn_posture_1",
+    "locale": "fr",
+    "text": "posture",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_posture_1_de_1",
+    "sense_id": "sn_posture_1",
+    "locale": "de",
+    "text": "Körperhaltung",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_forecast_1_vi_1",
+    "sense_id": "sn_forecast_1",
+    "locale": "vi",
+    "text": "dự báo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_forecast_1_es_1",
+    "sense_id": "sn_forecast_1",
+    "locale": "es",
+    "text": "pronóstico",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_forecast_1_fr_1",
+    "sense_id": "sn_forecast_1",
+    "locale": "fr",
+    "text": "prévisions",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_forecast_1_de_1",
+    "sense_id": "sn_forecast_1",
+    "locale": "de",
+    "text": "Vorhersage",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_compost_1_vi_1",
+    "sense_id": "sn_compost_1",
+    "locale": "vi",
+    "text": "phân ủ hữu cơ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_compost_1_es_1",
+    "sense_id": "sn_compost_1",
+    "locale": "es",
+    "text": "compost",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_compost_1_fr_1",
+    "sense_id": "sn_compost_1",
+    "locale": "fr",
+    "text": "compost",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_compost_1_de_1",
+    "sense_id": "sn_compost_1",
+    "locale": "de",
+    "text": "Kompost",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_drought_1_vi_1",
+    "sense_id": "sn_drought_1",
+    "locale": "vi",
+    "text": "hạn hán",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_drought_1_es_1",
+    "sense_id": "sn_drought_1",
+    "locale": "es",
+    "text": "sequía",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_drought_1_fr_1",
+    "sense_id": "sn_drought_1",
+    "locale": "fr",
+    "text": "sécheresse",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_drought_1_de_1",
+    "sense_id": "sn_drought_1",
+    "locale": "de",
+    "text": "Dürre",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_canopy_1_vi_1",
+    "sense_id": "sn_canopy_1",
+    "locale": "vi",
+    "text": "tán cây",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_canopy_1_es_1",
+    "sense_id": "sn_canopy_1",
+    "locale": "es",
+    "text": "dosel arbóreo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_canopy_1_fr_1",
+    "sense_id": "sn_canopy_1",
+    "locale": "fr",
+    "text": "canopée",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_canopy_1_de_1",
+    "sense_id": "sn_canopy_1",
+    "locale": "de",
+    "text": "Kronendach",
+    "rank": 1
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "id": "lx_portion",
+  "text": "portion",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_food",
+    "topic_health"
+  ],
+  "senses": [
+    {
+      "id": "sn_portion_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "an amount of food served to one person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_portion_1_1",
+          "sentence": "I ordered a small portion of rice.",
+          "target": "portion",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_portion_1_2",
+          "sentence": "Save a portion for anyone who arrives late.",
+          "target": "portion",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

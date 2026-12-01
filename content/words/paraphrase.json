@@ -1,0 +1,35 @@
+{
+  "id": "lx_paraphrase",
+  "text": "paraphrase",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_paraphrase_1",
+      "pos": "verb",
+      "cefr": "B2",
+      "definition": "to express an idea in different words without changing its meaning",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_paraphrase_1_1",
+          "sentence": "Try to paraphrase the sentence in simpler words.",
+          "target": "paraphrase",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_paraphrase_1_2",
+          "sentence": "We can paraphrase the argument and cite its source.",
+          "target": "paraphrase",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

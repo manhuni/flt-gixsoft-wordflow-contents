@@ -2770,5 +2770,375 @@
     "provenance": "wordflow-core-en",
     "confidence": 1.0,
     "tier": "free"
+  },
+  {
+    "id": "rl_sn_commute_1_sn_journey_1",
+    "source_sense_id": "sn_commute_1",
+    "target_sense_id": "sn_journey_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_commute_2_sn_journey_1",
+    "source_sense_id": "sn_commute_2",
+    "target_sense_id": "sn_journey_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_handover_1_sn_task_1",
+    "source_sense_id": "sn_handover_1",
+    "target_sense_id": "sn_task_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_shift_1_sn_overtime_1",
+    "source_sense_id": "sn_shift_1",
+    "target_sense_id": "sn_overtime_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_shift_2_sn_fix_1",
+    "source_sense_id": "sn_shift_2",
+    "target_sense_id": "sn_fix_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_workload_1_sn_task_1",
+    "source_sense_id": "sn_workload_1",
+    "target_sense_id": "sn_task_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_mentor_1_sn_tutor_1",
+    "source_sense_id": "sn_mentor_1",
+    "target_sense_id": "sn_tutor_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_milestone_1_sn_deadline_1",
+    "source_sense_id": "sn_milestone_1",
+    "target_sense_id": "sn_deadline_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_receipt_1_sn_refund_1",
+    "source_sense_id": "sn_receipt_1",
+    "target_sense_id": "sn_refund_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_subscription_1_sn_cost_1",
+    "source_sense_id": "sn_subscription_1",
+    "target_sense_id": "sn_cost_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_balance_1_sn_account_1",
+    "source_sense_id": "sn_balance_1",
+    "target_sense_id": "sn_account_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_balance_2_sn_posture_1",
+    "source_sense_id": "sn_balance_2",
+    "target_sense_id": "sn_posture_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_discount_1_sn_price_1",
+    "source_sense_id": "sn_discount_1",
+    "target_sense_id": "sn_price_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_outline_1_sn_essay_1",
+    "source_sense_id": "sn_outline_1",
+    "target_sense_id": "sn_essay_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_paraphrase_1_sn_explain_1",
+    "source_sense_id": "sn_paraphrase_1",
+    "target_sense_id": "sn_explain_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_hypothesis_1_sn_research_1",
+    "source_sense_id": "sn_hypothesis_1",
+    "target_sense_id": "sn_research_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_layover_1_sn_flight_1",
+    "source_sense_id": "sn_layover_1",
+    "target_sense_id": "sn_flight_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_platform_1_sn_departure_1",
+    "source_sense_id": "sn_platform_1",
+    "target_sense_id": "sn_departure_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_platform_2_sn_network_1",
+    "source_sense_id": "sn_platform_2",
+    "target_sense_id": "sn_network_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_detour_1_sn_journey_1",
+    "source_sense_id": "sn_detour_1",
+    "target_sense_id": "sn_journey_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_backup_1_sn_storage_1",
+    "source_sense_id": "sn_backup_1",
+    "target_sense_id": "sn_storage_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_shortcut_1_sn_tap_1",
+    "source_sense_id": "sn_shortcut_1",
+    "target_sense_id": "sn_tap_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_shortcut_2_sn_detour_1",
+    "source_sense_id": "sn_shortcut_2",
+    "target_sense_id": "sn_detour_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_encrypt_1_sn_security_1",
+    "source_sense_id": "sn_encrypt_1",
+    "target_sense_id": "sn_security_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_leftovers_1_sn_meal_1",
+    "source_sense_id": "sn_leftovers_1",
+    "target_sense_id": "sn_meal_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_portion_1_sn_meal_1",
+    "source_sense_id": "sn_portion_1",
+    "target_sense_id": "sn_meal_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_simmer_1_sn_cook_1",
+    "source_sense_id": "sn_simmer_1",
+    "target_sense_id": "sn_cook_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_communal_1_sn_friendly_1",
+    "source_sense_id": "sn_communal_1",
+    "target_sense_id": "sn_friendly_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_empathy_1_sn_patient_1",
+    "source_sense_id": "sn_empathy_1",
+    "target_sense_id": "sn_patient_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_boundary_1_sn_refuse_1",
+    "source_sense_id": "sn_boundary_1",
+    "target_sense_id": "sn_refuse_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_hydration_1_sn_hungry_1",
+    "source_sense_id": "sn_hydration_1",
+    "target_sense_id": "sn_hungry_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_routine_1_sn_wake_1",
+    "source_sense_id": "sn_routine_1",
+    "target_sense_id": "sn_wake_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_posture_1_sn_tired_1",
+    "source_sense_id": "sn_posture_1",
+    "target_sense_id": "sn_tired_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_forecast_1_sn_weather_1",
+    "source_sense_id": "sn_forecast_1",
+    "target_sense_id": "sn_weather_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_compost_1_sn_leftovers_1",
+    "source_sense_id": "sn_compost_1",
+    "target_sense_id": "sn_leftovers_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_drought_1_sn_weather_1",
+    "source_sense_id": "sn_drought_1",
+    "target_sense_id": "sn_weather_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_canopy_1_sn_drought_1",
+    "source_sense_id": "sn_canopy_1",
+    "target_sense_id": "sn_drought_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.65,
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
   }
 ]

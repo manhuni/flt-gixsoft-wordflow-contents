@@ -1,0 +1,36 @@
+{
+  "id": "lx_simmer",
+  "text": "simmer",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_food",
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_simmer_1",
+      "pos": "verb",
+      "cefr": "B1",
+      "definition": "to cook liquid gently just below boiling point",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_simmer_1_1",
+          "sentence": "Let the soup simmer for twenty minutes.",
+          "target": "simmer",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_simmer_1_2",
+          "sentence": "The sauce should simmer until it thickens.",
+          "target": "simmer",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

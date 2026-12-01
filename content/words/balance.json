@@ -1,0 +1,60 @@
+{
+  "id": "lx_balance",
+  "text": "balance",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_money",
+    "topic_daily",
+    "topic_health"
+  ],
+  "senses": [
+    {
+      "id": "sn_balance_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "the amount of money in an account at a particular time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_balance_1_1",
+          "sentence": "Check your balance before making the transfer.",
+          "target": "balance",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_balance_1_2",
+          "sentence": "The balance fell after I paid the bill.",
+          "target": "balance",
+          "cefr": "B1"
+        }
+      ]
+    },
+    {
+      "id": "sn_balance_2",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "the ability to stay steady without falling",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_balance_2_1",
+          "sentence": "Hold the rail if you lose your balance.",
+          "target": "balance",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_balance_2_2",
+          "sentence": "Practicing on one foot can improve your balance.",
+          "target": "balance",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

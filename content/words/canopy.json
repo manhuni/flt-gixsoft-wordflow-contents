@@ -1,0 +1,35 @@
+{
+  "id": "lx_canopy",
+  "text": "canopy",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_canopy_1",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "the leafy upper layer formed by the tops of trees",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_canopy_1_1",
+          "sentence": "The forest canopy kept much of the ground in shade.",
+          "target": "canopy",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_canopy_1_2",
+          "sentence": "Birds called from the canopy above us.",
+          "target": "canopy",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

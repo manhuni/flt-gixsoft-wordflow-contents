@@ -1,0 +1,36 @@
+{
+  "id": "lx_communal",
+  "text": "communal",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_people",
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_communal_1",
+      "pos": "adjective",
+      "cefr": "B2",
+      "definition": "shared by the people in a group or place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_communal_1_1",
+          "sentence": "We prepared dinner in the communal kitchen.",
+          "target": "communal",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_communal_1_2",
+          "sentence": "The building has a communal garden.",
+          "target": "communal",
+          "cefr": "B2"
+        }
+      ]
+    }
+  ]
+}

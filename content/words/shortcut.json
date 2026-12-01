@@ -1,0 +1,60 @@
+{
+  "id": "lx_shortcut",
+  "text": "shortcut",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [],
+  "topic_ids": [
+    "topic_technology",
+    "topic_travel",
+    "topic_daily"
+  ],
+  "senses": [
+    {
+      "id": "sn_shortcut_1",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "a key or combination of keys that performs an action quickly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_shortcut_1_1",
+          "sentence": "Use this shortcut to open the search box.",
+          "target": "shortcut",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_shortcut_1_2",
+          "sentence": "The shortcut copies the selected text.",
+          "target": "shortcut",
+          "cefr": "B1"
+        }
+      ]
+    },
+    {
+      "id": "sn_shortcut_2",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "a quicker or shorter way to get somewhere",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_shortcut_2_1",
+          "sentence": "There is a shortcut through the park.",
+          "target": "shortcut",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_shortcut_2_2",
+          "sentence": "The shortcut saves us about ten minutes.",
+          "target": "shortcut",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}
