@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_first_salary",
+  "text": "first salary",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_first_salary",
+      "pos": "noun",
+      "definition": "The first regular payment a person receives for a job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_07",
+          "sentence": "She used part of her first salary to buy dinner for her parents.",
+          "target": "first salary",
+          "ipa": "ʃiː jˈuːzd pˈɑːɹt ʌv hɜː fˈɜːst sˈælɚɹi tə bˈaɪ dˈɪnɚ fɔːɹ hɜː pˈɛɹənts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɜːst sˈælɚɹi/"
+}

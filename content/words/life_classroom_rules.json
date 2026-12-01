@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_classroom_rules",
+  "text": "classroom rules",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_classroom_rules",
+      "pos": "noun",
+      "definition": "Shared instructions for behavior in a class",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_18",
+          "sentence": "One of the classroom rules asks everyone to put the crayons back after drawing.",
+          "target": "classroom rules",
+          "ipa": "wˈʌn ʌvðə klˈæsɹuːm ɹˈuːlz ˈæsks ˈɛvɹɪwˌʌn tə pˌʊt ðə kɹˈeɪɑːnz bˈæk ˈæftɚ dɹˈɔːɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/klˈæsɹuːm ɹˈuːlz/"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_saving_money",
+  "text": "saving money",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood",
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_saving_money",
+      "pos": "noun",
+      "definition": "Setting aside part of one's money for later use",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_20",
+          "sentence": "Packing a lunch instead of buying one helped her with saving money.",
+          "target": "saving money",
+          "ipa": "pˈækɪŋ ɐ lˈʌntʃ ɪnstˈɛd ʌv bˈaɪɪŋ wˈʌn hˈɛlpt hɜː wɪð sˈeɪvɪŋ mˈʌni."
+        },
+        {
+          "id": "ex_life_12_11",
+          "sentence": "She found that planning meals helped with saving money.",
+          "target": "saving money",
+          "ipa": "ʃiː fˈaʊnd ðæt plˈænɪŋ mˈiːlz hˈɛlpt wɪð sˈeɪvɪŋ mˈʌni."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈeɪvɪŋ mˈʌni/"
+}

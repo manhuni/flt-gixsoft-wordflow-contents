@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_risk_taking_behavior",
+  "text": "risk-taking behavior",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_risk_taking_behavior",
+      "pos": "noun",
+      "definition": "Actions taken despite a possibility of harm or loss",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_22",
+          "sentence": "The story compared careful choices with risk-taking behavior, such as crossing a road for a dare.",
+          "target": "risk-taking behavior",
+          "ipa": "ðə stˈɔːɹi kəmpˈɛɹd kˈɛɹfəl tʃˈɔɪsᵻz wɪð ɹˈɪsktˈeɪkɪŋ bᵻhˈeɪvjɚ, sˈʌtʃ ɐz kɹˈɔsɪŋ ɐ ɹˈoʊd fɚɹə dˈɛɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈɪsktˈeɪkɪŋ bᵻhˈeɪvjɚ/"
+}

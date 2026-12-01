@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_home_security",
+  "text": "home security",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_home_security",
+      "pos": "noun",
+      "definition": "Measures taken to protect a home from intrusion or damage",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_21",
+          "sentence": "Outdoor lighting was one change they considered for home security.",
+          "target": "home security",
+          "ipa": "aʊtdˈɔːɹ lˈaɪɾɪŋ wʌz wˈʌn tʃˈeɪndʒ ðeɪ kənsˈɪdɚd fɔːɹ hˈoʊm sᵻkjˈʊɹɹᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈoʊm sᵻkjˈʊɹɹᵻɾi/"
+}

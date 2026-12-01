@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_professional_development",
+  "text": "professional development",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_professional_development",
+      "pos": "noun",
+      "definition": "Learning that improves a person's ability to do their work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_15",
+          "sentence": "The employer offered training as part of professional development.",
+          "target": "professional development",
+          "ipa": "ðɪ ɛmplˈɔɪɚɹ ˈɔfɚd tɹˈeɪnɪŋ æz pˈɑːɹt ʌv pɹəfˈɛʃənəl dɪvˈɛləpmənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹəfˈɛʃənəl dɪvˈɛləpmənt/"
+}

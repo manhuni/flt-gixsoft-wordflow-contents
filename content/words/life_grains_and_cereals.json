@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_grains_and_cereals",
+  "text": "grains and cereals",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_grains_and_cereals",
+      "pos": "noun",
+      "definition": "Edible seeds of crops such as wheat, rice, and oats",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_06",
+          "sentence": "The shelf for grains and cereals held oats, rice, and barley in large bags.",
+          "target": "grains and cereals",
+          "ipa": "ðə ʃˈɛlf fɔːɹ ɡɹˈeɪnz ænd sˈiəɹɪəlz hˈɛld ˈoʊts, ɹˈaɪs, ænd bˈɑːɹli ɪn lˈɑːɹdʒ bˈæɡz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˈeɪnz ænd sˈiəɹɪəlz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_space_exploration",
+  "text": "space exploration",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_space_exploration",
+      "pos": "noun",
+      "definition": "The investigation of space using technology and travel beyond Earth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_10",
+          "sentence": "The space exploration exhibit showed how a robot sends images back from another planet.",
+          "target": "space exploration",
+          "ipa": "ðə spˈeɪs ɛksplɔːɹˈeɪʃən ɛɡzˈɪbɪt ʃˈoʊd hˌaʊ ɐ ɹˈoʊbɑːt sˈɛndz ˈɪmɪdʒᵻz bˈæk fɹʌm ɐnˈʌðɚ plˈænɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/spˈeɪs ɛksplɔːɹˈeɪʃən/"
+}

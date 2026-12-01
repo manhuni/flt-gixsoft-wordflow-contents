@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_renting_an_apartment",
+  "text": "renting an apartment",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_renting_an_apartment",
+      "pos": "noun",
+      "definition": "Paying to live in an apartment owned by someone else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_16",
+          "sentence": "They asked whether heating was included before renting an apartment near the station.",
+          "target": "renting an apartment",
+          "ipa": "ðeɪ ˈæskt wˈɛðɚ hˈiːɾɪŋ wʌz ɪŋklˈuːdᵻd bᵻfˌɔːɹ ɹˈɛntɪŋ ɐn ɐpˈɑːɹtmənt nˌɪɹ ðə stˈeɪʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈɛntɪŋ ɐn ɐpˈɑːɹtmənt/"
+}

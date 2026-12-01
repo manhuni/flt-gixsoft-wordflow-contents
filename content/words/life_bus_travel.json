@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_bus_travel",
+  "text": "bus travel",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_bus_travel",
+      "pos": "noun",
+      "definition": "Journeys made on a bus",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_17",
+          "sentence": "Our guide to bus travel lists the stops where passengers can transfer.",
+          "target": "bus travel",
+          "ipa": "ˌaʊɚ ɡˈaɪd tə bˈʌs tɹˈævəl lˈɪsts ðə stˈɑːps wˌɛɹ pˈæsɪndʒɚz kæn tɹænsfˈɜː."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈʌs tɹˈævəl/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_national_identity",
+  "text": "national identity",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_national_identity",
+      "pos": "noun",
+      "definition": "A sense of belonging connected to a nation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_07",
+          "sentence": "The writer explored how language can shape a person's sense of national identity.",
+          "target": "national identity",
+          "ipa": "ðə ɹˈaɪɾɚɹ ɛksplˈɔːɹd hˌaʊ lˈæŋɡwɪdʒ kæn ʃˈeɪp ɐ pˈɜːsənz sˈɛns ʌv nˈæʃənəl aɪdˈɛntᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nˈæʃənəl aɪdˈɛntᵻɾi/"
+}

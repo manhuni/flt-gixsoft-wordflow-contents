@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_train_travel",
+  "text": "train travel",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_train_travel",
+      "pos": "noun",
+      "definition": "Journeys made by railway",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_18",
+          "sentence": "For train travel at busy times, check whether a seat reservation is included.",
+          "target": "train travel",
+          "ipa": "fɔːɹ tɹˈeɪn tɹˈævəl æt bˈɪzi tˈaɪmz, tʃˈɛk wˈɛðɚɹ ɐ sˈiːt ɹˌɛzɚvˈeɪʃən ɪz ɪŋklˈuːdᵻd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈeɪn tɹˈævəl/"
+}

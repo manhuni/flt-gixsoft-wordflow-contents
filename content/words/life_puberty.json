@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_puberty",
+  "text": "puberty",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_puberty",
+      "pos": "noun",
+      "definition": "The stage when a child's body develops into an adult body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_01",
+          "sentence": "The teacher explained that the changes of puberty begin at different ages.",
+          "target": "puberty",
+          "ipa": "ðə tˈiːtʃɚɹ ɛksplˈeɪnd ðætðə tʃˈeɪndʒᵻz ʌv pjˈuːbɚɾi bɪɡˈɪn æt dˈɪfɹənt ˈeɪdʒᵻz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pjˈuːbɚɾi/"
+}

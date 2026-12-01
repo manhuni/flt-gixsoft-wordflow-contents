@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_modern_history",
+  "text": "modern history",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_modern_history",
+      "pos": "noun",
+      "definition": "The study of relatively recent periods of the past",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_04",
+          "sentence": "The modern history exhibit connected old factory records with interviews from the workers.",
+          "target": "modern history",
+          "ipa": "ðə mˈɑːdɚn hˈɪstɚɹi ɛɡzˈɪbɪt kənˈɛktᵻd ˈoʊld fˈæktɚɹi ɹˈɛkɚdz wɪð ˈɪntɚvjˌuːz fɹʌmðə wˈɜːkɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈɑːdɚn hˈɪstɚɹi/"
+}

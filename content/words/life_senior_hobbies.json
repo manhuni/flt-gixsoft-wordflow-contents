@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_senior_hobbies",
+  "text": "senior hobbies",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_senior_hobbies",
+      "pos": "noun",
+      "definition": "Activities older people choose to do for enjoyment",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_11",
+          "sentence": "The center offered workshops on senior hobbies such as gardening and sketching.",
+          "target": "senior hobbies",
+          "ipa": "ðə sˈɛntɚɹ ˈɔfɚd wˈɜːkʃɑːps ˌɔn sˈiːnjɚ hˈɑːbɪz sˈʌtʃ ɐz ɡˈɑːɹdənɪŋ ænd skˈɛtʃɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈiːnjɚ hˈɑːbɪz/"
+}

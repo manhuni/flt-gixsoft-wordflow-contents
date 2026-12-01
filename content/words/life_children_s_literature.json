@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_children_s_literature",
+  "text": "children's literature",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_children_s_literature",
+      "pos": "noun",
+      "definition": "Books and other written works intended for children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_22",
+          "sentence": "The library’s children's literature shelf includes picture books, poems, and short novels.",
+          "target": "children's literature",
+          "ipa": "ðə lˈaɪbɹɛɹiz tʃˈɪldɹənz lˈɪɾɚɹᵻtʃɚ ʃˈɛlf ɪŋklˈuːdz pˈɪktʃɚ bˈʊks, pˈoʊᵻmz, ænd ʃˈɔːɹt nˈɑːvəlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈɪldɹənz lˈɪɾɚɹᵻtʃɚ/"
+}

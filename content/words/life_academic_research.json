@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_academic_research",
+  "text": "academic research",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_academic_research",
+      "pos": "noun",
+      "definition": "Systematic investigation carried out in an academic setting",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_05",
+          "sentence": "The workshop on academic research showed students how to credit the authors they cite.",
+          "target": "academic research",
+          "ipa": "ðə wˈɜːkʃɑːp ˌɔn ˌækədˈɛmɪk ɹᵻsˈɜːtʃ ʃˈoʊd stˈuːdənts hˌaʊ tə kɹˈɛdɪt ðɪ ˈɔːθɚz ðeɪ sˈaɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌækədˈɛmɪk ɹᵻsˈɜːtʃ/"
+}

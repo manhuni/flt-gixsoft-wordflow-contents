@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_imagination_and_creativity",
+  "text": "imagination and creativity",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_imagination_and_creativity",
+      "pos": "noun",
+      "definition": "The ability to invent ideas and turn them into something original",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_11",
+          "sentence": "A cardboard box became a rocket in a game that encouraged imagination and creativity.",
+          "target": "imagination and creativity",
+          "ipa": "ɐ kˈɑːɹdbɔːɹd bˈɑːks bɪkˌeɪm ɐ ɹˈɑːkɪt ɪn ɐ ɡˈeɪm ðæt ɛŋkˈɜːɹɪdʒd ɪmˌædʒᵻnˈeɪʃən ænd kɹiːˌeɪtˈɪvᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˌædʒᵻnˈeɪʃən ænd kɹiːˌeɪtˈɪvᵻɾi/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_mobile_applications",
+  "text": "mobile applications",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_mobile_applications",
+      "pos": "noun",
+      "definition": "Programs designed for phones and tablets",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_06",
+          "sentence": "We chose mobile applications that could work during parts of the journey without a signal.",
+          "target": "mobile applications",
+          "ipa": "wiː tʃˈoʊz mˈoʊbəl ˌæplɪkˈeɪʃənz ðæt kʊd wˈɜːk dˈʊɹɹɪŋ pˈɑːɹts ʌvðə dʒˈɜːni wɪðˌaʊt ɐ sˈɪɡnəl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈoʊbəl ˌæplɪkˈeɪʃənz/"
+}

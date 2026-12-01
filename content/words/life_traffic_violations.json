@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_traffic_violations",
+  "text": "traffic violations",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_traffic_violations",
+      "pos": "noun",
+      "definition": "Acts that break rules governing road use",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_06",
+          "sentence": "The safety report counted traffic violations such as speeding and failing to yield.",
+          "target": "traffic violations",
+          "ipa": "ðə sˈeɪfti ɹᵻpˈɔːɹt kˈaʊntᵻd tɹˈæfɪk vaɪəlˈeɪʃənz sˈʌtʃ ɐz spˈiːdɪŋ ænd fˈeɪlɪŋ tə jˈiːld."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈæfɪk vaɪəlˈeɪʃənz/"
+}

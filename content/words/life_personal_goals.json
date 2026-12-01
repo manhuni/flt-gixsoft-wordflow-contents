@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_personal_goals",
+  "text": "personal goals",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_personal_goals",
+      "pos": "noun",
+      "definition": "Outcomes a person wants to achieve for themselves",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_24",
+          "sentence": "The adviser asked him to write down two personal goals for the coming year.",
+          "target": "personal goals",
+          "ipa": "ðɪ ɐdvˈaɪzɚɹ ˈæskt hˌɪm tə ɹˈaɪt dˌaʊn tˈuː pˈɜːsənəl ɡˈoʊlz fɚðə kˈʌmɪŋ jˈɪɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈɜːsənəl ɡˈoʊlz/"
+}

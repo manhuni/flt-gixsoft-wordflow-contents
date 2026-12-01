@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_utility_bills",
+  "text": "utility bills",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_utility_bills",
+      "pos": "noun",
+      "definition": "Regular charges for services such as water, power, or gas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_23",
+          "sentence": "The landlord said rent did not include utility bills.",
+          "target": "utility bills",
+          "ipa": "ðə lˈændlɔːɹd sˈɛd ɹˈɛnt dɪdnˌɑːt ɪŋklˈuːd juːtˈɪlᵻɾi bˈɪlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/juːtˈɪlᵻɾi bˈɪlz/"
+}

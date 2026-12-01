@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_beverages",
+  "text": "beverages",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_beverages",
+      "pos": "noun",
+      "definition": "Drinks intended for consumption",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_17",
+          "sentence": "The menu lists hot and cold beverages on the last page.",
+          "target": "beverages",
+          "ipa": "ðə mˈɛnjuː lˈɪsts hˈɑːt ænd kˈoʊld bˈɛvɚɹɪdʒᵻz ɔnðə lˈæst pˈeɪdʒ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɛvɚɹɪdʒᵻz/"
+}

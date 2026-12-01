@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_sea_transportation",
+  "text": "sea transportation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_sea_transportation",
+      "pos": "noun",
+      "definition": "Movement of passengers or cargo by water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_21",
+          "sentence": "The island depends on sea transportation to bring in food and building supplies.",
+          "target": "sea transportation",
+          "ipa": "ðɪ ˈaɪlənd dᵻpˈɛndz ˌɔn sˈiː tɹænspɔːɹtˈeɪʃən tə bɹˈɪŋ ɪn fˈuːd ænd bˈɪldɪŋ səplˈaɪz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈiː tɹænspɔːɹtˈeɪʃən/"
+}

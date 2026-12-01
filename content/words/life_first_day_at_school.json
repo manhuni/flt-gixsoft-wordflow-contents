@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_first_day_at_school",
+  "text": "first day at school",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_first_day_at_school",
+      "pos": "noun",
+      "definition": "The first occasion on which a student attends school",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_02",
+          "sentence": "On my first day at school, a classmate showed me where to leave my bag.",
+          "target": "first day at school",
+          "ipa": "ˌɔn maɪ fˈɜːst dˈeɪ æt skˈuːl, ɐ klˈæsmeɪt ʃˈoʊd mˌiː wˌɛɹ tə lˈiːv maɪ bˈæɡ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɜːst dˈeɪ æt skˈuːl/"
+}

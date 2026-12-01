@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_smartphones",
+  "text": "smartphones",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_smartphones",
+      "pos": "noun",
+      "definition": "Mobile phones capable of running software and using online services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_05",
+          "sentence": "The students put their smartphones away during the discussion.",
+          "target": "smartphones",
+          "ipa": "ðə stˈuːdənts pˌʊt ðɛɹ smˈɑːɹtfoʊnz ɐwˈeɪ dˈʊɹɹɪŋ ðə dɪskˈʌʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/smˈɑːɹtfoʊnz/"
+}

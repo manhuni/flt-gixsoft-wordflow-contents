@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_early_reading",
+  "text": "early reading",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_early_reading",
+      "pos": "noun",
+      "definition": "The first stages of learning to read",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_07",
+          "sentence": "Picture books with short captions helped the children practice early reading.",
+          "target": "early reading",
+          "ipa": "pˈɪktʃɚ bˈʊks wɪð ʃˈɔːɹt kˈæpʃənz hˈɛlpt ðə tʃˈɪldɹən pɹˈæktɪs ˈɜːli ɹˈiːdɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɜːli ɹˈiːdɪŋ/"
+}

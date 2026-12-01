@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_ordering_food",
+  "text": "ordering food",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_ordering_food",
+      "pos": "noun",
+      "definition": "Choosing food and asking someone to prepare or serve it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_19",
+          "sentence": "When ordering food, he asked whether the noodles came with vegetables.",
+          "target": "ordering food",
+          "ipa": "wˌɛn ˈɔːɹdɚɹɪŋ fˈuːd, hiː ˈæskt wˈɛðɚ ðə nˈuːdəlz kˈeɪm wɪð vˈɛdʒɪɾəbəlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔːɹdɚɹɪŋ fˈuːd/"
+}

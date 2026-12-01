@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_political_systems",
+  "text": "political systems",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_21_law_politics"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_political_systems",
+      "pos": "noun",
+      "definition": "Ways a society organizes public power and selects leaders",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_21_06",
+          "sentence": "The class compared political systems by looking at who can make decisions and how leaders are chosen.",
+          "target": "political systems",
+          "ipa": "ðə klˈæs kəmpˈɛɹd pəlˈɪɾɪkəl sˈɪstəmz baɪ lˈʊkɪŋ æt hˌuː kæn mˌeɪk dᵻsˈɪʒənz ænd hˌaʊ lˈiːdɚz ɑːɹ tʃˈoʊzən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pəlˈɪɾɪkəl sˈɪstəmz/"
+}

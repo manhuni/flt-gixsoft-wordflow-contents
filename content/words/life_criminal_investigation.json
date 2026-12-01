@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_criminal_investigation",
+  "text": "criminal investigation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_21_law_politics"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_criminal_investigation",
+      "pos": "noun",
+      "definition": "The process of gathering evidence about a suspected crime",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_21_12",
+          "sentence": "During the criminal investigation, officers recorded each person's account of the incident.",
+          "target": "criminal investigation",
+          "ipa": "dˈʊɹɹɪŋ ðə kɹˈɪmɪnəl ɪnvˌɛstɪɡˈeɪʃən, ˈɑːfɪsɚz ɹᵻkˈɔːɹdᵻd ˈiːtʃ pˈɜːsənz ɐkˈaʊnt ʌvðɪ ˈɪnsɪdənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹˈɪmɪnəl ɪnvˌɛstɪɡˈeɪʃən/"
+}

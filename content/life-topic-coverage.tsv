@@ -1,0 +1,610 @@
+chapter	chapter_title	position	outline_term	translation_vi	topic_id	lexeme_id	sense_id	example_id	reading_id
+1	Birth & Infancy	1	Pregnancy	Mang thai	topic_life_01_birth_infancy	lx_life_pregnancy	sn_life_pregnancy	ex_life_01_01	ex_life_01_reading
+1	Birth & Infancy	2	Prenatal Development	Sự phát triển thai nhi	topic_life_01_birth_infancy	lx_life_prenatal_development	sn_life_prenatal_development	ex_life_01_02	
+1	Birth & Infancy	3	Childbirth	Sinh nở	topic_life_01_birth_infancy	lx_life_childbirth	sn_life_childbirth	ex_life_01_03	
+1	Birth & Infancy	4	Newborn Babies	Trẻ sơ sinh	topic_life_01_birth_infancy	lx_life_newborn_babies	sn_life_newborn_babies	ex_life_01_04	
+1	Birth & Infancy	5	Baby Body Parts	Các bộ phận cơ thể trẻ	topic_life_01_birth_infancy	lx_life_baby_body_parts	sn_life_baby_body_parts	ex_life_01_05	
+1	Birth & Infancy	6	Baby Senses	Các giác quan	topic_life_01_birth_infancy	lx_life_baby_senses	sn_life_baby_senses	ex_life_01_06	
+1	Birth & Infancy	7	Baby Reflexes	Phản xạ tự nhiên	topic_life_01_birth_infancy	lx_life_baby_reflexes	sn_life_baby_reflexes	ex_life_01_07	
+1	Birth & Infancy	8	Breastfeeding	Nuôi con bằng sữa mẹ	topic_life_01_birth_infancy	lx_life_breastfeeding	sn_life_breastfeeding	ex_life_01_08	
+1	Birth & Infancy	9	Bottle Feeding	Bú bình	topic_life_01_birth_infancy	lx_life_bottle_feeding	sn_life_bottle_feeding	ex_life_01_09	
+1	Birth & Infancy	10	Baby Food	Thức ăn trẻ em	topic_life_01_birth_infancy	lx_life_baby_food	sn_life_baby_food	ex_life_01_10	
+1	Birth & Infancy	11	Diapers & Nappy Changing	Tã và thay tã	topic_life_01_birth_infancy	lx_life_diapers_and_nappy_changing	sn_life_diapers_and_nappy_changing	ex_life_01_11	
+1	Birth & Infancy	12	Baby Bathing	Tắm cho trẻ	topic_life_01_birth_infancy	lx_life_baby_bathing	sn_life_baby_bathing	ex_life_01_12	
+1	Birth & Infancy	13	Baby Sleep	Giấc ngủ trẻ sơ sinh	topic_life_01_birth_infancy	lx_life_baby_sleep	sn_life_baby_sleep	ex_life_01_13	
+1	Birth & Infancy	14	Crying & Comforting	Khóc và dỗ dành	topic_life_01_birth_infancy	lx_life_crying_and_comforting	sn_life_crying_and_comforting	ex_life_01_14	
+1	Birth & Infancy	15	Baby Clothing	Quần áo trẻ sơ sinh	topic_life_01_birth_infancy	lx_life_baby_clothing	sn_life_baby_clothing	ex_life_01_15	
+1	Birth & Infancy	16	Baby Toys	Đồ chơi trẻ em	topic_life_01_birth_infancy	lx_life_baby_toys	sn_life_baby_toys	ex_life_01_16	
+1	Birth & Infancy	17	Baby Safety	An toàn cho trẻ	topic_life_01_birth_infancy	lx_life_baby_safety	sn_life_baby_safety	ex_life_01_17	
+1	Birth & Infancy	18	Baby Health	Sức khỏe trẻ sơ sinh	topic_life_01_birth_infancy	lx_life_baby_health	sn_life_baby_health	ex_life_01_18	
+1	Birth & Infancy	19	Vaccination	Tiêm chủng	topic_life_01_birth_infancy	lx_life_vaccination	sn_life_vaccination	ex_life_01_19	
+1	Birth & Infancy	20	Baby Development	Phát triển thể chất và trí tuệ	topic_life_01_birth_infancy	lx_life_baby_development	sn_life_baby_development	ex_life_01_20	
+2	Toddlerhood	1	Learning to Walk	Học đi	topic_life_02_toddlerhood	lx_life_learning_to_walk	sn_life_learning_to_walk	ex_life_02_01	ex_life_02_reading
+2	Toddlerhood	2	Learning to Talk	Học nói	topic_life_02_toddlerhood	lx_life_learning_to_talk	sn_life_learning_to_talk	ex_life_02_02	
+2	Toddlerhood	3	First Words	Những từ đầu tiên	topic_life_02_toddlerhood	lx_life_first_words	sn_life_first_words	ex_life_02_03	
+2	Toddlerhood	4	Body Movement	Vận động cơ thể	topic_life_02_toddlerhood	lx_life_body_movement	sn_life_body_movement	ex_life_02_04	
+2	Toddlerhood	5	Hand Coordination	Phối hợp tay	topic_life_02_toddlerhood	lx_life_hand_coordination	sn_life_hand_coordination	ex_life_02_05	
+2	Toddlerhood	6	Toilet Training	Tập đi vệ sinh	topic_life_02_toddlerhood	lx_life_toilet_training	sn_life_toilet_training	ex_life_02_06	
+2	Toddlerhood	7	Eating Habits	Thói quen ăn uống	topic_life_02_toddlerhood	lx_life_eating_habits	sn_life_eating_habits	ex_life_02_07	
+2	Toddlerhood	8	Playing with Toys	Chơi đồ chơi	topic_life_02_toddlerhood	lx_life_playing_with_toys	sn_life_playing_with_toys	ex_life_02_08	
+2	Toddlerhood	9	Drawing & Coloring	Vẽ và tô màu	topic_life_02_toddlerhood	lx_life_drawing_and_coloring	sn_life_drawing_and_coloring	ex_life_02_09	
+2	Toddlerhood	10	Basic Shapes	Hình dạng cơ bản	topic_life_02_toddlerhood	lx_life_basic_shapes	sn_life_basic_shapes	ex_life_02_10	
+2	Toddlerhood	11	Basic Colors	Màu sắc cơ bản	topic_life_02_toddlerhood	lx_life_basic_colors	sn_life_basic_colors	ex_life_02_11	
+2	Toddlerhood	12	Numbers & Counting	Số và đếm	topic_life_02_toddlerhood	lx_life_numbers_and_counting	sn_life_numbers_and_counting	ex_life_02_12	
+2	Toddlerhood	13	Animals & Sounds	Động vật và tiếng kêu	topic_life_02_toddlerhood	lx_life_animals_and_sounds	sn_life_animals_and_sounds	ex_life_02_13	
+2	Toddlerhood	14	Family Recognition	Nhận biết người thân	topic_life_02_toddlerhood	lx_life_family_recognition	sn_life_family_recognition	ex_life_02_14	
+2	Toddlerhood	15	Basic Emotions	Cảm xúc cơ bản	topic_life_02_toddlerhood	lx_life_basic_emotions	sn_life_basic_emotions	ex_life_02_15	
+2	Toddlerhood	16	Tantrums	Cơn giận dữ của trẻ	topic_life_02_toddlerhood	lx_life_tantrums	sn_life_tantrums	ex_life_02_16	
+2	Toddlerhood	17	Sharing & Taking Turns	Chia sẻ và thay phiên	topic_life_02_toddlerhood	lx_life_sharing_and_taking_turns	sn_life_sharing_and_taking_turns	ex_life_02_17	
+2	Toddlerhood	18	Childhood Fears	Nỗi sợ của trẻ	topic_life_02_toddlerhood	lx_life_childhood_fears	sn_life_childhood_fears	ex_life_02_18	
+2	Toddlerhood	19	Simple Instructions	Hướng dẫn đơn giản	topic_life_02_toddlerhood	lx_life_simple_instructions	sn_life_simple_instructions	ex_life_02_19	
+2	Toddlerhood	20	Exploring the Environment	Khám phá môi trường	topic_life_02_toddlerhood	lx_life_exploring_the_environment	sn_life_exploring_the_environment	ex_life_02_20	
+3	Preschool	1	Kindergarten	Trường mẫu giáo	topic_life_03_preschool	lx_life_kindergarten	sn_life_kindergarten	ex_life_03_01	ex_life_03_reading
+3	Preschool	2	Preschool Activities	Hoạt động mầm non	topic_life_03_preschool	lx_life_preschool_activities	sn_life_preschool_activities	ex_life_03_02	
+3	Preschool	3	Classroom Objects	Đồ vật trong lớp	topic_life_03_preschool	lx_life_classroom_objects	sn_life_classroom_objects	ex_life_03_03	
+3	Preschool	4	Teachers & Classmates	Giáo viên và bạn học	topic_life_03_preschool	lx_life_teachers_and_classmates	sn_life_teachers_and_classmates	ex_life_03_04	
+3	Preschool	5	Alphabet	Bảng chữ cái	topic_life_03_preschool	lx_life_alphabet	sn_life_alphabet	ex_life_03_05	
+3	Preschool	6	Phonics	Âm và cách ghép âm	topic_life_03_preschool	lx_life_phonics	sn_life_phonics	ex_life_03_06	
+3	Preschool	7	Early Reading	Đọc sơ cấp	topic_life_03_preschool	lx_life_early_reading	sn_life_early_reading	ex_life_03_07	
+3	Preschool	8	Early Writing	Viết sơ cấp	topic_life_03_preschool	lx_life_early_writing	sn_life_early_writing	ex_life_03_08	
+3	Preschool	9	Storytelling	Kể chuyện	topic_life_03_preschool	lx_life_storytelling	sn_life_storytelling	ex_life_03_09	
+3	Preschool	10	Fairy Tales	Truyện cổ tích	topic_life_03_preschool	lx_life_fairy_tales	sn_life_fairy_tales	ex_life_03_10	
+3	Preschool	11	Imagination & Creativity	Tưởng tượng và sáng tạo	topic_life_03_preschool	lx_life_imagination_and_creativity	sn_life_imagination_and_creativity	ex_life_03_11	
+3	Preschool	12	Arts & Crafts	Mỹ thuật và thủ công	topic_life_03_preschool	lx_life_arts_and_crafts	sn_life_arts_and_crafts	ex_life_03_12	
+3	Preschool	13	Singing & Dancing	Hát và nhảy	topic_life_03_preschool	lx_life_singing_and_dancing	sn_life_singing_and_dancing	ex_life_03_13	
+3	Preschool	14	Outdoor Play	Chơi ngoài trời	topic_life_03_preschool	lx_life_outdoor_play	sn_life_outdoor_play	ex_life_03_14	
+3	Preschool	15	Playground Equipment	Thiết bị sân chơi	topic_life_03_preschool	lx_life_playground_equipment	sn_life_playground_equipment	ex_life_03_15	
+3	Preschool	16	Social Skills	Kỹ năng xã hội	topic_life_03_preschool	lx_life_social_skills	sn_life_social_skills	ex_life_03_16	
+3	Preschool	17	Good Manners	Lễ phép	topic_life_03_preschool	lx_life_good_manners	sn_life_good_manners	ex_life_03_17	
+3	Preschool	18	Classroom Rules	Nội quy lớp học	topic_life_03_preschool	lx_life_classroom_rules	sn_life_classroom_rules	ex_life_03_18	
+3	Preschool	19	Personal Hygiene	Vệ sinh cá nhân	topic_life_03_preschool	lx_life_personal_hygiene	sn_life_personal_hygiene	ex_life_03_19	
+3	Preschool	20	Preschool Health & Safety	Sức khỏe và an toàn	topic_life_03_preschool	lx_life_preschool_health_and_safety	sn_life_preschool_health_and_safety	ex_life_03_20	
+4	Childhood	1	Elementary School	Trường tiểu học	topic_life_04_childhood	lx_life_elementary_school	sn_life_elementary_school	ex_life_04_01	
+4	Childhood	2	School Subjects	Các môn học	topic_life_04_childhood	lx_life_school_subjects	sn_life_school_subjects	ex_life_04_02	
+4	Childhood	3	Mathematics	Toán học	topic_life_04_childhood	lx_life_mathematics	sn_life_mathematics	ex_life_04_03	
+4	Childhood	4	Science	Khoa học	topic_life_04_childhood	lx_life_science	sn_life_science	ex_life_04_04	
+4	Childhood	5	History	Lịch sử	topic_life_04_childhood	lx_life_history	sn_life_history	ex_life_04_05	
+4	Childhood	6	Geography	Địa lý	topic_life_04_childhood	lx_life_geography	sn_life_geography	ex_life_04_06	ex_life_04_reading
+4	Childhood	7	Reading Comprehension	Đọc hiểu	topic_life_04_childhood	lx_life_reading_comprehension	sn_life_reading_comprehension	ex_life_04_07	
+4	Childhood	8	Writing Skills	Kỹ năng viết	topic_life_04_childhood	lx_life_writing_skills	sn_life_writing_skills	ex_life_04_08	
+4	Childhood	9	Spelling & Grammar	Chính tả và ngữ pháp	topic_life_04_childhood	lx_life_spelling_and_grammar	sn_life_spelling_and_grammar	ex_life_04_09	
+4	Childhood	10	Homework	Bài tập về nhà	topic_life_04_childhood	lx_life_homework	sn_life_homework	ex_life_04_10	
+4	Childhood	11	Examinations	Kiểm tra và thi cử	topic_life_04_childhood	lx_life_examinations	sn_life_examinations	ex_life_04_11	
+4	Childhood	12	School Timetable	Thời khóa biểu	topic_life_04_childhood	lx_life_school_timetable	sn_life_school_timetable	ex_life_04_12	
+4	Childhood	13	School Supplies	Đồ dùng học tập	topic_life_04_childhood	lx_life_school_supplies	sn_life_school_supplies	ex_life_04_13	
+4	Childhood	14	School Uniforms	Đồng phục	topic_life_04_childhood	lx_life_school_uniforms	sn_life_school_uniforms	ex_life_04_14	
+4	Childhood	15	School Trips	Chuyến đi ngoại khóa	topic_life_04_childhood	lx_life_school_trips	sn_life_school_trips	ex_life_04_15	
+4	Childhood	16	Friendships	Tình bạn	topic_life_04_childhood	lx_life_friendships	sn_life_friendships	ex_life_04_16	
+4	Childhood	17	Childhood Games	Trò chơi trẻ em	topic_life_04_childhood	lx_life_childhood_games	sn_life_childhood_games	ex_life_04_17	
+4	Childhood	18	Sports for Children	Thể thao trẻ em	topic_life_04_childhood	lx_life_sports_for_children	sn_life_sports_for_children	ex_life_04_18	
+4	Childhood	19	Hobbies	Sở thích	topic_life_04_childhood	lx_life_hobbies	sn_life_hobbies	ex_life_04_19	
+4	Childhood	20	Family Responsibilities	Trách nhiệm trong gia đình	topic_life_04_childhood	lx_life_family_responsibilities	sn_life_family_responsibilities	ex_life_04_20	
+4	Childhood	21	Allowance & Pocket Money	Tiền tiêu vặt	topic_life_04_childhood	lx_life_allowance_and_pocket_money	sn_life_allowance_and_pocket_money	ex_life_04_21	
+4	Childhood	22	Children's Literature	Văn học thiếu nhi	topic_life_04_childhood	lx_life_children_s_literature	sn_life_children_s_literature	ex_life_04_22	
+4	Childhood	23	Internet Safety for Children	An toàn Internet	topic_life_04_childhood	lx_life_internet_safety_for_children	sn_life_internet_safety_for_children	ex_life_04_23	
+4	Childhood	24	Bullying	Bắt nạt học đường	topic_life_04_childhood	lx_life_bullying	sn_life_bullying	ex_life_04_24	
+4	Childhood	25	Childhood Memories	Kỷ niệm tuổi thơ	topic_life_04_childhood	lx_life_childhood_memories	sn_life_childhood_memories	ex_life_04_25	
+5	Adolescence	1	Puberty	Tuổi dậy thì	topic_life_05_adolescence	lx_life_puberty	sn_life_puberty	ex_life_05_01	
+5	Adolescence	2	Physical Changes	Thay đổi thể chất	topic_life_05_adolescence	lx_life_physical_changes	sn_life_physical_changes	ex_life_05_02	
+5	Adolescence	3	Hormones	Nội tiết tố	topic_life_05_adolescence	lx_life_hormones	sn_life_hormones	ex_life_05_03	
+5	Adolescence	4	Skin Care & Acne	Chăm sóc da và mụn	topic_life_05_adolescence	lx_life_skin_care_and_acne	sn_life_skin_care_and_acne	ex_life_05_04	
+5	Adolescence	5	Personal Identity	Bản sắc cá nhân	topic_life_05_adolescence	lx_life_personal_identity	sn_life_personal_identity	ex_life_05_05	
+5	Adolescence	6	Personality Development	Phát triển tính cách	topic_life_05_adolescence	lx_life_personality_development	sn_life_personality_development	ex_life_05_06	
+5	Adolescence	7	Self-Confidence	Sự tự tin	topic_life_05_adolescence	lx_life_self_confidence	sn_life_self_confidence	ex_life_05_07	ex_life_05_reading
+5	Adolescence	8	Body Image	Nhận thức về ngoại hình	topic_life_05_adolescence	lx_life_body_image	sn_life_body_image	ex_life_05_08	
+5	Adolescence	9	Emotional Changes	Thay đổi cảm xúc	topic_life_05_adolescence	lx_life_emotional_changes	sn_life_emotional_changes	ex_life_05_09	
+5	Adolescence	10	Teenage Relationships	Quan hệ tuổi teen	topic_life_05_adolescence	lx_life_teenage_relationships	sn_life_teenage_relationships	ex_life_05_10	
+5	Adolescence	11	Peer Pressure	Áp lực bạn bè	topic_life_05_adolescence	lx_life_peer_pressure	sn_life_peer_pressure	ex_life_05_11	
+5	Adolescence	12	High School	Trường trung học	topic_life_05_adolescence	lx_life_high_school	sn_life_high_school	ex_life_05_12	
+5	Adolescence	13	Academic Performance	Kết quả học tập	topic_life_05_adolescence	lx_life_academic_performance	sn_life_academic_performance	ex_life_05_13	
+5	Adolescence	14	School Examinations	Thi cử	topic_life_05_adolescence	lx_life_school_examinations	sn_life_school_examinations	ex_life_05_14	
+5	Adolescence	15	Career Interests	Sở thích nghề nghiệp	topic_life_05_adolescence	lx_life_career_interests	sn_life_career_interests	ex_life_05_15	
+5	Adolescence	16	Social Media	Mạng xã hội	topic_life_05_adolescence	lx_life_social_media	sn_life_social_media	ex_life_05_16	
+5	Adolescence	17	Online Gaming	Trò chơi trực tuyến	topic_life_05_adolescence	lx_life_online_gaming	sn_life_online_gaming	ex_life_05_17	
+5	Adolescence	18	Teen Fashion	Thời trang tuổi teen	topic_life_05_adolescence	lx_life_teen_fashion	sn_life_teen_fashion	ex_life_05_18	
+5	Adolescence	19	Dating	Hẹn hò	topic_life_05_adolescence	lx_life_dating	sn_life_dating	ex_life_05_19	
+5	Adolescence	20	Independence	Tính tự lập	topic_life_05_adolescence	lx_life_independence	sn_life_independence	ex_life_05_20	
+5	Adolescence	21	Family Conflicts	Mâu thuẫn gia đình	topic_life_05_adolescence	lx_life_family_conflicts	sn_life_family_conflicts	ex_life_05_21	
+5	Adolescence	22	Risk-Taking Behavior	Hành vi mạo hiểm	topic_life_05_adolescence	lx_life_risk_taking_behavior	sn_life_risk_taking_behavior	ex_life_05_22	
+5	Adolescence	23	Mental Health	Sức khỏe tinh thần	topic_life_05_adolescence	lx_life_mental_health	sn_life_mental_health	ex_life_05_23	
+5	Adolescence	24	Substance Abuse Awareness	Nhận thức về lạm dụng chất gây nghiện	topic_life_05_adolescence	lx_life_substance_abuse_awareness	sn_life_substance_abuse_awareness	ex_life_05_24	
+5	Adolescence	25	Future Dreams	Ước mơ tương lai	topic_life_05_adolescence	lx_life_future_dreams	sn_life_future_dreams	ex_life_05_25	
+6	Young Adulthood	1	University Life	Cuộc sống đại học	topic_life_06_young_adulthood	lx_life_university_life	sn_life_university_life	ex_life_06_01	
+6	Young Adulthood	2	College Admissions	Tuyển sinh đại học	topic_life_06_young_adulthood	lx_life_college_admissions	sn_life_college_admissions	ex_life_06_02	
+6	Young Adulthood	3	Choosing a Major	Chọn chuyên ngành	topic_life_06_young_adulthood	lx_life_choosing_a_major	sn_life_choosing_a_major	ex_life_06_03	
+6	Young Adulthood	4	Higher Education	Giáo dục đại học	topic_life_06_young_adulthood	lx_life_higher_education	sn_life_higher_education	ex_life_06_04	
+6	Young Adulthood	5	Academic Research	Nghiên cứu học thuật	topic_life_06_young_adulthood	lx_life_academic_research	sn_life_academic_research	ex_life_06_05	
+6	Young Adulthood	6	Studying Abroad	Du học	topic_life_06_young_adulthood	lx_life_studying_abroad	sn_life_studying_abroad	ex_life_06_06	
+6	Young Adulthood	7	Learning Foreign Languages	Học ngoại ngữ	topic_life_06_young_adulthood	lx_life_learning_foreign_languages	sn_life_learning_foreign_languages	ex_life_06_07	
+6	Young Adulthood	8	Graduation	Tốt nghiệp	topic_life_06_young_adulthood	lx_life_graduation	sn_life_graduation	ex_life_06_08	
+6	Young Adulthood	9	Career Planning	Lập kế hoạch nghề nghiệp	topic_life_06_young_adulthood	lx_life_career_planning	sn_life_career_planning	ex_life_06_09	
+6	Young Adulthood	10	Job Hunting	Tìm việc	topic_life_06_young_adulthood	lx_life_job_hunting	sn_life_job_hunting	ex_life_06_10	ex_life_06_reading
+6	Young Adulthood	11	Writing a Resume	Viết CV	topic_life_06_young_adulthood	lx_life_writing_a_resume	sn_life_writing_a_resume	ex_life_06_11	
+6	Young Adulthood	12	Job Interviews	Phỏng vấn	topic_life_06_young_adulthood	lx_life_job_interviews	sn_life_job_interviews	ex_life_06_12	
+6	Young Adulthood	13	First Job	Công việc đầu tiên	topic_life_06_young_adulthood	lx_life_first_job	sn_life_first_job	ex_life_06_13	
+6	Young Adulthood	14	Workplace Communication	Giao tiếp nơi làm việc	topic_life_06_young_adulthood	lx_life_workplace_communication	sn_life_workplace_communication	ex_life_06_14	
+6	Young Adulthood	15	Professional Development	Phát triển chuyên môn	topic_life_06_young_adulthood	lx_life_professional_development	sn_life_professional_development	ex_life_06_15	
+6	Young Adulthood	16	Renting an Apartment	Thuê căn hộ	topic_life_06_young_adulthood	lx_life_renting_an_apartment	sn_life_renting_an_apartment	ex_life_06_16	
+6	Young Adulthood	17	Living Independently	Sống tự lập	topic_life_06_young_adulthood	lx_life_living_independently	sn_life_living_independently	ex_life_06_17	
+6	Young Adulthood	18	Cooking for Yourself	Tự nấu ăn	topic_life_06_young_adulthood	lx_life_cooking_for_yourself	sn_life_cooking_for_yourself	ex_life_06_18	
+6	Young Adulthood	19	Managing Personal Finances	Quản lý tài chính	topic_life_06_young_adulthood	lx_life_managing_personal_finances	sn_life_managing_personal_finances	ex_life_06_19	
+6	Young Adulthood	20	Saving Money	Tiết kiệm tiền	topic_life_06_young_adulthood	lx_life_saving_money	sn_life_saving_money	ex_life_06_20	
+6	Young Adulthood	21	Dating & Relationships	Hẹn hò và quan hệ	topic_life_06_young_adulthood	lx_life_dating_and_relationships	sn_life_dating_and_relationships	ex_life_06_21	
+6	Young Adulthood	22	Marriage Decisions	Quyết định kết hôn	topic_life_06_young_adulthood	lx_life_marriage_decisions	sn_life_marriage_decisions	ex_life_06_22	
+6	Young Adulthood	23	Traveling Independently	Du lịch tự túc	topic_life_06_young_adulthood	lx_life_traveling_independently	sn_life_traveling_independently	ex_life_06_23	
+6	Young Adulthood	24	Personal Goals	Mục tiêu cá nhân	topic_life_06_young_adulthood	lx_life_personal_goals	sn_life_personal_goals	ex_life_06_24	
+6	Young Adulthood	25	Building Social Networks	Xây dựng quan hệ xã hội	topic_life_06_young_adulthood	lx_life_building_social_networks	sn_life_building_social_networks	ex_life_06_25	
+7	Family & Marriage	1	Family Members	Thành viên gia đình	topic_life_07_family_marriage	lx_life_family_members	sn_life_family_members	ex_life_07_01	
+7	Family & Marriage	2	Family Relationships	Quan hệ gia đình	topic_life_07_family_marriage	lx_life_family_relationships	sn_life_family_relationships	ex_life_07_02	
+7	Family & Marriage	3	Family Traditions	Truyền thống gia đình	topic_life_07_family_marriage	lx_life_family_traditions	sn_life_family_traditions	ex_life_07_03	
+7	Family & Marriage	4	Family Gatherings	Họp mặt gia đình	topic_life_07_family_marriage	lx_life_family_gatherings	sn_life_family_gatherings	ex_life_07_04	ex_life_07_reading
+7	Family & Marriage	5	Family Meals	Bữa ăn gia đình	topic_life_07_family_marriage	lx_life_family_meals	sn_life_family_meals	ex_life_07_05	
+7	Family & Marriage	6	Household Responsibilities	Trách nhiệm gia đình	topic_life_07_family_marriage	lx_life_household_responsibilities	sn_life_household_responsibilities	ex_life_07_06	
+7	Family & Marriage	7	Marriage	Hôn nhân	topic_life_07_family_marriage	lx_life_marriage	sn_life_marriage	ex_life_07_07	
+7	Family & Marriage	8	Engagement	Đính hôn	topic_life_07_family_marriage	lx_life_engagement	sn_life_engagement	ex_life_07_08	
+7	Family & Marriage	9	Wedding Ceremonies	Lễ cưới	topic_life_07_family_marriage	lx_life_wedding_ceremonies	sn_life_wedding_ceremonies	ex_life_07_09	
+7	Family & Marriage	10	Wedding Planning	Tổ chức đám cưới	topic_life_07_family_marriage	lx_life_wedding_planning	sn_life_wedding_planning	ex_life_07_10	
+7	Family & Marriage	11	Married Life	Cuộc sống hôn nhân	topic_life_07_family_marriage	lx_life_married_life	sn_life_married_life	ex_life_07_11	
+7	Family & Marriage	12	Communication Between Couples	Giao tiếp vợ chồng	topic_life_07_family_marriage	lx_life_communication_between_couples	sn_life_communication_between_couples	ex_life_07_12	
+7	Family & Marriage	13	Relationship Conflicts	Mâu thuẫn tình cảm	topic_life_07_family_marriage	lx_life_relationship_conflicts	sn_life_relationship_conflicts	ex_life_07_13	
+7	Family & Marriage	14	Divorce	Ly hôn	topic_life_07_family_marriage	lx_life_divorce	sn_life_divorce	ex_life_07_14	
+7	Family & Marriage	15	Single Parenting	Nuôi con đơn thân	topic_life_07_family_marriage	lx_life_single_parenting	sn_life_single_parenting	ex_life_07_15	
+7	Family & Marriage	16	Pregnancy Planning	Kế hoạch mang thai	topic_life_07_family_marriage	lx_life_pregnancy_planning	sn_life_pregnancy_planning	ex_life_07_16	
+7	Family & Marriage	17	Childbirth Preparation	Chuẩn bị sinh con	topic_life_07_family_marriage	lx_life_childbirth_preparation	sn_life_childbirth_preparation	ex_life_07_17	
+7	Family & Marriage	18	Parenting Styles	Phương pháp nuôi dạy con	topic_life_07_family_marriage	lx_life_parenting_styles	sn_life_parenting_styles	ex_life_07_18	
+7	Family & Marriage	19	Child Education	Giáo dục con cái	topic_life_07_family_marriage	lx_life_child_education	sn_life_child_education	ex_life_07_19	
+7	Family & Marriage	20	Family Planning	Kế hoạch hóa gia đình	topic_life_07_family_marriage	lx_life_family_planning	sn_life_family_planning	ex_life_07_20	
+7	Family & Marriage	21	Grandparents	Ông bà	topic_life_07_family_marriage	lx_life_grandparents	sn_life_grandparents	ex_life_07_21	
+7	Family & Marriage	22	Extended Family	Đại gia đình	topic_life_07_family_marriage	lx_life_extended_family	sn_life_extended_family	ex_life_07_22	
+7	Family & Marriage	23	Adoption	Nhận con nuôi	topic_life_07_family_marriage	lx_life_adoption	sn_life_adoption	ex_life_07_23	
+7	Family & Marriage	24	Inheritance	Thừa kế	topic_life_07_family_marriage	lx_life_inheritance	sn_life_inheritance	ex_life_07_24	
+7	Family & Marriage	25	Family Memories	Kỷ niệm gia đình	topic_life_07_family_marriage	lx_life_family_memories	sn_life_family_memories	ex_life_07_25	
+8	Housing & Household	1	Types of Houses	Các loại nhà	topic_life_08_housing_household	lx_life_types_of_houses	sn_life_types_of_houses	ex_life_08_01	
+8	Housing & Household	2	Apartments & Condominiums	Căn hộ	topic_life_08_housing_household	lx_life_apartments_and_condominiums	sn_life_apartments_and_condominiums	ex_life_08_02	
+8	Housing & Household	3	House Hunting	Tìm nhà	topic_life_08_housing_household	lx_life_house_hunting	sn_life_house_hunting	ex_life_08_03	ex_life_08_reading
+8	Housing & Household	4	Renting a House	Thuê nhà	topic_life_08_housing_household	lx_life_renting_a_house	sn_life_renting_a_house	ex_life_08_04	
+8	Housing & Household	5	Buying a House	Mua nhà	topic_life_08_housing_household	lx_life_buying_a_house	sn_life_buying_a_house	ex_life_08_05	
+8	Housing & Household	6	Selling Property	Bán bất động sản	topic_life_08_housing_household	lx_life_selling_property	sn_life_selling_property	ex_life_08_06	
+8	Housing & Household	7	Mortgage & Home Loans	Vay mua nhà	topic_life_08_housing_household	lx_life_mortgage_and_home_loans	sn_life_mortgage_and_home_loans	ex_life_08_07	
+8	Housing & Household	8	House Rooms	Các phòng trong nhà	topic_life_08_housing_household	lx_life_house_rooms	sn_life_house_rooms	ex_life_08_08	
+8	Housing & Household	9	Furniture	Nội thất	topic_life_08_housing_household	lx_life_furniture	sn_life_furniture	ex_life_08_09	
+8	Housing & Household	10	Home Decoration	Trang trí nhà	topic_life_08_housing_household	lx_life_home_decoration	sn_life_home_decoration	ex_life_08_10	
+8	Housing & Household	11	Kitchen Equipment	Thiết bị nhà bếp	topic_life_08_housing_household	lx_life_kitchen_equipment	sn_life_kitchen_equipment	ex_life_08_11	
+8	Housing & Household	12	Household Appliances	Đồ gia dụng	topic_life_08_housing_household	lx_life_household_appliances	sn_life_household_appliances	ex_life_08_12	
+8	Housing & Household	13	Cleaning	Dọn dẹp	topic_life_08_housing_household	lx_life_cleaning	sn_life_cleaning	ex_life_08_13	
+8	Housing & Household	14	Laundry	Giặt giũ	topic_life_08_housing_household	lx_laundry	sn_life_laundry	ex_life_08_14	
+8	Housing & Household	15	Cooking	Nấu ăn	topic_life_08_housing_household	lx_life_cooking	sn_life_cooking	ex_life_08_15	
+8	Housing & Household	16	Gardening	Làm vườn	topic_life_08_housing_household	lx_life_gardening	sn_life_gardening	ex_life_08_16	
+8	Housing & Household	17	Home Repairs	Sửa chữa nhà	topic_life_08_housing_household	lx_life_home_repairs	sn_life_home_repairs	ex_life_08_17	
+8	Housing & Household	18	Electricity	Điện	topic_life_08_housing_household	lx_life_electricity	sn_life_electricity	ex_life_08_18	
+8	Housing & Household	19	Plumbing	Hệ thống nước	topic_life_08_housing_household	lx_life_plumbing	sn_life_plumbing	ex_life_08_19	
+8	Housing & Household	20	Internet & Home Networks	Internet gia đình	topic_life_08_housing_household	lx_life_internet_and_home_networks	sn_life_internet_and_home_networks	ex_life_08_20	
+8	Housing & Household	21	Home Security	An ninh nhà ở	topic_life_08_housing_household	lx_life_home_security	sn_life_home_security	ex_life_08_21	
+8	Housing & Household	22	Moving House	Chuyển nhà	topic_life_08_housing_household	lx_life_moving_house	sn_life_moving_house	ex_life_08_22	
+8	Housing & Household	23	Utility Bills	Hóa đơn sinh hoạt	topic_life_08_housing_household	lx_life_utility_bills	sn_life_utility_bills	ex_life_08_23	
+8	Housing & Household	24	Neighbors	Hàng xóm	topic_life_08_housing_household	lx_life_neighbors	sn_life_neighbors	ex_life_08_24	
+8	Housing & Household	25	Home Insurance	Bảo hiểm nhà ở	topic_life_08_housing_household	lx_life_home_insurance	sn_life_home_insurance	ex_life_08_25	
+9	Food & Nutrition	1	Fruits	Trái cây	topic_life_09_food_nutrition	lx_life_fruits	sn_life_fruits	ex_life_09_01	
+9	Food & Nutrition	2	Vegetables	Rau củ	topic_life_09_food_nutrition	lx_life_vegetables	sn_life_vegetables	ex_life_09_02	
+9	Food & Nutrition	3	Meat	Thịt	topic_life_09_food_nutrition	lx_life_meat	sn_life_meat	ex_life_09_03	
+9	Food & Nutrition	4	Seafood	Hải sản	topic_life_09_food_nutrition	lx_life_seafood	sn_life_seafood	ex_life_09_04	
+9	Food & Nutrition	5	Dairy Products	Sản phẩm từ sữa	topic_life_09_food_nutrition	lx_life_dairy_products	sn_life_dairy_products	ex_life_09_05	
+9	Food & Nutrition	6	Grains & Cereals	Ngũ cốc	topic_life_09_food_nutrition	lx_life_grains_and_cereals	sn_life_grains_and_cereals	ex_life_09_06	
+9	Food & Nutrition	7	Bread & Bakery	Bánh mì và bánh nướng	topic_life_09_food_nutrition	lx_life_bread_and_bakery	sn_life_bread_and_bakery	ex_life_09_07	
+9	Food & Nutrition	8	Spices & Herbs	Gia vị và thảo mộc	topic_life_09_food_nutrition	lx_life_spices_and_herbs	sn_life_spices_and_herbs	ex_life_09_08	
+9	Food & Nutrition	9	Cooking Ingredients	Nguyên liệu nấu ăn	topic_life_09_food_nutrition	lx_life_cooking_ingredients	sn_life_cooking_ingredients	ex_life_09_09	
+9	Food & Nutrition	10	Cooking Methods	Phương pháp chế biến	topic_life_09_food_nutrition	lx_life_cooking_methods	sn_life_cooking_methods	ex_life_09_10	
+9	Food & Nutrition	11	Kitchen Utensils	Dụng cụ nhà bếp	topic_life_09_food_nutrition	lx_life_kitchen_utensils	sn_life_kitchen_utensils	ex_life_09_11	
+9	Food & Nutrition	12	Breakfast	Bữa sáng	topic_life_09_food_nutrition	lx_life_breakfast	sn_life_breakfast	ex_life_09_12	
+9	Food & Nutrition	13	Lunch	Bữa trưa	topic_life_09_food_nutrition	lx_life_lunch	sn_life_lunch	ex_life_09_13	
+9	Food & Nutrition	14	Dinner	Bữa tối	topic_life_09_food_nutrition	lx_life_dinner	sn_life_dinner	ex_life_09_14	
+9	Food & Nutrition	15	Snacks	Đồ ăn nhẹ	topic_life_09_food_nutrition	lx_life_snacks	sn_life_snacks	ex_life_09_15	
+9	Food & Nutrition	16	Desserts	Món tráng miệng	topic_life_09_food_nutrition	lx_life_desserts	sn_life_desserts	ex_life_09_16	
+9	Food & Nutrition	17	Beverages	Đồ uống	topic_life_09_food_nutrition	lx_life_beverages	sn_life_beverages	ex_life_09_17	
+9	Food & Nutrition	18	Restaurant Dining	Ăn tại nhà hàng	topic_life_09_food_nutrition	lx_life_restaurant_dining	sn_life_restaurant_dining	ex_life_09_18	
+9	Food & Nutrition	19	Ordering Food	Gọi món	topic_life_09_food_nutrition	lx_life_ordering_food	sn_life_ordering_food	ex_life_09_19	
+9	Food & Nutrition	20	Food Delivery	Giao đồ ăn	topic_life_09_food_nutrition	lx_life_food_delivery	sn_life_food_delivery	ex_life_09_20	
+9	Food & Nutrition	21	Food Shopping	Mua thực phẩm	topic_life_09_food_nutrition	lx_life_food_shopping	sn_life_food_shopping	ex_life_09_21	
+9	Food & Nutrition	22	Food Preservation	Bảo quản thực phẩm	topic_life_09_food_nutrition	lx_life_food_preservation	sn_life_food_preservation	ex_life_09_22	
+9	Food & Nutrition	23	Food Safety	An toàn thực phẩm	topic_life_09_food_nutrition	lx_life_food_safety	sn_life_food_safety	ex_life_09_23	
+9	Food & Nutrition	24	Nutrition & Calories	Dinh dưỡng và calo	topic_life_09_food_nutrition	lx_life_nutrition_and_calories	sn_life_nutrition_and_calories	ex_life_09_24	
+9	Food & Nutrition	25	Diets & Eating Habits	Chế độ ăn và thói quen ăn uống	topic_life_09_food_nutrition	lx_life_diets_and_eating_habits	sn_life_diets_and_eating_habits	ex_life_09_25	
+9	Food & Nutrition	26	Food Allergies	Dị ứng thực phẩm	topic_life_09_food_nutrition	lx_life_food_allergies	sn_life_food_allergies	ex_life_09_26	
+9	Food & Nutrition	27	Vegetarian & Vegan Food	Ăn chay	topic_life_09_food_nutrition	lx_life_vegetarian_and_vegan_food	sn_life_vegetarian_and_vegan_food	ex_life_09_27	
+9	Food & Nutrition	28	International Cuisine	Ẩm thực quốc tế	topic_life_09_food_nutrition	lx_life_international_cuisine	sn_life_international_cuisine	ex_life_09_28	
+9	Food & Nutrition	29	Fast Food	Đồ ăn nhanh	topic_life_09_food_nutrition	lx_life_fast_food	sn_life_fast_food	ex_life_09_29	
+9	Food & Nutrition	30	Food Waste	Lãng phí thực phẩm	topic_life_09_food_nutrition	lx_life_food_waste	sn_life_food_waste	ex_life_09_30	ex_life_09_reading
+10	Health & Medicine	1	Human Anatomy	Giải phẫu cơ thể	topic_life_10_health_medicine	lx_life_human_anatomy	sn_life_human_anatomy	ex_life_10_01	
+10	Health & Medicine	2	Body Systems	Các hệ cơ quan	topic_life_10_health_medicine	lx_life_body_systems	sn_life_body_systems	ex_life_10_02	
+10	Health & Medicine	3	Bones & Muscles	Xương và cơ	topic_life_10_health_medicine	lx_life_bones_and_muscles	sn_life_bones_and_muscles	ex_life_10_03	
+10	Health & Medicine	4	Brain & Nervous System	Não và hệ thần kinh	topic_life_10_health_medicine	lx_life_brain_and_nervous_system	sn_life_brain_and_nervous_system	ex_life_10_04	
+10	Health & Medicine	5	Heart & Circulation	Tim và tuần hoàn	topic_life_10_health_medicine	lx_life_heart_and_circulation	sn_life_heart_and_circulation	ex_life_10_05	
+10	Health & Medicine	6	Respiratory System	Hệ hô hấp	topic_life_10_health_medicine	lx_life_respiratory_system	sn_life_respiratory_system	ex_life_10_06	
+10	Health & Medicine	7	Digestive System	Hệ tiêu hóa	topic_life_10_health_medicine	lx_life_digestive_system	sn_life_digestive_system	ex_life_10_07	
+10	Health & Medicine	8	Immune System	Hệ miễn dịch	topic_life_10_health_medicine	lx_life_immune_system	sn_life_immune_system	ex_life_10_08	
+10	Health & Medicine	9	Common Illnesses	Bệnh thường gặp	topic_life_10_health_medicine	lx_life_common_illnesses	sn_life_common_illnesses	ex_life_10_09	
+10	Health & Medicine	10	Symptoms	Triệu chứng	topic_life_10_health_medicine	lx_life_symptoms	sn_life_symptoms	ex_life_10_10	
+10	Health & Medicine	11	Pain & Discomfort	Đau và khó chịu	topic_life_10_health_medicine	lx_life_pain_and_discomfort	sn_life_pain_and_discomfort	ex_life_10_11	
+10	Health & Medicine	12	Injuries	Chấn thương	topic_life_10_health_medicine	lx_life_injuries	sn_life_injuries	ex_life_10_12	
+10	Health & Medicine	13	First Aid	Sơ cứu	topic_life_10_health_medicine	lx_life_first_aid	sn_life_first_aid	ex_life_10_13	
+10	Health & Medicine	14	Hospitals	Bệnh viện	topic_life_10_health_medicine	lx_life_hospitals	sn_life_hospitals	ex_life_10_14	
+10	Health & Medicine	15	Clinics	Phòng khám	topic_life_10_health_medicine	lx_life_clinics	sn_life_clinics	ex_life_10_15	
+10	Health & Medicine	16	Medical Appointments	Lịch khám	topic_life_10_health_medicine	lx_life_medical_appointments	sn_life_medical_appointments	ex_life_10_16	ex_life_10_reading
+10	Health & Medicine	17	Medical Examinations	Khám và xét nghiệm	topic_life_10_health_medicine	lx_life_medical_examinations	sn_life_medical_examinations	ex_life_10_17	
+10	Health & Medicine	18	Medicines	Thuốc	topic_life_10_health_medicine	lx_life_medicines	sn_life_medicines	ex_life_10_18	
+10	Health & Medicine	19	Medical Treatments	Điều trị	topic_life_10_health_medicine	lx_life_medical_treatments	sn_life_medical_treatments	ex_life_10_19	
+10	Health & Medicine	20	Surgery	Phẫu thuật	topic_life_10_health_medicine	lx_life_surgery	sn_life_surgery	ex_life_10_20	
+10	Health & Medicine	21	Vaccinations	Tiêm chủng	topic_life_10_health_medicine	lx_life_vaccinations	sn_life_vaccinations	ex_life_10_21	
+10	Health & Medicine	22	Dental Care	Chăm sóc răng	topic_life_10_health_medicine	lx_life_dental_care	sn_life_dental_care	ex_life_10_22	
+10	Health & Medicine	23	Eye Care	Chăm sóc mắt	topic_life_10_health_medicine	lx_life_eye_care	sn_life_eye_care	ex_life_10_23	
+10	Health & Medicine	24	Mental Health	Sức khỏe tâm thần	topic_life_10_health_medicine	lx_life_mental_health	sn_life_mental_health	ex_life_10_24	
+10	Health & Medicine	25	Stress Management	Quản lý căng thẳng	topic_life_10_health_medicine	lx_life_stress_management	sn_life_stress_management	ex_life_10_25	
+10	Health & Medicine	26	Sleep Disorders	Rối loạn giấc ngủ	topic_life_10_health_medicine	lx_life_sleep_disorders	sn_life_sleep_disorders	ex_life_10_26	
+10	Health & Medicine	27	Nutrition	Dinh dưỡng	topic_life_10_health_medicine	lx_life_nutrition	sn_life_nutrition	ex_life_10_27	
+10	Health & Medicine	28	Physical Fitness	Thể lực	topic_life_10_health_medicine	lx_life_physical_fitness	sn_life_physical_fitness	ex_life_10_28	
+10	Health & Medicine	29	Preventive Healthcare	Phòng bệnh	topic_life_10_health_medicine	lx_life_preventive_healthcare	sn_life_preventive_healthcare	ex_life_10_29	
+10	Health & Medicine	30	Healthcare Insurance	Bảo hiểm y tế	topic_life_10_health_medicine	lx_life_healthcare_insurance	sn_life_healthcare_insurance	ex_life_10_30	
+11	Work & Career	1	Occupations	Nghề nghiệp	topic_life_11_work_career	lx_life_occupations	sn_life_occupations	ex_life_11_01	
+11	Work & Career	2	Professional Titles	Chức danh	topic_life_11_work_career	lx_life_professional_titles	sn_life_professional_titles	ex_life_11_02	
+11	Work & Career	3	Career Choices	Lựa chọn nghề nghiệp	topic_life_11_work_career	lx_life_career_choices	sn_life_career_choices	ex_life_11_03	
+11	Work & Career	4	Job Applications	Hồ sơ xin việc	topic_life_11_work_career	lx_life_job_applications	sn_life_job_applications	ex_life_11_04	
+11	Work & Career	5	Resumes & Cover Letters	CV và thư xin việc	topic_life_11_work_career	lx_life_resumes_and_cover_letters	sn_life_resumes_and_cover_letters	ex_life_11_05	
+11	Work & Career	6	Job Interviews	Phỏng vấn	topic_life_11_work_career	lx_life_job_interviews	sn_life_job_interviews	ex_life_11_06	
+11	Work & Career	7	Employment Contracts	Hợp đồng lao động	topic_life_11_work_career	lx_life_employment_contracts	sn_life_employment_contracts	ex_life_11_07	
+11	Work & Career	8	Salaries & Wages	Lương	topic_life_11_work_career	lx_life_salaries_and_wages	sn_life_salaries_and_wages	ex_life_11_08	
+11	Work & Career	9	Employee Benefits	Phúc lợi	topic_life_11_work_career	lx_life_employee_benefits	sn_life_employee_benefits	ex_life_11_09	
+11	Work & Career	10	Working Hours	Giờ làm việc	topic_life_11_work_career	lx_life_working_hours	sn_life_working_hours	ex_life_11_10	
+11	Work & Career	11	Office Environment	Môi trường văn phòng	topic_life_11_work_career	lx_life_office_environment	sn_life_office_environment	ex_life_11_11	
+11	Work & Career	12	Office Equipment	Thiết bị văn phòng	topic_life_11_work_career	lx_life_office_equipment	sn_life_office_equipment	ex_life_11_12	
+11	Work & Career	13	Meetings	Cuộc họp	topic_life_11_work_career	lx_life_meetings	sn_life_meetings	ex_life_11_13	ex_life_11_reading
+11	Work & Career	14	Presentations	Thuyết trình	topic_life_11_work_career	lx_life_presentations	sn_life_presentations	ex_life_11_14	
+11	Work & Career	15	Reports & Documentation	Báo cáo và tài liệu	topic_life_11_work_career	lx_life_reports_and_documentation	sn_life_reports_and_documentation	ex_life_11_15	
+11	Work & Career	16	Teamwork	Làm việc nhóm	topic_life_11_work_career	lx_life_teamwork	sn_life_teamwork	ex_life_11_16	
+11	Work & Career	17	Leadership	Lãnh đạo	topic_life_11_work_career	lx_life_leadership	sn_life_leadership	ex_life_11_17	
+11	Work & Career	18	Management	Quản lý	topic_life_11_work_career	lx_life_management	sn_life_management	ex_life_11_18	
+11	Work & Career	19	Workplace Conflicts	Mâu thuẫn công sở	topic_life_11_work_career	lx_life_workplace_conflicts	sn_life_workplace_conflicts	ex_life_11_19	
+11	Work & Career	20	Performance Reviews	Đánh giá hiệu suất	topic_life_11_work_career	lx_life_performance_reviews	sn_life_performance_reviews	ex_life_11_20	
+11	Work & Career	21	Promotions	Thăng chức	topic_life_11_work_career	lx_life_promotions	sn_life_promotions	ex_life_11_21	
+11	Work & Career	22	Resignation	Nghỉ việc	topic_life_11_work_career	lx_life_resignation	sn_life_resignation	ex_life_11_22	
+11	Work & Career	23	Unemployment	Thất nghiệp	topic_life_11_work_career	lx_life_unemployment	sn_life_unemployment	ex_life_11_23	
+11	Work & Career	24	Freelancing	Làm việc tự do	topic_life_11_work_career	lx_life_freelancing	sn_life_freelancing	ex_life_11_24	
+11	Work & Career	25	Remote Work	Làm việc từ xa	topic_life_11_work_career	lx_life_remote_work	sn_life_remote_work	ex_life_11_25	
+11	Work & Career	26	Entrepreneurship	Khởi nghiệp	topic_life_11_work_career	lx_life_entrepreneurship	sn_life_entrepreneurship	ex_life_11_26	
+11	Work & Career	27	Professional Networking	Quan hệ nghề nghiệp	topic_life_11_work_career	lx_life_professional_networking	sn_life_professional_networking	ex_life_11_27	
+11	Work & Career	28	Retirement Planning	Chuẩn bị nghỉ hưu	topic_life_11_work_career	lx_life_retirement_planning	sn_life_retirement_planning	ex_life_11_28	
+12	Money & Finance	1	Money & Currency	Tiền và tiền tệ	topic_life_12_money_finance	lx_life_money_and_currency	sn_life_money_and_currency	ex_life_12_01	
+12	Money & Finance	2	Cash & Coins	Tiền mặt và tiền xu	topic_life_12_money_finance	lx_life_cash_and_coins	sn_life_cash_and_coins	ex_life_12_02	
+12	Money & Finance	3	Banking	Ngân hàng	topic_life_12_money_finance	lx_life_banking	sn_life_banking	ex_life_12_03	
+12	Money & Finance	4	Bank Accounts	Tài khoản ngân hàng	topic_life_12_money_finance	lx_life_bank_accounts	sn_life_bank_accounts	ex_life_12_04	
+12	Money & Finance	5	Deposits & Withdrawals	Gửi và rút tiền	topic_life_12_money_finance	lx_life_deposits_and_withdrawals	sn_life_deposits_and_withdrawals	ex_life_12_05	
+12	Money & Finance	6	Money Transfers	Chuyển tiền	topic_life_12_money_finance	lx_life_money_transfers	sn_life_money_transfers	ex_life_12_06	
+12	Money & Finance	7	Credit & Debit Cards	Thẻ tín dụng và ghi nợ	topic_life_12_money_finance	lx_life_credit_and_debit_cards	sn_life_credit_and_debit_cards	ex_life_12_07	
+12	Money & Finance	8	Digital Payments	Thanh toán số	topic_life_12_money_finance	lx_life_digital_payments	sn_life_digital_payments	ex_life_12_08	
+12	Money & Finance	9	Personal Budgeting	Lập ngân sách	topic_life_12_money_finance	lx_life_personal_budgeting	sn_life_personal_budgeting	ex_life_12_09	ex_life_12_reading
+12	Money & Finance	10	Income & Expenses	Thu nhập và chi phí	topic_life_12_money_finance	lx_life_income_and_expenses	sn_life_income_and_expenses	ex_life_12_10	
+12	Money & Finance	11	Saving Money	Tiết kiệm	topic_life_12_money_finance	lx_life_saving_money	sn_life_saving_money	ex_life_12_11	
+12	Money & Finance	12	Borrowing & Lending	Vay và cho vay	topic_life_12_money_finance	lx_life_borrowing_and_lending	sn_life_borrowing_and_lending	ex_life_12_12	
+12	Money & Finance	13	Loans & Interest	Khoản vay và lãi suất	topic_life_12_money_finance	lx_life_loans_and_interest	sn_life_loans_and_interest	ex_life_12_13	
+12	Money & Finance	14	Debt Management	Quản lý nợ	topic_life_12_money_finance	lx_life_debt_management	sn_life_debt_management	ex_life_12_14	
+12	Money & Finance	15	Credit Scores	Điểm tín dụng	topic_life_12_money_finance	lx_life_credit_scores	sn_life_credit_scores	ex_life_12_15	
+12	Money & Finance	16	Investments	Đầu tư	topic_life_12_money_finance	lx_life_investments	sn_life_investments	ex_life_12_16	
+12	Money & Finance	17	Stocks & Bonds	Cổ phiếu và trái phiếu	topic_life_12_money_finance	lx_life_stocks_and_bonds	sn_life_stocks_and_bonds	ex_life_12_17	
+12	Money & Finance	18	Real Estate Investment	Đầu tư bất động sản	topic_life_12_money_finance	lx_life_real_estate_investment	sn_life_real_estate_investment	ex_life_12_18	
+12	Money & Finance	19	Cryptocurrency	Tiền mã hóa	topic_life_12_money_finance	lx_life_cryptocurrency	sn_life_cryptocurrency	ex_life_12_19	
+12	Money & Finance	20	Insurance	Bảo hiểm	topic_life_12_money_finance	lx_life_insurance	sn_life_insurance	ex_life_12_20	
+12	Money & Finance	21	Taxes	Thuế	topic_life_12_money_finance	lx_life_taxes	sn_life_taxes	ex_life_12_21	
+12	Money & Finance	22	Accounting	Kế toán	topic_life_12_money_finance	lx_life_accounting	sn_life_accounting	ex_life_12_22	
+12	Money & Finance	23	Retirement Funds	Quỹ hưu trí	topic_life_12_money_finance	lx_life_retirement_funds	sn_life_retirement_funds	ex_life_12_23	
+12	Money & Finance	24	Financial Planning	Hoạch định tài chính	topic_life_12_money_finance	lx_life_financial_planning	sn_life_financial_planning	ex_life_12_24	
+12	Money & Finance	25	Inheritance & Wealth	Thừa kế và tài sản	topic_life_12_money_finance	lx_life_inheritance_and_wealth	sn_life_inheritance_and_wealth	ex_life_12_25	
+13	Shopping & Consumer Life	1	Shopping Places	Địa điểm mua sắm	topic_life_13_shopping_consumer_life	lx_life_shopping_places	sn_life_shopping_places	ex_life_13_01	
+13	Shopping & Consumer Life	2	Supermarkets	Siêu thị	topic_life_13_shopping_consumer_life	lx_life_supermarkets	sn_life_supermarkets	ex_life_13_02	
+13	Shopping & Consumer Life	3	Grocery Stores	Cửa hàng tạp hóa	topic_life_13_shopping_consumer_life	lx_life_grocery_stores	sn_life_grocery_stores	ex_life_13_03	
+13	Shopping & Consumer Life	4	Shopping Malls	Trung tâm thương mại	topic_life_13_shopping_consumer_life	lx_life_shopping_malls	sn_life_shopping_malls	ex_life_13_04	
+13	Shopping & Consumer Life	5	Clothing Stores	Cửa hàng quần áo	topic_life_13_shopping_consumer_life	lx_life_clothing_stores	sn_life_clothing_stores	ex_life_13_05	
+13	Shopping & Consumer Life	6	Online Shopping	Mua sắm trực tuyến	topic_life_13_shopping_consumer_life	lx_life_online_shopping	sn_life_online_shopping	ex_life_13_06	
+13	Shopping & Consumer Life	7	Product Categories	Các loại sản phẩm	topic_life_13_shopping_consumer_life	lx_life_product_categories	sn_life_product_categories	ex_life_13_07	
+13	Shopping & Consumer Life	8	Product Descriptions	Mô tả sản phẩm	topic_life_13_shopping_consumer_life	lx_life_product_descriptions	sn_life_product_descriptions	ex_life_13_08	
+13	Shopping & Consumer Life	9	Sizes & Measurements	Kích thước	topic_life_13_shopping_consumer_life	lx_life_sizes_and_measurements	sn_life_sizes_and_measurements	ex_life_13_09	
+13	Shopping & Consumer Life	10	Prices & Discounts	Giá và giảm giá	topic_life_13_shopping_consumer_life	lx_life_prices_and_discounts	sn_life_prices_and_discounts	ex_life_13_10	
+13	Shopping & Consumer Life	11	Bargaining	Mặc cả	topic_life_13_shopping_consumer_life	lx_life_bargaining	sn_life_bargaining	ex_life_13_11	
+13	Shopping & Consumer Life	12	Payment Methods	Phương thức thanh toán	topic_life_13_shopping_consumer_life	lx_life_payment_methods	sn_life_payment_methods	ex_life_13_12	
+13	Shopping & Consumer Life	13	Receipts & Invoices	Hóa đơn	topic_life_13_shopping_consumer_life	lx_life_receipts_and_invoices	sn_life_receipts_and_invoices	ex_life_13_13	
+13	Shopping & Consumer Life	14	Product Returns	Trả hàng	topic_life_13_shopping_consumer_life	lx_life_product_returns	sn_life_product_returns	ex_life_13_14	
+13	Shopping & Consumer Life	15	Exchanges & Refunds	Đổi và hoàn tiền	topic_life_13_shopping_consumer_life	lx_life_exchanges_and_refunds	sn_life_exchanges_and_refunds	ex_life_13_15	
+13	Shopping & Consumer Life	16	Warranties	Bảo hành	topic_life_13_shopping_consumer_life	lx_life_warranties	sn_life_warranties	ex_life_13_16	
+13	Shopping & Consumer Life	17	Customer Service	Dịch vụ khách hàng	topic_life_13_shopping_consumer_life	lx_life_customer_service	sn_life_customer_service	ex_life_13_17	
+13	Shopping & Consumer Life	18	Consumer Rights	Quyền người tiêu dùng	topic_life_13_shopping_consumer_life	lx_life_consumer_rights	sn_life_consumer_rights	ex_life_13_18	
+13	Shopping & Consumer Life	19	Advertising	Quảng cáo	topic_life_13_shopping_consumer_life	lx_life_advertising	sn_life_advertising	ex_life_13_19	
+13	Shopping & Consumer Life	20	Brand Names	Thương hiệu	topic_life_13_shopping_consumer_life	lx_life_brand_names	sn_life_brand_names	ex_life_13_20	
+13	Shopping & Consumer Life	21	Product Reviews	Đánh giá sản phẩm	topic_life_13_shopping_consumer_life	lx_life_product_reviews	sn_life_product_reviews	ex_life_13_21	ex_life_13_reading
+13	Shopping & Consumer Life	22	Consumer Behavior	Hành vi tiêu dùng	topic_life_13_shopping_consumer_life	lx_life_consumer_behavior	sn_life_consumer_behavior	ex_life_13_22	
+14	Communication & Social Life	1	Greetings	Chào hỏi	topic_life_14_communication_social_life	lx_life_greetings	sn_life_greetings	ex_life_14_01	
+14	Communication & Social Life	2	Self-Introduction	Giới thiệu bản thân	topic_life_14_communication_social_life	lx_life_self_introduction	sn_life_self_introduction	ex_life_14_02	
+14	Communication & Social Life	3	Personal Information	Thông tin cá nhân	topic_life_14_communication_social_life	lx_life_personal_information	sn_life_personal_information	ex_life_14_03	
+14	Communication & Social Life	4	Asking Questions	Đặt câu hỏi	topic_life_14_communication_social_life	lx_life_asking_questions	sn_life_asking_questions	ex_life_14_04	
+14	Communication & Social Life	5	Giving Answers	Trả lời	topic_life_14_communication_social_life	lx_life_giving_answers	sn_life_giving_answers	ex_life_14_05	
+14	Communication & Social Life	6	Describing People	Mô tả con người	topic_life_14_communication_social_life	lx_life_describing_people	sn_life_describing_people	ex_life_14_06	
+14	Communication & Social Life	7	Describing Objects	Mô tả đồ vật	topic_life_14_communication_social_life	lx_life_describing_objects	sn_life_describing_objects	ex_life_14_07	
+14	Communication & Social Life	8	Describing Places	Mô tả địa điểm	topic_life_14_communication_social_life	lx_life_describing_places	sn_life_describing_places	ex_life_14_08	
+14	Communication & Social Life	9	Expressing Opinions	Bày tỏ quan điểm	topic_life_14_communication_social_life	lx_life_expressing_opinions	sn_life_expressing_opinions	ex_life_14_09	
+14	Communication & Social Life	10	Agreeing & Disagreeing	Đồng ý và phản đối	topic_life_14_communication_social_life	lx_life_agreeing_and_disagreeing	sn_life_agreeing_and_disagreeing	ex_life_14_10	
+14	Communication & Social Life	11	Making Requests	Đưa ra yêu cầu	topic_life_14_communication_social_life	lx_life_making_requests	sn_life_making_requests	ex_life_14_11	
+14	Communication & Social Life	12	Offering Help	Đề nghị giúp đỡ	topic_life_14_communication_social_life	lx_life_offering_help	sn_life_offering_help	ex_life_14_12	
+14	Communication & Social Life	13	Giving Advice	Đưa ra lời khuyên	topic_life_14_communication_social_life	lx_life_giving_advice	sn_life_giving_advice	ex_life_14_13	
+14	Communication & Social Life	14	Making Suggestions	Đề xuất	topic_life_14_communication_social_life	lx_life_making_suggestions	sn_life_making_suggestions	ex_life_14_14	
+14	Communication & Social Life	15	Compliments	Khen ngợi	topic_life_14_communication_social_life	lx_life_compliments	sn_life_compliments	ex_life_14_15	
+14	Communication & Social Life	16	Apologies	Xin lỗi	topic_life_14_communication_social_life	lx_life_apologies	sn_life_apologies	ex_life_14_16	
+14	Communication & Social Life	17	Gratitude	Cảm ơn	topic_life_14_communication_social_life	lx_life_gratitude	sn_life_gratitude	ex_life_14_17	
+14	Communication & Social Life	18	Invitations	Lời mời	topic_life_14_communication_social_life	lx_life_invitations	sn_life_invitations	ex_life_14_18	
+14	Communication & Social Life	19	Small Talk	Trò chuyện xã giao	topic_life_14_communication_social_life	lx_life_small_talk	sn_life_small_talk	ex_life_14_19	ex_life_14_reading
+14	Communication & Social Life	20	Storytelling	Kể chuyện	topic_life_14_communication_social_life	lx_life_storytelling	sn_life_storytelling	ex_life_14_20	
+14	Communication & Social Life	21	Arguments & Debates	Tranh luận	topic_life_14_communication_social_life	lx_life_arguments_and_debates	sn_life_arguments_and_debates	ex_life_14_21	
+14	Communication & Social Life	22	Negotiation	Thương lượng	topic_life_14_communication_social_life	lx_life_negotiation	sn_life_negotiation	ex_life_14_22	
+14	Communication & Social Life	23	Conflict Resolution	Giải quyết mâu thuẫn	topic_life_14_communication_social_life	lx_life_conflict_resolution	sn_life_conflict_resolution	ex_life_14_23	
+14	Communication & Social Life	24	Telephone Conversations	Giao tiếp điện thoại	topic_life_14_communication_social_life	lx_life_telephone_conversations	sn_life_telephone_conversations	ex_life_14_24	
+14	Communication & Social Life	25	Email Communication	Giao tiếp qua email	topic_life_14_communication_social_life	lx_life_email_communication	sn_life_email_communication	ex_life_14_25	
+14	Communication & Social Life	26	Public Speaking	Nói trước công chúng	topic_life_14_communication_social_life	lx_life_public_speaking	sn_life_public_speaking	ex_life_14_26	
+15	Transportation & Traffic	1	Roads & Streets	Đường phố	topic_life_15_transportation_traffic	lx_life_roads_and_streets	sn_life_roads_and_streets	ex_life_15_01	
+15	Transportation & Traffic	2	Road Signs	Biển báo giao thông	topic_life_15_transportation_traffic	lx_life_road_signs	sn_life_road_signs	ex_life_15_02	
+15	Transportation & Traffic	3	Traffic Lights	Đèn giao thông	topic_life_15_transportation_traffic	lx_life_traffic_lights	sn_life_traffic_lights	ex_life_15_03	
+15	Transportation & Traffic	4	Road Markings	Vạch kẻ đường	topic_life_15_transportation_traffic	lx_life_road_markings	sn_life_road_markings	ex_life_15_04	
+15	Transportation & Traffic	5	Traffic Rules	Luật giao thông	topic_life_15_transportation_traffic	lx_life_traffic_rules	sn_life_traffic_rules	ex_life_15_05	
+15	Transportation & Traffic	6	Traffic Violations	Vi phạm giao thông	topic_life_15_transportation_traffic	lx_life_traffic_violations	sn_life_traffic_violations	ex_life_15_06	
+15	Transportation & Traffic	7	Traffic Police	Cảnh sát giao thông	topic_life_15_transportation_traffic	lx_life_traffic_police	sn_life_traffic_police	ex_life_15_07	
+15	Transportation & Traffic	8	Driving Licenses	Giấy phép lái xe	topic_life_15_transportation_traffic	lx_life_driving_licenses	sn_life_driving_licenses	ex_life_15_08	
+15	Transportation & Traffic	9	Driving Skills	Kỹ năng lái xe	topic_life_15_transportation_traffic	lx_life_driving_skills	sn_life_driving_skills	ex_life_15_09	
+15	Transportation & Traffic	10	Cars	Ô tô	topic_life_15_transportation_traffic	lx_life_cars	sn_life_cars	ex_life_15_10	
+15	Transportation & Traffic	11	Motorcycles	Xe máy	topic_life_15_transportation_traffic	lx_life_motorcycles	sn_life_motorcycles	ex_life_15_11	
+15	Transportation & Traffic	12	Bicycles	Xe đạp	topic_life_15_transportation_traffic	lx_life_bicycles	sn_life_bicycles	ex_life_15_12	
+15	Transportation & Traffic	13	Vehicle Parts	Bộ phận xe	topic_life_15_transportation_traffic	lx_life_vehicle_parts	sn_life_vehicle_parts	ex_life_15_13	
+15	Transportation & Traffic	14	Vehicle Maintenance	Bảo dưỡng xe	topic_life_15_transportation_traffic	lx_life_vehicle_maintenance	sn_life_vehicle_maintenance	ex_life_15_14	
+15	Transportation & Traffic	15	Fuel & Gas Stations	Nhiên liệu và trạm xăng	topic_life_15_transportation_traffic	lx_life_fuel_and_gas_stations	sn_life_fuel_and_gas_stations	ex_life_15_15	
+15	Transportation & Traffic	16	Public Transportation	Giao thông công cộng	topic_life_15_transportation_traffic	lx_life_public_transportation	sn_life_public_transportation	ex_life_15_16	ex_life_15_reading
+15	Transportation & Traffic	17	Bus Travel	Xe buýt	topic_life_15_transportation_traffic	lx_life_bus_travel	sn_life_bus_travel	ex_life_15_17	
+15	Transportation & Traffic	18	Train Travel	Tàu hỏa	topic_life_15_transportation_traffic	lx_life_train_travel	sn_life_train_travel	ex_life_15_18	
+15	Transportation & Traffic	19	Air Travel	Hàng không	topic_life_15_transportation_traffic	lx_life_air_travel	sn_life_air_travel	ex_life_15_19	
+15	Transportation & Traffic	20	Airports	Sân bay	topic_life_15_transportation_traffic	lx_life_airports	sn_life_airports	ex_life_15_20	
+15	Transportation & Traffic	21	Sea Transportation	Giao thông đường thủy	topic_life_15_transportation_traffic	lx_life_sea_transportation	sn_life_sea_transportation	ex_life_15_21	
+15	Transportation & Traffic	22	Navigation & Directions	Định vị và chỉ đường	topic_life_15_transportation_traffic	lx_life_navigation_and_directions	sn_life_navigation_and_directions	ex_life_15_22	
+15	Transportation & Traffic	23	Parking	Đỗ xe	topic_life_15_transportation_traffic	lx_life_parking	sn_life_parking	ex_life_15_23	
+15	Transportation & Traffic	24	Traffic Jams	Tắc đường	topic_life_15_transportation_traffic	lx_life_traffic_jams	sn_life_traffic_jams	ex_life_15_24	
+15	Transportation & Traffic	25	Road Accidents	Tai nạn giao thông	topic_life_15_transportation_traffic	lx_life_road_accidents	sn_life_road_accidents	ex_life_15_25	
+15	Transportation & Traffic	26	Road Safety	An toàn đường bộ	topic_life_15_transportation_traffic	lx_life_road_safety	sn_life_road_safety	ex_life_15_26	
+16	Travel & Tourism	1	Travel Planning	Lên kế hoạch du lịch	topic_life_16_travel_tourism	lx_life_travel_planning	sn_life_travel_planning	ex_life_16_01	ex_life_16_reading
+16	Travel & Tourism	2	Travel Documents	Giấy tờ du lịch	topic_life_16_travel_tourism	lx_life_travel_documents	sn_life_travel_documents	ex_life_16_02	
+16	Travel & Tourism	3	Passports & Visas	Hộ chiếu và thị thực	topic_life_16_travel_tourism	lx_life_passports_and_visas	sn_life_passports_and_visas	ex_life_16_03	
+16	Travel & Tourism	4	Booking Flights	Đặt vé máy bay	topic_life_16_travel_tourism	lx_life_booking_flights	sn_life_booking_flights	ex_life_16_04	
+16	Travel & Tourism	5	Booking Hotels	Đặt khách sạn	topic_life_16_travel_tourism	lx_life_booking_hotels	sn_life_booking_hotels	ex_life_16_05	
+16	Travel & Tourism	6	Hotel Accommodation	Lưu trú	topic_life_16_travel_tourism	lx_life_hotel_accommodation	sn_life_hotel_accommodation	ex_life_16_06	
+16	Travel & Tourism	7	Check-in & Check-out	Nhận và trả phòng	topic_life_16_travel_tourism	lx_life_check_in_and_check_out	sn_life_check_in_and_check_out	ex_life_16_07	
+16	Travel & Tourism	8	Tourist Attractions	Điểm tham quan	topic_life_16_travel_tourism	lx_life_tourist_attractions	sn_life_tourist_attractions	ex_life_16_08	
+16	Travel & Tourism	9	Museums	Bảo tàng	topic_life_16_travel_tourism	lx_life_museums	sn_life_museums	ex_life_16_09	
+16	Travel & Tourism	10	Historical Sites	Di tích lịch sử	topic_life_16_travel_tourism	lx_life_historical_sites	sn_life_historical_sites	ex_life_16_10	
+16	Travel & Tourism	11	Beaches	Bãi biển	topic_life_16_travel_tourism	lx_life_beaches	sn_life_beaches	ex_life_16_11	
+16	Travel & Tourism	12	Mountains	Núi	topic_life_16_travel_tourism	lx_life_mountains	sn_life_mountains	ex_life_16_12	
+16	Travel & Tourism	13	National Parks	Công viên quốc gia	topic_life_16_travel_tourism	lx_life_national_parks	sn_life_national_parks	ex_life_16_13	
+16	Travel & Tourism	14	Travel Directions	Chỉ đường	topic_life_16_travel_tourism	lx_life_travel_directions	sn_life_travel_directions	ex_life_16_14	
+16	Travel & Tourism	15	Maps & Navigation	Bản đồ	topic_life_16_travel_tourism	lx_life_maps_and_navigation	sn_life_maps_and_navigation	ex_life_16_15	
+16	Travel & Tourism	16	Local Transportation	Phương tiện địa phương	topic_life_16_travel_tourism	lx_life_local_transportation	sn_life_local_transportation	ex_life_16_16	
+16	Travel & Tourism	17	Restaurants Abroad	Nhà hàng nước ngoài	topic_life_16_travel_tourism	lx_life_restaurants_abroad	sn_life_restaurants_abroad	ex_life_16_17	
+16	Travel & Tourism	18	Cultural Differences	Khác biệt văn hóa	topic_life_16_travel_tourism	lx_life_cultural_differences	sn_life_cultural_differences	ex_life_16_18	
+16	Travel & Tourism	19	Travel Problems	Sự cố du lịch	topic_life_16_travel_tourism	lx_life_travel_problems	sn_life_travel_problems	ex_life_16_19	
+16	Travel & Tourism	20	Lost Luggage	Thất lạc hành lý	topic_life_16_travel_tourism	lx_life_lost_luggage	sn_life_lost_luggage	ex_life_16_20	
+16	Travel & Tourism	21	Travel Insurance	Bảo hiểm du lịch	topic_life_16_travel_tourism	lx_life_travel_insurance	sn_life_travel_insurance	ex_life_16_21	
+16	Travel & Tourism	22	Camping	Cắm trại	topic_life_16_travel_tourism	lx_life_camping	sn_life_camping	ex_life_16_22	
+16	Travel & Tourism	23	Backpacking	Du lịch ba lô	topic_life_16_travel_tourism	lx_life_backpacking	sn_life_backpacking	ex_life_16_23	
+16	Travel & Tourism	24	International Travel	Du lịch quốc tế	topic_life_16_travel_tourism	lx_life_international_travel	sn_life_international_travel	ex_life_16_24	
+17	Technology & Digital Life	1	Computers	Máy tính	topic_life_17_technology_digital_life	lx_life_computers	sn_life_computers	ex_life_17_01	
+17	Technology & Digital Life	2	Computer Hardware	Phần cứng	topic_life_17_technology_digital_life	lx_life_computer_hardware	sn_life_computer_hardware	ex_life_17_02	
+17	Technology & Digital Life	3	Computer Software	Phần mềm	topic_life_17_technology_digital_life	lx_life_computer_software	sn_life_computer_software	ex_life_17_03	
+17	Technology & Digital Life	4	Operating Systems	Hệ điều hành	topic_life_17_technology_digital_life	lx_life_operating_systems	sn_life_operating_systems	ex_life_17_04	
+17	Technology & Digital Life	5	Smartphones	Điện thoại thông minh	topic_life_17_technology_digital_life	lx_life_smartphones	sn_life_smartphones	ex_life_17_05	
+17	Technology & Digital Life	6	Mobile Applications	Ứng dụng	topic_life_17_technology_digital_life	lx_life_mobile_applications	sn_life_mobile_applications	ex_life_17_06	
+17	Technology & Digital Life	7	Internet Connection	Kết nối Internet	topic_life_17_technology_digital_life	lx_life_internet_connection	sn_life_internet_connection	ex_life_17_07	
+17	Technology & Digital Life	8	Websites	Trang web	topic_life_17_technology_digital_life	lx_life_websites	sn_life_websites	ex_life_17_08	
+17	Technology & Digital Life	9	Web Browsers	Trình duyệt	topic_life_17_technology_digital_life	lx_life_web_browsers	sn_life_web_browsers	ex_life_17_09	
+17	Technology & Digital Life	10	Search Engines	Công cụ tìm kiếm	topic_life_17_technology_digital_life	lx_life_search_engines	sn_life_search_engines	ex_life_17_10	
+17	Technology & Digital Life	11	Social Networking	Mạng xã hội	topic_life_17_technology_digital_life	lx_life_social_networking	sn_life_social_networking	ex_life_17_11	
+17	Technology & Digital Life	12	Online Messaging	Nhắn tin trực tuyến	topic_life_17_technology_digital_life	lx_life_online_messaging	sn_life_online_messaging	ex_life_17_12	
+17	Technology & Digital Life	13	Video Conferencing	Họp trực tuyến	topic_life_17_technology_digital_life	lx_life_video_conferencing	sn_life_video_conferencing	ex_life_17_13	
+17	Technology & Digital Life	14	Cloud Storage	Lưu trữ đám mây	topic_life_17_technology_digital_life	lx_life_cloud_storage	sn_life_cloud_storage	ex_life_17_14	ex_life_17_reading
+17	Technology & Digital Life	15	Digital Files	Tệp số	topic_life_17_technology_digital_life	lx_life_digital_files	sn_life_digital_files	ex_life_17_15	
+17	Technology & Digital Life	16	Data & Information	Dữ liệu và thông tin	topic_life_17_technology_digital_life	lx_life_data_and_information	sn_life_data_and_information	ex_life_17_16	
+17	Technology & Digital Life	17	Passwords & Accounts	Mật khẩu và tài khoản	topic_life_17_technology_digital_life	lx_life_passwords_and_accounts	sn_life_passwords_and_accounts	ex_life_17_17	
+17	Technology & Digital Life	18	Cybersecurity	An ninh mạng	topic_life_17_technology_digital_life	lx_life_cybersecurity	sn_life_cybersecurity	ex_life_17_18	
+17	Technology & Digital Life	19	Online Scams	Lừa đảo trực tuyến	topic_life_17_technology_digital_life	lx_life_online_scams	sn_life_online_scams	ex_life_17_19	
+17	Technology & Digital Life	20	Digital Privacy	Quyền riêng tư số	topic_life_17_technology_digital_life	lx_life_digital_privacy	sn_life_digital_privacy	ex_life_17_20	
+17	Technology & Digital Life	21	Artificial Intelligence	Trí tuệ nhân tạo	topic_life_17_technology_digital_life	lx_life_artificial_intelligence	sn_life_artificial_intelligence	ex_life_17_21	
+17	Technology & Digital Life	22	Robotics	Robot học	topic_life_17_technology_digital_life	lx_life_robotics	sn_life_robotics	ex_life_17_22	
+17	Technology & Digital Life	23	Programming	Lập trình	topic_life_17_technology_digital_life	lx_life_programming	sn_life_programming	ex_life_17_23	
+17	Technology & Digital Life	24	E-commerce	Thương mại điện tử	topic_life_17_technology_digital_life	lx_life_e_commerce	sn_life_e_commerce	ex_life_17_24	
+17	Technology & Digital Life	25	Digital Entertainment	Giải trí số	topic_life_17_technology_digital_life	lx_life_digital_entertainment	sn_life_digital_entertainment	ex_life_17_25	
+17	Technology & Digital Life	26	Online Education	Giáo dục trực tuyến	topic_life_17_technology_digital_life	lx_life_online_education	sn_life_online_education	ex_life_17_26	
+18	Nature & Environment	1	The Earth	Trái đất	topic_life_18_nature_environment	lx_life_the_earth	sn_life_the_earth	ex_life_18_01	
+18	Nature & Environment	2	Continents	Châu lục	topic_life_18_nature_environment	lx_life_continents	sn_life_continents	ex_life_18_02	
+18	Nature & Environment	3	Countries & Nations	Quốc gia	topic_life_18_nature_environment	lx_life_countries_and_nations	sn_life_countries_and_nations	ex_life_18_03	
+18	Nature & Environment	4	Mountains & Hills	Núi và đồi	topic_life_18_nature_environment	lx_life_mountains_and_hills	sn_life_mountains_and_hills	ex_life_18_04	
+18	Nature & Environment	5	Rivers & Lakes	Sông và hồ	topic_life_18_nature_environment	lx_life_rivers_and_lakes	sn_life_rivers_and_lakes	ex_life_18_05	
+18	Nature & Environment	6	Oceans & Seas	Đại dương và biển	topic_life_18_nature_environment	lx_life_oceans_and_seas	sn_life_oceans_and_seas	ex_life_18_06	
+18	Nature & Environment	7	Forests	Rừng	topic_life_18_nature_environment	lx_life_forests	sn_life_forests	ex_life_18_07	
+18	Nature & Environment	8	Deserts	Sa mạc	topic_life_18_nature_environment	lx_life_deserts	sn_life_deserts	ex_life_18_08	
+18	Nature & Environment	9	Plants & Flowers	Thực vật và hoa	topic_life_18_nature_environment	lx_life_plants_and_flowers	sn_life_plants_and_flowers	ex_life_18_09	
+18	Nature & Environment	10	Trees	Cây cối	topic_life_18_nature_environment	lx_life_trees	sn_life_trees	ex_life_18_10	
+18	Nature & Environment	11	Domestic Animals	Động vật nuôi	topic_life_18_nature_environment	lx_life_domestic_animals	sn_life_domestic_animals	ex_life_18_11	
+18	Nature & Environment	12	Wild Animals	Động vật hoang dã	topic_life_18_nature_environment	lx_life_wild_animals	sn_life_wild_animals	ex_life_18_12	
+18	Nature & Environment	13	Birds	Chim	topic_life_18_nature_environment	lx_life_birds	sn_life_birds	ex_life_18_13	
+18	Nature & Environment	14	Insects	Côn trùng	topic_life_18_nature_environment	lx_life_insects	sn_life_insects	ex_life_18_14	
+18	Nature & Environment	15	Marine Life	Sinh vật biển	topic_life_18_nature_environment	lx_life_marine_life	sn_life_marine_life	ex_life_18_15	
+18	Nature & Environment	16	Weather	Thời tiết	topic_life_18_nature_environment	lx_weather	sn_life_weather	ex_life_18_16	
+18	Nature & Environment	17	Seasons	Các mùa	topic_life_18_nature_environment	lx_life_seasons	sn_life_seasons	ex_life_18_17	
+18	Nature & Environment	18	Climate	Khí hậu	topic_life_18_nature_environment	lx_life_climate	sn_life_climate	ex_life_18_18	
+18	Nature & Environment	19	Natural Resources	Tài nguyên thiên nhiên	topic_life_18_nature_environment	lx_life_natural_resources	sn_life_natural_resources	ex_life_18_19	
+18	Nature & Environment	20	Renewable Energy	Năng lượng tái tạo	topic_life_18_nature_environment	lx_life_renewable_energy	sn_life_renewable_energy	ex_life_18_20	
+18	Nature & Environment	21	Pollution	Ô nhiễm	topic_life_18_nature_environment	lx_life_pollution	sn_life_pollution	ex_life_18_21	
+18	Nature & Environment	22	Recycling	Tái chế	topic_life_18_nature_environment	lx_life_recycling	sn_life_recycling	ex_life_18_22	ex_life_18_reading
+18	Nature & Environment	23	Waste Management	Quản lý rác thải	topic_life_18_nature_environment	lx_life_waste_management	sn_life_waste_management	ex_life_18_23	
+18	Nature & Environment	24	Climate Change	Biến đổi khí hậu	topic_life_18_nature_environment	lx_life_climate_change	sn_life_climate_change	ex_life_18_24	
+18	Nature & Environment	25	Global Warming	Nóng lên toàn cầu	topic_life_18_nature_environment	lx_life_global_warming	sn_life_global_warming	ex_life_18_25	
+18	Nature & Environment	26	Natural Disasters	Thiên tai	topic_life_18_nature_environment	lx_life_natural_disasters	sn_life_natural_disasters	ex_life_18_26	
+18	Nature & Environment	27	Environmental Protection	Bảo vệ môi trường	topic_life_18_nature_environment	lx_life_environmental_protection	sn_life_environmental_protection	ex_life_18_27	
+19	Science & Knowledge	1	Mathematics	Toán học	topic_life_19_science_knowledge	lx_life_mathematics	sn_life_mathematics	ex_life_19_01	
+19	Science & Knowledge	2	Physics	Vật lý	topic_life_19_science_knowledge	lx_life_physics	sn_life_physics	ex_life_19_02	
+19	Science & Knowledge	3	Chemistry	Hóa học	topic_life_19_science_knowledge	lx_life_chemistry	sn_life_chemistry	ex_life_19_03	
+19	Science & Knowledge	4	Biology	Sinh học	topic_life_19_science_knowledge	lx_life_biology	sn_life_biology	ex_life_19_04	
+19	Science & Knowledge	5	Anatomy	Giải phẫu	topic_life_19_science_knowledge	lx_life_anatomy	sn_life_anatomy	ex_life_19_05	
+19	Science & Knowledge	6	Genetics	Di truyền học	topic_life_19_science_knowledge	lx_life_genetics	sn_life_genetics	ex_life_19_06	
+19	Science & Knowledge	7	Microbiology	Vi sinh vật học	topic_life_19_science_knowledge	lx_life_microbiology	sn_life_microbiology	ex_life_19_07	
+19	Science & Knowledge	8	Ecology	Sinh thái học	topic_life_19_science_knowledge	lx_life_ecology	sn_life_ecology	ex_life_19_08	
+19	Science & Knowledge	9	Astronomy	Thiên văn học	topic_life_19_science_knowledge	lx_life_astronomy	sn_life_astronomy	ex_life_19_09	
+19	Science & Knowledge	10	Space Exploration	Khám phá vũ trụ	topic_life_19_science_knowledge	lx_life_space_exploration	sn_life_space_exploration	ex_life_19_10	
+19	Science & Knowledge	11	Geology	Địa chất học	topic_life_19_science_knowledge	lx_life_geology	sn_life_geology	ex_life_19_11	
+19	Science & Knowledge	12	Geography	Địa lý học	topic_life_19_science_knowledge	lx_life_geography	sn_life_geography	ex_life_19_12	
+19	Science & Knowledge	13	Meteorology	Khí tượng học	topic_life_19_science_knowledge	lx_life_meteorology	sn_life_meteorology	ex_life_19_13	
+19	Science & Knowledge	14	Oceanography	Hải dương học	topic_life_19_science_knowledge	lx_life_oceanography	sn_life_oceanography	ex_life_19_14	
+19	Science & Knowledge	15	Engineering	Kỹ thuật	topic_life_19_science_knowledge	lx_life_engineering	sn_life_engineering	ex_life_19_15	
+19	Science & Knowledge	16	Architecture	Kiến trúc	topic_life_19_science_knowledge	lx_life_architecture	sn_life_architecture	ex_life_19_16	
+19	Science & Knowledge	17	Inventions	Phát minh	topic_life_19_science_knowledge	lx_life_inventions	sn_life_inventions	ex_life_19_17	
+19	Science & Knowledge	18	Scientific Experiments	Thí nghiệm khoa học	topic_life_19_science_knowledge	lx_life_scientific_experiments	sn_life_scientific_experiments	ex_life_19_18	
+19	Science & Knowledge	19	Research Methods	Phương pháp nghiên cứu	topic_life_19_science_knowledge	lx_life_research_methods	sn_life_research_methods	ex_life_19_19	ex_life_19_reading
+19	Science & Knowledge	20	Statistics	Thống kê	topic_life_19_science_knowledge	lx_life_statistics	sn_life_statistics	ex_life_19_20	
+19	Science & Knowledge	21	Logic	Logic học	topic_life_19_science_knowledge	lx_life_logic	sn_life_logic	ex_life_19_21	
+19	Science & Knowledge	22	Critical Thinking	Tư duy phản biện	topic_life_19_science_knowledge	lx_life_critical_thinking	sn_life_critical_thinking	ex_life_19_22	
+19	Science & Knowledge	23	Psychology	Tâm lý học	topic_life_19_science_knowledge	lx_life_psychology	sn_life_psychology	ex_life_19_23	
+19	Science & Knowledge	24	Sociology	Xã hội học	topic_life_19_science_knowledge	lx_life_sociology	sn_life_sociology	ex_life_19_24	
+19	Science & Knowledge	25	Anthropology	Nhân học	topic_life_19_science_knowledge	lx_life_anthropology	sn_life_anthropology	ex_life_19_25	
+20	Culture & History	1	World History	Lịch sử thế giới	topic_life_20_culture_history	lx_life_world_history	sn_life_world_history	ex_life_20_01	
+20	Culture & History	2	Ancient Civilizations	Văn minh cổ đại	topic_life_20_culture_history	lx_life_ancient_civilizations	sn_life_ancient_civilizations	ex_life_20_02	
+20	Culture & History	3	Medieval History	Lịch sử trung cổ	topic_life_20_culture_history	lx_life_medieval_history	sn_life_medieval_history	ex_life_20_03	
+20	Culture & History	4	Modern History	Lịch sử hiện đại	topic_life_20_culture_history	lx_life_modern_history	sn_life_modern_history	ex_life_20_04	
+20	Culture & History	5	Historical Events	Sự kiện lịch sử	topic_life_20_culture_history	lx_life_historical_events	sn_life_historical_events	ex_life_20_05	
+20	Culture & History	6	Famous People	Nhân vật nổi tiếng	topic_life_20_culture_history	lx_life_famous_people	sn_life_famous_people	ex_life_20_06	
+20	Culture & History	7	National Identity	Bản sắc dân tộc	topic_life_20_culture_history	lx_life_national_identity	sn_life_national_identity	ex_life_20_07	
+20	Culture & History	8	Cultural Traditions	Truyền thống văn hóa	topic_life_20_culture_history	lx_life_cultural_traditions	sn_life_cultural_traditions	ex_life_20_08	ex_life_20_reading
+20	Culture & History	9	Festivals	Lễ hội	topic_life_20_culture_history	lx_life_festivals	sn_life_festivals	ex_life_20_09	
+20	Culture & History	10	Holidays	Ngày lễ	topic_life_20_culture_history	lx_life_holidays	sn_life_holidays	ex_life_20_10	
+20	Culture & History	11	Traditional Clothing	Trang phục truyền thống	topic_life_20_culture_history	lx_life_traditional_clothing	sn_life_traditional_clothing	ex_life_20_11	
+20	Culture & History	12	Traditional Food	Ẩm thực truyền thống	topic_life_20_culture_history	lx_life_traditional_food	sn_life_traditional_food	ex_life_20_12	
+20	Culture & History	13	Family Traditions	Truyền thống gia đình	topic_life_20_culture_history	lx_life_family_traditions	sn_life_family_traditions	ex_life_20_13	
+20	Culture & History	14	Religion	Tôn giáo	topic_life_20_culture_history	lx_life_religion	sn_life_religion	ex_life_20_14	
+20	Culture & History	15	Beliefs	Niềm tin	topic_life_20_culture_history	lx_life_beliefs	sn_life_beliefs	ex_life_20_15	
+20	Culture & History	16	Philosophy	Triết học	topic_life_20_culture_history	lx_life_philosophy	sn_life_philosophy	ex_life_20_16	
+20	Culture & History	17	Literature	Văn học	topic_life_20_culture_history	lx_life_literature	sn_life_literature	ex_life_20_17	
+20	Culture & History	18	Mythology	Thần thoại	topic_life_20_culture_history	lx_life_mythology	sn_life_mythology	ex_life_20_18	
+20	Culture & History	19	Folklore	Văn hóa dân gian	topic_life_20_culture_history	lx_life_folklore	sn_life_folklore	ex_life_20_19	
+20	Culture & History	20	World Heritage	Di sản thế giới	topic_life_20_culture_history	lx_life_world_heritage	sn_life_world_heritage	ex_life_20_20	
+21	Law & Politics	1	Laws & Regulations	Luật pháp và quy định	topic_life_21_law_politics	lx_life_laws_and_regulations	sn_life_laws_and_regulations	ex_life_21_01	
+21	Law & Politics	2	Legal Rights	Quyền pháp lý	topic_life_21_law_politics	lx_life_legal_rights	sn_life_legal_rights	ex_life_21_02	
+21	Law & Politics	3	Human Rights	Nhân quyền	topic_life_21_law_politics	lx_life_human_rights	sn_life_human_rights	ex_life_21_03	
+21	Law & Politics	4	Responsibilities & Duties	Trách nhiệm và nghĩa vụ	topic_life_21_law_politics	lx_life_responsibilities_and_duties	sn_life_responsibilities_and_duties	ex_life_21_04	
+21	Law & Politics	5	Government	Chính phủ	topic_life_21_law_politics	lx_life_government	sn_life_government	ex_life_21_05	
+21	Law & Politics	6	Political Systems	Hệ thống chính trị	topic_life_21_law_politics	lx_life_political_systems	sn_life_political_systems	ex_life_21_06	
+21	Law & Politics	7	Elections	Bầu cử	topic_life_21_law_politics	lx_life_elections	sn_life_elections	ex_life_21_07	
+21	Law & Politics	8	Democracy	Dân chủ	topic_life_21_law_politics	lx_life_democracy	sn_life_democracy	ex_life_21_08	
+21	Law & Politics	9	Public Administration	Hành chính công	topic_life_21_law_politics	lx_life_public_administration	sn_life_public_administration	ex_life_21_09	
+21	Law & Politics	10	Police	Cảnh sát	topic_life_21_law_politics	lx_life_police	sn_life_police	ex_life_21_10	
+21	Law & Politics	11	Crime	Tội phạm	topic_life_21_law_politics	lx_life_crime	sn_life_crime	ex_life_21_11	
+21	Law & Politics	12	Criminal Investigation	Điều tra hình sự	topic_life_21_law_politics	lx_life_criminal_investigation	sn_life_criminal_investigation	ex_life_21_12	
+21	Law & Politics	13	Courts	Tòa án	topic_life_21_law_politics	lx_life_courts	sn_life_courts	ex_life_21_13	
+21	Law & Politics	14	Judges & Lawyers	Thẩm phán và luật sư	topic_life_21_law_politics	lx_life_judges_and_lawyers	sn_life_judges_and_lawyers	ex_life_21_14	
+21	Law & Politics	15	Trials	Phiên tòa	topic_life_21_law_politics	lx_life_trials	sn_life_trials	ex_life_21_15	
+21	Law & Politics	16	Contracts	Hợp đồng	topic_life_21_law_politics	lx_life_contracts	sn_life_contracts	ex_life_21_16	
+21	Law & Politics	17	Property Law	Luật tài sản	topic_life_21_law_politics	lx_life_property_law	sn_life_property_law	ex_life_21_17	
+21	Law & Politics	18	Family Law	Luật gia đình	topic_life_21_law_politics	lx_life_family_law	sn_life_family_law	ex_life_21_18	
+21	Law & Politics	19	Labor Law	Luật lao động	topic_life_21_law_politics	lx_life_labor_law	sn_life_labor_law	ex_life_21_19	
+21	Law & Politics	20	Immigration Law	Luật nhập cư	topic_life_21_law_politics	lx_life_immigration_law	sn_life_immigration_law	ex_life_21_20	
+21	Law & Politics	21	Consumer Protection	Bảo vệ người tiêu dùng	topic_life_21_law_politics	lx_life_consumer_protection	sn_life_consumer_protection	ex_life_21_21	ex_life_21_reading
+21	Law & Politics	22	Traffic Law	Luật giao thông	topic_life_21_law_politics	lx_life_traffic_law	sn_life_traffic_law	ex_life_21_22	
+22	Arts, Sports & Entertainment	1	Painting	Hội họa	topic_life_22_arts_sports_entertainment	lx_life_painting	sn_life_painting	ex_life_22_01	
+22	Arts, Sports & Entertainment	2	Drawing	Vẽ	topic_life_22_arts_sports_entertainment	lx_life_drawing	sn_life_drawing	ex_life_22_02	
+22	Arts, Sports & Entertainment	3	Sculpture	Điêu khắc	topic_life_22_arts_sports_entertainment	lx_life_sculpture	sn_life_sculpture	ex_life_22_03	
+22	Arts, Sports & Entertainment	4	Photography	Nhiếp ảnh	topic_life_22_arts_sports_entertainment	lx_life_photography	sn_life_photography	ex_life_22_04	
+22	Arts, Sports & Entertainment	5	Graphic Design	Thiết kế đồ họa	topic_life_22_arts_sports_entertainment	lx_life_graphic_design	sn_life_graphic_design	ex_life_22_05	
+22	Arts, Sports & Entertainment	6	Architecture	Kiến trúc	topic_life_22_arts_sports_entertainment	lx_life_architecture	sn_life_architecture	ex_life_22_06	
+22	Arts, Sports & Entertainment	7	Music	Âm nhạc	topic_life_22_arts_sports_entertainment	lx_life_music	sn_life_music	ex_life_22_07	
+22	Arts, Sports & Entertainment	8	Musical Instruments	Nhạc cụ	topic_life_22_arts_sports_entertainment	lx_life_musical_instruments	sn_life_musical_instruments	ex_life_22_08	
+22	Arts, Sports & Entertainment	9	Singing	Ca hát	topic_life_22_arts_sports_entertainment	lx_life_singing	sn_life_singing	ex_life_22_09	
+22	Arts, Sports & Entertainment	10	Dancing	Khiêu vũ	topic_life_22_arts_sports_entertainment	lx_life_dancing	sn_life_dancing	ex_life_22_10	
+22	Arts, Sports & Entertainment	11	Theater	Sân khấu	topic_life_22_arts_sports_entertainment	lx_life_theater	sn_life_theater	ex_life_22_11	
+22	Arts, Sports & Entertainment	12	Movies	Điện ảnh	topic_life_22_arts_sports_entertainment	lx_life_movies	sn_life_movies	ex_life_22_12	
+22	Arts, Sports & Entertainment	13	Television	Truyền hình	topic_life_22_arts_sports_entertainment	lx_life_television	sn_life_television	ex_life_22_13	
+22	Arts, Sports & Entertainment	14	Books & Novels	Sách và tiểu thuyết	topic_life_22_arts_sports_entertainment	lx_life_books_and_novels	sn_life_books_and_novels	ex_life_22_14	
+22	Arts, Sports & Entertainment	15	Poetry	Thơ ca	topic_life_22_arts_sports_entertainment	lx_life_poetry	sn_life_poetry	ex_life_22_15	
+22	Arts, Sports & Entertainment	16	Video Games	Trò chơi điện tử	topic_life_22_arts_sports_entertainment	lx_life_video_games	sn_life_video_games	ex_life_22_16	
+22	Arts, Sports & Entertainment	17	Board Games	Trò chơi bàn cờ	topic_life_22_arts_sports_entertainment	lx_life_board_games	sn_life_board_games	ex_life_22_17	
+22	Arts, Sports & Entertainment	18	Football	Bóng đá	topic_life_22_arts_sports_entertainment	lx_life_football	sn_life_football	ex_life_22_18	
+22	Arts, Sports & Entertainment	19	Basketball	Bóng rổ	topic_life_22_arts_sports_entertainment	lx_life_basketball	sn_life_basketball	ex_life_22_19	
+22	Arts, Sports & Entertainment	20	Volleyball	Bóng chuyền	topic_life_22_arts_sports_entertainment	lx_life_volleyball	sn_life_volleyball	ex_life_22_20	
+22	Arts, Sports & Entertainment	21	Swimming	Bơi lội	topic_life_22_arts_sports_entertainment	lx_life_swimming	sn_life_swimming	ex_life_22_21	ex_life_22_reading
+22	Arts, Sports & Entertainment	22	Running	Chạy bộ	topic_life_22_arts_sports_entertainment	lx_life_running	sn_life_running	ex_life_22_22	
+22	Arts, Sports & Entertainment	23	Cycling	Đạp xe	topic_life_22_arts_sports_entertainment	lx_life_cycling	sn_life_cycling	ex_life_22_23	
+22	Arts, Sports & Entertainment	24	Martial Arts	Võ thuật	topic_life_22_arts_sports_entertainment	lx_life_martial_arts	sn_life_martial_arts	ex_life_22_24	
+22	Arts, Sports & Entertainment	25	Gym & Fitness	Phòng tập và thể hình	topic_life_22_arts_sports_entertainment	lx_life_gym_and_fitness	sn_life_gym_and_fitness	ex_life_22_25	
+22	Arts, Sports & Entertainment	26	Outdoor Recreation	Giải trí ngoài trời	topic_life_22_arts_sports_entertainment	lx_life_outdoor_recreation	sn_life_outdoor_recreation	ex_life_22_26	
+22	Arts, Sports & Entertainment	27	Camping	Cắm trại	topic_life_22_arts_sports_entertainment	lx_life_camping	sn_life_camping	ex_life_22_27	
+22	Arts, Sports & Entertainment	28	Fishing	Câu cá	topic_life_22_arts_sports_entertainment	lx_life_fishing	sn_life_fishing	ex_life_22_28	
+23	Community & Public Services	1	Neighborhood	Khu phố	topic_life_23_community_public_services	lx_life_neighborhood	sn_life_neighborhood	ex_life_23_01	
+23	Community & Public Services	2	Community Centers	Trung tâm cộng đồng	topic_life_23_community_public_services	lx_life_community_centers	sn_life_community_centers	ex_life_23_02	ex_life_23_reading
+23	Community & Public Services	3	Public Parks	Công viên công cộng	topic_life_23_community_public_services	lx_life_public_parks	sn_life_public_parks	ex_life_23_03	
+23	Community & Public Services	4	Libraries	Thư viện	topic_life_23_community_public_services	lx_life_libraries	sn_life_libraries	ex_life_23_04	
+23	Community & Public Services	5	Museums	Bảo tàng	topic_life_23_community_public_services	lx_life_museums	sn_life_museums	ex_life_23_05	
+23	Community & Public Services	6	Hospitals	Bệnh viện	topic_life_23_community_public_services	lx_life_hospitals	sn_life_hospitals	ex_life_23_06	
+23	Community & Public Services	7	Schools	Trường học	topic_life_23_community_public_services	lx_life_schools	sn_life_schools	ex_life_23_07	
+23	Community & Public Services	8	Post Offices	Bưu điện	topic_life_23_community_public_services	lx_life_post_offices	sn_life_post_offices	ex_life_23_08	
+23	Community & Public Services	9	Banks	Ngân hàng	topic_life_23_community_public_services	lx_life_banks	sn_life_banks	ex_life_23_09	
+23	Community & Public Services	10	Police Stations	Đồn cảnh sát	topic_life_23_community_public_services	lx_life_police_stations	sn_life_police_stations	ex_life_23_10	
+23	Community & Public Services	11	Fire Stations	Trạm cứu hỏa	topic_life_23_community_public_services	lx_life_fire_stations	sn_life_fire_stations	ex_life_23_11	
+23	Community & Public Services	12	Emergency Services	Dịch vụ khẩn cấp	topic_life_23_community_public_services	lx_life_emergency_services	sn_life_emergency_services	ex_life_23_12	
+23	Community & Public Services	13	Public Transportation Services	Dịch vụ giao thông	topic_life_23_community_public_services	lx_life_public_transportation_services	sn_life_public_transportation_services	ex_life_23_13	
+23	Community & Public Services	14	Water Supply	Cung cấp nước	topic_life_23_community_public_services	lx_life_water_supply	sn_life_water_supply	ex_life_23_14	
+23	Community & Public Services	15	Electricity Supply	Cung cấp điện	topic_life_23_community_public_services	lx_life_electricity_supply	sn_life_electricity_supply	ex_life_23_15	
+23	Community & Public Services	16	Waste Collection	Thu gom rác	topic_life_23_community_public_services	lx_life_waste_collection	sn_life_waste_collection	ex_life_23_16	
+23	Community & Public Services	17	Public Housing	Nhà ở xã hội	topic_life_23_community_public_services	lx_life_public_housing	sn_life_public_housing	ex_life_23_17	
+23	Community & Public Services	18	Social Welfare	Phúc lợi xã hội	topic_life_23_community_public_services	lx_life_social_welfare	sn_life_social_welfare	ex_life_23_18	
+23	Community & Public Services	19	Volunteer Work	Hoạt động tình nguyện	topic_life_23_community_public_services	lx_life_volunteer_work	sn_life_volunteer_work	ex_life_23_19	
+23	Community & Public Services	20	Charity Organizations	Tổ chức từ thiện	topic_life_23_community_public_services	lx_life_charity_organizations	sn_life_charity_organizations	ex_life_23_20	
+24	Life Events	1	Birth	Sinh ra	topic_life_24_life_events	lx_life_birth	sn_life_birth	ex_life_24_01	
+24	Life Events	2	First Day at School	Ngày đầu đi học	topic_life_24_life_events	lx_life_first_day_at_school	sn_life_first_day_at_school	ex_life_24_02	
+24	Life Events	3	Making Friends	Kết bạn	topic_life_24_life_events	lx_life_making_friends	sn_life_making_friends	ex_life_24_03	
+24	Life Events	4	Graduation	Tốt nghiệp	topic_life_24_life_events	lx_life_graduation	sn_life_graduation	ex_life_24_04	
+24	Life Events	5	First Job	Công việc đầu tiên	topic_life_24_life_events	lx_life_first_job	sn_life_first_job	ex_life_24_05	
+24	Life Events	6	Moving Out	Ra ở riêng	topic_life_24_life_events	lx_life_moving_out	sn_life_moving_out	ex_life_24_06	
+24	Life Events	7	First Salary	Lương đầu tiên	topic_life_24_life_events	lx_life_first_salary	sn_life_first_salary	ex_life_24_07	
+24	Life Events	8	Falling in Love	Yêu	topic_life_24_life_events	lx_life_falling_in_love	sn_life_falling_in_love	ex_life_24_08	
+24	Life Events	9	Engagement	Đính hôn	topic_life_24_life_events	lx_life_engagement	sn_life_engagement	ex_life_24_09	
+24	Life Events	10	Marriage	Kết hôn	topic_life_24_life_events	lx_life_marriage	sn_life_marriage	ex_life_24_10	
+24	Life Events	11	Pregnancy	Mang thai	topic_life_24_life_events	lx_life_pregnancy	sn_life_pregnancy	ex_life_24_11	
+24	Life Events	12	Having a Baby	Sinh con	topic_life_24_life_events	lx_life_having_a_baby	sn_life_having_a_baby	ex_life_24_12	
+24	Life Events	13	Buying a House	Mua nhà	topic_life_24_life_events	lx_life_buying_a_house	sn_life_buying_a_house	ex_life_24_13	
+24	Life Events	14	Starting a Business	Khởi nghiệp	topic_life_24_life_events	lx_life_starting_a_business	sn_life_starting_a_business	ex_life_24_14	
+24	Life Events	15	Changing Careers	Đổi nghề	topic_life_24_life_events	lx_life_changing_careers	sn_life_changing_careers	ex_life_24_15	
+24	Life Events	16	Losing a Job	Mất việc	topic_life_24_life_events	lx_life_losing_a_job	sn_life_losing_a_job	ex_life_24_16	
+24	Life Events	17	Moving to Another Country	Chuyển sang nước khác	topic_life_24_life_events	lx_life_moving_to_another_country	sn_life_moving_to_another_country	ex_life_24_17	
+24	Life Events	18	Illness	Bệnh tật	topic_life_24_life_events	lx_life_illness	sn_life_illness	ex_life_24_18	
+24	Life Events	19	Accidents	Tai nạn	topic_life_24_life_events	lx_life_accidents	sn_life_accidents	ex_life_24_19	
+24	Life Events	20	Financial Problems	Khó khăn tài chính	topic_life_24_life_events	lx_life_financial_problems	sn_life_financial_problems	ex_life_24_20	
+24	Life Events	21	Family Conflicts	Mâu thuẫn gia đình	topic_life_24_life_events	lx_life_family_conflicts	sn_life_family_conflicts	ex_life_24_21	
+24	Life Events	22	Divorce	Ly hôn	topic_life_24_life_events	lx_life_divorce	sn_life_divorce	ex_life_24_22	
+24	Life Events	23	Retirement	Nghỉ hưu	topic_life_24_life_events	lx_life_retirement	sn_life_retirement	ex_life_24_23	ex_life_24_reading
+24	Life Events	24	Losing Loved Ones	Mất người thân	topic_life_24_life_events	lx_life_losing_loved_ones	sn_life_losing_loved_ones	ex_life_24_24	
+24	Life Events	25	Death & Funerals	Cái chết và tang lễ	topic_life_24_life_events	lx_life_death_and_funerals	sn_life_death_and_funerals	ex_life_24_25	
+25	Aging & Later Life	1	Aging Process	Quá trình lão hóa	topic_life_25_aging_later_life	lx_life_aging_process	sn_life_aging_process	ex_life_25_01	
+25	Aging & Later Life	2	Physical Changes	Thay đổi thể chất	topic_life_25_aging_later_life	lx_life_physical_changes	sn_life_physical_changes	ex_life_25_02	
+25	Aging & Later Life	3	Memory & Cognitive Decline	Trí nhớ và suy giảm nhận thức	topic_life_25_aging_later_life	lx_life_memory_and_cognitive_decline	sn_life_memory_and_cognitive_decline	ex_life_25_03	
+25	Aging & Later Life	4	Elderly Healthcare	Chăm sóc sức khỏe người cao tuổi	topic_life_25_aging_later_life	lx_life_elderly_healthcare	sn_life_elderly_healthcare	ex_life_25_04	
+25	Aging & Later Life	5	Chronic Diseases	Bệnh mãn tính	topic_life_25_aging_later_life	lx_life_chronic_diseases	sn_life_chronic_diseases	ex_life_25_05	
+25	Aging & Later Life	6	Mobility Problems	Khó khăn vận động	topic_life_25_aging_later_life	lx_life_mobility_problems	sn_life_mobility_problems	ex_life_25_06	
+25	Aging & Later Life	7	Retirement Life	Cuộc sống nghỉ hưu	topic_life_25_aging_later_life	lx_life_retirement_life	sn_life_retirement_life	ex_life_25_07	
+25	Aging & Later Life	8	Retirement Income	Thu nhập hưu trí	topic_life_25_aging_later_life	lx_life_retirement_income	sn_life_retirement_income	ex_life_25_08	
+25	Aging & Later Life	9	Pension Systems	Hệ thống lương hưu	topic_life_25_aging_later_life	lx_life_pension_systems	sn_life_pension_systems	ex_life_25_09	
+25	Aging & Later Life	10	Grandparenting	Vai trò ông bà	topic_life_25_aging_later_life	lx_life_grandparenting	sn_life_grandparenting	ex_life_25_10	
+25	Aging & Later Life	11	Senior Hobbies	Sở thích người cao tuổi	topic_life_25_aging_later_life	lx_life_senior_hobbies	sn_life_senior_hobbies	ex_life_25_11	
+25	Aging & Later Life	12	Elderly Social Activities	Hoạt động xã hội	topic_life_25_aging_later_life	lx_life_elderly_social_activities	sn_life_elderly_social_activities	ex_life_25_12	
+25	Aging & Later Life	13	Assisted Living	Nhà ở hỗ trợ người cao tuổi	topic_life_25_aging_later_life	lx_life_assisted_living	sn_life_assisted_living	ex_life_25_13	ex_life_25_reading
+25	Aging & Later Life	14	Nursing Homes	Viện dưỡng lão	topic_life_25_aging_later_life	lx_life_nursing_homes	sn_life_nursing_homes	ex_life_25_14	
+25	Aging & Later Life	15	Elderly Caregiving	Chăm sóc người già	topic_life_25_aging_later_life	lx_life_elderly_caregiving	sn_life_elderly_caregiving	ex_life_25_15	
+25	Aging & Later Life	16	End-of-Life Care	Chăm sóc cuối đời	topic_life_25_aging_later_life	lx_life_end_of_life_care	sn_life_end_of_life_care	ex_life_25_16	
+25	Aging & Later Life	17	Palliative Care	Chăm sóc giảm nhẹ	topic_life_25_aging_later_life	lx_life_palliative_care	sn_life_palliative_care	ex_life_25_17	
+25	Aging & Later Life	18	Wills & Inheritance	Di chúc và thừa kế	topic_life_25_aging_later_life	lx_life_wills_and_inheritance	sn_life_wills_and_inheritance	ex_life_25_18	
+25	Aging & Later Life	19	Funeral Arrangements	Tổ chức tang lễ	topic_life_25_aging_later_life	lx_life_funeral_arrangements	sn_life_funeral_arrangements	ex_life_25_19	
+25	Aging & Later Life	20	Grief & Bereavement	Đau buồn và mất mát	topic_life_25_aging_later_life	lx_life_grief_and_bereavement	sn_life_grief_and_bereavement	ex_life_25_20	

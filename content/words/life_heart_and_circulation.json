@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_heart_and_circulation",
+  "text": "heart and circulation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_heart_and_circulation",
+      "pos": "noun",
+      "definition": "The organ that pumps blood and the movement of blood through the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_05",
+          "sentence": "The wall chart on heart and circulation shows how blood passes through the heart.",
+          "target": "heart and circulation",
+          "ipa": "ðə wˈɔːl tʃˈɑːɹt ˌɔn hˈɑːɹt ænd sˌɜːkjʊlˈeɪʃən ʃˈoʊz hˌaʊ blˈʌd pˈæsᵻz θɹuː ðə hˈɑːɹt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈɑːɹt ænd sˌɜːkjʊlˈeɪʃən/"
+}

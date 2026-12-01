@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_independence",
+  "text": "independence",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_independence",
+      "pos": "noun",
+      "definition": "The ability or freedom to act without relying on others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_20",
+          "sentence": "Doing her own laundry and keeping a budget gave her more independence.",
+          "target": "independence",
+          "ipa": "dˌuːɪŋ hɜːɹ ˈoʊn lˈɔːndɹi ænd kˈiːpɪŋ ɐ bˈʌdʒɪt ɡˈeɪv hɜː mˈɔːɹ ˌɪndᵻpˈɛndəns."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪndᵻpˈɛndəns/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_digital_privacy",
+  "text": "digital privacy",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_digital_privacy",
+      "pos": "noun",
+      "definition": "Control over how personal information is collected, used, and shared electronically",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_20",
+          "sentence": "Before accepting the settings, she read the digital privacy notice to see how her data would be used.",
+          "target": "digital privacy",
+          "ipa": "bᵻfˌɔːɹ ɐksˈɛptɪŋ ðə sˈɛɾɪŋz, ʃiː ɹˈiːd ðə dˈɪdʒɪɾəl pɹˈaɪvəsi nˈoʊɾɪs tə sˈiː hˌaʊ hɜː dˈeɪɾə wʊd biː jˈuːzd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɪdʒɪɾəl pɹˈaɪvəsi/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_clothing",
+  "text": "baby clothing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_clothing",
+      "pos": "noun",
+      "definition": "Clothes designed for infants",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_15",
+          "sentence": "We sorted the baby clothing by size because some of the tiny shirts no longer fit.",
+          "target": "baby clothing",
+          "ipa": "wiː sˈɔːɹɾᵻd ðə bˈeɪbi klˈoʊðɪŋ baɪ sˈaɪz bɪkˈʌz sˌʌm ʌvðə tˈaɪni ʃˈɜːts nˌoʊ lˈɑːŋɡɚ fˈɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi klˈoʊðɪŋ/"
+}

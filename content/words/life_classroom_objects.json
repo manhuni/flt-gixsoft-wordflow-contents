@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_classroom_objects",
+  "text": "classroom objects",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_classroom_objects",
+      "pos": "noun",
+      "definition": "Items commonly used in a room where students learn",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_03",
+          "sentence": "The teacher asked the children to point to classroom objects such as a chair and a book.",
+          "target": "classroom objects",
+          "ipa": "ðə tˈiːtʃɚɹ ˈæskt ðə tʃˈɪldɹən tə pˈɔɪnt tə klˈæsɹuːm ˈɑːbdʒɛkts sˈʌtʃ ɐz ɐ tʃˈɛɹ ænd ɐ bˈʊk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/klˈæsɹuːm ˈɑːbdʒɛkts/"
+}

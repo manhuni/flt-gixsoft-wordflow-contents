@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_assisted_living",
+  "text": "assisted living",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_assisted_living",
+      "pos": "noun",
+      "definition": "Housing that combines personal living space with help with daily tasks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_13",
+          "sentence": "They considered assisted living because he wanted his own room and help with meals.",
+          "target": "assisted living",
+          "ipa": "ðeɪ kənsˈɪdɚd ɐsˈɪstᵻd lˈɪvɪŋ bɪkˈʌz hiː wˈɔntᵻd hɪz ˈoʊn ɹˈuːm ænd hˈɛlp wɪð mˈiːlz."
+        },
+        {
+          "id": "ex_life_25_reading",
+          "sentence": "When the family began discussing assisted living, Sam asked his grandfather which routines mattered most to him. His grandfather wanted to keep making his own breakfast even if he accepted help with laundry. That distinction gave the family a clearer idea of what kind of housing to look for.",
+          "target": "assisted living",
+          "ipa": "wˌɛn ðə fˈæmɪli bɪɡˈæn dɪskˈʌsɪŋ ɐsˈɪstᵻd lˈɪvɪŋ, sˈæm ˈæskt hɪz ɡɹˈændfɑːðɚ wˌɪtʃ ɹuːtˈiːnz mˈæɾɚd mˈoʊst tə hˌɪm. hɪz ɡɹˈændfɑːðɚ wˈɔntᵻd tə kˈiːp mˌeɪkɪŋ hɪz ˈoʊn bɹˈɛkfəst ˈiːvən ɪf hiː ɐksˈɛptᵻd hˈɛlp wɪð lˈɔːndɹi. ðæt dɪstˈɪŋkʃən ɡˈeɪv ðə fˈæmɪli ɐ klˈɪɹɚɹ aɪdˈiə ʌv wʌt kˈaɪnd ʌv hˈaʊzɪŋ tə lˈʊk fɔːɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɐsˈɪstᵻd lˈɪvɪŋ/"
+}

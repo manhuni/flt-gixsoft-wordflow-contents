@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_conflict_resolution",
+  "text": "conflict resolution",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_conflict_resolution",
+      "pos": "noun",
+      "definition": "Working through disagreements to find an acceptable outcome",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_23",
+          "sentence": "For the conflict resolution, the team agreed to work out what each side needed first.",
+          "target": "conflict resolution",
+          "ipa": "fɚðə kˈɑːnflɪkt ɹˌɛzəlˈuːʃən, ðə tˈiːm ɐɡɹˈiːd tə wˈɜːk ˈaʊt wʌt ˈiːtʃ sˈaɪd nˈiːdᵻd fˈɜːst."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɑːnflɪkt ɹˌɛzəlˈuːʃən/"
+}

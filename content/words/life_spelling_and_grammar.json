@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_spelling_and_grammar",
+  "text": "spelling and grammar",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_spelling_and_grammar",
+      "pos": "noun",
+      "definition": "The rules for writing words and putting them together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_09",
+          "sentence": "The editor checked spelling and grammar before the class printed its newsletter.",
+          "target": "spelling and grammar",
+          "ipa": "ðɪ ˈɛdɪɾɚ tʃˈɛkt spˈɛlɪŋ ænd ɡɹˈæmɚ bᵻfˌɔːɹ ðə klˈæs pɹˈɪntᵻd ɪts nˈuːzlɛɾɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/spˈɛlɪŋ ænd ɡɹˈæmɚ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_teachers_and_classmates",
+  "text": "teachers and classmates",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_teachers_and_classmates",
+      "pos": "noun",
+      "definition": "People who teach a class and the students in it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_04",
+          "sentence": "On the first day, the children learned the names of their teachers and classmates.",
+          "target": "teachers and classmates",
+          "ipa": "ɔnðə fˈɜːst dˈeɪ, ðə tʃˈɪldɹən lˈɜːnd ðə nˈeɪmz ʌv ðɛɹ tˈiːtʃɚz ænd klˈæsmeɪts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈiːtʃɚz ænd klˈæsmeɪts/"
+}

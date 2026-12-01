@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_meetings",
+  "text": "meetings",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_meetings",
+      "pos": "noun",
+      "definition": "Arranged gatherings for discussion or decisions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_13",
+          "sentence": "The project manager sends an agenda before important meetings.",
+          "target": "meetings",
+          "ipa": "ðə pɹˈɑːdʒɛkt mˈænɪdʒɚ sˈɛndz ɐn ɐdʒˈɛndə bᵻfˌɔːɹ ɪmpˈɔːɹtənt mˈiːɾɪŋz."
+        },
+        {
+          "id": "ex_life_11_reading",
+          "sentence": "Our manager introduced shorter meetings and sent the questions out in advance. People could add notes if they were unable to attend. At the end of each call, one person read back what we had decided and who would take the next step.",
+          "target": "meetings",
+          "ipa": "ˌaʊɚ mˈænɪdʒɚɹ ˌɪntɹədˈuːst ʃˈɔːɹɾɚ mˈiːɾɪŋz ænd sˈɛnt ðə kwˈɛstʃənz ˈaʊt ɪn ɐdvˈæns. pˈiːpəl kʊd ˈæd nˈoʊts ɪf ðeɪ wɜːɹ ʌnˈeɪbəl tʊ ɐtˈɛnd. æt ðɪ ˈɛnd ʌv ˈiːtʃ kˈɔːl, wˈʌn pˈɜːsən ɹˈiːd bˈæk wʌt wiː hæd dᵻsˈaɪdᵻd ænd hˌuː wʊd tˈeɪk ðə nˈɛkst stˈɛp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈiːɾɪŋz/"
+}

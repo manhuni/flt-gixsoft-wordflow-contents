@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_household_responsibilities",
+  "text": "household responsibilities",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_household_responsibilities",
+      "pos": "noun",
+      "definition": "Tasks needed to run and care for a home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_06",
+          "sentence": "They made a chart of household responsibilities so everyone knew when to clean the kitchen.",
+          "target": "household responsibilities",
+          "ipa": "ðeɪ mˌeɪd ɐ tʃˈɑːɹt ʌv hˈaʊshoʊld ɹᵻspˌɑːnsəbˈɪlᵻɾiz sˌoʊ ˈɛvɹɪwˌʌn nˈuː wɛn tə klˈiːn ðə kˈɪtʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈaʊshoʊld ɹᵻspˌɑːnsəbˈɪlᵻɾiz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_deposits_and_withdrawals",
+  "text": "deposits and withdrawals",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_deposits_and_withdrawals",
+      "pos": "noun",
+      "definition": "Amounts put into an account or taken out of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_05",
+          "sentence": "The statement lists deposits and withdrawals in date order.",
+          "target": "deposits and withdrawals",
+          "ipa": "ðə stˈeɪtmənt lˈɪsts dᵻpˈɑːzɪts ænd wɪθdɹˈɔːlz ɪn dˈeɪt ˈɔːɹdɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dᵻpˈɑːzɪts ænd wɪθdɹˈɔːlz/"
+}

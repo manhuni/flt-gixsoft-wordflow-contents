@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_traffic_jams",
+  "text": "traffic jams",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_traffic_jams",
+      "pos": "noun",
+      "definition": "Situations in which heavy traffic slows or stops movement",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_24",
+          "sentence": "The bus lane kept moving even when traffic jams blocked the car lanes.",
+          "target": "traffic jams",
+          "ipa": "ðə bˈʌs lˈeɪn kˈɛpt mˈuːvɪŋ ˈiːvən wɛn tɹˈæfɪk dʒˈæmz blˈɑːkt ðə kˈɑːɹ lˈeɪnz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈæfɪk dʒˈæmz/"
+}

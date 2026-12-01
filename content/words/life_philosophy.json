@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_philosophy",
+  "text": "philosophy",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_philosophy",
+      "pos": "noun",
+      "definition": "Systematic reflection on questions about knowledge, existence, and values",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_16",
+          "sentence": "Our discussion of philosophy began with what it means to act fairly.",
+          "target": "philosophy",
+          "ipa": "ˌaʊɚ dɪskˈʌʃən ʌv fɪlˈɑːsəfi bɪɡˈæn wɪð wʌt ɪt mˈiːnz tʊ ˈækt fˈɛɹli."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪlˈɑːsəfi/"
+}

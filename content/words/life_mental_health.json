@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_mental_health",
+  "text": "mental health",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence",
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_mental_health",
+      "pos": "noun",
+      "definition": "Emotional, psychological, and social well-being",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_23",
+          "sentence": "The school counselor ran a session on mental health and where students could seek support.",
+          "target": "mental health",
+          "ipa": "ðə skˈuːl kˈaʊnsəlɚ ɹˈæn ɐ sˈɛʃən ˌɔn mˈɛntəl hˈɛlθ ænd wˌɛɹ stˈuːdənts kʊd sˈiːk səpˈɔːɹt."
+        },
+        {
+          "id": "ex_life_10_24",
+          "sentence": "The workshop on mental health gave participants a list of local support options.",
+          "target": "mental health",
+          "ipa": "ðə wˈɜːkʃɑːp ˌɔn mˈɛntəl hˈɛlθ ɡˈeɪv pɑːɹtˈɪsɪpənts ɐ lˈɪst ʌv lˈoʊkəl səpˈɔːɹt ˈɑːpʃənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈɛntəl hˈɛlθ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_plants_and_flowers",
+  "text": "plants and flowers",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_plants_and_flowers",
+      "pos": "noun",
+      "definition": "Organisms that usually grow in place and their reproductive structures",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_09",
+          "sentence": "Our guide identified the plants and flowers growing beside the stream.",
+          "target": "plants and flowers",
+          "ipa": "ˌaʊɚ ɡˈaɪd aɪdˈɛntᵻfˌaɪd ðə plˈænts ænd flˈaʊɚz ɡɹˈoʊɪŋ bᵻsˌaɪd ðə stɹˈiːm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/plˈænts ænd flˈaʊɚz/"
+}

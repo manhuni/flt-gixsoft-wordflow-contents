@@ -1,5 +1,7 @@
 """Validate editable WordFlow content or generate the next live pack."""
 from argparse import ArgumentParser
+from collections import Counter
+from csv import DictReader
 import json
 from pathlib import Path
 import re
@@ -26,6 +28,47 @@ def read(path):
         return json.loads(path.read_text(encoding="utf-8"))
     except (ValueError, OSError) as error:
         raise ValueError(f"{path.relative_to(ROOT)}: {error}") from error
+
+
+def validate_life_topics(corpus):
+    """Check that every outline entry still resolves to complete offline content."""
+    topics = {topic["id"]: topic for topic in corpus["topics"]}
+    words = {word["id"]: word for word in corpus["lexemes"]}
+    senses = {sense["id"]: sense for sense in corpus["senses"]}
+    examples = {example["id"]: example for example in corpus["examples"]}
+    translations = {(entry["sense_id"], entry["locale"], entry["text"])
+                    for entry in corpus["translations"]}
+    connected = {edge[key] for edge in corpus["relations"]
+                 for key in ("source_sense_id", "target_sense_id")}
+    with (CONTENT / "life-topic-coverage.tsv").open(encoding="utf-8", newline="") as source:
+        rows = list(DictReader(source, delimiter="\t"))
+    expected = (20, 20, 20, 25, 25, 25, 25, 25, 30, 30, 28, 25, 22,
+                26, 26, 24, 26, 27, 25, 20, 22, 28, 20, 25, 20)
+    positions = {(int(row["chapter"]), int(row["position"])) for row in rows}
+    required = {(chapter, position)
+                for chapter, count in enumerate(expected, 1)
+                for position in range(1, count + 1)}
+    if positions != required or len(rows) != len(positions):
+        raise ValueError("Life topic coverage must contain all 609 unique outline positions")
+    readings = Counter()
+    for row in rows:
+        word = words[row["lexeme_id"]]
+        sense = senses[row["sense_id"]]
+        example = examples[row["example_id"]]
+        topic = topics[row["topic_id"]]
+        if (topic["name"] != row["chapter_title"] or topic["id"] not in word["topic_ids"]
+                or sense["lexeme_id"] != word["id"] or example["sense_id"] != sense["id"]
+                or not word.get("ipa") or not example.get("ipa") or sense["id"] not in connected
+                or (sense["id"], "vi", row["translation_vi"]) not in translations):
+            raise ValueError(f"{row['outline_term']}: incomplete life topic content")
+        if row["reading_id"]:
+            reading = examples[row["reading_id"]]
+            if (reading["sense_id"] != sense["id"] or not reading.get("ipa")
+                    or len(reading["sentence"].split()) < 30):
+                raise ValueError(f"{row['outline_term']}: incomplete reading context")
+            readings[int(row["chapter"])] += 1
+    if any(readings[chapter] < 1 for chapter in range(1, len(expected) + 1)):
+        raise ValueError("Every life chapter requires a reading with IPA")
 
 
 def assemble(version):
@@ -83,6 +126,7 @@ def assemble(version):
             raise ValueError(f"{edge['id']}: unsupported link type or weight outside 0–1")
         if edge.get("tier", "free") not in {"free", "premium"}:
             raise ValueError(f"{edge['id']}: invalid tier")
+    validate_life_topics(corpus)
     return corpus
 
 

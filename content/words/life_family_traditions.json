@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_family_traditions",
+  "text": "family traditions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage",
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_traditions",
+      "pos": "noun",
+      "definition": "Customs passed down or repeated within a family",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_03",
+          "sentence": "One of their family traditions is to make the same orange cake every winter.",
+          "target": "family traditions",
+          "ipa": "wˈʌn ʌv ðɛɹ fˈæmɪli tɹɐdˈɪʃənz ɪz tə mˌeɪk ðə sˈeɪm ˈɔɹɪndʒ kˈeɪk ˈɛvɹi wˈɪntɚ."
+        },
+        {
+          "id": "ex_life_20_13",
+          "sentence": "One of our family traditions is to tell the same story whenever the whole family gathers.",
+          "target": "family traditions",
+          "ipa": "wˈʌn ʌv ˌaʊɚ fˈæmɪli tɹɐdˈɪʃənz ɪz tə tˈɛl ðə sˈeɪm stˈɔːɹi wɛnˌɛvɚ ðə hˈoʊl fˈæmɪli ɡˈæðɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli tɹɐdˈɪʃənz/"
+}

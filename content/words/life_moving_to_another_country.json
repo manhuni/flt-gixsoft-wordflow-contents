@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_moving_to_another_country",
+  "text": "moving to another country",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_moving_to_another_country",
+      "pos": "noun",
+      "definition": "Leaving one country to live in another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_17",
+          "sentence": "Before moving to another country, they gathered records they might need after arriving.",
+          "target": "moving to another country",
+          "ipa": "bᵻfˌɔːɹ mˈuːvɪŋ tʊ ɐnˈʌðɚ kˈʌntɹi, ðeɪ ɡˈæðɚd ɹˈɛkɚdz ðeɪ mˌaɪt nˈiːd ˈæftɚɹ ɚɹˈaɪvɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈuːvɪŋ tʊ ɐnˈʌðɚ kˈʌntɹi/"
+}

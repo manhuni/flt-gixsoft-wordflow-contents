@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_writing_skills",
+  "text": "writing skills",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_writing_skills",
+      "pos": "noun",
+      "definition": "Abilities used to communicate clearly in writing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_08",
+          "sentence": "Keeping a journal helped him develop his writing skills.",
+          "target": "writing skills",
+          "ipa": "kˈiːpɪŋ ɐ dʒˈɜːnəl hˈɛlpt hˌɪm dɪvˈɛləp hɪz ɹˈaɪɾɪŋ skˈɪlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈaɪɾɪŋ skˈɪlz/"
+}

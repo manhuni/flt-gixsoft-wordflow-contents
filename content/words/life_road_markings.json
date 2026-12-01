@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_road_markings",
+  "text": "road markings",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_road_markings",
+      "pos": "noun",
+      "definition": "Lines and symbols painted on the road surface",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_04",
+          "sentence": "Fresh road markings made it easier to see where the bus lane began.",
+          "target": "road markings",
+          "ipa": "fɹˈɛʃ ɹˈoʊd mˈɑːɹkɪŋz mˌeɪd ɪɾ ˈiːziɚ tə sˈiː wˌɛɹ ðə bˈʌs lˈeɪn bɪɡˈæn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈoʊd mˈɑːɹkɪŋz/"
+}

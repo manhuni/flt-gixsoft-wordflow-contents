@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_local_transportation",
+  "text": "local transportation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_local_transportation",
+      "pos": "noun",
+      "definition": "Ways of getting around within an area",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_16",
+          "sentence": "We asked about local transportation so we could visit the market without hiring a car.",
+          "target": "local transportation",
+          "ipa": "wiː ˈæskt ɐbˌaʊt lˈoʊkəl tɹænspɔːɹtˈeɪʃən sˌoʊ wiː kʊd vˈɪzɪt ðə mˈɑːɹkɪt wɪðˌaʊt hˈaɪɚɹɪŋ ɐ kˈɑːɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈoʊkəl tɹænspɔːɹtˈeɪʃən/"
+}

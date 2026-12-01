@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_famous_people",
+  "text": "famous people",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_famous_people",
+      "pos": "noun",
+      "definition": "People widely known for their actions, achievements, or roles",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_06",
+          "sentence": "The guide to famous people includes lesser-known people whose work had lasting effects.",
+          "target": "famous people",
+          "ipa": "ðə ɡˈaɪd tə fˈeɪməs pˈiːpəl ɪŋklˈuːdz lˈɛsɚnˈoʊn pˈiːpəl hˌuːz wˈɜːk hæd lˈæstɪŋ ɪfˈɛkts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈeɪməs pˈiːpəl/"
+}

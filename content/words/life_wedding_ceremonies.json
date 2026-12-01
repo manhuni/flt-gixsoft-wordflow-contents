@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_wedding_ceremonies",
+  "text": "wedding ceremonies",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_wedding_ceremonies",
+      "pos": "noun",
+      "definition": "Formal events at which people get married",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_09",
+          "sentence": "The exhibition compares wedding ceremonies from several countries and communities.",
+          "target": "wedding ceremonies",
+          "ipa": "ðɪ ɛksɪbˈɪʃən kəmpˈɛɹz wˈɛdɪŋ sˈɛɹᵻməniz fɹʌm sˈɛvɹəl kˈʌntɹiz ænd kəmjˈuːnᵻɾiz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈɛdɪŋ sˈɛɹᵻməniz/"
+}

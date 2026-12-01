@@ -1111,5 +1111,4156 @@
     "locale": "de",
     "text": "Kronendach",
     "rank": 1
+  },
+  {
+    "id": "tr_sn_life_pregnancy_vi_1",
+    "sense_id": "sn_life_pregnancy",
+    "locale": "vi",
+    "text": "Mang thai",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_prenatal_development_vi_1",
+    "sense_id": "sn_life_prenatal_development",
+    "locale": "vi",
+    "text": "Sự phát triển thai nhi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_childbirth_vi_1",
+    "sense_id": "sn_life_childbirth",
+    "locale": "vi",
+    "text": "Sinh nở",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_newborn_babies_vi_1",
+    "sense_id": "sn_life_newborn_babies",
+    "locale": "vi",
+    "text": "Trẻ sơ sinh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_body_parts_vi_1",
+    "sense_id": "sn_life_baby_body_parts",
+    "locale": "vi",
+    "text": "Các bộ phận cơ thể trẻ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_senses_vi_1",
+    "sense_id": "sn_life_baby_senses",
+    "locale": "vi",
+    "text": "Các giác quan",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_reflexes_vi_1",
+    "sense_id": "sn_life_baby_reflexes",
+    "locale": "vi",
+    "text": "Phản xạ tự nhiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_breastfeeding_vi_1",
+    "sense_id": "sn_life_breastfeeding",
+    "locale": "vi",
+    "text": "Nuôi con bằng sữa mẹ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bottle_feeding_vi_1",
+    "sense_id": "sn_life_bottle_feeding",
+    "locale": "vi",
+    "text": "Bú bình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_food_vi_1",
+    "sense_id": "sn_life_baby_food",
+    "locale": "vi",
+    "text": "Thức ăn trẻ em",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_diapers_and_nappy_changing_vi_1",
+    "sense_id": "sn_life_diapers_and_nappy_changing",
+    "locale": "vi",
+    "text": "Tã và thay tã",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_bathing_vi_1",
+    "sense_id": "sn_life_baby_bathing",
+    "locale": "vi",
+    "text": "Tắm cho trẻ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_sleep_vi_1",
+    "sense_id": "sn_life_baby_sleep",
+    "locale": "vi",
+    "text": "Giấc ngủ trẻ sơ sinh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_crying_and_comforting_vi_1",
+    "sense_id": "sn_life_crying_and_comforting",
+    "locale": "vi",
+    "text": "Khóc và dỗ dành",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_clothing_vi_1",
+    "sense_id": "sn_life_baby_clothing",
+    "locale": "vi",
+    "text": "Quần áo trẻ sơ sinh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_toys_vi_1",
+    "sense_id": "sn_life_baby_toys",
+    "locale": "vi",
+    "text": "Đồ chơi trẻ em",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_safety_vi_1",
+    "sense_id": "sn_life_baby_safety",
+    "locale": "vi",
+    "text": "An toàn cho trẻ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_health_vi_1",
+    "sense_id": "sn_life_baby_health",
+    "locale": "vi",
+    "text": "Sức khỏe trẻ sơ sinh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_vaccination_vi_1",
+    "sense_id": "sn_life_vaccination",
+    "locale": "vi",
+    "text": "Tiêm chủng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_baby_development_vi_1",
+    "sense_id": "sn_life_baby_development",
+    "locale": "vi",
+    "text": "Phát triển thể chất và trí tuệ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_learning_to_walk_vi_1",
+    "sense_id": "sn_life_learning_to_walk",
+    "locale": "vi",
+    "text": "Học đi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_learning_to_talk_vi_1",
+    "sense_id": "sn_life_learning_to_talk",
+    "locale": "vi",
+    "text": "Học nói",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_first_words_vi_1",
+    "sense_id": "sn_life_first_words",
+    "locale": "vi",
+    "text": "Những từ đầu tiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_body_movement_vi_1",
+    "sense_id": "sn_life_body_movement",
+    "locale": "vi",
+    "text": "Vận động cơ thể",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_hand_coordination_vi_1",
+    "sense_id": "sn_life_hand_coordination",
+    "locale": "vi",
+    "text": "Phối hợp tay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_toilet_training_vi_1",
+    "sense_id": "sn_life_toilet_training",
+    "locale": "vi",
+    "text": "Tập đi vệ sinh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_eating_habits_vi_1",
+    "sense_id": "sn_life_eating_habits",
+    "locale": "vi",
+    "text": "Thói quen ăn uống",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_playing_with_toys_vi_1",
+    "sense_id": "sn_life_playing_with_toys",
+    "locale": "vi",
+    "text": "Chơi đồ chơi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_drawing_and_coloring_vi_1",
+    "sense_id": "sn_life_drawing_and_coloring",
+    "locale": "vi",
+    "text": "Vẽ và tô màu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_basic_shapes_vi_1",
+    "sense_id": "sn_life_basic_shapes",
+    "locale": "vi",
+    "text": "Hình dạng cơ bản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_basic_colors_vi_1",
+    "sense_id": "sn_life_basic_colors",
+    "locale": "vi",
+    "text": "Màu sắc cơ bản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_numbers_and_counting_vi_1",
+    "sense_id": "sn_life_numbers_and_counting",
+    "locale": "vi",
+    "text": "Số và đếm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_animals_and_sounds_vi_1",
+    "sense_id": "sn_life_animals_and_sounds",
+    "locale": "vi",
+    "text": "Động vật và tiếng kêu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_recognition_vi_1",
+    "sense_id": "sn_life_family_recognition",
+    "locale": "vi",
+    "text": "Nhận biết người thân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_basic_emotions_vi_1",
+    "sense_id": "sn_life_basic_emotions",
+    "locale": "vi",
+    "text": "Cảm xúc cơ bản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_tantrums_vi_1",
+    "sense_id": "sn_life_tantrums",
+    "locale": "vi",
+    "text": "Cơn giận dữ của trẻ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_sharing_and_taking_turns_vi_1",
+    "sense_id": "sn_life_sharing_and_taking_turns",
+    "locale": "vi",
+    "text": "Chia sẻ và thay phiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_childhood_fears_vi_1",
+    "sense_id": "sn_life_childhood_fears",
+    "locale": "vi",
+    "text": "Nỗi sợ của trẻ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_simple_instructions_vi_1",
+    "sense_id": "sn_life_simple_instructions",
+    "locale": "vi",
+    "text": "Hướng dẫn đơn giản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_exploring_the_environment_vi_1",
+    "sense_id": "sn_life_exploring_the_environment",
+    "locale": "vi",
+    "text": "Khám phá môi trường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_kindergarten_vi_1",
+    "sense_id": "sn_life_kindergarten",
+    "locale": "vi",
+    "text": "Trường mẫu giáo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_preschool_activities_vi_1",
+    "sense_id": "sn_life_preschool_activities",
+    "locale": "vi",
+    "text": "Hoạt động mầm non",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_classroom_objects_vi_1",
+    "sense_id": "sn_life_classroom_objects",
+    "locale": "vi",
+    "text": "Đồ vật trong lớp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_teachers_and_classmates_vi_1",
+    "sense_id": "sn_life_teachers_and_classmates",
+    "locale": "vi",
+    "text": "Giáo viên và bạn học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_alphabet_vi_1",
+    "sense_id": "sn_life_alphabet",
+    "locale": "vi",
+    "text": "Bảng chữ cái",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_phonics_vi_1",
+    "sense_id": "sn_life_phonics",
+    "locale": "vi",
+    "text": "Âm và cách ghép âm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_early_reading_vi_1",
+    "sense_id": "sn_life_early_reading",
+    "locale": "vi",
+    "text": "Đọc sơ cấp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_early_writing_vi_1",
+    "sense_id": "sn_life_early_writing",
+    "locale": "vi",
+    "text": "Viết sơ cấp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_storytelling_vi_1",
+    "sense_id": "sn_life_storytelling",
+    "locale": "vi",
+    "text": "Kể chuyện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_fairy_tales_vi_1",
+    "sense_id": "sn_life_fairy_tales",
+    "locale": "vi",
+    "text": "Truyện cổ tích",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_imagination_and_creativity_vi_1",
+    "sense_id": "sn_life_imagination_and_creativity",
+    "locale": "vi",
+    "text": "Tưởng tượng và sáng tạo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_arts_and_crafts_vi_1",
+    "sense_id": "sn_life_arts_and_crafts",
+    "locale": "vi",
+    "text": "Mỹ thuật và thủ công",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_singing_and_dancing_vi_1",
+    "sense_id": "sn_life_singing_and_dancing",
+    "locale": "vi",
+    "text": "Hát và nhảy",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_outdoor_play_vi_1",
+    "sense_id": "sn_life_outdoor_play",
+    "locale": "vi",
+    "text": "Chơi ngoài trời",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_playground_equipment_vi_1",
+    "sense_id": "sn_life_playground_equipment",
+    "locale": "vi",
+    "text": "Thiết bị sân chơi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_social_skills_vi_1",
+    "sense_id": "sn_life_social_skills",
+    "locale": "vi",
+    "text": "Kỹ năng xã hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_good_manners_vi_1",
+    "sense_id": "sn_life_good_manners",
+    "locale": "vi",
+    "text": "Lễ phép",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_classroom_rules_vi_1",
+    "sense_id": "sn_life_classroom_rules",
+    "locale": "vi",
+    "text": "Nội quy lớp học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_personal_hygiene_vi_1",
+    "sense_id": "sn_life_personal_hygiene",
+    "locale": "vi",
+    "text": "Vệ sinh cá nhân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_preschool_health_and_safety_vi_1",
+    "sense_id": "sn_life_preschool_health_and_safety",
+    "locale": "vi",
+    "text": "Sức khỏe và an toàn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_elementary_school_vi_1",
+    "sense_id": "sn_life_elementary_school",
+    "locale": "vi",
+    "text": "Trường tiểu học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_school_subjects_vi_1",
+    "sense_id": "sn_life_school_subjects",
+    "locale": "vi",
+    "text": "Các môn học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mathematics_vi_1",
+    "sense_id": "sn_life_mathematics",
+    "locale": "vi",
+    "text": "Toán học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_science_vi_1",
+    "sense_id": "sn_life_science",
+    "locale": "vi",
+    "text": "Khoa học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_history_vi_1",
+    "sense_id": "sn_life_history",
+    "locale": "vi",
+    "text": "Lịch sử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_geography_vi_1",
+    "sense_id": "sn_life_geography",
+    "locale": "vi",
+    "text": "Địa lý",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_reading_comprehension_vi_1",
+    "sense_id": "sn_life_reading_comprehension",
+    "locale": "vi",
+    "text": "Đọc hiểu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_writing_skills_vi_1",
+    "sense_id": "sn_life_writing_skills",
+    "locale": "vi",
+    "text": "Kỹ năng viết",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_spelling_and_grammar_vi_1",
+    "sense_id": "sn_life_spelling_and_grammar",
+    "locale": "vi",
+    "text": "Chính tả và ngữ pháp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_homework_vi_1",
+    "sense_id": "sn_life_homework",
+    "locale": "vi",
+    "text": "Bài tập về nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_examinations_vi_1",
+    "sense_id": "sn_life_examinations",
+    "locale": "vi",
+    "text": "Kiểm tra và thi cử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_school_timetable_vi_1",
+    "sense_id": "sn_life_school_timetable",
+    "locale": "vi",
+    "text": "Thời khóa biểu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_school_supplies_vi_1",
+    "sense_id": "sn_life_school_supplies",
+    "locale": "vi",
+    "text": "Đồ dùng học tập",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_school_uniforms_vi_1",
+    "sense_id": "sn_life_school_uniforms",
+    "locale": "vi",
+    "text": "Đồng phục",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_school_trips_vi_1",
+    "sense_id": "sn_life_school_trips",
+    "locale": "vi",
+    "text": "Chuyến đi ngoại khóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_friendships_vi_1",
+    "sense_id": "sn_life_friendships",
+    "locale": "vi",
+    "text": "Tình bạn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_childhood_games_vi_1",
+    "sense_id": "sn_life_childhood_games",
+    "locale": "vi",
+    "text": "Trò chơi trẻ em",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_sports_for_children_vi_1",
+    "sense_id": "sn_life_sports_for_children",
+    "locale": "vi",
+    "text": "Thể thao trẻ em",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_hobbies_vi_1",
+    "sense_id": "sn_life_hobbies",
+    "locale": "vi",
+    "text": "Sở thích",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_responsibilities_vi_1",
+    "sense_id": "sn_life_family_responsibilities",
+    "locale": "vi",
+    "text": "Trách nhiệm trong gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_allowance_and_pocket_money_vi_1",
+    "sense_id": "sn_life_allowance_and_pocket_money",
+    "locale": "vi",
+    "text": "Tiền tiêu vặt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_children_s_literature_vi_1",
+    "sense_id": "sn_life_children_s_literature",
+    "locale": "vi",
+    "text": "Văn học thiếu nhi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_internet_safety_for_children_vi_1",
+    "sense_id": "sn_life_internet_safety_for_children",
+    "locale": "vi",
+    "text": "An toàn Internet",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bullying_vi_1",
+    "sense_id": "sn_life_bullying",
+    "locale": "vi",
+    "text": "Bắt nạt học đường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_childhood_memories_vi_1",
+    "sense_id": "sn_life_childhood_memories",
+    "locale": "vi",
+    "text": "Kỷ niệm tuổi thơ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_puberty_vi_1",
+    "sense_id": "sn_life_puberty",
+    "locale": "vi",
+    "text": "Tuổi dậy thì",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_physical_changes_vi_1",
+    "sense_id": "sn_life_physical_changes",
+    "locale": "vi",
+    "text": "Thay đổi thể chất",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_hormones_vi_1",
+    "sense_id": "sn_life_hormones",
+    "locale": "vi",
+    "text": "Nội tiết tố",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_skin_care_and_acne_vi_1",
+    "sense_id": "sn_life_skin_care_and_acne",
+    "locale": "vi",
+    "text": "Chăm sóc da và mụn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_personal_identity_vi_1",
+    "sense_id": "sn_life_personal_identity",
+    "locale": "vi",
+    "text": "Bản sắc cá nhân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_personality_development_vi_1",
+    "sense_id": "sn_life_personality_development",
+    "locale": "vi",
+    "text": "Phát triển tính cách",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_self_confidence_vi_1",
+    "sense_id": "sn_life_self_confidence",
+    "locale": "vi",
+    "text": "Sự tự tin",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_body_image_vi_1",
+    "sense_id": "sn_life_body_image",
+    "locale": "vi",
+    "text": "Nhận thức về ngoại hình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_emotional_changes_vi_1",
+    "sense_id": "sn_life_emotional_changes",
+    "locale": "vi",
+    "text": "Thay đổi cảm xúc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_teenage_relationships_vi_1",
+    "sense_id": "sn_life_teenage_relationships",
+    "locale": "vi",
+    "text": "Quan hệ tuổi teen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_peer_pressure_vi_1",
+    "sense_id": "sn_life_peer_pressure",
+    "locale": "vi",
+    "text": "Áp lực bạn bè",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_high_school_vi_1",
+    "sense_id": "sn_life_high_school",
+    "locale": "vi",
+    "text": "Trường trung học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_academic_performance_vi_1",
+    "sense_id": "sn_life_academic_performance",
+    "locale": "vi",
+    "text": "Kết quả học tập",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_school_examinations_vi_1",
+    "sense_id": "sn_life_school_examinations",
+    "locale": "vi",
+    "text": "Thi cử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_career_interests_vi_1",
+    "sense_id": "sn_life_career_interests",
+    "locale": "vi",
+    "text": "Sở thích nghề nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_social_media_vi_1",
+    "sense_id": "sn_life_social_media",
+    "locale": "vi",
+    "text": "Mạng xã hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_online_gaming_vi_1",
+    "sense_id": "sn_life_online_gaming",
+    "locale": "vi",
+    "text": "Trò chơi trực tuyến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_teen_fashion_vi_1",
+    "sense_id": "sn_life_teen_fashion",
+    "locale": "vi",
+    "text": "Thời trang tuổi teen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_dating_vi_1",
+    "sense_id": "sn_life_dating",
+    "locale": "vi",
+    "text": "Hẹn hò",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_independence_vi_1",
+    "sense_id": "sn_life_independence",
+    "locale": "vi",
+    "text": "Tính tự lập",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_conflicts_vi_1",
+    "sense_id": "sn_life_family_conflicts",
+    "locale": "vi",
+    "text": "Mâu thuẫn gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_risk_taking_behavior_vi_1",
+    "sense_id": "sn_life_risk_taking_behavior",
+    "locale": "vi",
+    "text": "Hành vi mạo hiểm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mental_health_vi_1",
+    "sense_id": "sn_life_mental_health",
+    "locale": "vi",
+    "text": "Sức khỏe tinh thần",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_substance_abuse_awareness_vi_1",
+    "sense_id": "sn_life_substance_abuse_awareness",
+    "locale": "vi",
+    "text": "Nhận thức về lạm dụng chất gây nghiện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_future_dreams_vi_1",
+    "sense_id": "sn_life_future_dreams",
+    "locale": "vi",
+    "text": "Ước mơ tương lai",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_university_life_vi_1",
+    "sense_id": "sn_life_university_life",
+    "locale": "vi",
+    "text": "Cuộc sống đại học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_college_admissions_vi_1",
+    "sense_id": "sn_life_college_admissions",
+    "locale": "vi",
+    "text": "Tuyển sinh đại học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_choosing_a_major_vi_1",
+    "sense_id": "sn_life_choosing_a_major",
+    "locale": "vi",
+    "text": "Chọn chuyên ngành",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_higher_education_vi_1",
+    "sense_id": "sn_life_higher_education",
+    "locale": "vi",
+    "text": "Giáo dục đại học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_academic_research_vi_1",
+    "sense_id": "sn_life_academic_research",
+    "locale": "vi",
+    "text": "Nghiên cứu học thuật",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_studying_abroad_vi_1",
+    "sense_id": "sn_life_studying_abroad",
+    "locale": "vi",
+    "text": "Du học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_learning_foreign_languages_vi_1",
+    "sense_id": "sn_life_learning_foreign_languages",
+    "locale": "vi",
+    "text": "Học ngoại ngữ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_graduation_vi_1",
+    "sense_id": "sn_life_graduation",
+    "locale": "vi",
+    "text": "Tốt nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_career_planning_vi_1",
+    "sense_id": "sn_life_career_planning",
+    "locale": "vi",
+    "text": "Lập kế hoạch nghề nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_job_hunting_vi_1",
+    "sense_id": "sn_life_job_hunting",
+    "locale": "vi",
+    "text": "Tìm việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_writing_a_resume_vi_1",
+    "sense_id": "sn_life_writing_a_resume",
+    "locale": "vi",
+    "text": "Viết CV",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_job_interviews_vi_1",
+    "sense_id": "sn_life_job_interviews",
+    "locale": "vi",
+    "text": "Phỏng vấn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_first_job_vi_1",
+    "sense_id": "sn_life_first_job",
+    "locale": "vi",
+    "text": "Công việc đầu tiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_workplace_communication_vi_1",
+    "sense_id": "sn_life_workplace_communication",
+    "locale": "vi",
+    "text": "Giao tiếp nơi làm việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_professional_development_vi_1",
+    "sense_id": "sn_life_professional_development",
+    "locale": "vi",
+    "text": "Phát triển chuyên môn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_renting_an_apartment_vi_1",
+    "sense_id": "sn_life_renting_an_apartment",
+    "locale": "vi",
+    "text": "Thuê căn hộ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_living_independently_vi_1",
+    "sense_id": "sn_life_living_independently",
+    "locale": "vi",
+    "text": "Sống tự lập",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cooking_for_yourself_vi_1",
+    "sense_id": "sn_life_cooking_for_yourself",
+    "locale": "vi",
+    "text": "Tự nấu ăn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_managing_personal_finances_vi_1",
+    "sense_id": "sn_life_managing_personal_finances",
+    "locale": "vi",
+    "text": "Quản lý tài chính",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_saving_money_vi_1",
+    "sense_id": "sn_life_saving_money",
+    "locale": "vi",
+    "text": "Tiết kiệm tiền",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_dating_and_relationships_vi_1",
+    "sense_id": "sn_life_dating_and_relationships",
+    "locale": "vi",
+    "text": "Hẹn hò và quan hệ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_marriage_decisions_vi_1",
+    "sense_id": "sn_life_marriage_decisions",
+    "locale": "vi",
+    "text": "Quyết định kết hôn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traveling_independently_vi_1",
+    "sense_id": "sn_life_traveling_independently",
+    "locale": "vi",
+    "text": "Du lịch tự túc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_personal_goals_vi_1",
+    "sense_id": "sn_life_personal_goals",
+    "locale": "vi",
+    "text": "Mục tiêu cá nhân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_building_social_networks_vi_1",
+    "sense_id": "sn_life_building_social_networks",
+    "locale": "vi",
+    "text": "Xây dựng quan hệ xã hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_members_vi_1",
+    "sense_id": "sn_life_family_members",
+    "locale": "vi",
+    "text": "Thành viên gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_relationships_vi_1",
+    "sense_id": "sn_life_family_relationships",
+    "locale": "vi",
+    "text": "Quan hệ gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_traditions_vi_1",
+    "sense_id": "sn_life_family_traditions",
+    "locale": "vi",
+    "text": "Truyền thống gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_gatherings_vi_1",
+    "sense_id": "sn_life_family_gatherings",
+    "locale": "vi",
+    "text": "Họp mặt gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_meals_vi_1",
+    "sense_id": "sn_life_family_meals",
+    "locale": "vi",
+    "text": "Bữa ăn gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_household_responsibilities_vi_1",
+    "sense_id": "sn_life_household_responsibilities",
+    "locale": "vi",
+    "text": "Trách nhiệm gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_marriage_vi_1",
+    "sense_id": "sn_life_marriage",
+    "locale": "vi",
+    "text": "Hôn nhân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_engagement_vi_1",
+    "sense_id": "sn_life_engagement",
+    "locale": "vi",
+    "text": "Đính hôn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_wedding_ceremonies_vi_1",
+    "sense_id": "sn_life_wedding_ceremonies",
+    "locale": "vi",
+    "text": "Lễ cưới",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_wedding_planning_vi_1",
+    "sense_id": "sn_life_wedding_planning",
+    "locale": "vi",
+    "text": "Tổ chức đám cưới",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_married_life_vi_1",
+    "sense_id": "sn_life_married_life",
+    "locale": "vi",
+    "text": "Cuộc sống hôn nhân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_communication_between_couples_vi_1",
+    "sense_id": "sn_life_communication_between_couples",
+    "locale": "vi",
+    "text": "Giao tiếp vợ chồng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_relationship_conflicts_vi_1",
+    "sense_id": "sn_life_relationship_conflicts",
+    "locale": "vi",
+    "text": "Mâu thuẫn tình cảm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_divorce_vi_1",
+    "sense_id": "sn_life_divorce",
+    "locale": "vi",
+    "text": "Ly hôn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_single_parenting_vi_1",
+    "sense_id": "sn_life_single_parenting",
+    "locale": "vi",
+    "text": "Nuôi con đơn thân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_pregnancy_planning_vi_1",
+    "sense_id": "sn_life_pregnancy_planning",
+    "locale": "vi",
+    "text": "Kế hoạch mang thai",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_childbirth_preparation_vi_1",
+    "sense_id": "sn_life_childbirth_preparation",
+    "locale": "vi",
+    "text": "Chuẩn bị sinh con",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_parenting_styles_vi_1",
+    "sense_id": "sn_life_parenting_styles",
+    "locale": "vi",
+    "text": "Phương pháp nuôi dạy con",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_child_education_vi_1",
+    "sense_id": "sn_life_child_education",
+    "locale": "vi",
+    "text": "Giáo dục con cái",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_planning_vi_1",
+    "sense_id": "sn_life_family_planning",
+    "locale": "vi",
+    "text": "Kế hoạch hóa gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_grandparents_vi_1",
+    "sense_id": "sn_life_grandparents",
+    "locale": "vi",
+    "text": "Ông bà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_extended_family_vi_1",
+    "sense_id": "sn_life_extended_family",
+    "locale": "vi",
+    "text": "Đại gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_adoption_vi_1",
+    "sense_id": "sn_life_adoption",
+    "locale": "vi",
+    "text": "Nhận con nuôi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_inheritance_vi_1",
+    "sense_id": "sn_life_inheritance",
+    "locale": "vi",
+    "text": "Thừa kế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_memories_vi_1",
+    "sense_id": "sn_life_family_memories",
+    "locale": "vi",
+    "text": "Kỷ niệm gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_types_of_houses_vi_1",
+    "sense_id": "sn_life_types_of_houses",
+    "locale": "vi",
+    "text": "Các loại nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_apartments_and_condominiums_vi_1",
+    "sense_id": "sn_life_apartments_and_condominiums",
+    "locale": "vi",
+    "text": "Căn hộ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_house_hunting_vi_1",
+    "sense_id": "sn_life_house_hunting",
+    "locale": "vi",
+    "text": "Tìm nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_renting_a_house_vi_1",
+    "sense_id": "sn_life_renting_a_house",
+    "locale": "vi",
+    "text": "Thuê nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_buying_a_house_vi_1",
+    "sense_id": "sn_life_buying_a_house",
+    "locale": "vi",
+    "text": "Mua nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_selling_property_vi_1",
+    "sense_id": "sn_life_selling_property",
+    "locale": "vi",
+    "text": "Bán bất động sản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mortgage_and_home_loans_vi_1",
+    "sense_id": "sn_life_mortgage_and_home_loans",
+    "locale": "vi",
+    "text": "Vay mua nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_house_rooms_vi_1",
+    "sense_id": "sn_life_house_rooms",
+    "locale": "vi",
+    "text": "Các phòng trong nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_furniture_vi_1",
+    "sense_id": "sn_life_furniture",
+    "locale": "vi",
+    "text": "Nội thất",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_home_decoration_vi_1",
+    "sense_id": "sn_life_home_decoration",
+    "locale": "vi",
+    "text": "Trang trí nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_kitchen_equipment_vi_1",
+    "sense_id": "sn_life_kitchen_equipment",
+    "locale": "vi",
+    "text": "Thiết bị nhà bếp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_household_appliances_vi_1",
+    "sense_id": "sn_life_household_appliances",
+    "locale": "vi",
+    "text": "Đồ gia dụng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cleaning_vi_1",
+    "sense_id": "sn_life_cleaning",
+    "locale": "vi",
+    "text": "Dọn dẹp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_laundry_vi_1",
+    "sense_id": "sn_life_laundry",
+    "locale": "vi",
+    "text": "Giặt giũ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cooking_vi_1",
+    "sense_id": "sn_life_cooking",
+    "locale": "vi",
+    "text": "Nấu ăn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_gardening_vi_1",
+    "sense_id": "sn_life_gardening",
+    "locale": "vi",
+    "text": "Làm vườn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_home_repairs_vi_1",
+    "sense_id": "sn_life_home_repairs",
+    "locale": "vi",
+    "text": "Sửa chữa nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_electricity_vi_1",
+    "sense_id": "sn_life_electricity",
+    "locale": "vi",
+    "text": "Điện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_plumbing_vi_1",
+    "sense_id": "sn_life_plumbing",
+    "locale": "vi",
+    "text": "Hệ thống nước",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_internet_and_home_networks_vi_1",
+    "sense_id": "sn_life_internet_and_home_networks",
+    "locale": "vi",
+    "text": "Internet gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_home_security_vi_1",
+    "sense_id": "sn_life_home_security",
+    "locale": "vi",
+    "text": "An ninh nhà ở",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_moving_house_vi_1",
+    "sense_id": "sn_life_moving_house",
+    "locale": "vi",
+    "text": "Chuyển nhà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_utility_bills_vi_1",
+    "sense_id": "sn_life_utility_bills",
+    "locale": "vi",
+    "text": "Hóa đơn sinh hoạt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_neighbors_vi_1",
+    "sense_id": "sn_life_neighbors",
+    "locale": "vi",
+    "text": "Hàng xóm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_home_insurance_vi_1",
+    "sense_id": "sn_life_home_insurance",
+    "locale": "vi",
+    "text": "Bảo hiểm nhà ở",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_fruits_vi_1",
+    "sense_id": "sn_life_fruits",
+    "locale": "vi",
+    "text": "Trái cây",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_vegetables_vi_1",
+    "sense_id": "sn_life_vegetables",
+    "locale": "vi",
+    "text": "Rau củ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_meat_vi_1",
+    "sense_id": "sn_life_meat",
+    "locale": "vi",
+    "text": "Thịt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_seafood_vi_1",
+    "sense_id": "sn_life_seafood",
+    "locale": "vi",
+    "text": "Hải sản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_dairy_products_vi_1",
+    "sense_id": "sn_life_dairy_products",
+    "locale": "vi",
+    "text": "Sản phẩm từ sữa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_grains_and_cereals_vi_1",
+    "sense_id": "sn_life_grains_and_cereals",
+    "locale": "vi",
+    "text": "Ngũ cốc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bread_and_bakery_vi_1",
+    "sense_id": "sn_life_bread_and_bakery",
+    "locale": "vi",
+    "text": "Bánh mì và bánh nướng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_spices_and_herbs_vi_1",
+    "sense_id": "sn_life_spices_and_herbs",
+    "locale": "vi",
+    "text": "Gia vị và thảo mộc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cooking_ingredients_vi_1",
+    "sense_id": "sn_life_cooking_ingredients",
+    "locale": "vi",
+    "text": "Nguyên liệu nấu ăn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cooking_methods_vi_1",
+    "sense_id": "sn_life_cooking_methods",
+    "locale": "vi",
+    "text": "Phương pháp chế biến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_kitchen_utensils_vi_1",
+    "sense_id": "sn_life_kitchen_utensils",
+    "locale": "vi",
+    "text": "Dụng cụ nhà bếp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_breakfast_vi_1",
+    "sense_id": "sn_life_breakfast",
+    "locale": "vi",
+    "text": "Bữa sáng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_lunch_vi_1",
+    "sense_id": "sn_life_lunch",
+    "locale": "vi",
+    "text": "Bữa trưa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_dinner_vi_1",
+    "sense_id": "sn_life_dinner",
+    "locale": "vi",
+    "text": "Bữa tối",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_snacks_vi_1",
+    "sense_id": "sn_life_snacks",
+    "locale": "vi",
+    "text": "Đồ ăn nhẹ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_desserts_vi_1",
+    "sense_id": "sn_life_desserts",
+    "locale": "vi",
+    "text": "Món tráng miệng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_beverages_vi_1",
+    "sense_id": "sn_life_beverages",
+    "locale": "vi",
+    "text": "Đồ uống",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_restaurant_dining_vi_1",
+    "sense_id": "sn_life_restaurant_dining",
+    "locale": "vi",
+    "text": "Ăn tại nhà hàng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_ordering_food_vi_1",
+    "sense_id": "sn_life_ordering_food",
+    "locale": "vi",
+    "text": "Gọi món",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_food_delivery_vi_1",
+    "sense_id": "sn_life_food_delivery",
+    "locale": "vi",
+    "text": "Giao đồ ăn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_food_shopping_vi_1",
+    "sense_id": "sn_life_food_shopping",
+    "locale": "vi",
+    "text": "Mua thực phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_food_preservation_vi_1",
+    "sense_id": "sn_life_food_preservation",
+    "locale": "vi",
+    "text": "Bảo quản thực phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_food_safety_vi_1",
+    "sense_id": "sn_life_food_safety",
+    "locale": "vi",
+    "text": "An toàn thực phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_nutrition_and_calories_vi_1",
+    "sense_id": "sn_life_nutrition_and_calories",
+    "locale": "vi",
+    "text": "Dinh dưỡng và calo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_diets_and_eating_habits_vi_1",
+    "sense_id": "sn_life_diets_and_eating_habits",
+    "locale": "vi",
+    "text": "Chế độ ăn và thói quen ăn uống",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_food_allergies_vi_1",
+    "sense_id": "sn_life_food_allergies",
+    "locale": "vi",
+    "text": "Dị ứng thực phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_vegetarian_and_vegan_food_vi_1",
+    "sense_id": "sn_life_vegetarian_and_vegan_food",
+    "locale": "vi",
+    "text": "Ăn chay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_international_cuisine_vi_1",
+    "sense_id": "sn_life_international_cuisine",
+    "locale": "vi",
+    "text": "Ẩm thực quốc tế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_fast_food_vi_1",
+    "sense_id": "sn_life_fast_food",
+    "locale": "vi",
+    "text": "Đồ ăn nhanh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_food_waste_vi_1",
+    "sense_id": "sn_life_food_waste",
+    "locale": "vi",
+    "text": "Lãng phí thực phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_human_anatomy_vi_1",
+    "sense_id": "sn_life_human_anatomy",
+    "locale": "vi",
+    "text": "Giải phẫu cơ thể",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_body_systems_vi_1",
+    "sense_id": "sn_life_body_systems",
+    "locale": "vi",
+    "text": "Các hệ cơ quan",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bones_and_muscles_vi_1",
+    "sense_id": "sn_life_bones_and_muscles",
+    "locale": "vi",
+    "text": "Xương và cơ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_brain_and_nervous_system_vi_1",
+    "sense_id": "sn_life_brain_and_nervous_system",
+    "locale": "vi",
+    "text": "Não và hệ thần kinh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_heart_and_circulation_vi_1",
+    "sense_id": "sn_life_heart_and_circulation",
+    "locale": "vi",
+    "text": "Tim và tuần hoàn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_respiratory_system_vi_1",
+    "sense_id": "sn_life_respiratory_system",
+    "locale": "vi",
+    "text": "Hệ hô hấp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_digestive_system_vi_1",
+    "sense_id": "sn_life_digestive_system",
+    "locale": "vi",
+    "text": "Hệ tiêu hóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_immune_system_vi_1",
+    "sense_id": "sn_life_immune_system",
+    "locale": "vi",
+    "text": "Hệ miễn dịch",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_common_illnesses_vi_1",
+    "sense_id": "sn_life_common_illnesses",
+    "locale": "vi",
+    "text": "Bệnh thường gặp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_symptoms_vi_1",
+    "sense_id": "sn_life_symptoms",
+    "locale": "vi",
+    "text": "Triệu chứng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_pain_and_discomfort_vi_1",
+    "sense_id": "sn_life_pain_and_discomfort",
+    "locale": "vi",
+    "text": "Đau và khó chịu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_injuries_vi_1",
+    "sense_id": "sn_life_injuries",
+    "locale": "vi",
+    "text": "Chấn thương",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_first_aid_vi_1",
+    "sense_id": "sn_life_first_aid",
+    "locale": "vi",
+    "text": "Sơ cứu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_hospitals_vi_1",
+    "sense_id": "sn_life_hospitals",
+    "locale": "vi",
+    "text": "Bệnh viện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_clinics_vi_1",
+    "sense_id": "sn_life_clinics",
+    "locale": "vi",
+    "text": "Phòng khám",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_medical_appointments_vi_1",
+    "sense_id": "sn_life_medical_appointments",
+    "locale": "vi",
+    "text": "Lịch khám",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_medical_examinations_vi_1",
+    "sense_id": "sn_life_medical_examinations",
+    "locale": "vi",
+    "text": "Khám và xét nghiệm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_medicines_vi_1",
+    "sense_id": "sn_life_medicines",
+    "locale": "vi",
+    "text": "Thuốc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_medical_treatments_vi_1",
+    "sense_id": "sn_life_medical_treatments",
+    "locale": "vi",
+    "text": "Điều trị",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_surgery_vi_1",
+    "sense_id": "sn_life_surgery",
+    "locale": "vi",
+    "text": "Phẫu thuật",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_vaccinations_vi_1",
+    "sense_id": "sn_life_vaccinations",
+    "locale": "vi",
+    "text": "Tiêm chủng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_dental_care_vi_1",
+    "sense_id": "sn_life_dental_care",
+    "locale": "vi",
+    "text": "Chăm sóc răng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_eye_care_vi_1",
+    "sense_id": "sn_life_eye_care",
+    "locale": "vi",
+    "text": "Chăm sóc mắt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mental_health_vi_2",
+    "sense_id": "sn_life_mental_health",
+    "locale": "vi",
+    "text": "Sức khỏe tâm thần",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_life_stress_management_vi_1",
+    "sense_id": "sn_life_stress_management",
+    "locale": "vi",
+    "text": "Quản lý căng thẳng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_sleep_disorders_vi_1",
+    "sense_id": "sn_life_sleep_disorders",
+    "locale": "vi",
+    "text": "Rối loạn giấc ngủ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_nutrition_vi_1",
+    "sense_id": "sn_life_nutrition",
+    "locale": "vi",
+    "text": "Dinh dưỡng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_physical_fitness_vi_1",
+    "sense_id": "sn_life_physical_fitness",
+    "locale": "vi",
+    "text": "Thể lực",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_preventive_healthcare_vi_1",
+    "sense_id": "sn_life_preventive_healthcare",
+    "locale": "vi",
+    "text": "Phòng bệnh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_healthcare_insurance_vi_1",
+    "sense_id": "sn_life_healthcare_insurance",
+    "locale": "vi",
+    "text": "Bảo hiểm y tế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_occupations_vi_1",
+    "sense_id": "sn_life_occupations",
+    "locale": "vi",
+    "text": "Nghề nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_professional_titles_vi_1",
+    "sense_id": "sn_life_professional_titles",
+    "locale": "vi",
+    "text": "Chức danh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_career_choices_vi_1",
+    "sense_id": "sn_life_career_choices",
+    "locale": "vi",
+    "text": "Lựa chọn nghề nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_job_applications_vi_1",
+    "sense_id": "sn_life_job_applications",
+    "locale": "vi",
+    "text": "Hồ sơ xin việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_resumes_and_cover_letters_vi_1",
+    "sense_id": "sn_life_resumes_and_cover_letters",
+    "locale": "vi",
+    "text": "CV và thư xin việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_employment_contracts_vi_1",
+    "sense_id": "sn_life_employment_contracts",
+    "locale": "vi",
+    "text": "Hợp đồng lao động",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_salaries_and_wages_vi_1",
+    "sense_id": "sn_life_salaries_and_wages",
+    "locale": "vi",
+    "text": "Lương",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_employee_benefits_vi_1",
+    "sense_id": "sn_life_employee_benefits",
+    "locale": "vi",
+    "text": "Phúc lợi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_working_hours_vi_1",
+    "sense_id": "sn_life_working_hours",
+    "locale": "vi",
+    "text": "Giờ làm việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_office_environment_vi_1",
+    "sense_id": "sn_life_office_environment",
+    "locale": "vi",
+    "text": "Môi trường văn phòng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_office_equipment_vi_1",
+    "sense_id": "sn_life_office_equipment",
+    "locale": "vi",
+    "text": "Thiết bị văn phòng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_meetings_vi_1",
+    "sense_id": "sn_life_meetings",
+    "locale": "vi",
+    "text": "Cuộc họp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_presentations_vi_1",
+    "sense_id": "sn_life_presentations",
+    "locale": "vi",
+    "text": "Thuyết trình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_reports_and_documentation_vi_1",
+    "sense_id": "sn_life_reports_and_documentation",
+    "locale": "vi",
+    "text": "Báo cáo và tài liệu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_teamwork_vi_1",
+    "sense_id": "sn_life_teamwork",
+    "locale": "vi",
+    "text": "Làm việc nhóm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_leadership_vi_1",
+    "sense_id": "sn_life_leadership",
+    "locale": "vi",
+    "text": "Lãnh đạo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_management_vi_1",
+    "sense_id": "sn_life_management",
+    "locale": "vi",
+    "text": "Quản lý",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_workplace_conflicts_vi_1",
+    "sense_id": "sn_life_workplace_conflicts",
+    "locale": "vi",
+    "text": "Mâu thuẫn công sở",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_performance_reviews_vi_1",
+    "sense_id": "sn_life_performance_reviews",
+    "locale": "vi",
+    "text": "Đánh giá hiệu suất",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_promotions_vi_1",
+    "sense_id": "sn_life_promotions",
+    "locale": "vi",
+    "text": "Thăng chức",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_resignation_vi_1",
+    "sense_id": "sn_life_resignation",
+    "locale": "vi",
+    "text": "Nghỉ việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_unemployment_vi_1",
+    "sense_id": "sn_life_unemployment",
+    "locale": "vi",
+    "text": "Thất nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_freelancing_vi_1",
+    "sense_id": "sn_life_freelancing",
+    "locale": "vi",
+    "text": "Làm việc tự do",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_remote_work_vi_1",
+    "sense_id": "sn_life_remote_work",
+    "locale": "vi",
+    "text": "Làm việc từ xa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_entrepreneurship_vi_1",
+    "sense_id": "sn_life_entrepreneurship",
+    "locale": "vi",
+    "text": "Khởi nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_professional_networking_vi_1",
+    "sense_id": "sn_life_professional_networking",
+    "locale": "vi",
+    "text": "Quan hệ nghề nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_retirement_planning_vi_1",
+    "sense_id": "sn_life_retirement_planning",
+    "locale": "vi",
+    "text": "Chuẩn bị nghỉ hưu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_money_and_currency_vi_1",
+    "sense_id": "sn_life_money_and_currency",
+    "locale": "vi",
+    "text": "Tiền và tiền tệ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cash_and_coins_vi_1",
+    "sense_id": "sn_life_cash_and_coins",
+    "locale": "vi",
+    "text": "Tiền mặt và tiền xu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_banking_vi_1",
+    "sense_id": "sn_life_banking",
+    "locale": "vi",
+    "text": "Ngân hàng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bank_accounts_vi_1",
+    "sense_id": "sn_life_bank_accounts",
+    "locale": "vi",
+    "text": "Tài khoản ngân hàng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_deposits_and_withdrawals_vi_1",
+    "sense_id": "sn_life_deposits_and_withdrawals",
+    "locale": "vi",
+    "text": "Gửi và rút tiền",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_money_transfers_vi_1",
+    "sense_id": "sn_life_money_transfers",
+    "locale": "vi",
+    "text": "Chuyển tiền",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_credit_and_debit_cards_vi_1",
+    "sense_id": "sn_life_credit_and_debit_cards",
+    "locale": "vi",
+    "text": "Thẻ tín dụng và ghi nợ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_digital_payments_vi_1",
+    "sense_id": "sn_life_digital_payments",
+    "locale": "vi",
+    "text": "Thanh toán số",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_personal_budgeting_vi_1",
+    "sense_id": "sn_life_personal_budgeting",
+    "locale": "vi",
+    "text": "Lập ngân sách",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_income_and_expenses_vi_1",
+    "sense_id": "sn_life_income_and_expenses",
+    "locale": "vi",
+    "text": "Thu nhập và chi phí",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_saving_money_vi_2",
+    "sense_id": "sn_life_saving_money",
+    "locale": "vi",
+    "text": "Tiết kiệm",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_life_borrowing_and_lending_vi_1",
+    "sense_id": "sn_life_borrowing_and_lending",
+    "locale": "vi",
+    "text": "Vay và cho vay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_loans_and_interest_vi_1",
+    "sense_id": "sn_life_loans_and_interest",
+    "locale": "vi",
+    "text": "Khoản vay và lãi suất",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_debt_management_vi_1",
+    "sense_id": "sn_life_debt_management",
+    "locale": "vi",
+    "text": "Quản lý nợ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_credit_scores_vi_1",
+    "sense_id": "sn_life_credit_scores",
+    "locale": "vi",
+    "text": "Điểm tín dụng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_investments_vi_1",
+    "sense_id": "sn_life_investments",
+    "locale": "vi",
+    "text": "Đầu tư",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_stocks_and_bonds_vi_1",
+    "sense_id": "sn_life_stocks_and_bonds",
+    "locale": "vi",
+    "text": "Cổ phiếu và trái phiếu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_real_estate_investment_vi_1",
+    "sense_id": "sn_life_real_estate_investment",
+    "locale": "vi",
+    "text": "Đầu tư bất động sản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cryptocurrency_vi_1",
+    "sense_id": "sn_life_cryptocurrency",
+    "locale": "vi",
+    "text": "Tiền mã hóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_insurance_vi_1",
+    "sense_id": "sn_life_insurance",
+    "locale": "vi",
+    "text": "Bảo hiểm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_taxes_vi_1",
+    "sense_id": "sn_life_taxes",
+    "locale": "vi",
+    "text": "Thuế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_accounting_vi_1",
+    "sense_id": "sn_life_accounting",
+    "locale": "vi",
+    "text": "Kế toán",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_retirement_funds_vi_1",
+    "sense_id": "sn_life_retirement_funds",
+    "locale": "vi",
+    "text": "Quỹ hưu trí",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_financial_planning_vi_1",
+    "sense_id": "sn_life_financial_planning",
+    "locale": "vi",
+    "text": "Hoạch định tài chính",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_inheritance_and_wealth_vi_1",
+    "sense_id": "sn_life_inheritance_and_wealth",
+    "locale": "vi",
+    "text": "Thừa kế và tài sản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_shopping_places_vi_1",
+    "sense_id": "sn_life_shopping_places",
+    "locale": "vi",
+    "text": "Địa điểm mua sắm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_supermarkets_vi_1",
+    "sense_id": "sn_life_supermarkets",
+    "locale": "vi",
+    "text": "Siêu thị",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_grocery_stores_vi_1",
+    "sense_id": "sn_life_grocery_stores",
+    "locale": "vi",
+    "text": "Cửa hàng tạp hóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_shopping_malls_vi_1",
+    "sense_id": "sn_life_shopping_malls",
+    "locale": "vi",
+    "text": "Trung tâm thương mại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_clothing_stores_vi_1",
+    "sense_id": "sn_life_clothing_stores",
+    "locale": "vi",
+    "text": "Cửa hàng quần áo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_online_shopping_vi_1",
+    "sense_id": "sn_life_online_shopping",
+    "locale": "vi",
+    "text": "Mua sắm trực tuyến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_product_categories_vi_1",
+    "sense_id": "sn_life_product_categories",
+    "locale": "vi",
+    "text": "Các loại sản phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_product_descriptions_vi_1",
+    "sense_id": "sn_life_product_descriptions",
+    "locale": "vi",
+    "text": "Mô tả sản phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_sizes_and_measurements_vi_1",
+    "sense_id": "sn_life_sizes_and_measurements",
+    "locale": "vi",
+    "text": "Kích thước",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_prices_and_discounts_vi_1",
+    "sense_id": "sn_life_prices_and_discounts",
+    "locale": "vi",
+    "text": "Giá và giảm giá",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bargaining_vi_1",
+    "sense_id": "sn_life_bargaining",
+    "locale": "vi",
+    "text": "Mặc cả",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_payment_methods_vi_1",
+    "sense_id": "sn_life_payment_methods",
+    "locale": "vi",
+    "text": "Phương thức thanh toán",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_receipts_and_invoices_vi_1",
+    "sense_id": "sn_life_receipts_and_invoices",
+    "locale": "vi",
+    "text": "Hóa đơn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_product_returns_vi_1",
+    "sense_id": "sn_life_product_returns",
+    "locale": "vi",
+    "text": "Trả hàng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_exchanges_and_refunds_vi_1",
+    "sense_id": "sn_life_exchanges_and_refunds",
+    "locale": "vi",
+    "text": "Đổi và hoàn tiền",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_warranties_vi_1",
+    "sense_id": "sn_life_warranties",
+    "locale": "vi",
+    "text": "Bảo hành",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_customer_service_vi_1",
+    "sense_id": "sn_life_customer_service",
+    "locale": "vi",
+    "text": "Dịch vụ khách hàng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_consumer_rights_vi_1",
+    "sense_id": "sn_life_consumer_rights",
+    "locale": "vi",
+    "text": "Quyền người tiêu dùng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_advertising_vi_1",
+    "sense_id": "sn_life_advertising",
+    "locale": "vi",
+    "text": "Quảng cáo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_brand_names_vi_1",
+    "sense_id": "sn_life_brand_names",
+    "locale": "vi",
+    "text": "Thương hiệu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_product_reviews_vi_1",
+    "sense_id": "sn_life_product_reviews",
+    "locale": "vi",
+    "text": "Đánh giá sản phẩm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_consumer_behavior_vi_1",
+    "sense_id": "sn_life_consumer_behavior",
+    "locale": "vi",
+    "text": "Hành vi tiêu dùng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_greetings_vi_1",
+    "sense_id": "sn_life_greetings",
+    "locale": "vi",
+    "text": "Chào hỏi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_self_introduction_vi_1",
+    "sense_id": "sn_life_self_introduction",
+    "locale": "vi",
+    "text": "Giới thiệu bản thân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_personal_information_vi_1",
+    "sense_id": "sn_life_personal_information",
+    "locale": "vi",
+    "text": "Thông tin cá nhân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_asking_questions_vi_1",
+    "sense_id": "sn_life_asking_questions",
+    "locale": "vi",
+    "text": "Đặt câu hỏi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_giving_answers_vi_1",
+    "sense_id": "sn_life_giving_answers",
+    "locale": "vi",
+    "text": "Trả lời",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_describing_people_vi_1",
+    "sense_id": "sn_life_describing_people",
+    "locale": "vi",
+    "text": "Mô tả con người",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_describing_objects_vi_1",
+    "sense_id": "sn_life_describing_objects",
+    "locale": "vi",
+    "text": "Mô tả đồ vật",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_describing_places_vi_1",
+    "sense_id": "sn_life_describing_places",
+    "locale": "vi",
+    "text": "Mô tả địa điểm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_expressing_opinions_vi_1",
+    "sense_id": "sn_life_expressing_opinions",
+    "locale": "vi",
+    "text": "Bày tỏ quan điểm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_agreeing_and_disagreeing_vi_1",
+    "sense_id": "sn_life_agreeing_and_disagreeing",
+    "locale": "vi",
+    "text": "Đồng ý và phản đối",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_making_requests_vi_1",
+    "sense_id": "sn_life_making_requests",
+    "locale": "vi",
+    "text": "Đưa ra yêu cầu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_offering_help_vi_1",
+    "sense_id": "sn_life_offering_help",
+    "locale": "vi",
+    "text": "Đề nghị giúp đỡ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_giving_advice_vi_1",
+    "sense_id": "sn_life_giving_advice",
+    "locale": "vi",
+    "text": "Đưa ra lời khuyên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_making_suggestions_vi_1",
+    "sense_id": "sn_life_making_suggestions",
+    "locale": "vi",
+    "text": "Đề xuất",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_compliments_vi_1",
+    "sense_id": "sn_life_compliments",
+    "locale": "vi",
+    "text": "Khen ngợi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_apologies_vi_1",
+    "sense_id": "sn_life_apologies",
+    "locale": "vi",
+    "text": "Xin lỗi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_gratitude_vi_1",
+    "sense_id": "sn_life_gratitude",
+    "locale": "vi",
+    "text": "Cảm ơn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_invitations_vi_1",
+    "sense_id": "sn_life_invitations",
+    "locale": "vi",
+    "text": "Lời mời",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_small_talk_vi_1",
+    "sense_id": "sn_life_small_talk",
+    "locale": "vi",
+    "text": "Trò chuyện xã giao",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_arguments_and_debates_vi_1",
+    "sense_id": "sn_life_arguments_and_debates",
+    "locale": "vi",
+    "text": "Tranh luận",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_negotiation_vi_1",
+    "sense_id": "sn_life_negotiation",
+    "locale": "vi",
+    "text": "Thương lượng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_conflict_resolution_vi_1",
+    "sense_id": "sn_life_conflict_resolution",
+    "locale": "vi",
+    "text": "Giải quyết mâu thuẫn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_telephone_conversations_vi_1",
+    "sense_id": "sn_life_telephone_conversations",
+    "locale": "vi",
+    "text": "Giao tiếp điện thoại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_email_communication_vi_1",
+    "sense_id": "sn_life_email_communication",
+    "locale": "vi",
+    "text": "Giao tiếp qua email",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_public_speaking_vi_1",
+    "sense_id": "sn_life_public_speaking",
+    "locale": "vi",
+    "text": "Nói trước công chúng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_roads_and_streets_vi_1",
+    "sense_id": "sn_life_roads_and_streets",
+    "locale": "vi",
+    "text": "Đường phố",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_road_signs_vi_1",
+    "sense_id": "sn_life_road_signs",
+    "locale": "vi",
+    "text": "Biển báo giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traffic_lights_vi_1",
+    "sense_id": "sn_life_traffic_lights",
+    "locale": "vi",
+    "text": "Đèn giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_road_markings_vi_1",
+    "sense_id": "sn_life_road_markings",
+    "locale": "vi",
+    "text": "Vạch kẻ đường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traffic_rules_vi_1",
+    "sense_id": "sn_life_traffic_rules",
+    "locale": "vi",
+    "text": "Luật giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traffic_violations_vi_1",
+    "sense_id": "sn_life_traffic_violations",
+    "locale": "vi",
+    "text": "Vi phạm giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traffic_police_vi_1",
+    "sense_id": "sn_life_traffic_police",
+    "locale": "vi",
+    "text": "Cảnh sát giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_driving_licenses_vi_1",
+    "sense_id": "sn_life_driving_licenses",
+    "locale": "vi",
+    "text": "Giấy phép lái xe",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_driving_skills_vi_1",
+    "sense_id": "sn_life_driving_skills",
+    "locale": "vi",
+    "text": "Kỹ năng lái xe",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cars_vi_1",
+    "sense_id": "sn_life_cars",
+    "locale": "vi",
+    "text": "Ô tô",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_motorcycles_vi_1",
+    "sense_id": "sn_life_motorcycles",
+    "locale": "vi",
+    "text": "Xe máy",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bicycles_vi_1",
+    "sense_id": "sn_life_bicycles",
+    "locale": "vi",
+    "text": "Xe đạp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_vehicle_parts_vi_1",
+    "sense_id": "sn_life_vehicle_parts",
+    "locale": "vi",
+    "text": "Bộ phận xe",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_vehicle_maintenance_vi_1",
+    "sense_id": "sn_life_vehicle_maintenance",
+    "locale": "vi",
+    "text": "Bảo dưỡng xe",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_fuel_and_gas_stations_vi_1",
+    "sense_id": "sn_life_fuel_and_gas_stations",
+    "locale": "vi",
+    "text": "Nhiên liệu và trạm xăng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_public_transportation_vi_1",
+    "sense_id": "sn_life_public_transportation",
+    "locale": "vi",
+    "text": "Giao thông công cộng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_bus_travel_vi_1",
+    "sense_id": "sn_life_bus_travel",
+    "locale": "vi",
+    "text": "Xe buýt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_train_travel_vi_1",
+    "sense_id": "sn_life_train_travel",
+    "locale": "vi",
+    "text": "Tàu hỏa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_air_travel_vi_1",
+    "sense_id": "sn_life_air_travel",
+    "locale": "vi",
+    "text": "Hàng không",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_airports_vi_1",
+    "sense_id": "sn_life_airports",
+    "locale": "vi",
+    "text": "Sân bay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_sea_transportation_vi_1",
+    "sense_id": "sn_life_sea_transportation",
+    "locale": "vi",
+    "text": "Giao thông đường thủy",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_navigation_and_directions_vi_1",
+    "sense_id": "sn_life_navigation_and_directions",
+    "locale": "vi",
+    "text": "Định vị và chỉ đường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_parking_vi_1",
+    "sense_id": "sn_life_parking",
+    "locale": "vi",
+    "text": "Đỗ xe",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traffic_jams_vi_1",
+    "sense_id": "sn_life_traffic_jams",
+    "locale": "vi",
+    "text": "Tắc đường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_road_accidents_vi_1",
+    "sense_id": "sn_life_road_accidents",
+    "locale": "vi",
+    "text": "Tai nạn giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_road_safety_vi_1",
+    "sense_id": "sn_life_road_safety",
+    "locale": "vi",
+    "text": "An toàn đường bộ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_travel_planning_vi_1",
+    "sense_id": "sn_life_travel_planning",
+    "locale": "vi",
+    "text": "Lên kế hoạch du lịch",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_travel_documents_vi_1",
+    "sense_id": "sn_life_travel_documents",
+    "locale": "vi",
+    "text": "Giấy tờ du lịch",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_passports_and_visas_vi_1",
+    "sense_id": "sn_life_passports_and_visas",
+    "locale": "vi",
+    "text": "Hộ chiếu và thị thực",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_booking_flights_vi_1",
+    "sense_id": "sn_life_booking_flights",
+    "locale": "vi",
+    "text": "Đặt vé máy bay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_booking_hotels_vi_1",
+    "sense_id": "sn_life_booking_hotels",
+    "locale": "vi",
+    "text": "Đặt khách sạn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_hotel_accommodation_vi_1",
+    "sense_id": "sn_life_hotel_accommodation",
+    "locale": "vi",
+    "text": "Lưu trú",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_check_in_and_check_out_vi_1",
+    "sense_id": "sn_life_check_in_and_check_out",
+    "locale": "vi",
+    "text": "Nhận và trả phòng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_tourist_attractions_vi_1",
+    "sense_id": "sn_life_tourist_attractions",
+    "locale": "vi",
+    "text": "Điểm tham quan",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_museums_vi_1",
+    "sense_id": "sn_life_museums",
+    "locale": "vi",
+    "text": "Bảo tàng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_historical_sites_vi_1",
+    "sense_id": "sn_life_historical_sites",
+    "locale": "vi",
+    "text": "Di tích lịch sử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_beaches_vi_1",
+    "sense_id": "sn_life_beaches",
+    "locale": "vi",
+    "text": "Bãi biển",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mountains_vi_1",
+    "sense_id": "sn_life_mountains",
+    "locale": "vi",
+    "text": "Núi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_national_parks_vi_1",
+    "sense_id": "sn_life_national_parks",
+    "locale": "vi",
+    "text": "Công viên quốc gia",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_travel_directions_vi_1",
+    "sense_id": "sn_life_travel_directions",
+    "locale": "vi",
+    "text": "Chỉ đường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_maps_and_navigation_vi_1",
+    "sense_id": "sn_life_maps_and_navigation",
+    "locale": "vi",
+    "text": "Bản đồ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_local_transportation_vi_1",
+    "sense_id": "sn_life_local_transportation",
+    "locale": "vi",
+    "text": "Phương tiện địa phương",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_restaurants_abroad_vi_1",
+    "sense_id": "sn_life_restaurants_abroad",
+    "locale": "vi",
+    "text": "Nhà hàng nước ngoài",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cultural_differences_vi_1",
+    "sense_id": "sn_life_cultural_differences",
+    "locale": "vi",
+    "text": "Khác biệt văn hóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_travel_problems_vi_1",
+    "sense_id": "sn_life_travel_problems",
+    "locale": "vi",
+    "text": "Sự cố du lịch",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_lost_luggage_vi_1",
+    "sense_id": "sn_life_lost_luggage",
+    "locale": "vi",
+    "text": "Thất lạc hành lý",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_travel_insurance_vi_1",
+    "sense_id": "sn_life_travel_insurance",
+    "locale": "vi",
+    "text": "Bảo hiểm du lịch",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_camping_vi_1",
+    "sense_id": "sn_life_camping",
+    "locale": "vi",
+    "text": "Cắm trại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_backpacking_vi_1",
+    "sense_id": "sn_life_backpacking",
+    "locale": "vi",
+    "text": "Du lịch ba lô",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_international_travel_vi_1",
+    "sense_id": "sn_life_international_travel",
+    "locale": "vi",
+    "text": "Du lịch quốc tế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_computers_vi_1",
+    "sense_id": "sn_life_computers",
+    "locale": "vi",
+    "text": "Máy tính",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_computer_hardware_vi_1",
+    "sense_id": "sn_life_computer_hardware",
+    "locale": "vi",
+    "text": "Phần cứng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_computer_software_vi_1",
+    "sense_id": "sn_life_computer_software",
+    "locale": "vi",
+    "text": "Phần mềm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_operating_systems_vi_1",
+    "sense_id": "sn_life_operating_systems",
+    "locale": "vi",
+    "text": "Hệ điều hành",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_smartphones_vi_1",
+    "sense_id": "sn_life_smartphones",
+    "locale": "vi",
+    "text": "Điện thoại thông minh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mobile_applications_vi_1",
+    "sense_id": "sn_life_mobile_applications",
+    "locale": "vi",
+    "text": "Ứng dụng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_internet_connection_vi_1",
+    "sense_id": "sn_life_internet_connection",
+    "locale": "vi",
+    "text": "Kết nối Internet",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_websites_vi_1",
+    "sense_id": "sn_life_websites",
+    "locale": "vi",
+    "text": "Trang web",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_web_browsers_vi_1",
+    "sense_id": "sn_life_web_browsers",
+    "locale": "vi",
+    "text": "Trình duyệt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_search_engines_vi_1",
+    "sense_id": "sn_life_search_engines",
+    "locale": "vi",
+    "text": "Công cụ tìm kiếm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_social_networking_vi_1",
+    "sense_id": "sn_life_social_networking",
+    "locale": "vi",
+    "text": "Mạng xã hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_online_messaging_vi_1",
+    "sense_id": "sn_life_online_messaging",
+    "locale": "vi",
+    "text": "Nhắn tin trực tuyến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_video_conferencing_vi_1",
+    "sense_id": "sn_life_video_conferencing",
+    "locale": "vi",
+    "text": "Họp trực tuyến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cloud_storage_vi_1",
+    "sense_id": "sn_life_cloud_storage",
+    "locale": "vi",
+    "text": "Lưu trữ đám mây",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_digital_files_vi_1",
+    "sense_id": "sn_life_digital_files",
+    "locale": "vi",
+    "text": "Tệp số",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_data_and_information_vi_1",
+    "sense_id": "sn_life_data_and_information",
+    "locale": "vi",
+    "text": "Dữ liệu và thông tin",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_passwords_and_accounts_vi_1",
+    "sense_id": "sn_life_passwords_and_accounts",
+    "locale": "vi",
+    "text": "Mật khẩu và tài khoản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cybersecurity_vi_1",
+    "sense_id": "sn_life_cybersecurity",
+    "locale": "vi",
+    "text": "An ninh mạng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_online_scams_vi_1",
+    "sense_id": "sn_life_online_scams",
+    "locale": "vi",
+    "text": "Lừa đảo trực tuyến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_digital_privacy_vi_1",
+    "sense_id": "sn_life_digital_privacy",
+    "locale": "vi",
+    "text": "Quyền riêng tư số",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_artificial_intelligence_vi_1",
+    "sense_id": "sn_life_artificial_intelligence",
+    "locale": "vi",
+    "text": "Trí tuệ nhân tạo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_robotics_vi_1",
+    "sense_id": "sn_life_robotics",
+    "locale": "vi",
+    "text": "Robot học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_programming_vi_1",
+    "sense_id": "sn_life_programming",
+    "locale": "vi",
+    "text": "Lập trình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_e_commerce_vi_1",
+    "sense_id": "sn_life_e_commerce",
+    "locale": "vi",
+    "text": "Thương mại điện tử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_digital_entertainment_vi_1",
+    "sense_id": "sn_life_digital_entertainment",
+    "locale": "vi",
+    "text": "Giải trí số",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_online_education_vi_1",
+    "sense_id": "sn_life_online_education",
+    "locale": "vi",
+    "text": "Giáo dục trực tuyến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_the_earth_vi_1",
+    "sense_id": "sn_life_the_earth",
+    "locale": "vi",
+    "text": "Trái đất",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_continents_vi_1",
+    "sense_id": "sn_life_continents",
+    "locale": "vi",
+    "text": "Châu lục",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_countries_and_nations_vi_1",
+    "sense_id": "sn_life_countries_and_nations",
+    "locale": "vi",
+    "text": "Quốc gia",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mountains_and_hills_vi_1",
+    "sense_id": "sn_life_mountains_and_hills",
+    "locale": "vi",
+    "text": "Núi và đồi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_rivers_and_lakes_vi_1",
+    "sense_id": "sn_life_rivers_and_lakes",
+    "locale": "vi",
+    "text": "Sông và hồ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_oceans_and_seas_vi_1",
+    "sense_id": "sn_life_oceans_and_seas",
+    "locale": "vi",
+    "text": "Đại dương và biển",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_forests_vi_1",
+    "sense_id": "sn_life_forests",
+    "locale": "vi",
+    "text": "Rừng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_deserts_vi_1",
+    "sense_id": "sn_life_deserts",
+    "locale": "vi",
+    "text": "Sa mạc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_plants_and_flowers_vi_1",
+    "sense_id": "sn_life_plants_and_flowers",
+    "locale": "vi",
+    "text": "Thực vật và hoa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_trees_vi_1",
+    "sense_id": "sn_life_trees",
+    "locale": "vi",
+    "text": "Cây cối",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_domestic_animals_vi_1",
+    "sense_id": "sn_life_domestic_animals",
+    "locale": "vi",
+    "text": "Động vật nuôi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_wild_animals_vi_1",
+    "sense_id": "sn_life_wild_animals",
+    "locale": "vi",
+    "text": "Động vật hoang dã",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_birds_vi_1",
+    "sense_id": "sn_life_birds",
+    "locale": "vi",
+    "text": "Chim",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_insects_vi_1",
+    "sense_id": "sn_life_insects",
+    "locale": "vi",
+    "text": "Côn trùng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_marine_life_vi_1",
+    "sense_id": "sn_life_marine_life",
+    "locale": "vi",
+    "text": "Sinh vật biển",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_weather_vi_1",
+    "sense_id": "sn_life_weather",
+    "locale": "vi",
+    "text": "Thời tiết",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_seasons_vi_1",
+    "sense_id": "sn_life_seasons",
+    "locale": "vi",
+    "text": "Các mùa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_climate_vi_1",
+    "sense_id": "sn_life_climate",
+    "locale": "vi",
+    "text": "Khí hậu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_natural_resources_vi_1",
+    "sense_id": "sn_life_natural_resources",
+    "locale": "vi",
+    "text": "Tài nguyên thiên nhiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_renewable_energy_vi_1",
+    "sense_id": "sn_life_renewable_energy",
+    "locale": "vi",
+    "text": "Năng lượng tái tạo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_pollution_vi_1",
+    "sense_id": "sn_life_pollution",
+    "locale": "vi",
+    "text": "Ô nhiễm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_recycling_vi_1",
+    "sense_id": "sn_life_recycling",
+    "locale": "vi",
+    "text": "Tái chế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_waste_management_vi_1",
+    "sense_id": "sn_life_waste_management",
+    "locale": "vi",
+    "text": "Quản lý rác thải",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_climate_change_vi_1",
+    "sense_id": "sn_life_climate_change",
+    "locale": "vi",
+    "text": "Biến đổi khí hậu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_global_warming_vi_1",
+    "sense_id": "sn_life_global_warming",
+    "locale": "vi",
+    "text": "Nóng lên toàn cầu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_natural_disasters_vi_1",
+    "sense_id": "sn_life_natural_disasters",
+    "locale": "vi",
+    "text": "Thiên tai",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_environmental_protection_vi_1",
+    "sense_id": "sn_life_environmental_protection",
+    "locale": "vi",
+    "text": "Bảo vệ môi trường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_physics_vi_1",
+    "sense_id": "sn_life_physics",
+    "locale": "vi",
+    "text": "Vật lý",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_chemistry_vi_1",
+    "sense_id": "sn_life_chemistry",
+    "locale": "vi",
+    "text": "Hóa học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_biology_vi_1",
+    "sense_id": "sn_life_biology",
+    "locale": "vi",
+    "text": "Sinh học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_anatomy_vi_1",
+    "sense_id": "sn_life_anatomy",
+    "locale": "vi",
+    "text": "Giải phẫu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_genetics_vi_1",
+    "sense_id": "sn_life_genetics",
+    "locale": "vi",
+    "text": "Di truyền học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_microbiology_vi_1",
+    "sense_id": "sn_life_microbiology",
+    "locale": "vi",
+    "text": "Vi sinh vật học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_ecology_vi_1",
+    "sense_id": "sn_life_ecology",
+    "locale": "vi",
+    "text": "Sinh thái học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_astronomy_vi_1",
+    "sense_id": "sn_life_astronomy",
+    "locale": "vi",
+    "text": "Thiên văn học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_space_exploration_vi_1",
+    "sense_id": "sn_life_space_exploration",
+    "locale": "vi",
+    "text": "Khám phá vũ trụ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_geology_vi_1",
+    "sense_id": "sn_life_geology",
+    "locale": "vi",
+    "text": "Địa chất học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_geography_vi_2",
+    "sense_id": "sn_life_geography",
+    "locale": "vi",
+    "text": "Địa lý học",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_life_meteorology_vi_1",
+    "sense_id": "sn_life_meteorology",
+    "locale": "vi",
+    "text": "Khí tượng học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_oceanography_vi_1",
+    "sense_id": "sn_life_oceanography",
+    "locale": "vi",
+    "text": "Hải dương học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_engineering_vi_1",
+    "sense_id": "sn_life_engineering",
+    "locale": "vi",
+    "text": "Kỹ thuật",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_architecture_vi_1",
+    "sense_id": "sn_life_architecture",
+    "locale": "vi",
+    "text": "Kiến trúc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_inventions_vi_1",
+    "sense_id": "sn_life_inventions",
+    "locale": "vi",
+    "text": "Phát minh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_scientific_experiments_vi_1",
+    "sense_id": "sn_life_scientific_experiments",
+    "locale": "vi",
+    "text": "Thí nghiệm khoa học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_research_methods_vi_1",
+    "sense_id": "sn_life_research_methods",
+    "locale": "vi",
+    "text": "Phương pháp nghiên cứu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_statistics_vi_1",
+    "sense_id": "sn_life_statistics",
+    "locale": "vi",
+    "text": "Thống kê",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_logic_vi_1",
+    "sense_id": "sn_life_logic",
+    "locale": "vi",
+    "text": "Logic học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_critical_thinking_vi_1",
+    "sense_id": "sn_life_critical_thinking",
+    "locale": "vi",
+    "text": "Tư duy phản biện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_psychology_vi_1",
+    "sense_id": "sn_life_psychology",
+    "locale": "vi",
+    "text": "Tâm lý học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_sociology_vi_1",
+    "sense_id": "sn_life_sociology",
+    "locale": "vi",
+    "text": "Xã hội học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_anthropology_vi_1",
+    "sense_id": "sn_life_anthropology",
+    "locale": "vi",
+    "text": "Nhân học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_world_history_vi_1",
+    "sense_id": "sn_life_world_history",
+    "locale": "vi",
+    "text": "Lịch sử thế giới",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_ancient_civilizations_vi_1",
+    "sense_id": "sn_life_ancient_civilizations",
+    "locale": "vi",
+    "text": "Văn minh cổ đại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_medieval_history_vi_1",
+    "sense_id": "sn_life_medieval_history",
+    "locale": "vi",
+    "text": "Lịch sử trung cổ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_modern_history_vi_1",
+    "sense_id": "sn_life_modern_history",
+    "locale": "vi",
+    "text": "Lịch sử hiện đại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_historical_events_vi_1",
+    "sense_id": "sn_life_historical_events",
+    "locale": "vi",
+    "text": "Sự kiện lịch sử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_famous_people_vi_1",
+    "sense_id": "sn_life_famous_people",
+    "locale": "vi",
+    "text": "Nhân vật nổi tiếng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_national_identity_vi_1",
+    "sense_id": "sn_life_national_identity",
+    "locale": "vi",
+    "text": "Bản sắc dân tộc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cultural_traditions_vi_1",
+    "sense_id": "sn_life_cultural_traditions",
+    "locale": "vi",
+    "text": "Truyền thống văn hóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_festivals_vi_1",
+    "sense_id": "sn_life_festivals",
+    "locale": "vi",
+    "text": "Lễ hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_holidays_vi_1",
+    "sense_id": "sn_life_holidays",
+    "locale": "vi",
+    "text": "Ngày lễ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traditional_clothing_vi_1",
+    "sense_id": "sn_life_traditional_clothing",
+    "locale": "vi",
+    "text": "Trang phục truyền thống",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traditional_food_vi_1",
+    "sense_id": "sn_life_traditional_food",
+    "locale": "vi",
+    "text": "Ẩm thực truyền thống",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_religion_vi_1",
+    "sense_id": "sn_life_religion",
+    "locale": "vi",
+    "text": "Tôn giáo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_beliefs_vi_1",
+    "sense_id": "sn_life_beliefs",
+    "locale": "vi",
+    "text": "Niềm tin",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_philosophy_vi_1",
+    "sense_id": "sn_life_philosophy",
+    "locale": "vi",
+    "text": "Triết học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_literature_vi_1",
+    "sense_id": "sn_life_literature",
+    "locale": "vi",
+    "text": "Văn học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mythology_vi_1",
+    "sense_id": "sn_life_mythology",
+    "locale": "vi",
+    "text": "Thần thoại",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_folklore_vi_1",
+    "sense_id": "sn_life_folklore",
+    "locale": "vi",
+    "text": "Văn hóa dân gian",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_world_heritage_vi_1",
+    "sense_id": "sn_life_world_heritage",
+    "locale": "vi",
+    "text": "Di sản thế giới",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_laws_and_regulations_vi_1",
+    "sense_id": "sn_life_laws_and_regulations",
+    "locale": "vi",
+    "text": "Luật pháp và quy định",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_legal_rights_vi_1",
+    "sense_id": "sn_life_legal_rights",
+    "locale": "vi",
+    "text": "Quyền pháp lý",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_human_rights_vi_1",
+    "sense_id": "sn_life_human_rights",
+    "locale": "vi",
+    "text": "Nhân quyền",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_responsibilities_and_duties_vi_1",
+    "sense_id": "sn_life_responsibilities_and_duties",
+    "locale": "vi",
+    "text": "Trách nhiệm và nghĩa vụ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_government_vi_1",
+    "sense_id": "sn_life_government",
+    "locale": "vi",
+    "text": "Chính phủ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_political_systems_vi_1",
+    "sense_id": "sn_life_political_systems",
+    "locale": "vi",
+    "text": "Hệ thống chính trị",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_elections_vi_1",
+    "sense_id": "sn_life_elections",
+    "locale": "vi",
+    "text": "Bầu cử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_democracy_vi_1",
+    "sense_id": "sn_life_democracy",
+    "locale": "vi",
+    "text": "Dân chủ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_public_administration_vi_1",
+    "sense_id": "sn_life_public_administration",
+    "locale": "vi",
+    "text": "Hành chính công",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_police_vi_1",
+    "sense_id": "sn_life_police",
+    "locale": "vi",
+    "text": "Cảnh sát",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_crime_vi_1",
+    "sense_id": "sn_life_crime",
+    "locale": "vi",
+    "text": "Tội phạm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_criminal_investigation_vi_1",
+    "sense_id": "sn_life_criminal_investigation",
+    "locale": "vi",
+    "text": "Điều tra hình sự",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_courts_vi_1",
+    "sense_id": "sn_life_courts",
+    "locale": "vi",
+    "text": "Tòa án",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_judges_and_lawyers_vi_1",
+    "sense_id": "sn_life_judges_and_lawyers",
+    "locale": "vi",
+    "text": "Thẩm phán và luật sư",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_trials_vi_1",
+    "sense_id": "sn_life_trials",
+    "locale": "vi",
+    "text": "Phiên tòa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_contracts_vi_1",
+    "sense_id": "sn_life_contracts",
+    "locale": "vi",
+    "text": "Hợp đồng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_property_law_vi_1",
+    "sense_id": "sn_life_property_law",
+    "locale": "vi",
+    "text": "Luật tài sản",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_family_law_vi_1",
+    "sense_id": "sn_life_family_law",
+    "locale": "vi",
+    "text": "Luật gia đình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_labor_law_vi_1",
+    "sense_id": "sn_life_labor_law",
+    "locale": "vi",
+    "text": "Luật lao động",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_immigration_law_vi_1",
+    "sense_id": "sn_life_immigration_law",
+    "locale": "vi",
+    "text": "Luật nhập cư",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_consumer_protection_vi_1",
+    "sense_id": "sn_life_consumer_protection",
+    "locale": "vi",
+    "text": "Bảo vệ người tiêu dùng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_traffic_law_vi_1",
+    "sense_id": "sn_life_traffic_law",
+    "locale": "vi",
+    "text": "Luật giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_painting_vi_1",
+    "sense_id": "sn_life_painting",
+    "locale": "vi",
+    "text": "Hội họa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_drawing_vi_1",
+    "sense_id": "sn_life_drawing",
+    "locale": "vi",
+    "text": "Vẽ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_sculpture_vi_1",
+    "sense_id": "sn_life_sculpture",
+    "locale": "vi",
+    "text": "Điêu khắc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_photography_vi_1",
+    "sense_id": "sn_life_photography",
+    "locale": "vi",
+    "text": "Nhiếp ảnh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_graphic_design_vi_1",
+    "sense_id": "sn_life_graphic_design",
+    "locale": "vi",
+    "text": "Thiết kế đồ họa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_music_vi_1",
+    "sense_id": "sn_life_music",
+    "locale": "vi",
+    "text": "Âm nhạc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_musical_instruments_vi_1",
+    "sense_id": "sn_life_musical_instruments",
+    "locale": "vi",
+    "text": "Nhạc cụ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_singing_vi_1",
+    "sense_id": "sn_life_singing",
+    "locale": "vi",
+    "text": "Ca hát",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_dancing_vi_1",
+    "sense_id": "sn_life_dancing",
+    "locale": "vi",
+    "text": "Khiêu vũ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_theater_vi_1",
+    "sense_id": "sn_life_theater",
+    "locale": "vi",
+    "text": "Sân khấu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_movies_vi_1",
+    "sense_id": "sn_life_movies",
+    "locale": "vi",
+    "text": "Điện ảnh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_television_vi_1",
+    "sense_id": "sn_life_television",
+    "locale": "vi",
+    "text": "Truyền hình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_books_and_novels_vi_1",
+    "sense_id": "sn_life_books_and_novels",
+    "locale": "vi",
+    "text": "Sách và tiểu thuyết",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_poetry_vi_1",
+    "sense_id": "sn_life_poetry",
+    "locale": "vi",
+    "text": "Thơ ca",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_video_games_vi_1",
+    "sense_id": "sn_life_video_games",
+    "locale": "vi",
+    "text": "Trò chơi điện tử",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_board_games_vi_1",
+    "sense_id": "sn_life_board_games",
+    "locale": "vi",
+    "text": "Trò chơi bàn cờ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_football_vi_1",
+    "sense_id": "sn_life_football",
+    "locale": "vi",
+    "text": "Bóng đá",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_basketball_vi_1",
+    "sense_id": "sn_life_basketball",
+    "locale": "vi",
+    "text": "Bóng rổ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_volleyball_vi_1",
+    "sense_id": "sn_life_volleyball",
+    "locale": "vi",
+    "text": "Bóng chuyền",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_swimming_vi_1",
+    "sense_id": "sn_life_swimming",
+    "locale": "vi",
+    "text": "Bơi lội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_running_vi_1",
+    "sense_id": "sn_life_running",
+    "locale": "vi",
+    "text": "Chạy bộ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_cycling_vi_1",
+    "sense_id": "sn_life_cycling",
+    "locale": "vi",
+    "text": "Đạp xe",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_martial_arts_vi_1",
+    "sense_id": "sn_life_martial_arts",
+    "locale": "vi",
+    "text": "Võ thuật",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_gym_and_fitness_vi_1",
+    "sense_id": "sn_life_gym_and_fitness",
+    "locale": "vi",
+    "text": "Phòng tập và thể hình",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_outdoor_recreation_vi_1",
+    "sense_id": "sn_life_outdoor_recreation",
+    "locale": "vi",
+    "text": "Giải trí ngoài trời",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_fishing_vi_1",
+    "sense_id": "sn_life_fishing",
+    "locale": "vi",
+    "text": "Câu cá",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_neighborhood_vi_1",
+    "sense_id": "sn_life_neighborhood",
+    "locale": "vi",
+    "text": "Khu phố",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_community_centers_vi_1",
+    "sense_id": "sn_life_community_centers",
+    "locale": "vi",
+    "text": "Trung tâm cộng đồng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_public_parks_vi_1",
+    "sense_id": "sn_life_public_parks",
+    "locale": "vi",
+    "text": "Công viên công cộng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_libraries_vi_1",
+    "sense_id": "sn_life_libraries",
+    "locale": "vi",
+    "text": "Thư viện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_schools_vi_1",
+    "sense_id": "sn_life_schools",
+    "locale": "vi",
+    "text": "Trường học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_post_offices_vi_1",
+    "sense_id": "sn_life_post_offices",
+    "locale": "vi",
+    "text": "Bưu điện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_banks_vi_1",
+    "sense_id": "sn_life_banks",
+    "locale": "vi",
+    "text": "Ngân hàng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_police_stations_vi_1",
+    "sense_id": "sn_life_police_stations",
+    "locale": "vi",
+    "text": "Đồn cảnh sát",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_fire_stations_vi_1",
+    "sense_id": "sn_life_fire_stations",
+    "locale": "vi",
+    "text": "Trạm cứu hỏa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_emergency_services_vi_1",
+    "sense_id": "sn_life_emergency_services",
+    "locale": "vi",
+    "text": "Dịch vụ khẩn cấp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_public_transportation_services_vi_1",
+    "sense_id": "sn_life_public_transportation_services",
+    "locale": "vi",
+    "text": "Dịch vụ giao thông",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_water_supply_vi_1",
+    "sense_id": "sn_life_water_supply",
+    "locale": "vi",
+    "text": "Cung cấp nước",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_electricity_supply_vi_1",
+    "sense_id": "sn_life_electricity_supply",
+    "locale": "vi",
+    "text": "Cung cấp điện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_waste_collection_vi_1",
+    "sense_id": "sn_life_waste_collection",
+    "locale": "vi",
+    "text": "Thu gom rác",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_public_housing_vi_1",
+    "sense_id": "sn_life_public_housing",
+    "locale": "vi",
+    "text": "Nhà ở xã hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_social_welfare_vi_1",
+    "sense_id": "sn_life_social_welfare",
+    "locale": "vi",
+    "text": "Phúc lợi xã hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_volunteer_work_vi_1",
+    "sense_id": "sn_life_volunteer_work",
+    "locale": "vi",
+    "text": "Hoạt động tình nguyện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_charity_organizations_vi_1",
+    "sense_id": "sn_life_charity_organizations",
+    "locale": "vi",
+    "text": "Tổ chức từ thiện",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_birth_vi_1",
+    "sense_id": "sn_life_birth",
+    "locale": "vi",
+    "text": "Sinh ra",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_first_day_at_school_vi_1",
+    "sense_id": "sn_life_first_day_at_school",
+    "locale": "vi",
+    "text": "Ngày đầu đi học",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_making_friends_vi_1",
+    "sense_id": "sn_life_making_friends",
+    "locale": "vi",
+    "text": "Kết bạn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_moving_out_vi_1",
+    "sense_id": "sn_life_moving_out",
+    "locale": "vi",
+    "text": "Ra ở riêng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_first_salary_vi_1",
+    "sense_id": "sn_life_first_salary",
+    "locale": "vi",
+    "text": "Lương đầu tiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_falling_in_love_vi_1",
+    "sense_id": "sn_life_falling_in_love",
+    "locale": "vi",
+    "text": "Yêu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_marriage_vi_2",
+    "sense_id": "sn_life_marriage",
+    "locale": "vi",
+    "text": "Kết hôn",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_life_having_a_baby_vi_1",
+    "sense_id": "sn_life_having_a_baby",
+    "locale": "vi",
+    "text": "Sinh con",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_starting_a_business_vi_1",
+    "sense_id": "sn_life_starting_a_business",
+    "locale": "vi",
+    "text": "Khởi nghiệp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_changing_careers_vi_1",
+    "sense_id": "sn_life_changing_careers",
+    "locale": "vi",
+    "text": "Đổi nghề",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_losing_a_job_vi_1",
+    "sense_id": "sn_life_losing_a_job",
+    "locale": "vi",
+    "text": "Mất việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_moving_to_another_country_vi_1",
+    "sense_id": "sn_life_moving_to_another_country",
+    "locale": "vi",
+    "text": "Chuyển sang nước khác",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_illness_vi_1",
+    "sense_id": "sn_life_illness",
+    "locale": "vi",
+    "text": "Bệnh tật",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_accidents_vi_1",
+    "sense_id": "sn_life_accidents",
+    "locale": "vi",
+    "text": "Tai nạn",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_financial_problems_vi_1",
+    "sense_id": "sn_life_financial_problems",
+    "locale": "vi",
+    "text": "Khó khăn tài chính",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_retirement_vi_1",
+    "sense_id": "sn_life_retirement",
+    "locale": "vi",
+    "text": "Nghỉ hưu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_losing_loved_ones_vi_1",
+    "sense_id": "sn_life_losing_loved_ones",
+    "locale": "vi",
+    "text": "Mất người thân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_death_and_funerals_vi_1",
+    "sense_id": "sn_life_death_and_funerals",
+    "locale": "vi",
+    "text": "Cái chết và tang lễ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_aging_process_vi_1",
+    "sense_id": "sn_life_aging_process",
+    "locale": "vi",
+    "text": "Quá trình lão hóa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_memory_and_cognitive_decline_vi_1",
+    "sense_id": "sn_life_memory_and_cognitive_decline",
+    "locale": "vi",
+    "text": "Trí nhớ và suy giảm nhận thức",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_elderly_healthcare_vi_1",
+    "sense_id": "sn_life_elderly_healthcare",
+    "locale": "vi",
+    "text": "Chăm sóc sức khỏe người cao tuổi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_chronic_diseases_vi_1",
+    "sense_id": "sn_life_chronic_diseases",
+    "locale": "vi",
+    "text": "Bệnh mãn tính",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_mobility_problems_vi_1",
+    "sense_id": "sn_life_mobility_problems",
+    "locale": "vi",
+    "text": "Khó khăn vận động",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_retirement_life_vi_1",
+    "sense_id": "sn_life_retirement_life",
+    "locale": "vi",
+    "text": "Cuộc sống nghỉ hưu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_retirement_income_vi_1",
+    "sense_id": "sn_life_retirement_income",
+    "locale": "vi",
+    "text": "Thu nhập hưu trí",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_pension_systems_vi_1",
+    "sense_id": "sn_life_pension_systems",
+    "locale": "vi",
+    "text": "Hệ thống lương hưu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_grandparenting_vi_1",
+    "sense_id": "sn_life_grandparenting",
+    "locale": "vi",
+    "text": "Vai trò ông bà",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_senior_hobbies_vi_1",
+    "sense_id": "sn_life_senior_hobbies",
+    "locale": "vi",
+    "text": "Sở thích người cao tuổi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_elderly_social_activities_vi_1",
+    "sense_id": "sn_life_elderly_social_activities",
+    "locale": "vi",
+    "text": "Hoạt động xã hội",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_assisted_living_vi_1",
+    "sense_id": "sn_life_assisted_living",
+    "locale": "vi",
+    "text": "Nhà ở hỗ trợ người cao tuổi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_nursing_homes_vi_1",
+    "sense_id": "sn_life_nursing_homes",
+    "locale": "vi",
+    "text": "Viện dưỡng lão",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_elderly_caregiving_vi_1",
+    "sense_id": "sn_life_elderly_caregiving",
+    "locale": "vi",
+    "text": "Chăm sóc người già",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_end_of_life_care_vi_1",
+    "sense_id": "sn_life_end_of_life_care",
+    "locale": "vi",
+    "text": "Chăm sóc cuối đời",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_palliative_care_vi_1",
+    "sense_id": "sn_life_palliative_care",
+    "locale": "vi",
+    "text": "Chăm sóc giảm nhẹ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_wills_and_inheritance_vi_1",
+    "sense_id": "sn_life_wills_and_inheritance",
+    "locale": "vi",
+    "text": "Di chúc và thừa kế",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_funeral_arrangements_vi_1",
+    "sense_id": "sn_life_funeral_arrangements",
+    "locale": "vi",
+    "text": "Tổ chức tang lễ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_life_grief_and_bereavement_vi_1",
+    "sense_id": "sn_life_grief_and_bereavement",
+    "locale": "vi",
+    "text": "Đau buồn và mất mát",
+    "rank": 1
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_toys",
+  "text": "baby toys",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_toys",
+      "pos": "noun",
+      "definition": "Play objects designed for infants",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_16",
+          "sentence": "The basket of baby toys included a cloth book and a set of soft blocks.",
+          "target": "baby toys",
+          "ipa": "ðə bˈæskɪt ʌv bˈeɪbi tˈɔɪz ɪŋklˈuːdᵻd ɐ klˈɔθ bˈʊk ænd ɐ sˈɛt ʌv sˈɔft blˈɑːks."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi tˈɔɪz/"
+}

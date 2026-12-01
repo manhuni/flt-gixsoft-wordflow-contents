@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_retirement_planning",
+  "text": "retirement planning",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_retirement_planning",
+      "pos": "noun",
+      "definition": "Preparing financially and personally for the end of one's working life",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_28",
+          "sentence": "The adviser printed a list of questions about retirement planning for their next meeting.",
+          "target": "retirement planning",
+          "ipa": "ðɪ ɐdvˈaɪzɚ pɹˈɪntᵻd ɐ lˈɪst ʌv kwˈɛstʃənz ɐbˌaʊt ɹᵻtˈaɪɚmənt plˈænɪŋ fɔːɹ ðɛɹ nˈɛkst mˈiːɾɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻtˈaɪɚmənt plˈænɪŋ/"
+}

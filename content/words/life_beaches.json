@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_beaches",
+  "text": "beaches",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_beaches",
+      "pos": "noun",
+      "definition": "Areas of sand or stones beside a body of water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_11",
+          "sentence": "The busiest beaches had lifeguards and signs marking the swimming area.",
+          "target": "beaches",
+          "ipa": "ðə bˈɪziɪst bˈiːtʃᵻz hæd lˈaɪfɡɑːɹdz ænd sˈaɪnz mˈɑːɹkɪŋ ðə swˈɪmɪŋ ˈɛɹiə."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈiːtʃᵻz/"
+}

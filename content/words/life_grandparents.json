@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_grandparents",
+  "text": "grandparents",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_grandparents",
+      "pos": "noun",
+      "definition": "The parents of a person's parents",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_21",
+          "sentence": "Her grandparents told stories about arriving in the city when they were young.",
+          "target": "grandparents",
+          "ipa": "hɜː ɡɹˈændpɛɹənts tˈoʊld stˈɔːɹiz ɐbˌaʊt ɚɹˈaɪvɪŋ ɪnðə sˈɪɾi wɛn ðeɪ wɜː jˈʌŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˈændpɛɹənts/"
+}

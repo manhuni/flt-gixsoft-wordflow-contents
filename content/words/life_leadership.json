@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_leadership",
+  "text": "leadership",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_leadership",
+      "pos": "noun",
+      "definition": "Guiding people or helping a group choose a direction",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_17",
+          "sentence": "She showed leadership by listening before making a decision.",
+          "target": "leadership",
+          "ipa": "ʃiː ʃˈoʊd lˈiːdɚʃˌɪp baɪ lˈɪsənɪŋ bᵻfˌɔːɹ mˌeɪkɪŋ ɐ dᵻsˈɪʒən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈiːdɚʃˌɪp/"
+}

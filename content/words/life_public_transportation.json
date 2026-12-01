@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_public_transportation",
+  "text": "public transportation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_public_transportation",
+      "pos": "noun",
+      "definition": "Shared services that carry passengers along routes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_16",
+          "sentence": "We used public transportation so nobody had to look for a parking space.",
+          "target": "public transportation",
+          "ipa": "wiː jˈuːzd pˈʌblɪk tɹænspɔːɹtˈeɪʃən sˌoʊ nˈoʊbɑːdi hædtə lˈʊk fɚɹə pˈɑːɹkɪŋ spˈeɪs."
+        },
+        {
+          "id": "ex_life_15_reading",
+          "sentence": "The city surveyed people who used public transportation after dark. Riders said the biggest problem was the long gap between the last two departures. The city tested a later trip and shared the passenger counts after a month.",
+          "target": "public transportation",
+          "ipa": "ðə sˈɪɾi sɚvˈeɪd pˈiːpəl hˌuː jˈuːzd pˈʌblɪk tɹænspɔːɹtˈeɪʃən ˈæftɚ dˈɑːɹk. ɹˈaɪdɚz sˈɛd ðə bˈɪɡɪst pɹˈɑːbləm wʌzðə lˈɔŋ ɡˈæp bᵻtwˌiːn ðə lˈæst tˈuː dᵻpˈɑːɹtʃɚz. ðə sˈɪɾi tˈɛstᵻd ɐ lˈeɪɾɚ tɹˈɪp ænd ʃˈɛɹd ðə pˈæsɪndʒɚ kˈaʊnts ˈæftɚɹ ɐ mˈʌnθ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈʌblɪk tɹænspɔːɹtˈeɪʃən/"
+}

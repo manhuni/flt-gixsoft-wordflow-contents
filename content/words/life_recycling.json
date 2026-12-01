@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_recycling",
+  "text": "recycling",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_recycling",
+      "pos": "noun",
+      "definition": "Processing used materials so they can be used again",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_22",
+          "sentence": "The recycling guide shows which bins accept glass and which take paper.",
+          "target": "recycling",
+          "ipa": "ðə ɹᵻsˈaɪklɪŋ ɡˈaɪd ʃˈoʊz wˌɪtʃ bˈɪnz ɐksˈɛpt ɡlˈæs ænd wˌɪtʃ tˈeɪk pˈeɪpɚ."
+        },
+        {
+          "id": "ex_life_18_reading",
+          "sentence": "Our neighborhood introduced recycling after residents asked what happened to the waste they sorted. On a tour of the facility, we saw how paper and cans were separated. It helped explain why one dirty container could spoil material that was otherwise usable.",
+          "target": "recycling",
+          "ipa": "ˌaʊɚ nˈeɪbɚhˌʊd ˌɪntɹədˈuːst ɹᵻsˈaɪklɪŋ ˈæftɚ ɹˈɛzᵻdənts ˈæskt wʌt hˈæpənd tə ðə wˈeɪst ðeɪ sˈɔːɹɾᵻd. ˌɔn ɐ tˈʊɹ ʌvðə fəsˈɪlᵻɾi, wiː sˈɔː hˌaʊ pˈeɪpɚ ænd kˈænz wɜː sˈɛpɚɹˌeɪɾᵻd. ɪt hˈɛlpt ɛksplˈeɪn wˌaɪ wˈʌn dˈɜːɾi kəntˈeɪnɚ kʊd spˈɔɪl mətˈɪɹiəl ðæt wʌz ˈʌðɚwˌaɪz jˈuːzəbəl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻsˈaɪklɪŋ/"
+}

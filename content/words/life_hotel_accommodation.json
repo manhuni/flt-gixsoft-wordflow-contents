@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_hotel_accommodation",
+  "text": "hotel accommodation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_hotel_accommodation",
+      "pos": "noun",
+      "definition": "Rooms and facilities for travelers staying at a hotel",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_06",
+          "sentence": "Our hotel accommodation had a small kitchen and a lift wide enough for a wheelchair.",
+          "target": "hotel accommodation",
+          "ipa": "ˌaʊɚ hoʊtˈɛl ɐkˌɑːmədˈeɪʃən hæd ɐ smˈɔːl kˈɪtʃən ænd ɐ lˈɪft wˈaɪd ɪnˈʌf fɚɹə wˈiːltʃɛɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hoʊtˈɛl ɐkˌɑːmədˈeɪʃən/"
+}

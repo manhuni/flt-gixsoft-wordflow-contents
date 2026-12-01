@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_online_gaming",
+  "text": "online gaming",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_online_gaming",
+      "pos": "noun",
+      "definition": "Playing video games over the internet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_17",
+          "sentence": "They met through online gaming and usually played together on Friday evenings.",
+          "target": "online gaming",
+          "ipa": "ðeɪ mˈɛt θɹuː ˈɑːnlaɪn ɡˈeɪmɪŋ ænd jˈuːʒuːəli plˈeɪd təɡˌɛðɚɹ ˌɔn fɹˈaɪdeɪ ˈiːvnɪŋz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːnlaɪn ɡˈeɪmɪŋ/"
+}

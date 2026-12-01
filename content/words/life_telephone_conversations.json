@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_telephone_conversations",
+  "text": "telephone conversations",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_telephone_conversations",
+      "pos": "noun",
+      "definition": "Spoken exchanges conducted by telephone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_24",
+          "sentence": "During telephone conversations with customers, repeat dates and numbers so they can correct any errors.",
+          "target": "telephone conversations",
+          "ipa": "dˈʊɹɹɪŋ tˈɛlᵻfˌoʊn kɑːnvɚsˈeɪʃənz wɪð kˈʌstəmɚz, ɹᵻpˈiːt dˈeɪts ænd nˈʌmbɚz sˌoʊ ðeɪ kæn kɚɹˈɛkt ˌɛni ˈɛɹɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈɛlᵻfˌoʊn kɑːnvɚsˈeɪʃənz/"
+}

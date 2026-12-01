@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_senses",
+  "text": "baby senses",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_senses",
+      "pos": "noun",
+      "definition": "An infant's ways of sensing the world",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_06",
+          "sentence": "Voices, gentle touch, and changing light give baby senses different things to notice.",
+          "target": "baby senses",
+          "ipa": "vˈɔɪsᵻz, dʒˈɛntəl tˈʌtʃ, ænd tʃˈeɪndʒɪŋ lˈaɪt ɡˈɪv bˈeɪbi sˈɛnsᵻz dˈɪfɹənt θˈɪŋz tə nˈoʊɾɪs."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi sˈɛnsᵻz/"
+}

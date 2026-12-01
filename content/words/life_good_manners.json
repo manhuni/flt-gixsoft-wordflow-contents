@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_good_manners",
+  "text": "good manners",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_good_manners",
+      "pos": "noun",
+      "definition": "Polite behavior in social situations",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_17",
+          "sentence": "Saying thank you after getting help is one example of good manners.",
+          "target": "good manners",
+          "ipa": "sˈeɪɪŋ θˈæŋk juː ˈæftɚ ɡˌɛɾɪŋ hˈɛlp ɪz wˈʌn ɛɡzˈæmpəl ʌv ɡˈʊd mˈænɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡˈʊd mˈænɚz/"
+}

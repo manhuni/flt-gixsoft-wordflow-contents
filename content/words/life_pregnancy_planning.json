@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_pregnancy_planning",
+  "text": "pregnancy planning",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_pregnancy_planning",
+      "pos": "noun",
+      "definition": "Deciding when to try to become pregnant and preparing for it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_16",
+          "sentence": "The couple brought a list of questions about pregnancy planning to their appointment.",
+          "target": "pregnancy planning",
+          "ipa": "ðə kˈʌpəl bɹˈɔːt ɐ lˈɪst ʌv kwˈɛstʃənz ɐbˌaʊt pɹˈɛɡnənsi plˈænɪŋ tə ðɛɹ ɐpˈɔɪntmənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹˈɛɡnənsi plˈænɪŋ/"
+}

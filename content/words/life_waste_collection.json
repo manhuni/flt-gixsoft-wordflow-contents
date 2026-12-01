@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_waste_collection",
+  "text": "waste collection",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_waste_collection",
+      "pos": "noun",
+      "definition": "Organized removal of rubbish and other discarded materials",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_16",
+          "sentence": "The council publishes a calendar for waste collection on its website.",
+          "target": "waste collection",
+          "ipa": "ðə kˈaʊnsəl pˈʌblɪʃᵻz ɐ kˈæləndɚ fɔːɹ wˈeɪst kəlˈɛkʃən ˌɔn ɪts wˈɛbsaɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈeɪst kəlˈɛkʃən/"
+}

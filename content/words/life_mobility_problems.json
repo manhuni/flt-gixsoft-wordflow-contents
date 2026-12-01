@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_mobility_problems",
+  "text": "mobility problems",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_mobility_problems",
+      "pos": "noun",
+      "definition": "Difficulties moving around independently",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_06",
+          "sentence": "Ramps and handrails make the building easier to use for people with mobility problems.",
+          "target": "mobility problems",
+          "ipa": "ɹˈæmps ænd hˈændɹeɪlz mˌeɪk ðə bˈɪldɪŋ ˈiːziɚ tə jˈuːz fɔːɹ pˈiːpəl wɪð moʊbˈɪlᵻɾi pɹˈɑːbləmz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/moʊbˈɪlᵻɾi pɹˈɑːbləmz/"
+}

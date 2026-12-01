@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_professional_titles",
+  "text": "professional titles",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_professional_titles",
+      "pos": "noun",
+      "definition": "Names that identify people's roles or positions at work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_02",
+          "sentence": "The company uses professional titles to explain who handles different parts of a project.",
+          "target": "professional titles",
+          "ipa": "ðə kˈʌmpəni jˈuːsᵻz pɹəfˈɛʃənəl tˈaɪɾəlz tʊ ɛksplˈeɪn hˌuː hˈændəlz dˈɪfɹənt pˈɑːɹts əvə pɹˈɑːdʒɛkt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹəfˈɛʃənəl tˈaɪɾəlz/"
+}

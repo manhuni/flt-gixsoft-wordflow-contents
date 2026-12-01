@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_family_conflicts",
+  "text": "family conflicts",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_conflicts",
+      "pos": "noun",
+      "definition": "Disagreements between members of a family",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_21",
+          "sentence": "An evening discussion helped settle two family conflicts about chores and noise.",
+          "target": "family conflicts",
+          "ipa": "ɐn ˈiːvnɪŋ dɪskˈʌʃən hˈɛlpt sˈɛɾəl tˈuː fˈæmɪli kˈɑːnflɪkts ɐbˌaʊt tʃˈɔːɹz ænd nˈɔɪz."
+        },
+        {
+          "id": "ex_life_24_21",
+          "sentence": "To handle family conflicts, they chose a quiet time when everyone could talk.",
+          "target": "family conflicts",
+          "ipa": "tə hˈændəl fˈæmɪli kˈɑːnflɪkts, ðeɪ tʃˈoʊz ɐ kwˈaɪət tˈaɪm wɛn ˈɛvɹɪwˌʌn kʊd tˈɔːk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli kˈɑːnflɪkts/"
+}

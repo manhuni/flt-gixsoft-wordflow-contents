@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_diets_and_eating_habits",
+  "text": "diets and eating habits",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_diets_and_eating_habits",
+      "pos": "noun",
+      "definition": "Usual food choices and patterns of eating",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_25",
+          "sentence": "The class compared diets and eating habits across households with different routines.",
+          "target": "diets and eating habits",
+          "ipa": "ðə klˈæs kəmpˈɛɹd dˈaɪəts ænd ˈiːɾɪŋ hˈæbɪts əkɹˌɑːs hˈaʊshoʊldz wɪð dˈɪfɹənt ɹuːtˈiːnz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈaɪəts ænd ˈiːɾɪŋ hˈæbɪts/"
+}

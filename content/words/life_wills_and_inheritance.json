@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_wills_and_inheritance",
+  "text": "wills and inheritance",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_wills_and_inheritance",
+      "pos": "noun",
+      "definition": "Documents directing distribution after death and assets passed on to others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_18",
+          "sentence": "The information session on wills and inheritance explained which documents people often keep together.",
+          "target": "wills and inheritance",
+          "ipa": "ðɪ ˌɪnfɚmˈeɪʃən sˈɛʃən ˌɔn wˈɪlz ænd ɪnhˈɛɹɪtəns ɛksplˈeɪnd wˌɪtʃ dˈɑːkjuːmənts pˈiːpəl ˈɔfən kˈiːp təɡˈɛðɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈɪlz ænd ɪnhˈɛɹɪtəns/"
+}

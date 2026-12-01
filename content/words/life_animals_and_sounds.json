@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_animals_and_sounds",
+  "text": "animals and sounds",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_animals_and_sounds",
+      "pos": "noun",
+      "definition": "Living creatures and the noises they make",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_13",
+          "sentence": "In the song about animals and sounds, each child chose a different animal to imitate.",
+          "target": "animals and sounds",
+          "ipa": "ɪnðə sˈɔŋ ɐbˌaʊt ˈænɪməlz ænd sˈaʊndz, ˈiːtʃ tʃˈaɪld tʃˈoʊz ɐ dˈɪfɹənt ˈænɪməl tʊ ˈɪmᵻtˌeɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈænɪməlz ænd sˈaʊndz/"
+}

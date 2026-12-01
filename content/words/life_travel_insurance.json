@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_travel_insurance",
+  "text": "travel insurance",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_travel_insurance",
+      "pos": "noun",
+      "definition": "Insurance against specified losses or emergencies during a trip",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_21",
+          "sentence": "We read the travel insurance policy to see whether it covered the walking trip.",
+          "target": "travel insurance",
+          "ipa": "wiː ɹˈiːd ðə tɹˈævəl ɪnʃˈʊɹɹəns pˈɑːlɪsi tə sˈiː wˈɛðɚɹ ɪt kˈʌvɚd ðə wˈɔːkɪŋ tɹˈɪp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈævəl ɪnʃˈʊɹɹəns/"
+}

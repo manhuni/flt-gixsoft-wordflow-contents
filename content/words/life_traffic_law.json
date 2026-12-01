@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_traffic_law",
+  "text": "traffic law",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_21_law_politics"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_traffic_law",
+      "pos": "noun",
+      "definition": "Rules governing how people and vehicles use roads",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_21_22",
+          "sentence": "Cyclists and motorists must both follow traffic law at the junction.",
+          "target": "traffic law",
+          "ipa": "sˈaɪklɪsts ænd mˈoʊɾɚɹˌɪsts mˈʌst bˈoʊθ fˈɑːloʊ tɹˈæfɪk lˈɔː æt ðə dʒˈʌŋkʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈæfɪk lˈɔː/"
+}

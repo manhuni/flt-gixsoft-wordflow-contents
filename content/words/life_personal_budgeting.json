@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_personal_budgeting",
+  "text": "personal budgeting",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_personal_budgeting",
+      "pos": "noun",
+      "definition": "Planning one's expected income, spending, and saving",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_09",
+          "sentence": "He started personal budgeting by recording everything he spent for one week.",
+          "target": "personal budgeting",
+          "ipa": "hiː stˈɑːɹɾᵻd pˈɜːsənəl bˈʌdʒɪɾɪŋ baɪ ɹᵻkˈɔːɹdɪŋ ˈɛvɹɪθˌɪŋ hiː spˈɛnt fɔːɹ wˈʌn wˈiːk."
+        },
+        {
+          "id": "ex_life_12_reading",
+          "sentence": "For personal budgeting, Rina first checked what she had spent in an ordinary month. She then listed bills that arrived less often, including an annual subscription. That second list helped her explain why some months had seemed affordable until a large bill arrived.",
+          "target": "personal budgeting",
+          "ipa": "fɔːɹ pˈɜːsənəl bˈʌdʒɪɾɪŋ, ɹˈiːnə fˈɜːst tʃˈɛkt wʌt ʃiː hæd spˈɛnt ɪn ɐn ˈɔːɹdɪnˌɛɹi mˈʌnθ. ʃiː ðˈɛn lˈɪstᵻd bˈɪlz ðæt ɚɹˈaɪvd lˈɛs ˈɔfən, ɪŋklˈuːdɪŋ ɐn ˈænjuːəl sʌbskɹˈɪpʃən. ðæt sˈɛkənd lˈɪst hˈɛlpt hɜːɹ ɛksplˈeɪn wˌaɪ sˌʌm mˈʌnθs hæd sˈiːmd ɐfˈɔːɹdəbəl ʌntˈɪl ɐ lˈɑːɹdʒ bˈɪl ɚɹˈaɪvd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈɜːsənəl bˈʌdʒɪɾɪŋ/"
+}

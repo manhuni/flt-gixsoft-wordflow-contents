@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_volleyball",
+  "text": "volleyball",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_volleyball",
+      "pos": "noun",
+      "definition": "A sport in which teams hit a ball over a net",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_20",
+          "sentence": "The volleyball players took turns practicing their serves.",
+          "target": "volleyball",
+          "ipa": "ðə vˈɑːlɪbˌɔːl plˈeɪɚz tˈʊk tˈɜːnz pɹˈæktɪsɪŋ ðɛɹ sˈɜːvz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/vˈɑːlɪbˌɔːl/"
+}

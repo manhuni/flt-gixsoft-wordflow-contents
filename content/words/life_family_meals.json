@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_family_meals",
+  "text": "family meals",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_meals",
+      "pos": "noun",
+      "definition": "Meals shared by members of a family",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_05",
+          "sentence": "At their family meals everyone takes a turn telling one story from the day.",
+          "target": "family meals",
+          "ipa": "æt ðɛɹ fˈæmɪli mˈiːlz ˈɛvɹɪwˌʌn tˈeɪks ɐ tˈɜːn tˈɛlɪŋ wˈʌn stˈɔːɹi fɹʌmðə dˈeɪ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli mˈiːlz/"
+}

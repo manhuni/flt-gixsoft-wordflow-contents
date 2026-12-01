@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_cooking_methods",
+  "text": "cooking methods",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cooking_methods",
+      "pos": "noun",
+      "definition": "Ways of applying heat or otherwise preparing food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_10",
+          "sentence": "The class compared cooking methods such as steaming, baking, and grilling.",
+          "target": "cooking methods",
+          "ipa": "ðə klˈæs kəmpˈɛɹd kˈʊkɪŋ mˈɛθədz sˈʌtʃ ɐz stˈiːmɪŋ, bˈeɪkɪŋ, ænd ɡɹˈɪlɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈʊkɪŋ mˈɛθədz/"
+}

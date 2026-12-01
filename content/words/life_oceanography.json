@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_oceanography",
+  "text": "oceanography",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_oceanography",
+      "pos": "noun",
+      "definition": "The study of oceans and their physical, chemical, and biological processes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_14",
+          "sentence": "The oceanography researchers measured the temperature at several depths.",
+          "target": "oceanography",
+          "ipa": "ðɪ ˌoʊʃənˈɑːɡɹəfi ɹᵻsˈɜːtʃɚz mˈɛʒɚd ðə tˈɛmpɹɪtʃɚɹ æt sˈɛvɹəl dˈɛpθs."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌoʊʃənˈɑːɡɹəfi/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_moving_house",
+  "text": "moving house",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_moving_house",
+      "pos": "noun",
+      "definition": "Leaving one home and taking one's belongings to another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_22",
+          "sentence": "When moving house, she labeled every box with the room it belonged in.",
+          "target": "moving house",
+          "ipa": "wˌɛn mˈuːvɪŋ hˈaʊs, ʃiː lˈeɪbəld ˈɛvɹi bˈɑːks wɪððə ɹˈuːm ɪt bᵻlˈɔŋd ˈɪn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈuːvɪŋ hˈaʊs/"
+}

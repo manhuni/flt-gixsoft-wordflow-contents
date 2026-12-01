@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_data_and_information",
+  "text": "data and information",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_data_and_information",
+      "pos": "noun",
+      "definition": "Recorded material and the meaning obtained from it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_16",
+          "sentence": "The lesson on data and information showed how raw measurements become useful when we organize them.",
+          "target": "data and information",
+          "ipa": "ðə lˈɛsən ˌɔn dˈeɪɾə ænd ˌɪnfɚmˈeɪʃən ʃˈoʊd hˌaʊ ɹˈɔː mˈɛʒɚmənts bɪkˌʌm jˈuːsfəl wɛn wiː ˈɔːɹɡənˌaɪz ðˌɛm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈeɪɾə ænd ˌɪnfɚmˈeɪʃən/"
+}

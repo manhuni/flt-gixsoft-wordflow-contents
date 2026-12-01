@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_respiratory_system",
+  "text": "respiratory system",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_respiratory_system",
+      "pos": "noun",
+      "definition": "The organs and passages involved in breathing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_06",
+          "sentence": "In the respiratory system lesson, we followed the path of air into the lungs.",
+          "target": "respiratory system",
+          "ipa": "ɪnðə ɹˈɛspɹətˌɔːɹi sˈɪstəm lˈɛsən, wiː fˈɑːloʊd ðə pˈæθ ʌv ˈɛɹ ˌɪntʊ ðə lˈʌŋz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈɛspɹətˌɔːɹi sˈɪstəm/"
+}

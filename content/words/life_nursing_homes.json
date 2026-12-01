@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_nursing_homes",
+  "text": "nursing homes",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_nursing_homes",
+      "pos": "noun",
+      "definition": "Residential facilities providing ongoing care, including nursing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_14",
+          "sentence": "The families visited several nursing homes before making a decision.",
+          "target": "nursing homes",
+          "ipa": "ðə fˈæmɪliz vˈɪzɪɾᵻd sˈɛvɹəl nˈɜːsɪŋ hˈoʊmz bᵻfˌɔːɹ mˌeɪkɪŋ ɐ dᵻsˈɪʒən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nˈɜːsɪŋ hˈoʊmz/"
+}

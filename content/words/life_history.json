@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_history",
+  "text": "history",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_history",
+      "pos": "noun",
+      "definition": "The study of events and societies in the past",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_05",
+          "sentence": "In history, students compared photographs of the town taken fifty years apart.",
+          "target": "history",
+          "ipa": "ɪn hˈɪstɚɹi, stˈuːdənts kəmpˈɛɹd fˈoʊɾəɡɹˌæfz ʌvðə tˈaʊn tˈeɪkən fˈɪfti jˈɪɹz ɐpˈɑːɹt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈɪstɚɹi/"
+}

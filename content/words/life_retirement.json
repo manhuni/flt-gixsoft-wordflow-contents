@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_retirement",
+  "text": "retirement",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_retirement",
+      "pos": "noun",
+      "definition": "Leaving employment permanently, usually later in life",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_23",
+          "sentence": "Before retirement, she looked for ways to stay involved in her community.",
+          "target": "retirement",
+          "ipa": "bᵻfˌɔːɹ ɹᵻtˈaɪɚmənt, ʃiː lˈʊkt fɔːɹ wˈeɪz tə stˈeɪ ɪnvˈɑːlvd ɪn hɜː kəmjˈuːnᵻɾi."
+        },
+        {
+          "id": "ex_life_24_reading",
+          "sentence": "After retirement, Noor realized she missed the small exchanges that used to fill her workday. She joined a daytime group at the library and offered to help set up the chairs. Having a regular place to go made the first few months feel less unfamiliar.",
+          "target": "retirement",
+          "ipa": "ˈæftɚ ɹᵻtˈaɪɚmənt, nˈɔːɹ ɹˈiːəlaɪzd ʃiː mˈɪst ðə smˈɔːl ɛkstʃˈeɪndʒᵻz ðæt jˈuːzd tə fˈɪl hɜː wˈɜːkdeɪ. ʃiː dʒˈɔɪnd ɐ dˈeɪtaɪm ɡɹˈuːp æt ðə lˈaɪbɹɛɹi ænd ˈɔfɚd tə hˈɛlp sˈɛt ˌʌp ðə tʃˈɛɹz. hˌævɪŋ ɐ ɹˈɛɡjʊlɚ plˈeɪs tə ɡˌoʊ mˌeɪd ðə fˈɜːst fjˈuː mˈʌnθs fˈiːl lˈɛs ʌnfəmˈɪlɪɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻtˈaɪɚmənt/"
+}

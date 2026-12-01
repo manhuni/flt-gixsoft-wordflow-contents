@@ -38,5 +38,105 @@
   {
     "id": "topic_environment",
     "name": "Environment"
+  },
+  {
+    "id": "topic_life_01_birth_infancy",
+    "name": "Birth & Infancy"
+  },
+  {
+    "id": "topic_life_02_toddlerhood",
+    "name": "Toddlerhood"
+  },
+  {
+    "id": "topic_life_03_preschool",
+    "name": "Preschool"
+  },
+  {
+    "id": "topic_life_04_childhood",
+    "name": "Childhood"
+  },
+  {
+    "id": "topic_life_05_adolescence",
+    "name": "Adolescence"
+  },
+  {
+    "id": "topic_life_06_young_adulthood",
+    "name": "Young Adulthood"
+  },
+  {
+    "id": "topic_life_07_family_marriage",
+    "name": "Family & Marriage"
+  },
+  {
+    "id": "topic_life_08_housing_household",
+    "name": "Housing & Household"
+  },
+  {
+    "id": "topic_life_09_food_nutrition",
+    "name": "Food & Nutrition"
+  },
+  {
+    "id": "topic_life_10_health_medicine",
+    "name": "Health & Medicine"
+  },
+  {
+    "id": "topic_life_11_work_career",
+    "name": "Work & Career"
+  },
+  {
+    "id": "topic_life_12_money_finance",
+    "name": "Money & Finance"
+  },
+  {
+    "id": "topic_life_13_shopping_consumer_life",
+    "name": "Shopping & Consumer Life"
+  },
+  {
+    "id": "topic_life_14_communication_social_life",
+    "name": "Communication & Social Life"
+  },
+  {
+    "id": "topic_life_15_transportation_traffic",
+    "name": "Transportation & Traffic"
+  },
+  {
+    "id": "topic_life_16_travel_tourism",
+    "name": "Travel & Tourism"
+  },
+  {
+    "id": "topic_life_17_technology_digital_life",
+    "name": "Technology & Digital Life"
+  },
+  {
+    "id": "topic_life_18_nature_environment",
+    "name": "Nature & Environment"
+  },
+  {
+    "id": "topic_life_19_science_knowledge",
+    "name": "Science & Knowledge"
+  },
+  {
+    "id": "topic_life_20_culture_history",
+    "name": "Culture & History"
+  },
+  {
+    "id": "topic_life_21_law_politics",
+    "name": "Law & Politics"
+  },
+  {
+    "id": "topic_life_22_arts_sports_entertainment",
+    "name": "Arts, Sports & Entertainment"
+  },
+  {
+    "id": "topic_life_23_community_public_services",
+    "name": "Community & Public Services"
+  },
+  {
+    "id": "topic_life_24_life_events",
+    "name": "Life Events"
+  },
+  {
+    "id": "topic_life_25_aging_later_life",
+    "name": "Aging & Later Life"
   }
 ]

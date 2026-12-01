@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_mortgage_and_home_loans",
+  "text": "mortgage and home loans",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_mortgage_and_home_loans",
+      "pos": "noun",
+      "definition": "Loans used to purchase a home, usually secured by that property",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_07",
+          "sentence": "A bank adviser answered questions about mortgage and home loans at the community center.",
+          "target": "mortgage and home loans",
+          "ipa": "ɐ bˈæŋk ɐdvˈaɪzɚɹ ˈænsɚd kwˈɛstʃənz ɐbˌaʊt mˈɔːɹɡɪdʒ ænd hˈoʊm lˈoʊnz æt ðə kəmjˈuːnᵻɾi sˈɛntɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈɔːɹɡɪdʒ ænd hˈoʊm lˈoʊnz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_real_estate_investment",
+  "text": "real estate investment",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_real_estate_investment",
+      "pos": "noun",
+      "definition": "Buying property with the aim of earning income or increasing its value",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_18",
+          "sentence": "During the discussion on real estate investment, the group compared the expected rent with the costs of owning a home.",
+          "target": "real estate investment",
+          "ipa": "dˈʊɹɹɪŋ ðə dɪskˈʌʃən ˌɔn ɹˈiːəl ᵻstˈeɪt ɪnvˈɛstmənt, ðə ɡɹˈuːp kəmpˈɛɹd ðɪ ɛkspˈɛktᵻd ɹˈɛnt wɪððə kˈɔsts ʌv ˈoʊnɪŋ ɐ hˈoʊm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈiːəl ᵻstˈeɪt ɪnvˈɛstmənt/"
+}

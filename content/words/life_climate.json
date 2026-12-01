@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_climate",
+  "text": "climate",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_climate",
+      "pos": "noun",
+      "definition": "Long-term patterns of weather in an area",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_18",
+          "sentence": "Researchers compared the climate of coastal towns and towns farther inland.",
+          "target": "climate",
+          "ipa": "ɹᵻsˈɜːtʃɚz kəmpˈɛɹd ðə klˈaɪmət ʌv kˈoʊstəl tˈaʊnz ænd tˈaʊnz fˈɑːɹðɚɹ ˈɪnlənd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/klˈaɪmət/"
+}

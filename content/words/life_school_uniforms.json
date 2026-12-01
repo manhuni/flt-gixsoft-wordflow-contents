@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_school_uniforms",
+  "text": "school uniforms",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_school_uniforms",
+      "pos": "noun",
+      "definition": "Clothing students are required to wear at school",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_14",
+          "sentence": "On sports day, children wore team shirts instead of school uniforms.",
+          "target": "school uniforms",
+          "ipa": "ˌɔn spˈɔːɹts dˈeɪ, tʃˈɪldɹən wˈɔːɹ tˈiːm ʃˈɜːts ɪnstˈɛd ʌv skˈuːl jˈuːnɪfˌɔːɹmz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/skˈuːl jˈuːnɪfˌɔːɹmz/"
+}

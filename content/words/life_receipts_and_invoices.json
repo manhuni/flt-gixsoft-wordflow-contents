@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_receipts_and_invoices",
+  "text": "receipts and invoices",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_receipts_and_invoices",
+      "pos": "noun",
+      "definition": "Documents showing payment or requesting an amount due",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_13",
+          "sentence": "She kept her receipts and invoices in a folder in case she needed to check a charge.",
+          "target": "receipts and invoices",
+          "ipa": "ʃiː kˈɛpt hɜː ɹᵻsˈiːts ænd ˈɪnvɔɪsᵻz ɪn ɐ fˈoʊldɚɹ ɪn kˈeɪs ʃiː nˈiːdᵻd tə tʃˈɛk ɐ tʃˈɑːɹdʒ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻsˈiːts ænd ˈɪnvɔɪsᵻz/"
+}

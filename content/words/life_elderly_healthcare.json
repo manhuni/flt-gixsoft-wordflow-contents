@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_elderly_healthcare",
+  "text": "elderly healthcare",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_elderly_healthcare",
+      "pos": "noun",
+      "definition": "Medical services focused on the needs of older people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_04",
+          "sentence": "The local elderly healthcare program coordinates visits when patients see several specialists.",
+          "target": "elderly healthcare",
+          "ipa": "ðə lˈoʊkəl ˈɛldɚli hˈɛlθkɛɹ pɹˈoʊɡɹæm koʊˈɔːɹdᵻnəts vˈɪzɪts wɛn pˈeɪʃənts sˈiː sˈɛvɹəl spˈɛʃəlˌɪsts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛldɚli hˈɛlθkɛɹ/"
+}

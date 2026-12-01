@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_offering_help",
+  "text": "offering help",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_offering_help",
+      "pos": "noun",
+      "definition": "Volunteering to assist someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_12",
+          "sentence": "Before offering help, ask whether the person would like assistance.",
+          "target": "offering help",
+          "ipa": "bᵻfˌɔːɹ ˈɔfɚɹɪŋ hˈɛlp, ˈæsk wˈɛðɚ ðə pˈɜːsən wʊd lˈaɪk ɐsˈɪstəns."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔfɚɹɪŋ hˈɛlp/"
+}

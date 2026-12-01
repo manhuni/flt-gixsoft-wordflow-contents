@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_rivers_and_lakes",
+  "text": "rivers and lakes",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_rivers_and_lakes",
+      "pos": "noun",
+      "definition": "Natural flows and inland bodies of water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_05",
+          "sentence": "Local teams monitor the rivers and lakes for changes in water quality.",
+          "target": "rivers and lakes",
+          "ipa": "lˈoʊkəl tˈiːmz mˈɑːnɪɾɚ ðə ɹˈɪvɚz ænd lˈeɪks fɔːɹ tʃˈeɪndʒᵻz ɪn wˈɔːɾɚ kwˈɔlᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈɪvɚz ænd lˈeɪks/"
+}

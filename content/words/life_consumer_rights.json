@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_consumer_rights",
+  "text": "consumer rights",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_consumer_rights",
+      "pos": "noun",
+      "definition": "Protections and entitlements people have when buying goods or services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_18",
+          "sentence": "The workshop on consumer rights explained how to ask for help with a faulty item.",
+          "target": "consumer rights",
+          "ipa": "ðə wˈɜːkʃɑːp ˌɔn kənsˈuːmɚ ɹˈaɪts ɛksplˈeɪnd hˌaʊ tʊ ˈæsk fɔːɹ hˈɛlp wɪð ɐ fˈɔlti ˈaɪɾəm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənsˈuːmɚ ɹˈaɪts/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_football",
+  "text": "football",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_football",
+      "pos": "noun",
+      "definition": "A team sport in which players try to score with a ball; the rules vary by region",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_18",
+          "sentence": "The football coach ended practice with a short passing drill.",
+          "target": "football",
+          "ipa": "ðə fˈʊtbɔːl kˈoʊtʃ ˈɛndᵻd pɹˈæktɪs wɪð ɐ ʃˈɔːɹt pˈæsɪŋ dɹˈɪl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈʊtbɔːl/"
+}

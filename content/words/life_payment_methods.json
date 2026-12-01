@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_payment_methods",
+  "text": "payment methods",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_payment_methods",
+      "pos": "noun",
+      "definition": "Ways to pay for goods or services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_12",
+          "sentence": "The sign beside the register lists accepted payment methods.",
+          "target": "payment methods",
+          "ipa": "ðə sˈaɪn bᵻsˌaɪd ðə ɹˈɛdʒɪstɚ lˈɪsts ɐksˈɛptᵻd pˈeɪmənt mˈɛθədz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈeɪmənt mˈɛθədz/"
+}

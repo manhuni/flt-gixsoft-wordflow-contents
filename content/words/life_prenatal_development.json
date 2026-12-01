@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_prenatal_development",
+  "text": "prenatal development",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_prenatal_development",
+      "pos": "noun",
+      "definition": "Growth and changes in a baby before birth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_02",
+          "sentence": "The illustrated booklet follows prenatal development from the first few weeks to the final months before birth.",
+          "target": "prenatal development",
+          "ipa": "ðɪ ˈɪləstɹˌeɪɾᵻd bˈʊklɪt fˈɑːloʊz pɹɪnˈeɪɾəl dɪvˈɛləpmənt fɹʌmðə fˈɜːst fjˈuː wˈiːks tə ðə fˈaɪnəl mˈʌnθs bᵻfˌɔːɹ bˈɜːθ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹɪnˈeɪɾəl dɪvˈɛləpmənt/"
+}

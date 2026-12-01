@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_hobbies",
+  "text": "hobbies",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_hobbies",
+      "pos": "noun",
+      "definition": "Activities done regularly for enjoyment",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_19",
+          "sentence": "They discovered that collecting shells was one of their shared hobbies.",
+          "target": "hobbies",
+          "ipa": "ðeɪ dɪskˈʌvɚd ðæt kəlˈɛktɪŋ ʃˈɛlz wʌz wˈʌn ʌv ðɛɹ ʃˈɛɹd hˈɑːbɪz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈɑːbɪz/"
+}

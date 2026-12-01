@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_medieval_history",
+  "text": "medieval history",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_medieval_history",
+      "pos": "noun",
+      "definition": "The study of people and events in the Middle Ages",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_03",
+          "sentence": "The medieval history gallery displayed tools once used by craftspeople in walled towns.",
+          "target": "medieval history",
+          "ipa": "ðə mˈɛdɪˌiːvəl hˈɪstɚɹi ɡˈælɚɹi dɪsplˈeɪd tˈuːlz wˈʌns jˈuːzd baɪ kɹˈæftspiːpəl ɪn wˈɔːld tˈaʊnz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈɛdɪˌiːvəl hˈɪstɚɹi/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_examinations",
+  "text": "examinations",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_examinations",
+      "pos": "noun",
+      "definition": "Formal tests of knowledge or ability",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_11",
+          "sentence": "The school moved two examinations because the hall would be used for a concert.",
+          "target": "examinations",
+          "ipa": "ðə skˈuːl mˈuːvd tˈuː ɛɡzˌæmᵻnˈeɪʃənz bɪkˈʌz ðə hˈɔːl wʊd biː jˈuːzd fɚɹə kˈɑːnsɚt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛɡzˌæmᵻnˈeɪʃənz/"
+}

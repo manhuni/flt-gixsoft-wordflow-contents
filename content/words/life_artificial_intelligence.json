@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_artificial_intelligence",
+  "text": "artificial intelligence",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_artificial_intelligence",
+      "pos": "noun",
+      "definition": "Computing systems designed to perform tasks that normally require human intelligence",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_21",
+          "sentence": "They used artificial intelligence to organize routine requests, then checked the results by hand.",
+          "target": "artificial intelligence",
+          "ipa": "ðeɪ jˈuːzd ˌɑːɹɾɪfˈɪʃəl ɪntˈɛlɪdʒəns tʊ ˈɔːɹɡənˌaɪz ɹuːtˈiːn ɹᵻkwˈɛsts, ðˈɛn tʃˈɛkt ðə ɹɪzˈʌlts baɪ hˈænd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɑːɹɾɪfˈɪʃəl ɪntˈɛlɪdʒəns/"
+}

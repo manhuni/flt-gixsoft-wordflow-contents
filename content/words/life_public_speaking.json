@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_public_speaking",
+  "text": "public speaking",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_public_speaking",
+      "pos": "noun",
+      "definition": "Speaking to an audience in an organized way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_26",
+          "sentence": "For public speaking, I practice aloud and mark where to slow down.",
+          "target": "public speaking",
+          "ipa": "fɔːɹ pˈʌblɪk spˈiːkɪŋ, aɪ pɹˈæktɪs ɐlˈaʊd ænd mˈɑːɹk wˌɛɹ tə slˈoʊ dˈaʊn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈʌblɪk spˈiːkɪŋ/"
+}

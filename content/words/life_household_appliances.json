@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_household_appliances",
+  "text": "household appliances",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_household_appliances",
+      "pos": "noun",
+      "definition": "Machines used for everyday tasks in a home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_12",
+          "sentence": "The shop sells household appliances that make everyday jobs easier.",
+          "target": "household appliances",
+          "ipa": "ðə ʃˈɑːp sˈɛlz hˈaʊshoʊld ɐplˈaɪənsᵻz ðæt mˌeɪk ˈɛvɹɪdˌeɪ dʒˈɑːbz ˈiːziɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈaʊshoʊld ɐplˈaɪənsᵻz/"
+}

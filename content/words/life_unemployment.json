@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_unemployment",
+  "text": "unemployment",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_unemployment",
+      "pos": "noun",
+      "definition": "The state of looking for work without currently having a job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_23",
+          "sentence": "The class compared how different economies report unemployment.",
+          "target": "unemployment",
+          "ipa": "ðə klˈæs kəmpˈɛɹd hˌaʊ dˈɪfɹənt ɪkˈɑːnəmiz ɹᵻpˈɔːɹt ʌnɛmplˈɔɪmənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʌnɛmplˈɔɪmənt/"
+}

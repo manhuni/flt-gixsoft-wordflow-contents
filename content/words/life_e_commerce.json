@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_e_commerce",
+  "text": "e-commerce",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_e_commerce",
+      "pos": "noun",
+      "definition": "Buying and selling goods or services electronically",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_24",
+          "sentence": "The shop uses e-commerce to take orders from customers who cannot visit in person.",
+          "target": "e-commerce",
+          "ipa": "ðə ʃˈɑːp jˈuːsᵻz ˈiːkˈɑːmɜːs tə tˈeɪk ˈɔːɹdɚz fɹʌm kˈʌstəmɚz hˌuː kænˈɑːt vˈɪzɪt ɪn pˈɜːsən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈiːkˈɑːmɜːs/"
+}

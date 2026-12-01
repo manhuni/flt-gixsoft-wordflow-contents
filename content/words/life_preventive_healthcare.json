@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_preventive_healthcare",
+  "text": "preventive healthcare",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_preventive_healthcare",
+      "pos": "noun",
+      "definition": "Medical care aimed at preventing illness or finding problems early",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_29",
+          "sentence": "The story on preventive healthcare follows a family arranging routine checkups.",
+          "target": "preventive healthcare",
+          "ipa": "ðə stˈɔːɹi ˌɔn pɹɪvˈɛntɪv hˈɛlθkɛɹ fˈɑːloʊz ɐ fˈæmɪli ɚɹˈeɪndʒɪŋ ɹuːtˈiːn tʃˈɛkʌps."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹɪvˈɛntɪv hˈɛlθkɛɹ/"
+}

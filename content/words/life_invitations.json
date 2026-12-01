@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_invitations",
+  "text": "invitations",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_invitations",
+      "pos": "noun",
+      "definition": "Requests asking someone to attend an event or join an activity",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_18",
+          "sentence": "The invitations gave a start time and asked guests to mention any dietary needs.",
+          "target": "invitations",
+          "ipa": "ðɪ ɪnvɪtˈeɪʃənz ɡˈeɪv ɐ stˈɑːɹt tˈaɪm ænd ˈæskt ɡˈɛsts tə mˈɛnʃən ˌɛni dˈaɪətɚɹi nˈiːdz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnvɪtˈeɪʃənz/"
+}

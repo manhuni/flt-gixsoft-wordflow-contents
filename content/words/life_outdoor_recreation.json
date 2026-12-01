@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_outdoor_recreation",
+  "text": "outdoor recreation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_outdoor_recreation",
+      "pos": "noun",
+      "definition": "Activities done outdoors for enjoyment or exercise",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_26",
+          "sentence": "The town's outdoor recreation program includes guided walks for different ability levels.",
+          "target": "outdoor recreation",
+          "ipa": "ðə tˈaʊnz aʊtdˈɔːɹ ɹˌɛkɹiːˈeɪʃən pɹˈoʊɡɹæm ɪŋklˈuːdz ɡˈaɪdᵻd wˈɔːks fɔːɹ dˈɪfɹənt ɐbˈɪləɾi lˈɛvəlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/aʊtdˈɔːɹ ɹˌɛkɹiːˈeɪʃən/"
+}

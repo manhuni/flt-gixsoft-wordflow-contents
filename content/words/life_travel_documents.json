@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_travel_documents",
+  "text": "travel documents",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_travel_documents",
+      "pos": "noun",
+      "definition": "Official papers needed to make a journey",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_02",
+          "sentence": "Keep copies of your travel documents somewhere you can reach without mobile data.",
+          "target": "travel documents",
+          "ipa": "kˈiːp kˈɑːpɪz ʌv jʊɹ tɹˈævəl dˈɑːkjuːmənts sˈʌmwɛɹ juː kæn ɹˈiːtʃ wɪðˌaʊt mˈoʊbəl dˈeɪɾə."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈævəl dˈɑːkjuːmənts/"
+}

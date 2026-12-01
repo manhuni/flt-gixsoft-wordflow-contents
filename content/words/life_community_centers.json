@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_community_centers",
+  "text": "community centers",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_community_centers",
+      "pos": "noun",
+      "definition": "Local venues for classes, meetings, and activities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_02",
+          "sentence": "Several community centers offer evening classes close to where people live.",
+          "target": "community centers",
+          "ipa": "sˈɛvɹəl kəmjˈuːnᵻɾi sˈɛntɚz ˈɔfɚɹ ˈiːvnɪŋ klˈæsᵻz klˈoʊs tʊ wˌɛɹ pˈiːpəl lˈaɪv."
+        },
+        {
+          "id": "ex_life_23_reading",
+          "sentence": "At one of our community centers, we found a repair workshop run by volunteers. Visitors brought small items, and the volunteers explained each step while working on them. We came home with a repaired lamp and a better idea of how to spot a loose connection.",
+          "target": "community centers",
+          "ipa": "æt wˈʌn ʌv ˌaʊɚ kəmjˈuːnᵻɾi sˈɛntɚz, wiː fˈaʊnd ɐ ɹᵻpˈɛɹ wˈɜːkʃɑːp ɹˈʌn baɪ vˌɑːləntˈɪɹz. vˈɪzɪɾɚz bɹˈɔːt smˈɔːl ˈaɪɾəmz, ænd ðə vˌɑːləntˈɪɹz ɛksplˈeɪnd ˈiːtʃ stˈɛp wˌaɪl wˈɜːkɪŋ ˈɔn ðˌɛm. wiː kˈeɪm hˈoʊm wɪð ɐ ɹᵻpˈɛɹd lˈæmp ænd ɐ bˈɛɾɚɹ aɪdˈiə ʌv hˌaʊ tə spˈɑːt ɐ lˈuːs kənˈɛkʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmjˈuːnᵻɾi sˈɛntɚz/"
+}

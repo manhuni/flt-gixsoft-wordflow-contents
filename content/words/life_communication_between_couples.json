@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_communication_between_couples",
+  "text": "communication between couples",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_communication_between_couples",
+      "pos": "noun",
+      "definition": "How partners exchange thoughts, feelings, and information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_12",
+          "sentence": "The counselor’s class on communication between couples gave each person time to listen without interrupting.",
+          "target": "communication between couples",
+          "ipa": "ðə kˈaʊnsəlɚz klˈæs ˌɔn kəmjˌuːnɪkˈeɪʃən bᵻtwˌiːn kˈʌpəlz ɡˈeɪv ˈiːtʃ pˈɜːsən tˈaɪm tə lˈɪsən wɪðˌaʊt ˌɪntɚɹˈʌptɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmjˌuːnɪkˈeɪʃən bᵻtwˌiːn kˈʌpəlz/"
+}

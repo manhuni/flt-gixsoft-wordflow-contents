@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_describing_objects",
+  "text": "describing objects",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_describing_objects",
+      "pos": "noun",
+      "definition": "Explaining what things look like or what they do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_07",
+          "sentence": "When describing objects, give their size and shape before explaining what they do.",
+          "target": "describing objects",
+          "ipa": "wˌɛn dᵻskɹˈaɪbɪŋ ˈɑːbdʒɛkts, ɡˈɪv ðɛɹ sˈaɪz ænd ʃˈeɪp bᵻfˌɔːɹ ɛksplˈeɪnɪŋ wʌt ðeɪ dˈuː."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dᵻskɹˈaɪbɪŋ ˈɑːbdʒɛkts/"
+}

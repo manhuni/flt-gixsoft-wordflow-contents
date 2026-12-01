@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_teamwork",
+  "text": "teamwork",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_teamwork",
+      "pos": "noun",
+      "definition": "Cooperation among people working toward a shared goal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_16",
+          "sentence": "Good teamwork helped the group solve the problem before the deadline.",
+          "target": "teamwork",
+          "ipa": "ɡˈʊd tˈiːmwɜːk hˈɛlpt ðə ɡɹˈuːp sˈɑːlv ðə pɹˈɑːbləm bᵻfˌɔːɹ ðə dˈɛdlaɪn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈiːmwɜːk/"
+}

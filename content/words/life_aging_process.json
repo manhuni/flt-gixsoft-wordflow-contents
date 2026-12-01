@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_aging_process",
+  "text": "aging process",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_aging_process",
+      "pos": "noun",
+      "definition": "Physical and other changes associated with growing older",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_01",
+          "sentence": "The talk on the aging process explained why people can age at different rates.",
+          "target": "aging process",
+          "ipa": "ðə tˈɔːk ɔnðɪ ˈeɪdʒɪŋ pɹˈɑːsɛs ɛksplˈeɪnd wˌaɪ pˈiːpəl kæn ˈeɪdʒ æt dˈɪfɹənt ɹˈeɪts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪdʒɪŋ pɹˈɑːsɛs/"
+}

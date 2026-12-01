@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_inheritance_and_wealth",
+  "text": "inheritance and wealth",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_inheritance_and_wealth",
+      "pos": "noun",
+      "definition": "Assets passed down after death and the total value of assets owned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_25",
+          "sentence": "The museum lecture on inheritance and wealth examined how property passes between generations.",
+          "target": "inheritance and wealth",
+          "ipa": "ðə mjuːzˈiəm lˈɛktʃɚɹ ˌɔn ɪnhˈɛɹɪtəns ænd wˈɛlθ ɛɡzˈæmɪnd hˌaʊ pɹˈɑːpɚɾi pˈæsᵻz bᵻtwˌiːn dʒˌɛnɚɹˈeɪʃənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnhˈɛɹɪtəns ænd wˈɛlθ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_meat",
+  "text": "meat",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_meat",
+      "pos": "noun",
+      "definition": "Animal flesh eaten as food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_03",
+          "sentence": "The butcher labeled each cut of meat so customers could compare prices.",
+          "target": "meat",
+          "ipa": "ðə bˈʊtʃɚ lˈeɪbəld ˈiːtʃ kˈʌt ʌv mˈiːt sˌoʊ kˈʌstəmɚz kʊd kəmpˈɛɹ pɹˈaɪsᵻz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈiːt/"
+}

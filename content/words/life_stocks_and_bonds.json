@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_stocks_and_bonds",
+  "text": "stocks and bonds",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_stocks_and_bonds",
+      "pos": "noun",
+      "definition": "Shares in companies and debt securities issued to investors",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_17",
+          "sentence": "The course uses stocks and bonds as examples of two different ways to invest.",
+          "target": "stocks and bonds",
+          "ipa": "ðə kˈɔːɹs jˈuːsᵻz stˈɑːks ænd bˈɑːndz æz ɛɡzˈæmpəlz ʌv tˈuː dˈɪfɹənt wˈeɪz tʊ ɪnvˈɛst."
+        }
+      ]
+    }
+  ],
+  "ipa": "/stˈɑːks ænd bˈɑːndz/"
+}

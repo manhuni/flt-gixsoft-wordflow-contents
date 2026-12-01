@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_computers",
+  "text": "computers",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_computers",
+      "pos": "noun",
+      "definition": "Electronic devices that process and store information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_01",
+          "sentence": "The library's computers can be booked for an hour at a time.",
+          "target": "computers",
+          "ipa": "ðə lˈaɪbɹɛɹiz kəmpjˈuːɾɚz kæn biː bˈʊkt fɚɹən ˈaʊɚɹ æɾə tˈaɪm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmpjˈuːɾɚz/"
+}

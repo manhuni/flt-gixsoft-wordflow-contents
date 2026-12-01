@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_deserts",
+  "text": "deserts",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_deserts",
+      "pos": "noun",
+      "definition": "Regions that receive very little precipitation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_08",
+          "sentence": "Some deserts get cold at night even after a hot afternoon.",
+          "target": "deserts",
+          "ipa": "sˌʌm dˈɛzɚts ɡɛt kˈoʊld æt nˈaɪt ˈiːvən ˈæftɚɹ ɐ hˈɑːt ˌæftɚnˈuːn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɛzɚts/"
+}

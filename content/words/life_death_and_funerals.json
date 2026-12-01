@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_death_and_funerals",
+  "text": "death and funerals",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_death_and_funerals",
+      "pos": "noun",
+      "definition": "The end of life and ceremonies held afterward to remember the dead",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_25",
+          "sentence": "The book on death and funerals described ways communities remember the people who have died.",
+          "target": "death and funerals",
+          "ipa": "ðə bˈʊk ˌɔn dˈɛθ ænd fjˈuːnɚɹəlz dᵻskɹˈaɪbd wˈeɪz kəmjˈuːnᵻɾiz ɹᵻmˈɛmbɚ ðə pˈiːpəl hˌuː hæv dˈaɪd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɛθ ænd fjˈuːnɚɹəlz/"
+}

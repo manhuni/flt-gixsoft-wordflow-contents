@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_anthropology",
+  "text": "anthropology",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_anthropology",
+      "pos": "noun",
+      "definition": "The study of humans, their ways of life, and their development",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_25",
+          "sentence": "The anthropology researchers documented how families in the region passed on their skills.",
+          "target": "anthropology",
+          "ipa": "ðɪ ˌænθɹəpˈɑːlədʒi ɹᵻsˈɜːtʃɚz dˈɑːkjuːməntᵻd hˌaʊ fˈæmɪliz ɪnðə ɹˈiːdʒən pˈæst ˌɔn ðɛɹ skˈɪlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌænθɹəpˈɑːlədʒi/"
+}

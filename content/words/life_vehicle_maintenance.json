@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_vehicle_maintenance",
+  "text": "vehicle maintenance",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_vehicle_maintenance",
+      "pos": "noun",
+      "definition": "Checks and servicing that keep a vehicle in good condition",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_14",
+          "sentence": "Regular vehicle maintenance helped us find a small coolant leak before the trip.",
+          "target": "vehicle maintenance",
+          "ipa": "ɹˈɛɡjʊlɚ vˈiəkəl mˈeɪntənəns hˈɛlpt ˌʌs fˈaɪnd ɐ smˈɔːl kˈuːlənt lˈiːk bᵻfˌɔːɹ ðə tɹˈɪp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/vˈiəkəl mˈeɪntənəns/"
+}

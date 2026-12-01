@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_bathing",
+  "text": "baby bathing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_bathing",
+      "pos": "noun",
+      "definition": "Washing an infant safely",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_12",
+          "sentence": "We put a fresh towel next to the tub before baby bathing.",
+          "target": "baby bathing",
+          "ipa": "wiː pˌʊt ɐ fɹˈɛʃ tˈaʊəl nˈɛkst tə ðə tˈʌb bᵻfˌɔːɹ bˈeɪbi bˈeɪðɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi bˈeɪðɪŋ/"
+}

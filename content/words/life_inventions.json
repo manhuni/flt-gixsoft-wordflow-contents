@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_inventions",
+  "text": "inventions",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_inventions",
+      "pos": "noun",
+      "definition": "Original devices, methods, or processes developed to solve problems",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_17",
+          "sentence": "The museum displayed inventions that changed how people light and heat their homes.",
+          "target": "inventions",
+          "ipa": "ðə mjuːzˈiəm dɪsplˈeɪd ɪnvˈɛnʃənz ðæt tʃˈeɪndʒd hˌaʊ pˈiːpəl lˈaɪt ænd hˈiːt ðɛɹ hˈoʊmz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnvˈɛnʃənz/"
+}

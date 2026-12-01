@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_wild_animals",
+  "text": "wild animals",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_wild_animals",
+      "pos": "noun",
+      "definition": "Animals living independently of human care",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_12",
+          "sentence": "We watched the wild animals from a distance to avoid disturbing them.",
+          "target": "wild animals",
+          "ipa": "wiː wˈɑːtʃt ðə wˈaɪld ˈænɪməlz fɹʌm ɐ dˈɪstəns tʊ ɐvˈɔɪd dɪstˈɜːbɪŋ ðˌɛm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈaɪld ˈænɪməlz/"
+}

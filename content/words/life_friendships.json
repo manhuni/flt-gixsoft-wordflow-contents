@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_friendships",
+  "text": "friendships",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_friendships",
+      "pos": "noun",
+      "definition": "Relationships between people who like and trust each other",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_16",
+          "sentence": "The pair developed close friendships while working together on the class garden.",
+          "target": "friendships",
+          "ipa": "ðə pˈɛɹ dɪvˈɛləpt klˈoʊs fɹˈɛndʃɪps wˌaɪl wˈɜːkɪŋ təɡˌɛðɚɹ ɔnðə klˈæs ɡˈɑːɹdən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹˈɛndʃɪps/"
+}

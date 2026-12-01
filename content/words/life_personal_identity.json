@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_personal_identity",
+  "text": "personal identity",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_personal_identity",
+      "pos": "noun",
+      "definition": "A person's understanding of who they are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_05",
+          "sentence": "Choosing how to describe yourself can be part of forming your personal identity.",
+          "target": "personal identity",
+          "ipa": "tʃˈuːzɪŋ hˌaʊ tə dᵻskɹˈaɪb jɔːɹsˈɛlf kæn biː pˈɑːɹt ʌv fˈɔːɹmɪŋ jʊɹ pˈɜːsənəl aɪdˈɛntᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈɜːsənəl aɪdˈɛntᵻɾi/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_critical_thinking",
+  "text": "critical thinking",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_critical_thinking",
+      "pos": "noun",
+      "definition": "Assessing information and reasoning carefully before reaching a conclusion",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_22",
+          "sentence": "We used critical thinking to check whether the article supported its strongest claim.",
+          "target": "critical thinking",
+          "ipa": "wiː jˈuːzd kɹˈɪɾɪkəl θˈɪŋkɪŋ tə tʃˈɛk wˈɛðɚ ðɪ ˈɑːɹɾɪkəl səpˈɔːɹɾᵻd ɪts stɹˈɔŋɡɪst klˈeɪm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹˈɪɾɪkəl θˈɪŋkɪŋ/"
+}

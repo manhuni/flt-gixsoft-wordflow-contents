@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_internet_and_home_networks",
+  "text": "internet and home networks",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_internet_and_home_networks",
+      "pos": "noun",
+      "definition": "Internet access and the equipment that connects devices at home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_20",
+          "sentence": "The guide to internet and home networks explains where to place a router in a small apartment.",
+          "target": "internet and home networks",
+          "ipa": "ðə ɡˈaɪd tʊ ˈɪntɚnˌɛt ænd hˈoʊm nˈɛtwɜːks ɛksplˈeɪnz wˌɛɹ tə plˈeɪs ɐ ɹˈaʊɾɚɹ ɪn ɐ smˈɔːl ɐpˈɑːɹtmənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪntɚnˌɛt ænd hˈoʊm nˈɛtwɜːks/"
+}

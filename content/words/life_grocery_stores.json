@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_grocery_stores",
+  "text": "grocery stores",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_grocery_stores",
+      "pos": "noun",
+      "definition": "Stores that sell foods and other everyday supplies",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_03",
+          "sentence": "Small grocery stores often stock products that large shops do not carry.",
+          "target": "grocery stores",
+          "ipa": "smˈɔːl ɡɹˈoʊsɚɹi stˈɔːɹz ˈɔfən stˈɑːk pɹˈɑːdʌkts ðæt lˈɑːɹdʒ ʃˈɑːps duːnˌɑːt kˈæɹi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˈoʊsɚɹi stˈɔːɹz/"
+}

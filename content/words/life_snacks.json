@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_snacks",
+  "text": "snacks",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_snacks",
+      "pos": "noun",
+      "definition": "Small amounts of food eaten between meals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_15",
+          "sentence": "He packed two snacks to eat between lessons.",
+          "target": "snacks",
+          "ipa": "hiː pˈækt tˈuː snˈæks tʊ ˈiːt bᵻtwˌiːn lˈɛsənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/snˈæks/"
+}

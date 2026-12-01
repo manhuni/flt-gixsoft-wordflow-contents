@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_describing_people",
+  "text": "describing people",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_describing_people",
+      "pos": "noun",
+      "definition": "Explaining what people look like or how they behave",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_06",
+          "sentence": "When describing people, mention someone's clothes or role if you need to identify them politely.",
+          "target": "describing people",
+          "ipa": "wˌɛn dᵻskɹˈaɪbɪŋ pˈiːpəl, mˈɛnʃən sˈʌmwʌnz klˈoʊðz ɔːɹ ɹˈoʊl ɪf juː nˈiːd tʊ aɪdˈɛntᵻfˌaɪ ðˌɛm pəlˈaɪtli."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dᵻskɹˈaɪbɪŋ pˈiːpəl/"
+}

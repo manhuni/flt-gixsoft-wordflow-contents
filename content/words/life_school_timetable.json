@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_school_timetable",
+  "text": "school timetable",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_school_timetable",
+      "pos": "noun",
+      "definition": "A schedule showing when school activities take place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_12",
+          "sentence": "The school timetable showed that music was just before lunch on Thursday.",
+          "target": "school timetable",
+          "ipa": "ðə skˈuːl tˈaɪmteɪbəl ʃˈoʊd ðæt mjˈuːzɪk wʌz dʒˈʌst bᵻfˌɔːɹ lˈʌntʃ ˌɔn θˈɜːzdeɪ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/skˈuːl tˈaɪmteɪbəl/"
+}

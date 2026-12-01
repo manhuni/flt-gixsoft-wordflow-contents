@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_product_categories",
+  "text": "product categories",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_product_categories",
+      "pos": "noun",
+      "definition": "Groups of products with similar features or uses",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_07",
+          "sentence": "The store arranges its product categories by what shoppers are most likely to look for together.",
+          "target": "product categories",
+          "ipa": "ðə stˈɔːɹ ɚɹˈeɪndʒᵻz ɪts pɹˈɑːdʌkt kˈæɾɪɡɚɹiz baɪ wʌt ʃˈɑːpɚz ɑːɹ mˈoʊst lˈaɪkli tə lˈʊk fɔːɹ təɡˈɛðɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹˈɑːdʌkt kˈæɾɪɡɚɹiz/"
+}

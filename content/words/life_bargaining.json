@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_bargaining",
+  "text": "bargaining",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_bargaining",
+      "pos": "noun",
+      "definition": "Discussing a price with a seller to reach an agreement",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_11",
+          "sentence": "She enjoyed bargaining at the market because friendly conversation was part of the exchange.",
+          "target": "bargaining",
+          "ipa": "ʃiː ɛndʒˈɔɪd bˈɑːɹɡɪnɪŋ æt ðə mˈɑːɹkɪt bɪkˈʌz fɹˈɛndli kɑːnvɚsˈeɪʃən wʌz pˈɑːɹt ʌvðɪ ɛkstʃˈeɪndʒ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɑːɹɡɪnɪŋ/"
+}

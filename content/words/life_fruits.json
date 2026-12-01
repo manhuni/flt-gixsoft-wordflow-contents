@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_fruits",
+  "text": "fruits",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_fruits",
+      "pos": "noun",
+      "definition": "Edible seed-bearing parts of plants, often sweet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_01",
+          "sentence": "At the market the seller offered two fruits that we had never tasted before.",
+          "target": "fruits",
+          "ipa": "æt ðə mˈɑːɹkɪt ðə sˈɛlɚɹ ˈɔfɚd tˈuː fɹˈuːts ðæt wiː hæd nˈɛvɚ tˈeɪstᵻd bᵻfˈɔːɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹˈuːts/"
+}

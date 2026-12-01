@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_learning_foreign_languages",
+  "text": "learning foreign languages",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_learning_foreign_languages",
+      "pos": "noun",
+      "definition": "Developing the ability to use languages other than one's first language",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_07",
+          "sentence": "A conversation with a neighbor made learning foreign languages feel useful outside class.",
+          "target": "learning foreign languages",
+          "ipa": "ɐ kɑːnvɚsˈeɪʃən wɪð ɐ nˈeɪbɚ mˌeɪd lˈɜːnɪŋ fˈɔːɹən lˈæŋɡwɪdʒᵻz fˈiːl jˈuːsfəl aʊtsˈaɪd klˈæs."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈɜːnɪŋ fˈɔːɹən lˈæŋɡwɪdʒᵻz/"
+}

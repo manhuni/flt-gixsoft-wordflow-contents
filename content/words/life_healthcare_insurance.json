@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_healthcare_insurance",
+  "text": "healthcare insurance",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_healthcare_insurance",
+      "pos": "noun",
+      "definition": "Insurance that helps pay for covered healthcare costs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_30",
+          "sentence": "She called to find out what her healthcare insurance would cover.",
+          "target": "healthcare insurance",
+          "ipa": "ʃiː kˈɔːld tə fˈaɪnd ˈaʊt wʌt hɜː hˈɛlθkɛɹ ɪnʃˈʊɹɹəns wʊd kˈʌvɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈɛlθkɛɹ ɪnʃˈʊɹɹəns/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_safety",
+  "text": "baby safety",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_safety",
+      "pos": "noun",
+      "definition": "Preventing injuries and hazards for infants",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_17",
+          "sentence": "The handout on baby safety reminded visitors to keep small objects out of reach.",
+          "target": "baby safety",
+          "ipa": "ðə hˈændaʊt ˌɔn bˈeɪbi sˈeɪfti ɹᵻmˈaɪndᵻd vˈɪzɪɾɚz tə kˈiːp smˈɔːl ˈɑːbdʒɛkts ˌaʊɾəv ɹˈiːtʃ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi sˈeɪfti/"
+}

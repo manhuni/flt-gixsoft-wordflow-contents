@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_climate_change",
+  "text": "climate change",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_climate_change",
+      "pos": "noun",
+      "definition": "Long-term shifts in temperatures and other patterns of climate",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_24",
+          "sentence": "The region is studying how climate change will affect the timing of its rainfall.",
+          "target": "climate change",
+          "ipa": "ðə ɹˈiːdʒən ɪz stˈʌdiɪŋ hˌaʊ klˈaɪmət tʃˈeɪndʒ wɪl ɐfˈɛkt ðə tˈaɪmɪŋ ʌv ɪts ɹˈeɪnfɔːl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/klˈaɪmət tʃˈeɪndʒ/"
+}

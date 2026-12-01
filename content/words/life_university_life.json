@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_university_life",
+  "text": "university life",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_university_life",
+      "pos": "noun",
+      "definition": "The academic and social experiences of studying at a university",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_01",
+          "sentence": "A club fair helped him discover what university life could be like outside lectures.",
+          "target": "university life",
+          "ipa": "ɐ klˈʌb fˈɛɹ hˈɛlpt hˌɪm dɪskˈʌvɚ wʌt jˌuːnɪvˈɜːsᵻɾi lˈaɪf kʊd biː lˈaɪk aʊtsˈaɪd lˈɛktʃɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/jˌuːnɪvˈɜːsᵻɾi lˈaɪf/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_anatomy",
+  "text": "anatomy",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_anatomy",
+      "pos": "noun",
+      "definition": "The study of the structure of bodies",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_05",
+          "sentence": "Understanding anatomy helped her identify the muscles shown in the illustration.",
+          "target": "anatomy",
+          "ipa": "ˌʌndɚstˈændɪŋ ɐnˈæɾəmi hˈɛlpt hɜːɹ aɪdˈɛntᵻfˌaɪ ðə mˈʌsəlz ʃˈoʊn ɪnðɪ ˌɪləstɹˈeɪʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɐnˈæɾəmi/"
+}

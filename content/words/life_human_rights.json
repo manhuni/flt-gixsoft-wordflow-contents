@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_human_rights",
+  "text": "human rights",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_21_law_politics"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_human_rights",
+      "pos": "noun",
+      "definition": "Basic rights and freedoms understood to belong to all people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_21_03",
+          "sentence": "The exhibit on human rights included accounts from people seeking equal treatment.",
+          "target": "human rights",
+          "ipa": "ðɪ ɛɡzˈɪbɪt ˌɔn hjˈuːmən ɹˈaɪts ɪŋklˈuːdᵻd ɐkˈaʊnts fɹʌm pˈiːpəl sˈiːkɪŋ ˈiːkwəl tɹˈiːtmənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hjˈuːmən ɹˈaɪts/"
+}

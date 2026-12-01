@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_performance_reviews",
+  "text": "performance reviews",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_performance_reviews",
+      "pos": "noun",
+      "definition": "Scheduled discussions of how well employees are doing their jobs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_20",
+          "sentence": "The company holds performance reviews in which employees can discuss goals and ask for feedback.",
+          "target": "performance reviews",
+          "ipa": "ðə kˈʌmpəni hˈoʊldz pɚfˈɔːɹməns ɹᵻvjˈuːz ɪnwˌɪtʃ ɛmplˈɔɪiːz kæn dɪskˈʌs ɡˈoʊlz ænd ˈæsk fɔːɹ fˈiːdbæk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɚfˈɔːɹməns ɹᵻvjˈuːz/"
+}

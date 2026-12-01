@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_financial_planning",
+  "text": "financial planning",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_financial_planning",
+      "pos": "noun",
+      "definition": "Deciding how to use money and resources to meet future goals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_24",
+          "sentence": "They used a monthly calendar during financial planning to track upcoming bills and savings goals.",
+          "target": "financial planning",
+          "ipa": "ðeɪ jˈuːzd ɐ mˈʌnθli kˈæləndɚ dˈʊɹɹɪŋ faɪnˈænʃəl plˈænɪŋ tə tɹˈæk ʌpkˈʌmɪŋ bˈɪlz ænd sˈeɪvɪŋz ɡˈoʊlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/faɪnˈænʃəl plˈænɪŋ/"
+}

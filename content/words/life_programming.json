@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_programming",
+  "text": "programming",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_programming",
+      "pos": "noun",
+      "definition": "Writing and maintaining instructions that computers can execute",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_23",
+          "sentence": "The programming class started with a small script that renamed files.",
+          "target": "programming",
+          "ipa": "ðə pɹˈoʊɡɹæmɪŋ klˈæs stˈɑːɹɾᵻd wɪð ɐ smˈɔːl skɹˈɪpt ðæt ɹᵻnˈeɪmd fˈaɪlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹˈoʊɡɹæmɪŋ/"
+}

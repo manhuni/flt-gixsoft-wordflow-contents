@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_compliments",
+  "text": "compliments",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_compliments",
+      "pos": "noun",
+      "definition": "Remarks expressing approval or admiration",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_15",
+          "sentence": "She gave specific compliments about the way her teammate organized the presentation.",
+          "target": "compliments",
+          "ipa": "ʃiː ɡˈeɪv spəsˈɪfɪk kˈɑːmplɪmənts ɐbˌaʊt ðə wˈeɪ hɜː tˈiːmeɪt ˈɔːɹɡənˌaɪzd ðə pɹˌɛzəntˈeɪʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɑːmplɪmənts/"
+}

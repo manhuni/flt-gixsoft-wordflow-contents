@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_end_of_life_care",
+  "text": "end-of-life care",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_end_of_life_care",
+      "pos": "noun",
+      "definition": "Support for people nearing death and for those close to them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_16",
+          "sentence": "The family discussed end-of-life care so everyone knew what the patient wanted.",
+          "target": "end-of-life care",
+          "ipa": "ðə fˈæmɪli dɪskˈʌst ˈɛndʌvlˈaɪf kˈɛɹ sˌoʊ ˈɛvɹɪwˌʌn nˈuː wʌt ðə pˈeɪʃənt wˈɔntᵻd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛndʌvlˈaɪf kˈɛɹ/"
+}

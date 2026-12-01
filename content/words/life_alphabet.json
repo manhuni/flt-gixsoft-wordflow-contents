@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_alphabet",
+  "text": "alphabet",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_alphabet",
+      "pos": "noun",
+      "definition": "The letters of a writing system in their usual order",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_05",
+          "sentence": "The song helped the class remember the order of the alphabet.",
+          "target": "alphabet",
+          "ipa": "ðə sˈɔŋ hˈɛlpt ðə klˈæs ɹᵻmˈɛmbɚ ðɪ ˈɔːɹdɚɹ ʌvðɪ ˈælfəbˌɛt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈælfəbˌɛt/"
+}

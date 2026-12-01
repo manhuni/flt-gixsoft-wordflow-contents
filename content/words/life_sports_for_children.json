@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_sports_for_children",
+  "text": "sports for children",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_sports_for_children",
+      "pos": "noun",
+      "definition": "Organized physical activities intended for children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_18",
+          "sentence": "The center offers sports for children at different skill levels, including swimming and basketball.",
+          "target": "sports for children",
+          "ipa": "ðə sˈɛntɚɹ ˈɔfɚz spˈɔːɹts fɔːɹ tʃˈɪldɹən æt dˈɪfɹənt skˈɪl lˈɛvəlz, ɪŋklˈuːdɪŋ swˈɪmɪŋ ænd bˈæskɪtbˌɔːl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/spˈɔːɹts fɔːɹ tʃˈɪldɹən/"
+}

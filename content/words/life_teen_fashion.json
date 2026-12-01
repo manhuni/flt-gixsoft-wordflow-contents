@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_teen_fashion",
+  "text": "teen fashion",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_teen_fashion",
+      "pos": "noun",
+      "definition": "Clothing styles popular among teenagers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_18",
+          "sentence": "The exhibition showed changes in teen fashion across three generations.",
+          "target": "teen fashion",
+          "ipa": "ðɪ ɛksɪbˈɪʃən ʃˈoʊd tʃˈeɪndʒᵻz ɪn tˈiːn fˈæʃən əkɹˌɑːs θɹˈiː dʒˌɛnɚɹˈeɪʃənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈiːn fˈæʃən/"
+}

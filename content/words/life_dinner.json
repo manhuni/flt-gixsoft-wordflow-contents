@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_dinner",
+  "text": "dinner",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_dinner",
+      "pos": "noun",
+      "definition": "A main meal often eaten in the evening",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_14",
+          "sentence": "They invited their new neighbors over for dinner on Friday.",
+          "target": "dinner",
+          "ipa": "ðeɪ ɪnvˈaɪɾᵻd ðɛɹ nˈuː nˈeɪbɚz ˌoʊvɚ fɔːɹ dˈɪnɚɹ ˌɔn fɹˈaɪdeɪ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɪnɚ/"
+}

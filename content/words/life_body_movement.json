@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_body_movement",
+  "text": "body movement",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_body_movement",
+      "pos": "noun",
+      "definition": "Motion made by parts of the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_04",
+          "sentence": "The music class encouraged body movement through clapping, stretching, and stepping.",
+          "target": "body movement",
+          "ipa": "ðə mjˈuːzɪk klˈæs ɛŋkˈɜːɹɪdʒd bˈɑːdi mˈuːvmənt θɹuː klˈæpɪŋ, stɹˈɛtʃɪŋ, ænd stˈɛpɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɑːdi mˈuːvmənt/"
+}

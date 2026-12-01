@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_buying_a_house",
+  "text": "buying a house",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_buying_a_house",
+      "pos": "noun",
+      "definition": "Purchasing a home from its current owner",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_05",
+          "sentence": "While buying a house, they paid for an inspection before making their final decision.",
+          "target": "buying a house",
+          "ipa": "wˌaɪl bˈaɪɪŋ ɐ hˈaʊs, ðeɪ pˈeɪd fɚɹən ɪnspˈɛkʃən bᵻfˌɔːɹ mˌeɪkɪŋ ðɛɹ fˈaɪnəl dᵻsˈɪʒən."
+        },
+        {
+          "id": "ex_life_24_13",
+          "sentence": "When buying a house, we listed the repairs we would need to make before we moved in.",
+          "target": "buying a house",
+          "ipa": "wˌɛn bˈaɪɪŋ ɐ hˈaʊs, wiː lˈɪstᵻd ðə ɹᵻpˈɛɹz wiː wʊd nˈiːd tə mˌeɪk bᵻfˌɔːɹ wiː mˈuːvd ˈɪn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈaɪɪŋ ɐ hˈaʊs/"
+}

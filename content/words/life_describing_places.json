@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_describing_places",
+  "text": "describing places",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_describing_places",
+      "pos": "noun",
+      "definition": "Explaining the features or location of places",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_08",
+          "sentence": "When describing places, use landmarks to help someone picture the route.",
+          "target": "describing places",
+          "ipa": "wˌɛn dᵻskɹˈaɪbɪŋ plˈeɪsᵻz, jˈuːs lˈændmɑːɹks tə hˈɛlp sˈʌmwʌn pˈɪktʃɚ ðə ɹˈaʊt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dᵻskɹˈaɪbɪŋ plˈeɪsᵻz/"
+}

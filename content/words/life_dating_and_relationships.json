@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_dating_and_relationships",
+  "text": "dating and relationships",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_dating_and_relationships",
+      "pos": "noun",
+      "definition": "Meeting people romantically and developing ongoing connections",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_21",
+          "sentence": "Her first novel as an adult was about dating and relationships in a new city.",
+          "target": "dating and relationships",
+          "ipa": "hɜː fˈɜːst nˈɑːvəl æz ɐn ɐdˈʌlt wʌz ɐbˌaʊt dˈeɪɾɪŋ ænd ɹᵻlˈeɪʃənʃˌɪps ɪn ɐ nˈuː sˈɪɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈeɪɾɪŋ ænd ɹᵻlˈeɪʃənʃˌɪps/"
+}

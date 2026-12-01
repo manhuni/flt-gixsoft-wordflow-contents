@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_folklore",
+  "text": "folklore",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_folklore",
+      "pos": "noun",
+      "definition": "Stories and customs passed on within a community",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_19",
+          "sentence": "The archive preserves folklore recorded from storytellers across the region.",
+          "target": "folklore",
+          "ipa": "ðɪ ˈɑːɹkaɪv pɹɪzˈɜːvz fˈoʊklɔːɹ ɹᵻkˈɔːɹdᵻd fɹʌm stˈɔːɹitˌɛlɚz əkɹˌɑːs ðə ɹˈiːdʒən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈoʊklɔːɹ/"
+}

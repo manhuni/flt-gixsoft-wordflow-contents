@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_kitchen_equipment",
+  "text": "kitchen equipment",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_kitchen_equipment",
+      "pos": "noun",
+      "definition": "Equipment used for preparing and cooking food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_11",
+          "sentence": "The apartment had basic kitchen equipment such as a stove and a frying pan.",
+          "target": "kitchen equipment",
+          "ipa": "ðɪ ɐpˈɑːɹtmənt hæd bˈeɪsɪk kˈɪtʃən ɪkwˈɪpmənt sˈʌtʃ ɐz ɐ stˈoʊv ænd ɐ fɹˈaɪɪŋ pˈæn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɪtʃən ɪkwˈɪpmənt/"
+}

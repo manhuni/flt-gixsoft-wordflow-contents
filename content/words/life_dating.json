@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_dating",
+  "text": "dating",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_dating",
+      "pos": "noun",
+      "definition": "Meeting someone socially to explore a romantic relationship",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_19",
+          "sentence": "She talked with a friend about her first experience of dating.",
+          "target": "dating",
+          "ipa": "ʃiː tˈɔːkt wɪð ɐ fɹˈɛnd ɐbˌaʊt hɜː fˈɜːst ɛkspˈiəɹɪəns ʌv dˈeɪɾɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈeɪɾɪŋ/"
+}

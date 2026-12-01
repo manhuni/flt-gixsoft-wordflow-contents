@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_laws_and_regulations",
+  "text": "laws and regulations",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_21_law_politics"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_laws_and_regulations",
+      "pos": "noun",
+      "definition": "Rules formally established and enforced by public authorities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_21_01",
+          "sentence": "Businesses should check which laws and regulations apply before opening a new shop.",
+          "target": "laws and regulations",
+          "ipa": "bˈɪznəsᵻz ʃˌʊd tʃˈɛk wˌɪtʃ lˈɔːz ænd ɹˌɛɡjʊlˈeɪʃənz ɐplˈaɪ bᵻfˌɔːɹ ˈoʊpənɪŋ ɐ nˈuː ʃˈɑːp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈɔːz ænd ɹˌɛɡjʊlˈeɪʃənz/"
+}

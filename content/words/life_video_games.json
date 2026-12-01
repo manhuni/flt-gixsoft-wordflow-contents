@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_video_games",
+  "text": "video games",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_video_games",
+      "pos": "noun",
+      "definition": "Interactive electronic games played on a screen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_16",
+          "sentence": "Some video games offer difficulty settings that can be changed during play.",
+          "target": "video games",
+          "ipa": "sˌʌm vˈɪdɪoʊ ɡˈeɪmz ˈɔfɚ dˈɪfɪkˌʌlti sˈɛɾɪŋz ðæt kæn biː tʃˈeɪndʒd dˈʊɹɹɪŋ plˈeɪ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/vˈɪdɪoʊ ɡˈeɪmz/"
+}

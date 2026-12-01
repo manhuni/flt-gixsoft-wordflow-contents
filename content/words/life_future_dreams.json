@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_future_dreams",
+  "text": "future dreams",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_future_dreams",
+      "pos": "noun",
+      "definition": "Hopes and ambitions for what one might do later in life",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_25",
+          "sentence": "She wrote about her future dreams in an essay for the school magazine.",
+          "target": "future dreams",
+          "ipa": "ʃiː ɹˈoʊt ɐbˌaʊt hɜː fjˈuːtʃɚ dɹˈiːmz ɪn ɐn ˈɛseɪ fɚðə skˈuːl mˌæɡɐzˈiːn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fjˈuːtʃɚ dɹˈiːmz/"
+}

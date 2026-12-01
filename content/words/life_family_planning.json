@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_family_planning",
+  "text": "family planning",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_planning",
+      "pos": "noun",
+      "definition": "Deciding whether and when to have children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_20",
+          "sentence": "During the discussion on family planning, the nurse asked about the couple’s long-term goals.",
+          "target": "family planning",
+          "ipa": "dˈʊɹɹɪŋ ðə dɪskˈʌʃən ˌɔn fˈæmɪli plˈænɪŋ, ðə nˈɜːs ˈæskt ɐbˌaʊt ðə kˈʌpəlz lˈɔŋtˈɜːm ɡˈoʊlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli plˈænɪŋ/"
+}

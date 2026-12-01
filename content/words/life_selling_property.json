@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_selling_property",
+  "text": "selling property",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_selling_property",
+      "pos": "noun",
+      "definition": "Transferring ownership of real estate in return for payment",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_06",
+          "sentence": "The agent explained which documents were needed for selling property.",
+          "target": "selling property",
+          "ipa": "ðɪ ˈeɪdʒənt ɛksplˈeɪnd wˌɪtʃ dˈɑːkjuːmənts wɜː nˈiːdᵻd fɔːɹ sˈɛlɪŋ pɹˈɑːpɚɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈɛlɪŋ pɹˈɑːpɚɾi/"
+}

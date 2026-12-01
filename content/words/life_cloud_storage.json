@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_cloud_storage",
+  "text": "cloud storage",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cloud_storage",
+      "pos": "noun",
+      "definition": "Keeping files on remote servers accessible through a network",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_14",
+          "sentence": "We copied the project to cloud storage so the rest of the team could review it.",
+          "target": "cloud storage",
+          "ipa": "wiː kˈɑːpɪd ðə pɹˈɑːdʒɛkt tə klˈaʊd stˈɔːɹɪdʒ sˌoʊ ðə ɹˈɛst ʌvðə tˈiːm kʊd ɹᵻvjˈuː ɪt."
+        },
+        {
+          "id": "ex_life_17_reading",
+          "sentence": "For cloud storage, our group chose a shared folder and agreed on how files would be named. One student kept a local copy so the presentation could still open if the connection failed. We tested that copy before leaving for the event.",
+          "target": "cloud storage",
+          "ipa": "fɔːɹ klˈaʊd stˈɔːɹɪdʒ, ˌaʊɚ ɡɹˈuːp tʃˈoʊz ɐ ʃˈɛɹd fˈoʊldɚ ænd ɐɡɹˈiːd ˌɔn hˌaʊ fˈaɪlz wʊd biː nˈeɪmd. wˈʌn stˈuːdənt kˈɛpt ɐ lˈoʊkəl kˈɑːpi sˌoʊ ðə pɹˌɛzəntˈeɪʃən kʊd stˈɪl ˈoʊpən ɪf ðə kənˈɛkʃən fˈeɪld. wiː tˈɛstᵻd ðæt kˈɑːpi bᵻfˌɔːɹ lˈiːvɪŋ fɚðɪ ᵻvˈɛnt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/klˈaʊd stˈɔːɹɪdʒ/"
+}

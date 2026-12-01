@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_global_warming",
+  "text": "global warming",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_global_warming",
+      "pos": "noun",
+      "definition": "The long-term rise in Earth's average surface temperature",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_25",
+          "sentence": "The exhibit linked global warming to long-term changes in average temperatures.",
+          "target": "global warming",
+          "ipa": "ðɪ ɛɡzˈɪbɪt lˈɪŋkt ɡlˈoʊbəl wˈɔːɹmɪŋ tə lˈɔŋtˈɜːm tʃˈeɪndʒᵻz ɪn ˈævɹɪdʒ tˈɛmpɹɪtʃɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡlˈoʊbəl wˈɔːɹmɪŋ/"
+}

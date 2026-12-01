@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_basic_colors",
+  "text": "basic colors",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_basic_colors",
+      "pos": "noun",
+      "definition": "Common colors such as red or blue",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_11",
+          "sentence": "We practiced the basic colors by sorting red, blue, and yellow blocks.",
+          "target": "basic colors",
+          "ipa": "wiː pɹˈæktɪst ðə bˈeɪsɪk kˈʌlɚz baɪ sˈɔːɹɾɪŋ ɹˈɛd, blˈuː, ænd jˈɛloʊ blˈɑːks."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪsɪk kˈʌlɚz/"
+}

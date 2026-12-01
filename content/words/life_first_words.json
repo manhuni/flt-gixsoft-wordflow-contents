@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_first_words",
+  "text": "first words",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_first_words",
+      "pos": "noun",
+      "definition": "The earliest words a child uses meaningfully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_03",
+          "sentence": "One of his first words was ball, which he said every time he saw one.",
+          "target": "first words",
+          "ipa": "wˈʌn ʌv hɪz fˈɜːst wˈɜːdz wʌz bˈɔːl, wˌɪtʃ hiː sˈɛd ˈɛvɹi tˈaɪm hiː sˈɔː wˌʌn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɜːst wˈɜːdz/"
+}

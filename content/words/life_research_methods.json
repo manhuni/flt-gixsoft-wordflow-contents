@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_research_methods",
+  "text": "research methods",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_research_methods",
+      "pos": "noun",
+      "definition": "Systematic techniques used to collect and interpret evidence",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_19",
+          "sentence": "The chapter on research methods explained how to choose a sample and record observations.",
+          "target": "research methods",
+          "ipa": "ðə tʃˈæptɚɹ ˌɔn ɹᵻsˈɜːtʃ mˈɛθədz ɛksplˈeɪnd hˌaʊ tə tʃˈuːz ɐ sˈæmpəl ænd ɹˈɛkɚd ɑːbzɚvˈeɪʃənz."
+        },
+        {
+          "id": "ex_life_19_reading",
+          "sentence": "For our class project about research methods, we chose one question about seed growth. Each group measured seedlings at the same time every morning and recorded missed observations. At the end, we compared patterns before deciding how much confidence to place in the results.",
+          "target": "research methods",
+          "ipa": "fɔːɹ ˌaʊɚ klˈæs pɹˈɑːdʒɛkt ɐbˌaʊt ɹᵻsˈɜːtʃ mˈɛθədz, wiː tʃˈoʊz wˈʌn kwˈɛstʃən ɐbˌaʊt sˈiːd ɡɹˈoʊθ. ˈiːtʃ ɡɹˈuːp mˈɛʒɚd sˈiːdlɪŋz æt ðə sˈeɪm tˈaɪm ˈɛvɹi mˈɔːɹnɪŋ ænd ɹᵻkˈɔːɹdᵻd mˈɪst ɑːbzɚvˈeɪʃənz. æt ðɪ ˈɛnd, wiː kəmpˈɛɹd pˈætɚnz bᵻfˌɔːɹ dᵻsˈaɪdɪŋ hˌaʊ mˈʌtʃ kˈɑːnfɪdəns tə plˈeɪs ɪnðə ɹɪzˈʌlts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻsˈɜːtʃ mˈɛθədz/"
+}

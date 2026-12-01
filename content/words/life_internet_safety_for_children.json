@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_internet_safety_for_children",
+  "text": "internet safety for children",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_internet_safety_for_children",
+      "pos": "noun",
+      "definition": "Practices that reduce online risks for children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_23",
+          "sentence": "The workshop on internet safety for children used an example of a stranger asking for a home address.",
+          "target": "internet safety for children",
+          "ipa": "ðə wˈɜːkʃɑːp ˌɔn ˈɪntɚnˌɛt sˈeɪfti fɔːɹ tʃˈɪldɹən jˈuːzd ɐn ɛɡzˈæmpəl əvə stɹˈeɪndʒɚɹ ˈæskɪŋ fɚɹə hˈoʊm ɐdɹˈɛs."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪntɚnˌɛt sˈeɪfti fɔːɹ tʃˈɪldɹən/"
+}

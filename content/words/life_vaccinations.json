@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_vaccinations",
+  "text": "vaccinations",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_vaccinations",
+      "pos": "noun",
+      "definition": "Doses of vaccines given to help prevent disease",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_21",
+          "sentence": "The clinic asked him to bring a record of his vaccinations.",
+          "target": "vaccinations",
+          "ipa": "ðə klˈɪnɪk ˈæskt hˌɪm tə bɹˈɪŋ ɐ ɹˈɛkɚd ʌv hɪz vˌæksᵻnˈeɪʃənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/vˌæksᵻnˈeɪʃənz/"
+}

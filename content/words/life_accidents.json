@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_accidents",
+  "text": "accidents",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_accidents",
+      "pos": "noun",
+      "definition": "Unplanned events that cause or could cause harm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_19",
+          "sentence": "The company changed its procedures after several accidents in the same area.",
+          "target": "accidents",
+          "ipa": "ðə kˈʌmpəni tʃˈeɪndʒd ɪts pɹəsˈiːdʒɚz ˈæftɚ sˈɛvɹəl ˈæksɪdənts ɪnðə sˈeɪm ˈɛɹiə."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæksɪdənts/"
+}

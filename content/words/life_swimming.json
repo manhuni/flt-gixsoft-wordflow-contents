@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_swimming",
+  "text": "swimming",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_swimming",
+      "pos": "noun",
+      "definition": "Moving through water using one's body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_21",
+          "sentence": "The swimming instructor showed us how to breathe while moving through the water.",
+          "target": "swimming",
+          "ipa": "ðə swˈɪmɪŋ ɪnstɹˈʌktɚ ʃˈoʊd ˌʌs hˌaʊ tə bɹˈiːð wˌaɪl mˈuːvɪŋ θɹuː ðə wˈɔːɾɚ."
+        },
+        {
+          "id": "ex_life_22_reading",
+          "sentence": "The town started a swimming group for adults who were new to the pool. The first sessions focused on getting comfortable in shallow water and finding a pace people could maintain. By the end of the course, participants were comparing what helped them feel more at ease.",
+          "target": "swimming",
+          "ipa": "ðə tˈaʊn stˈɑːɹɾᵻd ɐ swˈɪmɪŋ ɡɹˈuːp fɔːɹ ɐdˈʌlts hˌuː wɜː nˈuː tə ðə pˈuːl. ðə fˈɜːst sˈɛʃənz fˈoʊkəst ˌɔn ɡˌɛɾɪŋ kˈʌmftəbəl ɪn ʃˈæloʊ wˈɔːɾɚ ænd fˈaɪndɪŋ ɐ pˈeɪs pˈiːpəl kʊd meɪntˈeɪn. baɪ ðɪ ˈɛnd ʌvðə kˈɔːɹs, pɑːɹtˈɪsɪpənts wɜː kəmpˈɛɹɪŋ wʌt hˈɛlpt ðˌɛm fˈiːl mˈɔːɹ æɾ ˈiːz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/swˈɪmɪŋ/"
+}

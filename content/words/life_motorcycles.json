@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_motorcycles",
+  "text": "motorcycles",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_motorcycles",
+      "pos": "noun",
+      "definition": "Two-wheeled motor vehicles that riders sit astride",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_11",
+          "sentence": "Two motorcycles pulled into separate spaces beside the entrance.",
+          "target": "motorcycles",
+          "ipa": "tˈuː mˈoʊɾɚsˌaɪkəlz pˈʊld ˌɪntʊ sˈɛpɹət spˈeɪsᵻz bᵻsˌaɪd ðɪ ˈɛntɹəns."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈoʊɾɚsˌaɪkəlz/"
+}

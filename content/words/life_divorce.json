@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_divorce",
+  "text": "divorce",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_divorce",
+      "pos": "noun",
+      "definition": "The legal ending of a marriage",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_14",
+          "sentence": "After the divorce, they arranged separate homes near their children’s school.",
+          "target": "divorce",
+          "ipa": "ˈæftɚ ðə dᵻvˈɔːɹs, ðeɪ ɚɹˈeɪndʒd sˈɛpɹət hˈoʊmz nˌɪɹ ðɛɹ tʃˈɪldɹənz skˈuːl."
+        },
+        {
+          "id": "ex_life_24_22",
+          "sentence": "After the divorce, the parents agreed on a schedule that worked for both households.",
+          "target": "divorce",
+          "ipa": "ˈæftɚ ðə dᵻvˈɔːɹs, ðə pˈɛɹənts ɐɡɹˈiːd ˌɔn ɐ skˈɛdʒuːl ðæt wˈɜːkt fɔːɹ bˈoʊθ hˈaʊshoʊldz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dᵻvˈɔːɹs/"
+}

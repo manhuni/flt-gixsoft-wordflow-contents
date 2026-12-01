@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_basic_shapes",
+  "text": "basic shapes",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_basic_shapes",
+      "pos": "noun",
+      "definition": "Simple forms such as circles and squares",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_10",
+          "sentence": "The teacher put basic shapes on the wall, including a circle and a square.",
+          "target": "basic shapes",
+          "ipa": "ðə tˈiːtʃɚ pˌʊt bˈeɪsɪk ʃˈeɪps ɔnðə wˈɔːl, ɪŋklˈuːdɪŋ ɐ sˈɜːkəl ænd ɐ skwˈɛɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪsɪk ʃˈeɪps/"
+}

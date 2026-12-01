@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_road_signs",
+  "text": "road signs",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_road_signs",
+      "pos": "noun",
+      "definition": "Official signs that warn, direct, or instruct road users",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_02",
+          "sentence": "Watch for temporary road signs when driving past construction work.",
+          "target": "road signs",
+          "ipa": "wˈɑːtʃ fɔːɹ tˈɛmpɚɹˌɛɹi ɹˈoʊd sˈaɪnz wɛn dɹˈaɪvɪŋ pˈæst kənstɹˈʌkʃən wˈɜːk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈoʊd sˈaɪnz/"
+}

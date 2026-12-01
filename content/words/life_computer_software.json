@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_computer_software",
+  "text": "computer software",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_computer_software",
+      "pos": "noun",
+      "definition": "Programs and instructions used by a computer",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_03",
+          "sentence": "The new computer software reads documents aloud and lets users adjust the speed.",
+          "target": "computer software",
+          "ipa": "ðə nˈuː kəmpjˈuːɾɚ sˈɔftwɛɹ ɹˈiːdz dˈɑːkjuːmənts ɐlˈaʊd ænd lˈɛts jˈuːzɚz ɐdʒˈʌst ðə spˈiːd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmpjˈuːɾɚ sˈɔftwɛɹ/"
+}

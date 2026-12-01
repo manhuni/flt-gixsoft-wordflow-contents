@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_online_messaging",
+  "text": "online messaging",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_online_messaging",
+      "pos": "noun",
+      "definition": "Exchanging messages through internet services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_12",
+          "sentence": "We used online messaging to confirm that everyone had reached the meeting place.",
+          "target": "online messaging",
+          "ipa": "wiː jˈuːzd ˈɑːnlaɪn mˈɛsɪdʒɪŋ tə kənfˈɜːm ðæt ˈɛvɹɪwˌʌn hæd ɹˈiːtʃt ðə mˈiːɾɪŋ plˈeɪs."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːnlaɪn mˈɛsɪdʒɪŋ/"
+}

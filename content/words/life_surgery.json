@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_surgery",
+  "text": "surgery",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_surgery",
+      "pos": "noun",
+      "definition": "Treatment that involves operating on the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_20",
+          "sentence": "Before the surgery, the hospital gave him a number to call if he had any questions.",
+          "target": "surgery",
+          "ipa": "bᵻfˌɔːɹ ðə sˈɜːdʒɚɹi, ðə hˈɑːspɪɾəl ɡˈeɪv hˌɪm ɐ nˈʌmbɚ tə kˈɔːl ɪf hiː hˌæd ˌɛni kwˈɛstʃənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈɜːdʒɚɹi/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_funeral_arrangements",
+  "text": "funeral arrangements",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_funeral_arrangements",
+      "pos": "noun",
+      "definition": "Plans for ceremonies and practical matters after a death",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_19",
+          "sentence": "The family kept the funeral arrangements simple and invited people to share a memory.",
+          "target": "funeral arrangements",
+          "ipa": "ðə fˈæmɪli kˈɛpt ðə fjˈuːnɚɹəl ɚɹˈeɪndʒmənts sˈɪmpəl ænd ɪnvˈaɪɾᵻd pˈiːpəl tə ʃˈɛɹ ɐ mˈɛmɚɹi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fjˈuːnɚɹəl ɚɹˈeɪndʒmənts/"
+}

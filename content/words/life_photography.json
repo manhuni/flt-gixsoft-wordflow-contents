@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_photography",
+  "text": "photography",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_photography",
+      "pos": "noun",
+      "definition": "Making images with a camera",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_04",
+          "sentence": "Her photography project documented how a city street changed throughout the day.",
+          "target": "photography",
+          "ipa": "hɜː fətˈɑːɡɹəfi pɹˈɑːdʒɛkt dˈɑːkjuːməntᵻd hˌaʊ ɐ sˈɪɾi stɹˈiːt tʃˈeɪndʒd θɹuːˈaʊt ðə dˈeɪ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fətˈɑːɡɹəfi/"
+}

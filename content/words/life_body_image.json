@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_body_image",
+  "text": "body image",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_body_image",
+      "pos": "noun",
+      "definition": "How someone perceives and feels about their appearance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_08",
+          "sentence": "They discussed how edited photos might affect body image.",
+          "target": "body image",
+          "ipa": "ðeɪ dɪskˈʌst hˌaʊ ˈɛdɪɾᵻd fˈoʊɾoʊz mˌaɪt ɐfˈɛkt bˈɑːdi ˈɪmɪdʒ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɑːdi ˈɪmɪdʒ/"
+}

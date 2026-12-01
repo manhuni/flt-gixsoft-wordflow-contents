@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_fire_stations",
+  "text": "fire stations",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_fire_stations",
+      "pos": "noun",
+      "definition": "Buildings where firefighters and equipment are based",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_11",
+          "sentence": "Several fire stations took part in a joint training exercise.",
+          "target": "fire stations",
+          "ipa": "sˈɛvɹəl fˈaɪɚ stˈeɪʃənz tˈʊk pˈɑːɹt ɪn ɐ dʒˈɔɪnt tɹˈeɪnɪŋ ˈɛksɚsˌaɪz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈaɪɚ stˈeɪʃənz/"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_medical_appointments",
+  "text": "medical appointments",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_medical_appointments",
+      "pos": "noun",
+      "definition": "Arranged times to see a healthcare professional",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_16",
+          "sentence": "She put all her medical appointments in the same calendar.",
+          "target": "medical appointments",
+          "ipa": "ʃiː pˌʊt ˈɔːl hɜː mˈɛdɪkəl ɐpˈɔɪntmənts ɪnðə sˈeɪm kˈæləndɚ."
+        },
+        {
+          "id": "ex_life_10_reading",
+          "sentence": "At one of his medical appointments, Ash brought a short record of when he felt uncomfortable and what he was doing at the time. The clinician used the dates to ask more focused questions. Before leaving, Ash checked that he understood when to come back.",
+          "target": "medical appointments",
+          "ipa": "æt wˈʌn ʌv hɪz mˈɛdɪkəl ɐpˈɔɪntmənts, ˈæʃ bɹˈɔːt ɐ ʃˈɔːɹt ɹˈɛkɚd ʌv wɛn hiː fˈɛlt ʌŋkˈʌmftəbəl ænd wʌt hiː wʌz dˌuːɪŋ æt ðə tˈaɪm. ðə klɪnˈɪʃən jˈuːzd ðə dˈeɪts tʊ ˈæsk mˈɔːɹ fˈoʊkəst kwˈɛstʃənz. bᵻfˌɔːɹ lˈiːvɪŋ, ˈæʃ tʃˈɛkt ðæt hiː ˌʌndɚstˈʊd wɛn tə kˈʌm bˈæk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈɛdɪkəl ɐpˈɔɪntmənts/"
+}

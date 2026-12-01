@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_outdoor_play",
+  "text": "outdoor play",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_outdoor_play",
+      "pos": "noun",
+      "definition": "Recreational activity outside a building",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_14",
+          "sentence": "The class put on raincoats so outdoor play could continue after a light shower.",
+          "target": "outdoor play",
+          "ipa": "ðə klˈæs pˌʊt ˌɔn ɹˈeɪŋkoʊts sˌoʊ aʊtdˈɔːɹ plˈeɪ kʊd kəntˈɪnjuː ˈæftɚɹ ɐ lˈaɪt ʃˈaʊɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/aʊtdˈɔːɹ plˈeɪ/"
+}

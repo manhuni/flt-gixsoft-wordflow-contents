@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_cleaning",
+  "text": "cleaning",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cleaning",
+      "pos": "noun",
+      "definition": "Removing dirt and making a place or object clean",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_13",
+          "sentence": "A short list made the Saturday cleaning easier to share.",
+          "target": "cleaning",
+          "ipa": "ɐ ʃˈɔːɹt lˈɪst mˌeɪd ðə sˈæɾɚdˌeɪ klˈiːnɪŋ ˈiːziɚ tə ʃˈɛɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/klˈiːnɪŋ/"
+}

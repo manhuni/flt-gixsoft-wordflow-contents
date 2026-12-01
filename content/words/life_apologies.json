@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_apologies",
+  "text": "apologies",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_apologies",
+      "pos": "noun",
+      "definition": "Statements expressing regret for a mistake or harm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_16",
+          "sentence": "Genuine apologies acknowledge what happened and explain how you will put it right.",
+          "target": "apologies",
+          "ipa": "dʒˈɛnjuːɪn ɐpˈɑːlədʒiz ɐknˈɑːlɪdʒ wʌt hˈæpənd ænd ɛksplˈeɪn hˌaʊ juː wɪl pˌʊt ɪt ɹˈaɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɐpˈɑːlədʒiz/"
+}

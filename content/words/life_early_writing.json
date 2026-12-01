@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_early_writing",
+  "text": "early writing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_early_writing",
+      "pos": "noun",
+      "definition": "The first stages of learning to put words in writing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_08",
+          "sentence": "They started early writing by drawing lines and copying the letters in their names.",
+          "target": "early writing",
+          "ipa": "ðeɪ stˈɑːɹɾᵻd ˈɜːli ɹˈaɪɾɪŋ baɪ dɹˈɔːɪŋ lˈaɪnz ænd kˈɑːpɪɪŋ ðə lˈɛɾɚz ɪn ðɛɹ nˈeɪmz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɜːli ɹˈaɪɾɪŋ/"
+}

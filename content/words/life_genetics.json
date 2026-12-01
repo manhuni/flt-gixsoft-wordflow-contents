@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_genetics",
+  "text": "genetics",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_genetics",
+      "pos": "noun",
+      "definition": "The study of genes and how traits are passed on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_06",
+          "sentence": "In genetics, the class considered why siblings can share some traits and differ in others.",
+          "target": "genetics",
+          "ipa": "ɪn dʒɪnˈɛɾɪks, ðə klˈæs kənsˈɪdɚd wˌaɪ sˈɪblɪŋz kæn ʃˈɛɹ sˌʌm tɹˈeɪts ænd dˈɪfɚɹ ɪn ˈʌðɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɪnˈɛɾɪks/"
+}

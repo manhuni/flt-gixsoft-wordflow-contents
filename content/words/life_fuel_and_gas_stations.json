@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_fuel_and_gas_stations",
+  "text": "fuel and gas stations",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_fuel_and_gas_stations",
+      "pos": "noun",
+      "definition": "Substances used to power vehicles and stations that sell them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_15",
+          "sentence": "The assignment on fuel and gas stations compared prices along three different routes.",
+          "target": "fuel and gas stations",
+          "ipa": "ðɪ ɐsˈaɪnmənt ˌɔn fjˈuːəl ænd ɡˈæs stˈeɪʃənz kəmpˈɛɹd pɹˈaɪsᵻz ɐlˈɔŋ θɹˈiː dˈɪfɹənt ɹˈaʊts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fjˈuːəl ænd ɡˈæs stˈeɪʃənz/"
+}

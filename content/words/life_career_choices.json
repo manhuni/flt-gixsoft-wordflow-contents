@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_career_choices",
+  "text": "career choices",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_career_choices",
+      "pos": "noun",
+      "definition": "Decisions about which kind of work to pursue",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_03",
+          "sentence": "The interview with her mentor helped her compare several career choices.",
+          "target": "career choices",
+          "ipa": "ðɪ ˈɪntɚvjˌuː wɪð hɜː mˈɛntɔːɹ hˈɛlpt hɜː kəmpˈɛɹ sˈɛvɹəl kɚɹˈɪɹ tʃˈɔɪsᵻz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɚɹˈɪɹ tʃˈɔɪsᵻz/"
+}

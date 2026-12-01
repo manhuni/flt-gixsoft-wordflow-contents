@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_parenting_styles",
+  "text": "parenting styles",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_parenting_styles",
+      "pos": "noun",
+      "definition": "Different approaches to guiding and caring for children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_18",
+          "sentence": "The workshop used role-play to compare different parenting styles.",
+          "target": "parenting styles",
+          "ipa": "ðə wˈɜːkʃɑːp jˈuːzd ɹˈoʊlplˈeɪ tə kəmpˈɛɹ dˈɪfɹənt pˈɛɹəntɪŋ stˈaɪlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈɛɹəntɪŋ stˈaɪlz/"
+}

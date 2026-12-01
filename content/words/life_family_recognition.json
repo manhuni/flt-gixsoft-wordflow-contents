@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_family_recognition",
+  "text": "family recognition",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_recognition",
+      "pos": "noun",
+      "definition": "A child's ability to identify familiar family members",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_14",
+          "sentence": "The teacher used family photos to encourage family recognition during a quiet activity.",
+          "target": "family recognition",
+          "ipa": "ðə tˈiːtʃɚ jˈuːzd fˈæmɪli fˈoʊɾoʊz tʊ ɛŋkˈɜːɹɪdʒ fˈæmɪli ɹˌɛkəɡnˈɪʃən dˈʊɹɹɪŋ ɐ kwˈaɪət æktˈɪvᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli ɹˌɛkəɡnˈɪʃən/"
+}

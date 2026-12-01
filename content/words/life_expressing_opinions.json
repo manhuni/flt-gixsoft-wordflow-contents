@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_expressing_opinions",
+  "text": "expressing opinions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_expressing_opinions",
+      "pos": "noun",
+      "definition": "Telling others what one thinks about something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_09",
+          "sentence": "When expressing opinions in a meeting, explain what led you to your conclusion.",
+          "target": "expressing opinions",
+          "ipa": "wˌɛn ɛkspɹˈɛsɪŋ əpˈɪniənz ɪn ɐ mˈiːɾɪŋ, ɛksplˈeɪn wʌt lˈɛd juː tə jʊɹ kəŋklˈuːʒən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛkspɹˈɛsɪŋ əpˈɪniənz/"
+}

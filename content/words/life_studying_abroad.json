@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_studying_abroad",
+  "text": "studying abroad",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_studying_abroad",
+      "pos": "noun",
+      "definition": "Taking a course of study in another country",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_06",
+          "sentence": "She kept a journal while studying abroad to record expressions she heard every day.",
+          "target": "studying abroad",
+          "ipa": "ʃiː kˈɛpt ɐ dʒˈɜːnəl wˌaɪl stˈʌdiɪŋ ɐbɹˈɔːd tə ɹᵻkˈɔːɹd ɛkspɹˈɛʃənz ʃiː hˈɜːd ˈɛvɹi dˈeɪ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/stˈʌdiɪŋ ɐbɹˈɔːd/"
+}

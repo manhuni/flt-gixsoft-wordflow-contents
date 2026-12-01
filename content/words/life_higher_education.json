@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_higher_education",
+  "text": "higher education",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_higher_education",
+      "pos": "noun",
+      "definition": "Education beyond secondary school",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_04",
+          "sentence": "The town offers higher education through a technical college and a university.",
+          "target": "higher education",
+          "ipa": "ðə tˈaʊn ˈɔfɚz hˈaɪɚɹ ˌɛdʒuːkˈeɪʃən θɹuː ɐ tˈɛknɪkəl kˈɑːlɪdʒ ænd ɐ jˌuːnɪvˈɜːsᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈaɪɚɹ ˌɛdʒuːkˈeɪʃən/"
+}

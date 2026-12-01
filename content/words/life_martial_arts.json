@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_martial_arts",
+  "text": "martial arts",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_martial_arts",
+      "pos": "noun",
+      "definition": "Systems of training in combat skills, often practiced as sports",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_24",
+          "sentence": "The martial arts instructor checked that beginners could perform the movement safely.",
+          "target": "martial arts",
+          "ipa": "ðə mˈɑːɹʃəl ˈɑːɹts ɪnstɹˈʌktɚ tʃˈɛkt ðæt bɪɡˈɪnɚz kʊd pɚfˈɔːɹm ðə mˈuːvmənt sˈeɪfli."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈɑːɹʃəl ˈɑːɹts/"
+}

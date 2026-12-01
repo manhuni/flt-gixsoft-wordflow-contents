@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_development",
+  "text": "baby development",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_development",
+      "pos": "noun",
+      "definition": "Changes in an infant's abilities and physical growth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_20",
+          "sentence": "The book tracks baby development through milestones such as rolling over and reaching for objects.",
+          "target": "baby development",
+          "ipa": "ðə bˈʊk tɹˈæks bˈeɪbi dɪvˈɛləpmənt θɹuː mˈaɪlstoʊnz sˈʌtʃ ɐz ɹˈoʊlɪŋ ˌoʊvɚ ænd ɹˈiːtʃɪŋ fɔːɹ ˈɑːbdʒɛkts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi dɪvˈɛləpmənt/"
+}

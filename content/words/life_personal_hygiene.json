@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_personal_hygiene",
+  "text": "personal hygiene",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_personal_hygiene",
+      "pos": "noun",
+      "definition": "Habits that keep the body clean",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_19",
+          "sentence": "Washing their hands before lunch helped children practice personal hygiene.",
+          "target": "personal hygiene",
+          "ipa": "wˈɑːʃɪŋ ðɛɹ hˈændz bᵻfˌɔːɹ lˈʌntʃ hˈɛlpt tʃˈɪldɹən pɹˈæktɪs pˈɜːsənəl hˈaɪdʒiːn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈɜːsənəl hˈaɪdʒiːn/"
+}

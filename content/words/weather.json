@@ -7,7 +7,8 @@
   "forms": [],
   "topic_ids": [
     "topic_daily",
-    "topic_travel"
+    "topic_travel",
+    "topic_life_18_nature_environment"
   ],
   "senses": [
     {
@@ -31,6 +32,22 @@
           "target": "weather",
           "cefr": "A2",
           "ipa": "bˈæd wˈɛðɚ stˈɑːpt ðə flˈaɪt fɔːɹ tˈuː ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "id": "sn_life_weather",
+      "pos": "noun",
+      "definition": "Short-term conditions such as temperature, wind, and rain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_life_18_16",
+          "sentence": "The weather changed quickly, so we ended the walk before the rain arrived.",
+          "target": "weather",
+          "ipa": "ðə wˈɛðɚ tʃˈeɪndʒd kwˈɪkli, sˌoʊ wiː ˈɛndᵻd ðə wˈɔːk bᵻfˌɔːɹ ðə ɹˈeɪn ɚɹˈaɪvd."
         }
       ]
     }

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_human_anatomy",
+  "text": "human anatomy",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_human_anatomy",
+      "pos": "noun",
+      "definition": "The structure of the human body and its parts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_01",
+          "sentence": "The human anatomy class used a model to show where several major organs sit.",
+          "target": "human anatomy",
+          "ipa": "ðə hjˈuːmən ɐnˈæɾəmi klˈæs jˈuːzd ɐ mˈɑːdəl tə ʃˈoʊ wˌɛɹ sˈɛvɹəl mˈeɪdʒɚɹ ˈɔːɹɡənz sˈɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hjˈuːmən ɐnˈæɾəmi/"
+}

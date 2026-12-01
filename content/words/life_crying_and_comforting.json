@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_crying_and_comforting",
+  "text": "crying and comforting",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_crying_and_comforting",
+      "pos": "noun",
+      "definition": "An infant's distress sounds and ways of offering reassurance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_14",
+          "sentence": "The chapter on crying and comforting follows a parent who learns which songs calm her child.",
+          "target": "crying and comforting",
+          "ipa": "ðə tʃˈæptɚɹ ˌɔn kɹˈaɪɪŋ ænd kˈʌmfɚɾɪŋ fˈɑːloʊz ɐ pˈɛɹənt hˌuː lˈɜːnz wˌɪtʃ sˈɔŋz kˈɑːm hɜː tʃˈaɪld."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹˈaɪɪŋ ænd kˈʌmfɚɾɪŋ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_elderly_social_activities",
+  "text": "elderly social activities",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_elderly_social_activities",
+      "pos": "noun",
+      "definition": "Events and activities that help older people spend time with others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_12",
+          "sentence": "The community calendar lists elderly social activities such as walking clubs and lunch groups.",
+          "target": "elderly social activities",
+          "ipa": "ðə kəmjˈuːnᵻɾi kˈæləndɚ lˈɪsts ˈɛldɚli sˈoʊʃəl æktˈɪvᵻɾiz sˈʌtʃ ɐz wˈɔːkɪŋ klˈʌbz ænd lˈʌntʃ ɡɹˈuːps."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛldɚli sˈoʊʃəl æktˈɪvᵻɾiz/"
+}

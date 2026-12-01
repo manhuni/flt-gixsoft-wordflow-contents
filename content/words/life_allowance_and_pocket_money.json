@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_allowance_and_pocket_money",
+  "text": "allowance and pocket money",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_allowance_and_pocket_money",
+      "pos": "noun",
+      "definition": "Small amounts of money regularly given to children to spend or save",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_21",
+          "sentence": "She saved part of her allowance and pocket money to buy a book at the fair.",
+          "target": "allowance and pocket money",
+          "ipa": "ʃiː sˈeɪvd pˈɑːɹt ʌv hɜːɹ ɐlˈaʊəns ænd pˈɑːkɪt mˈʌni tə bˈaɪ ɐ bˈʊk æt ðə fˈɛɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɐlˈaʊəns ænd pˈɑːkɪt mˈʌni/"
+}

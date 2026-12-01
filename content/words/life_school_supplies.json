@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_school_supplies",
+  "text": "school supplies",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_school_supplies",
+      "pos": "noun",
+      "definition": "Materials students use for schoolwork",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_13",
+          "sentence": "She packed her school supplies, including pencils and an exercise book.",
+          "target": "school supplies",
+          "ipa": "ʃiː pˈækt hɜː skˈuːl səplˈaɪz, ɪŋklˈuːdɪŋ pˈɛnsəlz ænd ɐn ˈɛksɚsˌaɪz bˈʊk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/skˈuːl səplˈaɪz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_dental_care",
+  "text": "dental care",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_dental_care",
+      "pos": "noun",
+      "definition": "Prevention and treatment of problems with teeth and gums",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_22",
+          "sentence": "The new school arranged a short session on dental care with a local dentist.",
+          "target": "dental care",
+          "ipa": "ðə nˈuː skˈuːl ɚɹˈeɪndʒd ɐ ʃˈɔːɹt sˈɛʃən ˌɔn dˈɛntəl kˈɛɹ wɪð ɐ lˈoʊkəl dˈɛntɪst."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɛntəl kˈɛɹ/"
+}

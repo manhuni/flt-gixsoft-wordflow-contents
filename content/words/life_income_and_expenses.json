@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_income_and_expenses",
+  "text": "income and expenses",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_income_and_expenses",
+      "pos": "noun",
+      "definition": "Money received and amounts spent",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_10",
+          "sentence": "The household reviews its income and expenses at the end of each month.",
+          "target": "income and expenses",
+          "ipa": "ðə hˈaʊshoʊld ɹᵻvjˈuːz ɪts ˈɪŋkʌm ænd ɛkspˈɛnsᵻz æt ðɪ ˈɛnd ʌv ˈiːtʃ mˈʌnθ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪŋkʌm ænd ɛkspˈɛnsᵻz/"
+}

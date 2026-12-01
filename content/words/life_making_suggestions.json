@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_making_suggestions",
+  "text": "making suggestions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_making_suggestions",
+      "pos": "noun",
+      "definition": "Putting forward options for others to consider",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_14",
+          "sentence": "When making suggestions, give people a choice instead of pressing for an immediate decision.",
+          "target": "making suggestions",
+          "ipa": "wˌɛn mˌeɪkɪŋ sədʒˈɛstʃənz, ɡˈɪv pˈiːpəl ɐ tʃˈɔɪs ɪnstˈɛd ʌv pɹˈɛsɪŋ fɚɹən ɪmˈiːdɪət dᵻsˈɪʒən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˌeɪkɪŋ sədʒˈɛstʃənz/"
+}

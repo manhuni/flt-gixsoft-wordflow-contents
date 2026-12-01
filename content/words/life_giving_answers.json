@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_giving_answers",
+  "text": "giving answers",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_giving_answers",
+      "pos": "noun",
+      "definition": "Responding to requests for information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_05",
+          "sentence": "When giving answers, pause briefly if you need time to think of a specific example.",
+          "target": "giving answers",
+          "ipa": "wˌɛn ɡˈɪvɪŋ ˈænsɚz, pˈɔːz bɹˈiːfli ɪf juː nˈiːd tˈaɪm tə θˈɪŋk əvə spəsˈɪfɪk ɛɡzˈæmpəl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡˈɪvɪŋ ˈænsɚz/"
+}

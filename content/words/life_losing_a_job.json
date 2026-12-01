@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_losing_a_job",
+  "text": "losing a job",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_losing_a_job",
+      "pos": "noun",
+      "definition": "Ceasing to have a job, especially involuntarily",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_16",
+          "sentence": "After losing a job, he made a budget for the next few months.",
+          "target": "losing a job",
+          "ipa": "ˈæftɚ lˈuːzɪŋ ɐ dʒˈɑːb, hiː mˌeɪd ɐ bˈʌdʒɪt fɚðə nˈɛkst fjˈuː mˈʌnθs."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈuːzɪŋ ɐ dʒˈɑːb/"
+}

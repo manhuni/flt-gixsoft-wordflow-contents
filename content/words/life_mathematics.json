@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_mathematics",
+  "text": "mathematics",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood",
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_mathematics",
+      "pos": "noun",
+      "definition": "The study of numbers, quantities, shapes, and patterns",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_03",
+          "sentence": "We used ten small blocks in mathematics to show how five plus five makes ten.",
+          "target": "mathematics",
+          "ipa": "wiː jˈuːzd tˈɛn smˈɔːl blˈɑːks ɪn mˌæθɪmˈæɾɪks tə ʃˈoʊ hˌaʊ fˈaɪv plˈʌs fˈaɪv mˌeɪks tˈɛn."
+        },
+        {
+          "id": "ex_life_19_01",
+          "sentence": "We used mathematics to estimate how much paint the room would need.",
+          "target": "mathematics",
+          "ipa": "wiː jˈuːzd mˌæθɪmˈæɾɪks tʊ ˈɛstᵻmˌeɪt hˌaʊ mˈʌtʃ pˈeɪnt ðə ɹˈuːm wʊd nˈiːd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˌæθɪmˈæɾɪks/"
+}

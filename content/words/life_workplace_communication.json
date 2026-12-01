@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_workplace_communication",
+  "text": "workplace communication",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_workplace_communication",
+      "pos": "noun",
+      "definition": "Sharing information and ideas with people at work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_14",
+          "sentence": "Clear workplace communication mattered when the team worked across three time zones.",
+          "target": "workplace communication",
+          "ipa": "klˈɪɹ wˈɜːkpleɪs kəmjˌuːnɪkˈeɪʃən mˈæɾɚd wɛn ðə tˈiːm wˈɜːkt əkɹˌɑːs θɹˈiː tˈaɪm zˈoʊnz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈɜːkpleɪs kəmjˌuːnɪkˈeɪʃən/"
+}

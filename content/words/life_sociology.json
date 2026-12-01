@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_sociology",
+  "text": "sociology",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_sociology",
+      "pos": "noun",
+      "definition": "The study of social groups, institutions, and relationships",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_24",
+          "sentence": "The sociology course examined how work patterns affect neighborhood life.",
+          "target": "sociology",
+          "ipa": "ðə sˌoʊsɪˈɑːlədʒi kˈɔːɹs ɛɡzˈæmɪnd hˌaʊ wˈɜːk pˈætɚnz ɐfˈɛkt nˈeɪbɚhˌʊd lˈaɪf."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˌoʊsɪˈɑːlədʒi/"
+}

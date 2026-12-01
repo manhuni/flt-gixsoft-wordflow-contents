@@ -9,9 +9,12 @@ Repo này là nguồn nội dung đang chạy của WordFlow. Sửa JSON trên G
 | Từ, nghĩa và ví dụ | [content/words](content/words), mỗi từ một file. Xem [meeting.json](content/words/meeting.json) |
 | Liên kết giữa các node | [content/links.json](content/links.json) |
 | Chủ đề | [content/topics.json](content/topics.json) |
+| Danh mục 609 mục học và bài đọc của 25 chương | [content/life-topic-coverage.tsv](content/life-topic-coverage.tsv) |
 | Cụm diễn đạt, ghi chú và so sánh | [content](content) |
 
 Mỗi **nghĩa** trong `senses` là một node. Link nối hai ID nghĩa, ví dụ `sn_meeting_1` và `sn_schedule_1`. File SQLite và manifest ở thư mục gốc do workflow tạo.
+
+Các ví dụ và bài đọc nằm trong `examples` của nghĩa tương ứng. Khi sửa câu, cập nhật cả `target` và IPA toàn câu. IPA mới dùng cách phát âm Anh Mỹ từ eSpeak NG. Khi sửa bản dịch tiếng Việt của một mục trong danh sách, cập nhật cả `translations.json` và hàng tham chiếu trong bảng danh mục.
 
 ## Sửa bằng giao diện GitHub
 

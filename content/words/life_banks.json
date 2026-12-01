@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_banks",
+  "text": "banks",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_banks",
+      "pos": "noun",
+      "definition": "Institutions that hold money and provide financial services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_09",
+          "sentence": "Some banks require an appointment before you can speak with an advisor.",
+          "target": "banks",
+          "ipa": "sˌʌm bˈæŋks ɹᵻkwˈaɪɚɹ ɐn ɐpˈɔɪntmənt bᵻfˌɔːɹ juː kæn spˈiːk wɪð ɐn ɐdvˈaɪzɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈæŋks/"
+}

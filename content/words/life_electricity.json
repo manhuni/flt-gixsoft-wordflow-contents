@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_electricity",
+  "text": "electricity",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_electricity",
+      "pos": "noun",
+      "definition": "Energy supplied through wires for lighting and equipment",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_18",
+          "sentence": "The lights went out when there was a problem with the electricity.",
+          "target": "electricity",
+          "ipa": "ðə lˈaɪts wɛnt ˈaʊt wɛn ðɛɹwˌʌz ɐ pɹˈɑːbləm wɪððɪ ᵻlɛktɹˈɪsᵻɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ᵻlɛktɹˈɪsᵻɾi/"
+}

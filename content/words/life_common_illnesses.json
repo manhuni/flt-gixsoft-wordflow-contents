@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_common_illnesses",
+  "text": "common illnesses",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_common_illnesses",
+      "pos": "noun",
+      "definition": "Diseases or conditions that occur frequently",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_09",
+          "sentence": "The phrasebook explores common illnesses that travelers may need to describe.",
+          "target": "common illnesses",
+          "ipa": "ðə fɹˈeɪzbʊk ɛksplˈɔːɹz kˈɑːmən ˈɪlnəsᵻz ðæt tɹˈævəlɚz mˈeɪ nˈiːd tə dᵻskɹˈaɪb."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɑːmən ˈɪlnəsᵻz/"
+}

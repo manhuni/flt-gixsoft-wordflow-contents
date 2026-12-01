@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_childhood_games",
+  "text": "childhood games",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_childhood_games",
+      "pos": "noun",
+      "definition": "Play activities commonly enjoyed by children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_17",
+          "sentence": "When it rained, the cousins taught each other several childhood games they could play inside.",
+          "target": "childhood games",
+          "ipa": "wˌɛn ɪt ɹˈeɪnd, ðə kˈʌzənz tˈɔːt ˈiːtʃ ˈʌðɚ sˈɛvɹəl tʃˈaɪldhʊd ɡˈeɪmz ðeɪ kʊd plˈeɪ ɪnsˈaɪd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈaɪldhʊd ɡˈeɪmz/"
+}

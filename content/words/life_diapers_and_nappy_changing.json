@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_diapers_and_nappy_changing",
+  "text": "diapers and nappy changing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_diapers_and_nappy_changing",
+      "pos": "noun",
+      "definition": "Absorbent underwear for babies and the process of replacing it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_11",
+          "sentence": "The changing bag held everything they needed for diapers and nappy changing on the trip.",
+          "target": "diapers and nappy changing",
+          "ipa": "ðə tʃˈeɪndʒɪŋ bˈæɡ hˈɛld ˈɛvɹɪθˌɪŋ ðeɪ nˈiːdᵻd fɔːɹ dˈaɪpɚz ænd nˈæpi tʃˈeɪndʒɪŋ ɔnðə tɹˈɪp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈaɪpɚz ænd nˈæpi tʃˈeɪndʒɪŋ/"
+}

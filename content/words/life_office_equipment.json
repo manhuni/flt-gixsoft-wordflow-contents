@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_office_equipment",
+  "text": "office equipment",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_office_equipment",
+      "pos": "noun",
+      "definition": "Machines and tools used to do office work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_12",
+          "sentence": "The new office equipment included a scanner and a projector.",
+          "target": "office equipment",
+          "ipa": "ðə nˈuː ˈɑːfɪs ɪkwˈɪpmənt ɪŋklˈuːdᵻd ɐ skˈænɚ ænd ɐ pɹədʒˈɛktɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːfɪs ɪkwˈɪpmənt/"
+}

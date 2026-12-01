@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_retirement_funds",
+  "text": "retirement funds",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_retirement_funds",
+      "pos": "noun",
+      "definition": "Savings or investment arrangements intended to support later life",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_23",
+          "sentence": "The seminar on retirement funds explained how regular contributions can add up over time.",
+          "target": "retirement funds",
+          "ipa": "ðə sˈɛmɪnˌɑːɹ ˌɔn ɹᵻtˈaɪɚmənt fˈʌndz ɛksplˈeɪnd hˌaʊ ɹˈɛɡjʊlɚ kˌɑːntɹɪbjˈuːʃənz kæn ˈæd ˌʌp ˌoʊvɚ tˈaɪm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻtˈaɪɚmənt fˈʌndz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_retirement_income",
+  "text": "retirement income",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_retirement_income",
+      "pos": "noun",
+      "definition": "Money received after leaving regular employment",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_08",
+          "sentence": "Before leaving work, she estimated her retirement income for the next few years.",
+          "target": "retirement income",
+          "ipa": "bᵻfˌɔːɹ lˈiːvɪŋ wˈɜːk, ʃiː ˈɛstᵻmˌeɪɾᵻd hɜː ɹᵻtˈaɪɚmənt ˈɪŋkʌm fɚðə nˈɛkst fjˈuː jˈɪɹz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻtˈaɪɚmənt ˈɪŋkʌm/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_running",
+  "text": "running",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_running",
+      "pos": "noun",
+      "definition": "Moving quickly on foot as exercise or competition",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_22",
+          "sentence": "For running in hot weather, we chose a route with plenty of shade.",
+          "target": "running",
+          "ipa": "fɔːɹ ɹˈʌnɪŋ ɪn hˈɑːt wˈɛðɚ, wiː tʃˈoʊz ɐ ɹˈaʊt wɪð plˈɛnti ʌv ʃˈeɪd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈʌnɪŋ/"
+}

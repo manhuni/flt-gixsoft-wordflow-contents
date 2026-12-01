@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_kindergarten",
+  "text": "kindergarten",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_kindergarten",
+      "pos": "noun",
+      "definition": "An early year of schooling for young children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_01",
+          "sentence": "On her first morning at kindergarten, she hung her coat next to a friend’s.",
+          "target": "kindergarten",
+          "ipa": "ˌɔn hɜː fˈɜːst mˈɔːɹnɪŋ æt kˈɪndɚɡˌɑːɹʔn̩, ʃiː hˈʌŋ hɜː kˈoʊt nˈɛkst tʊ ɐ fɹˈɛndz."
+        },
+        {
+          "id": "ex_life_03_reading",
+          "sentence": "At kindergarten, the teacher asked each child to bring an object for a class display. Theo chose a smooth stone from the park and practiced describing it to a partner. By Friday, the shelf held a collection of objects and the stories behind them.",
+          "target": "kindergarten",
+          "ipa": "æt kˈɪndɚɡˌɑːɹʔn̩, ðə tˈiːtʃɚɹ ˈæskt ˈiːtʃ tʃˈaɪld tə bɹˈɪŋ ɐn ˈɑːbdʒɛkt fɚɹə klˈæs dɪsplˈeɪ. θˈiːoʊ tʃˈoʊz ɐ smˈuːð stˈoʊn fɹʌmðə pˈɑːɹk ænd pɹˈæktɪst dᵻskɹˈaɪbɪŋ ɪt tʊ ɐ pˈɑːɹtnɚ. baɪ fɹˈaɪdeɪ, ðə ʃˈɛlf hˈɛld ɐ kəlˈɛkʃən ʌv ˈɑːbdʒɛkts ænd ðə stˈɔːɹiz bᵻhˈaɪnd ðˌɛm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɪndɚɡˌɑːɹʔn̩/"
+}

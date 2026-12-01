@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_credit_and_debit_cards",
+  "text": "credit and debit cards",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_credit_and_debit_cards",
+      "pos": "noun",
+      "definition": "Payment cards that draw on borrowed money or an account balance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_07",
+          "sentence": "The leaflet on credit and debit cards explains when a payment is taken from your account.",
+          "target": "credit and debit cards",
+          "ipa": "ðə lˈiːflɪt ˌɔn kɹˈɛdɪt ænd dˈɛbɪt kˈɑːɹdz ɛksplˈeɪnz wɛn ɐ pˈeɪmənt ɪz tˈeɪkən fɹʌm jʊɹ ɐkˈaʊnt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹˈɛdɪt ænd dˈɛbɪt kˈɑːɹdz/"
+}

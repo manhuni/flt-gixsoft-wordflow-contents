@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_bank_accounts",
+  "text": "bank accounts",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_bank_accounts",
+      "pos": "noun",
+      "definition": "Arrangements with a bank for storing and managing money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_04",
+          "sentence": "They opened separate bank accounts so they could track household and business costs.",
+          "target": "bank accounts",
+          "ipa": "ðeɪ ˈoʊpənd sˈɛpɹət bˈæŋk ɐkˈaʊnts sˌoʊ ðeɪ kʊd tɹˈæk hˈaʊshoʊld ænd bˈɪznəs kˈɔsts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈæŋk ɐkˈaʊnts/"
+}

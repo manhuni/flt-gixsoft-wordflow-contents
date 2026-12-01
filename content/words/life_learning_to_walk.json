@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_learning_to_walk",
+  "text": "learning to walk",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_learning_to_walk",
+      "pos": "noun",
+      "definition": "Developing the ability to take steps independently",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_01",
+          "sentence": "The toddler held the edge of the sofa while learning to walk.",
+          "target": "learning to walk",
+          "ipa": "ðə tˈɑːdlɚ hˈɛld ðɪ ˈɛdʒ ʌvðə sˈoʊfə wˌaɪl lˈɜːnɪŋ tə wˈɔːk."
+        },
+        {
+          "id": "ex_life_02_reading",
+          "sentence": "At first, learning to walk happened with both hands on the sofa. Over the next few weeks, Leila began to move between pieces of furniture without looking down. One afternoon, she crossed the space to her brother before anyone had time to cheer.",
+          "target": "learning to walk",
+          "ipa": "æt fˈɜːst, lˈɜːnɪŋ tə wˈɔːk hˈæpənd wɪð bˈoʊθ hˈændz ɔnðə sˈoʊfə. ˌoʊvɚ ðə nˈɛkst fjˈuː wˈiːks, lˈeɪlə bɪɡˈæn tə mˈuːv bᵻtwˌiːn pˈiːsᵻz ʌv fˈɜːnɪtʃɚ wɪðˌaʊt lˈʊkɪŋ dˈaʊn. wˈʌn ˌæftɚnˈuːn, ʃiː kɹˈɔst ðə spˈeɪs tə hɜː bɹˈʌðɚ bᵻfˌɔːɹ ˈɛnɪwˌʌn hæd tˈaɪm tə tʃˈɪɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈɜːnɪŋ tə wˈɔːk/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_reports_and_documentation",
+  "text": "reports and documentation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_reports_and_documentation",
+      "pos": "noun",
+      "definition": "Written accounts and records used to communicate or preserve information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_15",
+          "sentence": "The shared drive holds reports and documentation that explain how the project decisions were made.",
+          "target": "reports and documentation",
+          "ipa": "ðə ʃˈɛɹd dɹˈaɪv hˈoʊldz ɹᵻpˈɔːɹts ænd dˌɑːkjuːməntˈeɪʃən ðæt ɛksplˈeɪn hˌaʊ ðə pɹˈɑːdʒɛkt dᵻsˈɪʒənz wɜː mˈeɪd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻpˈɔːɹts ænd dˌɑːkjuːməntˈeɪʃən/"
+}

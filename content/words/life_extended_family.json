@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_extended_family",
+  "text": "extended family",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_extended_family",
+      "pos": "noun",
+      "definition": "Relatives outside one's immediate household, such as cousins",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_22",
+          "sentence": "The invitation went to cousins, aunts, and other members of the extended family.",
+          "target": "extended family",
+          "ipa": "ðɪ ɪnvɪtˈeɪʃən wɛnt tə kˈʌzənz, ˈænts, ænd ˈʌðɚ mˈɛmbɚz ʌvðɪ ɛkstˈɛndᵻd fˈæmɪli."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛkstˈɛndᵻd fˈæmɪli/"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_house_hunting",
+  "text": "house hunting",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_house_hunting",
+      "pos": "noun",
+      "definition": "Looking for a home to buy or rent",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_03",
+          "sentence": "They spent three weekends house hunting before finding a place near a bus stop.",
+          "target": "house hunting",
+          "ipa": "ðeɪ spˈɛnt θɹˈiː wˈiːkɛndz hˈaʊs hˈʌntɪŋ bᵻfˌɔːɹ fˈaɪndɪŋ ɐ plˈeɪs nˌɪɹ ɐ bˈʌs stˈɑːp."
+        },
+        {
+          "id": "ex_life_08_reading",
+          "sentence": "During house hunting, we visited a bright apartment near the station on a Saturday morning. A second visit on a weekday revealed how loud the nearby road became during rush hour. We made a list of the things we could change and the things we would have to live with.",
+          "target": "house hunting",
+          "ipa": "dˈʊɹɹɪŋ hˈaʊs hˈʌntɪŋ, wiː vˈɪzɪɾᵻd ɐ bɹˈaɪt ɐpˈɑːɹtmənt nˌɪɹ ðə stˈeɪʃən ˌɔn ɐ sˈæɾɚdˌeɪ mˈɔːɹnɪŋ. ɐ sˈɛkənd vˈɪzɪt ˌɔn ɐ wˈiːkdeɪ ɹᵻvˈiːld hˌaʊ lˈaʊd ðə nˈɪɹbaɪ ɹˈoʊd bɪkˌeɪm dˈʊɹɹɪŋ ɹˈʌʃ ˈaʊɚ. wiː mˌeɪd ɐ lˈɪst ʌvðə θˈɪŋz wiː kʊd tʃˈeɪndʒ ænd ðə θˈɪŋz wiː wʊdhˌævtə lˈɪv wɪð."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈaʊs hˈʌntɪŋ/"
+}

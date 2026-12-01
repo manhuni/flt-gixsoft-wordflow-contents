@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_bones_and_muscles",
+  "text": "bones and muscles",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_bones_and_muscles",
+      "pos": "noun",
+      "definition": "The hard structures that support the body and tissues that move it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_03",
+          "sentence": "We used a model of a hand to study bones and muscles.",
+          "target": "bones and muscles",
+          "ipa": "wiː jˈuːzd ɐ mˈɑːdəl əvə hˈænd tə stˈʌdi bˈoʊnz ænd mˈʌsəlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈoʊnz ænd mˈʌsəlz/"
+}

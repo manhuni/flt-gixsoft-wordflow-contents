@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_renewable_energy",
+  "text": "renewable energy",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_renewable_energy",
+      "pos": "noun",
+      "definition": "Power from sources that replenish naturally, such as sunlight or wind",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_20",
+          "sentence": "The school invested in renewable energy by adding solar panels to its roof.",
+          "target": "renewable energy",
+          "ipa": "ðə skˈuːl ɪnvˈɛstᵻd ɪn ɹᵻnˈuːəbəl ˈɛnɚdʒi baɪ ˈædɪŋ sˈoʊlɚ pˈænəlz tʊ ɪts ɹˈuːf."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻnˈuːəbəl ˈɛnɚdʒi/"
+}

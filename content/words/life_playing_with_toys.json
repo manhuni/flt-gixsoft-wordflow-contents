@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_playing_with_toys",
+  "text": "playing with toys",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_playing_with_toys",
+      "pos": "noun",
+      "definition": "Using play objects for enjoyment or exploration",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_08",
+          "sentence": "The children practiced naming colors while playing with toys on the rug.",
+          "target": "playing with toys",
+          "ipa": "ðə tʃˈɪldɹən pɹˈæktɪst nˈeɪmɪŋ kˈʌlɚz wˌaɪl plˈeɪɪŋ wɪð tˈɔɪz ɔnðə ɹˈʌɡ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/plˈeɪɪŋ wɪð tˈɔɪz/"
+}

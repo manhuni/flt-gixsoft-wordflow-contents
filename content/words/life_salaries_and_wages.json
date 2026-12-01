@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_salaries_and_wages",
+  "text": "salaries and wages",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_salaries_and_wages",
+      "pos": "noun",
+      "definition": "Money paid to employees on a regular or hourly basis",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_08",
+          "sentence": "The report compares salaries and wages across several occupations.",
+          "target": "salaries and wages",
+          "ipa": "ðə ɹᵻpˈɔːɹt kəmpˈɛɹz sˈælɚɹiz ænd wˈeɪdʒᵻz əkɹˌɑːs sˈɛvɹəl ˌɑːkjʊpˈeɪʃənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈælɚɹiz ænd wˈeɪdʒᵻz/"
+}

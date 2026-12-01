@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_employee_benefits",
+  "text": "employee benefits",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_employee_benefits",
+      "pos": "noun",
+      "definition": "Advantages employees receive in addition to pay",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_09",
+          "sentence": "The handbook lists employee benefits such as paid leave and access to training.",
+          "target": "employee benefits",
+          "ipa": "ðə hˈændbʊk lˈɪsts ɛmplˈɔɪiː bˈɛnɪfˌɪts sˈʌtʃ ɐz pˈeɪd lˈiːv ænd ˈæksɛs tə tɹˈeɪnɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛmplˈɔɪiː bˈɛnɪfˌɪts/"
+}

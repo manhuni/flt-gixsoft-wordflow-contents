@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_drawing_and_coloring",
+  "text": "drawing and coloring",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_drawing_and_coloring",
+      "pos": "noun",
+      "definition": "Making pictures and filling areas with color",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_09",
+          "sentence": "She chose a green crayon for the leaves during drawing and coloring.",
+          "target": "drawing and coloring",
+          "ipa": "ʃiː tʃˈoʊz ɐ ɡɹˈiːn kɹˈeɪɑːn fɚðə lˈiːvz dˈʊɹɹɪŋ dɹˈɔːɪŋ ænd kˈʌlɚɹɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹˈɔːɪŋ ænd kˈʌlɚɹɪŋ/"
+}

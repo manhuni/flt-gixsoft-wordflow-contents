@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_home_repairs",
+  "text": "home repairs",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_home_repairs",
+      "pos": "noun",
+      "definition": "Work done to fix damaged or faulty parts of a home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_17",
+          "sentence": "They asked a professional to estimate the cost of the home repairs.",
+          "target": "home repairs",
+          "ipa": "ðeɪ ˈæskt ɐ pɹəfˈɛʃənəl tʊ ˈɛstᵻmˌeɪt ðə kˈɔst ʌvðə hˈoʊm ɹᵻpˈɛɹz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈoʊm ɹᵻpˈɛɹz/"
+}

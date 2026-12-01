@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_furniture",
+  "text": "furniture",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_furniture",
+      "pos": "noun",
+      "definition": "Movable objects such as beds, chairs, and tables",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_09",
+          "sentence": "They bought secondhand furniture, including a sofa and two chairs.",
+          "target": "furniture",
+          "ipa": "ðeɪ bˈɔːt sˈɛkəndhˌænd fˈɜːnɪtʃɚ, ɪŋklˈuːdɪŋ ɐ sˈoʊfə ænd tˈuː tʃˈɛɹz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɜːnɪtʃɚ/"
+}

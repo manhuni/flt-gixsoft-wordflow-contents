@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_elementary_school",
+  "text": "elementary school",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_elementary_school",
+      "pos": "noun",
+      "definition": "School for children in the first years of formal education",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_01",
+          "sentence": "At elementary school, he learned to read short chapter books and write simple reports.",
+          "target": "elementary school",
+          "ipa": "æɾ ˌɛlɪmˈɛntɚɹi skˈuːl, hiː lˈɜːnd tə ɹˈiːd ʃˈɔːɹt tʃˈæptɚ bˈʊks ænd ɹˈaɪt sˈɪmpəl ɹᵻpˈɔːɹts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛlɪmˈɛntɚɹi skˈuːl/"
+}

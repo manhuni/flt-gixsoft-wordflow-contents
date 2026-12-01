@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_shopping_malls",
+  "text": "shopping malls",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_shopping_malls",
+      "pos": "noun",
+      "definition": "Large buildings or complexes containing many shops",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_04",
+          "sentence": "On rainy days, families often meet at indoor shopping malls.",
+          "target": "shopping malls",
+          "ipa": "ˌɔn ɹˈeɪni dˈeɪz, fˈæmɪliz ˈɔfən mˈiːt æɾ ˈɪndɔːɹ ʃˈɑːpɪŋ mˈɔːlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃˈɑːpɪŋ mˈɔːlz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_digital_payments",
+  "text": "digital payments",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_digital_payments",
+      "pos": "noun",
+      "definition": "Transfers of money carried out through electronic systems",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_08",
+          "sentence": "The cafe accepts several digital payments through its new payment terminal.",
+          "target": "digital payments",
+          "ipa": "ðə kˈæfeɪ ɐksˈɛpts sˈɛvɹəl dˈɪdʒɪɾəl pˈeɪmənts θɹuː ɪts nˈuː pˈeɪmənt tˈɜːmɪnəl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɪdʒɪɾəl pˈeɪmənts/"
+}

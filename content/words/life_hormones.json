@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_hormones",
+  "text": "hormones",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_hormones",
+      "pos": "noun",
+      "definition": "Chemical messengers that regulate processes in the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_03",
+          "sentence": "In biology, the class learned how hormones carry signals around the body.",
+          "target": "hormones",
+          "ipa": "ɪn baɪˈɑːlədʒi, ðə klˈæs lˈɜːnd hˌaʊ hˈɔːɹmoʊnz kˈæɹi sˈɪɡnəlz ɚɹˈaʊnd ðə bˈɑːdi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈɔːɹmoʊnz/"
+}

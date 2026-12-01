@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_relationship_conflicts",
+  "text": "relationship conflicts",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_relationship_conflicts",
+      "pos": "noun",
+      "definition": "Disagreements or difficulties between partners",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_13",
+          "sentence": "The couple asked for help when recurring relationship conflicts began to affect daily life.",
+          "target": "relationship conflicts",
+          "ipa": "ðə kˈʌpəl ˈæskt fɔːɹ hˈɛlp wɛn ɹᵻkˈɜːɹɪŋ ɹᵻlˈeɪʃənʃˌɪp kˈɑːnflɪkts bɪɡˈæn tʊ ɐfˈɛkt dˈeɪli lˈaɪf."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻlˈeɪʃənʃˌɪp kˈɑːnflɪkts/"
+}

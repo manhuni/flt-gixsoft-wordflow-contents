@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_product_reviews",
+  "text": "product reviews",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_product_reviews",
+      "pos": "noun",
+      "definition": "Assessments of goods based on experience with them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_21",
+          "sentence": "She read several product reviews to see what buyers thought of the camera.",
+          "target": "product reviews",
+          "ipa": "ʃiː ɹˈiːd sˈɛvɹəl pɹˈɑːdʌkt ɹᵻvjˈuːz tə sˈiː wʌt bˈaɪɚz θˈɔːt ʌvðə kˈæmɹə."
+        },
+        {
+          "id": "ex_life_13_reading",
+          "sentence": "We compared several product reviews for the same backpack. Comments about the stitching were more useful to us than the average rating because we planned to carry it every day. We also checked whether the reviewers had used the bag for more than a weekend.",
+          "target": "product reviews",
+          "ipa": "wiː kəmpˈɛɹd sˈɛvɹəl pɹˈɑːdʌkt ɹᵻvjˈuːz fɚðə sˈeɪm bˈækpæk. kˈɑːmɛnts ɐbˌaʊt ðə stˈɪtʃɪŋ wɜː mˈɔːɹ jˈuːsfəl tʊ ˌʌs ðɐn ðɪ ˈævɹɪdʒ ɹˈeɪɾɪŋ bɪkˈʌz wiː plˈænd tə kˈæɹi ɪɾ ˈɛvɹi dˈeɪ. wiː ˈɔːlsoʊ tʃˈɛkt wˈɛðɚ ðə ɹᵻvjˈuːɚz hæd jˈuːzd ðə bˈæɡ fɔːɹ mˈɔːɹ ðˌænə wˈiːkɛnd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹˈɑːdʌkt ɹᵻvjˈuːz/"
+}

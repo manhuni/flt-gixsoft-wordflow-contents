@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_museums",
+  "text": "museums",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism",
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_museums",
+      "pos": "noun",
+      "definition": "Institutions that collect and display objects for public learning",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_09",
+          "sentence": "The museums on our itinerary both offered audio guides.",
+          "target": "museums",
+          "ipa": "ðə mjuːzˈiəmz ˌɔn ˌaʊɚɹ aɪtˈɪnɚɹˌɛɹi bˈoʊθ ˈɔfɚd ˈɔːdɪˌoʊ ɡˈaɪdz."
+        },
+        {
+          "id": "ex_life_23_05",
+          "sentence": "Our city's museums include a small gallery devoted to local crafts.",
+          "target": "museums",
+          "ipa": "ˌaʊɚ sˈɪɾiz mjuːzˈiəmz ɪŋklˈuːd ɐ smˈɔːl ɡˈælɚɹi dɪvˈoʊɾᵻd tə lˈoʊkəl kɹˈæfts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mjuːzˈiəmz/"
+}

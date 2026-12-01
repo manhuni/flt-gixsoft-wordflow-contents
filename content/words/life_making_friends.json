@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_making_friends",
+  "text": "making friends",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_making_friends",
+      "pos": "noun",
+      "definition": "Forming friendships with other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_03",
+          "sentence": "For her, making friends in the new town was easier once she joined a sports club.",
+          "target": "making friends",
+          "ipa": "fɔːɹ hɜː, mˌeɪkɪŋ fɹˈɛndz ɪnðə nˈuː tˈaʊn wʌz ˈiːziɚ wˈʌns ʃiː dʒˈɔɪnd ɐ spˈɔːɹts klˈʌb."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˌeɪkɪŋ fɹˈɛndz/"
+}

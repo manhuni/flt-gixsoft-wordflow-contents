@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_holidays",
+  "text": "holidays",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_holidays",
+      "pos": "noun",
+      "definition": "Days of celebration or officially designated days when people may have time off",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_10",
+          "sentence": "Public holidays can affect opening hours and bus schedules.",
+          "target": "holidays",
+          "ipa": "pˈʌblɪk hˈɑːlɪdˌeɪz kæn ɐfˈɛkt ˈoʊpənɪŋ ˈaʊɚz ænd bˈʌs skˈɛdʒuːlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈɑːlɪdˌeɪz/"
+}

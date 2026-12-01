@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_online_shopping",
+  "text": "online shopping",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_online_shopping",
+      "pos": "noun",
+      "definition": "Buying goods or services through the internet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_06",
+          "sentence": "He compared the return policies of three websites before online shopping.",
+          "target": "online shopping",
+          "ipa": "hiː kəmpˈɛɹd ðə ɹᵻtˈɜːn pˈɑːlɪsiz ʌv θɹˈiː wˈɛbsaɪts bᵻfˌɔːɹ ˈɑːnlaɪn ʃˈɑːpɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːnlaɪn ʃˈɑːpɪŋ/"
+}

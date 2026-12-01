@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_shopping_places",
+  "text": "shopping places",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_shopping_places",
+      "pos": "noun",
+      "definition": "Places where people can buy goods or services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_01",
+          "sentence": "The class compared different shopping places, from street markets to department stores.",
+          "target": "shopping places",
+          "ipa": "ðə klˈæs kəmpˈɛɹd dˈɪfɹənt ʃˈɑːpɪŋ plˈeɪsᵻz, fɹʌm stɹˈiːt mˈɑːɹkɪts tə dᵻpˈɑːɹtmənt stˈɔːɹz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃˈɑːpɪŋ plˈeɪsᵻz/"
+}

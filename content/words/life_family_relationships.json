@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_family_relationships",
+  "text": "family relationships",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_relationships",
+      "pos": "noun",
+      "definition": "Connections and interactions between relatives",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_02",
+          "sentence": "The novel follows family relationships through the disagreements that come with growing up.",
+          "target": "family relationships",
+          "ipa": "ðə nˈɑːvəl fˈɑːloʊz fˈæmɪli ɹᵻlˈeɪʃənʃˌɪps θɹuː ðə dˌɪsɐɡɹˈiːmənts ðæt kˈʌm wɪð ɡɹˈoʊɪŋ ˈʌp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli ɹᵻlˈeɪʃənʃˌɪps/"
+}

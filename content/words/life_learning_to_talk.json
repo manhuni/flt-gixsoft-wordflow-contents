@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_learning_to_talk",
+  "text": "learning to talk",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_learning_to_talk",
+      "pos": "noun",
+      "definition": "Developing the ability to communicate through speech",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_02",
+          "sentence": "She pointed to the cup and listened to her dad say its name while learning to talk.",
+          "target": "learning to talk",
+          "ipa": "ʃiː pˈɔɪntᵻd tə ðə kˈʌp ænd lˈɪsənd tə hɜː dˈæd sˈeɪ ɪts nˈeɪm wˌaɪl lˈɜːnɪŋ tə tˈɔːk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈɜːnɪŋ tə tˈɔːk/"
+}

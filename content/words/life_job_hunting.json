@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_job_hunting",
+  "text": "job hunting",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_job_hunting",
+      "pos": "noun",
+      "definition": "Looking for paid employment",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_10",
+          "sentence": "During job hunting, she kept a list of openings and dates for follow-up emails.",
+          "target": "job hunting",
+          "ipa": "dˈʊɹɹɪŋ dʒˈɑːb hˈʌntɪŋ, ʃiː kˈɛpt ɐ lˈɪst ʌv ˈoʊpənɪŋz ænd dˈeɪts fɔːɹ fˈɑːloʊˌʌp ˈiːmeɪlz."
+        },
+        {
+          "id": "ex_life_06_reading",
+          "sentence": "For job hunting, Eli kept a spreadsheet of applications and wrote down whom he had spoken with. He realized he was applying for roles whose daily tasks he knew very little about. After talking with two people in the field, he changed which jobs he was looking for.",
+          "target": "job hunting",
+          "ipa": "fɔːɹ dʒˈɑːb hˈʌntɪŋ, ᵻli kˈɛpt ɐ spɹˈɛdʃiːt ʌv ˌæplɪkˈeɪʃənz ænd ɹˈoʊt dˌaʊn hˈuːm hiː hæd spˈoʊkən wɪð. hiː ɹˈiːəlaɪzd hiː wʌz ɐplˈaɪɪŋ fɔːɹ ɹˈoʊlz hˌuːz dˈeɪli tˈæsks hiː nˈuː vˈɛɹi lˈɪɾəl ɐbˈaʊt. ˈæftɚ tˈɔːkɪŋ wɪð tˈuː pˈiːpəl ɪnðə fˈiːld, hiː tʃˈeɪndʒd wˌɪtʃ dʒˈɑːbz hiː wʌz lˈʊkɪŋ fɔːɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒˈɑːb hˈʌntɪŋ/"
+}

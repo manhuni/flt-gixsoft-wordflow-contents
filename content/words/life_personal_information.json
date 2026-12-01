@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_personal_information",
+  "text": "personal information",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_personal_information",
+      "pos": "noun",
+      "definition": "Details that identify or describe a person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_03",
+          "sentence": "The receptionist asked me to check my personal information before submitting the form.",
+          "target": "personal information",
+          "ipa": "ðə ɹᵻsˈɛpʃənˌɪst ˈæskt mˌiː tə tʃˈɛk maɪ pˈɜːsənəl ˌɪnfɚmˈeɪʃən bᵻfˌɔːɹ səbmˈɪɾɪŋ ðə fˈɔːɹm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈɜːsənəl ˌɪnfɚmˈeɪʃən/"
+}

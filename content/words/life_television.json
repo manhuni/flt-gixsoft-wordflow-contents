@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_television",
+  "text": "television",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_television",
+      "pos": "noun",
+      "definition": "A medium or device used to deliver and watch video programs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_13",
+          "sentence": "The family moved the television away from the window to avoid glare.",
+          "target": "television",
+          "ipa": "ðə fˈæmɪli mˈuːvd ðə tˈɛlᵻvˌɪʒən ɐwˈeɪ fɹʌmðə wˈɪndoʊ tʊ ɐvˈɔɪd ɡlˈɛɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈɛlᵻvˌɪʒən/"
+}

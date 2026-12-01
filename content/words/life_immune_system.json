@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_immune_system",
+  "text": "immune system",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_immune_system",
+      "pos": "noun",
+      "definition": "The body's defenses against infection and disease",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_08",
+          "sentence": "In class we learned that the immune system helps the body respond to infection.",
+          "target": "immune system",
+          "ipa": "ɪn klˈæs wiː lˈɜːnd ðætðɪ ɪmjˈuːn sˈɪstəm hˈɛlps ðə bˈɑːdi ɹᵻspˈɑːnd tʊ ɪnfˈɛkʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmjˈuːn sˈɪstəm/"
+}

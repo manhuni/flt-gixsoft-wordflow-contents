@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_palliative_care",
+  "text": "palliative care",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_palliative_care",
+      "pos": "noun",
+      "definition": "Care that relieves suffering and improves quality of life during serious illness",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_17",
+          "sentence": "The palliative care team met with her to discuss ways to make daily life more comfortable.",
+          "target": "palliative care",
+          "ipa": "ðə pˈæliətˌɪv kˈɛɹ tˈiːm mˈɛt wɪð hɜː tə dɪskˈʌs wˈeɪz tə mˌeɪk dˈeɪli lˈaɪf mˈɔːɹ kˈʌmftəbəl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈæliətˌɪv kˈɛɹ/"
+}

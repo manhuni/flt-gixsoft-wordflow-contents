@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_teenage_relationships",
+  "text": "teenage relationships",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_teenage_relationships",
+      "pos": "noun",
+      "definition": "Social or romantic connections involving teenagers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_10",
+          "sentence": "The story treats teenage relationships as a mix of friendship, affection, and learning boundaries.",
+          "target": "teenage relationships",
+          "ipa": "ðə stˈɔːɹi tɹˈiːts tˈiːneɪdʒ ɹᵻlˈeɪʃənʃˌɪps æz ɐ mˈɪks ʌv fɹˈɛndʃɪp, ɐfˈɛkʃən, ænd lˈɜːnɪŋ bˈaʊndɚɹiz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈiːneɪdʒ ɹᵻlˈeɪʃənʃˌɪps/"
+}

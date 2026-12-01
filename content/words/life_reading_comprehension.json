@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_reading_comprehension",
+  "text": "reading comprehension",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_reading_comprehension",
+      "pos": "noun",
+      "definition": "The ability to understand written material",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_07",
+          "sentence": "To check reading comprehension, the teacher asked why the character changed her mind.",
+          "target": "reading comprehension",
+          "ipa": "tə tʃˈɛk ɹˈiːdɪŋ kˌɑːmpɹihˈɛnʃən, ðə tˈiːtʃɚɹ ˈæskt wˌaɪ ðə kˈæɹɪktɚ tʃˈeɪndʒd hɜː mˈaɪnd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈiːdɪŋ kˌɑːmpɹihˈɛnʃən/"
+}

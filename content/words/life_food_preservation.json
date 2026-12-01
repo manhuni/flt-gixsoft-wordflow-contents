@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_food_preservation",
+  "text": "food preservation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_food_preservation",
+      "pos": "noun",
+      "definition": "Treating or storing food so it stays usable longer",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_22",
+          "sentence": "The booklet compares food preservation techniques such as freezing and drying.",
+          "target": "food preservation",
+          "ipa": "ðə bˈʊklɪt kəmpˈɛɹz fˈuːd pɹˌɛzɚvˈeɪʃən tɛknˈiːks sˈʌtʃ ɐz fɹˈiːzɪŋ ænd dɹˈaɪɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈuːd pɹˌɛzɚvˈeɪʃən/"
+}

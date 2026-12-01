@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_scientific_experiments",
+  "text": "scientific experiments",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_scientific_experiments",
+      "pos": "noun",
+      "definition": "Tests designed to answer a question using observation under controlled conditions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_18",
+          "sentence": "The groups repeated their scientific experiments and compared the results.",
+          "target": "scientific experiments",
+          "ipa": "ðə ɡɹˈuːps ɹᵻpˈiːɾᵻd ðɛɹ saɪəntˈɪfɪk ɛkspˈɛɹɪmənts ænd kəmpˈɛɹd ðə ɹɪzˈʌlts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/saɪəntˈɪfɪk ɛkspˈɛɹɪmənts/"
+}

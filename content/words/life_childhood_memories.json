@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_childhood_memories",
+  "text": "childhood memories",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_childhood_memories",
+      "pos": "noun",
+      "definition": "Things someone remembers from early life",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_25",
+          "sentence": "The smell of fresh paint brought back childhood memories of helping her grandfather at home.",
+          "target": "childhood memories",
+          "ipa": "ðə smˈɛl ʌv fɹˈɛʃ pˈeɪnt bɹˈɔːt bˈæk tʃˈaɪldhʊd mˈɛmɚɹiz ʌv hˈɛlpɪŋ hɜː ɡɹˈændfɑːðɚɹ æt hˈoʊm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈaɪldhʊd mˈɛmɚɹiz/"
+}

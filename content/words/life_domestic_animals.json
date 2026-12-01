@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_domestic_animals",
+  "text": "domestic animals",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_domestic_animals",
+      "pos": "noun",
+      "definition": "Animals kept or raised by people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_11",
+          "sentence": "The lesson on domestic animals explained how to approach an unfamiliar dog safely.",
+          "target": "domestic animals",
+          "ipa": "ðə lˈɛsən ˌɔn dəmˈɛstɪk ˈænɪməlz ɛksplˈeɪnd hˌaʊ tʊ ɐpɹˈoʊtʃ ɐn ʌnfəmˈɪlɪɹ dˈɑːɡ sˈeɪfli."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəmˈɛstɪk ˈænɪməlz/"
+}

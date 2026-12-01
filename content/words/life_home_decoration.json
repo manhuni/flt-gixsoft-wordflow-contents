@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_home_decoration",
+  "text": "home decoration",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_home_decoration",
+      "pos": "noun",
+      "definition": "Choosing and arranging things to change a home's appearance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_10",
+          "sentence": "They chose lighter curtains as part of their home decoration.",
+          "target": "home decoration",
+          "ipa": "ðeɪ tʃˈoʊz lˈaɪɾɚ kˈɜːtənz æz pˈɑːɹt ʌv ðɛɹ hˈoʊm dˌɛkɚɹˈeɪʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈoʊm dˌɛkɚɹˈeɪʃən/"
+}

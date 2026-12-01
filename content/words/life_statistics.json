@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_statistics",
+  "text": "statistics",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_statistics",
+      "pos": "noun",
+      "definition": "Methods for collecting, describing, and drawing conclusions from data",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_20",
+          "sentence": "We used statistics to compare the average score of each group.",
+          "target": "statistics",
+          "ipa": "wiː jˈuːzd stɐtˈɪstɪks tə kəmpˈɛɹ ðɪ ˈævɹɪdʒ skˈɔːɹ ʌv ˈiːtʃ ɡɹˈuːp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/stɐtˈɪstɪks/"
+}

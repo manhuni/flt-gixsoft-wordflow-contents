@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_customer_service",
+  "text": "customer service",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_customer_service",
+      "pos": "noun",
+      "definition": "Help a business gives people before or after a purchase",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_17",
+          "sentence": "He called customer service to ask why his package had arrived damaged.",
+          "target": "customer service",
+          "ipa": "hiː kˈɔːld kˈʌstəmɚ sˈɜːvɪs tʊ ˈæsk wˌaɪ hɪz pˈækɪdʒ hæd ɚɹˈaɪvd dˈæmɪdʒd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈʌstəmɚ sˈɜːvɪs/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_digital_entertainment",
+  "text": "digital entertainment",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_digital_entertainment",
+      "pos": "noun",
+      "definition": "Media and activities for enjoyment delivered through digital devices",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_25",
+          "sentence": "For digital entertainment on the train, I download a podcast in advance.",
+          "target": "digital entertainment",
+          "ipa": "fɔːɹ dˈɪdʒɪɾəl ˌɛntɚtˈeɪnmənt ɔnðə tɹˈeɪn, aɪ dˈaʊnloʊd ɐ pˈɑːdkæst ɪn ɐdvˈæns."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɪdʒɪɾəl ˌɛntɚtˈeɪnmənt/"
+}

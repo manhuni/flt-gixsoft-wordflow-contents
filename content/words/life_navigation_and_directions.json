@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_navigation_and_directions",
+  "text": "navigation and directions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_navigation_and_directions",
+      "pos": "noun",
+      "definition": "Finding a route and explaining how to follow it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_22",
+          "sentence": "For navigation and directions, I saved an offline map and wrote down the last two turns.",
+          "target": "navigation and directions",
+          "ipa": "fɔːɹ nˌævɪɡˈeɪʃən ænd dᵻɹˈɛkʃənz, aɪ sˈeɪvd ɐn ˈɔflaɪn mˈæp ænd ɹˈoʊt dˌaʊn ðə lˈæst tˈuː tˈɜːnz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nˌævɪɡˈeɪʃən ænd dᵻɹˈɛkʃənz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_banking",
+  "text": "banking",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_banking",
+      "pos": "noun",
+      "definition": "Using or providing financial services such as accounts and loans",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_03",
+          "sentence": "The evening class on banking shows what a bank statement looks like.",
+          "target": "banking",
+          "ipa": "ðɪ ˈiːvnɪŋ klˈæs ˌɔn bˈæŋkɪŋ ʃˈoʊz wʌt ɐ bˈæŋk stˈeɪtmənt lˈʊks lˈaɪk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈæŋkɪŋ/"
+}

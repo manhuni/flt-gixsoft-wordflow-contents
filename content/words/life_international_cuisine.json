@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_international_cuisine",
+  "text": "international cuisine",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_international_cuisine",
+      "pos": "noun",
+      "definition": "Cooking styles and dishes associated with countries around the world",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_28",
+          "sentence": "The festival introduced visitors to international cuisine from more than fifteen countries.",
+          "target": "international cuisine",
+          "ipa": "ðə fˈɛstɪvəl ˌɪntɹədˈuːst vˈɪzɪɾɚz tʊ ˌɪntɚnˈæʃənəl kwᵻzˈiːn fɹʌm mˈɔːɹ ðɐn fˈɪftiːn kˈʌntɹiz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪntɚnˈæʃənəl kwᵻzˈiːn/"
+}

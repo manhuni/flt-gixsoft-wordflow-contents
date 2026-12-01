@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_water_supply",
+  "text": "water supply",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_water_supply",
+      "pos": "noun",
+      "definition": "Provision of water to users through an organized system",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_14",
+          "sentence": "Repairs interrupted the water supply for part of the morning.",
+          "target": "water supply",
+          "ipa": "ɹᵻpˈɛɹz ˌɪntɚɹˈʌptᵻd ðə wˈɔːɾɚ səplˈaɪ fɔːɹ pˈɑːɹt ʌvðə mˈɔːɹnɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈɔːɾɚ səplˈaɪ/"
+}

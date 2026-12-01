@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_geology",
+  "text": "geology",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_geology",
+      "pos": "noun",
+      "definition": "The study of Earth's materials, structure, and history",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_11",
+          "sentence": "The geology guide explained why the rocks in the cliff appear in layers.",
+          "target": "geology",
+          "ipa": "ðə dʒɪˈɑːlədʒi ɡˈaɪd ɛksplˈeɪnd wˌaɪ ðə ɹˈɑːks ɪnðə klˈɪf ɐpˈɪɹ ɪn lˈeɪɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɪˈɑːlədʒi/"
+}

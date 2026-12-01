@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_singing_and_dancing",
+  "text": "singing and dancing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_singing_and_dancing",
+      "pos": "noun",
+      "definition": "Using the voice to make music and moving to a rhythm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_13",
+          "sentence": "We finished the party with singing and dancing around the room.",
+          "target": "singing and dancing",
+          "ipa": "wiː fˈɪnɪʃt ðə pˈɑːɹɾi wɪð sˈɪŋɪŋ ænd dˈænsɪŋ ɚɹˈaʊnd ðə ɹˈuːm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈɪŋɪŋ ænd dˈænsɪŋ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_police",
+  "text": "police",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_21_law_politics"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_police",
+      "pos": "noun",
+      "definition": "An organization responsible for enforcing law and protecting public safety",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_21_10",
+          "sentence": "The police asked witnesses to stay nearby until someone could speak with them.",
+          "target": "police",
+          "ipa": "ðə pəlˈiːs ˈæskt wˈɪtnəsᵻz tə stˈeɪ nˈɪɹbaɪ ʌntˈɪl sˈʌmwʌn kʊd spˈiːk wɪð ðˌɛm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pəlˈiːs/"
+}

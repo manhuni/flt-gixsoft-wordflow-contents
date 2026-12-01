@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_brand_names",
+  "text": "brand names",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_brand_names",
+      "pos": "noun",
+      "definition": "Names that distinguish products or services from others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_20",
+          "sentence": "Two brand names sell similar products under different labels.",
+          "target": "brand names",
+          "ipa": "tˈuː bɹˈænd nˈeɪmz sˈɛl sˈɪmɪlɚ pɹˈɑːdʌkts ˌʌndɚ dˈɪfɹənt lˈeɪbəlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹˈænd nˈeɪmz/"
+}

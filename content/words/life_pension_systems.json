@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_pension_systems",
+  "text": "pension systems",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_pension_systems",
+      "pos": "noun",
+      "definition": "Arrangements that provide income after retirement",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_09",
+          "sentence": "Different pension systems calculate payments using different rules.",
+          "target": "pension systems",
+          "ipa": "dˈɪfɹənt pˈɛnʃən sˈɪstəmz kˈælkjʊlˌeɪt pˈeɪmənts jˈuːzɪŋ dˈɪfɹənt ɹˈuːlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈɛnʃən sˈɪstəmz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_biology",
+  "text": "biology",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_biology",
+      "pos": "noun",
+      "definition": "The study of living organisms",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_04",
+          "sentence": "In biology, the students observed which conditions helped seeds grow.",
+          "target": "biology",
+          "ipa": "ɪn baɪˈɑːlədʒi, ðə stˈuːdənts əbzˈɜːvd wˌɪtʃ kəndˈɪʃənz hˈɛlpt sˈiːdz ɡɹˈoʊ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/baɪˈɑːlədʒi/"
+}

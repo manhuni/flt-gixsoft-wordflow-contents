@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_writing_a_resume",
+  "text": "writing a resume",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_writing_a_resume",
+      "pos": "noun",
+      "definition": "Preparing a document that summarizes one's work experience and skills",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_11",
+          "sentence": "She asked a friend to check her spelling after writing a resume for a summer job.",
+          "target": "writing a resume",
+          "ipa": "ʃiː ˈæskt ɐ fɹˈɛnd tə tʃˈɛk hɜː spˈɛlɪŋ ˈæftɚ ɹˈaɪɾɪŋ ɐ ɹᵻzˈuːm fɚɹə sˈʌmɚ dʒˈɑːb."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈaɪɾɪŋ ɐ ɹᵻzˈuːm/"
+}

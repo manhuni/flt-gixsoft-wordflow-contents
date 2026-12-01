@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_birth",
+  "text": "birth",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_birth",
+      "pos": "noun",
+      "definition": "The event of being born",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_01",
+          "sentence": "The parents announced the birth after they had both had time to rest.",
+          "target": "birth",
+          "ipa": "ðə pˈɛɹənts ɐnˈaʊnst ðə bˈɜːθ ˈæftɚ ðeɪ hæd bˈoʊθ hæd tˈaɪm tə ɹˈɛst."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɜːθ/"
+}

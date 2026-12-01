@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_grandparenting",
+  "text": "grandparenting",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_grandparenting",
+      "pos": "noun",
+      "definition": "The role and activities of a grandparent",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_10",
+          "sentence": "In their discussion of grandparenting, they shared ways to help without taking over.",
+          "target": "grandparenting",
+          "ipa": "ɪn ðɛɹ dɪskˈʌʃən ʌv ɡɹˈændpɛɹəntɪŋ, ðeɪ ʃˈɛɹd wˈeɪz tə hˈɛlp wɪðˌaʊt tˈeɪkɪŋ ˈoʊvɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˈændpɛɹəntɪŋ/"
+}

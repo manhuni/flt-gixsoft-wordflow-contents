@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_bullying",
+  "text": "bullying",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_bullying",
+      "pos": "noun",
+      "definition": "Deliberate repeated behavior that harms or intimidates someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_24",
+          "sentence": "The school asked children to report repeated teasing or bullying to a teacher.",
+          "target": "bullying",
+          "ipa": "ðə skˈuːl ˈæskt tʃˈɪldɹən tə ɹᵻpˈɔːɹt ɹᵻpˈiːɾᵻd tˈiːzɪŋ ɔːɹ bˈʊlɪɪŋ tʊ ɐ tˈiːtʃɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈʊlɪɪŋ/"
+}

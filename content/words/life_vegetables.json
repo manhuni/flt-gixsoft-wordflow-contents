@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_vegetables",
+  "text": "vegetables",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_vegetables",
+      "pos": "noun",
+      "definition": "Parts of plants commonly eaten in savory meals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_02",
+          "sentence": "The recipe starts with vegetables such as carrots, onions, and tomatoes.",
+          "target": "vegetables",
+          "ipa": "ðə ɹˈɛsᵻpˌiː stˈɑːɹts wɪð vˈɛdʒɪɾəbəlz sˈʌtʃ ɐz kˈæɹəts, ˈʌniənz, ænd təmˈeɪɾoʊz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/vˈɛdʒɪɾəbəlz/"
+}

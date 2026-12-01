@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_reflexes",
+  "text": "baby reflexes",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_reflexes",
+      "pos": "noun",
+      "definition": "Automatic movements infants make in response to stimulation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_07",
+          "sentence": "The nurse described baby reflexes such as closing the hand around a finger.",
+          "target": "baby reflexes",
+          "ipa": "ðə nˈɜːs dᵻskɹˈaɪbd bˈeɪbi ɹˈiːflɛksᵻz sˈʌtʃ ɐz klˈoʊzɪŋ ðə hˈænd ɚɹˈaʊnd ɐ fˈɪŋɡɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi ɹˈiːflɛksᵻz/"
+}

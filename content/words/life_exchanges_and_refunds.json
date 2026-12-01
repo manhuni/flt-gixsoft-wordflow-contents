@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_exchanges_and_refunds",
+  "text": "exchanges and refunds",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_exchanges_and_refunds",
+      "pos": "noun",
+      "definition": "Replacing purchases or getting the money paid for them back",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_15",
+          "sentence": "The sign on the receipt explains how the shop handles exchanges and refunds.",
+          "target": "exchanges and refunds",
+          "ipa": "ðə sˈaɪn ɔnðə ɹᵻsˈiːt ɛksplˈeɪnz hˌaʊ ðə ʃˈɑːp hˈændəlz ɛkstʃˈeɪndʒᵻz ænd ɹᵻfˈʌndz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛkstʃˈeɪndʒᵻz ænd ɹᵻfˈʌndz/"
+}

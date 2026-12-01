@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_continents",
+  "text": "continents",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_continents",
+      "pos": "noun",
+      "definition": "Major continuous land masses on the planet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_02",
+          "sentence": "The class marked the continents on a world map before discussing how people travel between them.",
+          "target": "continents",
+          "ipa": "ðə klˈæs mˈɑːɹkt ðə kˈɑːntɪnənts ˌɔn ɐ wˈɜːld mˈæp bᵻfˌɔːɹ dɪskˈʌsɪŋ hˌaʊ pˈiːpəl tɹˈævəl bᵻtwˈiːn ðˌɛm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɑːntɪnənts/"
+}

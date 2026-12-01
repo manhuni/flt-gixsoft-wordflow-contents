@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_accounting",
+  "text": "accounting",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_accounting",
+      "pos": "noun",
+      "definition": "Recording, summarizing, and reporting financial transactions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_22",
+          "sentence": "The accounting course taught students how to record a sale and check the balance.",
+          "target": "accounting",
+          "ipa": "ðɪ ɐkˈaʊntɪŋ kˈɔːɹs tˈɔːt stˈuːdənts hˌaʊ tə ɹᵻkˈɔːɹd ɐ sˈeɪl ænd tʃˈɛk ðə bˈæləns."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɐkˈaʊntɪŋ/"
+}

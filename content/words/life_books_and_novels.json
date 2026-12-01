@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_books_and_novels",
+  "text": "books and novels",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_books_and_novels",
+      "pos": "noun",
+      "definition": "Published written works, including long fictional narratives",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_22_14",
+          "sentence": "The library display on books and novels included short reviews written by readers.",
+          "target": "books and novels",
+          "ipa": "ðə lˈaɪbɹɛɹi dɪsplˈeɪ ˌɔn bˈʊks ænd nˈɑːvəlz ɪŋklˈuːdᵻd ʃˈɔːɹt ɹᵻvjˈuːz ɹˈɪʔn̩ baɪ ɹˈiːdɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈʊks ænd nˈɑːvəlz/"
+}

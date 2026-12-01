@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_driving_skills",
+  "text": "driving skills",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_driving_skills",
+      "pos": "noun",
+      "definition": "Abilities needed to operate a vehicle safely",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_09",
+          "sentence": "She practiced her driving skills on quiet roads before going onto the highway.",
+          "target": "driving skills",
+          "ipa": "ʃiː pɹˈæktɪst hɜː dɹˈaɪvɪŋ skˈɪlz ˌɔn kwˈaɪət ɹˈoʊdz bᵻfˌɔːɹ ɡˌoʊɪŋ ˌɑːntʊ ðə hˈaɪweɪ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹˈaɪvɪŋ skˈɪlz/"
+}

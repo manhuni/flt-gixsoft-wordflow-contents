@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_toilet_training",
+  "text": "toilet training",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_toilet_training",
+      "pos": "noun",
+      "definition": "Teaching a child to use the toilet independently",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_06",
+          "sentence": "During toilet training, the family set a spare set of clothes next to the bathroom.",
+          "target": "toilet training",
+          "ipa": "dˈʊɹɹɪŋ tˈɔɪlɪt tɹˈeɪnɪŋ, ðə fˈæmɪli sˈɛt ɐ spˈɛɹ sˈɛt ʌv klˈoʊðz nˈɛkst tə ðə bˈæθɹuːm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈɔɪlɪt tɹˈeɪnɪŋ/"
+}

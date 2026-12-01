@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_homework",
+  "text": "homework",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_04_childhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_homework",
+      "pos": "noun",
+      "definition": "Schoolwork assigned to be done outside class",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_04_10",
+          "sentence": "I finished my homework at the kitchen table before dinner.",
+          "target": "homework",
+          "ipa": "aɪ fˈɪnɪʃt maɪ hˈoʊmwɜːk æt ðə kˈɪtʃən tˈeɪbəl bᵻfˌɔːɹ dˈɪnɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈoʊmwɜːk/"
+}

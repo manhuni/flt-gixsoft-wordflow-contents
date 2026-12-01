@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_occupations",
+  "text": "occupations",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_occupations",
+      "pos": "noun",
+      "definition": "Types of paid work people do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_01",
+          "sentence": "The career fair introduced students to occupations they had not considered.",
+          "target": "occupations",
+          "ipa": "ðə kɚɹˈɪɹ fˈɛɹ ˌɪntɹədˈuːst stˈuːdənts tʊ ˌɑːkjʊpˈeɪʃənz ðeɪ hæd nˌɑːt kənsˈɪdɚd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɑːkjʊpˈeɪʃənz/"
+}

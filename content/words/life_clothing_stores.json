@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_clothing_stores",
+  "text": "clothing stores",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_clothing_stores",
+      "pos": "noun",
+      "definition": "Shops that sell garments",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_05",
+          "sentence": "She visited two clothing stores to find a jacket that fit.",
+          "target": "clothing stores",
+          "ipa": "ʃiː vˈɪzɪɾᵻd tˈuː klˈoʊðɪŋ stˈɔːɹz tə fˈaɪnd ɐ dʒˈækɪt ðæt fˈɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/klˈoʊðɪŋ stˈɔːɹz/"
+}

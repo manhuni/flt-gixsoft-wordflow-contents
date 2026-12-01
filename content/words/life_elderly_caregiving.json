@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_elderly_caregiving",
+  "text": "elderly caregiving",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_elderly_caregiving",
+      "pos": "noun",
+      "definition": "Providing practical or personal support to older people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_15",
+          "sentence": "The elderly caregiving network offered short breaks for people looking after relatives.",
+          "target": "elderly caregiving",
+          "ipa": "ðɪ ˈɛldɚli kˈɛɹɡɪvɪŋ nˈɛtwɜːk ˈɔfɚd ʃˈɔːɹt bɹˈeɪks fɔːɹ pˈiːpəl lˈʊkɪŋ ˈæftɚ ɹˈɛlətˌɪvz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛldɚli kˈɛɹɡɪvɪŋ/"
+}

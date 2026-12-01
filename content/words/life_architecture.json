@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_architecture",
+  "text": "architecture",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge",
+    "topic_life_22_arts_sports_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_architecture",
+      "pos": "noun",
+      "definition": "The design of buildings and the styles in which they are built",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_16",
+          "sentence": "The exhibition on architecture included drawings of homes adapted to different climates.",
+          "target": "architecture",
+          "ipa": "ðɪ ɛksɪbˈɪʃən ˌɔn ˈɑːɹkɪtˌɛktʃɚɹ ɪŋklˈuːdᵻd dɹˈɔːɪŋz ʌv hˈoʊmz ɐdˈæptᵻd tə dˈɪfɹənt klˈaɪməts."
+        },
+        {
+          "id": "ex_life_22_06",
+          "sentence": "The walking tour focused on the architecture of the older buildings downtown.",
+          "target": "architecture",
+          "ipa": "ðə wˈɔːkɪŋ tˈʊɹ fˈoʊkəst ɔnðɪ ˈɑːɹkɪtˌɛktʃɚɹ ʌvðɪ ˈoʊldɚ bˈɪldɪŋz dˈaʊntaʊn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːɹkɪtˌɛktʃɚ/"
+}

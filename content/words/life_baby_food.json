@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_food",
+  "text": "baby food",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_food",
+      "pos": "noun",
+      "definition": "Food prepared to suit infants",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_10",
+          "sentence": "The jar of baby food contained mashed peas rather than pieces of vegetables.",
+          "target": "baby food",
+          "ipa": "ðə dʒˈɑːɹ ʌv bˈeɪbi fˈuːd kəntˈeɪnd mˈæʃt pˈiːz ɹˈæðɚ ðɐn pˈiːsᵻz ʌv vˈɛdʒɪɾəbəlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi fˈuːd/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_restaurant_dining",
+  "text": "restaurant dining",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_restaurant_dining",
+      "pos": "noun",
+      "definition": "Eating a meal in a restaurant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_18",
+          "sentence": "The phrasebook has a section on restaurant dining for guests who need to ask about the menu.",
+          "target": "restaurant dining",
+          "ipa": "ðə fɹˈeɪzbʊk hɐz ɐ sˈɛkʃən ˌɔn ɹˈɛstɹɑːnt dˈaɪnɪŋ fɔːɹ ɡˈɛsts hˌuː nˈiːd tʊ ˈæsk ɐbˌaʊt ðə mˈɛnjuː."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹˈɛstɹɑːnt dˈaɪnɪŋ/"
+}

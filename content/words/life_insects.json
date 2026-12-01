@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_insects",
+  "text": "insects",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_insects",
+      "pos": "noun",
+      "definition": "Small animals with six legs and a three-part body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_14",
+          "sentence": "Several insects moved from flower to flower in the garden.",
+          "target": "insects",
+          "ipa": "sˈɛvɹəl ˈɪnsɛkts mˈuːvd fɹʌm flˈaʊɚ tə flˈaʊɚɹ ɪnðə ɡˈɑːɹdən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪnsɛkts/"
+}

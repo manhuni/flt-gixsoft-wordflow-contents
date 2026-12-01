@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_beliefs",
+  "text": "beliefs",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_beliefs",
+      "pos": "noun",
+      "definition": "Ideas that people accept as true or important",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_15",
+          "sentence": "The interviewer asked how his beliefs had changed over the years.",
+          "target": "beliefs",
+          "ipa": "ðɪ ˈɪntɚvjˌuːɚɹ ˈæskt hˌaʊ hɪz bᵻlˈiːfs hæd tʃˈeɪndʒd ˌoʊvɚ ðə jˈɪɹz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bᵻlˈiːfs/"
+}

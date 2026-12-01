@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_numbers_and_counting",
+  "text": "numbers and counting",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_numbers_and_counting",
+      "pos": "noun",
+      "definition": "Numerals and the process of finding how many things there are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_12",
+          "sentence": "The children used cups on the table to practice numbers and counting during snack time.",
+          "target": "numbers and counting",
+          "ipa": "ðə tʃˈɪldɹən jˈuːzd kˈʌps ɔnðə tˈeɪbəl tə pɹˈæktɪs nˈʌmbɚz ænd kˈaʊntɪŋ dˈʊɹɹɪŋ snˈæk tˈaɪm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nˈʌmbɚz ænd kˈaʊntɪŋ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_agreeing_and_disagreeing",
+  "text": "agreeing and disagreeing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_agreeing_and_disagreeing",
+      "pos": "noun",
+      "definition": "Showing that one shares or does not share a view",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_10",
+          "sentence": "We practiced agreeing and disagreeing politely by saying which parts of the proposal we supported.",
+          "target": "agreeing and disagreeing",
+          "ipa": "wiː pɹˈæktɪst ɐɡɹˈiːɪŋ ænd dˌɪsɐɡɹˈiːɪŋ pəlˈaɪtli baɪ sˈeɪɪŋ wˌɪtʃ pˈɑːɹts ʌvðə pɹəpˈoʊzəl wiː səpˈɔːɹɾᵻd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɐɡɹˈiːɪŋ ænd dˌɪsɐɡɹˈiːɪŋ/"
+}

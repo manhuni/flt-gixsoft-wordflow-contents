@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_historical_sites",
+  "text": "historical sites",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_historical_sites",
+      "pos": "noun",
+      "definition": "Places associated with events or ways of life in the past",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_10",
+          "sentence": "We visited historical sites where local guides could explain how the buildings had been used.",
+          "target": "historical sites",
+          "ipa": "wiː vˈɪzɪɾᵻd hɪstˈɔːɹɪkəl sˈaɪts wˌɛɹ lˈoʊkəl ɡˈaɪdz kʊd ɛksplˈeɪn hˌaʊ ðə bˈɪldɪŋz hɐdbɪn jˈuːzd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪstˈɔːɹɪkəl sˈaɪts/"
+}

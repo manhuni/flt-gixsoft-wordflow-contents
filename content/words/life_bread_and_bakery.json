@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_bread_and_bakery",
+  "text": "bread and bakery",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_bread_and_bakery",
+      "pos": "noun",
+      "definition": "Breads and other foods baked for sale",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_07",
+          "sentence": "The guide to bread and bakery describes how a neighborhood baker prepares the morning loaves.",
+          "target": "bread and bakery",
+          "ipa": "ðə ɡˈaɪd tə bɹˈɛd ænd bˈeɪkɚɹi dᵻskɹˈaɪbz hˌaʊ ɐ nˈeɪbɚhˌʊd bˈeɪkɚ pɹɪpˈɛɹz ðə mˈɔːɹnɪŋ lˈoʊvz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹˈɛd ænd bˈeɪkɚɹi/"
+}

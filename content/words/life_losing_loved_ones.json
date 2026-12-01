@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_losing_loved_ones",
+  "text": "losing loved ones",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_losing_loved_ones",
+      "pos": "noun",
+      "definition": "Experiencing the death of people one cares about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_24",
+          "sentence": "After losing loved ones, some people find shared routines harder than special occasions.",
+          "target": "losing loved ones",
+          "ipa": "ˈæftɚ lˈuːzɪŋ lˈʌvd wˌʌnz, sˌʌm pˈiːpəl fˈaɪnd ʃˈɛɹd ɹuːtˈiːnz hˈɑːɹdɚ ðɐn spˈɛʃəl əkˈeɪʒənz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈuːzɪŋ lˈʌvd wˌʌnz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_festivals",
+  "text": "festivals",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_festivals",
+      "pos": "noun",
+      "definition": "Organized events celebrating an occasion, art form, or tradition",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_09",
+          "sentence": "The festivals brought musicians and food vendors into the main square.",
+          "target": "festivals",
+          "ipa": "ðə fˈɛstɪvəlz bɹˈɔːt mjuːzˈɪʃənz ænd fˈuːd vˈɛndɚz ˌɪntʊ ðə mˈeɪn skwˈɛɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɛstɪvəlz/"
+}

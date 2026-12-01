@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_ancient_civilizations",
+  "text": "ancient civilizations",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_ancient_civilizations",
+      "pos": "noun",
+      "definition": "Complex societies that developed in the distant past",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_02",
+          "sentence": "We studied ancient civilizations through objects that showed how people cooked and traded.",
+          "target": "ancient civilizations",
+          "ipa": "wiː stˈʌdid ˈeɪntʃənt sˌɪvɪlᵻzˈeɪʃənz θɹuː ˈɑːbdʒɛkts ðæt ʃˈoʊd hˌaʊ pˈiːpəl kˈʊkt ænd tɹˈeɪdᵻd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪntʃənt sˌɪvɪlᵻzˈeɪʃənz/"
+}

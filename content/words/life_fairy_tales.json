@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_fairy_tales",
+  "text": "fairy tales",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_fairy_tales",
+      "pos": "noun",
+      "definition": "Traditional stories often involving magic or imaginary beings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_10",
+          "sentence": "After reading fairy tales, the children drew their own magical characters.",
+          "target": "fairy tales",
+          "ipa": "ˈæftɚ ɹˈiːdɪŋ fˈɛɹi tˈeɪlz, ðə tʃˈɪldɹən dɹˈuː ðɛɹ ˈoʊn mˈædʒɪkəl kˈæɹɪktɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɛɹi tˈeɪlz/"
+}

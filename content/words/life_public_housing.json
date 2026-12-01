@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_public_housing",
+  "text": "public housing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_public_housing",
+      "pos": "noun",
+      "definition": "Housing provided or supported by public authorities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_17",
+          "sentence": "The public housing office clarified which documents applicants needed.",
+          "target": "public housing",
+          "ipa": "ðə pˈʌblɪk hˈaʊzɪŋ ˈɑːfɪs klˈæɹᵻfˌaɪd wˌɪtʃ dˈɑːkjuːmənts ˈæplɪkənts nˈiːdᵻd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈʌblɪk hˈaʊzɪŋ/"
+}

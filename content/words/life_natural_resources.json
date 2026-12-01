@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_natural_resources",
+  "text": "natural resources",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_natural_resources",
+      "pos": "noun",
+      "definition": "Useful materials and sources of energy found in nature",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_19",
+          "sentence": "The town tracks how much of its natural resources it uses each year.",
+          "target": "natural resources",
+          "ipa": "ðə tˈaʊn tɹˈæks hˌaʊ mˈʌtʃ ʌv ɪts nˈætʃɚɹəl ɹᵻsˈɔːɹsᵻz ɪt jˈuːzᵻz ˈiːtʃ jˈɪɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nˈætʃɚɹəl ɹᵻsˈɔːɹsᵻz/"
+}

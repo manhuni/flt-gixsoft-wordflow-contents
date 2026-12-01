@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_digestive_system",
+  "text": "digestive system",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_digestive_system",
+      "pos": "noun",
+      "definition": "Organs that break down food and absorb nutrients",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_07",
+          "sentence": "The teacher used a diagram of the digestive system to trace the route of a meal.",
+          "target": "digestive system",
+          "ipa": "ðə tˈiːtʃɚ jˈuːzd ɐ dˈaɪəɡɹˌæm ʌvðə daɪdʒˈɛstɪv sˈɪstəm tə tɹˈeɪs ðə ɹˈaʊt əvə mˈiːl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/daɪdʒˈɛstɪv sˈɪstəm/"
+}

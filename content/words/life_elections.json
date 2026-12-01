@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_elections",
+  "text": "elections",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_21_law_politics"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_elections",
+      "pos": "noun",
+      "definition": "Processes in which people vote to choose representatives or decide issues",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_21_07",
+          "sentence": "Officials shared the dates of the local elections several weeks in advance.",
+          "target": "elections",
+          "ipa": "əfˈɪʃəlz ʃˈɛɹd ðə dˈeɪts ʌvðə lˈoʊkəl ᵻlˈɛkʃənz sˈɛvɹəl wˈiːks ɪn ɐdvˈæns."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ᵻlˈɛkʃənz/"
+}

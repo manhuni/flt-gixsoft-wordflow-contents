@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_birds",
+  "text": "birds",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_birds",
+      "pos": "noun",
+      "definition": "Feathered animals that lay eggs and usually have wings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_13",
+          "sentence": "In spring, the birds began building nests under the roof.",
+          "target": "birds",
+          "ipa": "ɪn spɹˈɪŋ, ðə bˈɜːdz bɪɡˈæn bˈɪldɪŋ nˈɛsts ˌʌndɚ ðə ɹˈuːf."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɜːdz/"
+}

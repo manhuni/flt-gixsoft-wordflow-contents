@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_food_allergies",
+  "text": "food allergies",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_food_allergies",
+      "pos": "noun",
+      "definition": "Immune reactions to particular foods",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_26",
+          "sentence": "She told the staff about her food allergies before placing an order.",
+          "target": "food allergies",
+          "ipa": "ʃiː tˈoʊld ðə stˈæf ɐbˌaʊt hɜː fˈuːd ˈælɚdʒiz bᵻfˌɔːɹ plˈeɪsɪŋ ɐn ˈɔːɹdɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈuːd ˈælɚdʒiz/"
+}

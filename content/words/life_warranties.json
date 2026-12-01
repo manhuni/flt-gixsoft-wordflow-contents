@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_warranties",
+  "text": "warranties",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_warranties",
+      "pos": "noun",
+      "definition": "Promises to repair or replace goods under specified conditions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_16",
+          "sentence": "They compared the warranties before buying two similar appliances.",
+          "target": "warranties",
+          "ipa": "ðeɪ kəmpˈɛɹd ðə wˈɔːɹəntiz bᵻfˌɔːɹ bˈaɪɪŋ tˈuː sˈɪmɪlɚɹ ɐplˈaɪənsᵻz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈɔːɹəntiz/"
+}

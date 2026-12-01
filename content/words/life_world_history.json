@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_world_history",
+  "text": "world history",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_world_history",
+      "pos": "noun",
+      "definition": "The study of past events and societies across the world",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_01",
+          "sentence": "The world history course compared events happening in different regions at the same time.",
+          "target": "world history",
+          "ipa": "ðə wˈɜːld hˈɪstɚɹi kˈɔːɹs kəmpˈɛɹd ᵻvˈɛnts hˈæpənɪŋ ɪn dˈɪfɹənt ɹˈiːdʒənz æt ðə sˈeɪm tˈaɪm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈɜːld hˈɪstɚɹi/"
+}

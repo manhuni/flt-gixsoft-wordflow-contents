@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_moving_out",
+  "text": "moving out",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_moving_out",
+      "pos": "noun",
+      "definition": "Leaving a residence to live somewhere else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_06",
+          "sentence": "Before moving out, we agreed who would keep the furniture we had shared.",
+          "target": "moving out",
+          "ipa": "bᵻfˌɔːɹ mˈuːvɪŋ ˈaʊt, wiː ɐɡɹˈiːd hˌuː wʊd kˈiːp ðə fˈɜːnɪtʃɚ wiː hæd ʃˈɛɹd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈuːvɪŋ ˈaʊt/"
+}

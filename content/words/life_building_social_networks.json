@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_building_social_networks",
+  "text": "building social networks",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_building_social_networks",
+      "pos": "noun",
+      "definition": "Creating or broadening relationships with other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_25",
+          "sentence": "Joining a book club helped with building social networks after moving to the city.",
+          "target": "building social networks",
+          "ipa": "dʒˈɔɪnɪŋ ɐ bˈʊk klˈʌb hˈɛlpt wɪð bˈɪldɪŋ sˈoʊʃəl nˈɛtwɜːks ˈæftɚ mˈuːvɪŋ tə ðə sˈɪɾi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɪldɪŋ sˈoʊʃəl nˈɛtwɜːks/"
+}

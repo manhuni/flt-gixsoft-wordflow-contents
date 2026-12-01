@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_cultural_traditions",
+  "text": "cultural traditions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cultural_traditions",
+      "pos": "noun",
+      "definition": "Customs and practices maintained within a community across time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_08",
+          "sentence": "Visitors learned about cultural traditions by listening to people who still practice them.",
+          "target": "cultural traditions",
+          "ipa": "vˈɪzɪɾɚz lˈɜːnd ɐbˌaʊt kˈʌltʃɚɹəl tɹɐdˈɪʃənz baɪ lˈɪsənɪŋ tə pˈiːpəl hˌuː stˈɪl pɹˈæktɪs ðˌɛm."
+        },
+        {
+          "id": "ex_life_20_reading",
+          "sentence": "The center asked families to record examples of cultural traditions in their own words. Two people described the same harvest festival but remembered different parts of the day. The curator paired their accounts so listeners could hear how the tradition looked from different viewpoints.",
+          "target": "cultural traditions",
+          "ipa": "ðə sˈɛntɚɹ ˈæskt fˈæmɪliz tə ɹᵻkˈɔːɹd ɛɡzˈæmpəlz ʌv kˈʌltʃɚɹəl tɹɐdˈɪʃənz ɪn ðɛɹ ˈoʊn wˈɜːdz. tˈuː pˈiːpəl dᵻskɹˈaɪbd ðə sˈeɪm hˈɑːɹvɪst fˈɛstɪvəl bˌʌt ɹᵻmˈɛmbɚd dˈɪfɹənt pˈɑːɹts ʌvðə dˈeɪ. ðə kjʊɹɹˈeɪɾɚ pˈɛɹd ðɛɹ ɐkˈaʊnts sˌoʊ lˈɪsənɚz kʊd hˈɪɹ hˌaʊ ðə tɹɐdˈɪʃən lˈʊkt fɹʌm dˈɪfɹənt vjˈuːpɔɪnts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈʌltʃɚɹəl tɹɐdˈɪʃənz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_nutrition_and_calories",
+  "text": "nutrition and calories",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_nutrition_and_calories",
+      "pos": "noun",
+      "definition": "How food supports the body and how much energy it provides",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_24",
+          "sentence": "The lesson on nutrition and calories explains how to read the numbers on a food label.",
+          "target": "nutrition and calories",
+          "ipa": "ðə lˈɛsən ˌɔn njuːtɹˈɪʃən ænd kˈælɚɹiz ɛksplˈeɪnz hˌaʊ tə ɹˈiːd ðə nˈʌmbɚz ˌɔn ɐ fˈuːd lˈeɪbəl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/njuːtɹˈɪʃən ænd kˈælɚɹiz/"
+}

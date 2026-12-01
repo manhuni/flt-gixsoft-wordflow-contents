@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_childhood_fears",
+  "text": "childhood fears",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_childhood_fears",
+      "pos": "noun",
+      "definition": "Things children are afraid of while growing up",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_18",
+          "sentence": "The story about a friendly dog gave the class a way to discuss childhood fears.",
+          "target": "childhood fears",
+          "ipa": "ðə stˈɔːɹi ɐbˌaʊt ɐ fɹˈɛndli dˈɑːɡ ɡˈeɪv ðə klˈæs ɐ wˈeɪ tə dɪskˈʌs tʃˈaɪldhʊd fˈɪɹz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈaɪldhʊd fˈɪɹz/"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lx_life_pregnancy",
+  "text": "pregnancy",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_pregnancy",
+      "pos": "noun",
+      "definition": "The period during which a baby develops before birth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_01",
+          "sentence": "I wrote the dates of my first checkup on the calendar during my pregnancy.",
+          "target": "pregnancy",
+          "ipa": "aɪ ɹˈoʊt ðə dˈeɪts ʌv maɪ fˈɜːst tʃˈɛkʌp ɔnðə kˈæləndɚ dˈʊɹɹɪŋ maɪ pɹˈɛɡnənsi."
+        },
+        {
+          "id": "ex_life_01_reading",
+          "sentence": "Our family kept a notebook by the front door for questions about pregnancy. When the midwife visited, we used it to remember what had happened since her last visit. Later, the notebook became a record of small changes we might otherwise have forgotten.",
+          "target": "pregnancy",
+          "ipa": "ˌaʊɚ fˈæmɪli kˈɛpt ɐ nˈoʊtbʊk baɪ ðə fɹˈʌnt dˈɔːɹ fɔːɹ kwˈɛstʃənz ɐbˌaʊt pɹˈɛɡnənsi. wˌɛn ðə mˈɪdwaɪf vˈɪzɪɾᵻd, wiː jˈuːzd ɪt tə ɹᵻmˈɛmbɚ wʌt hæd hˈæpənd sˈɪns hɜː lˈæst vˈɪzɪt. lˈeɪɾɚ, ðə nˈoʊtbʊk bɪkˌeɪm ɐ ɹˈɛkɚd ʌv smˈɔːl tʃˈeɪndʒᵻz wiː mˌaɪt ˈʌðɚwˌaɪz hæv fɚɡˈɑːʔn̩."
+        },
+        {
+          "id": "ex_life_24_11",
+          "sentence": "During her pregnancy, she arranged regular appointments with her healthcare team.",
+          "target": "pregnancy",
+          "ipa": "dˈʊɹɹɪŋ hɜː pɹˈɛɡnənsi, ʃiː ɚɹˈeɪndʒd ɹˈɛɡjʊlɚɹ ɐpˈɔɪntmənts wɪð hɜː hˈɛlθkɛɹ tˈiːm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹˈɛɡnənsi/"
+}

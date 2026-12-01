@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_traffic_lights",
+  "text": "traffic lights",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_traffic_lights",
+      "pos": "noun",
+      "definition": "Signals that control movements through a junction or crossing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_03",
+          "sentence": "The traffic lights were out, so an officer directed cars through the junction.",
+          "target": "traffic lights",
+          "ipa": "ðə tɹˈæfɪk lˈaɪts wɜːɹ ˈaʊt, sˌoʊ ɐn ˈɑːfɪsɚ dᵻɹˈɛktᵻd kˈɑːɹz θɹuː ðə dʒˈʌŋkʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈæfɪk lˈaɪts/"
+}

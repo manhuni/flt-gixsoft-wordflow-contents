@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_cryptocurrency",
+  "text": "cryptocurrency",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cryptocurrency",
+      "pos": "noun",
+      "definition": "A digital asset that typically records transfers on a distributed ledger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_19",
+          "sentence": "The documentary on cryptocurrency followed the debate over its use for payments.",
+          "target": "cryptocurrency",
+          "ipa": "ðə dˌɑːkjuːmˈɛntɚɹi ˌɔn kɹˈɪptəkˌɜːɹənsi fˈɑːloʊd ðə dᵻbˈeɪt ˌoʊvɚɹ ɪts jˈuːs fɔːɹ pˈeɪmənts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹˈɪptəkˌɜːɹənsi/"
+}

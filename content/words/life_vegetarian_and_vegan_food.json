@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_vegetarian_and_vegan_food",
+  "text": "vegetarian and vegan food",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_vegetarian_and_vegan_food",
+      "pos": "noun",
+      "definition": "Foods prepared without meat or without any animal products",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_27",
+          "sentence": "The local fair had a stall for vegetarian and vegan food next to the bakery.",
+          "target": "vegetarian and vegan food",
+          "ipa": "ðə lˈoʊkəl fˈɛɹ hæd ɐ stˈɔːl fɔːɹ vˌɛdʒɪtˈɛɹiən ænd vˈiːɡən fˈuːd nˈɛkst tə ðə bˈeɪkɚɹi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/vˌɛdʒɪtˈɛɹiən ænd vˈiːɡən fˈuːd/"
+}

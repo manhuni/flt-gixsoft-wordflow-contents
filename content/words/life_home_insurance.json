@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_home_insurance",
+  "text": "home insurance",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_home_insurance",
+      "pos": "noun",
+      "definition": "Insurance covering a home or its contents against specified losses",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_25",
+          "sentence": "They checked the terms of their home insurance after a storm damaged the roof.",
+          "target": "home insurance",
+          "ipa": "ðeɪ tʃˈɛkt ðə tˈɜːmz ʌv ðɛɹ hˈoʊm ɪnʃˈʊɹɹəns ˈæftɚɹ ɐ stˈɔːɹm dˈæmɪdʒd ðə ɹˈuːf."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˈoʊm ɪnʃˈʊɹɹəns/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_money_transfers",
+  "text": "money transfers",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_money_transfers",
+      "pos": "noun",
+      "definition": "Movements of money from one person or account to another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_06",
+          "sentence": "She compared the fees for money transfers before sending funds to her family.",
+          "target": "money transfers",
+          "ipa": "ʃiː kəmpˈɛɹd ðə fˈiːz fɔːɹ mˈʌni tɹˈænsfɜːz bᵻfˌɔːɹ sˈɛndɪŋ fˈʌndz tə hɜː fˈæmɪli."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈʌni tɹˈænsfɜːz/"
+}

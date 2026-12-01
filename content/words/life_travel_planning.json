@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_travel_planning",
+  "text": "travel planning",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_travel_planning",
+      "pos": "noun",
+      "definition": "Organizing routes, dates, places to stay, and other details before a trip",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_01",
+          "sentence": "During travel planning, we left an extra day for delays and checked which attractions needed reservations.",
+          "target": "travel planning",
+          "ipa": "dˈʊɹɹɪŋ tɹˈævəl plˈænɪŋ, wiː lˈɛft ɐn ˈɛkstɹə dˈeɪ fɔːɹ dᵻlˈeɪz ænd tʃˈɛkt wˌɪtʃ ɐtɹˈækʃənz nˈiːdᵻd ɹˌɛzɚvˈeɪʃənz."
+        },
+        {
+          "id": "ex_life_16_reading",
+          "sentence": "During travel planning, we set aside one day with no reservations. When heavy rain closed the walking trail, that spare day let us move the hike and visit a museum instead. We were glad the whole trip did not depend on one forecast.",
+          "target": "travel planning",
+          "ipa": "dˈʊɹɹɪŋ tɹˈævəl plˈænɪŋ, wiː sˈɛt ɐsˈaɪd wˈʌn dˈeɪ wɪð nˈoʊ ɹˌɛzɚvˈeɪʃənz. wˌɛn hˈɛvi ɹˈeɪn klˈoʊzd ðə wˈɔːkɪŋ tɹˈeɪl, ðæt spˈɛɹ dˈeɪ lˈɛt ˌʌs mˈuːv ðə hˈaɪk ænd vˈɪzɪt ɐ mjuːzˈiəm ɪnstˈɛd. wiː wɜː ɡlˈæd ðə hˈoʊl tɹˈɪp dɪdnˌɑːt dᵻpˈɛnd ˌɔn wˈʌn fˈɔːɹkæst."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈævəl plˈænɪŋ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_product_descriptions",
+  "text": "product descriptions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_product_descriptions",
+      "pos": "noun",
+      "definition": "Information about a product's features, materials, or uses",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_08",
+          "sentence": "She compared the product descriptions to check what each box included.",
+          "target": "product descriptions",
+          "ipa": "ʃiː kəmpˈɛɹd ðə pɹˈɑːdʌkt dᵻskɹˈɪpʃənz tə tʃˈɛk wʌt ˈiːtʃ bˈɑːks ɪŋklˈuːdᵻd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹˈɑːdʌkt dᵻskɹˈɪpʃənz/"
+}

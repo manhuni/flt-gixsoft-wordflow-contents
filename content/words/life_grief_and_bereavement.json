@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_grief_and_bereavement",
+  "text": "grief and bereavement",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_grief_and_bereavement",
+      "pos": "noun",
+      "definition": "Emotional responses to loss and the experience of having lost someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_20",
+          "sentence": "The support group for grief and bereavement met in a quiet room at the library.",
+          "target": "grief and bereavement",
+          "ipa": "ðə səpˈɔːɹt ɡɹˈuːp fɔːɹ ɡɹˈiːf ænd bˈɛɹiːvmənt mˈɛt ɪn ɐ kwˈaɪət ɹˈuːm æt ðə lˈaɪbɹɛɹi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˈiːf ænd bˈɛɹiːvmənt/"
+}

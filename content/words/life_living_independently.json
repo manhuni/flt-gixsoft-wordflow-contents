@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_living_independently",
+  "text": "living independently",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_living_independently",
+      "pos": "noun",
+      "definition": "Managing daily life without depending on others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_17",
+          "sentence": "While living independently, she learned to plan meals and keep track of due dates.",
+          "target": "living independently",
+          "ipa": "wˌaɪl lˈɪvɪŋ ˌɪndᵻpˈɛndəntli, ʃiː lˈɜːnd tə plˈæn mˈiːlz ænd kˈiːp tɹˈæk ʌv dˈuː dˈeɪts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈɪvɪŋ ˌɪndᵻpˈɛndəntli/"
+}

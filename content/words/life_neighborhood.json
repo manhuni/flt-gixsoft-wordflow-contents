@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_neighborhood",
+  "text": "neighborhood",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_neighborhood",
+      "pos": "noun",
+      "definition": "An area near someone's home or the people who live there",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_01",
+          "sentence": "The neighborhood organized a clean-up day after the storm.",
+          "target": "neighborhood",
+          "ipa": "ðə nˈeɪbɚhˌʊd ˈɔːɹɡənˌaɪzd ɐ klˈiːnˌʌp dˈeɪ ˈæftɚ ðə stˈɔːɹm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nˈeɪbɚhˌʊd/"
+}

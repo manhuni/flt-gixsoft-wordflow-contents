@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_physical_fitness",
+  "text": "physical fitness",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_physical_fitness",
+      "pos": "noun",
+      "definition": "The ability to perform physical activity and recover from it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_28",
+          "sentence": "The center offered physical fitness classes at three levels.",
+          "target": "physical fitness",
+          "ipa": "ðə sˈɛntɚɹ ˈɔfɚd fˈɪzɪkəl fˈɪtnəs klˈæsᵻz æt θɹˈiː lˈɛvəlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɪzɪkəl fˈɪtnəs/"
+}

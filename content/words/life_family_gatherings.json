@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_family_gatherings",
+  "text": "family gatherings",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_gatherings",
+      "pos": "noun",
+      "definition": "Occasions when relatives get together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_04",
+          "sentence": "The cousins plan their family gatherings around a date when most people can travel.",
+          "target": "family gatherings",
+          "ipa": "ðə kˈʌzənz plˈæn ðɛɹ fˈæmɪli ɡˈæðɚɹɪŋz ɚɹˈaʊnd ɐ dˈeɪt wɛn mˈoʊst pˈiːpəl kæn tɹˈævəl."
+        },
+        {
+          "id": "ex_life_07_reading",
+          "sentence": "Our family gatherings used to happen at the oldest aunt's house. When she moved to a smaller apartment, we began taking turns hosting. The location changed, but we kept the habit of asking someone new to tell the first story.",
+          "target": "family gatherings",
+          "ipa": "ˌaʊɚ fˈæmɪli ɡˈæðɚɹɪŋz jˈuːzd tə hˈæpən æt ðɪ ˈoʊldɪst ˈænts hˈaʊs. wˌɛn ʃiː mˈuːvd tʊ ɐ smˈɔːlɚɹ ɐpˈɑːɹtmənt, wiː bɪɡˈæn tˈeɪkɪŋ tˈɜːnz hˈoʊstɪŋ. ðə loʊkˈeɪʃən tʃˈeɪndʒd, bˌʌt wiː kˈɛpt ðə hˈæbɪt ʌv ˈæskɪŋ sˈʌmwʌn nˈuː tə tˈɛl ðə fˈɜːst stˈɔːɹi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli ɡˈæðɚɹɪŋz/"
+}

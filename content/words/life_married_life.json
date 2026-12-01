@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_married_life",
+  "text": "married life",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_married_life",
+      "pos": "noun",
+      "definition": "The everyday experience of being married",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_11",
+          "sentence": "Good habits from their years as friends helped them adjust to married life.",
+          "target": "married life",
+          "ipa": "ɡˈʊd hˈæbɪts fɹʌm ðɛɹ jˈɪɹz æz fɹˈɛndz hˈɛlpt ðˌɛm ɐdʒˈʌst tə mˈæɹid lˈaɪf."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈæɹid lˈaɪf/"
+}

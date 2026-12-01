@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_bottle_feeding",
+  "text": "bottle feeding",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_bottle_feeding",
+      "pos": "noun",
+      "definition": "Feeding a baby milk from a bottle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_09",
+          "sentence": "They packed clean bottles because the afternoon routine included bottle feeding.",
+          "target": "bottle feeding",
+          "ipa": "ðeɪ pˈækt klˈiːn bˈɑːɾəlz bɪkˈʌz ðɪ ˌæftɚnˈuːn ɹuːtˈiːn ɪŋklˈuːdᵻd bˈɑːɾəl fˈiːdɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈɑːɾəl fˈiːdɪŋ/"
+}

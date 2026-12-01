@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_consumer_behavior",
+  "text": "consumer behavior",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_consumer_behavior",
+      "pos": "noun",
+      "definition": "How people choose, buy, use, and dispose of products",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_22",
+          "sentence": "The researcher watched consumer behavior change when the shop moved its discounts to the front.",
+          "target": "consumer behavior",
+          "ipa": "ðə ɹᵻsˈɜːtʃɚ wˈɑːtʃt kənsˈuːmɚ bᵻhˈeɪvjɚ tʃˈeɪndʒ wɛn ðə ʃˈɑːp mˈuːvd ɪts dˈɪskaʊnts tə ðə fɹˈʌnt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənsˈuːmɚ bᵻhˈeɪvjɚ/"
+}

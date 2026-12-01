@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_child_education",
+  "text": "child education",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_child_education",
+      "pos": "noun",
+      "definition": "The teaching and learning through which a child develops skills",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_19",
+          "sentence": "The book on child education includes ideas for encouraging curiosity at home.",
+          "target": "child education",
+          "ipa": "ðə bˈʊk ˌɔn tʃˈaɪld ˌɛdʒuːkˈeɪʃən ɪŋklˈuːdz aɪdˈiəz fɔːɹ ɛŋkˈɜːɹɪdʒɪŋ kjˌʊɹɹɪˈɔsᵻɾi æt hˈoʊm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈaɪld ˌɛdʒuːkˈeɪʃən/"
+}

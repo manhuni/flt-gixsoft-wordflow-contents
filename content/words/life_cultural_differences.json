@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_cultural_differences",
+  "text": "cultural differences",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cultural_differences",
+      "pos": "noun",
+      "definition": "Differences in customs or expectations between groups of people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_18",
+          "sentence": "Our guide described cultural differences we might notice when visiting someone's home.",
+          "target": "cultural differences",
+          "ipa": "ˌaʊɚ ɡˈaɪd dᵻskɹˈaɪbd kˈʌltʃɚɹəl dˈɪfɹənsᵻz wiː mˌaɪt nˈoʊɾɪs wɛn vˈɪzɪɾɪŋ sˈʌmwʌnz hˈoʊm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈʌltʃɚɹəl dˈɪfɹənsᵻz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_remote_work",
+  "text": "remote work",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_remote_work",
+      "pos": "noun",
+      "definition": "Doing one's job away from an employer's usual workplace",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_25",
+          "sentence": "When the team switched to remote work, they agreed on a time for weekly calls.",
+          "target": "remote work",
+          "ipa": "wˌɛn ðə tˈiːm swˈɪtʃt tə ɹᵻmˈoʊt wˈɜːk, ðeɪ ɐɡɹˈiːd ˌɔn ɐ tˈaɪm fɔːɹ wˈiːkli kˈɔːlz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹᵻmˈoʊt wˈɜːk/"
+}

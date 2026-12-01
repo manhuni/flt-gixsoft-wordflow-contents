@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_spices_and_herbs",
+  "text": "spices and herbs",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_spices_and_herbs",
+      "pos": "noun",
+      "definition": "Plants and plant parts used to flavor food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_08",
+          "sentence": "A few spices and herbs added flavor to the vegetable soup.",
+          "target": "spices and herbs",
+          "ipa": "ɐ fjˈuː spˈaɪsᵻz ænd ˈɜːbz ˈædᵻd flˈeɪvɚ tə ðə vˈɛdʒɪɾəbəl sˈuːp."
+        }
+      ]
+    }
+  ],
+  "ipa": "/spˈaɪsᵻz ænd ˈɜːbz/"
+}

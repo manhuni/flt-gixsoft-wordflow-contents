@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_greetings",
+  "text": "greetings",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_greetings",
+      "pos": "noun",
+      "definition": "Words or actions used when meeting or acknowledging someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_01",
+          "sentence": "A friendly hello can open a conversation; keep your greetings brief if someone is in a hurry.",
+          "target": "greetings",
+          "ipa": "ɐ fɹˈɛndli həlˈoʊ kæn ˈoʊpən ɐ kɑːnvɚsˈeɪʃən; kˈiːp jʊɹ ɡɹˈiːɾɪŋz bɹˈiːf ɪf sˈʌmwʌn ɪz ɪn ɐ hˈɜːɹi."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˈiːɾɪŋz/"
+}

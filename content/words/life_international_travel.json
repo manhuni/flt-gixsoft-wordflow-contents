@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_international_travel",
+  "text": "international travel",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_international_travel",
+      "pos": "noun",
+      "definition": "Travel across national borders",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_24",
+          "sentence": "For international travel, check transit requirements as well as the rules at your destination.",
+          "target": "international travel",
+          "ipa": "fɔːɹ ˌɪntɚnˈæʃənəl tɹˈævəl, tʃˈɛk tɹˈænsɪt ɹᵻkwˈaɪɚmənts æz wˈɛl æz ðə ɹˈuːlz æt jʊɹ dˌɛstɪnˈeɪʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪntɚnˈæʃənəl tɹˈævəl/"
+}

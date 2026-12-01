@@ -1,0 +1,35 @@
+{
+  "id": "lx_life_food_waste",
+  "text": "food waste",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_food_waste",
+      "pos": "noun",
+      "definition": "Edible food discarded or left unused",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_30",
+          "sentence": "The household cut down on food waste by using leftovers in soup.",
+          "target": "food waste",
+          "ipa": "ðə hˈaʊshoʊld kˈʌt dˌaʊn ˌɔn fˈuːd wˈeɪst baɪ jˈuːzɪŋ lˈɛftoʊvɚz ɪn sˈuːp."
+        },
+        {
+          "id": "ex_life_09_reading",
+          "sentence": "To cut food waste, the cafeteria began serving smaller portions with free second helpings. Staff weighed the leftovers at the end of lunch for two weeks. The results showed that most of the discarded food came from just two dishes.",
+          "target": "food waste",
+          "ipa": "tə kˈʌt fˈuːd wˈeɪst, ðə kˌæfɪtˈɪɹiə bɪɡˈæn sˈɜːvɪŋ smˈɔːlɚ pˈɔːɹʃənz wɪð fɹˈiː sˈɛkənd hˈɛlpɪŋz. stˈæf wˈeɪd ðə lˈɛftoʊvɚz æt ðɪ ˈɛnd ʌv lˈʌntʃ fɔːɹ tˈuː wˈiːks. ðə ɹɪzˈʌlts ʃˈoʊd ðæt mˈoʊst əv ðə dɪskˈɑːɹdᵻd fˈuːd kˈeɪm fɹʌm dʒˈʌst tˈuː dˈɪʃᵻz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈuːd wˈeɪst/"
+}

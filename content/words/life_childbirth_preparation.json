@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_childbirth_preparation",
+  "text": "childbirth preparation",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_childbirth_preparation",
+      "pos": "noun",
+      "definition": "Getting ready for the delivery of a baby",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_17",
+          "sentence": "The hospital offered a tour as part of childbirth preparation.",
+          "target": "childbirth preparation",
+          "ipa": "ðə hˈɑːspɪɾəl ˈɔfɚd ɐ tˈʊɹ æz pˈɑːɹt ʌv tʃˈaɪldbɜːθ pɹˌɛpɚɹˈeɪʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈaɪldbɜːθ pɹˌɛpɚɹˈeɪʃən/"
+}

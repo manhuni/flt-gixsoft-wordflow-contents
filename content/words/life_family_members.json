@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_family_members",
+  "text": "family members",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_family_members",
+      "pos": "noun",
+      "definition": "People who belong to a family",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_01",
+          "sentence": "At the reunion she used an old photo to introduce three family members she had never met.",
+          "target": "family members",
+          "ipa": "æt ðə ɹˌiːjˈuːniən ʃiː jˈuːzd ɐn ˈoʊld fˈoʊɾoʊ tʊ ˌɪntɹədˈuːs θɹˈiː fˈæmɪli mˈɛmbɚz ʃiː hæd nˈɛvɚ mˈɛt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈæmɪli mˈɛmbɚz/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_choosing_a_major",
+  "text": "choosing a major",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_choosing_a_major",
+      "pos": "noun",
+      "definition": "Deciding which subject to specialize in at college",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_03",
+          "sentence": "During choosing a major, she compared courses before deciding on environmental science.",
+          "target": "choosing a major",
+          "ipa": "dˈʊɹɹɪŋ tʃˈuːzɪŋ ɐ mˈeɪdʒɚ, ʃiː kəmpˈɛɹd kˈɔːɹsᵻz bᵻfˌɔːɹ dᵻsˈaɪdɪŋ ˌɔn ɛnvˌaɪɹənmˈɛntəl sˈaɪəns."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈuːzɪŋ ɐ mˈeɪdʒɚ/"
+}

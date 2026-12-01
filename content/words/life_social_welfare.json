@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_social_welfare",
+  "text": "social welfare",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_social_welfare",
+      "pos": "noun",
+      "definition": "Public programs that help people meet basic needs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_18",
+          "sentence": "The social welfare team helped the family find services they could apply for.",
+          "target": "social welfare",
+          "ipa": "ðə sˈoʊʃəl wˈɛlfɛɹ tˈiːm hˈɛlpt ðə fˈæmɪli fˈaɪnd sˈɜːvɪsᵻz ðeɪ kʊd ɐplˈaɪ fɔːɹ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈoʊʃəl wˈɛlfɛɹ/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_environmental_protection",
+  "text": "environmental protection",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_environmental_protection",
+      "pos": "noun",
+      "definition": "Actions intended to conserve nature and reduce harm to it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_27",
+          "sentence": "The environmental protection project restored a wetland used by migrating birds.",
+          "target": "environmental protection",
+          "ipa": "ðɪ ɛnvˌaɪɹənmˈɛntəl pɹətˈɛkʃən pɹˈɑːdʒɛkt ɹᵻstˈɔːɹd ɐ wˈɛtlənd jˈuːzd baɪ mˈaɪɡɹeɪɾɪŋ bˈɜːdz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛnvˌaɪɹənmˈɛntəl pɹətˈɛkʃən/"
+}

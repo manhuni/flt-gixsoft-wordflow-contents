@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_first_job",
+  "text": "first job",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_first_job",
+      "pos": "noun",
+      "definition": "The first paid position a person holds",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_13",
+          "sentence": "At his first job, he learned to ask for feedback at the end of each shift.",
+          "target": "first job",
+          "ipa": "æt hɪz fˈɜːst dʒˈɑːb, hiː lˈɜːnd tʊ ˈæsk fɔːɹ fˈiːdbæk æt ðɪ ˈɛnd ʌv ˈiːtʃ ʃˈɪft."
+        },
+        {
+          "id": "ex_life_24_05",
+          "sentence": "My first job taught me how to work with customers during busy shifts.",
+          "target": "first job",
+          "ipa": "maɪ fˈɜːst dʒˈɑːb tˈɔːt mˌiː hˌaʊ tə wˈɜːk wɪð kˈʌstəmɚz dˈʊɹɹɪŋ bˈɪzi ʃˈɪfts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɜːst dʒˈɑːb/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_asking_questions",
+  "text": "asking questions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_asking_questions",
+      "pos": "noun",
+      "definition": "Forming requests for information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_04",
+          "sentence": "When asking questions in an interview, start with one clear question before adding detail.",
+          "target": "asking questions",
+          "ipa": "wˌɛn ˈæskɪŋ kwˈɛstʃənz ɪn ɐn ˈɪntɚvjˌuː, stˈɑːɹt wɪð wˈʌn klˈɪɹ kwˈɛstʃən bᵻfˌɔːɹ ˈædɪŋ diːtˈeɪl."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæskɪŋ kwˈɛstʃənz/"
+}

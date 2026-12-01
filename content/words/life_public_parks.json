@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_public_parks",
+  "text": "public parks",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_public_parks",
+      "pos": "noun",
+      "definition": "Outdoor public areas set aside for recreation or enjoyment",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_03",
+          "sentence": "The town installed accessible benches in its public parks.",
+          "target": "public parks",
+          "ipa": "ðə tˈaʊn ɪnstˈɔːld æksˈɛsəbəl bˈɛntʃᵻz ɪn ɪts pˈʌblɪk pˈɑːɹks."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈʌblɪk pˈɑːɹks/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_cars",
+  "text": "cars",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cars",
+      "pos": "noun",
+      "definition": "Road vehicles, typically with four wheels, used to carry people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_10",
+          "sentence": "The cars queued behind the bus until it was safe to pass.",
+          "target": "cars",
+          "ipa": "ðə kˈɑːɹz kjˈuːd bᵻhˌaɪnd ðə bˈʌs ʌntˈɪl ɪt wʌz sˈeɪf tə pˈæs."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɑːɹz/"
+}

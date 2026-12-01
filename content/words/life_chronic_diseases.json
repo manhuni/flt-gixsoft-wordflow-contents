@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_chronic_diseases",
+  "text": "chronic diseases",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_chronic_diseases",
+      "pos": "noun",
+      "definition": "Diseases that persist over a long period",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_25_05",
+          "sentence": "People with chronic diseases may need to manage their symptoms over many years.",
+          "target": "chronic diseases",
+          "ipa": "pˈiːpəl wɪð kɹˈɑːnɪk dɪzˈiːzᵻz mˈeɪ nˈiːd tə mˈænɪdʒ ðɛɹ sˈɪmptəmz ˌoʊvɚ mˈɛni jˈɪɹz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹˈɑːnɪk dɪzˈiːzᵻz/"
+}

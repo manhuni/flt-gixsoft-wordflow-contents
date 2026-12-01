@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_managing_personal_finances",
+  "text": "managing personal finances",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_managing_personal_finances",
+      "pos": "noun",
+      "definition": "Organizing one's income, spending, savings, and debts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_19",
+          "sentence": "She started managing personal finances by recording what she earned and spent each week.",
+          "target": "managing personal finances",
+          "ipa": "ʃiː stˈɑːɹɾᵻd mˈænɪdʒɪŋ pˈɜːsənəl faɪnˈænsᵻz baɪ ɹᵻkˈɔːɹdɪŋ wʌt ʃiː ˈɜːnd ænd spˈɛnt ˈiːtʃ wˈiːk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈænɪdʒɪŋ pˈɜːsənəl faɪnˈænsᵻz/"
+}

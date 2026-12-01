@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_negotiation",
+  "text": "negotiation",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_negotiation",
+      "pos": "noun",
+      "definition": "Discussion aimed at reaching an agreement",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_22",
+          "sentence": "The negotiation covered delivery dates, costs, and what to do if a shipment was late.",
+          "target": "negotiation",
+          "ipa": "ðə nᵻɡˌoʊʃɪˈeɪʃən kˈʌvɚd dᵻlˈɪvɚɹi dˈeɪts, kˈɔsts, ænd wʌt tə dˈuː ɪf ɐ ʃˈɪpmənt wʌz lˈeɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nᵻɡˌoʊʃɪˈeɪʃən/"
+}

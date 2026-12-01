@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_preschool_activities",
+  "text": "preschool activities",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_preschool_activities",
+      "pos": "noun",
+      "definition": "Activities aimed at children's learning before primary school",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_02",
+          "sentence": "The schedule of preschool activities included painting, singing, and quiet reading.",
+          "target": "preschool activities",
+          "ipa": "ðə skˈɛdʒuːl ʌv pɹˈiːskuːl æktˈɪvᵻɾiz ɪŋklˈuːdᵻd pˈeɪntɪŋ, sˈɪŋɪŋ, ænd kwˈaɪət ɹˈiːdɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹˈiːskuːl æktˈɪvᵻɾiz/"
+}

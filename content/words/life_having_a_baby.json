@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_having_a_baby",
+  "text": "having a baby",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_having_a_baby",
+      "pos": "noun",
+      "definition": "Becoming a parent when a baby is born",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_12",
+          "sentence": "Before having a baby, the couple discussed how they would share nights and weekends.",
+          "target": "having a baby",
+          "ipa": "bᵻfˌɔːɹ hˌævɪŋ ɐ bˈeɪbi, ðə kˈʌpəl dɪskˈʌst hˌaʊ ðeɪ wʊd ʃˈɛɹ nˈaɪts ænd wˈiːkɛndz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/hˌævɪŋ ɐ bˈeɪbi/"
+}

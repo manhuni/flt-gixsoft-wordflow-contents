@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_charity_organizations",
+  "text": "charity organizations",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_charity_organizations",
+      "pos": "noun",
+      "definition": "Organizations that provide support or raise money for public benefit",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_20",
+          "sentence": "Local charity organizations shared information about where families could find donated supplies.",
+          "target": "charity organizations",
+          "ipa": "lˈoʊkəl tʃˈæɹᵻɾi ˌɔːɹɡɐnᵻzˈeɪʃənz ʃˈɛɹd ˌɪnfɚmˈeɪʃən ɐbˌaʊt wˌɛɹ fˈæmɪliz kʊd fˈaɪnd doʊnˈeɪɾᵻd səplˈaɪz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈæɹᵻɾi ˌɔːɹɡɐnᵻzˈeɪʃənz/"
+}

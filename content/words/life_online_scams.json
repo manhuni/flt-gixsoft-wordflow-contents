@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_online_scams",
+  "text": "online scams",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_online_scams",
+      "pos": "noun",
+      "definition": "Fraudulent schemes carried out over the internet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_19",
+          "sentence": "The bank warns customers about online scams that ask for an urgent transfer.",
+          "target": "online scams",
+          "ipa": "ðə bˈæŋk wˈɔːɹnz kˈʌstəmɚz ɐbˌaʊt ˈɑːnlaɪn skˈæmz ðæt ˈæsk fɚɹən ˈɜːdʒənt tɹˈænsfɜː."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːnlaɪn skˈæmz/"
+}

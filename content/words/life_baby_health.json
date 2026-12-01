@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_health",
+  "text": "baby health",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_health",
+      "pos": "noun",
+      "definition": "An infant's physical well-being and care",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_18",
+          "sentence": "The parents kept notes about feeding and sleep to discuss baby health at their next visit.",
+          "target": "baby health",
+          "ipa": "ðə pˈɛɹənts kˈɛpt nˈoʊts ɐbˌaʊt fˈiːdɪŋ ænd slˈiːp tə dɪskˈʌs bˈeɪbi hˈɛlθ æt ðɛɹ nˈɛkst vˈɪzɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi hˈɛlθ/"
+}

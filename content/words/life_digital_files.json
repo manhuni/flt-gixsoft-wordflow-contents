@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_digital_files",
+  "text": "digital files",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_digital_files",
+      "pos": "noun",
+      "definition": "Collections of digital content stored as individual items",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_15",
+          "sentence": "Sort your digital files by year so you can find older records later.",
+          "target": "digital files",
+          "ipa": "sˈɔːɹt jʊɹ dˈɪdʒɪɾəl fˈaɪlz baɪ jˈɪɹ sˌoʊ juː kæn fˈaɪnd ˈoʊldɚ ɹˈɛkɚdz lˈeɪɾɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɪdʒɪɾəl fˈaɪlz/"
+}

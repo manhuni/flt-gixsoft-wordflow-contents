@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_breastfeeding",
+  "text": "breastfeeding",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_breastfeeding",
+      "pos": "noun",
+      "definition": "Feeding a baby milk directly from the breast",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_08",
+          "sentence": "The new parent asked the nurse for private advice about breastfeeding.",
+          "target": "breastfeeding",
+          "ipa": "ðə nˈuː pˈɛɹənt ˈæskt ðə nˈɜːs fɔːɹ pɹˈaɪvət ɐdvˈaɪs ɐbˌaʊt bɹˈɛstfiːdɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹˈɛstfiːdɪŋ/"
+}

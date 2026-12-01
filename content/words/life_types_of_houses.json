@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_types_of_houses",
+  "text": "types of houses",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_08_housing_household"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_types_of_houses",
+      "pos": "noun",
+      "definition": "Different forms of houses, such as townhouses or detached homes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_08_01",
+          "sentence": "The brochure compares types of houses, including detached houses and terraced homes.",
+          "target": "types of houses",
+          "ipa": "ðə bɹoʊʃˈʊɹr kəmpˈɛɹz tˈaɪps ʌv hˈaʊzᵻz, ɪŋklˈuːdɪŋ dɪtˈætʃt hˈaʊzᵻz ænd tˈɛɹɪst hˈoʊmz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tˈaɪps ʌv hˈaʊzᵻz/"
+}

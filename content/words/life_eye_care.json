@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_eye_care",
+  "text": "eye care",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_eye_care",
+      "pos": "noun",
+      "definition": "Care and treatment to protect vision and eye health",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_23",
+          "sentence": "The library has a leaflet on eye care with words people might hear at an eye exam.",
+          "target": "eye care",
+          "ipa": "ðə lˈaɪbɹɛɹi hɐz ɐ lˈiːflɪt ˌɔn ˈaɪ kˈɛɹ wɪð wˈɜːdz pˈiːpəl mˌaɪt hˈɪɹ æɾ ɐn ˈaɪ ɛɡzˈæm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈaɪ kˈɛɹ/"
+}

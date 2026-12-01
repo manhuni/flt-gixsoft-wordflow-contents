@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_natural_disasters",
+  "text": "natural disasters",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_natural_disasters",
+      "pos": "noun",
+      "definition": "Severe harmful events resulting from natural processes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_26",
+          "sentence": "The council prepared a map of safe routes for residents during natural disasters.",
+          "target": "natural disasters",
+          "ipa": "ðə kˈaʊnsəl pɹɪpˈɛɹd ɐ mˈæp ʌv sˈeɪf ɹˈaʊts fɔːɹ ɹˈɛzᵻdənts dˈʊɹɹɪŋ nˈætʃɚɹəl dɪzˈæstɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/nˈætʃɚɹəl dɪzˈæstɚz/"
+}

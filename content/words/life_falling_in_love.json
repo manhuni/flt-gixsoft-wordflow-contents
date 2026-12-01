@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_falling_in_love",
+  "text": "falling in love",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_falling_in_love",
+      "pos": "noun",
+      "definition": "Beginning to feel strong romantic affection for someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_08",
+          "sentence": "In the novel, falling in love happens slowly as the two characters get to know each other.",
+          "target": "falling in love",
+          "ipa": "ɪnðə nˈɑːvəl, fˈɔːlɪŋ ɪn lˈʌv hˈæpənz slˈoʊli æz ðə tˈuː kˈæɹɪktɚz ɡɛt tə nˈoʊ ˈiːtʃ ˈʌðɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɔːlɪŋ ɪn lˈʌv/"
+}

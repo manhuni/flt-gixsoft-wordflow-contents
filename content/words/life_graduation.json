@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_graduation",
+  "text": "graduation",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_graduation",
+      "pos": "noun",
+      "definition": "Completion of a program of study or the ceremony marking it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_08",
+          "sentence": "He invited both grandparents to his graduation ceremony in June.",
+          "target": "graduation",
+          "ipa": "hiː ɪnvˈaɪɾᵻd bˈoʊθ ɡɹˈændpɛɹənts tə hɪz ɡɹˌædʒuːˈeɪʃən sˈɛɹᵻməni ɪn dʒˈuːn."
+        },
+        {
+          "id": "ex_life_24_04",
+          "sentence": "After graduation, we met our teachers again to thank them.",
+          "target": "graduation",
+          "ipa": "ˈæftɚ ɡɹˌædʒuːˈeɪʃən, wiː mˈɛt ˌaʊɚ tˈiːtʃɚz ɐɡˈɛn tə θˈæŋk ðˌɛm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˌædʒuːˈeɪʃən/"
+}

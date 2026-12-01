@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_freelancing",
+  "text": "freelancing",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_freelancing",
+      "pos": "noun",
+      "definition": "Working independently for clients on separate assignments",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_24",
+          "sentence": "She started freelancing after a friend asked her to design a website.",
+          "target": "freelancing",
+          "ipa": "ʃiː stˈɑːɹɾᵻd fɹˈiːlænsɪŋ ˈæftɚɹ ɐ fɹˈɛnd ˈæskt hɜː tə dɪzˈaɪn ɐ wˈɛbsaɪt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹˈiːlænsɪŋ/"
+}

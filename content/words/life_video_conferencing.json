@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_video_conferencing",
+  "text": "video conferencing",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_17_technology_digital_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_video_conferencing",
+      "pos": "noun",
+      "definition": "Holding meetings with live video and audio over a network",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_17_13",
+          "sentence": "During video conferencing, mute your microphone if you are in a noisy room.",
+          "target": "video conferencing",
+          "ipa": "dˈʊɹɹɪŋ vˈɪdɪoʊ kˈɑːnfɹənsɪŋ, mjˈuːt jʊɹ mˈaɪkɹəfˌoʊn ɪf juː ɑːɹ ɪn ɐ nˈɔɪzi ɹˈuːm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/vˈɪdɪoʊ kˈɑːnfɹənsɪŋ/"
+}

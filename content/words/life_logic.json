@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_logic",
+  "text": "logic",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_19_science_knowledge"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_logic",
+      "pos": "noun",
+      "definition": "Principles that determine whether reasoning is valid",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_19_21",
+          "sentence": "The logic exercise asked which conclusions followed from the information given.",
+          "target": "logic",
+          "ipa": "ðə lˈɑːdʒɪk ˈɛksɚsˌaɪz ˈæskt wˌɪtʃ kəŋklˈuːʒənz fˈɑːloʊd fɹʌmðɪ ˌɪnfɚmˈeɪʃən ɡˈɪvən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/lˈɑːdʒɪk/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_exploring_the_environment",
+  "text": "exploring the environment",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_02_toddlerhood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_exploring_the_environment",
+      "pos": "noun",
+      "definition": "Investigating the places and objects around oneself",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_02_20",
+          "sentence": "The class found smooth stones and rough bark while exploring the environment in the garden.",
+          "target": "exploring the environment",
+          "ipa": "ðə klˈæs fˈaʊnd smˈuːð stˈoʊnz ænd ɹˈʌf bˈɑːɹk wˌaɪl ɛksplˈɔːɹɪŋ ðɪ ɛnvˈaɪɹənmənt ɪnðə ɡˈɑːɹdən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛksplˈɔːɹɪŋ ðɪ ɛnvˈaɪɹənmənt/"
+}

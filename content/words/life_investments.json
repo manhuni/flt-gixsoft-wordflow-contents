@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_investments",
+  "text": "investments",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_investments",
+      "pos": "noun",
+      "definition": "Assets bought with the expectation of future income or growth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_16",
+          "sentence": "They read about different investments before discussing how much risk each carried.",
+          "target": "investments",
+          "ipa": "ðeɪ ɹˈiːd ɐbˌaʊt dˈɪfɹənt ɪnvˈɛstmənts bᵻfˌɔːɹ dɪskˈʌsɪŋ hˌaʊ mˈʌtʃ ɹˈɪsk ˈiːtʃ kˈæɹid."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnvˈɛstmənts/"
+}

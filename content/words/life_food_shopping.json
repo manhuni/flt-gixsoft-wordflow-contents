@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_food_shopping",
+  "text": "food shopping",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_food_shopping",
+      "pos": "noun",
+      "definition": "Buying food from a shop, market, or online seller",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_21",
+          "sentence": "A list helped her avoid buying more than she needed during food shopping.",
+          "target": "food shopping",
+          "ipa": "ɐ lˈɪst hˈɛlpt hɜːɹ ɐvˈɔɪd bˈaɪɪŋ mˈɔːɹ ðɐn ʃiː nˈiːdᵻd dˈʊɹɹɪŋ fˈuːd ʃˈɑːpɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈuːd ʃˈɑːpɪŋ/"
+}

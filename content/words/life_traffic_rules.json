@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_traffic_rules",
+  "text": "traffic rules",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_15_transportation_traffic"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_traffic_rules",
+      "pos": "noun",
+      "definition": "Requirements for the safe and orderly use of roads",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_15_05",
+          "sentence": "We reviewed the traffic rules before teaching our visitor to cycle in town.",
+          "target": "traffic rules",
+          "ipa": "wiː ɹᵻvjˈuːd ðə tɹˈæfɪk ɹˈuːlz bᵻfˌɔːɹ tˈiːtʃɪŋ ˌaʊɚ vˈɪzɪɾɚ tə sˈaɪkəl ɪn tˈaʊn."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹˈæfɪk ɹˈuːlz/"
+}

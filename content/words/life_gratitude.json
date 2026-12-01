@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_gratitude",
+  "text": "gratitude",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_14_communication_social_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_gratitude",
+      "pos": "noun",
+      "definition": "A feeling or expression of thankfulness",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_14_17",
+          "sentence": "He expressed his gratitude in a note to the neighbors who had brought over dinner.",
+          "target": "gratitude",
+          "ipa": "hiː ɛkspɹˈɛst hɪz ɡɹˈæɾɪtˌuːd ɪn ɐ nˈoʊt tə ðə nˈeɪbɚz hˌuː hæd bɹˈɔːt ˌoʊvɚ dˈɪnɚ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹˈæɾɪtˌuːd/"
+}

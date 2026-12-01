@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_financial_problems",
+  "text": "financial problems",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_financial_problems",
+      "pos": "noun",
+      "definition": "Difficulties involving money, spending, or debt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_20",
+          "sentence": "After running into financial problems, they asked for time to discuss how to repay their debts.",
+          "target": "financial problems",
+          "ipa": "ˈæftɚ ɹˈʌnɪŋ ˌɪntʊ faɪnˈænʃəl pɹˈɑːbləmz, ðeɪ ˈæskt fɔːɹ tˈaɪm tə dɪskˈʌs hˌaʊ tə ɹᵻpˈeɪ ðɛɹ dˈɛts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/faɪnˈænʃəl pɹˈɑːbləmz/"
+}

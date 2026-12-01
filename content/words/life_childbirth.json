@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_childbirth",
+  "text": "childbirth",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_childbirth",
+      "pos": "noun",
+      "definition": "The process of giving birth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_03",
+          "sentence": "At the prenatal class, two parents asked what they should bring to the hospital for childbirth.",
+          "target": "childbirth",
+          "ipa": "æt ðə pɹɪnˈeɪɾəl klˈæs, tˈuː pˈɛɹənts ˈæskt wʌt ðeɪ ʃˌʊd bɹˈɪŋ tə ðə hˈɑːspɪɾəl fɔːɹ tʃˈaɪldbɜːθ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈaɪldbɜːθ/"
+}

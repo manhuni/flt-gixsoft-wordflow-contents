@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_arts_and_crafts",
+  "text": "arts and crafts",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_03_preschool"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_arts_and_crafts",
+      "pos": "noun",
+      "definition": "Activities that involve making or decorating things by hand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_03_12",
+          "sentence": "The children made paper animals during arts and crafts.",
+          "target": "arts and crafts",
+          "ipa": "ðə tʃˈɪldɹən mˌeɪd pˈeɪpɚɹ ˈænɪməlz dˈʊɹɹɪŋ ˈɑːɹts ænd kɹˈæfts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːɹts ænd kɹˈæfts/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_debt_management",
+  "text": "debt management",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_debt_management",
+      "pos": "noun",
+      "definition": "Organizing and reducing the money one owes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_14",
+          "sentence": "The library’s debt management workshop covered words like balance, due date, and repayment.",
+          "target": "debt management",
+          "ipa": "ðə lˈaɪbɹɛɹiz dˈɛt mˈænɪdʒmənt wˈɜːkʃɑːp kˈʌvɚd wˈɜːdz lˈaɪk bˈæləns, dˈuː dˈeɪt, ænd ɹᵻpˈeɪmənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dˈɛt mˈænɪdʒmənt/"
+}

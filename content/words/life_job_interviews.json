@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_job_interviews",
+  "text": "job interviews",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood",
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_job_interviews",
+      "pos": "noun",
+      "definition": "Meetings in which employers assess candidates for a job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_12",
+          "sentence": "For job interviews, he practiced explaining what he had learned from volunteering.",
+          "target": "job interviews",
+          "ipa": "fɔːɹ dʒˈɑːb ˈɪntɚvjˌuːz, hiː pɹˈæktɪst ɛksplˈeɪnɪŋ wʌt hiː hæd lˈɜːnd fɹʌm vˌɑːləntˈɪɹɪŋ."
+        },
+        {
+          "id": "ex_life_11_06",
+          "sentence": "During job interviews, she explained how she handled a difficult shift.",
+          "target": "job interviews",
+          "ipa": "dˈʊɹɹɪŋ dʒˈɑːb ˈɪntɚvjˌuːz, ʃiː ɛksplˈeɪnd hˌaʊ ʃiː hˈændəld ɐ dˈɪfɪkəlt ʃˈɪft."
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒˈɑːb ˈɪntɚvjˌuːz/"
+}

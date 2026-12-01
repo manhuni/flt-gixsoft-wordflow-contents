@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_substance_abuse_awareness",
+  "text": "substance abuse awareness",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_substance_abuse_awareness",
+      "pos": "noun",
+      "definition": "Understanding risks and signs of harmful substance use",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_24",
+          "sentence": "The substance abuse awareness workshop discussed the words dependence, recovery, and support.",
+          "target": "substance abuse awareness",
+          "ipa": "ðə sˈʌbstəns ɐbjˈuːs ɐwˈɛɹnəs wˈɜːkʃɑːp dɪskˈʌst ðə wˈɜːdz dᵻpˈɛndəns, ɹᵻkˈʌvɚɹi, ænd səpˈɔːɹt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈʌbstəns ɐbjˈuːs ɐwˈɛɹnəs/"
+}

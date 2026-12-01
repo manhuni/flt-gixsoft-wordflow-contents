@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_baby_body_parts",
+  "text": "baby body parts",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_01_birth_infancy"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_baby_body_parts",
+      "pos": "noun",
+      "definition": "The physical features of an infant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_01_05",
+          "sentence": "The picture book teaches baby body parts with drawings of little hands, feet, and noses.",
+          "target": "baby body parts",
+          "ipa": "ðə pˈɪktʃɚ bˈʊk tˈiːtʃᵻz bˈeɪbi bˈɑːdi pˈɑːɹts wɪð dɹˈɔːɪŋz ʌv lˈɪɾəl hˈændz, fˈiːt, ænd nˈoʊzᵻz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈeɪbi bˈɑːdi pˈɑːɹts/"
+}

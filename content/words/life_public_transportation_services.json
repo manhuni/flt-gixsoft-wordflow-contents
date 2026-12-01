@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_public_transportation_services",
+  "text": "public transportation services",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_23_community_public_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_public_transportation_services",
+      "pos": "noun",
+      "definition": "Shared passenger services provided for the public",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_23_13",
+          "sentence": "The town extended its public transportation services to run later on weekends.",
+          "target": "public transportation services",
+          "ipa": "ðə tˈaʊn ɛkstˈɛndᵻd ɪts pˈʌblɪk tɹænspɔːɹtˈeɪʃən sˈɜːvɪsᵻz tə ɹˈʌn lˈeɪɾɚɹ ˌɔn wˈiːkɛndz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈʌblɪk tɹænspɔːɹtˈeɪʃən sˈɜːvɪsᵻz/"
+}

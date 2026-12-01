@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_adoption",
+  "text": "adoption",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_adoption",
+      "pos": "noun",
+      "definition": "Becoming a child's legally recognized parent through a formal process",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_23",
+          "sentence": "Before the adoption was complete, the family met with a social worker to ask about the next steps.",
+          "target": "adoption",
+          "ipa": "bᵻfˌɔːɹ ðɪ ɐdˈɑːpʃən wʌz kəmplˈiːt, ðə fˈæmɪli mˈɛt wɪð ɐ sˈoʊʃəl wˈɜːkɚ tʊ ˈæsk ɐbˌaʊt ðə nˈɛkst stˈɛps."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɐdˈɑːpʃən/"
+}

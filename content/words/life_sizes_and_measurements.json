@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_sizes_and_measurements",
+  "text": "sizes and measurements",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_13_shopping_consumer_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_sizes_and_measurements",
+      "pos": "noun",
+      "definition": "Dimensions and standard labels for how large things are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_13_09",
+          "sentence": "The size chart lists sizes and measurements in inches and centimeters.",
+          "target": "sizes and measurements",
+          "ipa": "ðə sˈaɪz tʃˈɑːɹt lˈɪsts sˈaɪzᵻz ænd mˈɛʒɚmənts ɪn ˈɪntʃᵻz ænd sˈɛntɪmˌiːɾɚz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈaɪzᵻz ænd mˈɛʒɚmənts/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_office_environment",
+  "text": "office environment",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_11_work_career"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_office_environment",
+      "pos": "noun",
+      "definition": "The physical and social conditions in an office",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_11_11",
+          "sentence": "The company changed its office environment by adding a quiet room and more shared desks.",
+          "target": "office environment",
+          "ipa": "ðə kˈʌmpəni tʃˈeɪndʒd ɪts ˈɑːfɪs ɛnvˈaɪɹənmənt baɪ ˈædɪŋ ɐ kwˈaɪət ɹˈuːm ænd mˈɔːɹ ʃˈɛɹd dˈɛsks."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑːfɪs ɛnvˈaɪɹənmənt/"
+}

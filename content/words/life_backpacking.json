@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_backpacking",
+  "text": "backpacking",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_16_travel_tourism"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_backpacking",
+      "pos": "noun",
+      "definition": "Traveling with essentials carried in a backpack",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_16_23",
+          "sentence": "For backpacking, she picked a small bag and packed clothes she could wash by hand.",
+          "target": "backpacking",
+          "ipa": "fɔːɹ bˈækpækɪŋ, ʃiː pˈɪkt ɐ smˈɔːl bˈæɡ ænd pˈækt klˈoʊðz ʃiː kʊd wˈɑːʃ baɪ hˈænd."
+        }
+      ]
+    }
+  ],
+  "ipa": "/bˈækpækɪŋ/"
+}

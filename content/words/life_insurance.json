@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_insurance",
+  "text": "insurance",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_12_money_finance"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_insurance",
+      "pos": "noun",
+      "definition": "An agreement providing financial protection against specified losses",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_12_20",
+          "sentence": "She read the insurance policy closely to find out when she could make a claim.",
+          "target": "insurance",
+          "ipa": "ʃiː ɹˈiːd ðɪ ɪnʃˈʊɹɹəns pˈɑːlɪsi klˈoʊsli tə fˈaɪnd ˈaʊt wɛn ʃiː kʊd mˌeɪk ɐ klˈeɪm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnʃˈʊɹɹəns/"
+}

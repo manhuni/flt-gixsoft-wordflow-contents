@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_seasons",
+  "text": "seasons",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_18_nature_environment"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_seasons",
+      "pos": "noun",
+      "definition": "Parts of the year marked by recurring weather or daylight changes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_18_17",
+          "sentence": "The seasons affect which crops the farm can grow.",
+          "target": "seasons",
+          "ipa": "ðə sˈiːzənz ɐfˈɛkt wˌɪtʃ kɹˈɑːps ðə fˈɑːɹm kæn ɡɹˈoʊ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈiːzənz/"
+}

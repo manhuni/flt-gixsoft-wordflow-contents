@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_cooking_for_yourself",
+  "text": "cooking for yourself",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_cooking_for_yourself",
+      "pos": "noun",
+      "definition": "Preparing meals for one's own use",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_18",
+          "sentence": "A list of inexpensive recipes helped with cooking for yourself between classes.",
+          "target": "cooking for yourself",
+          "ipa": "ɐ lˈɪst ʌv ˌɪnɛkspˈɛnsɪv ɹˈɛsᵻpˌiːz hˈɛlpt wɪð kˈʊkɪŋ fɔːɹ jɔːɹsˈɛlf bᵻtwˌiːn klˈæsᵻz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈʊkɪŋ fɔːɹ jɔːɹsˈɛlf/"
+}

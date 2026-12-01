@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_pain_and_discomfort",
+  "text": "pain and discomfort",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_10_health_medicine"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_pain_and_discomfort",
+      "pos": "noun",
+      "definition": "Physical suffering or an unpleasant bodily feeling",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_10_11",
+          "sentence": "The form has a space to describe any pain and discomfort you feel during your usual activities.",
+          "target": "pain and discomfort",
+          "ipa": "ðə fˈɔːɹm hɐz ɐ spˈeɪs tə dᵻskɹˈaɪb ˌɛni pˈeɪn ænd dɪskˈʌmfɚt juː fˈiːl dˈʊɹɹɪŋ jʊɹ jˈuːʒuːəl æktˈɪvᵻɾiz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/pˈeɪn ænd dɪskˈʌmfɚt/"
+}

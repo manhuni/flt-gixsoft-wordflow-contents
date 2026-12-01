@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_marriage",
+  "text": "marriage",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_marriage",
+      "pos": "noun",
+      "definition": "A socially or legally recognized union between partners",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_07",
+          "sentence": "They wanted to discuss money and work before making a commitment to marriage.",
+          "target": "marriage",
+          "ipa": "ðeɪ wˈɔntᵻd tə dɪskˈʌs mˈʌni ænd wˈɜːk bᵻfˌɔːɹ mˌeɪkɪŋ ɐ kəmˈɪtmənt tə mˈæɹɪdʒ."
+        },
+        {
+          "id": "ex_life_24_10",
+          "sentence": "After their marriage, they took a few days away to visit relatives.",
+          "target": "marriage",
+          "ipa": "ˈæftɚ ðɛɹ mˈæɹɪdʒ, ðeɪ tˈʊk ɐ fjˈuː dˈeɪz ɐwˈeɪ tə vˈɪzɪt ɹˈɛlətˌɪvz."
+        }
+      ]
+    }
+  ],
+  "ipa": "/mˈæɹɪdʒ/"
+}

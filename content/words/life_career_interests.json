@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_career_interests",
+  "text": "career interests",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_career_interests",
+      "pos": "noun",
+      "definition": "Kinds of work a person wants to learn about or pursue",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_15",
+          "sentence": "The adviser asked about her career interests before suggesting a visit to a design studio.",
+          "target": "career interests",
+          "ipa": "ðɪ ɐdvˈaɪzɚɹ ˈæskt ɐbˌaʊt hɜː kɚɹˈɪɹ ˈɪntɹɛsts bᵻfˌɔːɹ sədʒˈɛstɪŋ ɐ vˈɪzɪt tʊ ɐ dɪzˈaɪn stˈuːdɪˌoʊ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɚɹˈɪɹ ˈɪntɹɛsts/"
+}

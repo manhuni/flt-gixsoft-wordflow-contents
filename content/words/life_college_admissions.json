@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_college_admissions",
+  "text": "college admissions",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_06_young_adulthood"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_college_admissions",
+      "pos": "noun",
+      "definition": "The process by which colleges select and admit students",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_06_02",
+          "sentence": "The information page on college admissions listed application deadlines and required documents.",
+          "target": "college admissions",
+          "ipa": "ðɪ ˌɪnfɚmˈeɪʃən pˈeɪdʒ ˌɔn kˈɑːlɪdʒ ɐdmˈɪʃənz lˈɪstᵻd ˌæplɪkˈeɪʃən dˈɛdlaɪnz ænd ɹᵻkwˈaɪɚd dˈɑːkjuːmənts."
+        }
+      ]
+    }
+  ],
+  "ipa": "/kˈɑːlɪdʒ ɐdmˈɪʃənz/"
+}

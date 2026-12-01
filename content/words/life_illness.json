@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_illness",
+  "text": "illness",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_illness",
+      "pos": "noun",
+      "definition": "A condition of poor health or the experience of having it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_18",
+          "sentence": "Her illness meant she had to cancel the trip and rest at home.",
+          "target": "illness",
+          "ipa": "hɜːɹ ˈɪlnəs mˈɛnt ʃiː hædtə kˈænsəl ðə tɹˈɪp ænd ɹˈɛst æt hˈoʊm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪlnəs/"
+}

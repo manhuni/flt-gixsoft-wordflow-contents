@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_physical_changes",
+  "text": "physical changes",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_05_adolescence",
+    "topic_life_25_aging_later_life"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_physical_changes",
+      "pos": "noun",
+      "definition": "Changes in the body's appearance or functioning",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_05_02",
+          "sentence": "The article describes physical changes such as getting taller and developing a deeper voice.",
+          "target": "physical changes",
+          "ipa": "ðɪ ˈɑːɹɾɪkəl dᵻskɹˈaɪbz fˈɪzɪkəl tʃˈeɪndʒᵻz sˈʌtʃ ɐz ɡˌɛɾɪŋ tˈɔːlɚ ænd dɪvˈɛləpɪŋ ɐ dˈiːpɚ vˈɔɪs."
+        },
+        {
+          "id": "ex_life_25_02",
+          "sentence": "Some physical changes develop gradually and become more noticeable over time.",
+          "target": "physical changes",
+          "ipa": "sˌʌm fˈɪzɪkəl tʃˈeɪndʒᵻz dɪvˈɛləp ɡɹˈædʒuːəli ænd bɪkˌʌm mˈɔːɹ nˈoʊɾɪsəbəl ˌoʊvɚ tˈaɪm."
+        }
+      ]
+    }
+  ],
+  "ipa": "/fˈɪzɪkəl tʃˈeɪndʒᵻz/"
+}

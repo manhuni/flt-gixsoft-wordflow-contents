@@ -1,0 +1,36 @@
+{
+  "id": "lx_life_engagement",
+  "text": "engagement",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_07_family_marriage",
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_engagement",
+      "pos": "noun",
+      "definition": "An agreement to get married",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_07_08",
+          "sentence": "Their families heard about the engagement over dinner on Saturday.",
+          "target": "engagement",
+          "ipa": "ðɛɹ fˈæmɪliz hˈɜːd ɐbˌaʊt ðɪ ɛŋɡˈeɪdʒmənt ˌoʊvɚ dˈɪnɚɹ ˌɔn sˈæɾɚdˌeɪ."
+        },
+        {
+          "id": "ex_life_24_09",
+          "sentence": "They told both families about their engagement before making any public announcement.",
+          "target": "engagement",
+          "ipa": "ðeɪ tˈoʊld bˈoʊθ fˈæmɪliz ɐbˌaʊt ðɛɹ ɛŋɡˈeɪdʒmənt bᵻfˌɔːɹ mˌeɪkɪŋ ˌɛni pˈʌblɪk ɐnˈaʊnsmənt."
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛŋɡˈeɪdʒmənt/"
+}

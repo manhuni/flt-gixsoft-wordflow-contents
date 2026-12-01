@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_seafood",
+  "text": "seafood",
+  "type": "WORD",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_09_food_nutrition"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_seafood",
+      "pos": "noun",
+      "definition": "Fish and other edible animals from the sea",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_09_04",
+          "sentence": "The restaurant received fresh seafood from the harbor every morning.",
+          "target": "seafood",
+          "ipa": "ðə ɹˈɛstɹɑːnt ɹᵻsˈiːvd fɹˈɛʃ sˈiːfuːd fɹʌmðə hˈɑːɹbɚɹ ˈɛvɹi mˈɔːɹnɪŋ."
+        }
+      ]
+    }
+  ],
+  "ipa": "/sˈiːfuːd/"
+}

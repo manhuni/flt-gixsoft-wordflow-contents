@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_changing_careers",
+  "text": "changing careers",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_24_life_events"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_changing_careers",
+      "pos": "noun",
+      "definition": "Moving from one kind of work or profession to a different one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_24_15",
+          "sentence": "For someone changing careers, a short course can be a way to test a new line of work.",
+          "target": "changing careers",
+          "ipa": "fɔːɹ sˈʌmwʌn tʃˈeɪndʒɪŋ kɚɹˈɪɹz, ɐ ʃˈɔːɹt kˈɔːɹs kæn biː ɐ wˈeɪ tə tˈɛst ɐ nˈuː lˈaɪn ʌv wˈɜːk."
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃˈeɪndʒɪŋ kɚɹˈɪɹz/"
+}

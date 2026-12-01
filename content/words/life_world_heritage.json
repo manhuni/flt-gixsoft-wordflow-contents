@@ -1,0 +1,29 @@
+{
+  "id": "lx_life_world_heritage",
+  "text": "world heritage",
+  "type": "PHRASE",
+  "frequency": 180,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_20_culture_history"
+  ],
+  "senses": [
+    {
+      "id": "sn_life_world_heritage",
+      "pos": "noun",
+      "definition": "Places and cultural or natural treasures recognized as valuable to humanity",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_life_20_20",
+          "sentence": "The museum's world heritage display explains why some landmarks receive international protection.",
+          "target": "world heritage",
+          "ipa": "ðə mjuːzˈiəmz wˈɜːld hˈɛɹɪɾɪdʒ dɪsplˈeɪ ɛksplˈeɪnz wˌaɪ sˌʌm lˈændmɑːɹks ɹᵻsˈiːv ˌɪntɚnˈæʃənəl pɹətˈɛkʃən."
+        }
+      ]
+    }
+  ],
+  "ipa": "/wˈɜːld hˈɛɹɪɾɪdʒ/"
+}
