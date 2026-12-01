@@ -29,6 +29,12 @@
           "sentence": "Store the leftovers in a covered container.",
           "target": "leftovers",
           "cefr": "A2"
+        },
+        {
+          "id": "ex_context_19_leftovers_22",
+          "sentence": "Household note: The leftovers from dinner are in the shallow container on the middle shelf. There is enough for two lunches if you add some bread or rice.\n\nThe container with the blue lid holds the dressing. Pack it separately so the salad stays crisp until lunchtime.",
+          "target": "leftovers",
+          "cefr": "A2"
         }
       ]
     }

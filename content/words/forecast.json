@@ -29,6 +29,12 @@
           "sentence": "Check the forecast before setting out.",
           "target": "forecast",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_forecast_26",
+          "sentence": "Park bulletin: The afternoon forecast calls for strong winds and showers. Outdoor events will go ahead in the morning, and the organizers will review conditions at noon.\n\nIf a session moves indoors, check the notice board for the room number. Staff will also post the new location in the event schedule.",
+          "target": "forecast",
+          "cefr": "B1"
         }
       ]
     }

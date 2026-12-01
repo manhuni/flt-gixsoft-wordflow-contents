@@ -29,6 +29,12 @@
           "sentence": "We asked for feedback before we changed the plan.",
           "target": "feedback",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_feedback_5",
+          "sentence": "Workshop note: Give feedback on one specific choice the speaker made, such as the order of the slides or how they introduced the topic.\n\nStart by explaining what you noticed. Then suggest one change the speaker could try instead of listing everything that could be improved.",
+          "target": "feedback",
+          "cefr": "B1"
         }
       ]
     }

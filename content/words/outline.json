@@ -29,6 +29,12 @@
           "sentence": "The outline shows what each section will cover.",
           "target": "outline",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_outline_11",
+          "sentence": "Writing guide: Make an outline after reading the assignment question. Put your main answer at the top, then write a short heading for each point you need to explain.\n\nUnder each heading, add an example or a source. If two headings make the same point, combine them before writing a draft.",
+          "target": "outline",
+          "cefr": "B1"
         }
       ]
     }

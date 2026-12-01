@@ -28,6 +28,12 @@
           "sentence": "The shop sent a digital receipt after I paid.",
           "target": "receipt",
           "cefr": "A2"
+        },
+        {
+          "id": "ex_context_19_receipt_8",
+          "sentence": "Store notice: Please keep your receipt if you want to exchange an item. For an online order, you can show the confirmation email on your phone.\n\nThe service desk will check the purchase date and explain which options apply. Original payment details may be needed for a refund.",
+          "target": "receipt",
+          "cefr": "A2"
         }
       ]
     }

@@ -29,6 +29,12 @@
           "sentence": "They commute together when their shifts start at the same time.",
           "target": "commute",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_commute_6",
+          "sentence": "Travel diary: I commute by bus because parking near the office is limited. On days when I start early, I walk to the station and catch the first service.\n\nThis month I am trying a later bus on Fridays. It gives me time to have breakfast before leaving.",
+          "target": "commute",
+          "cefr": "B1"
         }
       ]
     },
@@ -50,6 +56,12 @@
         {
           "id": "ex_commute_2_2",
           "sentence": "I read during my commute.",
+          "target": "commute",
+          "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_commute_7",
+          "sentence": "Staff survey: How long is your usual commute from home to your main workplace? Count the time spent walking to a stop and waiting for a connection.\n\nIf your schedule varies, answer for the journey you made most often last month.",
           "target": "commute",
           "cefr": "B1"
         }

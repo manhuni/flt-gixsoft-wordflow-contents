@@ -29,6 +29,12 @@
           "sentence": "I canceled my subscription before the free trial ended.",
           "target": "subscription",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_subscription_10",
+          "sentence": "Account email: Your subscription ends next Monday. Download any files you want to keep before the end date.\n\nIf you renew, your saved preferences will still be available. If you choose the free plan, you can continue using the features included in that plan.",
+          "target": "subscription",
+          "cefr": "B1"
         }
       ]
     }

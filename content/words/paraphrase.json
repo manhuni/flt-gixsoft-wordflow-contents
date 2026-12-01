@@ -28,6 +28,12 @@
           "sentence": "We can paraphrase the argument and cite its source.",
           "target": "paraphrase",
           "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_paraphrase_13",
+          "sentence": "Study handout: Read the paragraph, then close the article and paraphrase the main idea in your own words. Check that you have kept the original meaning and avoided adding your opinion.\n\nIf you use the idea in an assignment, cite the source. Changing the wording does not change where the idea came from.",
+          "target": "paraphrase",
+          "cefr": "B2"
         }
       ]
     }

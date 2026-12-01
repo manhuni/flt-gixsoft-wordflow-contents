@@ -28,6 +28,12 @@
           "sentence": "During the layover, I found a quiet place to read.",
           "target": "layover",
           "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_layover_14",
+          "sentence": "Travel note: The first flight arrives at the far end of the terminal, and we have a short layover. Check the departure screen as soon as we enter the building.\n\nIf the second gate is nearby, there may be time to refill our water bottles. If the gate has changed, go there before stopping.",
+          "target": "layover",
+          "cefr": "B2"
         }
       ]
     }

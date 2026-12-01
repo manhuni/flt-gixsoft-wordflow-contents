@@ -28,6 +28,12 @@
           "sentence": "Farmers changed how they used water during the drought.",
           "target": "drought",
           "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_drought_28",
+          "sentence": "Library newsletter: During the drought, several ponds in the nature reserve became smaller. The reserve team started recording water levels every week to track the changes.\n\nVisitors can still use the main trail, but the paths around nesting areas may close. Check the updated map at the entrance before walking.",
+          "target": "drought",
+          "cefr": "B2"
         }
       ]
     }

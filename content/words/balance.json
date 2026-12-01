@@ -53,6 +53,12 @@
           "sentence": "Practicing on one foot can improve your balance.",
           "target": "balance",
           "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_balance_24",
+          "sentence": "Movement class notes: Stand beside a chair while you practice keeping your balance. Shift your weight onto one foot and keep a hand near the back of the chair.\n\nPut both feet down if you feel unsteady. Start with a few short attempts and stop if the exercise feels uncomfortable.",
+          "target": "balance",
+          "cefr": "B2"
         }
       ]
     }

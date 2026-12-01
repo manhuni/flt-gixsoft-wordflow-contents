@@ -29,6 +29,12 @@
           "sentence": "The leaves will break down into compost.",
           "target": "compost",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_compost_27",
+          "sentence": "Garden guide: Mix the compost into the soil before planting the new seedlings. Break up large lumps and spread the material evenly across the bed.\n\nKeep some of the finished material in a covered bin for later. Put fresh plant scraps in the separate pile that is still breaking down.",
+          "target": "compost",
+          "cefr": "B1"
         }
       ]
     }

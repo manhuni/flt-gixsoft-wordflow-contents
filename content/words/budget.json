@@ -32,6 +32,12 @@
           "sentence": "We set aside a small budget for tools.",
           "target": "budget",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_budget_9",
+          "sentence": "Planning worksheet: Start the monthly budget with expenses you expect every month, such as housing and transport. Set aside a separate amount for costs that occur occasionally.\n\nAt the end of the month, compare the plan with what you spent. Adjust categories that turned out to be unrealistic.",
+          "target": "budget",
+          "cefr": "B1"
         }
       ]
     }

@@ -28,6 +28,12 @@
           "sentence": "The exercise helps learners develop empathy.",
           "target": "empathy",
           "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_empathy_25",
+          "sentence": "Conversation guide: Show empathy by letting the other person finish their story before offering a solution. You can ask what felt most difficult and check whether you understood their concern.\n\nIf they want help, ask what kind would be useful. They may want practical advice, or they may simply want someone to listen.",
+          "target": "empathy",
+          "cefr": "B2"
         }
       ]
     }

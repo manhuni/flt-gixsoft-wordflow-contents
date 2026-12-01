@@ -28,6 +28,12 @@
           "sentence": "Birds called from the canopy above us.",
           "target": "canopy",
           "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_canopy_29",
+          "sentence": "Trail guide: Look up as you enter the forest. The canopy is dense here, so little sunlight reaches the ground and the trail can remain damp after rain.\n\nAt the next clearing, compare the plants in direct sunlight with those growing under the trees. Note the differences in leaf size and ground cover.",
+          "target": "canopy",
+          "cefr": "B2"
         }
       ]
     }

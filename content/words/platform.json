@@ -30,6 +30,12 @@
           "sentence": "Passengers waited on the platform behind the line.",
           "target": "platform",
           "cefr": "A2"
+        },
+        {
+          "id": "ex_context_19_platform_15",
+          "sentence": "Station announcement: The evening train will leave from platform four today. Follow the signs through the underpass and wait behind the marked line.\n\nPassengers who need step-free access should use the lift beside the ticket office. Staff can help if the lift is out of service.",
+          "target": "platform",
+          "cefr": "A2"
         }
       ]
     },
@@ -51,6 +57,12 @@
         {
           "id": "ex_platform_2_2",
           "sentence": "The platform lets learners share their practice recordings.",
+          "target": "platform",
+          "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_platform_16",
+          "sentence": "Course email: The new learning platform combines the timetable, practice recordings, and assignment uploads. Sign in with the address you used to register for the course.\n\nOpen the sample assignment to check that uploads work. Contact the support desk if your course does not appear on the dashboard.",
           "target": "platform",
           "cefr": "B2"
         }

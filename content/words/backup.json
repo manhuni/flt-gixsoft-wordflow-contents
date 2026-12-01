@@ -28,6 +28,12 @@
           "sentence": "I restored the files from a backup.",
           "target": "backup",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_backup_17",
+          "sentence": "Support guide: Make a backup before moving your files to a new device. Keep a copy somewhere separate from the old device and check that it opens.\n\nAfter the move, compare a few folders with the originals. Wait until you have checked the important files before erasing anything.",
+          "target": "backup",
+          "cefr": "B1"
         }
       ]
     }

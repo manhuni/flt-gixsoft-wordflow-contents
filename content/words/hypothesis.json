@@ -28,6 +28,12 @@
           "sentence": "Collect more data before accepting the hypothesis.",
           "target": "hypothesis",
           "cefr": "B2"
+        },
+        {
+          "id": "ex_context_19_hypothesis_12",
+          "sentence": "Lab notebook: Our hypothesis was that seedlings closer to the window would grow faster. To test it, we planted the same seeds in identical pots and measured their height each Friday.\n\nWe kept the amount of water the same. We also recorded days when clouds reduced the light in the room.",
+          "target": "hypothesis",
+          "cefr": "B2"
         }
       ]
     }

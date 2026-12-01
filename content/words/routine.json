@@ -29,6 +29,12 @@
           "sentence": "A short walk became part of her daily routine.",
           "target": "routine",
           "cefr": "A2"
+        },
+        {
+          "id": "ex_context_19_routine_23",
+          "sentence": "Personal journal: My evening routine used to change every day, so I often forgot to prepare for the next morning. Now I pack my bag and put my keys by the door before I sit down to read.\n\nIt takes only a few minutes. On busy days, I do those two things and leave the rest for later.",
+          "target": "routine",
+          "cefr": "A2"
         }
       ]
     }

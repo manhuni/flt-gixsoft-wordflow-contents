@@ -29,6 +29,12 @@
           "sentence": "The sauce should simmer until it thickens.",
           "target": "simmer",
           "cefr": "B1"
+        },
+        {
+          "id": "ex_context_19_simmer_21",
+          "sentence": "Recipe note: When the soup begins to boil, turn the heat down and let it simmer. Look for small bubbles rising occasionally rather than a rolling boil.\n\nLeave the lid slightly open if you want the soup to thicken. Stir from time to time so vegetables do not stick to the bottom.",
+          "target": "simmer",
+          "cefr": "B1"
         }
       ]
     }
