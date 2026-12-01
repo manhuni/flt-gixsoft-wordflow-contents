@@ -23,13 +23,15 @@
           "id": "ex_shortcut_1_1",
           "sentence": "Use this shortcut to open the search box.",
           "target": "shortcut",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "jˈuːs ðɪs ʃˈɔːɹtkʌt tʊ ˈoʊpən ðə sˈɜːtʃ bˈɑːks"
         },
         {
           "id": "ex_shortcut_1_2",
           "sentence": "The shortcut copies the selected text.",
           "target": "shortcut",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə ʃˈɔːɹtkʌt kˈɑːpɪz ðə sᵻlˈɛktᵻd tˈɛkst"
         }
       ]
     },
@@ -46,13 +48,15 @@
           "id": "ex_shortcut_2_1",
           "sentence": "There is a shortcut through the park.",
           "target": "shortcut",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɛɹ ɪz ɐ ʃˈɔːɹtkʌt θɹuː ðə pˈɑːɹk"
         },
         {
           "id": "ex_shortcut_2_2",
           "sentence": "The shortcut saves us about ten minutes.",
           "target": "shortcut",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə ʃˈɔːɹtkʌt sˈeɪvz ˌʌs ɐbˌaʊt tˈɛn mˈɪnɪts"
         }
       ]
     }

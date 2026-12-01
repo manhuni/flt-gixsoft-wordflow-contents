@@ -25,13 +25,15 @@
           "id": "ex_postpone_1",
           "sentence": "They postponed the meeting until the next week.",
           "target": "postponed",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðeɪ poʊstpˈoʊnd ðə mˈiːɾɪŋ ʌntˈɪl ðə nˈɛkst wˈiːk"
         },
         {
           "id": "ex_postpone_2",
           "sentence": "Rain may postpone the flight to Vienna.",
           "target": "postpone",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ɹˈeɪn mˈeɪ poʊstpˈoʊn ðə flˈaɪt tə vɪˈɛnə"
         }
       ]
     }

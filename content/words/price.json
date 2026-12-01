@@ -23,13 +23,15 @@
           "id": "ex_price_1",
           "sentence": "The price is written under the picture.",
           "target": "price",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə pɹˈaɪs ɪz ɹˈɪʔn̩ ˌʌndɚ ðə pˈɪktʃɚ"
         },
         {
           "id": "ex_price_2",
           "sentence": "The price went up in the spring.",
           "target": "price",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə pɹˈaɪs wɛnt ˌʌp ɪnðə spɹˈɪŋ"
         }
       ]
     }

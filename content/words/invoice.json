@@ -26,13 +26,15 @@
           "id": "ex_invoice_1",
           "sentence": "We sent the invoice on the first of the month.",
           "target": "invoice",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "wiː sˈɛnt ðɪ ˈɪnvɔɪs ɔnðə fˈɜːst ʌvðə mˈʌnθ"
         },
         {
           "id": "ex_invoice_2",
           "sentence": "Please pay this invoice within fourteen days.",
           "target": "invoice",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "plˈiːz pˈeɪ ðɪs ˈɪnvɔɪs wɪðˌɪn fˈoːɹtiːn dˈeɪz"
         }
       ]
     }

@@ -21,13 +21,15 @@
           "id": "ex_tired_1",
           "sentence": "I am too tired to walk home.",
           "target": "tired",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪɐm tˈuː tˈaɪɚd tə wˈɔːk hˈoʊm"
         },
         {
           "id": "ex_tired_2",
           "sentence": "The children looked tired after the trip.",
           "target": "tired",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə tʃˈɪldɹən lˈʊkt tˈaɪɚd ˈæftɚ ðə tɹˈɪp"
         }
       ]
     }

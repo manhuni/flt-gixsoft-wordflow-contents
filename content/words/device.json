@@ -23,13 +23,15 @@
           "id": "ex_device_1",
           "sentence": "This device keeps the temperature of the room.",
           "target": "device",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɪs dɪvˈaɪs kˈiːps ðə tˈɛmpɹɪtʃɚɹ ʌvðə ɹˈuːm"
         },
         {
           "id": "ex_device_2",
           "sentence": "Every device in the office has the same password.",
           "target": "device",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ˈɛvɹi dɪvˈaɪs ɪnðɪ ˈɑːfɪs hɐz ðə sˈeɪm pˈæswɜːd"
         }
       ]
     }

@@ -22,19 +22,22 @@
           "id": "ex_subscription_1_1",
           "sentence": "The subscription renews every month.",
           "target": "subscription",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə sʌbskɹˈɪpʃən ɹᵻnˈuːz ˈɛvɹi mˈʌnθ"
         },
         {
           "id": "ex_subscription_1_2",
           "sentence": "I canceled my subscription before the free trial ended.",
           "target": "subscription",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ kˈænsəld maɪ sʌbskɹˈɪpʃən bᵻfˌoːɹ ðə fɹˈiː tɹˈaɪəl ˈɛndᵻd"
         },
         {
           "id": "ex_context_19_subscription_10",
           "sentence": "Account email: Your subscription ends next Monday. Download any files you want to keep before the end date.\n\nIf you renew, your saved preferences will still be available. If you choose the free plan, you can continue using the features included in that plan.",
           "target": "subscription",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ɐkˈaʊnt ˈiːmeɪl jʊɹ sʌbskɹˈɪpʃən ˈɛndz nˈɛkst mˈʌndeɪ dˈaʊnloʊd ˌɛni fˈaɪlz juː wˈɔnt tə kˈiːp bᵻfˌoːɹ ðɪ ˈɛnd dˈeɪt\n\nɪf juː ɹᵻnˈuː jʊɹ sˈeɪvd pɹˈɛfɹənsᵻz wɪl stˈɪl biː ɐvˈeɪləbəl ɪf juː tʃˈuːz ðə fɹˈiː plˈæn juː kæn kəntˈɪnjuː jˈuːzɪŋ ðə fˈiːtʃɚz ɪŋklˈuːdᵻd ɪn ðæt plˈæn"
         }
       ]
     }

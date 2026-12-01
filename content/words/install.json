@@ -25,13 +25,15 @@
           "id": "ex_install_1",
           "sentence": "Install the app and sign in.",
           "target": "Install",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɪnstˈɔːl ðɪ ˈæp ænd sˈaɪn ˈɪn"
         },
         {
           "id": "ex_install_2",
           "sentence": "We installed the new program on ten computers.",
           "target": "installed",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː ɪnstˈɔːld ðə nˈuː pɹˈoʊɡɹæm ˌɔn tˈɛn kəmpjˈuːɾɚz"
         }
       ]
     }

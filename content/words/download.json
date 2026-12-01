@@ -25,13 +25,15 @@
           "id": "ex_download_1",
           "sentence": "Download the file before you leave the office.",
           "target": "Download",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "dˈaʊnloʊd ðə fˈaɪl bᵻfˌoːɹ juː lˈiːv ðɪ ˈɑːfɪs"
         },
         {
           "id": "ex_download_2",
           "sentence": "I downloaded three songs for the train.",
           "target": "downloaded",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ dˈaʊnloʊdᵻd θɹˈiː sˈɔŋz fɚðə tɹˈeɪn"
         }
       ]
     }

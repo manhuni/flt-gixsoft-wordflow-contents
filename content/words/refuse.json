@@ -25,13 +25,15 @@
           "id": "ex_refuse_1",
           "sentence": "He refused to pay for the damage.",
           "target": "refused",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː ɹᵻfjˈuːzd tə pˈeɪ fɚðə dˈæmɪdʒ"
         },
         {
           "id": "ex_refuse_2",
           "sentence": "They refused our offer politely.",
           "target": "refused",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðeɪ ɹᵻfjˈuːzd ˌaʊɚɹ ˈɔfɚ pəlˈaɪtli"
         }
       ]
     }

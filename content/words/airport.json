@@ -23,13 +23,15 @@
           "id": "ex_airport_1",
           "sentence": "The airport is forty minutes from the city.",
           "target": "airport",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɪ ˈɛɹpoːɹt ɪz fˈɔːɹɾi mˈɪnɪts fɹʌmðə sˈɪɾi"
         },
         {
           "id": "ex_airport_2",
           "sentence": "We waited at the airport for three hours.",
           "target": "airport",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː wˈeɪɾᵻd æt ðɪ ˈɛɹpoːɹt fɔːɹ θɹˈiː ˈaʊɚz"
         }
       ]
     }

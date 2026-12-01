@@ -23,13 +23,15 @@
           "id": "ex_flight_1",
           "sentence": "My flight leaves at seven in the morning.",
           "target": "flight",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "maɪ flˈaɪt lˈiːvz æt sˈɛvən ɪnðə mˈɔːɹnɪŋ"
         },
         {
           "id": "ex_flight_2",
           "sentence": "The flight to Rome was full.",
           "target": "flight",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə flˈaɪt tə ɹˈoʊm wʌz fˈʊl"
         }
       ]
     }

@@ -25,13 +25,15 @@
           "id": "ex_clean_1",
           "sentence": "Please clean the table after lunch.",
           "target": "clean",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "plˈiːz klˈiːn ðə tˈeɪbəl ˈæftɚ lˈʌntʃ"
         },
         {
           "id": "ex_clean_2",
           "sentence": "We cleaned the kitchen before we left.",
           "target": "cleaned",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː klˈiːnd ðə kˈɪtʃən bᵻfˌoːɹ wiː lˈɛft"
         }
       ]
     }

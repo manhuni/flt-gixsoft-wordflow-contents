@@ -23,13 +23,15 @@
           "id": "ex_exam_1",
           "sentence": "I have a maths exam next week.",
           "target": "exam",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ hæv ɐ mˈæθs ɛɡzˈæm nˈɛkst wˈiːk"
         },
         {
           "id": "ex_exam_2",
           "sentence": "The exam was easier than I expected.",
           "target": "exam",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɪ ɛɡzˈæm wʌz ˈiːziɚ ðɐn aɪ ɛkspˈɛktᵻd"
         }
       ]
     }

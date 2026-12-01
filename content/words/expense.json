@@ -23,13 +23,15 @@
           "id": "ex_expense_1",
           "sentence": "Travel is the biggest expense for the team.",
           "target": "expense",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "tɹˈævəl ɪz ðə bˈɪɡɪst ɛkspˈɛns fɚðə tˈiːm"
         },
         {
           "id": "ex_expense_2",
           "sentence": "The company pays the expenses of the trip.",
           "target": "expenses",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə kˈʌmpəni pˈeɪz ðɪ ɛkspˈɛnsᵻz ʌvðə tɹˈɪp"
         }
       ]
     }

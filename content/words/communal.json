@@ -22,13 +22,15 @@
           "id": "ex_communal_1_1",
           "sentence": "We prepared dinner in the communal kitchen.",
           "target": "communal",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "wiː pɹɪpˈɛɹd dˈɪnɚɹ ɪnðə kəmjˈuːnəl kˈɪtʃən"
         },
         {
           "id": "ex_communal_1_2",
           "sentence": "The building has a communal garden.",
           "target": "communal",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə bˈɪldɪŋ hɐz ɐ kəmjˈuːnəl ɡˈɑːɹdən"
         }
       ]
     }

@@ -21,13 +21,15 @@
           "id": "ex_plagiarism_1",
           "sentence": "Copying the text without a source is plagiarism.",
           "target": "plagiarism",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "kˈɑːpɪɪŋ ðə tˈɛkst wɪðˌaʊt ɐ sˈoːɹs ɪz plˈeɪdʒɚɹˌɪzəm"
         },
         {
           "id": "ex_plagiarism_2",
           "sentence": "The school checks every essay for plagiarism.",
           "target": "plagiarism",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə skˈuːl tʃˈɛks ˈɛvɹi ˈɛseɪ fɔːɹ plˈeɪdʒɚɹˌɪzəm"
         }
       ]
     }

@@ -23,13 +23,15 @@
           "id": "ex_grocery_1",
           "sentence": "I do the grocery shopping on Saturdays.",
           "target": "grocery",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ dˈuː ðə ɡɹˈoʊsɚɹi ʃˈɑːpɪŋ ˌɔn sˈæɾɚdˌeɪz"
         },
         {
           "id": "ex_grocery_2",
           "sentence": "The groceries came home in two bags.",
           "target": "groceries",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə ɡɹˈoʊsɚɹiz kˈeɪm hˈoʊm ɪn tˈuː bˈæɡz"
         }
       ]
     }

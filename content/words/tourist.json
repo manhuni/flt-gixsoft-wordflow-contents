@@ -23,13 +23,15 @@
           "id": "ex_tourist_1",
           "sentence": "The old town is full of tourists in summer.",
           "target": "tourists",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɪ ˈoʊld tˈaʊn ɪz fˈʊl ʌv tˈʊɹɹɪsts ɪn sˈʌmɚ"
         },
         {
           "id": "ex_tourist_2",
           "sentence": "He spoke to a tourist who had lost her way.",
           "target": "tourist",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "hiː spˈoʊk tʊ ɐ tˈʊɹɹɪst hˌuː hæd lˈɔst hɜː wˈeɪ"
         }
       ]
     }

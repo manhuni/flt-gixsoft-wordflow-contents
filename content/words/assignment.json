@@ -23,13 +23,15 @@
           "id": "ex_assignment_1",
           "sentence": "The assignment is due on Tuesday morning.",
           "target": "assignment",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ɐsˈaɪnmənt ɪz dˈuː ˌɔn tˈuːzdeɪ mˈɔːɹnɪŋ"
         },
         {
           "id": "ex_assignment_2",
           "sentence": "She handed in her assignment before the bell.",
           "target": "assignment",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː hˈændᵻd ɪn hɜːɹ ɐsˈaɪnmənt bᵻfˌoːɹ ðə bˈɛl"
         }
       ]
     }

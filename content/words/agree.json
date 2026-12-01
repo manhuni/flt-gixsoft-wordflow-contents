@@ -25,13 +25,15 @@
           "id": "ex_agree_1",
           "sentence": "I agree with you about the plan.",
           "target": "agree",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ ɐɡɹˈiː wɪð juː ɐbˌaʊt ðə plˈæn"
         },
         {
           "id": "ex_agree_2",
           "sentence": "We agreed to meet at eight.",
           "target": "agreed",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː ɐɡɹˈiːd tə mˈiːt æɾ ˈeɪt"
         }
       ]
     }

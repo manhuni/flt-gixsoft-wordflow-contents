@@ -24,13 +24,15 @@
           "id": "ex_afford_1",
           "sentence": "I cannot afford a new laptop this year.",
           "target": "afford",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ kænˈɑːt ɐfˈoːɹd ɐ nˈuː lˈæptɑːp ðɪs jˈɪɹ"
         },
         {
           "id": "ex_afford_2",
           "sentence": "They saved for months so they could afford the trip.",
           "target": "afford",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðeɪ sˈeɪvd fɔːɹ mˈʌnθs sˌoʊ ðeɪ kʊd ɐfˈoːɹd ðə tɹˈɪp"
         }
       ]
     }

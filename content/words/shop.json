@@ -26,7 +26,8 @@
           "id": "ex_shop_1",
           "sentence": "We shop for vegetables on the market.",
           "target": "shop",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː ʃˈɑːp fɔːɹ vˈɛdʒɪɾəbəlz ɔnðə mˈɑːɹkɪt"
         }
       ]
     },
@@ -42,7 +43,8 @@
           "id": "ex_shop_2",
           "sentence": "The shop on the corner sells bread.",
           "target": "shop",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə ʃˈɑːp ɔnðə kˈɔːɹnɚ sˈɛlz bɹˈɛd"
         }
       ]
     }

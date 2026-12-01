@@ -22,13 +22,15 @@
           "id": "ex_milestone_1_1",
           "sentence": "Finishing the first chapter was a milestone for the team.",
           "target": "milestone",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "fˈɪnɪʃɪŋ ðə fˈɜːst tʃˈæptɚ wʌzɐ mˈaɪlstoʊn fɚðə tˈiːm"
         },
         {
           "id": "ex_milestone_1_2",
           "sentence": "The next milestone is a working prototype.",
           "target": "milestone",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə nˈɛkst mˈaɪlstoʊn ɪz ɐ wˈɜːkɪŋ pɹˈoʊɾoʊtˌaɪp"
         }
       ]
     }

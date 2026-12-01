@@ -21,13 +21,15 @@
           "id": "ex_workload_1_1",
           "sentence": "We shared the workload across the team.",
           "target": "workload",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "wiː ʃˈɛɹd ðə wˈɜːkloʊd əkɹˌɑːs ðə tˈiːm"
         },
         {
           "id": "ex_workload_1_2",
           "sentence": "Her workload increased after the project started.",
           "target": "workload",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "hɜː wˈɜːkloʊd ɪŋkɹˈiːst ˈæftɚ ðə pɹˈɑːdʒɛkt stˈɑːɹɾᵻd"
         }
       ]
     }

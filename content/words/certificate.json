@@ -24,13 +24,15 @@
           "id": "ex_certificate_1",
           "sentence": "You get a certificate at the end of the course.",
           "target": "certificate",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "juː ɡɛt ɐ sɚtˈɪfɪkət æt ðɪ ˈɛnd ʌvðə kˈoːɹs"
         },
         {
           "id": "ex_certificate_2",
           "sentence": "She framed her language certificate.",
           "target": "certificate",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː fɹˈeɪmd hɜː lˈæŋɡwɪdʒ sɚtˈɪfɪkət"
         }
       ]
     }

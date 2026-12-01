@@ -21,7 +21,8 @@
           "id": "ex_study_for_an_exam_1",
           "sentence": "I study for an exam every evening this month.",
           "target": "study for an exam",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ stˈʌdi fɚɹən ɛɡzˈæm ˈɛvɹi ˈiːvnɪŋ ðɪs mˈʌnθ"
         }
       ]
     }

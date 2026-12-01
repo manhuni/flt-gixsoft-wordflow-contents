@@ -23,13 +23,15 @@
           "id": "ex_passport_1",
           "sentence": "Take your passport with you to the border.",
           "target": "passport",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "tˈeɪk jʊɹ pˈæspoːɹt wɪð juː tə ðə bˈoːɹdɚ"
         },
         {
           "id": "ex_passport_2",
           "sentence": "My passport expires next year.",
           "target": "passport",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "maɪ pˈæspoːɹt ɛkspˈaɪɚz nˈɛkst jˈɪɹ"
         }
       ]
     }

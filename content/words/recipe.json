@@ -23,13 +23,15 @@
           "id": "ex_recipe_1",
           "sentence": "This recipe needs only four things.",
           "target": "recipe",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪs ɹˈɛsᵻpˌiː nˈiːdz ˈoʊnli fˈoːɹ θˈɪŋz"
         },
         {
           "id": "ex_recipe_2",
           "sentence": "She found the recipe on a cooking site.",
           "target": "recipe",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː fˈaʊnd ðə ɹˈɛsᵻpˌiː ˌɔn ɐ kˈʊkɪŋ sˈaɪt"
         }
       ]
     }

@@ -21,13 +21,15 @@
           "id": "ex_luggage_1",
           "sentence": "Please put your luggage under the seat.",
           "target": "luggage",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "plˈiːz pˌʊt jʊɹ lˈʌɡɪdʒ ˌʌndɚ ðə sˈiːt"
         },
         {
           "id": "ex_luggage_2",
           "sentence": "My luggage did not arrive with the flight.",
           "target": "luggage",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "maɪ lˈʌɡɪdʒ dɪdnˌɑːt ɚɹˈaɪv wɪððə flˈaɪt"
         }
       ]
     }

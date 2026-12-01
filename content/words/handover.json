@@ -21,13 +21,15 @@
           "id": "ex_handover_1_1",
           "sentence": "We planned a short handover before my colleague took over.",
           "target": "handover",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "wiː plˈænd ɐ ʃˈɔːɹt hˈændoʊvɚ bᵻfˌoːɹ maɪ kˈɑːliːɡ tˈʊk ˈoʊvɚ"
         },
         {
           "id": "ex_handover_1_2",
           "sentence": "The handover included notes on unfinished tasks.",
           "target": "handover",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə hˈændoʊvɚɹ ɪŋklˈuːdᵻd nˈoʊts ˌɔn ʌnfˈɪnɪʃt tˈæsks"
         }
       ]
     }

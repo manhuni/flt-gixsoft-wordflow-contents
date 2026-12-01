@@ -21,13 +21,15 @@
           "id": "ex_embarrassed_1",
           "sentence": "I felt embarrassed when I dropped the papers.",
           "target": "embarrassed",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ fˈɛlt ɛmbˈæɹəst wɛn aɪ dɹˈɑːpt ðə pˈeɪpɚz"
         },
         {
           "id": "ex_embarrassed_2",
           "sentence": "The mistake embarrassed the whole team.",
           "target": "embarrassed",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə mɪstˈeɪk ɛmbˈæɹəst ðə hˈoʊl tˈiːm"
         }
       ]
     }

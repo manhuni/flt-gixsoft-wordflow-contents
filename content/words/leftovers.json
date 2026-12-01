@@ -22,19 +22,22 @@
           "id": "ex_leftovers_1_1",
           "sentence": "We ate the leftovers for lunch.",
           "target": "leftovers",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː ˈeɪt ðə lˈɛftoʊvɚz fɔːɹ lˈʌntʃ"
         },
         {
           "id": "ex_leftovers_1_2",
           "sentence": "Store the leftovers in a covered container.",
           "target": "leftovers",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "stˈoːɹ ðə lˈɛftoʊvɚz ɪn ɐ kˈʌvɚd kəntˈeɪnɚ"
         },
         {
           "id": "ex_context_19_leftovers_22",
           "sentence": "Household note: The leftovers from dinner are in the shallow container on the middle shelf. There is enough for two lunches if you add some bread or rice.\n\nThe container with the blue lid holds the dressing. Pack it separately so the salad stays crisp until lunchtime.",
           "target": "leftovers",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "hˈaʊshoʊld nˈoʊt ðə lˈɛftoʊvɚz fɹʌm dˈɪnɚɹ ɑːɹ ɪnðə ʃˈæloʊ kəntˈeɪnɚɹ ɔnðə mˈɪdəl ʃˈɛlf ðɛɹ ɪz ɪnˈʌf fɔːɹ tˈuː lˈʌntʃᵻz ɪf juː ˈæd sˌʌm bɹˈɛd ɔːɹ ɹˈaɪs\n\nðə kəntˈeɪnɚ wɪððə blˈuː lˈɪd hˈoʊldz ðə dɹˈɛsɪŋ pˈæk ɪt sˈɛpɹətli sˌoʊ ðə sˈæləd stˈeɪz kɹˈɪsp ʌntˈɪl lˈʌntʃtaɪm"
         }
       ]
     }

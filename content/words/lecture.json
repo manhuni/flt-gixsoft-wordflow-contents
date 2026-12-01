@@ -23,13 +23,15 @@
           "id": "ex_lecture_1",
           "sentence": "The lecture starts at half past two.",
           "target": "lecture",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə lˈɛktʃɚ stˈɑːɹts æt hˈæf pˈæst tˈuː"
         },
         {
           "id": "ex_lecture_2",
           "sentence": "I fell asleep during the long lecture.",
           "target": "lecture",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ fˈɛl ɐslˈiːp dˈʊɹɹɪŋ ðə lˈɔŋ lˈɛktʃɚ"
         }
       ]
     }

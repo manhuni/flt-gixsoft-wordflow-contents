@@ -21,13 +21,15 @@
           "id": "ex_boarding_1",
           "sentence": "Boarding starts thirty minutes before the flight.",
           "target": "Boarding",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "bˈoːɹdɪŋ stˈɑːɹts θˈɜːɾi mˈɪnɪts bᵻfˌoːɹ ðə flˈaɪt"
         },
         {
           "id": "ex_boarding_2",
           "sentence": "The boarding gate has changed to number nine.",
           "target": "boarding",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə bˈoːɹdɪŋ ɡˈeɪt hɐz tʃˈeɪndʒd tə nˈʌmbɚ nˈaɪn"
         }
       ]
     }

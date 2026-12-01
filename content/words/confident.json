@@ -24,13 +24,15 @@
           "id": "ex_confident_1",
           "sentence": "She felt confident after the practice test.",
           "target": "confident",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː fˈɛlt kˈɑːnfɪdənt ˈæftɚ ðə pɹˈæktɪs tˈɛst"
         },
         {
           "id": "ex_confident_2",
           "sentence": "He is confident that the plan will work.",
           "target": "confident",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː ɪz kˈɑːnfɪdənt ðætðə plˈæn wɪl wˈɜːk"
         }
       ]
     }

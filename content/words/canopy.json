@@ -21,19 +21,22 @@
           "id": "ex_canopy_1_1",
           "sentence": "The forest canopy kept much of the ground in shade.",
           "target": "canopy",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə fˈɔːɹɪst kˈænəpi kˈɛpt mˈʌtʃ ʌvðə ɡɹˈaʊnd ɪn ʃˈeɪd"
         },
         {
           "id": "ex_canopy_1_2",
           "sentence": "Birds called from the canopy above us.",
           "target": "canopy",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "bˈɜːdz kˈɔːld fɹʌmðə kˈænəpi əbˈʌv ˌʌs"
         },
         {
           "id": "ex_context_19_canopy_29",
           "sentence": "Trail guide: Look up as you enter the forest. The canopy is dense here, so little sunlight reaches the ground and the trail can remain damp after rain.\n\nAt the next clearing, compare the plants in direct sunlight with those growing under the trees. Note the differences in leaf size and ground cover.",
           "target": "canopy",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "tɹˈeɪl ɡˈaɪd lˈʊk ˌʌp æz juː ˈɛntɚ ðə fˈɔːɹɪst ðə kˈænəpi ɪz dˈɛns hˈɪɹ sˌoʊ lˈɪɾəl sˈʌnlaɪt ɹˈiːtʃᵻz ðə ɡɹˈaʊnd ænd ðə tɹˈeɪl kæn ɹᵻmˈeɪn dˈæmp ˈæftɚ ɹˈeɪn\n\næt ðə nˈɛkst klˈɪɹɪŋ kəmpˈɛɹ ðə plˈænts ɪn dᵻɹˈɛkt sˈʌnlaɪt wɪð ðoʊz ɡɹˈoʊɪŋ ˌʌndɚ ðə tɹˈiːz nˈoʊt ðə dˈɪfɹənsᵻz ɪn lˈiːf sˈaɪz ænd ɡɹˈaʊnd kˈʌvɚ"
         }
       ]
     }

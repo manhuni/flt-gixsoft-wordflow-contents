@@ -23,13 +23,15 @@
           "id": "ex_contract_1",
           "sentence": "Both sides signed the contract yesterday.",
           "target": "contract",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "bˈoʊθ sˈaɪdz sˈaɪnd ðə kˈɑːntɹækt jˈɛstɚdˌeɪ"
         },
         {
           "id": "ex_contract_2",
           "sentence": "Read the contract carefully before you sign it.",
           "target": "contract",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ɹˈiːd ðə kˈɑːntɹækt kˈɛɹfəli bᵻfˌoːɹ juː sˈaɪn ɪt"
         }
       ]
     }

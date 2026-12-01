@@ -21,7 +21,8 @@
           "id": "ex_take_an_exam_1",
           "sentence": "I take an exam every June.",
           "target": "take an exam",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ tˈeɪk ɐn ɛɡzˈæm ˈɛvɹi dʒˈuːn"
         }
       ]
     }

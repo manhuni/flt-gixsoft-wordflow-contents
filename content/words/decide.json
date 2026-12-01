@@ -25,13 +25,15 @@
           "id": "ex_decide_1",
           "sentence": "We decided to walk instead of taking the bus.",
           "target": "decided",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː dᵻsˈaɪdᵻd tə wˈɔːk ɪnstˈɛd ʌv tˈeɪkɪŋ ðə bˈʌs"
         },
         {
           "id": "ex_decide_2",
           "sentence": "It is hard to decide where to eat.",
           "target": "decide",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɪɾ ɪz hˈɑːɹd tə dᵻsˈaɪd wˌɛɹ tʊ ˈiːt"
         }
       ]
     }

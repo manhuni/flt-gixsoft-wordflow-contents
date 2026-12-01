@@ -23,13 +23,15 @@
           "id": "ex_grade_1",
           "sentence": "She got a good grade in the history test.",
           "target": "grade",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː ɡɑːt ɐ ɡˈʊd ɡɹˈeɪd ɪnðə hˈɪstɚɹi tˈɛst"
         },
         {
           "id": "ex_grade_2",
           "sentence": "My grade went up after I started studying with a friend.",
           "target": "grade",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "maɪ ɡɹˈeɪd wɛnt ˌʌp ˈæftɚɹ aɪ stˈɑːɹɾᵻd stˈʌdiɪŋ wɪð ɐ fɹˈɛnd"
         }
       ]
     }

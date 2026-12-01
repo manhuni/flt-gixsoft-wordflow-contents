@@ -25,13 +25,15 @@
           "id": "ex_resign_1",
           "sentence": "He resigned from the company last month.",
           "target": "resigned",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "hiː ɹɪzˈaɪnd fɹʌmðə kˈʌmpəni lˈæst mˈʌnθ"
         },
         {
           "id": "ex_resign_2",
           "sentence": "Two people resigned after the long meeting.",
           "target": "resigned",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "tˈuː pˈiːpəl ɹɪzˈaɪnd ˈæftɚ ðə lˈɔŋ mˈiːɾɪŋ"
         }
       ]
     }

@@ -23,13 +23,15 @@
           "id": "ex_ticket_1",
           "sentence": "Show your ticket at the gate.",
           "target": "ticket",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃˈoʊ jʊɹ tˈɪkɪt æt ðə ɡˈeɪt"
         },
         {
           "id": "ex_ticket_2",
           "sentence": "I bought a return ticket to Manchester.",
           "target": "ticket",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ bˈɔːt ɐ ɹᵻtˈɜːn tˈɪkɪt tə mˈæntʃɛstɚ"
         }
       ]
     }

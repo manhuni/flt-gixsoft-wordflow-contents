@@ -23,13 +23,15 @@
           "id": "ex_itinerary_1",
           "sentence": "The travel agent sent us the itinerary.",
           "target": "itinerary",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə tɹˈævəl ˈeɪdʒənt sˈɛnt ˌʌs ðɪ aɪtˈɪnɚɹˌɛɹi"
         },
         {
           "id": "ex_itinerary_2",
           "sentence": "Our itinerary has three stops in Italy.",
           "target": "itinerary",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ˌaʊɚɹ aɪtˈɪnɚɹˌɛɹi hɐz θɹˈiː stˈɑːps ɪn ˈɪɾəli"
         }
       ]
     }

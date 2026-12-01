@@ -24,13 +24,15 @@
           "id": "ex_deposit_1",
           "sentence": "I left a deposit on the apartment.",
           "target": "deposit",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "aɪ lˈɛft ɐ dᵻpˈɑːzɪt ɔnðɪ ɐpˈɑːɹtmənt"
         },
         {
           "id": "ex_deposit_2",
           "sentence": "The bank pays interest on your deposit.",
           "target": "deposit",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə bˈæŋk pˈeɪz ˈɪntɹɛst ˌɔn jʊɹ dᵻpˈɑːzɪt"
         }
       ]
     }

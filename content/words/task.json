@@ -23,13 +23,15 @@
           "id": "ex_task_1",
           "sentence": "Finish the task before you leave for the day.",
           "target": "task",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "fˈɪnɪʃ ðə tˈæsk bᵻfˌoːɹ juː lˈiːv fɚðə dˈeɪ"
         },
         {
           "id": "ex_task_2",
           "sentence": "The team broke the big task into smaller steps.",
           "target": "task",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə tˈiːm bɹˈoʊk ðə bˈɪɡ tˈæsk ˌɪntʊ smˈɔːlɚ stˈɛps"
         }
       ]
     }

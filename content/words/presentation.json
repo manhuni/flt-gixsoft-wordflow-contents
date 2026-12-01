@@ -24,13 +24,15 @@
           "id": "ex_presentation_1",
           "sentence": "My presentation lasts about twenty minutes.",
           "target": "presentation",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "maɪ pɹˌɛzəntˈeɪʃən lˈæsts ɐbˌaʊt twˈɛnti mˈɪnɪts"
         },
         {
           "id": "ex_presentation_2",
           "sentence": "She gave a clear presentation of the new idea.",
           "target": "presentation",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː ɡˈeɪv ɐ klˈɪɹ pɹˌɛzəntˈeɪʃən ʌvðə nˈuː aɪdˈiə"
         }
       ]
     }

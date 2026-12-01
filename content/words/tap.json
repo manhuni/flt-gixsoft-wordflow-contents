@@ -25,13 +25,15 @@
           "id": "ex_tap_1",
           "sentence": "Tap the icon twice to open the file.",
           "target": "Tap",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "tˈæp ðɪ ˈaɪkɑːn twˈaɪs tʊ ˈoʊpən ðə fˈaɪl"
         },
         {
           "id": "ex_tap_2",
           "sentence": "He tapped the button and the light came on.",
           "target": "tapped",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "hiː tˈæpt ðə bˈʌʔn̩ ænd ðə lˈaɪt kˈeɪm ˈɔn"
         }
       ]
     }

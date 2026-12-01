@@ -24,13 +24,15 @@
           "id": "ex_proud_1",
           "sentence": "I am proud of what we did together.",
           "target": "proud",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪɐm pɹˈaʊd ʌv wʌt wiː dˈɪd təɡˈɛðɚ"
         },
         {
           "id": "ex_proud_2",
           "sentence": "His parents were proud of the good news.",
           "target": "proud",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hɪz pˈɛɹənts wɜː pɹˈaʊd ʌvðə ɡˈʊd nˈuːz"
         }
       ]
     }

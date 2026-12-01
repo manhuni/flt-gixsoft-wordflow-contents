@@ -24,13 +24,15 @@
           "id": "ex_calm_1",
           "sentence": "Stay calm and follow the signs.",
           "target": "calm",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "stˈeɪ kˈɑːm ænd fˈɑːloʊ ðə sˈaɪnz"
         },
         {
           "id": "ex_calm_2",
           "sentence": "The sea was calm in the morning.",
           "target": "calm",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə sˈiː wʌz kˈɑːm ɪnðə mˈɔːɹnɪŋ"
         }
       ]
     }

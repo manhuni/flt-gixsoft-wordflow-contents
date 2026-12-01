@@ -26,13 +26,15 @@
           "id": "ex_choose_1",
           "sentence": "Choose the blue one, it is cheaper.",
           "target": "Choose",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "tʃˈuːz ðə blˈuː wˌʌn ɪɾ ɪz tʃˈiːpɚ"
         },
         {
           "id": "ex_choose_2",
           "sentence": "She chose a quiet table near the window.",
           "target": "chose",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː tʃˈoʊz ɐ kwˈaɪət tˈeɪbəl nˌɪɹ ðə wˈɪndoʊ"
         }
       ]
     }

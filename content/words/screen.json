@@ -23,13 +23,15 @@
           "id": "ex_screen_1",
           "sentence": "The sun makes the screen hard to read.",
           "target": "screen",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə sˈʌn mˌeɪks ðə skɹˈiːn hˈɑːɹd tə ɹˈiːd"
         },
         {
           "id": "ex_screen_2",
           "sentence": "Turn the screen off when you leave the room.",
           "target": "screen",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "tˈɜːn ðə skɹˈiːn ˈɔf wɛn juː lˈiːv ðə ɹˈuːm"
         }
       ]
     }

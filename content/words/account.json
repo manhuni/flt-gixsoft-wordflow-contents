@@ -24,13 +24,15 @@
           "id": "ex_account_1",
           "sentence": "I opened an account on the website.",
           "target": "account",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ ˈoʊpənd ɐn ɐkˈaʊnt ɔnðə wˈɛbsaɪt"
         },
         {
           "id": "ex_account_2",
           "sentence": "She checks her bank account every Friday.",
           "target": "account",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː tʃˈɛks hɜː bˈæŋk ɐkˈaʊnt ˈɛvɹi fɹˈaɪdeɪ"
         }
       ]
     }

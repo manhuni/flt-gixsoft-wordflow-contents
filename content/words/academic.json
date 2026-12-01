@@ -24,13 +24,15 @@
           "id": "ex_academic_1",
           "sentence": "She has a strong academic record.",
           "target": "academic",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ʃiː hɐz ɐ stɹˈɔŋ ˌækədˈɛmɪk ɹˈɛkɚd"
         },
         {
           "id": "ex_academic_2",
           "sentence": "The journal publishes academic research every month.",
           "target": "academic",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə dʒˈɜːnəl pˈʌblɪʃᵻz ˌækədˈɛmɪk ɹᵻsˈɜːtʃ ˈɛvɹi mˈʌnθ"
         }
       ]
     }

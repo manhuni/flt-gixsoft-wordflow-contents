@@ -25,13 +25,15 @@
           "id": "ex_revise_1",
           "sentence": "I am revising for my exam this weekend.",
           "target": "revising",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪɐm ɹᵻvˈaɪzɪŋ fɔːɹ maɪ ɛɡzˈæm ðɪs wˈiːkɛnd"
         },
         {
           "id": "ex_revise_2",
           "sentence": "He revised the whole chapter before the test.",
           "target": "revised",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː ɹᵻvˈaɪzd ðə hˈoʊl tʃˈæptɚ bᵻfˌoːɹ ðə tˈɛst"
         }
       ]
     }

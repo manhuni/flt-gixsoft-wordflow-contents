@@ -26,7 +26,8 @@
           "id": "ex_note_1",
           "sentence": "She left a short note on the kitchen table.",
           "target": "note",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː lˈɛft ɐ ʃˈɔːɹt nˈoʊt ɔnðə kˈɪtʃən tˈeɪbəl"
         }
       ]
     },
@@ -42,7 +43,8 @@
           "id": "ex_note_2",
           "sentence": "Note the names down while he is talking.",
           "target": "Note",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "nˈoʊt ðə nˈeɪmz dˌaʊn wˌaɪl hiː ɪz tˈɔːkɪŋ"
         }
       ]
     }

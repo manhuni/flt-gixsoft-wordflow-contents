@@ -25,13 +25,15 @@
           "id": "ex_hope_1",
           "sentence": "I hope the weather stays warm.",
           "target": "hope",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ hˈoʊp ðə wˈɛðɚ stˈeɪz wˈɔːɹm"
         },
         {
           "id": "ex_hope_2",
           "sentence": "We hope to hear from you soon.",
           "target": "hope",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː hˈoʊp tə hˈɪɹ fɹʌm juː sˈuːn"
         }
       ]
     }

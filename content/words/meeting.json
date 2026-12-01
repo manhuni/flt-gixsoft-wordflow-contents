@@ -23,37 +23,43 @@
           "id": "ex_meeting_1",
           "sentence": "The meeting starts at nine in the big room.",
           "target": "meeting",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə mˈiːɾɪŋ stˈɑːɹts æt nˈaɪn ɪnðə bˈɪɡ ɹˈuːm"
         },
         {
           "id": "ex_meeting_2",
           "sentence": "I had a short meeting with my manager today.",
           "target": "meeting",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ hæd ɐ ʃˈɔːɹt mˈiːɾɪŋ wɪð maɪ mˈænɪdʒɚ tədˈeɪ"
         },
         {
           "id": "ex_meeting_3",
           "sentence": "Could we move the meeting to Friday?",
           "target": "meeting",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "kʊd wiː mˈuːv ðə mˈiːɾɪŋ tə fɹˈaɪdeɪ"
         },
         {
           "id": "ex_context_19_meeting_1",
           "sentence": "Team email: Tomorrow's meeting will focus on which changes to include in the first release. Read the feedback summary beforehand and bring one example of a problem a customer reported.\n\nWe have reserved the final ten minutes for decisions. If we run out of time to discuss an idea, add it to the shared notes for next week.",
           "target": "meeting",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "tˈiːm ˈiːmeɪl təmˈɑːɹoʊz mˈiːɾɪŋ wɪl fˈoʊkəs ˌɔn wˌɪtʃ tʃˈeɪndʒᵻz tʊ ɪŋklˈuːd ɪnðə fˈɜːst ɹᵻlˈiːs ɹˈiːd ðə fˈiːdbæk sˈʌmɚɹi bᵻfˈoːɹhænd ænd bɹˈɪŋ wˈʌn ɛɡzˈæmpəl əvə pɹˈɑːbləm ɐ kˈʌstəmɚ ɹᵻpˈoːɹɾᵻd\n\nwiː hæv ɹɪzˈɜːvd ðə fˈaɪnəl tˈɛn mˈɪnɪts fɔːɹ dᵻsˈɪʒənz ɪf wiː ɹˈʌn ˌaʊɾəv tˈaɪm tə dɪskˈʌs ɐn aɪdˈiə ˈæd ɪt tə ðə ʃˈɛɹd nˈoʊts fɔːɹ nˈɛkst wˈiːk"
         },
         {
           "id": "ex_context_19_meeting_2",
           "sentence": "Community notice: The residents' meeting is open to everyone who lives in the building. We will discuss the shared garden, the laundry schedule, and ways to make the entrance easier to use.\n\nIf you cannot attend, leave a written suggestion with the caretaker. The organizers will publish a short summary afterwards.",
           "target": "meeting",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "kəmjˈuːnᵻɾi nˈoʊɾɪs ðə ɹˈɛzᵻdənts mˈiːɾɪŋ ɪz ˈoʊpən tʊ ˈɛvɹɪwˌʌn hˌuː lˈɪvz ɪnðə bˈɪldɪŋ wiː wɪl dɪskˈʌs ðə ʃˈɛɹd ɡˈɑːɹdən ðə lˈɔːndɹi skˈɛdʒuːl ænd wˈeɪz tə mˌeɪk ðɪ ˈɛntɹəns ˈiːziɚ tə jˈuːz\n\nɪf juː kænˈɑːt ɐtˈɛnd lˈiːv ɐ ɹˈɪʔn̩ sədʒˈɛstʃən wɪððə kˈɛɹɾeɪkɚ ðɪ ˈɔːɹɡənˌaɪzɚz wɪl pˈʌblɪʃ ɐ ʃˈɔːɹt sˈʌmɚɹi ˈæftɚwɚdz"
         },
         {
           "id": "ex_context_19_meeting_3",
           "sentence": "At the start of the meeting, Lena asked each person to name one thing that had gone well. The answers gave the group a clearer picture of where they could help.\n\nAt the end, the group agreed who would do each task and when they would check in again.",
           "target": "meeting",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "æt ðə stˈɑːɹt ʌvðə mˈiːɾɪŋ lˈiːnə ˈæskt ˈiːtʃ pˈɜːsən tə nˈeɪm wˈʌn θˈɪŋ ðæt hæd ɡɔn wˈɛl ðɪ ˈænsɚz ɡˈeɪv ðə ɡɹˈuːp ɐ klˈɪɹɚ pˈɪktʃɚɹ ʌv wˌɛɹ ðeɪ kʊd hˈɛlp\n\næt ðɪ ˈɛnd ðə ɡɹˈuːp ɐɡɹˈiːd hˌuː wʊd dˈuː ˈiːtʃ tˈæsk ænd wɛn ðeɪ wʊd tʃˈɛk ɪn ɐɡˈɛn"
         }
       ]
     }

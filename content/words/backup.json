@@ -21,19 +21,22 @@
           "id": "ex_backup_1_1",
           "sentence": "Make a backup before you replace the phone.",
           "target": "backup",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "mˌeɪk ɐ bˈækʌp bᵻfˌoːɹ juː ɹᵻplˈeɪs ðə fˈoʊn"
         },
         {
           "id": "ex_backup_1_2",
           "sentence": "I restored the files from a backup.",
           "target": "backup",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ ɹᵻstˈoːɹd ðə fˈaɪlz fɹʌm ɐ bˈækʌp"
         },
         {
           "id": "ex_context_19_backup_17",
           "sentence": "Support guide: Make a backup before moving your files to a new device. Keep a copy somewhere separate from the old device and check that it opens.\n\nAfter the move, compare a few folders with the originals. Wait until you have checked the important files before erasing anything.",
           "target": "backup",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "səpˈoːɹt ɡˈaɪd mˌeɪk ɐ bˈækʌp bᵻfˌoːɹ mˈuːvɪŋ jʊɹ fˈaɪlz tʊ ɐ nˈuː dɪvˈaɪs kˈiːp ɐ kˈɑːpi sˈʌmwɛɹ sˈɛpɹət fɹʌmðɪ ˈoʊld dɪvˈaɪs ænd tʃˈɛk ðˌɐɾɪt ˈoʊpənz\n\nˈæftɚ ðə mˈuːv kəmpˈɛɹ ɐ fjˈuː fˈoʊldɚz wɪððɪ ɚɹˈɪdʒɪnəlz wˈeɪt ʌntˈɪl juː hæv tʃˈɛkt ðɪ ɪmpˈoːɹtənt fˈaɪlz bᵻfˌoːɹ ᵻɹˈeɪsɪŋ ˈɛnɪθˌɪŋ"
         }
       ]
     }

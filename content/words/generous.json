@@ -24,13 +24,15 @@
           "id": "ex_generous_1",
           "sentence": "He was generous and shared his lunch.",
           "target": "generous",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː wʌz dʒˈɛnɚɹəs ænd ʃˈɛɹd hɪz lˈʌntʃ"
         },
         {
           "id": "ex_generous_2",
           "sentence": "The offer was generous for a first job.",
           "target": "generous",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ˈɔfɚ wʌz dʒˈɛnɚɹəs fɚɹə fˈɜːst dʒˈɑːb"
         }
       ]
     }

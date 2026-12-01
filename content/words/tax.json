@@ -25,13 +25,15 @@
           "id": "ex_tax_1",
           "sentence": "Everyone has to pay tax on their income.",
           "target": "tax",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ˈɛvɹɪwˌʌn hɐz tə pˈeɪ tˈæks ˌɔn ðɛɹ ˈɪŋkʌm"
         },
         {
           "id": "ex_tax_2",
           "sentence": "The shop added the tax to the price at the till.",
           "target": "tax",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə ʃˈɑːp ˈædᵻd ðə tˈæks tə ðə pɹˈaɪs æt ðə tˈɪl"
         }
       ]
     }

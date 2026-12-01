@@ -25,13 +25,15 @@
           "id": "ex_remember_1",
           "sentence": "Remember to lock the door.",
           "target": "Remember",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɹᵻmˈɛmbɚ tə lˈɑːk ðə dˈoːɹ"
         },
         {
           "id": "ex_remember_2",
           "sentence": "I still remember her first day at work.",
           "target": "remember",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ stˈɪl ɹᵻmˈɛmbɚ hɜː fˈɜːst dˈeɪ æt wˈɜːk"
         }
       ]
     }

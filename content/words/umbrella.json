@@ -24,13 +24,15 @@
           "id": "ex_umbrella_1",
           "sentence": "Take an umbrella, it is going to rain.",
           "target": "umbrella",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "tˈeɪk ɐn ʌmbɹˈɛlə ɪɾ ɪz ɡˌoʊɪŋ tə ɹˈeɪn"
         },
         {
           "id": "ex_umbrella_2",
           "sentence": "She put her umbrella in the bag by the door.",
           "target": "umbrella",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː pˌʊt hɜːɹ ʌmbɹˈɛlə ɪnðə bˈæɡ baɪ ðə dˈoːɹ"
         }
       ]
     }

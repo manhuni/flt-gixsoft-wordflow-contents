@@ -21,7 +21,8 @@
           "id": "ex_book_a_flight_1",
           "sentence": "I booked a flight for the early morning.",
           "target": "booked a flight",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ bˈʊkt ɐ flˈaɪt fɚðɪ ˈɜːli mˈɔːɹnɪŋ"
         }
       ]
     }

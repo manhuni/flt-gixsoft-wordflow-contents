@@ -23,19 +23,22 @@
           "id": "ex_deadline_1",
           "sentence": "We have to meet the deadline on Friday.",
           "target": "deadline",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "wiː hæv tə mˈiːt ðə dˈɛdlaɪn ˌɔn fɹˈaɪdeɪ"
         },
         {
           "id": "ex_deadline_2",
           "sentence": "The deadline for the report was moved to next Monday.",
           "target": "deadline",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə dˈɛdlaɪn fɚðə ɹᵻpˈoːɹt wʌz mˈuːvd tə nˈɛkst mˈʌndeɪ"
         },
         {
           "id": "ex_context_19_deadline_4",
           "sentence": "Project message: The deadline for sending the revised design is Thursday at noon. Please upload the editable file and a PDF to the project folder.\n\nIf an approval is holding you up, tell the team today. We can review the completed sections while we wait for the remaining decision.",
           "target": "deadline",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "pɹˈɑːdʒɛkt mˈɛsɪdʒ ðə dˈɛdlaɪn fɔːɹ sˈɛndɪŋ ðə ɹᵻvˈaɪzd dɪzˈaɪn ɪz θˈɜːzdeɪ æt nˈuːn plˈiːz ˈʌploʊd ðɪ ˈɛdɪɾəbəl fˈaɪl ænd ɐ pˌiːdˌiːˈɛf tə ðə pɹˈɑːdʒɛkt fˈoʊldɚ\n\nɪf ɐn ɐpɹˈuːvəl ɪz hˈoʊldɪŋ juː ˈʌp tˈɛl ðə tˈiːm tədˈeɪ wiː kæn ɹᵻvjˈuː ðə kəmplˈiːɾᵻd sˈɛkʃənz wˌaɪl wiː wˈeɪt fɚðə ɹᵻmˈeɪnɪŋ dᵻsˈɪʒən"
         }
       ]
     }

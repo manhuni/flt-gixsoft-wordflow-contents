@@ -24,13 +24,15 @@
           "id": "ex_polite_1",
           "sentence": "He was polite even when he was busy.",
           "target": "polite",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "hiː wʌz pəlˈaɪt ˈiːvən wɛn hiː wʌz bˈɪzi"
         },
         {
           "id": "ex_polite_2",
           "sentence": "It is polite to say thank you.",
           "target": "polite",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɪɾ ɪz pəlˈaɪt tə sˈeɪ θˈæŋk juː"
         }
       ]
     }

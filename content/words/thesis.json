@@ -23,13 +23,15 @@
           "id": "ex_thesis_1",
           "sentence": "She is writing her thesis about the history of the city.",
           "target": "thesis",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ʃiː ɪz ɹˈaɪɾɪŋ hɜː θˈiːsɪs ɐbˌaʊt ðə hˈɪstɚɹi ʌvðə sˈɪɾi"
         },
         {
           "id": "ex_thesis_2",
           "sentence": "A thesis is usually a long piece of academic writing.",
           "target": "thesis",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ɐ θˈiːsɪs ɪz jˈuːʒuːəli ɐ lˈɔŋ pˈiːs ʌv ˌækədˈɛmɪk ɹˈaɪɾɪŋ"
         }
       ]
     }

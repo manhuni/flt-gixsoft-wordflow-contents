@@ -67,6 +67,7 @@ CREATE TABLE example (
   id TEXT PRIMARY KEY,
   sense_id TEXT NOT NULL REFERENCES sense(id),
   sentence TEXT NOT NULL,
+  ipa TEXT,
   target_start INTEGER NOT NULL,
   target_end INTEGER NOT NULL,
   cefr TEXT
@@ -319,8 +320,8 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
         target = example.get("target") or ""
         start, end = code_points(sentence, target)
         cursor.execute(
-            "INSERT INTO example (id, sense_id, sentence, target_start, target_end, cefr) "
-            "VALUES (?, ?, ?, ?, ?, ?)",
+            "INSERT INTO example (id, sense_id, sentence, target_start, target_end, cefr, ipa) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?)",
             (
                 example["id"],
                 example["sense_id"],
@@ -328,6 +329,7 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
                 start,
                 end,
                 example.get("cefr"),
+                example.get("ipa"),
             ),
         )
 

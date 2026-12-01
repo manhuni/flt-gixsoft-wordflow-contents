@@ -24,13 +24,15 @@
           "id": "ex_happy_1",
           "sentence": "She was happy with the result of the exam.",
           "target": "happy",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː wʌz hˈæpi wɪððə ɹɪzˈʌlt ʌvðɪ ɛɡzˈæm"
         },
         {
           "id": "ex_happy_2",
           "sentence": "The children looked happy when the ice cream came.",
           "target": "happy",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə tʃˈɪldɹən lˈʊkt hˈæpi wɛn ðɪ ˈaɪs kɹˈiːm kˈeɪm"
         }
       ]
     }

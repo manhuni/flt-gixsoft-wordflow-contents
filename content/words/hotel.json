@@ -23,13 +23,15 @@
           "id": "ex_hotel_1",
           "sentence": "The hotel is right next to the beach.",
           "target": "hotel",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə hoʊtˈɛl ɪz ɹˈaɪt nˈɛkst tə ðə bˈiːtʃ"
         },
         {
           "id": "ex_hotel_2",
           "sentence": "We left the hotel early to catch the train.",
           "target": "hotel",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː lˈɛft ðə hoʊtˈɛl ˈɜːli tə kˈætʃ ðə tɹˈeɪn"
         }
       ]
     }

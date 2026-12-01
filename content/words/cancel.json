@@ -27,13 +27,15 @@
           "id": "ex_cancel_1",
           "sentence": "The airline cancelled the flight because of the storm.",
           "target": "cancelled",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɪ ˈɛɹlaɪn kˈænsəld ðə flˈaɪt bɪkˈʌz ʌvðə stˈoːɹm"
         },
         {
           "id": "ex_cancel_2",
           "sentence": "You can cancel the booking up to two days before.",
           "target": "cancel",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "juː kæn kˈænsəl ðə bˈʊkɪŋ ˌʌp tə tˈuː dˈeɪz bᵻfˈoːɹ"
         }
       ]
     }

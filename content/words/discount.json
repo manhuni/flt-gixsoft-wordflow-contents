@@ -21,13 +21,15 @@
           "id": "ex_discount_1_1",
           "sentence": "The shop offered a discount on older models.",
           "target": "discount",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə ʃˈɑːp ˈɔfɚd ɐ dˈɪskaʊnt ˌɔn ˈoʊldɚ mˈɑːdəlz"
         },
         {
           "id": "ex_discount_1_2",
           "sentence": "Ask whether the price includes the discount.",
           "target": "discount",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ˈæsk wˈɛðɚ ðə pɹˈaɪs ɪŋklˈuːdz ðə dˈɪskaʊnt"
         }
       ]
     }

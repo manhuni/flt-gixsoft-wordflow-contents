@@ -21,13 +21,15 @@
           "id": "ex_vocabulary_1",
           "sentence": "Reading helps you build vocabulary.",
           "target": "vocabulary",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ɹˈiːdɪŋ hˈɛlps juː bˈɪld voʊkˈæbjʊlˌɛɹi"
         },
         {
           "id": "ex_vocabulary_2",
           "sentence": "The course expects a wide vocabulary.",
           "target": "vocabulary",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə kˈoːɹs ɛkspˈɛkts ɐ wˈaɪd voʊkˈæbjʊlˌɛɹi"
         }
       ]
     }

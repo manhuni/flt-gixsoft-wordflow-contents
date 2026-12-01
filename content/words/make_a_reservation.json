@@ -21,7 +21,8 @@
           "id": "ex_make_a_reservation_1",
           "sentence": "Call the hotel to make a reservation.",
           "target": "make a reservation",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "kˈɔːl ðə hoʊtˈɛl tə mˌeɪk ɐ ɹˌɛzɚvˈeɪʃən"
         }
       ]
     }

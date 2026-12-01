@@ -21,13 +21,15 @@
           "id": "ex_posture_1_1",
           "sentence": "Change your posture if you have been sitting for a long time.",
           "target": "posture",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "tʃˈeɪndʒ jʊɹ pˈɔstʃɚ ɪf juː hɐvbɪn sˈɪɾɪŋ fɚɹə lˈɔŋ tˈaɪm"
         },
         {
           "id": "ex_posture_1_2",
           "sentence": "The instructor explained how posture affects balance.",
           "target": "posture",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðɪ ɪnstɹˈʌktɚɹ ɛksplˈeɪnd hˌaʊ pˈɔstʃɚɹ ɐfˈɛkts bˈæləns"
         }
       ]
     }

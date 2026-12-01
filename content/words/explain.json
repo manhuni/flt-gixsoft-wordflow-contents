@@ -25,13 +25,15 @@
           "id": "ex_explain_1",
           "sentence": "Can you explain the rule again?",
           "target": "explain",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "kæn juː ɛksplˈeɪn ðə ɹˈuːl ɐɡˈɛn"
         },
         {
           "id": "ex_explain_2",
           "sentence": "He explained the problem in two sentences.",
           "target": "explained",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "hiː ɛksplˈeɪnd ðə pɹˈɑːbləm ɪn tˈuː sˈɛntənsᵻz"
         }
       ]
     }

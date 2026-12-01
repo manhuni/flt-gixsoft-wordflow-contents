@@ -22,19 +22,22 @@
           "id": "ex_simmer_1_1",
           "sentence": "Let the soup simmer for twenty minutes.",
           "target": "simmer",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "lˈɛt ðə sˈuːp sˈɪmɚ fɔːɹ twˈɛnti mˈɪnɪts"
         },
         {
           "id": "ex_simmer_1_2",
           "sentence": "The sauce should simmer until it thickens.",
           "target": "simmer",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə sˈɔːs ʃˌʊd sˈɪmɚɹ ʌntˈɪl ɪt θˈɪkənz"
         },
         {
           "id": "ex_context_19_simmer_21",
           "sentence": "Recipe note: When the soup begins to boil, turn the heat down and let it simmer. Look for small bubbles rising occasionally rather than a rolling boil.\n\nLeave the lid slightly open if you want the soup to thicken. Stir from time to time so vegetables do not stick to the bottom.",
           "target": "simmer",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ɹˈɛsᵻpˌiː nˈoʊt wˌɛn ðə sˈuːp bɪɡˈɪnz tə bˈɔɪl tˈɜːn ðə hˈiːt dˌaʊn ænd lˈɛt ɪt sˈɪmɚ lˈʊk fɔːɹ smˈɔːl bˈʌbəlz ɹˈaɪzɪŋ əkˈeɪʒənəli ɹˈæðɚ ðˌænɚ ɹˈoʊlɪŋ bˈɔɪl\n\nlˈiːv ðə lˈɪd slˈaɪtli ˈoʊpən ɪf juː wˈɔnt ðə sˈuːp tə θˈɪkən stˈɜː fɹʌm tˈaɪm tə tˈaɪm sˌoʊ vˈɛdʒɪɾəbəlz duːnˌɑːt stˈɪk tə ðə bˈɑːɾəm"
         }
       ]
     }

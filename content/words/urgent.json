@@ -21,13 +21,15 @@
           "id": "ex_urgent_1",
           "sentence": "There is an urgent message from the office.",
           "target": "urgent",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɛɹ ɪz ɐn ˈɜːdʒənt mˈɛsɪdʒ fɹʌmðɪ ˈɑːfɪs"
         },
         {
           "id": "ex_urgent_2",
           "sentence": "This repair is urgent, the pipe is leaking.",
           "target": "urgent",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɪs ɹᵻpˈɛɹ ɪz ˈɜːdʒənt ðə pˈaɪp ɪz lˈiːkɪŋ"
         }
       ]
     }

@@ -23,13 +23,15 @@
           "id": "ex_honest_1",
           "sentence": "To be honest, I did not like the film.",
           "target": "honest",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "təbi ˈɑːnɪst aɪ dɪdnˌɑːt lˈaɪk ðə fˈɪlm"
         },
         {
           "id": "ex_honest_2",
           "sentence": "An honest answer is better than a nice one.",
           "target": "honest",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɐn ˈɑːnɪst ˈænsɚɹ ɪz bˈɛɾɚ ðˌænə nˈaɪs wˌʌn"
         }
       ]
     }

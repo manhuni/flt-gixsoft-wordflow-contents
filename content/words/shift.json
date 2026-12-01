@@ -22,13 +22,15 @@
           "id": "ex_shift_1_1",
           "sentence": "My shift starts at six in the morning.",
           "target": "shift",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "maɪ ʃˈɪft stˈɑːɹts æt sˈɪks ɪnðə mˈɔːɹnɪŋ"
         },
         {
           "id": "ex_shift_1_2",
           "sentence": "Can you cover my shift tomorrow?",
           "target": "shift",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "kæn juː kˈʌvɚ maɪ ʃˈɪft təmˈɑːɹoʊ"
         }
       ]
     },
@@ -45,13 +47,15 @@
           "id": "ex_shift_2_1",
           "sentence": "Can you shift the chair a little to the left?",
           "target": "shift",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "kæn juː ʃˈɪft ðə tʃˈɛɹ ɐ lˈɪɾəl tə ðə lˈɛft"
         },
         {
           "id": "ex_shift_2_2",
           "sentence": "We need to shift the table away from the door.",
           "target": "shift",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "wiː nˈiːd tə ʃˈɪft ðə tˈeɪbəl ɐwˈeɪ fɹʌmðə dˈoːɹ"
         }
       ]
     }

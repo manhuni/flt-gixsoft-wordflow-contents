@@ -25,7 +25,8 @@
           "id": "ex_sleep_1",
           "sentence": "I did not sleep well last night.",
           "target": "sleep",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ dɪdnˌɑːt slˈiːp wˈɛl lˈæst nˈaɪt"
         }
       ]
     },
@@ -41,7 +42,8 @@
           "id": "ex_sleep_2",
           "sentence": "A good night of sleep does wonders.",
           "target": "sleep",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɐ ɡˈʊd nˈaɪt ʌv slˈiːp dˈʌz wˈʌndɚz"
         }
       ]
     }

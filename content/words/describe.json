@@ -25,13 +25,15 @@
           "id": "ex_describe_1",
           "sentence": "Describe the house in three sentences.",
           "target": "Describe",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "dᵻskɹˈaɪb ðə hˈaʊs ɪn θɹˈiː sˈɛntənsᵻz"
         },
         {
           "id": "ex_describe_2",
           "sentence": "She described the room in great detail.",
           "target": "described",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː dᵻskɹˈaɪbd ðə ɹˈuːm ɪn ɡɹˈeɪt diːtˈeɪl"
         }
       ]
     }

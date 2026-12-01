@@ -23,13 +23,15 @@
           "id": "ex_battery_1",
           "sentence": "The battery is almost empty.",
           "target": "battery",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə bˈæɾɚɹi ɪz ˈɔːlmoʊst ˈɛmpti"
         },
         {
           "id": "ex_battery_2",
           "sentence": "A new battery lasts about a day.",
           "target": "battery",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɐ nˈuː bˈæɾɚɹi lˈæsts ɐbˌaʊt ɐ dˈeɪ"
         }
       ]
     }

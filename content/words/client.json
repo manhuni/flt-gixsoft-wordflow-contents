@@ -23,13 +23,15 @@
           "id": "ex_client_1",
           "sentence": "The client asked for a change to the design.",
           "target": "client",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə klˈaɪənt ˈæskt fɚɹə tʃˈeɪndʒ tə ðə dɪzˈaɪn"
         },
         {
           "id": "ex_client_2",
           "sentence": "Most of our clients come from the city.",
           "target": "clients",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "mˈoʊst əv ˌaʊɚ klˈaɪənts kˈʌm fɹʌmðə sˈɪɾi"
         }
       ]
     }

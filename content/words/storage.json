@@ -21,13 +21,15 @@
           "id": "ex_storage_1",
           "sentence": "The photos take up a lot of storage.",
           "target": "storage",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə fˈoʊɾoʊz tˈeɪk ˌʌp ɐ lˈɑːt ʌv stˈoːɹɪdʒ"
         },
         {
           "id": "ex_storage_2",
           "sentence": "The tablet has no storage left for new games.",
           "target": "storage",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə tˈæblət hɐz nˈoʊ stˈoːɹɪdʒ lˈɛft fɔːɹ nˈuː ɡˈeɪmz"
         }
       ]
     }

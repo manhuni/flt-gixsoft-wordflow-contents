@@ -21,13 +21,15 @@
           "id": "ex_anxious_1",
           "sentence": "He felt anxious before the interview.",
           "target": "anxious",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː fˈɛlt ˈæŋʃəs bᵻfˌoːɹ ðɪ ˈɪntɚvjˌuː"
         },
         {
           "id": "ex_anxious_2",
           "sentence": "We get anxious when the results arrive.",
           "target": "anxious",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "wiː ɡɛt ˈæŋʃəs wɛn ðə ɹɪzˈʌlts ɚɹˈaɪv"
         }
       ]
     }

@@ -26,7 +26,8 @@
           "id": "ex_plan_1",
           "sentence": "We plan to leave after lunch.",
           "target": "plan",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː plˈæn tə lˈiːv ˈæftɚ lˈʌntʃ"
         }
       ]
     },
@@ -42,7 +43,8 @@
           "id": "ex_plan_2",
           "sentence": "What is your plan for the weekend?",
           "target": "plan",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wˌʌt ɪz jʊɹ plˈæn fɚðə wˈiːkɛnd"
         }
       ]
     }

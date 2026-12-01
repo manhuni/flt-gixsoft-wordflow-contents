@@ -25,13 +25,15 @@
           "id": "ex_crash_1",
           "sentence": "The app crashed twice while I was typing.",
           "target": "crashed",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ˈæp kɹˈæʃt twˈaɪs wˌaɪl aɪ wʌz tˈaɪpɪŋ"
         },
         {
           "id": "ex_crash_2",
           "sentence": "The old program crashes on every large file.",
           "target": "crashes",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ˈoʊld pɹˈoʊɡɹæm kɹˈæʃᵻz ˌɔn ˈɛvɹi lˈɑːɹdʒ fˈaɪl"
         }
       ]
     }

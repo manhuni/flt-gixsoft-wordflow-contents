@@ -26,13 +26,15 @@
           "id": "ex_suggest_1",
           "sentence": "I suggest starting with the easy part.",
           "target": "suggest",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ sədʒˈɛst stˈɑːɹɾɪŋ wɪððɪ ˈiːzi pˈɑːɹt"
         },
         {
           "id": "ex_suggest_2",
           "sentence": "He suggested a walk in the park.",
           "target": "suggested",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː sədʒˈɛstᵻd ɐ wˈɔːk ɪnðə pˈɑːɹk"
         }
       ]
     }

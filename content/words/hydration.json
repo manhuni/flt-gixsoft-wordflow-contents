@@ -22,13 +22,15 @@
           "id": "ex_hydration_1_1",
           "sentence": "Regular breaks help with hydration on long walks.",
           "target": "hydration",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ɹˈɛɡjʊlɚ bɹˈeɪks hˈɛlp wɪð haɪdɹˈeɪʃən ˌɔn lˈɔŋ wˈɔːks"
         },
         {
           "id": "ex_hydration_1_2",
           "sentence": "Carry water to maintain hydration during exercise.",
           "target": "hydration",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "kˈæɹi wˈɔːɾɚ tə meɪntˈeɪn haɪdɹˈeɪʃən dˈʊɹɹɪŋ ˈɛksɚsˌaɪz"
         }
       ]
     }

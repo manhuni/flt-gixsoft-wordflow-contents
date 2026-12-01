@@ -23,13 +23,15 @@
           "id": "ex_essay_1",
           "sentence": "I have to write an essay about city life.",
           "target": "essay",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ hæv tə ɹˈaɪt ɐn ˈɛseɪ ɐbˌaʊt sˈɪɾi lˈaɪf"
         },
         {
           "id": "ex_essay_2",
           "sentence": "Her essay about the war won a prize.",
           "target": "essay",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hɜːɹ ˈɛseɪ ɐbˌaʊt ðə wˈɔːɹ wˈʌn ɐ pɹˈaɪz"
         }
       ]
     }

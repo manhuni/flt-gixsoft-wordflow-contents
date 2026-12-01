@@ -22,19 +22,22 @@
           "id": "ex_compost_1_1",
           "sentence": "We added compost to the garden soil.",
           "target": "compost",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "wiː ˈædᵻd kˈɑːmpoʊst tə ðə ɡˈɑːɹdən sˈɔɪl"
         },
         {
           "id": "ex_compost_1_2",
           "sentence": "The leaves will break down into compost.",
           "target": "compost",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə lˈiːvz wɪl bɹˈeɪk dˌaʊn ˌɪntʊ kˈɑːmpoʊst"
         },
         {
           "id": "ex_context_19_compost_27",
           "sentence": "Garden guide: Mix the compost into the soil before planting the new seedlings. Break up large lumps and spread the material evenly across the bed.\n\nKeep some of the finished material in a covered bin for later. Put fresh plant scraps in the separate pile that is still breaking down.",
           "target": "compost",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ɡˈɑːɹdən ɡˈaɪd mˈɪks ðə kˈɑːmpoʊst ˌɪntʊ ðə sˈɔɪl bᵻfˌoːɹ plˈæntɪŋ ðə nˈuː sˈiːdlɪŋz bɹˈeɪk ˌʌp lˈɑːɹdʒ lˈʌmps ænd spɹˈɛd ðə mətˈɪɹiəl ˈiːvənli əkɹˌɑːs ðə bˈɛd\n\nkˈiːp sˌʌm ʌvðə fˈɪnɪʃt mətˈɪɹiəl ɪn ɐ kˈʌvɚd bˈɪn fɔːɹ lˈeɪɾɚ pˌʊt fɹˈɛʃ plˈænt skɹˈæps ɪnðə sˈɛpɹət pˈaɪl ðæt ɪz stˈɪl bɹˈeɪkɪŋ dˈaʊn"
         }
       ]
     }

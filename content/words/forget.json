@@ -26,13 +26,15 @@
           "id": "ex_forget_1",
           "sentence": "Do not forget your keys.",
           "target": "forget",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "duːnˌɑːt fɚɡˈɛt jʊɹ kˈiːz"
         },
         {
           "id": "ex_forget_2",
           "sentence": "I forgot her name at the party.",
           "target": "forgot",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ fɚɡˈɑːt hɜː nˈeɪm æt ðə pˈɑːɹɾi"
         }
       ]
     }

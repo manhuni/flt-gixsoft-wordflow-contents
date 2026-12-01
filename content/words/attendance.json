@@ -21,13 +21,15 @@
           "id": "ex_attendance_1",
           "sentence": "Attendance at the lecture is not compulsory.",
           "target": "Attendance",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ɐtˈɛndəns æt ðə lˈɛktʃɚɹ ɪz nˌɑːt kəmpˈʌlsɚɹi"
         },
         {
           "id": "ex_attendance_2",
           "sentence": "His attendance at work has been very good.",
           "target": "attendance",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "hɪz ɐtˈɛndəns æt wˈɜːk hˈæzbiːn vˈɛɹi ɡˈʊd"
         }
       ]
     }

@@ -25,13 +25,15 @@
           "id": "ex_wish_1",
           "sentence": "I wish you a happy birthday.",
           "target": "wish",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ wˈɪʃ juː ɐ hˈæpi bˈɜːθdeɪ"
         },
         {
           "id": "ex_wish_2",
           "sentence": "She wished she had more time.",
           "target": "wished",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː wˈɪʃt ʃiː hæd mˈoːɹ tˈaɪm"
         }
       ]
     }

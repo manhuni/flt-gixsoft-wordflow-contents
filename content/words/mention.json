@@ -25,13 +25,15 @@
           "id": "ex_mention_1",
           "sentence": "He mentioned the price but not the date.",
           "target": "mentioned",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː mˈɛnʃənd ðə pɹˈaɪs bˌʌt nˌɑːt ðə dˈeɪt"
         },
         {
           "id": "ex_mention_2",
           "sentence": "She mentioned a new shop near the station.",
           "target": "mentioned",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː mˈɛnʃənd ɐ nˈuː ʃˈɑːp nˌɪɹ ðə stˈeɪʃən"
         }
       ]
     }

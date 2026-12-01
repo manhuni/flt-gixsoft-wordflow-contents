@@ -25,13 +25,15 @@
           "id": "ex_borrow_1",
           "sentence": "I borrowed some money from my brother.",
           "target": "borrowed",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ bˈɑːɹoʊd sˌʌm mˈʌni fɹʌm maɪ bɹˈʌðɚ"
         },
         {
           "id": "ex_borrow_2",
           "sentence": "You can borrow a bike from the station.",
           "target": "borrow",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "juː kæn bˈɑːɹoʊ ɐ bˈaɪk fɹʌmðə stˈeɪʃən"
         }
       ]
     }

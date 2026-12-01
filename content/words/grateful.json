@@ -21,13 +21,15 @@
           "id": "ex_grateful_1",
           "sentence": "I am grateful for all the help you gave me.",
           "target": "grateful",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪɐm ɡɹˈeɪtfəl fɔːɹ ˈɔːl ðə hˈɛlp juː ɡˈeɪv mˌiː"
         },
         {
           "id": "ex_grateful_2",
           "sentence": "She was grateful to her neighbour for the food.",
           "target": "grateful",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː wʌz ɡɹˈeɪtfəl tə hɜː nˈeɪbɚ fɚðə fˈuːd"
         }
       ]
     }

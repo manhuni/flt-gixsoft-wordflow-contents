@@ -24,13 +24,15 @@
           "id": "ex_shy_1",
           "sentence": "The shy boy stood near the door.",
           "target": "shy",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə ʃˈaɪ bˈɔɪ stˈʊd nˌɪɹ ðə dˈoːɹ"
         },
         {
           "id": "ex_shy_2",
           "sentence": "She is shy about speaking in front of a crowd.",
           "target": "shy",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː ɪz ʃˈaɪ ɐbˌaʊt spˈiːkɪŋ ɪn fɹˈʌnt əvə kɹˈaʊd"
         }
       ]
     }

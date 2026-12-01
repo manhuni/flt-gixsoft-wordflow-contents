@@ -21,13 +21,15 @@
           "id": "ex_hungry_1",
           "sentence": "Are you hungry? There is soup in the kitchen.",
           "target": "hungry",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɑːɹ juː hˈʌŋɡɹi ðɛɹ ɪz sˈuːp ɪnðə kˈɪtʃən"
         },
         {
           "id": "ex_hungry_2",
           "sentence": "The walk made everyone hungry.",
           "target": "hungry",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə wˈɔːk mˌeɪd ˈɛvɹɪwˌʌn hˈʌŋɡɹi"
         }
       ]
     }

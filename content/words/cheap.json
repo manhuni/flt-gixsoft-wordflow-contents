@@ -24,13 +24,15 @@
           "id": "ex_cheap_1",
           "sentence": "The shop at the corner is cheaper.",
           "target": "cheaper",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə ʃˈɑːp æt ðə kˈɔːɹnɚɹ ɪz tʃˈiːpɚ"
         },
         {
           "id": "ex_cheap_2",
           "sentence": "These shoes are cheap but they last.",
           "target": "cheap",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðiːz ʃˈuːz ɑːɹ tʃˈiːp bˌʌt ðeɪ lˈæst"
         }
       ]
     }

@@ -25,13 +25,15 @@
           "id": "ex_board_1",
           "sentence": "Passengers board from gate twelve.",
           "target": "board",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "pˈæsɪndʒɚz bˈoːɹd fɹʌm ɡˈeɪt twˈɛlv"
         },
         {
           "id": "ex_board_2",
           "sentence": "We boarded the plane in Paris.",
           "target": "boarded",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "wiː bˈoːɹdᵻd ðə plˈeɪn ɪn pˈæɹɪs"
         }
       ]
     }

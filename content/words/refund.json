@@ -24,13 +24,15 @@
           "id": "ex_refund_1",
           "sentence": "They gave me a refund when the item was broken.",
           "target": "refund",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðeɪ ɡˈeɪv mˌiː ɐ ɹˈiːfʌnd wɛn ðɪ ˈaɪɾəm wʌz bɹˈoʊkən"
         },
         {
           "id": "ex_refund_2",
           "sentence": "I asked for a refund and got the money back.",
           "target": "refund",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ ˈæskt fɚɹɚ ɹˈiːfʌnd ænd ɡɑːt ðə mˈʌni bˈæk"
         }
       ]
     }

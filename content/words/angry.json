@@ -24,13 +24,15 @@
           "id": "ex_angry_1",
           "sentence": "My father was angry about the broken window.",
           "target": "angry",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "maɪ fˈɑːðɚ wʌz ˈæŋɡɹi ɐbˌaʊt ðə bɹˈoʊkən wˈɪndoʊ"
         },
         {
           "id": "ex_angry_2",
           "sentence": "She got angry when nobody answered the phone.",
           "target": "angry",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː ɡɑːt ˈæŋɡɹi wɛn nˈoʊbɑːdi ˈænsɚd ðə fˈoʊn"
         }
       ]
     }

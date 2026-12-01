@@ -21,13 +21,15 @@
           "id": "ex_detour_1_1",
           "sentence": "We took a detour around the roadworks.",
           "target": "detour",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "wiː tˈʊk ɐ dˈiːtʊɹ ɚɹˈaʊnd ðə ɹˈoʊdwɜːks"
         },
         {
           "id": "ex_detour_1_2",
           "sentence": "A short detour led us past the river.",
           "target": "detour",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ɐ ʃˈɔːɹt dˈiːtʊɹ lˈɛd ˌʌs pˈæst ðə ɹˈɪvɚ"
         }
       ]
     }

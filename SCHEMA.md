@@ -46,3 +46,10 @@ sense record and use `definition_language` for their source language
 Run `python tools/publish.py --check`, commit the editable files, and push to
 `main` to trigger publication. WordFlow downloads the new pack through its
 normal content update flow.
+
+### Example pronunciation
+
+The optional `ipa` field on an example contains the full English transcription
+in US IPA, without surrounding slashes. Keep paragraph breaks as `\n\n` and
+update the transcription when the example text changes. Existing transcriptions
+were generated with eSpeak NG and can be corrected directly in the word file.

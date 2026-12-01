@@ -25,13 +25,15 @@
           "id": "ex_upload_1",
           "sentence": "Upload the photo and send the link.",
           "target": "Upload",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ˈʌploʊd ðə fˈoʊɾoʊ ænd sˈɛnd ðə lˈɪŋk"
         },
         {
           "id": "ex_upload_2",
           "sentence": "The upload finished after ten minutes.",
           "target": "upload",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ˈʌploʊd fˈɪnɪʃt ˈæftɚ tˈɛn mˈɪnɪts"
         }
       ]
     }

@@ -24,13 +24,15 @@
           "id": "ex_salary_1",
           "sentence": "The salary is paid on the last day of the month.",
           "target": "salary",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə sˈælɚɹi ɪz pˈeɪd ɔnðə lˈæst dˈeɪ ʌvðə mˈʌnθ"
         },
         {
           "id": "ex_salary_2",
           "sentence": "He asked about the salary range for the job.",
           "target": "salary",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː ˈæskt ɐbˌaʊt ðə sˈælɚɹi ɹˈeɪndʒ fɚðə dʒˈɑːb"
         }
       ]
     }

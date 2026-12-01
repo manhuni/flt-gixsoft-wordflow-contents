@@ -25,13 +25,15 @@
           "id": "ex_tidy_1",
           "sentence": "Tidy your desk before you go home.",
           "target": "Tidy",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "tˈaɪdi jʊɹ dˈɛsk bᵻfˌoːɹ juː ɡˌoʊ hˈoʊm"
         },
         {
           "id": "ex_tidy_2",
           "sentence": "She tidied the room in ten minutes.",
           "target": "tidied",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː tˈaɪdid ðə ɹˈuːm ɪn tˈɛn mˈɪnɪts"
         }
       ]
     }

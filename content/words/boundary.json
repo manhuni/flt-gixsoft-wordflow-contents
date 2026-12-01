@@ -22,13 +22,15 @@
           "id": "ex_boundary_1_1",
           "sentence": "It is reasonable to set a boundary around your free time.",
           "target": "boundary",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ɪɾ ɪz ɹˈiːzənəbəl tə sˈɛt ɐ bˈaʊndɚɹi ɚɹˈaʊnd jʊɹ fɹˈiː tˈaɪm"
         },
         {
           "id": "ex_boundary_1_2",
           "sentence": "Respect the boundary they explained to you.",
           "target": "boundary",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ɹᵻspˈɛkt ðə bˈaʊndɚɹi ðeɪ ɛksplˈeɪnd tə juː"
         }
       ]
     }

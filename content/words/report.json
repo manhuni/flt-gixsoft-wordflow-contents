@@ -25,13 +25,15 @@
           "id": "ex_report_1",
           "sentence": "She wrote a short report about the accident.",
           "target": "report",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː ɹˈoʊt ɐ ʃˈɔːɹt ɹᵻpˈoːɹt ɐbˌaʊt ðɪ ˈæksɪdənt"
         },
         {
           "id": "ex_report_2",
           "sentence": "The sales report comes out every Monday.",
           "target": "report",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə sˈeɪlz ɹᵻpˈoːɹt kˈʌmz ˈaʊt ˈɛvɹi mˈʌndeɪ"
         }
       ]
     }

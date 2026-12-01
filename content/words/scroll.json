@@ -25,13 +25,15 @@
           "id": "ex_scroll_1",
           "sentence": "Scroll down to see the rest of the list.",
           "target": "Scroll",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "skɹˈoʊl dˌaʊn tə sˈiː ðə ɹˈɛst ʌvðə lˈɪst"
         },
         {
           "id": "ex_scroll_2",
           "sentence": "I scrolled through the photos on the train.",
           "target": "scrolled",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ skɹˈoʊld θɹuː ðə fˈoʊɾoʊz ɔnðə tɹˈeɪn"
         }
       ]
     }

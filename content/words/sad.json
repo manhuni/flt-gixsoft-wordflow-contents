@@ -24,13 +24,15 @@
           "id": "ex_sad_1",
           "sentence": "He felt sad when the old dog died.",
           "target": "sad",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "hiː fˈɛlt sˈæd wɛn ðɪ ˈoʊld dˈɑːɡ dˈaɪd"
         },
         {
           "id": "ex_sad_2",
           "sentence": "It is a sad story but it has a good end.",
           "target": "sad",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɪɾ ɪz ɐ sˈæd stˈoːɹi bˌʌt ɪt hɐz ɐ ɡˈʊd ˈɛnd"
         }
       ]
     }

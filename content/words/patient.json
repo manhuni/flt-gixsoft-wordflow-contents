@@ -21,13 +21,15 @@
           "id": "ex_patient_1",
           "sentence": "Please be patient, the doctor will call you soon.",
           "target": "patient",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "plˈiːz biː pˈeɪʃənt ðə dˈɑːktɚ wɪl kˈɔːl juː sˈuːn"
         },
         {
           "id": "ex_patient_2",
           "sentence": "She is patient with young children.",
           "target": "patient",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː ɪz pˈeɪʃənt wɪð jˈʌŋ tʃˈɪldɹən"
         }
       ]
     }

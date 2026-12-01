@@ -21,13 +21,15 @@
           "id": "ex_expensive_1",
           "sentence": "That restaurant is too expensive for me.",
           "target": "expensive",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðæt ɹˈɛstɹɑːnt ɪz tˈuː ɛkspˈɛnsɪv fɔːɹ mˌiː"
         },
         {
           "id": "ex_expensive_2",
           "sentence": "The repair was more expensive than the new machine.",
           "target": "expensive",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə ɹᵻpˈɛɹ wʌz mˈoːɹ ɛkspˈɛnsɪv ðɐn ðə nˈuː məʃˈiːn"
         }
       ]
     }

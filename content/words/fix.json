@@ -26,13 +26,15 @@
           "id": "ex_fix_1",
           "sentence": "Can you fix the tap in the kitchen?",
           "target": "fix",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "kæn juː fˈɪks ðə tˈæp ɪnðə kˈɪtʃən"
         },
         {
           "id": "ex_fix_2",
           "sentence": "They fixed the problem with a new update.",
           "target": "fixed",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðeɪ fˈɪkst ðə pɹˈɑːbləm wɪð ɐ nˈuː ˈʌpdeɪt"
         }
       ]
     }

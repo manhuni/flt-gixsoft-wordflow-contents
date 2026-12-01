@@ -25,13 +25,15 @@
           "id": "ex_delay_1",
           "sentence": "There is a two hour delay on all flights.",
           "target": "delay",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɛɹ ɪz ɐ tˈuː ˈaʊɚ dᵻlˈeɪ ˌɔn ˈɔːl flˈaɪts"
         },
         {
           "id": "ex_delay_2",
           "sentence": "Rain caused the delay to the train.",
           "target": "delay",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɹˈeɪn kˈɔːzd ðə dᵻlˈeɪ tə ðə tɹˈeɪn"
         }
       ]
     }

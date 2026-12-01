@@ -23,13 +23,15 @@
           "id": "ex_colleague_1",
           "sentence": "A colleague helped me finish the report.",
           "target": "colleague",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ɐ kˈɑːliːɡ hˈɛlpt mˌiː fˈɪnɪʃ ðə ɹᵻpˈoːɹt"
         },
         {
           "id": "ex_colleague_2",
           "sentence": "She is my colleague in the design team.",
           "target": "colleague",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː ɪz maɪ kˈɑːliːɡ ɪnðə dɪzˈaɪn tˈiːm"
         }
       ]
     }

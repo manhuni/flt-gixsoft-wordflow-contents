@@ -21,13 +21,15 @@
           "id": "ex_laundry_1",
           "sentence": "I still have to do the laundry today.",
           "target": "laundry",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ stˈɪl hæv tə dˈuː ðə lˈɔːndɹi tədˈeɪ"
         },
         {
           "id": "ex_laundry_2",
           "sentence": "The laundry is dry and ready to fold.",
           "target": "laundry",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə lˈɔːndɹi ɪz dɹˈaɪ ænd ɹˈɛdi tə fˈoʊld"
         }
       ]
     }

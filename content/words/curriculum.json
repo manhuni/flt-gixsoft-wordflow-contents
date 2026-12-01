@@ -24,13 +24,15 @@
           "id": "ex_curriculum_1",
           "sentence": "The new curriculum adds a course in coding.",
           "target": "curriculum",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə nˈuː kɜːɹˈɪkjʊləm ˈædz ɐ kˈoːɹs ɪn kˈoʊdɪŋ"
         },
         {
           "id": "ex_curriculum_2",
           "sentence": "The curriculum covers maths, science and history.",
           "target": "curriculum",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə kɜːɹˈɪkjʊləm kˈʌvɚz mˈæθs sˈaɪəns ænd hˈɪstɚɹi"
         }
       ]
     }

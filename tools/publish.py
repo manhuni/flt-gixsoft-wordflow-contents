@@ -45,6 +45,9 @@ def assemble(version):
             if not LANGUAGE_TAG.fullmatch(language):
                 raise ValueError(f"{sense['id']}: invalid definition_language")
             for example in sense.pop("examples"):
+                ipa = example.get("ipa")
+                if ipa is not None and (not isinstance(ipa, str) or not ipa.strip()):
+                    raise ValueError(f"{example['id']}: ipa must contain a transcription")
                 target = example.get("target")
                 if not isinstance(target, str) or not target or target not in example["sentence"]:
                     raise ValueError(f"{example['id']}: target must appear verbatim in sentence")

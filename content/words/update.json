@@ -25,7 +25,8 @@
           "id": "ex_update_1",
           "sentence": "The app has a new update this morning.",
           "target": "update",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ˈæp hɐz ɐ nˈuː ˈʌpdeɪt ðɪs mˈɔːɹnɪŋ"
         }
       ]
     },
@@ -41,7 +42,8 @@
           "id": "ex_update_2",
           "sentence": "Update the program before you open it.",
           "target": "Update",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ˈʌpdeɪt ðə pɹˈoʊɡɹæm bᵻfˌoːɹ juː ˈoʊpən ɪt"
         }
       ]
     }

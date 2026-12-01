@@ -25,13 +25,15 @@
           "id": "ex_connect_1",
           "sentence": "Connect the cable to the blue port.",
           "target": "Connect",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "kənˈɛkt ðə kˈeɪbəl tə ðə blˈuː pˈoːɹt"
         },
         {
           "id": "ex_connect_2",
           "sentence": "The app cannot connect to the server.",
           "target": "connect",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðɪ ˈæp kænˈɑːt kənˈɛkt tə ðə sˈɜːvɚ"
         }
       ]
     }

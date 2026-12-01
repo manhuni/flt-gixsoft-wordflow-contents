@@ -23,13 +23,15 @@
           "id": "ex_excursion_1",
           "sentence": "The school organized an excursion to the museum.",
           "target": "excursion",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə skˈuːl ˈɔːɹɡənˌaɪzd ɐn ɛkskˈɜːʃən tə ðə mjuːzˈiəm"
         },
         {
           "id": "ex_excursion_2",
           "sentence": "It was a day excursion to the old town.",
           "target": "excursion",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ɪt wʌzɐ dˈeɪ ɛkskˈɜːʃən tə ðɪ ˈoʊld tˈaʊn"
         }
       ]
     }

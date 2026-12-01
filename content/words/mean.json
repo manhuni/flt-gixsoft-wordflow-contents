@@ -25,7 +25,8 @@
           "id": "ex_mean_1",
           "sentence": "What does this word mean?",
           "target": "mean",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wˌʌt dˈʌz ðɪs wˈɜːd mˈiːn"
         }
       ]
     },
@@ -41,7 +42,8 @@
           "id": "ex_mean_2",
           "sentence": "I did not mean to make you angry.",
           "target": "mean",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ dɪdnˌɑːt mˈiːn tə mˌeɪk juː ˈæŋɡɹi"
         }
       ]
     }

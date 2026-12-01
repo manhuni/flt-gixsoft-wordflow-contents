@@ -25,13 +25,15 @@
           "id": "ex_try_1",
           "sentence": "Try again if the door does not open.",
           "target": "Try",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "tɹˈaɪ ɐɡˈɛn ɪf ðə dˈoːɹ dʌznˌɑːt ˈoʊpən"
         },
         {
           "id": "ex_try_2",
           "sentence": "I tried the soup and it was great.",
           "target": "tried",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ tɹˈaɪd ðə sˈuːp ænd ɪt wʌz ɡɹˈeɪt"
         }
       ]
     }

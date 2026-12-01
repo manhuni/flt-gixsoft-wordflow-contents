@@ -21,13 +21,15 @@
           "id": "ex_encrypt_1_1",
           "sentence": "The app can encrypt files before sending them.",
           "target": "encrypt",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðɪ ˈæp kæn ɛŋkɹˈɪpt fˈaɪlz bᵻfˌoːɹ sˈɛndɪŋ ðˌɛm"
         },
         {
           "id": "ex_encrypt_1_2",
           "sentence": "Please encrypt the backup before storing it online.",
           "target": "encrypt",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "plˈiːz ɛŋkɹˈɪpt ðə bˈækʌp bᵻfˌoːɹ stˈoːɹɪŋ ɪɾ ˈɑːnlaɪn"
         }
       ]
     }

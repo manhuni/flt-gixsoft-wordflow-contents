@@ -21,13 +21,15 @@
           "id": "ex_income_1",
           "sentence": "She has a second income from teaching music.",
           "target": "income",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː hɐz ɐ sˈɛkənd ˈɪŋkʌm fɹʌm tˈiːtʃɪŋ mjˈuːzɪk"
         },
         {
           "id": "ex_income_2",
           "sentence": "Most of the income goes into the savings account.",
           "target": "income",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "mˈoʊst əv ðɪ ˈɪŋkʌm ɡoʊz ˌɪntʊ ðə sˈeɪvɪŋz ɐkˈaʊnt"
         }
       ]
     }

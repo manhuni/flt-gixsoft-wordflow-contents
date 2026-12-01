@@ -24,7 +24,8 @@
           "id": "ex_cost_1",
           "sentence": "The cost of the trip was about five hundred euros.",
           "target": "cost",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə kˈɔst ʌvðə tɹˈɪp wʌz ɐbˌaʊt fˈaɪv hˈʌndɹɪd jˈʊɹɹoʊz"
         }
       ]
     },
@@ -40,7 +41,8 @@
           "id": "ex_cost_2",
           "sentence": "The new car cost more than we expected.",
           "target": "cost",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə nˈuː kˈɑːɹ kˈɔst mˈoːɹ ðɐn wiː ɛkspˈɛktᵻd"
         }
       ]
     }

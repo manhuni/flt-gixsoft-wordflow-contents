@@ -25,13 +25,15 @@
           "id": "ex_negotiate_1",
           "sentence": "We negotiated a better price for the contract.",
           "target": "negotiated",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "wiː nᵻɡˈoʊʃɪˌeɪɾᵻd ɐ bˈɛɾɚ pɹˈaɪs fɚðə kˈɑːntɹækt"
         },
         {
           "id": "ex_negotiate_2",
           "sentence": "They are still negotiating with the landlord.",
           "target": "negotiating",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðeɪ ɑːɹ stˈɪl nᵻɡˈoʊʃɪˌeɪɾɪŋ wɪððə lˈændlɔːɹd"
         }
       ]
     }

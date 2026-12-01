@@ -25,7 +25,8 @@
           "id": "ex_research_1",
           "sentence": "The research on sleep took three years.",
           "target": "research",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə ɹᵻsˈɜːtʃ ˌɔn slˈiːp tˈʊk θɹˈiː jˈɪɹz"
         }
       ]
     },
@@ -41,7 +42,8 @@
           "id": "ex_research_2",
           "sentence": "The team researched the problem for months.",
           "target": "researched",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə tˈiːm ɹᵻsˈɜːtʃt ðə pɹˈɑːbləm fɔːɹ mˈʌnθs"
         }
       ]
     }

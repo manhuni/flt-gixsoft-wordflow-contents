@@ -23,13 +23,15 @@
           "id": "ex_reminder_1",
           "sentence": "Set a reminder so you do not forget the appointment.",
           "target": "reminder",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "sˈɛt ɐ ɹᵻmˈaɪndɚ sˌoʊ juː duːnˌɑːt fɚɡˈɛt ðɪ ɐpˈɔɪntmənt"
         },
         {
           "id": "ex_reminder_2",
           "sentence": "The calendar sent me a reminder about the payment.",
           "target": "reminder",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə kˈæləndɚ sˈɛnt mˌiː ɐ ɹᵻmˈaɪndɚɹ ɐbˌaʊt ðə pˈeɪmənt"
         }
       ]
     }

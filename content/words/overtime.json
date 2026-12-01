@@ -21,13 +21,15 @@
           "id": "ex_overtime_1",
           "sentence": "I worked overtime three nights this week.",
           "target": "overtime",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "aɪ wˈɜːkt ˈoʊvɚtˌaɪm θɹˈiː nˈaɪts ðɪs wˈiːk"
         },
         {
           "id": "ex_overtime_2",
           "sentence": "The company pays extra money for overtime at the weekend.",
           "target": "overtime",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə kˈʌmpəni pˈeɪz ˈɛkstɹə mˈʌni fɔːɹ ˈoʊvɚtˌaɪm æt ðə wˈiːkɛnd"
         }
       ]
     }

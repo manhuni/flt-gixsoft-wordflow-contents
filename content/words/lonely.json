@@ -24,13 +24,15 @@
           "id": "ex_lonely_1",
           "sentence": "New students often feel lonely in the first weeks.",
           "target": "lonely",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "nˈuː stˈuːdənts ˈɔfən fˈiːl lˈoʊnli ɪnðə fˈɜːst wˈiːks"
         },
         {
           "id": "ex_lonely_2",
           "sentence": "The house feels lonely at night.",
           "target": "lonely",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə hˈaʊs fˈiːlz lˈoʊnli æt nˈaɪt"
         }
       ]
     }

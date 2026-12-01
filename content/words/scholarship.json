@@ -24,13 +24,15 @@
           "id": "ex_scholarship_1",
           "sentence": "She won a scholarship to study in Berlin.",
           "target": "scholarship",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ʃiː wˈʌn ɐ skˈɑːlɚʃˌɪp tə stˈʌdi ɪn bɜːlˈɪn"
         },
         {
           "id": "ex_scholarship_2",
           "sentence": "The scholarship pays for the course and the books.",
           "target": "scholarship",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə skˈɑːlɚʃˌɪp pˈeɪz fɚðə kˈoːɹs ænd ðə bˈʊks"
         }
       ]
     }

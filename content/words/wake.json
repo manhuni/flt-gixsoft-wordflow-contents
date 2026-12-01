@@ -25,13 +25,15 @@
           "id": "ex_wake_1",
           "sentence": "I wake up at six every morning.",
           "target": "wake",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ wˈeɪk ˌʌp æt sˈɪks ˈɛvɹi mˈɔːɹnɪŋ"
         },
         {
           "id": "ex_wake_2",
           "sentence": "She woke up late and missed the train.",
           "target": "woke",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː wˈoʊk ˌʌp lˈeɪt ænd mˈɪst ðə tɹˈeɪn"
         }
       ]
     }

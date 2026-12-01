@@ -21,7 +21,8 @@
           "id": "ex_sit_an_exam_1",
           "sentence": "She sat an exam in chemistry.",
           "target": "sat an exam",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ʃiː sˈæt ɐn ɛɡzˈæm ɪn kˈɛmɪstɹi"
         }
       ]
     }

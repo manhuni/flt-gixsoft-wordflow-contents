@@ -23,13 +23,15 @@
           "id": "ex_journey_1",
           "sentence": "The journey home took six hours.",
           "target": "journey",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə dʒˈɜːni hˈoʊm tˈʊk sˈɪks ˈaʊɚz"
         },
         {
           "id": "ex_journey_2",
           "sentence": "It was a long journey but the view was worth it.",
           "target": "journey",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɪt wʌzɐ lˈɔŋ dʒˈɜːni bˌʌt ðə vjˈuː wʌz wˈɜːθ ɪt"
         }
       ]
     }

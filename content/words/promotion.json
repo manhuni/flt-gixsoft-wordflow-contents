@@ -23,13 +23,15 @@
           "id": "ex_promotion_1",
           "sentence": "She got a promotion and a bigger team.",
           "target": "promotion",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ʃiː ɡɑːt ɐ pɹəmˈoʊʃən ænd ɐ bˈɪɡɚ tˈiːm"
         },
         {
           "id": "ex_promotion_2",
           "sentence": "The promotion came with more responsibility.",
           "target": "promotion",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə pɹəmˈoʊʃən kˈeɪm wɪð mˈoːɹ ɹᵻspˌɑːnsəbˈɪlᵻɾi"
         }
       ]
     }

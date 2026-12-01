@@ -25,13 +25,15 @@
           "id": "ex_understand_1",
           "sentence": "I do not understand this sentence.",
           "target": "understand",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ duːnˌɑːt ˌʌndɚstˈænd ðɪs sˈɛntəns"
         },
         {
           "id": "ex_understand_2",
           "sentence": "Now I understand what you mean.",
           "target": "understand",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "nˈaʊ aɪ ˌʌndɚstˈænd wʌt juː mˈiːn"
         }
       ]
     }

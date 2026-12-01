@@ -21,13 +21,15 @@
           "id": "ex_privacy_1",
           "sentence": "The app asks about privacy before it starts.",
           "target": "privacy",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ˈæp ˈæsks ɐbˌaʊt pɹˈaɪvəsi bᵻfˌoːɹ ɪt stˈɑːɹts"
         },
         {
           "id": "ex_privacy_2",
           "sentence": "You can use the site without giving up any privacy.",
           "target": "privacy",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "juː kæn jˈuːz ðə sˈaɪt wɪðˌaʊt ɡˈɪvɪŋ ˌʌp ˌɛni pɹˈaɪvəsi"
         }
       ]
     }

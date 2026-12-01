@@ -22,19 +22,22 @@
           "id": "ex_routine_1_1",
           "sentence": "Reading is part of my evening routine.",
           "target": "routine",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɹˈiːdɪŋ ɪz pˈɑːɹt ʌv maɪ ˈiːvnɪŋ ɹuːtˈiːn"
         },
         {
           "id": "ex_routine_1_2",
           "sentence": "A short walk became part of her daily routine.",
           "target": "routine",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ɐ ʃˈɔːɹt wˈɔːk bɪkˌeɪm pˈɑːɹt ʌv hɜː dˈeɪli ɹuːtˈiːn"
         },
         {
           "id": "ex_context_19_routine_23",
           "sentence": "Personal journal: My evening routine used to change every day, so I often forgot to prepare for the next morning. Now I pack my bag and put my keys by the door before I sit down to read.\n\nIt takes only a few minutes. On busy days, I do those two things and leave the rest for later.",
           "target": "routine",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "pˈɜːsənəl dʒˈɜːnəl maɪ ˈiːvnɪŋ ɹuːtˈiːn jˈuːzd tə tʃˈeɪndʒ ˈɛvɹi dˈeɪ sˌoʊ aɪ ˈɔfən fɚɡˈɑːt tə pɹɪpˈɛɹ fɚðə nˈɛkst mˈɔːɹnɪŋ nˈaʊ aɪ pˈæk maɪ bˈæɡ ænd pˌʊt maɪ kˈiːz baɪ ðə dˈoːɹ bᵻfˌoːɹ aɪ sˈɪt dˌaʊn tə ɹˈiːd\n\nɪt tˈeɪks ˈoʊnli ɐ fjˈuː mˈɪnɪts ˌɔn bˈɪzi dˈeɪz aɪ dˈuː ðoʊz tˈuː θˈɪŋz ænd lˈiːv ðə ɹˈɛst fɔːɹ lˈeɪɾɚ"
         }
       ]
     }

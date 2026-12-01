@@ -21,19 +21,22 @@
           "id": "ex_hypothesis_1_1",
           "sentence": "The experiment tested our hypothesis about plant growth.",
           "target": "hypothesis",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðɪ ɛkspˈɛɹɪmənt tˈɛstᵻd ˌaʊɚ haɪpˈɑːθəsˌɪs ɐbˌaʊt plˈænt ɡɹˈoʊθ"
         },
         {
           "id": "ex_hypothesis_1_2",
           "sentence": "Collect more data before accepting the hypothesis.",
           "target": "hypothesis",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "kəlˈɛkt mˈoːɹ dˈeɪɾə bᵻfˌoːɹ ɐksˈɛptɪŋ ðə haɪpˈɑːθəsˌɪs"
         },
         {
           "id": "ex_context_19_hypothesis_12",
           "sentence": "Lab notebook: Our hypothesis was that seedlings closer to the window would grow faster. To test it, we planted the same seeds in identical pots and measured their height each Friday.\n\nWe kept the amount of water the same. We also recorded days when clouds reduced the light in the room.",
           "target": "hypothesis",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "lˈæb nˈoʊtbʊk ˌaʊɚ haɪpˈɑːθəsˌɪs wʌz ðæt sˈiːdlɪŋz klˈoʊsɚ tə ðə wˈɪndoʊ wʊd ɡɹˈoʊ fˈæstɚ tə tˈɛst ɪt wiː plˈæntᵻd ðə sˈeɪm sˈiːdz ɪn aɪdˈɛntɪkəl pˈɑːts ænd mˈɛʒɚd ðɛɹ hˈaɪt ˈiːtʃ fɹˈaɪdeɪ\n\nwiː kˈɛpt ðɪ ɐmˈaʊnt ʌv wˈɔːɾɚ ðə sˈeɪm wiː ˈɔːlsoʊ ɹᵻkˈoːɹdᵻd dˈeɪz wɛn klˈaʊdz ɹᵻdˈuːst ðə lˈaɪt ɪnðə ɹˈuːm"
         }
       ]
     }

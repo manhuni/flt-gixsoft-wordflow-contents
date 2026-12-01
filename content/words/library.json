@@ -23,13 +23,15 @@
           "id": "ex_library_1",
           "sentence": "I borrowed three books from the library.",
           "target": "library",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ bˈɑːɹoʊd θɹˈiː bˈʊks fɹʌmðə lˈaɪbɹɛɹi"
         },
         {
           "id": "ex_library_2",
           "sentence": "The library closes at nine in the evening.",
           "target": "library",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə lˈaɪbɹɛɹi klˈoʊzᵻz æt nˈaɪn ɪnðɪ ˈiːvnɪŋ"
         }
       ]
     }

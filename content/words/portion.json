@@ -22,13 +22,15 @@
           "id": "ex_portion_1_1",
           "sentence": "I ordered a small portion of rice.",
           "target": "portion",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ ˈɔːɹdɚd ɐ smˈɔːl pˈoːɹʃən ʌv ɹˈaɪs"
         },
         {
           "id": "ex_portion_1_2",
           "sentence": "Save a portion for anyone who arrives late.",
           "target": "portion",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "sˈeɪv ɐ pˈoːɹʃən fɔːɹ ˈɛnɪwˌʌn hˌuː ɚɹˈaɪvz lˈeɪt"
         }
       ]
     }

@@ -25,13 +25,15 @@
           "id": "ex_hire_1",
           "sentence": "They hired two new engineers last year.",
           "target": "hired",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðeɪ hˈaɪɚd tˈuː nˈuː ˌɛndʒɪnˈɪɹz lˈæst jˈɪɹ"
         },
         {
           "id": "ex_hire_2",
           "sentence": "We will hire a designer for the website.",
           "target": "hire",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː wɪl hˈaɪɚɹ ɐ dɪzˈaɪnɚ fɚðə wˈɛbsaɪt"
         }
       ]
     }

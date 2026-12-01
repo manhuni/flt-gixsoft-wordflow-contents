@@ -24,13 +24,15 @@
           "id": "ex_tutor_1",
           "sentence": "My tutor helps me twice a week.",
           "target": "tutor",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "maɪ tˈuːɾɚ hˈɛlps mˌiː twˈaɪs ɐ wˈiːk"
         },
         {
           "id": "ex_tutor_2",
           "sentence": "The school offers a free tutor for new students.",
           "target": "tutor",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə skˈuːl ˈɔfɚz ɐ fɹˈiː tˈuːɾɚ fɔːɹ nˈuː stˈuːdənts"
         }
       ]
     }

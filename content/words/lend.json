@@ -25,13 +25,15 @@
           "id": "ex_lend_1",
           "sentence": "The bank lent the business money for two years.",
           "target": "lent",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə bˈæŋk lˈɛnt ðə bˈɪznəs mˈʌni fɔːɹ tˈuː jˈɪɹz"
         },
         {
           "id": "ex_lend_2",
           "sentence": "Could you lend me your bike for an hour?",
           "target": "lend",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "kʊd juː lˈɛnd mˌiː jʊɹ bˈaɪk fɚɹən ˈaʊɚ"
         }
       ]
     }

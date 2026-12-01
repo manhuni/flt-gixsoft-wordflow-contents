@@ -22,13 +22,15 @@
           "id": "ex_weather_1",
           "sentence": "The weather is warm and dry today.",
           "target": "weather",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə wˈɛðɚɹ ɪz wˈɔːɹm ænd dɹˈaɪ tədˈeɪ"
         },
         {
           "id": "ex_weather_2",
           "sentence": "Bad weather stopped the flight for two hours.",
           "target": "weather",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "bˈæd wˈɛðɚ stˈɑːpt ðə flˈaɪt fɔːɹ tˈuː ˈaʊɚz"
         }
       ]
     }

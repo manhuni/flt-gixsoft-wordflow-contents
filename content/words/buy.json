@@ -26,13 +26,15 @@
           "id": "ex_buy_1",
           "sentence": "I bought bread and milk on the way home.",
           "target": "bought",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ bˈɔːt bɹˈɛd ænd mˈɪlk ɔnðə wˈeɪ hˈoʊm"
         },
         {
           "id": "ex_buy_2",
           "sentence": "Where did you buy that chair?",
           "target": "buy",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wˌɛɹ dˈɪd juː bˈaɪ ðæt tʃˈɛɹ"
         }
       ]
     }

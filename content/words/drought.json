@@ -21,19 +21,22 @@
           "id": "ex_drought_1_1",
           "sentence": "The drought dried up the small streams.",
           "target": "drought",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə dɹˈaʊt dɹˈaɪd ˌʌp ðə smˈɔːl stɹˈiːmz"
         },
         {
           "id": "ex_drought_1_2",
           "sentence": "Farmers changed how they used water during the drought.",
           "target": "drought",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "fˈɑːɹmɚz tʃˈeɪndʒd hˌaʊ ðeɪ jˈuːzd wˈɔːɾɚ dˈʊɹɹɪŋ ðə dɹˈaʊt"
         },
         {
           "id": "ex_context_19_drought_28",
           "sentence": "Library newsletter: During the drought, several ponds in the nature reserve became smaller. The reserve team started recording water levels every week to track the changes.\n\nVisitors can still use the main trail, but the paths around nesting areas may close. Check the updated map at the entrance before walking.",
           "target": "drought",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "lˈaɪbɹɛɹi nˈuːzlɛɾɚ dˈʊɹɹɪŋ ðə dɹˈaʊt sˈɛvɹəl pˈɑːndz ɪnðə nˈeɪtʃɚ ɹɪzˈɜːv bɪkˌeɪm smˈɔːlɚ ðə ɹɪzˈɜːv tˈiːm stˈɑːɹɾᵻd ɹᵻkˈoːɹdɪŋ wˈɔːɾɚ lˈɛvəlz ˈɛvɹi wˈiːk tə tɹˈæk ðə tʃˈeɪndʒᵻz\n\nvˈɪzɪɾɚz kæn stˈɪl jˈuːz ðə mˈeɪn tɹˈeɪl bˌʌt ðə pˈæθs ɚɹˈaʊnd nˈɛstɪŋ ˈɛɹiəz mˈeɪ klˈoʊz tʃˈɛk ðɪ ʌpdˈeɪɾᵻd mˈæp æt ðɪ ˈɛntɹəns bᵻfˌoːɹ wˈɔːkɪŋ"
         }
       ]
     }

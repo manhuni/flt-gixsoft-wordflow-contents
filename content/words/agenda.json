@@ -23,13 +23,15 @@
           "id": "ex_agenda_1",
           "sentence": "Please send the agenda before the meeting.",
           "target": "agenda",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "plˈiːz sˈɛnd ðɪ ɐdʒˈɛndə bᵻfˌoːɹ ðə mˈiːɾɪŋ"
         },
         {
           "id": "ex_agenda_2",
           "sentence": "The first point on the agenda is the new budget.",
           "target": "agenda",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə fˈɜːst pˈɔɪnt ɔnðɪ ɐdʒˈɛndə ɪz ðə nˈuː bˈʌdʒɪt"
         }
       ]
     }

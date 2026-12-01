@@ -21,19 +21,22 @@
           "id": "ex_receipt_1_1",
           "sentence": "Keep the receipt in case you need a refund.",
           "target": "receipt",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "kˈiːp ðə ɹᵻsˈiːt ɪn kˈeɪs juː nˈiːd ɐ ɹˈiːfʌnd"
         },
         {
           "id": "ex_receipt_1_2",
           "sentence": "The shop sent a digital receipt after I paid.",
           "target": "receipt",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə ʃˈɑːp sˈɛnt ɐ dˈɪdʒɪɾəl ɹᵻsˈiːt ˈæftɚɹ aɪ pˈeɪd"
         },
         {
           "id": "ex_context_19_receipt_8",
           "sentence": "Store notice: Please keep your receipt if you want to exchange an item. For an online order, you can show the confirmation email on your phone.\n\nThe service desk will check the purchase date and explain which options apply. Original payment details may be needed for a refund.",
           "target": "receipt",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "stˈoːɹ nˈoʊɾɪs plˈiːz kˈiːp jʊɹ ɹᵻsˈiːt ɪf juː wˈɔnt tʊ ɛkstʃˈeɪndʒ ɐn ˈaɪɾəm fɚɹən ˈɑːnlaɪn ˈɔːɹdɚ juː kæn ʃˈoʊ ðə kɑːnfɚmˈeɪʃən ˈiːmeɪl ˌɔn jʊɹ fˈoʊn\n\nðə sˈɜːvɪs dˈɛsk wɪl tʃˈɛk ðə pˈɜːtʃɪs dˈeɪt ænd ɛksplˈeɪn wˌɪtʃ ˈɑːpʃənz ɐplˈaɪ ɚɹˈɪdʒɪnəl pˈeɪmənt diːtˈeɪlz mˈeɪ biː nˈiːdᵻd fɚɹɚ ɹˈiːfʌnd"
         }
       ]
     }

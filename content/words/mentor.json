@@ -22,13 +22,15 @@
           "id": "ex_mentor_1_1",
           "sentence": "My mentor helped me prepare for the interview.",
           "target": "mentor",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "maɪ mˈɛntoːɹ hˈɛlpt mˌiː pɹɪpˈɛɹ fɚðɪ ˈɪntɚvjˌuː"
         },
         {
           "id": "ex_mentor_1_2",
           "sentence": "The new teacher meets with a mentor every month.",
           "target": "mentor",
-          "cefr": "B2"
+          "cefr": "B2",
+          "ipa": "ðə nˈuː tˈiːtʃɚ mˈiːts wɪð ɐ mˈɛntoːɹ ˈɛvɹi mˈʌnθ"
         }
       ]
     }

@@ -21,7 +21,8 @@
           "id": "ex_pass_an_exam_1",
           "sentence": "He passed an exam with a high mark.",
           "target": "passed an exam",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "hiː pˈæst ɐn ɛɡzˈæm wɪð ɐ hˈaɪ mˈɑːɹk"
         }
       ]
     }

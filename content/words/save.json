@@ -25,13 +25,15 @@
           "id": "ex_save_1",
           "sentence": "I save a little money every month.",
           "target": "save",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ sˈeɪv ɐ lˈɪɾəl mˈʌni ˈɛvɹi mˈʌnθ"
         },
         {
           "id": "ex_save_2",
           "sentence": "She saved enough to buy a second-hand bike.",
           "target": "saved",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː sˈeɪvd ɪnˈʌf tə bˈaɪ ɐ sˈɛkəndhˈænd bˈaɪk"
         }
       ]
     }

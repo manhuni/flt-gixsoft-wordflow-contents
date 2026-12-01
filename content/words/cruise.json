@@ -24,13 +24,15 @@
           "id": "ex_cruise_1",
           "sentence": "We went on a short cruise along the coast.",
           "target": "cruise",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "wiː wɛnt ˌɔn ɐ ʃˈɔːɹt kɹˈuːz ɐlˈɔŋ ðə kˈoʊst"
         },
         {
           "id": "ex_cruise_2",
           "sentence": "The ship leaves on a Mediterranean cruise.",
           "target": "cruise",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə ʃˈɪp lˈiːvz ˌɔn ɐ mˌɛdɪɾɪɹˈeɪniən kɹˈuːz"
         }
       ]
     }

@@ -24,13 +24,15 @@
           "id": "ex_friendly_1",
           "sentence": "The people here are friendly to newcomers.",
           "target": "friendly",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə pˈiːpəl hˈɪɹ ɑːɹ fɹˈɛndli tə nˈuːkʌmɚz"
         },
         {
           "id": "ex_friendly_2",
           "sentence": "She gave me a friendly smile.",
           "target": "friendly",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː ɡˈeɪv mˌiː ɐ fɹˈɛndli smˈaɪl"
         }
       ]
     }

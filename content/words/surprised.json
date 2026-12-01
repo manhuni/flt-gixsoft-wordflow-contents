@@ -21,13 +21,15 @@
           "id": "ex_surprised_1",
           "sentence": "I was surprised by the size of the house.",
           "target": "surprised",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "aɪ wʌz sɚpɹˈaɪzd baɪ ðə sˈaɪz ʌvðə hˈaʊs"
         },
         {
           "id": "ex_surprised_2",
           "sentence": "She looked surprised when she saw the cake.",
           "target": "surprised",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ʃiː lˈʊkt sɚpɹˈaɪzd wɛn ʃiː sˈɔː ðə kˈeɪk"
         }
       ]
     }

@@ -23,13 +23,15 @@
           "id": "ex_departure_1",
           "sentence": "The departure time is printed on the ticket.",
           "target": "departure",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə dᵻpˈɑːɹtʃɚ tˈaɪm ɪz pɹˈɪntᵻd ɔnðə tˈɪkɪt"
         },
         {
           "id": "ex_departure_2",
           "sentence": "We left early because of the departure time.",
           "target": "departure",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "wiː lˈɛft ˈɜːli bɪkˈʌz ʌvðə dᵻpˈɑːɹtʃɚ tˈaɪm"
         }
       ]
     }

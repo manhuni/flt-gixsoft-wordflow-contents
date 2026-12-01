@@ -23,13 +23,15 @@
           "id": "ex_network_1",
           "sentence": "The network is down in the whole building.",
           "target": "network",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðə nˈɛtwɜːk ɪz dˌaʊn ɪnðə hˈoʊl bˈɪldɪŋ"
         },
         {
           "id": "ex_network_2",
           "sentence": "She built a network of small shops across the city.",
           "target": "network",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ʃiː bˈɪlt ɐ nˈɛtwɜːk ʌv smˈɔːl ʃˈɑːps əkɹˌɑːs ðə sˈɪɾi"
         }
       ]
     }

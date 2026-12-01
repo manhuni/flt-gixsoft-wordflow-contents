@@ -25,13 +25,15 @@
           "id": "ex_interview_1",
           "sentence": "I have a job interview on Monday morning.",
           "target": "interview",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "aɪ hæv ɐ dʒˈɑːb ˈɪntɚvjˌuː ˌɔn mˈʌndeɪ mˈɔːɹnɪŋ"
         },
         {
           "id": "ex_interview_2",
           "sentence": "The interview lasted about thirty minutes.",
           "target": "interview",
-          "cefr": "B1"
+          "cefr": "B1",
+          "ipa": "ðɪ ˈɪntɚvjˌuː lˈæstᵻd ɐbˌaʊt θˈɜːɾi mˈɪnɪts"
         }
       ]
     }

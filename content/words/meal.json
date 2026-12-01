@@ -23,13 +23,15 @@
           "id": "ex_meal_1",
           "sentence": "The meal was ready in half an hour.",
           "target": "meal",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə mˈiːl wʌz ɹˈɛdi ɪn hˈæf ɐn ˈaʊɚ"
         },
         {
           "id": "ex_meal_2",
           "sentence": "We never skip the biggest meal of the day.",
           "target": "meal",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "wiː nˈɛvɚ skˈɪp ðə bˈɪɡɪst mˈiːl ʌvðə dˈeɪ"
         }
       ]
     }

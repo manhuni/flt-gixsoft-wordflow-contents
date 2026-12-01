@@ -25,13 +25,15 @@
           "id": "ex_repeat_1",
           "sentence": "Could you repeat the question?",
           "target": "repeat",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "kʊd juː ɹᵻpˈiːt ðə kwˈɛstʃən"
         },
         {
           "id": "ex_repeat_2",
           "sentence": "The message repeated itself three times.",
           "target": "repeated",
-          "cefr": "A2"
+          "cefr": "A2",
+          "ipa": "ðə mˈɛsɪdʒ ɹᵻpˈiːɾᵻd ɪtsˈɛlf θɹˈiː tˈaɪmz"
         }
       ]
     }
