@@ -1,0 +1,79 @@
+[
+  {
+    "id": "tr_sn_meeting_1_vi_1",
+    "sense_id": "sn_meeting_1",
+    "locale": "vi",
+    "text": "cuộc họp",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_meeting_1_vi_2",
+    "sense_id": "sn_meeting_1",
+    "locale": "vi",
+    "text": "buổi họp",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_meeting_1_es_1",
+    "sense_id": "sn_meeting_1",
+    "locale": "es",
+    "text": "reunión",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_meeting_1_es_2",
+    "sense_id": "sn_meeting_1",
+    "locale": "es",
+    "text": "encuentro",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_charge_1_vi_1",
+    "sense_id": "sn_charge_1",
+    "locale": "vi",
+    "text": "sạc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_charge_1_vi_2",
+    "sense_id": "sn_charge_1",
+    "locale": "vi",
+    "text": "nạp điện",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_charge_1_es_1",
+    "sense_id": "sn_charge_1",
+    "locale": "es",
+    "text": "cargar",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_charge_1_es_2",
+    "sense_id": "sn_charge_1",
+    "locale": "es",
+    "text": "recargar",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_charge_fee_vi_1",
+    "sense_id": "sn_charge_fee",
+    "locale": "vi",
+    "text": "tính phí",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_charge_fee_vi_2",
+    "sense_id": "sn_charge_fee",
+    "locale": "vi",
+    "text": "thu phí",
+    "rank": 2
+  },
+  {
+    "id": "tr_sn_charge_fee_es_1",
+    "sense_id": "sn_charge_fee",
+    "locale": "es",
+    "text": "cobrar",
+    "rank": 1
+  }
+]

@@ -26,10 +26,21 @@
           "sentence": "Charge the phone every night.",
           "target": "Charge",
           "cefr": "B1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sn_charge_fee",
+      "pos": "verb",
+      "definition": "to ask someone to pay a price for a product or service",
+      "definition_language": "en",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
         {
           "id": "ex_charge_2",
-          "sentence": "The shop charges ten euros to fit the part.",
+          "sentence": "The shop charges a fee to deliver the order.",
           "target": "charges",
           "cefr": "B1"
         }

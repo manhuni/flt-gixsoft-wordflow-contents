@@ -480,6 +480,18 @@
     "tier": "free"
   },
   {
+    "id": "rl_charge_fee__cost__CONTEXTUAL",
+    "source_sense_id": "sn_charge_fee",
+    "target_sense_id": "sn_cost_2",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "a seller charges a price, and a product costs that amount",
+    "usage": "The seller charges a fee, so delivery costs extra.",
+    "provenance": "wordflow-core-en",
+    "confidence": 1.0,
+    "tier": "free"
+  },
+  {
     "id": "rl_cheap__cost__CONTEXTUAL",
     "source_sense_id": "sn_cheap_1",
     "target_sense_id": "sn_cost_1",

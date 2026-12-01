@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 MANIFEST = "wordflow_core_en.manifest.json"
 DATABASE = "wordflow_core_en.sqlite"
+LANGUAGE_TAG = re.compile(r"[a-z]{2,8}(?:-[a-z0-9]{1,8})*")
+
 LINK_TYPES = set("""
 SYNONYM ANTONYM COLLOCATION PHRASAL_VERB IDIOM INFLECTION DERIVATION WORD_FAMILY
 HYPERNYM HYPONYM CONTEXTUAL TOPIC PARAPHRASE COMMON_CONFUSION GRAMMAR_PATTERN
@@ -39,6 +41,9 @@ def assemble(version):
         for sense in senses:
             if not sense["definition"].strip():
                 raise ValueError(f"{sense['id']}: definition is required")
+            language = sense.get("definition_language", "en")
+            if not LANGUAGE_TAG.fullmatch(language):
+                raise ValueError(f"{sense['id']}: invalid definition_language")
             for example in sense.pop("examples"):
                 target = example.get("target")
                 if not isinstance(target, str) or not target or target not in example["sentence"]:
@@ -49,11 +54,24 @@ def assemble(version):
     for key, filename in {
         "topics": "topics", "relations": "links", "expressions": "expressions",
         "usage_notes": "usage-notes", "comparisons": "comparisons",
+        "translations": "translations",
     }.items():
         corpus[key] = read(CONTENT / f"{filename}.json")
     if not corpus["lexemes"]:
         raise ValueError("Content must have words")
     sense_ids = {sense["id"] for sense in corpus["senses"]}
+    seen_translations = set()
+    for translation in corpus["translations"]:
+        sense_id = translation["sense_id"]
+        locale = translation["locale"]
+        text = translation["text"].strip()
+        rank = translation.get("rank", 1)
+        key = (sense_id, locale, text.casefold())
+        if (sense_id not in sense_ids or not LANGUAGE_TAG.fullmatch(locale)
+                or not text or type(rank) is not int or rank < 1
+                or key in seen_translations):
+            raise ValueError(f"{translation['id']}: invalid or duplicate translation")
+        seen_translations.add(key)
     for edge in corpus["relations"]:
         start, end = edge["source_sense_id"], edge["target_sense_id"]
         if start not in sense_ids or end not in sense_ids or start == end:

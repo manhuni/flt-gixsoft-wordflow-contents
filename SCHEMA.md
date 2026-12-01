@@ -33,3 +33,16 @@ Chỉ dùng ID nghĩa đã tồn tại, và hai đầu phải khác nhau. `weigh
 - [comparisons.json](content/comparisons.json) dùng `left_sense_id` và `right_sense_id`.
 
 Giữ `schema_version` trong [pack.json](content/pack.json) ở mức app đang hỗ trợ. Phiên bản nội dung do workflow tăng tự động.
+
+### Translations by meaning
+
+Edit `content/translations.json`. Give each row a unique `id`, the existing
+`sense_id`, a lowercase BCP 47 `locale` such as `es` or `pt-br`, translated
+`text`, and an optional positive `rank` (default 1). Add a separate row for
+each alternative. Delete a row to remove a translation. Keep definitions in the
+sense record and use `definition_language` for their source language
+(default `en`). Keep examples under the sense they illustrate.
+
+Run `python tools/publish.py --check`, commit the editable files, and push to
+`main` to trigger publication. WordFlow downloads the new pack through its
+normal content update flow.

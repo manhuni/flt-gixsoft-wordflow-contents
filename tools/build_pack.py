@@ -50,6 +50,7 @@ CREATE TABLE sense (
   lexeme_id TEXT NOT NULL REFERENCES lexeme(id),
   pos TEXT NOT NULL,
   definition TEXT NOT NULL,
+  definition_language TEXT NOT NULL,
   cefr TEXT,
   register TEXT NOT NULL,
   rank INTEGER NOT NULL
@@ -291,17 +292,26 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
 
     for sense in corpus.get("senses", []):
         cursor.execute(
-            "INSERT INTO sense (id, lexeme_id, pos, definition, cefr, register, rank) "
-            "VALUES (?, ?, ?, ?, ?, ?, ?)",
+            "INSERT INTO sense (id, lexeme_id, pos, definition, definition_language, cefr, register, rank) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
             (
                 sense["id"],
                 sense["lexeme_id"],
                 sense["pos"],
                 sense["definition"],
+                sense.get("definition_language", "en"),
                 sense.get("cefr"),
                 sense.get("register", "neutral"),
                 int(sense.get("rank", 1)),
             ),
+        )
+
+    for translation in corpus.get("translations", []):
+        cursor.execute(
+            "INSERT INTO translation (id, sense_id, locale, text, rank) "
+            "VALUES (?, ?, ?, ?, ?)",
+            (translation["id"], translation["sense_id"], translation["locale"],
+             translation["text"], translation.get("rank", 1)),
         )
 
     for example in corpus.get("examples", []):
