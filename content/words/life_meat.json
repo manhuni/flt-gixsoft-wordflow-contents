@@ -20,10 +20,14 @@
           "id": "ex_life_09_03",
           "sentence": "The butcher labeled each cut of meat so customers could compare prices.",
           "target": "meat",
-          "ipa": "ðə bˈʊtʃɚ lˈeɪbəld ˈiːtʃ kˈʌt ʌv mˈiːt sˌoʊ kˈʌstəmɚz kʊd kəmpˈɛɹ pɹˈaɪsᵻz."
+          "ipa": "/ðə ˈbʊ.tʃɚ ˈleɪ.bəld itʃ kʌt əv mit soʊ ˈkʌ.stə.mɚz kʊd kəm.ˈpɛɹ ˈpɹaɪ.səz/",
+          "ipa_original": "ðə bˈʊtʃɚ lˈeɪbəld ˈiːtʃ kˈʌt ʌv mˈiːt sˌoʊ kˈʌstəmɚz kʊd kəmpˈɛɹ pɹˈaɪsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈiːt/"
+  "ipa": "/mit/",
+  "ipa_original": "/mˈiːt/",
+  "ipa_accent": "en-US"
 }

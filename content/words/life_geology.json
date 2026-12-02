@@ -20,10 +20,14 @@
           "id": "ex_life_19_11",
           "sentence": "The geology guide explained why the rocks in the cliff appear in layers.",
           "target": "geology",
-          "ipa": "ðə dʒɪˈɑːlədʒi ɡˈaɪd ɛksplˈeɪnd wˌaɪ ðə ɹˈɑːks ɪnðə klˈɪf ɐpˈɪɹ ɪn lˈeɪɚz."
+          "ipa": "/ðə dʒi.ˈɑ.lə.dʒi ɡaɪd ɪk.ˈspleɪnd waɪ ðə ɹɑks ɪn ðə klɪf ə.ˈpɪɹ ɪn ˈleɪ.ɚz/",
+          "ipa_original": "ðə dʒɪˈɑːlədʒi ɡˈaɪd ɛksplˈeɪnd wˌaɪ ðə ɹˈɑːks ɪnðə klˈɪf ɐpˈɪɹ ɪn lˈeɪɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dʒɪˈɑːlədʒi/"
+  "ipa": "/dʒi.ˈɑ.lə.dʒi/",
+  "ipa_original": "/dʒɪˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

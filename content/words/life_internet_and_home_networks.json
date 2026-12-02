@@ -20,10 +20,14 @@
           "id": "ex_life_08_20",
           "sentence": "The guide to internet and home networks explains where to place a router in a small apartment.",
           "target": "internet and home networks",
-          "ipa": "ðə ɡˈaɪd tʊ ˈɪntɚnˌɛt ænd hˈoʊm nˈɛtwɜːks ɛksplˈeɪnz wˌɛɹ tə plˈeɪs ɐ ɹˈaʊɾɚɹ ɪn ɐ smˈɔːl ɐpˈɑːɹtmənt."
+          "ipa": "/ðə ɡaɪd tə ˈɪn.tɚ.ˌnɛt ənd hoʊm ˈnɛ.ˌtwɝks ɪk.ˈspleɪnz wɛɹ tə pleɪs ə ˈɹu.tɚ ɪn ə smɔl ə.ˈpɑɹt.mənt/",
+          "ipa_original": "ðə ɡˈaɪd tʊ ˈɪntɚnˌɛt ænd hˈoʊm nˈɛtwɜːks ɛksplˈeɪnz wˌɛɹ tə plˈeɪs ɐ ɹˈaʊɾɚɹ ɪn ɐ smˈɔːl ɐpˈɑːɹtmənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɪntɚnˌɛt ænd hˈoʊm nˈɛtwɜːks/"
+  "ipa": "/ˈɪn.tɚ.ˌnɛt ənd hoʊm ˈnɛ.ˌtwɝks/",
+  "ipa_original": "/ˈɪntɚnˌɛt ænd hˈoʊm nˈɛtwɜːks/",
+  "ipa_accent": "en-US"
 }

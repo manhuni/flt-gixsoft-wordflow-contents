@@ -25,16 +25,22 @@
           "sentence": "The shy boy stood near the door.",
           "target": "shy",
           "cefr": "A2",
-          "ipa": "ðə ʃˈaɪ bˈɔɪ stˈʊd nˌɪɹ ðə dˈoːɹ"
+          "ipa": "/ðə ʃaɪ bɔɪ stʊd nɪɹ ðə dɔɹ/",
+          "ipa_original": "ðə ʃˈaɪ bˈɔɪ stˈʊd nˌɪɹ ðə dˈoːɹ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_shy_2",
           "sentence": "She is shy about speaking in front of a crowd.",
           "target": "shy",
           "cefr": "A2",
-          "ipa": "ʃiː ɪz ʃˈaɪ ɐbˌaʊt spˈiːkɪŋ ɪn fɹˈʌnt əvə kɹˈaʊd"
+          "ipa": "/ʃi ɪz ʃaɪ ə.ˈbaʊt ˈspi.kɪŋ ɪn fɹʌnt əv ə kɹaʊd/",
+          "ipa_original": "ʃiː ɪz ʃˈaɪ ɐbˌaʊt spˈiːkɪŋ ɪn fɹˈʌnt əvə kɹˈaʊd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ʃaɪ/",
+  "ipa_accent": "en-US"
 }

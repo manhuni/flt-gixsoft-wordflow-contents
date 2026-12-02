@@ -3,7 +3,7 @@
   "text": "account",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/əˈkaʊnt/",
+  "ipa": "/ə.ˈkaʊnt/",
   "forms": [
     "accounts"
   ],
@@ -25,16 +25,22 @@
           "sentence": "I opened an account on the website.",
           "target": "account",
           "cefr": "A2",
-          "ipa": "aɪ ˈoʊpənd ɐn ɐkˈaʊnt ɔnðə wˈɛbsaɪt"
+          "ipa": "/aɪ ˈoʊ.pənd ən ə.ˈkaʊnt ɑn ðə ˈwɛb.ˌsaɪt/",
+          "ipa_original": "aɪ ˈoʊpənd ɐn ɐkˈaʊnt ɔnðə wˈɛbsaɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_account_2",
           "sentence": "She checks her bank account every Friday.",
           "target": "account",
           "cefr": "A2",
-          "ipa": "ʃiː tʃˈɛks hɜː bˈæŋk ɐkˈaʊnt ˈɛvɹi fɹˈaɪdeɪ"
+          "ipa": "/ʃi tʃɛks hɝ bæŋk ə.ˈkaʊnt ˈɛ.vɚ.i ˈfɹaɪ.di/",
+          "ipa_original": "ʃiː tʃˈɛks hɜː bˈæŋk ɐkˈaʊnt ˈɛvɹi fɹˈaɪdeɪ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/əˈkaʊnt/",
+  "ipa_accent": "en-US"
 }

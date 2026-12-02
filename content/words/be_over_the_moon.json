@@ -3,7 +3,7 @@
   "text": "be over the moon",
   "type": "IDIOM",
   "frequency": 250,
-  "ipa": "/bi oʊvər ðə muːn/",
+  "ipa": "/bi ˈoʊ.vɚ ðə mun/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "He was over the moon about the baby.",
           "target": "over the moon",
           "cefr": "B2",
-          "ipa": "hiː wʌz ˌoʊvɚ ðə mˈuːn ɐbˌaʊt ðə bˈeɪbi"
+          "ipa": "/hi wəz ˈoʊ.vɚ ðə mun ə.ˈbaʊt ðə ˈbeɪ.bi/",
+          "ipa_original": "hiː wʌz ˌoʊvɚ ðə mˈuːn ɐbˌaʊt ðə bˈeɪbi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bi oʊvər ðə muːn/",
+  "ipa_accent": "en-US"
 }

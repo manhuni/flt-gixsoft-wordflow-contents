@@ -20,10 +20,14 @@
           "id": "ex_life_10_08",
           "sentence": "In class we learned that the immune system helps the body respond to infection.",
           "target": "immune system",
-          "ipa": "ɪn klˈæs wiː lˈɜːnd ðætðɪ ɪmjˈuːn sˈɪstəm hˈɛlps ðə bˈɑːdi ɹᵻspˈɑːnd tʊ ɪnfˈɛkʃən."
+          "ipa": "/ɪn klæs wi lɝnd ðæt ði ˌɪ.ˈmjun ˈsɪ.stəm hɛlps ðə ˈbɑ.di ɹɪ.ˈspɑnd tə ˌɪn.ˈfɛk.ʃən/",
+          "ipa_original": "ɪn klˈæs wiː lˈɜːnd ðætðɪ ɪmjˈuːn sˈɪstəm hˈɛlps ðə bˈɑːdi ɹᵻspˈɑːnd tʊ ɪnfˈɛkʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɪmjˈuːn sˈɪstəm/"
+  "ipa": "/ˌɪ.ˈmjun ˈsɪ.stəm/",
+  "ipa_original": "/ɪmjˈuːn sˈɪstəm/",
+  "ipa_accent": "en-US"
 }

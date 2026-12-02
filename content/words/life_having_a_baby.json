@@ -20,10 +20,14 @@
           "id": "ex_life_24_12",
           "sentence": "Before having a baby, the couple discussed how they would share nights and weekends.",
           "target": "having a baby",
-          "ipa": "bᵻfˌɔːɹ hˌævɪŋ ɐ bˈeɪbi, ðə kˈʌpəl dɪskˈʌst hˌaʊ ðeɪ wʊd ʃˈɛɹ nˈaɪts ænd wˈiːkɛndz."
+          "ipa": "/bɪ.ˈfɔɹ ˈhæ.vɪŋ ə ˈbeɪ.bi ðə ˈkʌ.pəl dɪ.ˈskʌst haʊ ðeɪ wʊd ʃɛɹ naɪts ənd ˈwi.ˌkɛndz/",
+          "ipa_original": "bᵻfˌɔːɹ hˌævɪŋ ɐ bˈeɪbi, ðə kˈʌpəl dɪskˈʌst hˌaʊ ðeɪ wʊd ʃˈɛɹ nˈaɪts ænd wˈiːkɛndz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˌævɪŋ ɐ bˈeɪbi/"
+  "ipa": "/ˈhæ.vɪŋ ə ˈbeɪ.bi/",
+  "ipa_original": "/hˌævɪŋ ɐ bˈeɪbi/",
+  "ipa_accent": "en-US"
 }

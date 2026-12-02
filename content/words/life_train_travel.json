@@ -20,10 +20,14 @@
           "id": "ex_life_15_18",
           "sentence": "For train travel at busy times, check whether a seat reservation is included.",
           "target": "train travel",
-          "ipa": "fɔːɹ tɹˈeɪn tɹˈævəl æt bˈɪzi tˈaɪmz, tʃˈɛk wˈɛðɚɹ ɐ sˈiːt ɹˌɛzɚvˈeɪʃən ɪz ɪŋklˈuːdᵻd."
+          "ipa": "/fɚ tɹeɪn ˈtɹæ.vəl ət ˈbɪ.zi taɪmz tʃɛk ˈwɛ.ðɚ ə sit ˌɹɛ.zɚ.ˈveɪ.ʃən ɪz ˌɪn.ˈklu.dəd/",
+          "ipa_original": "fɔːɹ tɹˈeɪn tɹˈævəl æt bˈɪzi tˈaɪmz, tʃˈɛk wˈɛðɚɹ ɐ sˈiːt ɹˌɛzɚvˈeɪʃən ɪz ɪŋklˈuːdᵻd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈeɪn tɹˈævəl/"
+  "ipa": "/tɹeɪn ˈtɹæ.vəl/",
+  "ipa_original": "/tɹˈeɪn tɹˈævəl/",
+  "ipa_accent": "en-US"
 }

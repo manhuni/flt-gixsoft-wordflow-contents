@@ -20,10 +20,14 @@
           "id": "ex_life_13_02",
           "sentence": "Two supermarkets in the neighborhood offer home delivery.",
           "target": "supermarkets",
-          "ipa": "tˈuː sˈuːpɚmˌɑːɹkɪts ɪnðə nˈeɪbɚhˌʊd ˈɔfɚ hˈoʊm dᵻlˈɪvɚɹi."
+          "ipa": "/tu ˈsu.pɚ.ˌmɑɹ.kɪts ɪn ðə ˈneɪ.bɚ.ˌhʊd ˈɔ.fɚ hoʊm dɪ.ˈlɪ.vɚ.i/",
+          "ipa_original": "tˈuː sˈuːpɚmˌɑːɹkɪts ɪnðə nˈeɪbɚhˌʊd ˈɔfɚ hˈoʊm dᵻlˈɪvɚɹi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈuːpɚmˌɑːɹkɪts/"
+  "ipa": "/ˈsu.pɚ.ˌmɑɹ.kɪts/",
+  "ipa_original": "/sˈuːpɚmˌɑːɹkɪts/",
+  "ipa_accent": "en-US"
 }

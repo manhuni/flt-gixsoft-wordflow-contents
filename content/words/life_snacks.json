@@ -20,10 +20,14 @@
           "id": "ex_life_09_15",
           "sentence": "He packed two snacks to eat between lessons.",
           "target": "snacks",
-          "ipa": "hiː pˈækt tˈuː snˈæks tʊ ˈiːt bᵻtwˌiːn lˈɛsənz."
+          "ipa": "/hi pækt tu snæks tə it bɪ.ˈtwin ˈlɛ.sənz/",
+          "ipa_original": "hiː pˈækt tˈuː snˈæks tʊ ˈiːt bᵻtwˌiːn lˈɛsənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/snˈæks/"
+  "ipa": "/snæks/",
+  "ipa_original": "/snˈæks/",
+  "ipa_accent": "en-US"
 }

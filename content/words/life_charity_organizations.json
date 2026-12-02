@@ -20,10 +20,14 @@
           "id": "ex_life_23_20",
           "sentence": "Local charity organizations shared information about where families could find donated supplies.",
           "target": "charity organizations",
-          "ipa": "lˈoʊkəl tʃˈæɹᵻɾi ˌɔːɹɡɐnᵻzˈeɪʃənz ʃˈɛɹd ˌɪnfɚmˈeɪʃən ɐbˌaʊt wˌɛɹ fˈæmɪliz kʊd fˈaɪnd doʊnˈeɪɾᵻd səplˈaɪz."
+          "ipa": "/ˈloʊ.kəl ˈtʃɛ.ɹɪ.ti ˌɔɹ.ɡə.nə.ˈzeɪ.ʃənz ʃɛɹd ˌɪn.fɚ.ˈmeɪ.ʃən ə.ˈbaʊt wɛɹ ˈfæ.mə.liz kʊd faɪnd ˈdoʊ.ˌneɪ.tɪd sə.ˈplaɪz/",
+          "ipa_original": "lˈoʊkəl tʃˈæɹᵻɾi ˌɔːɹɡɐnᵻzˈeɪʃənz ʃˈɛɹd ˌɪnfɚmˈeɪʃən ɐbˌaʊt wˌɛɹ fˈæmɪliz kʊd fˈaɪnd doʊnˈeɪɾᵻd səplˈaɪz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈæɹᵻɾi ˌɔːɹɡɐnᵻzˈeɪʃənz/"
+  "ipa": "/ˈtʃɛ.ɹɪ.ti ˌɔɹ.ɡə.nə.ˈzeɪ.ʃənz/",
+  "ipa_original": "/tʃˈæɹᵻɾi ˌɔːɹɡɐnᵻzˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

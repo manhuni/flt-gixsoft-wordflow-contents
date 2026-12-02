@@ -20,10 +20,14 @@
           "id": "ex_life_01_02",
           "sentence": "The illustrated booklet follows prenatal development from the first few weeks to the final months before birth.",
           "target": "prenatal development",
-          "ipa": "ðɪ ˈɪləstɹˌeɪɾᵻd bˈʊklɪt fˈɑːloʊz pɹɪnˈeɪɾəl dɪvˈɛləpmənt fɹʌmðə fˈɜːst fjˈuː wˈiːks tə ðə fˈaɪnəl mˈʌnθs bᵻfˌɔːɹ bˈɜːθ."
+          "ipa": "/ði ˈɪ.lə.ˌstɹeɪ.təd ˈbʊ.klɪt ˈfɑ.loʊz pɹi.ˈneɪ.təl dɪ.ˈvɛ.ləp.mənt fɹʌm ðə fɝst fju wiks tə ðə ˈfaɪ.nəl mʌnθs bɪ.ˈfɔɹ bɝθ/",
+          "ipa_original": "ðɪ ˈɪləstɹˌeɪɾᵻd bˈʊklɪt fˈɑːloʊz pɹɪnˈeɪɾəl dɪvˈɛləpmənt fɹʌmðə fˈɜːst fjˈuː wˈiːks tə ðə fˈaɪnəl mˈʌnθs bᵻfˌɔːɹ bˈɜːθ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹɪnˈeɪɾəl dɪvˈɛləpmənt/"
+  "ipa": "/pɹi.ˈneɪ.təl dɪ.ˈvɛ.ləp.mənt/",
+  "ipa_original": "/pɹɪnˈeɪɾəl dɪvˈɛləpmənt/",
+  "ipa_accent": "en-US"
 }

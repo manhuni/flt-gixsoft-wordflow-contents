@@ -20,10 +20,14 @@
           "id": "ex_life_11_07",
           "sentence": "Before signing their employment contracts, the new employees read the sections about notice and hours.",
           "target": "employment contracts",
-          "ipa": "bᵻfˌɔːɹ sˈaɪnɪŋ ðɛɹ ɛmplˈɔɪmənt kˈɑːntɹækts, ðə nˈuː ɛmplˈɔɪiːz ɹˈiːd ðə sˈɛkʃənz ɐbˌaʊt nˈoʊɾɪs ænd ˈaʊɚz."
+          "ipa": "/bɪ.ˈfɔɹ ˈsaɪ.nɪŋ ðɛɹ ɛm.ˈplɔɪ.mənt ˈkɑn.ˌtɹækts ðə nu ɛm.ˈplɔɪ.iz ɹɛd ðə ˈsɛk.ʃənz ə.ˈbaʊt ˈnoʊ.təs ənd ˈaʊ.ɚz/",
+          "ipa_original": "bᵻfˌɔːɹ sˈaɪnɪŋ ðɛɹ ɛmplˈɔɪmənt kˈɑːntɹækts, ðə nˈuː ɛmplˈɔɪiːz ɹˈiːd ðə sˈɛkʃənz ɐbˌaʊt nˈoʊɾɪs ænd ˈaʊɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɛmplˈɔɪmənt kˈɑːntɹækts/"
+  "ipa": "/ɛm.ˈplɔɪ.mənt ˈkɑn.ˌtɹækts/",
+  "ipa_original": "/ɛmplˈɔɪmənt kˈɑːntɹækts/",
+  "ipa_accent": "en-US"
 }

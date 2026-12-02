@@ -20,10 +20,14 @@
           "id": "ex_life_01_07",
           "sentence": "The nurse described baby reflexes such as closing the hand around a finger.",
           "target": "baby reflexes",
-          "ipa": "ðə nˈɜːs dᵻskɹˈaɪbd bˈeɪbi ɹˈiːflɛksᵻz sˈʌtʃ ɐz klˈoʊzɪŋ ðə hˈænd ɚɹˈaʊnd ɐ fˈɪŋɡɚ."
+          "ipa": "/ðə nɝs dɪ.ˈskɹaɪbd ˈbeɪ.bi ˈɹi.flɛk.səz sʌtʃ æz ˈkloʊ.zɪŋ ðə hænd ɚ.ˈaʊnd ə ˈfɪŋ.ɡɚ/",
+          "ipa_original": "ðə nˈɜːs dᵻskɹˈaɪbd bˈeɪbi ɹˈiːflɛksᵻz sˈʌtʃ ɐz klˈoʊzɪŋ ðə hˈænd ɚɹˈaʊnd ɐ fˈɪŋɡɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi ɹˈiːflɛksᵻz/"
+  "ipa": "/ˈbeɪ.bi ˈɹi.flɛk.səz/",
+  "ipa_original": "/bˈeɪbi ɹˈiːflɛksᵻz/",
+  "ipa_accent": "en-US"
 }

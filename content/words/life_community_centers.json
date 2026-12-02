@@ -20,16 +20,22 @@
           "id": "ex_life_23_02",
           "sentence": "Several community centers offer evening classes close to where people live.",
           "target": "community centers",
-          "ipa": "sˈɛvɹəl kəmjˈuːnᵻɾi sˈɛntɚz ˈɔfɚɹ ˈiːvnɪŋ klˈæsᵻz klˈoʊs tʊ wˌɛɹ pˈiːpəl lˈaɪv."
+          "ipa": "/ˈsɛv.ɹəl kə.ˈmju.nə.ti ˈsɛn.tɚz ˈɔ.fɚ ˈiv.nɪŋ ˈklæ.səz kloʊs tə wɛɹ ˈpi.pəl lɪv/",
+          "ipa_original": "sˈɛvɹəl kəmjˈuːnᵻɾi sˈɛntɚz ˈɔfɚɹ ˈiːvnɪŋ klˈæsᵻz klˈoʊs tʊ wˌɛɹ pˈiːpəl lˈaɪv.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_23_reading",
           "sentence": "At one of our community centers, we found a repair workshop run by volunteers. Visitors brought small items, and the volunteers explained each step while working on them. We came home with a repaired lamp and a better idea of how to spot a loose connection.",
           "target": "community centers",
-          "ipa": "æt wˈʌn ʌv ˌaʊɚ kəmjˈuːnᵻɾi sˈɛntɚz, wiː fˈaʊnd ɐ ɹᵻpˈɛɹ wˈɜːkʃɑːp ɹˈʌn baɪ vˌɑːləntˈɪɹz. vˈɪzɪɾɚz bɹˈɔːt smˈɔːl ˈaɪɾəmz, ænd ðə vˌɑːləntˈɪɹz ɛksplˈeɪnd ˈiːtʃ stˈɛp wˌaɪl wˈɜːkɪŋ ˈɔn ðˌɛm. wiː kˈeɪm hˈoʊm wɪð ɐ ɹᵻpˈɛɹd lˈæmp ænd ɐ bˈɛɾɚɹ aɪdˈiə ʌv hˌaʊ tə spˈɑːt ɐ lˈuːs kənˈɛkʃən."
+          "ipa": "/ət wʌn əv ˈaʊ.ɚ kə.ˈmju.nə.ti ˈsɛn.tɚz wi faʊnd ə ɹɪ.ˈpɛɹ ˈwɝk.ˌʃɑp ɹʌn baɪ ˌvɑ.lən.ˈtɪɹz ˈvɪ.zɪ.tɚz bɹɔt smɔl ˈaɪ.təmz ənd ðə ˌvɑ.lən.ˈtɪɹz ɪk.ˈspleɪnd itʃ stɛp waɪl ˈwɝ.kɪŋ ɑn ðɛm wi keɪm hoʊm wɪð ə ɹɪ.ˈpɛɹd læmp ənd ə ˈbɛ.tɚ aɪ.ˈdi.ə əv haʊ tə spɑt ə lus kə.ˈnɛk.ʃən/",
+          "ipa_original": "æt wˈʌn ʌv ˌaʊɚ kəmjˈuːnᵻɾi sˈɛntɚz, wiː fˈaʊnd ɐ ɹᵻpˈɛɹ wˈɜːkʃɑːp ɹˈʌn baɪ vˌɑːləntˈɪɹz. vˈɪzɪɾɚz bɹˈɔːt smˈɔːl ˈaɪɾəmz, ænd ðə vˌɑːləntˈɪɹz ɛksplˈeɪnd ˈiːtʃ stˈɛp wˌaɪl wˈɜːkɪŋ ˈɔn ðˌɛm. wiː kˈeɪm hˈoʊm wɪð ɐ ɹᵻpˈɛɹd lˈæmp ænd ɐ bˈɛɾɚɹ aɪdˈiə ʌv hˌaʊ tə spˈɑːt ɐ lˈuːs kənˈɛkʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kəmjˈuːnᵻɾi sˈɛntɚz/"
+  "ipa": "/kə.ˈmju.nə.ti ˈsɛn.tɚz/",
+  "ipa_original": "/kəmjˈuːnᵻɾi sˈɛntɚz/",
+  "ipa_accent": "en-US"
 }

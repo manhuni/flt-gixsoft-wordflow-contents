@@ -20,10 +20,14 @@
           "id": "ex_life_19_22",
           "sentence": "We used critical thinking to check whether the article supported its strongest claim.",
           "target": "critical thinking",
-          "ipa": "wiː jˈuːzd kɹˈɪɾɪkəl θˈɪŋkɪŋ tə tʃˈɛk wˈɛðɚ ðɪ ˈɑːɹɾɪkəl səpˈɔːɹɾᵻd ɪts stɹˈɔŋɡɪst klˈeɪm."
+          "ipa": "/wi juzd ˈkɹɪ.tɪ.kəl ˈθɪŋ.kɪŋ tə tʃɛk ˈwɛ.ðɚ ði ˈɑɹ.tə.kəl sə.ˈpɔɹ.tɪd ɪts ˈstɹɔŋ.ɡəst kleɪm/",
+          "ipa_original": "wiː jˈuːzd kɹˈɪɾɪkəl θˈɪŋkɪŋ tə tʃˈɛk wˈɛðɚ ðɪ ˈɑːɹɾɪkəl səpˈɔːɹɾᵻd ɪts stɹˈɔŋɡɪst klˈeɪm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɹˈɪɾɪkəl θˈɪŋkɪŋ/"
+  "ipa": "/ˈkɹɪ.tɪ.kəl ˈθɪŋ.kɪŋ/",
+  "ipa_original": "/kɹˈɪɾɪkəl θˈɪŋkɪŋ/",
+  "ipa_accent": "en-US"
 }

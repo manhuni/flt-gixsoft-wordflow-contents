@@ -20,10 +20,14 @@
           "id": "ex_life_12_08",
           "sentence": "The cafe accepts several digital payments through its new payment terminal.",
           "target": "digital payments",
-          "ipa": "ðə kˈæfeɪ ɐksˈɛpts sˈɛvɹəl dˈɪdʒɪɾəl pˈeɪmənts θɹuː ɪts nˈuː pˈeɪmənt tˈɜːmɪnəl."
+          "ipa": "/ðə kə.ˈfeɪ æk.ˈsɛpts ˈsɛv.ɹəl ˈdɪ.dʒə.təl ˈpeɪ.mənts θɹu ɪts nu ˈpeɪ.mənt ˈtɝ.mə.nəl/",
+          "ipa_original": "ðə kˈæfeɪ ɐksˈɛpts sˈɛvɹəl dˈɪdʒɪɾəl pˈeɪmənts θɹuː ɪts nˈuː pˈeɪmənt tˈɜːmɪnəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɪdʒɪɾəl pˈeɪmənts/"
+  "ipa": "/ˈdɪ.dʒə.təl ˈpeɪ.mənts/",
+  "ipa_original": "/dˈɪdʒɪɾəl pˈeɪmənts/",
+  "ipa_accent": "en-US"
 }

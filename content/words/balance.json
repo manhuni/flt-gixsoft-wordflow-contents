@@ -24,14 +24,18 @@
           "sentence": "Check your balance before making the transfer.",
           "target": "balance",
           "cefr": "B1",
-          "ipa": "tʃˈɛk jʊɹ bˈæləns bᵻfˌoːɹ mˌeɪkɪŋ ðə tɹˈænsfɜː"
+          "ipa": "/tʃɛk jɔɹ ˈbæ.ləns bɪ.ˈfɔɹ ˈmeɪ.kɪŋ ðə tɹæns.ˈfɝ/",
+          "ipa_original": "tʃˈɛk jʊɹ bˈæləns bᵻfˌoːɹ mˌeɪkɪŋ ðə tɹˈænsfɜː",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_balance_1_2",
           "sentence": "The balance fell after I paid the bill.",
           "target": "balance",
           "cefr": "B1",
-          "ipa": "ðə bˈæləns fˈɛl ˈæftɚɹ aɪ pˈeɪd ðə bˈɪl"
+          "ipa": "/ðə ˈbæ.ləns fɛl ˈæf.tɚ aɪ peɪd ðə bɪl/",
+          "ipa_original": "ðə bˈæləns fˈɛl ˈæftɚɹ aɪ pˈeɪd ðə bˈɪl",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -49,24 +53,32 @@
           "sentence": "Hold the rail if you lose your balance.",
           "target": "balance",
           "cefr": "B2",
-          "ipa": "hˈoʊld ðə ɹˈeɪl ɪf juː lˈuːz jʊɹ bˈæləns"
+          "ipa": "/hoʊld ðə ɹeɪl ɪf ju luz jɔɹ ˈbæ.ləns/",
+          "ipa_original": "hˈoʊld ðə ɹˈeɪl ɪf juː lˈuːz jʊɹ bˈæləns",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_balance_2_2",
           "sentence": "Practicing on one foot can improve your balance.",
           "target": "balance",
           "cefr": "B2",
-          "ipa": "pɹˈæktɪsɪŋ ˌɔn wˈʌn fˈʊt kæn ɪmpɹˈuːv jʊɹ bˈæləns"
+          "ipa": "/ˈpɹæk.tə.sɪŋ ɑn wʌn fʊt kən ˌɪm.ˈpɹuv jɔɹ ˈbæ.ləns/",
+          "ipa_original": "pɹˈæktɪsɪŋ ˌɔn wˈʌn fˈʊt kæn ɪmpɹˈuːv jʊɹ bˈæləns",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_balance_24",
           "sentence": "Movement class notes: Stand beside a chair while you practice keeping your balance. Shift your weight onto one foot and keep a hand near the back of the chair.\n\nPut both feet down if you feel unsteady. Start with a few short attempts and stop if the exercise feels uncomfortable.",
           "target": "balance",
           "cefr": "B2",
-          "ipa": "mˈuːvmənt klˈæs nˈoʊts stˈænd bᵻsˌaɪd ɐ tʃˈɛɹ wˌaɪl juː pɹˈæktɪs kˈiːpɪŋ jʊɹ bˈæləns ʃˈɪft jʊɹ wˈeɪt ˌɑːntʊ wˈʌn fˈʊt ænd kˈiːp ɐ hˈænd nˌɪɹ ðə bˈæk ʌvðə tʃˈɛɹ\n\npˌʊt bˈoʊθ fˈiːt dˌaʊn ɪf juː fˈiːl ʌnstˈɛdi stˈɑːɹt wɪð ɐ fjˈuː ʃˈɔːɹt ɐtˈɛmpts ænd stˈɑːp ɪf ðɪ ˈɛksɚsˌaɪz fˈiːlz ʌŋkˈʌmftəbəl"
+          "ipa": "/ˈmuv.mənt klæs noʊts stænd bɪ.ˈsaɪd ə tʃɛɹ waɪl ju ˈpɹæk.təs ˈki.pɪŋ jɔɹ ˈbæ.ləns ʃɪft jɔɹ weɪt ˈɑn.tu wʌn fʊt ənd kip ə hænd nɪɹ ðə bæk əv ðə tʃɛɹ pʊt boʊθ fit daʊn ɪf ju fil ən.ˈstɛ.di stɑɹt wɪð ə fju ʃɔɹt ə.ˈtɛmpts ənd stɑp ɪf ði ˈɛk.sɚ.ˌsaɪz filz ən.ˈkʌm.fɚ.tə.bəl/",
+          "ipa_original": "mˈuːvmənt klˈæs nˈoʊts stˈænd bᵻsˌaɪd ɐ tʃˈɛɹ wˌaɪl juː pɹˈæktɪs kˈiːpɪŋ jʊɹ bˈæləns ʃˈɪft jʊɹ wˈeɪt ˌɑːntʊ wˈʌn fˈʊt ænd kˈiːp ɐ hˈænd nˌɪɹ ðə bˈæk ʌvðə tʃˈɛɹ\n\npˌʊt bˈoʊθ fˈiːt dˌaʊn ɪf juː fˈiːl ʌnstˈɛdi stˈɑːɹt wɪð ɐ fjˈuː ʃˈɔːɹt ɐtˈɛmpts ænd stˈɑːp ɪf ðɪ ˈɛksɚsˌaɪz fˈiːlz ʌŋkˈʌmftəbəl",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈæləns/"
+  "ipa": "/ˈbæ.ləns/",
+  "ipa_original": "/bˈæləns/",
+  "ipa_accent": "en-US"
 }

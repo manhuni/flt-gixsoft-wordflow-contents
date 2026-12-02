@@ -22,17 +22,23 @@
           "sentence": "Change your posture if you have been sitting for a long time.",
           "target": "posture",
           "cefr": "B2",
-          "ipa": "tʃˈeɪndʒ jʊɹ pˈɔstʃɚ ɪf juː hɐvbɪn sˈɪɾɪŋ fɚɹə lˈɔŋ tˈaɪm"
+          "ipa": "/tʃeɪndʒ jɔɹ ˈpɑs.tʃɚ ɪf ju hæv bɪn ˈsɪ.tɪŋ fɚ ə lɔŋ taɪm/",
+          "ipa_original": "tʃˈeɪndʒ jʊɹ pˈɔstʃɚ ɪf juː hɐvbɪn sˈɪɾɪŋ fɚɹə lˈɔŋ tˈaɪm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_posture_1_2",
           "sentence": "The instructor explained how posture affects balance.",
           "target": "posture",
           "cefr": "B2",
-          "ipa": "ðɪ ɪnstɹˈʌktɚɹ ɛksplˈeɪnd hˌaʊ pˈɔstʃɚɹ ɐfˈɛkts bˈæləns"
+          "ipa": "/ði ˌɪn.ˈstɹʌk.tɚ ɪk.ˈspleɪnd haʊ ˈpɑs.tʃɚ ə.ˈfɛkts ˈbæ.ləns/",
+          "ipa_original": "ðɪ ɪnstɹˈʌktɚɹ ɛksplˈeɪnd hˌaʊ pˈɔstʃɚɹ ɐfˈɛkts bˈæləns",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈɔstʃɚ/"
+  "ipa": "/ˈpɑs.tʃɚ/",
+  "ipa_original": "/pˈɔstʃɚ/",
+  "ipa_accent": "en-US"
 }

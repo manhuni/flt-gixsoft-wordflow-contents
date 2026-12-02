@@ -20,10 +20,14 @@
           "id": "ex_life_23_15",
           "sentence": "A fallen tree cut off the electricity supply to a row of houses.",
           "target": "electricity supply",
-          "ipa": "ɐ fˈɔːlən tɹˈiː kˈʌt ˈɔf ðɪ ᵻlɛktɹˈɪsᵻɾi səplˈaɪ tʊ ɐ ɹˈoʊ ʌv hˈaʊzᵻz."
+          "ipa": "/ə ˈfɑ.lən tɹi kʌt ɔf ði ɪ.ˌlɛk.ˈtɹɪ.sə.ti sə.ˈplaɪ tə ə ɹoʊ əv ˈhaʊ.səz/",
+          "ipa_original": "ɐ fˈɔːlən tɹˈiː kˈʌt ˈɔf ðɪ ᵻlɛktɹˈɪsᵻɾi səplˈaɪ tʊ ɐ ɹˈoʊ ʌv hˈaʊzᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ᵻlɛktɹˈɪsᵻɾi səplˈaɪ/"
+  "ipa": "/ɪ.ˌlɛk.ˈtɹɪ.sə.ti sə.ˈplaɪ/",
+  "ipa_original": "/ᵻlɛktɹˈɪsᵻɾi səplˈaɪ/",
+  "ipa_accent": "en-US"
 }

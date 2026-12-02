@@ -20,10 +20,14 @@
           "id": "ex_life_22_23",
           "sentence": "The cycling group stopped at the top of the hill to wait for everyone.",
           "target": "cycling",
-          "ipa": "ðə sˈaɪklɪŋ ɡɹˈuːp stˈɑːpt æt ðə tˈɑːp ʌvðə hˈɪl tə wˈeɪt fɔːɹ ˈɛvɹɪwˌʌn."
+          "ipa": "/ðə ˈsaɪ.kə.lɪŋ ɡɹup stɑpt ət ðə tɑp əv ðə hɪl tə weɪt fɚ ˈɛv.ɹi.ˌwʌn/",
+          "ipa_original": "ðə sˈaɪklɪŋ ɡɹˈuːp stˈɑːpt æt ðə tˈɑːp ʌvðə hˈɪl tə wˈeɪt fɔːɹ ˈɛvɹɪwˌʌn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈaɪklɪŋ/"
+  "ipa": "/ˈsaɪ.kə.lɪŋ/",
+  "ipa_original": "/sˈaɪklɪŋ/",
+  "ipa_accent": "en-US"
 }

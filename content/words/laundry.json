@@ -3,7 +3,7 @@
   "text": "laundry",
   "type": "WORD",
   "frequency": 550,
-  "ipa": "/ˈlɔːndri/",
+  "ipa": "/ˈlɔn.dɹi/",
   "forms": [],
   "topic_ids": [
     "topic_daily",
@@ -23,14 +23,18 @@
           "sentence": "I still have to do the laundry today.",
           "target": "laundry",
           "cefr": "B1",
-          "ipa": "aɪ stˈɪl hæv tə dˈuː ðə lˈɔːndɹi tədˈeɪ"
+          "ipa": "/aɪ stɪl hæv tə du ðə ˈlɔn.dɹi tə.ˈdeɪ/",
+          "ipa_original": "aɪ stˈɪl hæv tə dˈuː ðə lˈɔːndɹi tədˈeɪ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_laundry_2",
           "sentence": "The laundry is dry and ready to fold.",
           "target": "laundry",
           "cefr": "B1",
-          "ipa": "ðə lˈɔːndɹi ɪz dɹˈaɪ ænd ɹˈɛdi tə fˈoʊld"
+          "ipa": "/ðə ˈlɔn.dɹi ɪz dɹaɪ ənd ˈɹɛ.di tə foʊld/",
+          "ipa_original": "ðə lˈɔːndɹi ɪz dɹˈaɪ ænd ɹˈɛdi tə fˈoʊld",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -46,9 +50,13 @@
           "id": "ex_life_08_14",
           "sentence": "She folded the laundry while waiting for the kettle to boil.",
           "target": "laundry",
-          "ipa": "ʃiː fˈoʊldᵻd ðə lˈɔːndɹi wˌaɪl wˈeɪɾɪŋ fɚðə kˈɛɾəl tə bˈɔɪl."
+          "ipa": "/ʃi ˈfoʊl.dəd ðə ˈlɔn.dɹi waɪl ˈweɪ.tɪŋ fɚ ðə ˈkɛ.təl tə bɔɪl/",
+          "ipa_original": "ʃiː fˈoʊldᵻd ðə lˈɔːndɹi wˌaɪl wˈeɪɾɪŋ fɚðə kˈɛɾəl tə bˈɔɪl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈlɔːndri/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_11_12",
           "sentence": "The new office equipment included a scanner and a projector.",
           "target": "office equipment",
-          "ipa": "ðə nˈuː ˈɑːfɪs ɪkwˈɪpmənt ɪŋklˈuːdᵻd ɐ skˈænɚ ænd ɐ pɹədʒˈɛktɚ."
+          "ipa": "/ðə nu ˈɔ.fɪs ɪ.ˈkwɪp.mənt ˌɪn.ˈklu.dəd ə ˈskæ.nɚ ənd ə pɹə.ˈdʒɛk.tɚ/",
+          "ipa_original": "ðə nˈuː ˈɑːfɪs ɪkwˈɪpmənt ɪŋklˈuːdᵻd ɐ skˈænɚ ænd ɐ pɹədʒˈɛktɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːfɪs ɪkwˈɪpmənt/"
+  "ipa": "/ˈɔ.fɪs ɪ.ˈkwɪp.mənt/",
+  "ipa_original": "/ˈɑːfɪs ɪkwˈɪpmənt/",
+  "ipa_accent": "en-US"
 }

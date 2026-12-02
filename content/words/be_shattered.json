@@ -3,7 +3,7 @@
   "text": "be shattered",
   "type": "IDIOM",
   "frequency": 250,
-  "ipa": "/bi ˈʃætərd/",
+  "ipa": "/bi ˈʃæ.tɚd/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "I was shattered after three night shifts.",
           "target": "shattered",
           "cefr": "B2",
-          "ipa": "aɪ wʌz ʃˈæɾɚd ˈæftɚ θɹˈiː nˈaɪt ʃˈɪfts"
+          "ipa": "/aɪ wəz ˈʃæ.tɚd ˈæf.tɚ θɹi naɪt ʃɪfts/",
+          "ipa_original": "aɪ wʌz ʃˈæɾɚd ˈæftɚ θɹˈiː nˈaɪt ʃˈɪfts",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bi ˈʃætərd/",
+  "ipa_accent": "en-US"
 }

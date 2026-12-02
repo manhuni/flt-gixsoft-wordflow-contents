@@ -20,10 +20,14 @@
           "id": "ex_life_11_27",
           "sentence": "At the conference she practiced professional networking by introducing herself to other designers.",
           "target": "professional networking",
-          "ipa": "æt ðə kˈɑːnfɹəns ʃiː pɹˈæktɪst pɹəfˈɛʃənəl nˈɛtwɜːkɪŋ baɪ ˌɪntɹədˈuːsɪŋ hɜːsˈɛlf tʊ ˈʌðɚ dɪzˈaɪnɚz."
+          "ipa": "/ət ðə ˈkɑn.fɚ.əns ʃi ˈpɹæk.təst pɹə.ˈfɛ.ʃə.nəl ˈnɛ.ˌtwɝ.kɪŋ baɪ ˌɪn.tɹə.ˈdu.sɪŋ hɚ.ˈsɛlf tə ˈʌ.ðɚ dɪ.ˈzaɪ.nɚz/",
+          "ipa_original": "æt ðə kˈɑːnfɹəns ʃiː pɹˈæktɪst pɹəfˈɛʃənəl nˈɛtwɜːkɪŋ baɪ ˌɪntɹədˈuːsɪŋ hɜːsˈɛlf tʊ ˈʌðɚ dɪzˈaɪnɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹəfˈɛʃənəl nˈɛtwɜːkɪŋ/"
+  "ipa": "/pɹə.ˈfɛ.ʃə.nəl ˈnɛ.ˌtwɝ.kɪŋ/",
+  "ipa_original": "/pɹəfˈɛʃənəl nˈɛtwɜːkɪŋ/",
+  "ipa_accent": "en-US"
 }

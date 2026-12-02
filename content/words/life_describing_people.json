@@ -20,10 +20,14 @@
           "id": "ex_life_14_06",
           "sentence": "When describing people, mention someone's clothes or role if you need to identify them politely.",
           "target": "describing people",
-          "ipa": "wˌɛn dᵻskɹˈaɪbɪŋ pˈiːpəl, mˈɛnʃən sˈʌmwʌnz klˈoʊðz ɔːɹ ɹˈoʊl ɪf juː nˈiːd tʊ aɪdˈɛntᵻfˌaɪ ðˌɛm pəlˈaɪtli."
+          "ipa": "/wɛn dɪ.ˈskɹaɪ.bɪŋ ˈpi.pəl ˈmɛn.ʃən ˈsʌm.ˌwʌnz kloʊðz ɔɹ ɹoʊl ɪf ju nid tə aɪ.ˈdɛn.tə.ˌfaɪ ðɛm pə.ˈlaɪt.li/",
+          "ipa_original": "wˌɛn dᵻskɹˈaɪbɪŋ pˈiːpəl, mˈɛnʃən sˈʌmwʌnz klˈoʊðz ɔːɹ ɹˈoʊl ɪf juː nˈiːd tʊ aɪdˈɛntᵻfˌaɪ ðˌɛm pəlˈaɪtli.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dᵻskɹˈaɪbɪŋ pˈiːpəl/"
+  "ipa": "/dɪ.ˈskɹaɪ.bɪŋ ˈpi.pəl/",
+  "ipa_original": "/dᵻskɹˈaɪbɪŋ pˈiːpəl/",
+  "ipa_accent": "en-US"
 }

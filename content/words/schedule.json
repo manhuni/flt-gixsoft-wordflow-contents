@@ -3,7 +3,7 @@
   "text": "schedule",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ˈskedʒuːl/",
+  "ipa": "/ˈskɛ.dʒʊl/",
   "forms": [
     "schedules",
     "scheduled",
@@ -26,14 +26,18 @@
           "sentence": "The train schedule changed this morning.",
           "target": "schedule",
           "cefr": "A2",
-          "ipa": "ðə tɹˈeɪn skˈɛdʒuːl tʃˈeɪndʒd ðɪs mˈɔːɹnɪŋ"
+          "ipa": "/ðə tɹeɪn ˈskɛ.dʒʊl tʃeɪndʒd ðɪs ˈmɔɹ.nɪŋ/",
+          "ipa_original": "ðə tɹˈeɪn skˈɛdʒuːl tʃˈeɪndʒd ðɪs mˈɔːɹnɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_schedule_3",
           "sentence": "The new schedule leaves time for questions.",
           "target": "schedule",
           "cefr": "A2",
-          "ipa": "ðə nˈuː skˈɛdʒuːl lˈiːvz tˈaɪm fɔːɹ kwˈɛstʃənz"
+          "ipa": "/ðə nu ˈskɛ.dʒʊl livz taɪm fɚ ˈkwɛs.tʃənz/",
+          "ipa_original": "ðə nˈuː skˈɛdʒuːl lˈiːvz tˈaɪm fɔːɹ kwˈɛstʃənz",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -50,9 +54,13 @@
           "sentence": "We scheduled the call for Thursday afternoon.",
           "target": "scheduled",
           "cefr": "B1",
-          "ipa": "wiː skˈɛdʒuːld ðə kˈɔːl fɔːɹ θˈɜːzdeɪ ˌæftɚnˈuːn"
+          "ipa": "/wi ˈskɛ.dʒʊld ðə kɔl fɚ ˈθɝz.ˌdeɪ ˌæf.tɚ.ˈnun/",
+          "ipa_original": "wiː skˈɛdʒuːld ðə kˈɔːl fɔːɹ θˈɜːzdeɪ ˌæftɚnˈuːn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈskedʒuːl/",
+  "ipa_accent": "en-US"
 }

@@ -20,16 +20,22 @@
           "id": "ex_life_08_03",
           "sentence": "They spent three weekends house hunting before finding a place near a bus stop.",
           "target": "house hunting",
-          "ipa": "ðeɪ spˈɛnt θɹˈiː wˈiːkɛndz hˈaʊs hˈʌntɪŋ bᵻfˌɔːɹ fˈaɪndɪŋ ɐ plˈeɪs nˌɪɹ ɐ bˈʌs stˈɑːp."
+          "ipa": "/ðeɪ spɛnt θɹi ˈwi.ˌkɛndz haʊs ˈhʌn.tɪŋ bɪ.ˈfɔɹ ˈfaɪn.dɪŋ ə pleɪs nɪɹ ə bʌs stɑp/",
+          "ipa_original": "ðeɪ spˈɛnt θɹˈiː wˈiːkɛndz hˈaʊs hˈʌntɪŋ bᵻfˌɔːɹ fˈaɪndɪŋ ɐ plˈeɪs nˌɪɹ ɐ bˈʌs stˈɑːp.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_08_reading",
           "sentence": "During house hunting, we visited a bright apartment near the station on a Saturday morning. A second visit on a weekday revealed how loud the nearby road became during rush hour. We made a list of the things we could change and the things we would have to live with.",
           "target": "house hunting",
-          "ipa": "dˈʊɹɹɪŋ hˈaʊs hˈʌntɪŋ, wiː vˈɪzɪɾᵻd ɐ bɹˈaɪt ɐpˈɑːɹtmənt nˌɪɹ ðə stˈeɪʃən ˌɔn ɐ sˈæɾɚdˌeɪ mˈɔːɹnɪŋ. ɐ sˈɛkənd vˈɪzɪt ˌɔn ɐ wˈiːkdeɪ ɹᵻvˈiːld hˌaʊ lˈaʊd ðə nˈɪɹbaɪ ɹˈoʊd bɪkˌeɪm dˈʊɹɹɪŋ ɹˈʌʃ ˈaʊɚ. wiː mˌeɪd ɐ lˈɪst ʌvðə θˈɪŋz wiː kʊd tʃˈeɪndʒ ænd ðə θˈɪŋz wiː wʊdhˌævtə lˈɪv wɪð."
+          "ipa": "/ˈdʊ.ɹɪŋ haʊs ˈhʌn.tɪŋ wi ˈvɪ.zɪ.tɪd ə bɹaɪt ə.ˈpɑɹt.mənt nɪɹ ðə ˈsteɪ.ʃən ɑn ə ˈsæ.tɚ.di ˈmɔɹ.nɪŋ ə ˈsɛ.kənd ˈvɪ.zɪt ɑn ə ˈwik.ˌdeɪ ɹɪ.ˈvild haʊ laʊd ðə ˌnɪɹ.ˈbaɪ ɹoʊd bɪ.ˈkeɪm ˈdʊ.ɹɪŋ ɹʌʃ ˈaʊ.ɚ wi meɪd ə lɪst əv ðə θɪŋz wi kʊd tʃeɪndʒ ənd ðə θɪŋz wi wʊd hæv tə lɪv wɪð/",
+          "ipa_original": "dˈʊɹɹɪŋ hˈaʊs hˈʌntɪŋ, wiː vˈɪzɪɾᵻd ɐ bɹˈaɪt ɐpˈɑːɹtmənt nˌɪɹ ðə stˈeɪʃən ˌɔn ɐ sˈæɾɚdˌeɪ mˈɔːɹnɪŋ. ɐ sˈɛkənd vˈɪzɪt ˌɔn ɐ wˈiːkdeɪ ɹᵻvˈiːld hˌaʊ lˈaʊd ðə nˈɪɹbaɪ ɹˈoʊd bɪkˌeɪm dˈʊɹɹɪŋ ɹˈʌʃ ˈaʊɚ. wiː mˌeɪd ɐ lˈɪst ʌvðə θˈɪŋz wiː kʊd tʃˈeɪndʒ ænd ðə θˈɪŋz wiː wʊdhˌævtə lˈɪv wɪð.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈaʊs hˈʌntɪŋ/"
+  "ipa": "/haʊs ˈhʌn.tɪŋ/",
+  "ipa_original": "/hˈaʊs hˈʌntɪŋ/",
+  "ipa_accent": "en-US"
 }

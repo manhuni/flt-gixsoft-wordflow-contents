@@ -20,10 +20,14 @@
           "id": "ex_life_20_19",
           "sentence": "The archive preserves folklore recorded from storytellers across the region.",
           "target": "folklore",
-          "ipa": "ðɪ ˈɑːɹkaɪv pɹɪzˈɜːvz fˈoʊklɔːɹ ɹᵻkˈɔːɹdᵻd fɹʌm stˈɔːɹitˌɛlɚz əkɹˌɑːs ðə ɹˈiːdʒən."
+          "ipa": "/ði ˈɑɹ.ˌkaɪv pɹə.ˈzɝvz ˈfoʊ.ˌklɔɹ ɹə.ˈkɔɹ.dɪd fɹʌm ˈstɔ.ɹi.ˌtɛ.lɚz ə.ˈkɹɔs ðə ˈɹi.dʒən/",
+          "ipa_original": "ðɪ ˈɑːɹkaɪv pɹɪzˈɜːvz fˈoʊklɔːɹ ɹᵻkˈɔːɹdᵻd fɹʌm stˈɔːɹitˌɛlɚz əkɹˌɑːs ðə ɹˈiːdʒən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈoʊklɔːɹ/"
+  "ipa": "/ˈfoʊ.ˌklɔɹ/",
+  "ipa_original": "/fˈoʊklɔːɹ/",
+  "ipa_accent": "en-US"
 }

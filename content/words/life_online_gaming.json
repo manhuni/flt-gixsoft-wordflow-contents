@@ -20,10 +20,14 @@
           "id": "ex_life_05_17",
           "sentence": "They met through online gaming and usually played together on Friday evenings.",
           "target": "online gaming",
-          "ipa": "ðeɪ mˈɛt θɹuː ˈɑːnlaɪn ɡˈeɪmɪŋ ænd jˈuːʒuːəli plˈeɪd təɡˌɛðɚɹ ˌɔn fɹˈaɪdeɪ ˈiːvnɪŋz."
+          "ipa": "/ðeɪ mɛt θɹu ˈɔn.ˌlaɪn ˈɡeɪ.mɪŋ ənd ˈju.ʒə.wə.li pleɪd tə.ˈɡɛ.ðɚ ɑn ˈfɹaɪ.di ˈiv.nɪŋz/",
+          "ipa_original": "ðeɪ mˈɛt θɹuː ˈɑːnlaɪn ɡˈeɪmɪŋ ænd jˈuːʒuːəli plˈeɪd təɡˌɛðɚɹ ˌɔn fɹˈaɪdeɪ ˈiːvnɪŋz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːnlaɪn ɡˈeɪmɪŋ/"
+  "ipa": "/ˈɔn.ˌlaɪn ˈɡeɪ.mɪŋ/",
+  "ipa_original": "/ˈɑːnlaɪn ɡˈeɪmɪŋ/",
+  "ipa_accent": "en-US"
 }

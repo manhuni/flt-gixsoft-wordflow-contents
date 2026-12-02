@@ -27,7 +27,9 @@
           "sentence": "She left a short note on the kitchen table.",
           "target": "note",
           "cefr": "A2",
-          "ipa": "ʃiː lˈɛft ɐ ʃˈɔːɹt nˈoʊt ɔnðə kˈɪtʃən tˈeɪbəl"
+          "ipa": "/ʃi lɛft ə ʃɔɹt noʊt ɑn ðə ˈkɪ.tʃən ˈteɪ.bəl/",
+          "ipa_original": "ʃiː lˈɛft ɐ ʃˈɔːɹt nˈoʊt ɔnðə kˈɪtʃən tˈeɪbəl",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -44,9 +46,13 @@
           "sentence": "Note the names down while he is talking.",
           "target": "Note",
           "cefr": "B1",
-          "ipa": "nˈoʊt ðə nˈeɪmz dˌaʊn wˌaɪl hiː ɪz tˈɔːkɪŋ"
+          "ipa": "/noʊt ðə neɪmz daʊn waɪl hi ɪz ˈtɔ.kɪŋ/",
+          "ipa_original": "nˈoʊt ðə nˈeɪmz dˌaʊn wˌaɪl hiː ɪz tˈɔːkɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/noʊt/",
+  "ipa_accent": "en-US"
 }

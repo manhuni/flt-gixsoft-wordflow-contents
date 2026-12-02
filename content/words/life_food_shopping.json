@@ -20,10 +20,14 @@
           "id": "ex_life_09_21",
           "sentence": "A list helped her avoid buying more than she needed during food shopping.",
           "target": "food shopping",
-          "ipa": "ɐ lˈɪst hˈɛlpt hɜːɹ ɐvˈɔɪd bˈaɪɪŋ mˈɔːɹ ðɐn ʃiː nˈiːdᵻd dˈʊɹɹɪŋ fˈuːd ʃˈɑːpɪŋ."
+          "ipa": "/ə lɪst hɛlpt hɝ ə.ˈvɔɪd ˈbaɪ.ɪŋ mɔɹ ðæn ʃi ˈni.dəd ˈdʊ.ɹɪŋ fud ˈʃɑ.pɪŋ/",
+          "ipa_original": "ɐ lˈɪst hˈɛlpt hɜːɹ ɐvˈɔɪd bˈaɪɪŋ mˈɔːɹ ðɐn ʃiː nˈiːdᵻd dˈʊɹɹɪŋ fˈuːd ʃˈɑːpɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈuːd ʃˈɑːpɪŋ/"
+  "ipa": "/fud ˈʃɑ.pɪŋ/",
+  "ipa_original": "/fˈuːd ʃˈɑːpɪŋ/",
+  "ipa_accent": "en-US"
 }

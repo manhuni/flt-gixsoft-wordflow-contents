@@ -20,10 +20,14 @@
           "id": "ex_life_04_24",
           "sentence": "The school asked children to report repeated teasing or bullying to a teacher.",
           "target": "bullying",
-          "ipa": "ðə skˈuːl ˈæskt tʃˈɪldɹən tə ɹᵻpˈɔːɹt ɹᵻpˈiːɾᵻd tˈiːzɪŋ ɔːɹ bˈʊlɪɪŋ tʊ ɐ tˈiːtʃɚ."
+          "ipa": "/ðə skul æskt ˈtʃɪl.dɹən tə ɹi.ˈpɔɹt ɹɪ.ˈpi.tɪd ˈti.zɪŋ ɔɹ ˈbʊ.li.ɪŋ tə ə ˈti.tʃɚ/",
+          "ipa_original": "ðə skˈuːl ˈæskt tʃˈɪldɹən tə ɹᵻpˈɔːɹt ɹᵻpˈiːɾᵻd tˈiːzɪŋ ɔːɹ bˈʊlɪɪŋ tʊ ɐ tˈiːtʃɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈʊlɪɪŋ/"
+  "ipa": "/ˈbʊ.li.ɪŋ/",
+  "ipa_original": "/bˈʊlɪɪŋ/",
+  "ipa_accent": "en-US"
 }

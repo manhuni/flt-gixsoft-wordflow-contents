@@ -20,10 +20,14 @@
           "id": "ex_life_24_20",
           "sentence": "After running into financial problems, they asked for time to discuss how to repay their debts.",
           "target": "financial problems",
-          "ipa": "ˈæftɚ ɹˈʌnɪŋ ˌɪntʊ faɪnˈænʃəl pɹˈɑːbləmz, ðeɪ ˈæskt fɔːɹ tˈaɪm tə dɪskˈʌs hˌaʊ tə ɹᵻpˈeɪ ðɛɹ dˈɛts."
+          "ipa": "/ˈæf.tɚ ˈɹʌ.nɪŋ ˈɪn.tu fə.ˈnæn.ʃəl ˈpɹɑ.bləmz ðeɪ æskt fɚ taɪm tə dɪ.ˈskʌs haʊ tə ɹi.ˈpeɪ ðɛɹ dɛts/",
+          "ipa_original": "ˈæftɚ ɹˈʌnɪŋ ˌɪntʊ faɪnˈænʃəl pɹˈɑːbləmz, ðeɪ ˈæskt fɔːɹ tˈaɪm tə dɪskˈʌs hˌaʊ tə ɹᵻpˈeɪ ðɛɹ dˈɛts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/faɪnˈænʃəl pɹˈɑːbləmz/"
+  "ipa": "/fə.ˈnæn.ʃəl ˈpɹɑ.bləmz/",
+  "ipa_original": "/faɪnˈænʃəl pɹˈɑːbləmz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_11_26",
           "sentence": "The center offers an introductory workshop on entrepreneurship for people thinking of starting a small business.",
           "target": "entrepreneurship",
-          "ipa": "ðə sˈɛntɚɹ ˈɔfɚz ɐn ˌɪntɹədˈʌktɚɹi wˈɜːkʃɑːp ˌɔn ˌɑːntɹɪpɹənˈʊɹʃɪp fɔːɹ pˈiːpəl θˈɪŋkɪŋ ʌv stˈɑːɹɾɪŋ ɐ smˈɔːl bˈɪznəs."
+          "ipa": "/ðə ˈsɛn.tɚ ˈɔ.fɚz ən ˌɪn.tɹə.ˈdʌk.tɚ.i ˈwɝk.ˌʃɑp ɑn ˌɑn.tɹə.pɹə.ˈnɝ.ʃɪp fɚ ˈpi.pəl ˈθɪŋ.kɪŋ əv ˈstɑɹ.tɪŋ ə smɔl ˈbɪz.nəs/",
+          "ipa_original": "ðə sˈɛntɚɹ ˈɔfɚz ɐn ˌɪntɹədˈʌktɚɹi wˈɜːkʃɑːp ˌɔn ˌɑːntɹɪpɹənˈʊɹʃɪp fɔːɹ pˈiːpəl θˈɪŋkɪŋ ʌv stˈɑːɹɾɪŋ ɐ smˈɔːl bˈɪznəs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌɑːntɹɪpɹənˈʊɹʃɪp/"
+  "ipa": "/ˌɑn.tɹə.pɹə.ˈnɝ.ʃɪp/",
+  "ipa_original": "/ˌɑːntɹɪpɹənˈʊɹʃɪp/",
+  "ipa_accent": "en-US"
 }

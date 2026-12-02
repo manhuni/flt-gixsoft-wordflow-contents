@@ -20,10 +20,14 @@
           "id": "ex_life_23_16",
           "sentence": "The council publishes a calendar for waste collection on its website.",
           "target": "waste collection",
-          "ipa": "ðə kˈaʊnsəl pˈʌblɪʃᵻz ɐ kˈæləndɚ fɔːɹ wˈeɪst kəlˈɛkʃən ˌɔn ɪts wˈɛbsaɪt."
+          "ipa": "/ðə ˈkaʊn.səl ˈpʌ.blɪ.ʃəz ə ˈkæ.lən.dɚ fɚ weɪst kə.ˈlɛk.ʃən ɑn ɪts ˈwɛb.ˌsaɪt/",
+          "ipa_original": "ðə kˈaʊnsəl pˈʌblɪʃᵻz ɐ kˈæləndɚ fɔːɹ wˈeɪst kəlˈɛkʃən ˌɔn ɪts wˈɛbsaɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈeɪst kəlˈɛkʃən/"
+  "ipa": "/weɪst kə.ˈlɛk.ʃən/",
+  "ipa_original": "/wˈeɪst kəlˈɛkʃən/",
+  "ipa_accent": "en-US"
 }

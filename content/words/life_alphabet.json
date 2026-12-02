@@ -20,10 +20,14 @@
           "id": "ex_life_03_05",
           "sentence": "The song helped the class remember the order of the alphabet.",
           "target": "alphabet",
-          "ipa": "ðə sˈɔŋ hˈɛlpt ðə klˈæs ɹᵻmˈɛmbɚ ðɪ ˈɔːɹdɚɹ ʌvðɪ ˈælfəbˌɛt."
+          "ipa": "/ðə sɔŋ hɛlpt ðə klæs ɹɪ.ˈmɛm.bɚ ði ˈɔɹ.dɚ əv ði ˈæl.fə.ˌbɛt/",
+          "ipa_original": "ðə sˈɔŋ hˈɛlpt ðə klˈæs ɹᵻmˈɛmbɚ ðɪ ˈɔːɹdɚɹ ʌvðɪ ˈælfəbˌɛt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈælfəbˌɛt/"
+  "ipa": "/ˈæl.fə.ˌbɛt/",
+  "ipa_original": "/ˈælfəbˌɛt/",
+  "ipa_accent": "en-US"
 }

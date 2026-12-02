@@ -20,10 +20,14 @@
           "id": "ex_life_05_03",
           "sentence": "In biology, the class learned how hormones carry signals around the body.",
           "target": "hormones",
-          "ipa": "ɪn baɪˈɑːlədʒi, ðə klˈæs lˈɜːnd hˌaʊ hˈɔːɹmoʊnz kˈæɹi sˈɪɡnəlz ɚɹˈaʊnd ðə bˈɑːdi."
+          "ipa": "/ɪn baɪ.ˈɑ.lə.dʒi ðə klæs lɝnd haʊ ˈhɔɹ.ˌmoʊnz ˈkæ.ɹi ˈsɪɡ.nəlz ɚ.ˈaʊnd ðə ˈbɑ.di/",
+          "ipa_original": "ɪn baɪˈɑːlədʒi, ðə klˈæs lˈɜːnd hˌaʊ hˈɔːɹmoʊnz kˈæɹi sˈɪɡnəlz ɚɹˈaʊnd ðə bˈɑːdi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈɔːɹmoʊnz/"
+  "ipa": "/ˈhɔɹ.ˌmoʊnz/",
+  "ipa_original": "/hˈɔːɹmoʊnz/",
+  "ipa_accent": "en-US"
 }

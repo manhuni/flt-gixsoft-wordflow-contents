@@ -20,10 +20,14 @@
           "id": "ex_life_01_09",
           "sentence": "They packed clean bottles because the afternoon routine included bottle feeding.",
           "target": "bottle feeding",
-          "ipa": "ðeɪ pˈækt klˈiːn bˈɑːɾəlz bɪkˈʌz ðɪ ˌæftɚnˈuːn ɹuːtˈiːn ɪŋklˈuːdᵻd bˈɑːɾəl fˈiːdɪŋ."
+          "ipa": "/ðeɪ pækt klin ˈbɑ.təlz bɪ.ˈkɔz ði ˌæf.tɚ.ˈnun ɹu.ˈtin ˌɪn.ˈklu.dəd ˈbɑ.təl ˈfi.dɪŋ/",
+          "ipa_original": "ðeɪ pˈækt klˈiːn bˈɑːɾəlz bɪkˈʌz ðɪ ˌæftɚnˈuːn ɹuːtˈiːn ɪŋklˈuːdᵻd bˈɑːɾəl fˈiːdɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈɑːɾəl fˈiːdɪŋ/"
+  "ipa": "/ˈbɑ.təl ˈfi.dɪŋ/",
+  "ipa_original": "/bˈɑːɾəl fˈiːdɪŋ/",
+  "ipa_accent": "en-US"
 }

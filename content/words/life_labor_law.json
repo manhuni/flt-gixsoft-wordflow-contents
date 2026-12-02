@@ -20,10 +20,14 @@
           "id": "ex_life_21_19",
           "sentence": "The labor law seminar compared rules for wages and working hours.",
           "target": "labor law",
-          "ipa": "ðə lˈeɪbɚ lˈɔː sˈɛmɪnˌɑːɹ kəmpˈɛɹd ɹˈuːlz fɔːɹ wˈeɪdʒᵻz ænd wˈɜːkɪŋ ˈaʊɚz."
+          "ipa": "/ðə ˈleɪ.bɚ lɔ ˈsɛ.mə.ˌnɑɹ kəm.ˈpɛɹd ɹulz fɚ ˈweɪ.dʒəz ənd ˈwɝ.kɪŋ ˈaʊ.ɚz/",
+          "ipa_original": "ðə lˈeɪbɚ lˈɔː sˈɛmɪnˌɑːɹ kəmpˈɛɹd ɹˈuːlz fɔːɹ wˈeɪdʒᵻz ænd wˈɜːkɪŋ ˈaʊɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈeɪbɚ lˈɔː/"
+  "ipa": "/ˈleɪ.bɚ lɔ/",
+  "ipa_original": "/lˈeɪbɚ lˈɔː/",
+  "ipa_accent": "en-US"
 }

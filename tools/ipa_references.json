@@ -1,0 +1,1102 @@
+{
+  "en-US": {
+    "source": "https://github.com/cmusphinx/cmudict/tree/74790861f652b15e4ac49015a90074ad62a27690",
+    "entries": {
+      "academic": [
+        "/ˌæ.kə.ˈdɛ.mɪk/"
+      ],
+      "accidents": [
+        "/ˈæk.sə.dənts/"
+      ],
+      "account": [
+        "/ə.ˈkaʊnt/"
+      ],
+      "accounting": [
+        "/ə.ˈkaʊn.tɪŋ/",
+        "/ə.ˈkaʊ.nɪŋ/"
+      ],
+      "adoption": [
+        "/ə.ˈdɑp.ʃən/"
+      ],
+      "advertising": [
+        "/ˈæd.vɚ.ˌtaɪ.zɪŋ/"
+      ],
+      "afford": [
+        "/ə.ˈfɔɹd/"
+      ],
+      "agenda": [
+        "/ə.ˈdʒɛn.də/"
+      ],
+      "agree": [
+        "/ə.ˈɡɹi/"
+      ],
+      "airport": [
+        "/ˈɛɹ.ˌpɔɹt/"
+      ],
+      "airports": [
+        "/ˈɛɹ.ˌpɔɹts/"
+      ],
+      "alphabet": [
+        "/ˈæl.fə.ˌbɛt/"
+      ],
+      "anatomy": [
+        "/ə.ˈnæ.tə.mi/"
+      ],
+      "angry": [
+        "/ˈæŋ.ɡɹi/"
+      ],
+      "anthropology": [
+        "/ˌæn.θɹə.ˈpɑ.lə.dʒi/"
+      ],
+      "anxious": [
+        "/ˈæŋk.ʃəs/",
+        "/ˈæŋ.ʃəs/"
+      ],
+      "apologies": [
+        "/ə.ˈpɑ.lə.ˌdʒiz/"
+      ],
+      "architecture": [
+        "/ˈɑɹ.kə.ˌtɛk.tʃɚ/"
+      ],
+      "arrival": [
+        "/ɚ.ˈaɪ.vəl/"
+      ],
+      "assignment": [
+        "/ə.ˈsaɪn.mənt/"
+      ],
+      "astronomy": [
+        "/ə.ˈstɹɑ.nə.mi/"
+      ],
+      "attendance": [
+        "/ə.ˈtɛn.dəns/"
+      ],
+      "backpacking": [
+        "/ˈbæk.ˌpæ.kɪŋ/"
+      ],
+      "backup": [
+        "/ˈbæ.ˌkʌp/"
+      ],
+      "balance": [
+        "/ˈbæ.ləns/"
+      ],
+      "banking": [
+        "/ˈbæŋ.kɪŋ/"
+      ],
+      "banks": [
+        "/bæŋks/"
+      ],
+      "bargaining": [
+        "/ˈbɑɹ.ɡɪ.nɪŋ/"
+      ],
+      "basketball": [
+        "/ˈbæ.skət.ˌbɔl/"
+      ],
+      "battery": [
+        "/ˈbæ.tɚ.i/"
+      ],
+      "beaches": [
+        "/ˈbi.tʃəz/",
+        "/ˈbi.tʃɪz/"
+      ],
+      "beliefs": [
+        "/bɪ.ˈlifs/"
+      ],
+      "believe": [
+        "/bɪ.ˈliv/"
+      ],
+      "beverages": [
+        "/ˈbɛv.ɹɪ.dʒɪz/"
+      ],
+      "bicycles": [
+        "/ˈbaɪ.sɪ.kəlz/"
+      ],
+      "biology": [
+        "/baɪ.ˈɑ.lə.dʒi/"
+      ],
+      "birds": [
+        "/bɝdz/"
+      ],
+      "birth": [
+        "/bɝθ/"
+      ],
+      "board": [
+        "/bɔɹd/"
+      ],
+      "boarding": [
+        "/ˈbɔɹ.dɪŋ/"
+      ],
+      "borrow": [
+        "/ˈbɑ.ˌɹoʊ/"
+      ],
+      "boundary": [
+        "/ˈbaʊn.dɚ.i/",
+        "/ˈbaʊn.dɹi/"
+      ],
+      "breakfast": [
+        "/ˈbɹɛk.fəst/"
+      ],
+      "breastfeeding": [
+        "/ˈbɹɛst.fi.dɪŋ/"
+      ],
+      "budget": [
+        "/ˈbʌ.dʒɪt/"
+      ],
+      "bullying": [
+        "/ˈbʊ.li.ɪŋ/"
+      ],
+      "buy": [
+        "/baɪ/"
+      ],
+      "calm": [
+        "/kɑm/",
+        "/kɑlm/"
+      ],
+      "camping": [
+        "/ˈkæm.pɪŋ/"
+      ],
+      "cancel": [
+        "/ˈkæn.səl/"
+      ],
+      "canopy": [
+        "/ˈkæ.nə.pi/"
+      ],
+      "cars": [
+        "/kɑɹz/",
+        "/kɑz/"
+      ],
+      "certificate": [
+        "/sɚ.ˈtɪ.fɪ.kət/"
+      ],
+      "charge": [
+        "/tʃɑɹdʒ/"
+      ],
+      "cheap": [
+        "/tʃip/"
+      ],
+      "chemistry": [
+        "/ˈkɛ.mə.stɹi/",
+        "/ˈkɛ.mɪ.stɹi/"
+      ],
+      "childbirth": [
+        "/ˈtʃaɪld.ˌbɝθ/"
+      ],
+      "choose": [
+        "/tʃuz/"
+      ],
+      "clean": [
+        "/klin/"
+      ],
+      "cleaning": [
+        "/ˈkli.nɪŋ/"
+      ],
+      "client": [
+        "/ˈklaɪ.ənt/"
+      ],
+      "climate": [
+        "/ˈklaɪ.mət/",
+        "/ˈklaɪ.mɪt/"
+      ],
+      "clinics": [
+        "/ˈklɪ.nɪks/"
+      ],
+      "colleague": [
+        "/ˈkɑ.liɡ/"
+      ],
+      "communal": [
+        "/kə.ˈmju.nəl/"
+      ],
+      "commute": [
+        "/kə.ˈmjut/"
+      ],
+      "compliments": [
+        "/ˈkɑm.plə.mɛnts/"
+      ],
+      "compost": [
+        "/ˈkɑm.poʊst/"
+      ],
+      "computers": [
+        "/kəm.ˈpju.tɚz/"
+      ],
+      "confident": [
+        "/ˈkɑn.fə.dənt/"
+      ],
+      "connect": [
+        "/kə.ˈnɛkt/"
+      ],
+      "continents": [
+        "/ˈkɑn.tə.nənts/"
+      ],
+      "contract": [
+        "/ˈkɑn.ˌtɹækt/",
+        "/kən.ˈtɹækt/"
+      ],
+      "contracts": [
+        "/ˈkɑn.ˌtɹækts/",
+        "/kən.ˈtɹækts/"
+      ],
+      "cook": [
+        "/kʊk/"
+      ],
+      "cooking": [
+        "/ˈkʊ.kɪŋ/"
+      ],
+      "cost": [
+        "/kɑst/",
+        "/kɔst/"
+      ],
+      "courts": [
+        "/kɔɹts/"
+      ],
+      "crash": [
+        "/kɹæʃ/"
+      ],
+      "crime": [
+        "/kɹaɪm/"
+      ],
+      "cruise": [
+        "/kɹuz/"
+      ],
+      "curriculum": [
+        "/kɚ.ˈɪ.kjə.ləm/"
+      ],
+      "cycling": [
+        "/ˈsaɪ.kə.lɪŋ/",
+        "/ˈsaɪ.klɪŋ/"
+      ],
+      "dancing": [
+        "/ˈdæn.sɪŋ/"
+      ],
+      "dating": [
+        "/ˈdeɪ.tɪŋ/"
+      ],
+      "deadline": [
+        "/ˈdɛd.ˌlaɪn/"
+      ],
+      "decide": [
+        "/ˌdɪ.ˈsaɪd/"
+      ],
+      "delay": [
+        "/dɪ.ˈleɪ/"
+      ],
+      "democracy": [
+        "/dɪ.ˈmɑ.kɹə.si/"
+      ],
+      "departure": [
+        "/dɪ.ˈpɑɹ.tʃɚ/"
+      ],
+      "deposit": [
+        "/də.ˈpɑ.zɪt/",
+        "/dɪ.ˈpɑ.zət/"
+      ],
+      "describe": [
+        "/dɪ.ˈskɹaɪb/"
+      ],
+      "deserts": [
+        "/ˈdɛ.zɚts/",
+        "/dɪ.ˈzɝts/"
+      ],
+      "desserts": [
+        "/dɪ.ˈzɝts/"
+      ],
+      "detour": [
+        "/dɪ.ˈtʊɹ/",
+        "/ˈdi.tʊɹ/"
+      ],
+      "device": [
+        "/dɪ.ˈvaɪs/"
+      ],
+      "dinner": [
+        "/ˈdɪ.nɚ/"
+      ],
+      "discount": [
+        "/dɪ.ˈskaʊnt/",
+        "/ˈdɪ.skaʊnt/"
+      ],
+      "divorce": [
+        "/dɪ.ˈvɔɹs/"
+      ],
+      "download": [
+        "/ˈdaʊn.ˌloʊd/"
+      ],
+      "drawing": [
+        "/ˈdɹɔ.ɪŋ/"
+      ],
+      "drought": [
+        "/dɹaʊt/"
+      ],
+      "e-commerce": [
+        "/ˌi.ˈkɑ.mɚs/"
+      ],
+      "ecology": [
+        "/ɪ.ˈkɑ.lə.dʒi/",
+        "/i.ˈkɑ.lə.dʒi/"
+      ],
+      "elections": [
+        "/ɪ.ˈlɛk.ʃənz/"
+      ],
+      "electricity": [
+        "/ɪ.ˌlɛk.ˈtɹɪ.sə.ti/"
+      ],
+      "embarrassed": [
+        "/ɪm.ˈbɛ.ɹəst/"
+      ],
+      "empathy": [
+        "/ˈɛm.pə.θi/"
+      ],
+      "encrypt": [
+        "/ɛn.ˈkɹɪpt/",
+        "/ɪn.ˈkɹɪpt/"
+      ],
+      "engagement": [
+        "/ɛn.ˈɡeɪdʒ.mənt/"
+      ],
+      "engineering": [
+        "/ˌɛn.dʒə.ˈnɪ.ɹɪŋ/"
+      ],
+      "entrepreneurship": [
+        "/ˌɑn.tɹə.pɹə.ˈnɝ.ʃɪp/"
+      ],
+      "essay": [
+        "/ɛ.ˈseɪ/",
+        "/ˈɛ.ˌseɪ/"
+      ],
+      "exam": [
+        "/ɪɡ.ˈzæm/"
+      ],
+      "examinations": [
+        "/ɪɡ.ˌzæ.mə.ˈneɪ.ʃənz/"
+      ],
+      "excursion": [
+        "/ɪk.ˈskɝ.ʒən/"
+      ],
+      "expense": [
+        "/ɪk.ˈspɛns/"
+      ],
+      "expensive": [
+        "/ɪk.ˈspɛn.sɪv/"
+      ],
+      "explain": [
+        "/ɪk.ˈspleɪn/"
+      ],
+      "feedback": [
+        "/ˈfid.ˌbæk/"
+      ],
+      "festivals": [
+        "/ˈfɛ.stə.vəlz/",
+        "/ˈfɛ.stɪ.vəlz/"
+      ],
+      "fishing": [
+        "/ˈfɪ.ʃɪŋ/"
+      ],
+      "fix": [
+        "/fɪks/"
+      ],
+      "flight": [
+        "/flaɪt/"
+      ],
+      "folklore": [
+        "/ˈfoʊ.ˌklɔɹ/"
+      ],
+      "football": [
+        "/ˈfʊt.ˌbɔl/"
+      ],
+      "forecast": [
+        "/ˈfɔɹ.ˌkæst/"
+      ],
+      "forests": [
+        "/ˈfɔ.ɹəsts/"
+      ],
+      "forget": [
+        "/fɚ.ˈɡɛt/",
+        "/fɔɹ.ˈɡɛt/"
+      ],
+      "freelancing": [
+        "/ˈfɹi.ˌlæn.sɪŋ/"
+      ],
+      "friendly": [
+        "/ˈfɹɛnd.li/",
+        "/ˈfɹɛn.li/"
+      ],
+      "friendships": [
+        "/ˈfɹɛnd.ʃɪps/",
+        "/ˈfɹɛn.ʃɪps/"
+      ],
+      "fruits": [
+        "/fɹuts/"
+      ],
+      "furniture": [
+        "/ˈfɝ.nɪ.tʃɚ/"
+      ],
+      "gardening": [
+        "/ˈɡɑɹ.də.nɪŋ/",
+        "/ˈɡɑɹd.nɪŋ/"
+      ],
+      "generous": [
+        "/ˈdʒɛ.nɚ.əs/"
+      ],
+      "genetics": [
+        "/dʒə.ˈnɛ.tɪks/"
+      ],
+      "geography": [
+        "/dʒi.ˈɑ.ɡɹə.fi/"
+      ],
+      "geology": [
+        "/dʒi.ˈɑ.lə.dʒi/"
+      ],
+      "government": [
+        "/ˈɡʌ.vɚ.mənt/",
+        "/ˈɡʌ.vɚn.mənt/"
+      ],
+      "grade": [
+        "/ɡɹeɪd/"
+      ],
+      "graduation": [
+        "/ˌɡɹæ.dʒu.ˈeɪ.ʃən/",
+        "/ˌɡɹæ.dʒə.ˈweɪ.ʃən/"
+      ],
+      "grandparents": [
+        "/ˈɡɹænd.ˌpɛ.ɹənts/"
+      ],
+      "grateful": [
+        "/ˈɡɹeɪt.fəl/"
+      ],
+      "gratitude": [
+        "/ˈɡɹæ.tə.ˌtud/"
+      ],
+      "greetings": [
+        "/ˈɡɹi.tɪŋz/"
+      ],
+      "grocery": [
+        "/ˈɡɹoʊ.sɚ.i/",
+        "/ˈɡɹoʊs.ɹi/"
+      ],
+      "handover": [
+        "/ˈhæn.doʊ.vɚ/"
+      ],
+      "happy": [
+        "/ˈhæ.pi/"
+      ],
+      "hire": [
+        "/ˈhaɪ.ɚ/",
+        "/haɪɹ/"
+      ],
+      "history": [
+        "/ˈhɪ.stɚ.i/",
+        "/ˈhɪ.stɹi/"
+      ],
+      "hobbies": [
+        "/ˈhɑ.biz/"
+      ],
+      "holidays": [
+        "/ˈhɑ.lə.ˌdeɪz/"
+      ],
+      "homework": [
+        "/ˈhoʊm.ˌwɝk/"
+      ],
+      "honest": [
+        "/ˈɑ.nəst/"
+      ],
+      "hope": [
+        "/hoʊp/"
+      ],
+      "hormones": [
+        "/ˈhɔɹ.ˌmoʊnz/"
+      ],
+      "hospitals": [
+        "/ˈhɑ.ˌspɪ.təlz/"
+      ],
+      "hotel": [
+        "/hoʊ.ˈtɛl/"
+      ],
+      "hungry": [
+        "/ˈhʌŋ.ɡɹi/"
+      ],
+      "hydration": [
+        "/haɪ.ˈdɹeɪ.ʃən/"
+      ],
+      "hypothesis": [
+        "/haɪ.ˈpɑ.θə.səs/"
+      ],
+      "illness": [
+        "/ˈɪl.nəs/"
+      ],
+      "income": [
+        "/ˈɪn.ˌkʌm/"
+      ],
+      "independence": [
+        "/ˌɪn.dɪ.ˈpɛn.dəns/"
+      ],
+      "inheritance": [
+        "/ˌɪn.ˈhɛ.ɹə.təns/"
+      ],
+      "injuries": [
+        "/ˈɪn.dʒɚ.iz/"
+      ],
+      "insects": [
+        "/ˈɪn.ˌsɛkts/"
+      ],
+      "install": [
+        "/ˌɪn.ˈstɔl/"
+      ],
+      "insurance": [
+        "/ˌɪn.ˈʃʊ.ɹəns/"
+      ],
+      "interview": [
+        "/ˈɪn.tɚ.ˌvju/"
+      ],
+      "inventions": [
+        "/ˌɪn.ˈvɛn.ʃənz/"
+      ],
+      "investments": [
+        "/ˌɪn.ˈvɛst.mənts/",
+        "/ˌɪn.ˈvɛ.smənts/"
+      ],
+      "invitations": [
+        "/ˌɪn.vɪ.ˈteɪ.ʃənz/"
+      ],
+      "invoice": [
+        "/ˈɪn.vɔɪs/"
+      ],
+      "itinerary": [
+        "/aɪ.ˈtɪ.nɚ.ˌɛ.ɹi/"
+      ],
+      "journey": [
+        "/ˈdʒɝ.ni/"
+      ],
+      "kindergarten": [
+        "/ˈkɪn.dɚ.ˌɡɑɹ.tən/"
+      ],
+      "laundry": [
+        "/ˈlɔn.dɹi/"
+      ],
+      "layover": [
+        "/ˈleɪ.ˌoʊ.vɚ/"
+      ],
+      "leadership": [
+        "/ˈli.dɚ.ˌʃɪp/"
+      ],
+      "lecture": [
+        "/ˈlɛk.tʃɚ/"
+      ],
+      "leftovers": [
+        "/ˈlɛf.ˌtoʊ.vɚz/"
+      ],
+      "lend": [
+        "/lɛnd/"
+      ],
+      "libraries": [
+        "/ˈlaɪ.bɹɛ.ˌɹiz/"
+      ],
+      "library": [
+        "/ˈlaɪ.bɹɛ.ˌɹi/"
+      ],
+      "literature": [
+        "/ˈlɪ.tɚ.ə.tʃɚ/"
+      ],
+      "logic": [
+        "/ˈlɑ.dʒɪk/"
+      ],
+      "lonely": [
+        "/ˈloʊn.li/"
+      ],
+      "luggage": [
+        "/ˈlʌ.ɡədʒ/",
+        "/ˈlʌ.ɡɪdʒ/"
+      ],
+      "lunch": [
+        "/lʌntʃ/"
+      ],
+      "management": [
+        "/ˈmæ.nədʒ.mənt/",
+        "/ˈmæ.nɪdʒ.mənt/"
+      ],
+      "marriage": [
+        "/ˈmɛ.ɹɪdʒ/"
+      ],
+      "mathematics": [
+        "/ˌmæ.θə.ˈmæ.tɪks/"
+      ],
+      "meal": [
+        "/mil/"
+      ],
+      "mean": [
+        "/min/"
+      ],
+      "meat": [
+        "/mit/"
+      ],
+      "medicines": [
+        "/ˈmɛ.də.sənz/"
+      ],
+      "meeting": [
+        "/ˈmi.tɪŋ/"
+      ],
+      "meetings": [
+        "/ˈmi.tɪŋz/"
+      ],
+      "mention": [
+        "/ˈmɛn.ʃən/"
+      ],
+      "mentor": [
+        "/ˈmɛn.ˌtɔɹ/",
+        "/ˈmɛn.tɚ/"
+      ],
+      "meteorology": [
+        "/ˌmi.ti.ɚ.ˈɑ.lə.dʒi/"
+      ],
+      "microbiology": [
+        "/ˌmaɪ.kɹoʊ.ˌbaɪ.ˈɑ.lə.dʒi/",
+        "/ˌmaɪ.kɹə.ˌbaɪ.ˈɑ.lə.dʒi/"
+      ],
+      "milestone": [
+        "/ˈmaɪl.ˌstoʊn/"
+      ],
+      "motorcycles": [
+        "/ˈmoʊ.tɚ.ˌsaɪ.kəlz/"
+      ],
+      "mountains": [
+        "/ˈmaʊn.tənz/"
+      ],
+      "movies": [
+        "/ˈmu.viz/"
+      ],
+      "museums": [
+        "/mju.ˈzi.əmz/",
+        "/ˈmju.zi.əmz/"
+      ],
+      "music": [
+        "/ˈmju.zɪk/"
+      ],
+      "mythology": [
+        "/mə.ˈθɑ.lə.ˌdʒi/"
+      ],
+      "negotiate": [
+        "/nə.ˈɡoʊ.ʃi.ˌeɪt/",
+        "/nɪ.ˈɡoʊ.ʃi.ˌeɪt/"
+      ],
+      "negotiation": [
+        "/nɪ.ˌɡoʊ.ʃi.ˈeɪ.ʃən/"
+      ],
+      "neighborhood": [
+        "/ˈneɪ.bɚ.ˌhʊd/"
+      ],
+      "neighbors": [
+        "/ˈneɪ.bɚz/"
+      ],
+      "network": [
+        "/ˈnɛ.ˌtwɝk/"
+      ],
+      "note": [
+        "/noʊt/"
+      ],
+      "nutrition": [
+        "/nu.ˈtɹɪ.ʃən/"
+      ],
+      "occupations": [
+        "/ˌɑ.kjə.ˈpeɪ.ʃənz/"
+      ],
+      "oceanography": [
+        "/ˌoʊ.ʃə.ˈnɑ.ɡɹə.fi/"
+      ],
+      "outline": [
+        "/ˈaʊt.ˌlaɪn/"
+      ],
+      "overtime": [
+        "/ˈoʊ.vɚ.ˌtaɪm/"
+      ],
+      "painting": [
+        "/ˈpeɪn.tɪŋ/"
+      ],
+      "paraphrase": [
+        "/ˈpɛ.ɹə.ˌfɹeɪz/"
+      ],
+      "parking": [
+        "/ˈpɑɹ.kɪŋ/"
+      ],
+      "passport": [
+        "/ˈpæ.ˌspɔɹt/"
+      ],
+      "password": [
+        "/ˈpæ.ˌswɝd/"
+      ],
+      "patient": [
+        "/ˈpeɪ.ʃənt/"
+      ],
+      "philosophy": [
+        "/fə.ˈlɑ.sə.fi/"
+      ],
+      "phonics": [
+        "/ˈfɑ.nɪks/"
+      ],
+      "photography": [
+        "/fə.ˈtɑ.ɡɹə.fi/"
+      ],
+      "physics": [
+        "/ˈfɪ.zɪks/"
+      ],
+      "plagiarism": [
+        "/ˈpleɪ.dʒɚ.ˌɪ.zəm/"
+      ],
+      "plan": [
+        "/plæn/"
+      ],
+      "platform": [
+        "/ˈplæt.ˌfɔɹm/"
+      ],
+      "plumbing": [
+        "/ˈplʌ.mɪŋ/"
+      ],
+      "poetry": [
+        "/ˈpoʊ.ə.tɹi/"
+      ],
+      "police": [
+        "/pə.ˈlis/"
+      ],
+      "polite": [
+        "/pə.ˈlaɪt/"
+      ],
+      "pollution": [
+        "/pə.ˈlu.ʃən/"
+      ],
+      "portion": [
+        "/ˈpɔɹ.ʃən/"
+      ],
+      "postpone": [
+        "/poʊst.ˈpoʊn/",
+        "/poʊ.ˈspoʊn/"
+      ],
+      "posture": [
+        "/ˈpɑs.tʃɚ/"
+      ],
+      "pregnancy": [
+        "/ˈpɹɛɡ.nən.si/"
+      ],
+      "presentation": [
+        "/ˌpɹɛ.zən.ˈteɪ.ʃən/"
+      ],
+      "presentations": [
+        "/ˌpɹɛ.zən.ˈteɪ.ʃənz/"
+      ],
+      "price": [
+        "/pɹaɪs/"
+      ],
+      "privacy": [
+        "/ˈpɹaɪ.və.si/"
+      ],
+      "programming": [
+        "/ˈpɹoʊ.ˌɡɹæ.mɪŋ/"
+      ],
+      "promotion": [
+        "/pɹə.ˈmoʊ.ʃən/",
+        "/pɚ.ˈmoʊ.ʃən/"
+      ],
+      "promotions": [
+        "/pɹə.ˈmoʊ.ʃənz/",
+        "/pɚ.ˈmoʊ.ʃənz/"
+      ],
+      "proud": [
+        "/pɹaʊd/"
+      ],
+      "psychology": [
+        "/saɪ.ˈkɑ.lə.dʒi/"
+      ],
+      "puberty": [
+        "/ˈpju.bɚ.ti/"
+      ],
+      "receipt": [
+        "/ɹɪ.ˈsit/",
+        "/ɹi.ˈsit/"
+      ],
+      "recipe": [
+        "/ˈɹɛ.sə.pi/"
+      ],
+      "recycling": [
+        "/ɹi.ˈsaɪ.kə.lɪŋ/",
+        "/ɹi.ˈsaɪ.klɪŋ/"
+      ],
+      "refund": [
+        "/ɹɪ.ˈfʌnd/",
+        "/ˈɹi.ˌfʌnd/"
+      ],
+      "refuse": [
+        "/ɹə.ˈfjuz/",
+        "/ˈɹɛ.ˌfjuz/",
+        "/ɹɪ.ˈfjuz/"
+      ],
+      "religion": [
+        "/ɹɪ.ˈlɪ.dʒən/",
+        "/ɹi.ˈlɪ.dʒən/"
+      ],
+      "remember": [
+        "/ɹɪ.ˈmɛm.bɚ/",
+        "/ɹi.ˈmɛm.bɚ/"
+      ],
+      "reminder": [
+        "/ɹi.ˈmaɪn.dɚ/"
+      ],
+      "repeat": [
+        "/ɹɪ.ˈpit/",
+        "/ɹi.ˈpit/"
+      ],
+      "report": [
+        "/ɹi.ˈpɔɹt/",
+        "/ɹɪ.ˈpɔɹt/"
+      ],
+      "research": [
+        "/ɹi.ˈsɝtʃ/",
+        "/ˈɹi.sɚtʃ/"
+      ],
+      "reservation": [
+        "/ˌɹɛ.zɚ.ˈveɪ.ʃən/"
+      ],
+      "resign": [
+        "/ɹɪ.ˈzaɪn/",
+        "/ɹi.ˈzaɪn/",
+        "/ɹi.ˈsaɪn/"
+      ],
+      "resignation": [
+        "/ˌɹɛ.zəɡ.ˈneɪ.ʃən/",
+        "/ˌɹɛ.zɪɡ.ˈneɪ.ʃən/"
+      ],
+      "retirement": [
+        "/ɹi.ˈtaɪ.ɚ.mənt/",
+        "/ɹɪ.ˈtaɪ.ɚ.mənt/"
+      ],
+      "revise": [
+        "/ɹɪ.ˈvaɪz/",
+        "/ɹi.ˈvaɪz/"
+      ],
+      "robotics": [
+        "/ˌɹoʊ.ˈbɑ.tɪks/"
+      ],
+      "routine": [
+        "/ɹu.ˈtin/"
+      ],
+      "rude": [
+        "/ɹud/"
+      ],
+      "running": [
+        "/ˈɹʌ.nɪŋ/"
+      ],
+      "sad": [
+        "/sæd/"
+      ],
+      "salary": [
+        "/ˈsæ.lɚ.i/"
+      ],
+      "save": [
+        "/seɪv/"
+      ],
+      "schedule": [
+        "/ˈskɛ.dʒʊl/",
+        "/ˈskɛ.dʒul/"
+      ],
+      "scholarship": [
+        "/ˈskɑ.lɚ.ˌʃɪp/"
+      ],
+      "schools": [
+        "/skulz/"
+      ],
+      "science": [
+        "/ˈsaɪ.əns/"
+      ],
+      "screen": [
+        "/skɹin/"
+      ],
+      "scroll": [
+        "/skɹoʊl/"
+      ],
+      "sculpture": [
+        "/ˈskʌlp.tʃɚ/"
+      ],
+      "seafood": [
+        "/ˈsi.ˌfud/"
+      ],
+      "seasons": [
+        "/ˈsi.zənz/"
+      ],
+      "security": [
+        "/sɪ.ˈkjʊ.ɹə.ti/"
+      ],
+      "self-confidence": [
+        "/ˌsɛlf.ˈkɑn.fə.dəns/"
+      ],
+      "shift": [
+        "/ʃɪft/"
+      ],
+      "shop": [
+        "/ʃɑp/"
+      ],
+      "shortcut": [
+        "/ˈʃɔɹt.ˌkʌt/"
+      ],
+      "shy": [
+        "/ʃaɪ/"
+      ],
+      "simmer": [
+        "/ˈsɪ.mɚ/"
+      ],
+      "singing": [
+        "/ˈsɪŋ.ɪŋ/"
+      ],
+      "sleep": [
+        "/slip/"
+      ],
+      "smartphones": [
+        "/ˈsmɑɹt.ˌfoʊnz/"
+      ],
+      "snacks": [
+        "/snæks/"
+      ],
+      "sociology": [
+        "/ˌsoʊ.si.ˈɑ.lə.dʒi/"
+      ],
+      "spend": [
+        "/spɛnd/"
+      ],
+      "statistics": [
+        "/stə.ˈtɪ.stɪks/"
+      ],
+      "storage": [
+        "/ˈstɔ.ɹədʒ/",
+        "/ˈstɔ.ɹɪdʒ/"
+      ],
+      "storytelling": [
+        "/ˈstɔ.ɹi.ˌtɛ.lɪŋ/"
+      ],
+      "subscription": [
+        "/səb.ˈskɹɪp.ʃən/"
+      ],
+      "suggest": [
+        "/sə.ˈdʒɛst/"
+      ],
+      "supermarkets": [
+        "/ˈsu.pɚ.ˌmɑɹ.kɪts/"
+      ],
+      "surgery": [
+        "/ˈsɝ.dʒɚ.i/"
+      ],
+      "surprised": [
+        "/sɚ.ˈpɹaɪzd/",
+        "/sə.ˈpɹaɪzd/"
+      ],
+      "swimming": [
+        "/ˈswɪ.mɪŋ/"
+      ],
+      "symptoms": [
+        "/ˈsɪmp.təmz/"
+      ],
+      "tantrums": [
+        "/ˈtæn.tɹəmz/"
+      ],
+      "tap": [
+        "/tæp/"
+      ],
+      "task": [
+        "/tæsk/"
+      ],
+      "tax": [
+        "/tæks/"
+      ],
+      "taxes": [
+        "/ˈtæk.səz/",
+        "/ˈtæk.sɪz/"
+      ],
+      "teamwork": [
+        "/ˈtim.ˌwɝk/"
+      ],
+      "television": [
+        "/ˈtɛ.lə.ˌvɪ.ʒən/"
+      ],
+      "theater": [
+        "/ˈθi.ə.tɚ/"
+      ],
+      "thesis": [
+        "/ˈθi.səs/"
+      ],
+      "ticket": [
+        "/ˈtɪ.kət/",
+        "/ˈtɪ.kɪt/"
+      ],
+      "tidy": [
+        "/ˈtaɪ.di/"
+      ],
+      "tired": [
+        "/ˈtaɪ.ɚd/"
+      ],
+      "tourist": [
+        "/ˈtʊ.ɹəst/",
+        "/ˈtʊ.ɹɪst/"
+      ],
+      "trees": [
+        "/tɹiz/"
+      ],
+      "trials": [
+        "/ˈtɹaɪ.əlz/",
+        "/tɹaɪlz/"
+      ],
+      "try": [
+        "/tɹaɪ/"
+      ],
+      "tutor": [
+        "/ˈtu.tɚ/"
+      ],
+      "umbrella": [
+        "/əm.ˈbɹɛ.lə/",
+        "/ˈʌm.ˌbɹɛ.lə/"
+      ],
+      "understand": [
+        "/ˌʌn.dɚ.ˈstænd/"
+      ],
+      "unemployment": [
+        "/ˌʌ.nɪm.ˈplɔɪ.mənt/"
+      ],
+      "update": [
+        "/əp.ˈdeɪt/",
+        "/ˈʌp.ˌdeɪt/"
+      ],
+      "upload": [
+        "/ˈʌ.ˌploʊd/"
+      ],
+      "urgent": [
+        "/ˈɝ.dʒənt/"
+      ],
+      "vaccination": [
+        "/væk.sə.ˈneɪ.ʃən/"
+      ],
+      "vaccinations": [
+        "/ˌvæk.sə.ˈneɪ.ʃənz/"
+      ],
+      "vegetables": [
+        "/ˈvɛdʒ.tə.bəlz/"
+      ],
+      "vocabulary": [
+        "/voʊ.ˈkæb.jə.ˌlɛ.ɹi/"
+      ],
+      "volleyball": [
+        "/ˈvɑ.li.ˌbɔl/"
+      ],
+      "wake": [
+        "/weɪk/"
+      ],
+      "warranties": [
+        "/ˈwɔ.ɹən.tiz/"
+      ],
+      "waste": [
+        "/weɪst/"
+      ],
+      "weather": [
+        "/ˈwɛ.ðɚ/"
+      ],
+      "websites": [
+        "/ˈwɛb.ˌsaɪts/"
+      ],
+      "wish": [
+        "/wɪʃ/"
+      ],
+      "workload": [
+        "/ˈwɝ.ˌkloʊd/"
+      ]
+    }
+  }
+}

@@ -20,10 +20,14 @@
           "id": "ex_life_18_02",
           "sentence": "The class marked the continents on a world map before discussing how people travel between them.",
           "target": "continents",
-          "ipa": "ðə klˈæs mˈɑːɹkt ðə kˈɑːntɪnənts ˌɔn ɐ wˈɜːld mˈæp bᵻfˌɔːɹ dɪskˈʌsɪŋ hˌaʊ pˈiːpəl tɹˈævəl bᵻtwˈiːn ðˌɛm."
+          "ipa": "/ðə klæs mɑɹkt ðə ˈkɑn.tə.nənts ɑn ə wɝld mæp bɪ.ˈfɔɹ dɪ.ˈskʌ.sɪŋ haʊ ˈpi.pəl ˈtɹæ.vəl bɪ.ˈtwin ðɛm/",
+          "ipa_original": "ðə klˈæs mˈɑːɹkt ðə kˈɑːntɪnənts ˌɔn ɐ wˈɜːld mˈæp bᵻfˌɔːɹ dɪskˈʌsɪŋ hˌaʊ pˈiːpəl tɹˈævəl bᵻtwˈiːn ðˌɛm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɑːntɪnənts/"
+  "ipa": "/ˈkɑn.tə.nənts/",
+  "ipa_original": "/kˈɑːntɪnənts/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "curriculum",
   "type": "WORD",
   "frequency": 450,
-  "ipa": "/kəˈrɪkjələm/",
+  "ipa": "/kɚ.ˈɪ.kjə.ləm/",
   "forms": [
     "curricula",
     "curriculums"
@@ -25,16 +25,22 @@
           "sentence": "The new curriculum adds a course in coding.",
           "target": "curriculum",
           "cefr": "B2",
-          "ipa": "ðə nˈuː kɜːɹˈɪkjʊləm ˈædz ɐ kˈoːɹs ɪn kˈoʊdɪŋ"
+          "ipa": "/ðə nu kɚ.ˈɪ.kjə.ləm ædz ə kɔɹs ɪn ˈkoʊ.dɪŋ/",
+          "ipa_original": "ðə nˈuː kɜːɹˈɪkjʊləm ˈædz ɐ kˈoːɹs ɪn kˈoʊdɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_curriculum_2",
           "sentence": "The curriculum covers maths, science and history.",
           "target": "curriculum",
           "cefr": "B2",
-          "ipa": "ðə kɜːɹˈɪkjʊləm kˈʌvɚz mˈæθs sˈaɪəns ænd hˈɪstɚɹi"
+          "ipa": "/ðə kɚ.ˈɪ.kjə.ləm ˈkʌ.vɚz mæθs ˈsaɪ.əns ənd ˈhɪ.stɚ.i/",
+          "ipa_original": "ðə kɜːɹˈɪkjʊləm kˈʌvɚz mˈæθs sˈaɪəns ænd hˈɪstɚɹi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/kəˈrɪkjələm/",
+  "ipa_accent": "en-US"
 }

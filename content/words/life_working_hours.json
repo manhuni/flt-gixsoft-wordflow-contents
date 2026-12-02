@@ -20,10 +20,14 @@
           "id": "ex_life_11_10",
           "sentence": "The team arranged its working hours so someone would be available every morning.",
           "target": "working hours",
-          "ipa": "ðə tˈiːm ɚɹˈeɪndʒd ɪts wˈɜːkɪŋ ˈaʊɚz sˌoʊ sˈʌmwʌn wʊd biː ɐvˈeɪləbəl ˈɛvɹi mˈɔːɹnɪŋ."
+          "ipa": "/ðə tim ɚ.ˈeɪndʒd ɪts ˈwɝ.kɪŋ ˈaʊ.ɚz soʊ ˈsʌm.ˌwʌn wʊd bi ə.ˈveɪ.lə.bəl ˈɛ.vɚ.i ˈmɔɹ.nɪŋ/",
+          "ipa_original": "ðə tˈiːm ɚɹˈeɪndʒd ɪts wˈɜːkɪŋ ˈaʊɚz sˌoʊ sˈʌmwʌn wʊd biː ɐvˈeɪləbəl ˈɛvɹi mˈɔːɹnɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɜːkɪŋ ˈaʊɚz/"
+  "ipa": "/ˈwɝ.kɪŋ ˈaʊ.ɚz/",
+  "ipa_original": "/wˈɜːkɪŋ ˈaʊɚz/",
+  "ipa_accent": "en-US"
 }

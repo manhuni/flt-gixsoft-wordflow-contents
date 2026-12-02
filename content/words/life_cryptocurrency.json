@@ -20,10 +20,14 @@
           "id": "ex_life_12_19",
           "sentence": "The documentary on cryptocurrency followed the debate over its use for payments.",
           "target": "cryptocurrency",
-          "ipa": "ðə dˌɑːkjuːmˈɛntɚɹi ˌɔn kɹˈɪptəkˌɜːɹənsi fˈɑːloʊd ðə dᵻbˈeɪt ˌoʊvɚɹ ɪts jˈuːs fɔːɹ pˈeɪmənts."
+          "ipa": "/ðə ˌdɑ.kjə.ˈmɛn.tɚ.i ɑn ˌkɹɪp.toʊ.ˈkɝ.ən.si ˈfɑ.loʊd ðə də.ˈbeɪt ˈoʊ.vɚ ɪts jus fɚ ˈpeɪ.mənts/",
+          "ipa_original": "ðə dˌɑːkjuːmˈɛntɚɹi ˌɔn kɹˈɪptəkˌɜːɹənsi fˈɑːloʊd ðə dᵻbˈeɪt ˌoʊvɚɹ ɪts jˈuːs fɔːɹ pˈeɪmənts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɹˈɪptəkˌɜːɹənsi/"
+  "ipa": "/ˌkɹɪp.toʊ.ˈkɝ.ən.si/",
+  "ipa_original": "/kɹˈɪptəkˌɜːɹənsi/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "resign",
   "type": "WORD",
   "frequency": 450,
-  "ipa": "/rɪˈzaɪn/",
+  "ipa": "/ɹɪ.ˈzaɪn/",
   "forms": [
     "resigns",
     "resigned",
@@ -26,16 +26,22 @@
           "sentence": "He resigned from the company last month.",
           "target": "resigned",
           "cefr": "B2",
-          "ipa": "hiː ɹɪzˈaɪnd fɹʌmðə kˈʌmpəni lˈæst mˈʌnθ"
+          "ipa": "/hi ɹɪ.ˈzaɪnd fɹʌm ðə ˈkʌm.pə.ˌni læst mʌnθ/",
+          "ipa_original": "hiː ɹɪzˈaɪnd fɹʌmðə kˈʌmpəni lˈæst mˈʌnθ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_resign_2",
           "sentence": "Two people resigned after the long meeting.",
           "target": "resigned",
           "cefr": "B2",
-          "ipa": "tˈuː pˈiːpəl ɹɪzˈaɪnd ˈæftɚ ðə lˈɔŋ mˈiːɾɪŋ"
+          "ipa": "/tu ˈpi.pəl ɹɪ.ˈzaɪnd ˈæf.tɚ ðə lɔŋ ˈmi.tɪŋ/",
+          "ipa_original": "tˈuː pˈiːpəl ɹɪzˈaɪnd ˈæftɚ ðə lˈɔŋ mˈiːɾɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈzaɪn/",
+  "ipa_accent": "en-US"
 }

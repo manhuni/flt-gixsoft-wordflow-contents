@@ -20,10 +20,14 @@
           "id": "ex_life_06_11",
           "sentence": "She asked a friend to check her spelling after writing a resume for a summer job.",
           "target": "writing a resume",
-          "ipa": "ʃiː ˈæskt ɐ fɹˈɛnd tə tʃˈɛk hɜː spˈɛlɪŋ ˈæftɚ ɹˈaɪɾɪŋ ɐ ɹᵻzˈuːm fɚɹə sˈʌmɚ dʒˈɑːb."
+          "ipa": "/ʃi æskt ə fɹɛnd tə tʃɛk hɝ ˈspɛ.lɪŋ ˈæf.tɚ ˈɹaɪ.tɪŋ ə ɹɪ.ˈzum fɚ ə ˈsʌ.mɚ dʒɑb/",
+          "ipa_original": "ʃiː ˈæskt ɐ fɹˈɛnd tə tʃˈɛk hɜː spˈɛlɪŋ ˈæftɚ ɹˈaɪɾɪŋ ɐ ɹᵻzˈuːm fɚɹə sˈʌmɚ dʒˈɑːb.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈaɪɾɪŋ ɐ ɹᵻzˈuːm/"
+  "ipa": "/ˈɹaɪ.tɪŋ ə ɹɪ.ˈzum/",
+  "ipa_original": "/ɹˈaɪɾɪŋ ɐ ɹᵻzˈuːm/",
+  "ipa_accent": "en-US"
 }

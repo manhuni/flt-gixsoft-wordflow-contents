@@ -3,7 +3,7 @@
   "text": "vocabulary",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/vəˈkæbjəlɛri/",
+  "ipa": "/voʊ.ˈkæb.jə.ˌlɛ.ɹi/",
   "forms": [],
   "topic_ids": [
     "topic_study"
@@ -22,16 +22,22 @@
           "sentence": "Reading helps you build vocabulary.",
           "target": "vocabulary",
           "cefr": "B1",
-          "ipa": "ɹˈiːdɪŋ hˈɛlps juː bˈɪld voʊkˈæbjʊlˌɛɹi"
+          "ipa": "/ˈɹi.dɪŋ hɛlps ju bɪld voʊ.ˈkæb.jə.ˌlɛ.ɹi/",
+          "ipa_original": "ɹˈiːdɪŋ hˈɛlps juː bˈɪld voʊkˈæbjʊlˌɛɹi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_vocabulary_2",
           "sentence": "The course expects a wide vocabulary.",
           "target": "vocabulary",
           "cefr": "B1",
-          "ipa": "ðə kˈoːɹs ɛkspˈɛkts ɐ wˈaɪd voʊkˈæbjʊlˌɛɹi"
+          "ipa": "/ðə kɔɹs ɪk.ˈspɛkts ə waɪd voʊ.ˈkæb.jə.ˌlɛ.ɹi/",
+          "ipa_original": "ðə kˈoːɹs ɛkspˈɛkts ɐ wˈaɪd voʊkˈæbjʊlˌɛɹi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/vəˈkæbjəlɛri/",
+  "ipa_accent": "en-US"
 }

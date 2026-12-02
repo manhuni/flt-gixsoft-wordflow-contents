@@ -22,24 +22,32 @@
           "sentence": "The drought dried up the small streams.",
           "target": "drought",
           "cefr": "B2",
-          "ipa": "ðə dɹˈaʊt dɹˈaɪd ˌʌp ðə smˈɔːl stɹˈiːmz"
+          "ipa": "/ðə dɹaʊt dɹaɪd ʌp ðə smɔl stɹimz/",
+          "ipa_original": "ðə dɹˈaʊt dɹˈaɪd ˌʌp ðə smˈɔːl stɹˈiːmz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_drought_1_2",
           "sentence": "Farmers changed how they used water during the drought.",
           "target": "drought",
           "cefr": "B2",
-          "ipa": "fˈɑːɹmɚz tʃˈeɪndʒd hˌaʊ ðeɪ jˈuːzd wˈɔːɾɚ dˈʊɹɹɪŋ ðə dɹˈaʊt"
+          "ipa": "/ˈfɑɹ.mɚz tʃeɪndʒd haʊ ðeɪ juzd ˈwɔ.tɚ ˈdʊ.ɹɪŋ ðə dɹaʊt/",
+          "ipa_original": "fˈɑːɹmɚz tʃˈeɪndʒd hˌaʊ ðeɪ jˈuːzd wˈɔːɾɚ dˈʊɹɹɪŋ ðə dɹˈaʊt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_drought_28",
           "sentence": "Library newsletter: During the drought, several ponds in the nature reserve became smaller. The reserve team started recording water levels every week to track the changes.\n\nVisitors can still use the main trail, but the paths around nesting areas may close. Check the updated map at the entrance before walking.",
           "target": "drought",
           "cefr": "B2",
-          "ipa": "lˈaɪbɹɛɹi nˈuːzlɛɾɚ dˈʊɹɹɪŋ ðə dɹˈaʊt sˈɛvɹəl pˈɑːndz ɪnðə nˈeɪtʃɚ ɹɪzˈɜːv bɪkˌeɪm smˈɔːlɚ ðə ɹɪzˈɜːv tˈiːm stˈɑːɹɾᵻd ɹᵻkˈoːɹdɪŋ wˈɔːɾɚ lˈɛvəlz ˈɛvɹi wˈiːk tə tɹˈæk ðə tʃˈeɪndʒᵻz\n\nvˈɪzɪɾɚz kæn stˈɪl jˈuːz ðə mˈeɪn tɹˈeɪl bˌʌt ðə pˈæθs ɚɹˈaʊnd nˈɛstɪŋ ˈɛɹiəz mˈeɪ klˈoʊz tʃˈɛk ðɪ ʌpdˈeɪɾᵻd mˈæp æt ðɪ ˈɛntɹəns bᵻfˌoːɹ wˈɔːkɪŋ"
+          "ipa": "/ˈlaɪ.bɹɛ.ˌɹi ˈnuz.ˌlɛ.tɚ ˈdʊ.ɹɪŋ ðə dɹaʊt ˈsɛv.ɹəl pɑndz ɪn ðə ˈneɪ.tʃɚ ɹɪ.ˈzɝv bɪ.ˈkeɪm ˈsmɔ.lɚ ðə ɹɪ.ˈzɝv tim ˈstɑɹ.tɪd ɹə.ˈkɔɹ.dɪŋ ˈwɔ.tɚ ˈlɛ.vəlz ˈɛ.vɚ.i wik tə tɹæk ðə ˈtʃeɪn.dʒəz ˈvɪ.zɪ.tɚz kən stɪl juz ðə meɪn tɹeɪl bʌt ðə pæðz ɚ.ˈaʊnd ˈnɛ.stɪŋ ˈɛ.ɹi.əz meɪ kloʊz tʃɛk ði əp.ˈdeɪ.tɪd mæp ət ði ˈɛn.tɹəns bɪ.ˈfɔɹ ˈwɔ.kɪŋ/",
+          "ipa_original": "lˈaɪbɹɛɹi nˈuːzlɛɾɚ dˈʊɹɹɪŋ ðə dɹˈaʊt sˈɛvɹəl pˈɑːndz ɪnðə nˈeɪtʃɚ ɹɪzˈɜːv bɪkˌeɪm smˈɔːlɚ ðə ɹɪzˈɜːv tˈiːm stˈɑːɹɾᵻd ɹᵻkˈoːɹdɪŋ wˈɔːɾɚ lˈɛvəlz ˈɛvɹi wˈiːk tə tɹˈæk ðə tʃˈeɪndʒᵻz\n\nvˈɪzɪɾɚz kæn stˈɪl jˈuːz ðə mˈeɪn tɹˈeɪl bˌʌt ðə pˈæθs ɚɹˈaʊnd nˈɛstɪŋ ˈɛɹiəz mˈeɪ klˈoʊz tʃˈɛk ðɪ ʌpdˈeɪɾᵻd mˈæp æt ðɪ ˈɛntɹəns bᵻfˌoːɹ wˈɔːkɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dɹˈaʊt/"
+  "ipa": "/dɹaʊt/",
+  "ipa_original": "/dɹˈaʊt/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "hire",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/ˈhaɪər/",
+  "ipa": "/ˈhaɪ.ɚ/",
   "forms": [
     "hires",
     "hired",
@@ -26,16 +26,22 @@
           "sentence": "They hired two new engineers last year.",
           "target": "hired",
           "cefr": "A2",
-          "ipa": "ðeɪ hˈaɪɚd tˈuː nˈuː ˌɛndʒɪnˈɪɹz lˈæst jˈɪɹ"
+          "ipa": "/ðeɪ ˈhaɪ.ɚd tu nu ˌɛn.dʒə.ˈnɪɹz læst jɪɹ/",
+          "ipa_original": "ðeɪ hˈaɪɚd tˈuː nˈuː ˌɛndʒɪnˈɪɹz lˈæst jˈɪɹ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_hire_2",
           "sentence": "We will hire a designer for the website.",
           "target": "hire",
           "cefr": "A2",
-          "ipa": "wiː wɪl hˈaɪɚɹ ɐ dɪzˈaɪnɚ fɚðə wˈɛbsaɪt"
+          "ipa": "/wi wɪl ˈhaɪ.ɚ ə dɪ.ˈzaɪ.nɚ fɚ ðə ˈwɛb.ˌsaɪt/",
+          "ipa_original": "wiː wɪl hˈaɪɚɹ ɐ dɪzˈaɪnɚ fɚðə wˈɛbsaɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈhaɪər/",
+  "ipa_accent": "en-US"
 }

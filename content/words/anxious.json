@@ -3,7 +3,7 @@
   "text": "anxious",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈæŋkʃəs/",
+  "ipa": "/ˈæŋk.ʃəs/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,16 +22,22 @@
           "sentence": "He felt anxious before the interview.",
           "target": "anxious",
           "cefr": "B1",
-          "ipa": "hiː fˈɛlt ˈæŋʃəs bᵻfˌoːɹ ðɪ ˈɪntɚvjˌuː"
+          "ipa": "/hi fɛlt ˈæŋk.ʃəs bɪ.ˈfɔɹ ði ˈɪn.tɚ.ˌvju/",
+          "ipa_original": "hiː fˈɛlt ˈæŋʃəs bᵻfˌoːɹ ðɪ ˈɪntɚvjˌuː",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_anxious_2",
           "sentence": "We get anxious when the results arrive.",
           "target": "anxious",
           "cefr": "B1",
-          "ipa": "wiː ɡɛt ˈæŋʃəs wɛn ðə ɹɪzˈʌlts ɚɹˈaɪv"
+          "ipa": "/wi ɡɛt ˈæŋk.ʃəs wɛn ðə ɹɪ.ˈzʌlts ɚ.ˈaɪv/",
+          "ipa_original": "wiː ɡɛt ˈæŋʃəs wɛn ðə ɹɪzˈʌlts ɚɹˈaɪv",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈæŋkʃəs/",
+  "ipa_accent": "en-US"
 }

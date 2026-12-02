@@ -3,7 +3,7 @@
   "text": "scroll",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/skroʊl/",
+  "ipa": "/skɹoʊl/",
   "forms": [
     "scrolls",
     "scrolled",
@@ -26,16 +26,22 @@
           "sentence": "Scroll down to see the rest of the list.",
           "target": "Scroll",
           "cefr": "A2",
-          "ipa": "skɹˈoʊl dˌaʊn tə sˈiː ðə ɹˈɛst ʌvðə lˈɪst"
+          "ipa": "/skɹoʊl daʊn tə si ðə ɹɛst əv ðə lɪst/",
+          "ipa_original": "skɹˈoʊl dˌaʊn tə sˈiː ðə ɹˈɛst ʌvðə lˈɪst",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_scroll_2",
           "sentence": "I scrolled through the photos on the train.",
           "target": "scrolled",
           "cefr": "A2",
-          "ipa": "aɪ skɹˈoʊld θɹuː ðə fˈoʊɾoʊz ɔnðə tɹˈeɪn"
+          "ipa": "/aɪ skɹoʊld θɹu ðə ˈfoʊ.ˌtoʊz ɑn ðə tɹeɪn/",
+          "ipa_original": "aɪ skɹˈoʊld θɹuː ðə fˈoʊɾoʊz ɔnðə tɹˈeɪn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/skroʊl/",
+  "ipa_accent": "en-US"
 }

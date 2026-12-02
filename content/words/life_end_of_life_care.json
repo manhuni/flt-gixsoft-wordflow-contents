@@ -20,10 +20,14 @@
           "id": "ex_life_25_16",
           "sentence": "The family discussed end-of-life care so everyone knew what the patient wanted.",
           "target": "end-of-life care",
-          "ipa": "ðə fˈæmɪli dɪskˈʌst ˈɛndʌvlˈaɪf kˈɛɹ sˌoʊ ˈɛvɹɪwˌʌn nˈuː wʌt ðə pˈeɪʃənt wˈɔntᵻd."
+          "ipa": "/ðə ˈfæ.mə.li dɪ.ˈskʌst ɛnd əv laɪf kɛɹ soʊ ˈɛv.ɹi.ˌwʌn nu wʌt ðə ˈpeɪ.ʃənt ˈwɔn.tɪd/",
+          "ipa_original": "ðə fˈæmɪli dɪskˈʌst ˈɛndʌvlˈaɪf kˈɛɹ sˌoʊ ˈɛvɹɪwˌʌn nˈuː wʌt ðə pˈeɪʃənt wˈɔntᵻd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɛndʌvlˈaɪf kˈɛɹ/"
+  "ipa": "/ɛnd ʌv laɪf kɛɹ/",
+  "ipa_original": "/ˈɛndʌvlˈaɪf kˈɛɹ/",
+  "ipa_accent": "en-US"
 }

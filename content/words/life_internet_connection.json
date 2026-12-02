@@ -20,10 +20,14 @@
           "id": "ex_life_17_07",
           "sentence": "The internet connection dropped during the call, but the file stayed on my laptop.",
           "target": "internet connection",
-          "ipa": "ðɪ ˈɪntɚnˌɛt kənˈɛkʃən dɹˈɑːpt dˈʊɹɹɪŋ ðə kˈɔːl, bˌʌt ðə fˈaɪl stˈeɪd ˌɔn maɪ lˈæptɑːp."
+          "ipa": "/ði ˈɪn.tɚ.ˌnɛt kə.ˈnɛk.ʃən dɹɑpt ˈdʊ.ɹɪŋ ðə kɔl bʌt ðə faɪl steɪd ɑn maɪ ˈlæp.ˌtɑp/",
+          "ipa_original": "ðɪ ˈɪntɚnˌɛt kənˈɛkʃən dɹˈɑːpt dˈʊɹɹɪŋ ðə kˈɔːl, bˌʌt ðə fˈaɪl stˈeɪd ˌɔn maɪ lˈæptɑːp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɪntɚnˌɛt kənˈɛkʃən/"
+  "ipa": "/ˈɪn.tɚ.ˌnɛt kə.ˈnɛk.ʃən/",
+  "ipa_original": "/ˈɪntɚnˌɛt kənˈɛkʃən/",
+  "ipa_accent": "en-US"
 }

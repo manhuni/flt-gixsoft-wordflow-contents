@@ -25,16 +25,22 @@
           "sentence": "He felt sad when the old dog died.",
           "target": "sad",
           "cefr": "A2",
-          "ipa": "hiː fˈɛlt sˈæd wɛn ðɪ ˈoʊld dˈɑːɡ dˈaɪd"
+          "ipa": "/hi fɛlt sæd wɛn ði oʊld dɔɡ daɪd/",
+          "ipa_original": "hiː fˈɛlt sˈæd wɛn ðɪ ˈoʊld dˈɑːɡ dˈaɪd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_sad_2",
           "sentence": "It is a sad story but it has a good end.",
           "target": "sad",
           "cefr": "A2",
-          "ipa": "ɪɾ ɪz ɐ sˈæd stˈoːɹi bˌʌt ɪt hɐz ɐ ɡˈʊd ˈɛnd"
+          "ipa": "/ɪt ɪz ə sæd ˈstɔ.ɹi bʌt ɪt hæz ə ɡʊd ɛnd/",
+          "ipa_original": "ɪɾ ɪz ɐ sˈæd stˈoːɹi bˌʌt ɪt hɐz ɐ ɡˈʊd ˈɛnd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/sæd/",
+  "ipa_accent": "en-US"
 }

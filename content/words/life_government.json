@@ -20,10 +20,14 @@
           "id": "ex_life_21_05",
           "sentence": "The government published its budget proposal for residents to read.",
           "target": "government",
-          "ipa": "ðə ɡˈʌvɚnmənt pˈʌblɪʃt ɪts bˈʌdʒɪt pɹəpˈoʊzəl fɔːɹ ɹˈɛzᵻdənts tə ɹˈiːd."
+          "ipa": "/ðə ˈɡʌ.vɚ.mənt ˈpʌ.blɪʃt ɪts ˈbʌ.dʒɪt pɹə.ˈpoʊ.zəl fɚ ˈɹɛ.zɪ.dənts tə ɹid/",
+          "ipa_original": "ðə ɡˈʌvɚnmənt pˈʌblɪʃt ɪts bˈʌdʒɪt pɹəpˈoʊzəl fɔːɹ ɹˈɛzᵻdənts tə ɹˈiːd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡˈʌvɚnmənt/"
+  "ipa": "/ˈɡʌ.vɚ.mənt/",
+  "ipa_original": "/ɡˈʌvɚnmənt/",
+  "ipa_accent": "en-US"
 }

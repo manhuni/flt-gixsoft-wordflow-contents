@@ -3,7 +3,7 @@
   "text": "presentation",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˌpreznˈteɪʃn/",
+  "ipa": "/ˌpɹɛ.zən.ˈteɪ.ʃən/",
   "forms": [
     "presentations"
   ],
@@ -25,16 +25,22 @@
           "sentence": "My presentation lasts about twenty minutes.",
           "target": "presentation",
           "cefr": "B1",
-          "ipa": "maɪ pɹˌɛzəntˈeɪʃən lˈæsts ɐbˌaʊt twˈɛnti mˈɪnɪts"
+          "ipa": "/maɪ ˌpɹɛ.zən.ˈteɪ.ʃən læsts ə.ˈbaʊt ˈtwɛn.ti ˈmɪ.nəts/",
+          "ipa_original": "maɪ pɹˌɛzəntˈeɪʃən lˈæsts ɐbˌaʊt twˈɛnti mˈɪnɪts",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_presentation_2",
           "sentence": "She gave a clear presentation of the new idea.",
           "target": "presentation",
           "cefr": "B1",
-          "ipa": "ʃiː ɡˈeɪv ɐ klˈɪɹ pɹˌɛzəntˈeɪʃən ʌvðə nˈuː aɪdˈiə"
+          "ipa": "/ʃi ɡeɪv ə klɪɹ ˌpɹɛ.zən.ˈteɪ.ʃən əv ðə nu aɪ.ˈdi.ə/",
+          "ipa_original": "ʃiː ɡˈeɪv ɐ klˈɪɹ pɹˌɛzəntˈeɪʃən ʌvðə nˈuː aɪdˈiə",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˌpreznˈteɪʃn/",
+  "ipa_accent": "en-US"
 }

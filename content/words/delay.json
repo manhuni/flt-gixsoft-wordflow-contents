@@ -3,7 +3,7 @@
   "text": "delay",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/dɪˈleɪ/",
+  "ipa": "/dɪ.ˈleɪ/",
   "forms": [
     "delays",
     "delayed",
@@ -26,16 +26,22 @@
           "sentence": "There is a two hour delay on all flights.",
           "target": "delay",
           "cefr": "A2",
-          "ipa": "ðɛɹ ɪz ɐ tˈuː ˈaʊɚ dᵻlˈeɪ ˌɔn ˈɔːl flˈaɪts"
+          "ipa": "/ðɛɹ ɪz ə tu ˈaʊ.ɚ dɪ.ˈleɪ ɑn ɔl flaɪts/",
+          "ipa_original": "ðɛɹ ɪz ɐ tˈuː ˈaʊɚ dᵻlˈeɪ ˌɔn ˈɔːl flˈaɪts",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_delay_2",
           "sentence": "Rain caused the delay to the train.",
           "target": "delay",
           "cefr": "A2",
-          "ipa": "ɹˈeɪn kˈɔːzd ðə dᵻlˈeɪ tə ðə tɹˈeɪn"
+          "ipa": "/ɹeɪn kɑzd ðə dɪ.ˈleɪ tə ðə tɹeɪn/",
+          "ipa_original": "ɹˈeɪn kˈɔːzd ðə dᵻlˈeɪ tə ðə tɹˈeɪn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/dɪˈleɪ/",
+  "ipa_accent": "en-US"
 }

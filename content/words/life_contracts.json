@@ -20,10 +20,14 @@
           "id": "ex_life_21_16",
           "sentence": "Read the contracts before agreeing to the terms or paying a deposit.",
           "target": "contracts",
-          "ipa": "ɹˈiːd ðə kˈɑːntɹækts bᵻfˌɔːɹ ɐɡɹˈiːɪŋ tə ðə tˈɜːmz ɔːɹ pˈeɪɪŋ ɐ dᵻpˈɑːzɪt."
+          "ipa": "/ɹid ðə ˈkɑn.ˌtɹækts bɪ.ˈfɔɹ ə.ˈɡɹi.ɪŋ tə ðə tɝmz ɔɹ ˈpeɪ.ɪŋ ə də.ˈpɑ.zɪt/",
+          "ipa_original": "ɹˈiːd ðə kˈɑːntɹækts bᵻfˌɔːɹ ɐɡɹˈiːɪŋ tə ðə tˈɜːmz ɔːɹ pˈeɪɪŋ ɐ dᵻpˈɑːzɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɑːntɹækts/"
+  "ipa": "/ˈkɑn.ˌtɹækts/",
+  "ipa_original": "/kˈɑːntɹækts/",
+  "ipa_accent": "en-US"
 }

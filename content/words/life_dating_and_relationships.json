@@ -20,10 +20,14 @@
           "id": "ex_life_06_21",
           "sentence": "Her first novel as an adult was about dating and relationships in a new city.",
           "target": "dating and relationships",
-          "ipa": "hɜː fˈɜːst nˈɑːvəl æz ɐn ɐdˈʌlt wʌz ɐbˌaʊt dˈeɪɾɪŋ ænd ɹᵻlˈeɪʃənʃˌɪps ɪn ɐ nˈuː sˈɪɾi."
+          "ipa": "/hɝ fɝst ˈnɑ.vəl æz ən ə.ˈdʌlt wəz ə.ˈbaʊt ˈdeɪ.tɪŋ ənd ɹi.ˈleɪ.ʃən.ˌʃɪps ɪn ə nu ˈsɪ.ti/",
+          "ipa_original": "hɜː fˈɜːst nˈɑːvəl æz ɐn ɐdˈʌlt wʌz ɐbˌaʊt dˈeɪɾɪŋ ænd ɹᵻlˈeɪʃənʃˌɪps ɪn ɐ nˈuː sˈɪɾi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈeɪɾɪŋ ænd ɹᵻlˈeɪʃənʃˌɪps/"
+  "ipa": "/ˈdeɪ.tɪŋ ənd ɹi.ˈleɪ.ʃən.ˌʃɪps/",
+  "ipa_original": "/dˈeɪɾɪŋ ænd ɹᵻlˈeɪʃənʃˌɪps/",
+  "ipa_accent": "en-US"
 }

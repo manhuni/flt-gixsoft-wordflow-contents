@@ -20,10 +20,14 @@
           "id": "ex_life_14_03",
           "sentence": "The receptionist asked me to check my personal information before submitting the form.",
           "target": "personal information",
-          "ipa": "ðə ɹᵻsˈɛpʃənˌɪst ˈæskt mˌiː tə tʃˈɛk maɪ pˈɜːsənəl ˌɪnfɚmˈeɪʃən bᵻfˌɔːɹ səbmˈɪɾɪŋ ðə fˈɔːɹm."
+          "ipa": "/ðə ɹɪ.ˈsɛp.ʃə.nɪst æskt mi tə tʃɛk maɪ ˈpɝ.sɪ.nəl ˌɪn.fɚ.ˈmeɪ.ʃən bɪ.ˈfɔɹ səb.ˈmɪ.tɪŋ ðə fɔɹm/",
+          "ipa_original": "ðə ɹᵻsˈɛpʃənˌɪst ˈæskt mˌiː tə tʃˈɛk maɪ pˈɜːsənəl ˌɪnfɚmˈeɪʃən bᵻfˌɔːɹ səbmˈɪɾɪŋ ðə fˈɔːɹm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈɜːsənəl ˌɪnfɚmˈeɪʃən/"
+  "ipa": "/ˈpɝ.sɪ.nəl ˌɪn.fɚ.ˈmeɪ.ʃən/",
+  "ipa_original": "/pˈɜːsənəl ˌɪnfɚmˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

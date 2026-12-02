@@ -3,7 +3,7 @@
   "text": "salary",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈsæləri/",
+  "ipa": "/ˈsæ.lɚ.i/",
   "forms": [
     "salaries"
   ],
@@ -25,16 +25,22 @@
           "sentence": "The salary is paid on the last day of the month.",
           "target": "salary",
           "cefr": "B1",
-          "ipa": "ðə sˈælɚɹi ɪz pˈeɪd ɔnðə lˈæst dˈeɪ ʌvðə mˈʌnθ"
+          "ipa": "/ðə ˈsæ.lɚ.i ɪz peɪd ɑn ðə læst deɪ əv ðə mʌnθ/",
+          "ipa_original": "ðə sˈælɚɹi ɪz pˈeɪd ɔnðə lˈæst dˈeɪ ʌvðə mˈʌnθ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_salary_2",
           "sentence": "He asked about the salary range for the job.",
           "target": "salary",
           "cefr": "B1",
-          "ipa": "hiː ˈæskt ɐbˌaʊt ðə sˈælɚɹi ɹˈeɪndʒ fɚðə dʒˈɑːb"
+          "ipa": "/hi æskt ə.ˈbaʊt ðə ˈsæ.lɚ.i ɹeɪndʒ fɚ ðə dʒɑb/",
+          "ipa_original": "hiː ˈæskt ɐbˌaʊt ðə sˈælɚɹi ɹˈeɪndʒ fɚðə dʒˈɑːb",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈsæləri/",
+  "ipa_accent": "en-US"
 }

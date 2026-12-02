@@ -3,7 +3,7 @@
   "text": "client",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈklaɪənt/",
+  "ipa": "/ˈklaɪ.ənt/",
   "forms": [
     "clients"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The client asked for a change to the design.",
           "target": "client",
           "cefr": "B1",
-          "ipa": "ðə klˈaɪənt ˈæskt fɚɹə tʃˈeɪndʒ tə ðə dɪzˈaɪn"
+          "ipa": "/ðə ˈklaɪ.ənt æskt fɚ ə tʃeɪndʒ tə ðə dɪ.ˈzaɪn/",
+          "ipa_original": "ðə klˈaɪənt ˈæskt fɚɹə tʃˈeɪndʒ tə ðə dɪzˈaɪn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_client_2",
           "sentence": "Most of our clients come from the city.",
           "target": "clients",
           "cefr": "B1",
-          "ipa": "mˈoʊst əv ˌaʊɚ klˈaɪənts kˈʌm fɹʌmðə sˈɪɾi"
+          "ipa": "/moʊst əv ˈaʊ.ɚ ˈklaɪ.ənts kʌm fɹʌm ðə ˈsɪ.ti/",
+          "ipa_original": "mˈoʊst əv ˌaʊɚ klˈaɪənts kˈʌm fɹʌmðə sˈɪɾi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈklaɪənt/",
+  "ipa_accent": "en-US"
 }

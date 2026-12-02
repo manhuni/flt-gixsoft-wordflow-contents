@@ -3,7 +3,7 @@
   "text": "be worn out",
   "type": "IDIOM",
   "frequency": 350,
-  "ipa": "/bi wɔːrn aʊt/",
+  "ipa": "/bi wɔɹn aʊt/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "I am completely worn out after the move.",
           "target": "worn out",
           "cefr": "B1",
-          "ipa": "aɪɐm kəmplˈiːtli wˈoːɹn ˈaʊt ˈæftɚ ðə mˈuːv"
+          "ipa": "/aɪ æm kəm.ˈplit.li wɔɹn aʊt ˈæf.tɚ ðə muv/",
+          "ipa_original": "aɪɐm kəmplˈiːtli wˈoːɹn ˈaʊt ˈæftɚ ðə mˈuːv",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bi wɔːrn aʊt/",
+  "ipa_accent": "en-US"
 }

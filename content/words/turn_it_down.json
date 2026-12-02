@@ -3,7 +3,7 @@
   "text": "turn it down",
   "type": "PHRASE",
   "frequency": 400,
-  "ipa": "/tɜːrn ɪt daʊn/",
+  "ipa": "/tɝn ɪt daʊn/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "Can you turn it down a little?",
           "target": "turn it down",
           "cefr": "A2",
-          "ipa": "kæn juː tˈɜːn ɪt dˌaʊn ɐ lˈɪɾəl"
+          "ipa": "/kən ju tɝn ɪt daʊn ə ˈlɪ.təl/",
+          "ipa_original": "kæn juː tˈɜːn ɪt dˌaʊn ɐ lˈɪɾəl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tɜːrn ɪt daʊn/",
+  "ipa_accent": "en-US"
 }

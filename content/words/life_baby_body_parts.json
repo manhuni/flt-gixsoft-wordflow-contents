@@ -20,10 +20,14 @@
           "id": "ex_life_01_05",
           "sentence": "The picture book teaches baby body parts with drawings of little hands, feet, and noses.",
           "target": "baby body parts",
-          "ipa": "ðə pˈɪktʃɚ bˈʊk tˈiːtʃᵻz bˈeɪbi bˈɑːdi pˈɑːɹts wɪð dɹˈɔːɪŋz ʌv lˈɪɾəl hˈændz, fˈiːt, ænd nˈoʊzᵻz."
+          "ipa": "/ðə ˈpɪk.tʃɚ bʊk ˈti.tʃəz ˈbeɪ.bi ˈbɑ.di pɑɹts wɪð ˈdɹɔ.ɪŋz əv ˈlɪ.təl hændz fit ənd ˈnoʊ.zɪz/",
+          "ipa_original": "ðə pˈɪktʃɚ bˈʊk tˈiːtʃᵻz bˈeɪbi bˈɑːdi pˈɑːɹts wɪð dɹˈɔːɪŋz ʌv lˈɪɾəl hˈændz, fˈiːt, ænd nˈoʊzᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi bˈɑːdi pˈɑːɹts/"
+  "ipa": "/ˈbeɪ.bi ˈbɑ.di pɑɹts/",
+  "ipa_original": "/bˈeɪbi bˈɑːdi pˈɑːɹts/",
+  "ipa_accent": "en-US"
 }

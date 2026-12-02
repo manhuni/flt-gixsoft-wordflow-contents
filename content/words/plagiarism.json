@@ -3,7 +3,7 @@
   "text": "plagiarism",
   "type": "WORD",
   "frequency": 400,
-  "ipa": "/ˈpleɪdʒərɪzəm/",
+  "ipa": "/ˈpleɪ.dʒɚ.ˌɪ.zəm/",
   "forms": [],
   "topic_ids": [
     "topic_study"
@@ -22,16 +22,22 @@
           "sentence": "Copying the text without a source is plagiarism.",
           "target": "plagiarism",
           "cefr": "B2",
-          "ipa": "kˈɑːpɪɪŋ ðə tˈɛkst wɪðˌaʊt ɐ sˈoːɹs ɪz plˈeɪdʒɚɹˌɪzəm"
+          "ipa": "/ˈkɑ.pi.ɪŋ ðə tɛkst wɪ.ˈθaʊt ə sɔɹs ɪz ˈpleɪ.dʒɚ.ˌɪ.zəm/",
+          "ipa_original": "kˈɑːpɪɪŋ ðə tˈɛkst wɪðˌaʊt ɐ sˈoːɹs ɪz plˈeɪdʒɚɹˌɪzəm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_plagiarism_2",
           "sentence": "The school checks every essay for plagiarism.",
           "target": "plagiarism",
           "cefr": "B2",
-          "ipa": "ðə skˈuːl tʃˈɛks ˈɛvɹi ˈɛseɪ fɔːɹ plˈeɪdʒɚɹˌɪzəm"
+          "ipa": "/ðə skul tʃɛks ˈɛ.vɚ.i ɛ.ˈseɪ fɚ ˈpleɪ.dʒɚ.ˌɪ.zəm/",
+          "ipa_original": "ðə skˈuːl tʃˈɛks ˈɛvɹi ˈɛseɪ fɔːɹ plˈeɪdʒɚɹˌɪzəm",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈpleɪdʒərɪzəm/",
+  "ipa_accent": "en-US"
 }

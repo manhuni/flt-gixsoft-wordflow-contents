@@ -20,10 +20,14 @@
           "id": "ex_life_06_22",
           "sentence": "The couple talked through their marriage decisions before telling their families.",
           "target": "marriage decisions",
-          "ipa": "ðə kˈʌpəl tˈɔːkt θɹuː ðɛɹ mˈæɹɪdʒ dᵻsˈɪʒənz bᵻfˌɔːɹ tˈɛlɪŋ ðɛɹ fˈæmɪliz."
+          "ipa": "/ðə ˈkʌ.pəl tɔkt θɹu ðɛɹ ˈmɛ.ɹɪdʒ dɪ.ˈsɪ.ʒənz bɪ.ˈfɔɹ ˈtɛ.lɪŋ ðɛɹ ˈfæ.mə.liz/",
+          "ipa_original": "ðə kˈʌpəl tˈɔːkt θɹuː ðɛɹ mˈæɹɪdʒ dᵻsˈɪʒənz bᵻfˌɔːɹ tˈɛlɪŋ ðɛɹ fˈæmɪliz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈæɹɪdʒ dᵻsˈɪʒənz/"
+  "ipa": "/ˈmɛ.ɹɪdʒ dɪ.ˈsɪ.ʒənz/",
+  "ipa_original": "/mˈæɹɪdʒ dᵻsˈɪʒənz/",
+  "ipa_accent": "en-US"
 }

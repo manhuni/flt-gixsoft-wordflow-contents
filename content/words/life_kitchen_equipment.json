@@ -20,10 +20,14 @@
           "id": "ex_life_08_11",
           "sentence": "The apartment had basic kitchen equipment such as a stove and a frying pan.",
           "target": "kitchen equipment",
-          "ipa": "ðɪ ɐpˈɑːɹtmənt hæd bˈeɪsɪk kˈɪtʃən ɪkwˈɪpmənt sˈʌtʃ ɐz ɐ stˈoʊv ænd ɐ fɹˈaɪɪŋ pˈæn."
+          "ipa": "/ði ə.ˈpɑɹt.mənt hæd ˈbeɪ.sɪk ˈkɪ.tʃən ɪ.ˈkwɪp.mənt sʌtʃ æz ə stoʊv ənd ə ˈfɹaɪ.ɪŋ pæn/",
+          "ipa_original": "ðɪ ɐpˈɑːɹtmənt hæd bˈeɪsɪk kˈɪtʃən ɪkwˈɪpmənt sˈʌtʃ ɐz ɐ stˈoʊv ænd ɐ fɹˈaɪɪŋ pˈæn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɪtʃən ɪkwˈɪpmənt/"
+  "ipa": "/ˈkɪ.tʃən ɪ.ˈkwɪp.mənt/",
+  "ipa_original": "/kˈɪtʃən ɪkwˈɪpmənt/",
+  "ipa_accent": "en-US"
 }

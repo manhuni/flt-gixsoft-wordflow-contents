@@ -20,10 +20,14 @@
           "id": "ex_life_18_07",
           "sentence": "The forests provide shade for the walking trails and shelter for wildlife.",
           "target": "forests",
-          "ipa": "ðə fˈɔːɹɪsts pɹəvˈaɪd ʃˈeɪd fɚðə wˈɔːkɪŋ tɹˈeɪlz ænd ʃˈɛltɚ fɔːɹ wˈaɪldlaɪf."
+          "ipa": "/ðə ˈfɔ.ɹəsts pɹə.ˈvaɪd ʃeɪd fɚ ðə ˈwɔ.kɪŋ tɹeɪlz ənd ˈʃɛl.tɚ fɚ ˈwaɪld.ˌlaɪf/",
+          "ipa_original": "ðə fˈɔːɹɪsts pɹəvˈaɪd ʃˈeɪd fɚðə wˈɔːkɪŋ tɹˈeɪlz ænd ʃˈɛltɚ fɔːɹ wˈaɪldlaɪf.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɔːɹɪsts/"
+  "ipa": "/ˈfɔ.ɹəsts/",
+  "ipa_original": "/fˈɔːɹɪsts/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_02_08",
           "sentence": "The children practiced naming colors while playing with toys on the rug.",
           "target": "playing with toys",
-          "ipa": "ðə tʃˈɪldɹən pɹˈæktɪst nˈeɪmɪŋ kˈʌlɚz wˌaɪl plˈeɪɪŋ wɪð tˈɔɪz ɔnðə ɹˈʌɡ."
+          "ipa": "/ðə ˈtʃɪl.dɹən ˈpɹæk.təst ˈneɪ.mɪŋ ˈkʌ.lɚz waɪl ˈpleɪ.ɪŋ wɪð tɔɪz ɑn ðə ɹʌɡ/",
+          "ipa_original": "ðə tʃˈɪldɹən pɹˈæktɪst nˈeɪmɪŋ kˈʌlɚz wˌaɪl plˈeɪɪŋ wɪð tˈɔɪz ɔnðə ɹˈʌɡ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/plˈeɪɪŋ wɪð tˈɔɪz/"
+  "ipa": "/ˈpleɪ.ɪŋ wɪð tɔɪz/",
+  "ipa_original": "/plˈeɪɪŋ wɪð tˈɔɪz/",
+  "ipa_accent": "en-US"
 }

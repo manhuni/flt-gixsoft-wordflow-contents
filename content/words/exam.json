@@ -3,7 +3,7 @@
   "text": "exam",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ɪɡˈzæm/",
+  "ipa": "/ɪɡ.ˈzæm/",
   "forms": [
     "exams"
   ],
@@ -24,16 +24,22 @@
           "sentence": "I have a maths exam next week.",
           "target": "exam",
           "cefr": "A2",
-          "ipa": "aɪ hæv ɐ mˈæθs ɛɡzˈæm nˈɛkst wˈiːk"
+          "ipa": "/aɪ hæv ə mæθs ɪɡ.ˈzæm nɛkst wik/",
+          "ipa_original": "aɪ hæv ɐ mˈæθs ɛɡzˈæm nˈɛkst wˈiːk",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_exam_2",
           "sentence": "The exam was easier than I expected.",
           "target": "exam",
           "cefr": "A2",
-          "ipa": "ðɪ ɛɡzˈæm wʌz ˈiːziɚ ðɐn aɪ ɛkspˈɛktᵻd"
+          "ipa": "/ði ɪɡ.ˈzæm wəz ˈi.zi.ɚ ðæn aɪ ɪk.ˈspɛk.təd/",
+          "ipa_original": "ðɪ ɛɡzˈæm wʌz ˈiːziɚ ðɐn aɪ ɛkspˈɛktᵻd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɪɡˈzæm/",
+  "ipa_accent": "en-US"
 }

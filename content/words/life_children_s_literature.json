@@ -20,10 +20,14 @@
           "id": "ex_life_04_22",
           "sentence": "The library’s children's literature shelf includes picture books, poems, and short novels.",
           "target": "children's literature",
-          "ipa": "ðə lˈaɪbɹɛɹiz tʃˈɪldɹənz lˈɪɾɚɹᵻtʃɚ ʃˈɛlf ɪŋklˈuːdz pˈɪktʃɚ bˈʊks, pˈoʊᵻmz, ænd ʃˈɔːɹt nˈɑːvəlz."
+          "ipa": "/ðə ˈlaɪ.bɹɛ.ˌɹiz ˈtʃɪl.dɹənz ˈlɪ.tɚ.ə.tʃɚ ʃɛlf ˌɪn.ˈkludz ˈpɪk.tʃɚ bʊks ˈpoʊ.əmz ənd ʃɔɹt ˈnɑ.vəlz/",
+          "ipa_original": "ðə lˈaɪbɹɛɹiz tʃˈɪldɹənz lˈɪɾɚɹᵻtʃɚ ʃˈɛlf ɪŋklˈuːdz pˈɪktʃɚ bˈʊks, pˈoʊᵻmz, ænd ʃˈɔːɹt nˈɑːvəlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈɪldɹənz lˈɪɾɚɹᵻtʃɚ/"
+  "ipa": "/ˈtʃɪl.dɹənz ˈlɪ.tɚ.ə.tʃɚ/",
+  "ipa_original": "/tʃˈɪldɹənz lˈɪɾɚɹᵻtʃɚ/",
+  "ipa_accent": "en-US"
 }

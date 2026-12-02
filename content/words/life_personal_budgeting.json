@@ -20,16 +20,22 @@
           "id": "ex_life_12_09",
           "sentence": "He started personal budgeting by recording everything he spent for one week.",
           "target": "personal budgeting",
-          "ipa": "hiː stˈɑːɹɾᵻd pˈɜːsənəl bˈʌdʒɪɾɪŋ baɪ ɹᵻkˈɔːɹdɪŋ ˈɛvɹɪθˌɪŋ hiː spˈɛnt fɔːɹ wˈʌn wˈiːk."
+          "ipa": "/hi ˈstɑɹ.tɪd ˈpɝ.sɪ.nəl ˈbʌ.dʒɪ.tɪŋ baɪ ɹə.ˈkɔɹ.dɪŋ ˈɛv.ɹi.ˌθɪŋ hi spɛnt fɚ wʌn wik/",
+          "ipa_original": "hiː stˈɑːɹɾᵻd pˈɜːsənəl bˈʌdʒɪɾɪŋ baɪ ɹᵻkˈɔːɹdɪŋ ˈɛvɹɪθˌɪŋ hiː spˈɛnt fɔːɹ wˈʌn wˈiːk.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_12_reading",
           "sentence": "For personal budgeting, Rina first checked what she had spent in an ordinary month. She then listed bills that arrived less often, including an annual subscription. That second list helped her explain why some months had seemed affordable until a large bill arrived.",
           "target": "personal budgeting",
-          "ipa": "fɔːɹ pˈɜːsənəl bˈʌdʒɪɾɪŋ, ɹˈiːnə fˈɜːst tʃˈɛkt wʌt ʃiː hæd spˈɛnt ɪn ɐn ˈɔːɹdɪnˌɛɹi mˈʌnθ. ʃiː ðˈɛn lˈɪstᵻd bˈɪlz ðæt ɚɹˈaɪvd lˈɛs ˈɔfən, ɪŋklˈuːdɪŋ ɐn ˈænjuːəl sʌbskɹˈɪpʃən. ðæt sˈɛkənd lˈɪst hˈɛlpt hɜːɹ ɛksplˈeɪn wˌaɪ sˌʌm mˈʌnθs hæd sˈiːmd ɐfˈɔːɹdəbəl ʌntˈɪl ɐ lˈɑːɹdʒ bˈɪl ɚɹˈaɪvd."
+          "ipa": "/fɚ ˈpɝ.sɪ.nəl ˈbʌ.dʒɪ.tɪŋ ˈɹi.nə fɝst tʃɛkt wʌt ʃi hæd spɛnt ɪn ən ˈɔɹ.də.ˌnɛ.ɹi mʌnθ ʃi ðɛn ˈlɪ.stəd bɪlz ðæt ɚ.ˈaɪvd lɛs ˈɔ.fən ˌɪn.ˈklu.dɪŋ ən ˈæ.nju.əl səb.ˈskɹɪp.ʃən ðæt ˈsɛ.kənd lɪst hɛlpt hɝ ɪk.ˈspleɪn waɪ sʌm mʌnθs hæd simd ə.ˈfɔɹ.də.bəl ən.ˈtɪl ə lɑɹdʒ bɪl ɚ.ˈaɪvd/",
+          "ipa_original": "fɔːɹ pˈɜːsənəl bˈʌdʒɪɾɪŋ, ɹˈiːnə fˈɜːst tʃˈɛkt wʌt ʃiː hæd spˈɛnt ɪn ɐn ˈɔːɹdɪnˌɛɹi mˈʌnθ. ʃiː ðˈɛn lˈɪstᵻd bˈɪlz ðæt ɚɹˈaɪvd lˈɛs ˈɔfən, ɪŋklˈuːdɪŋ ɐn ˈænjuːəl sʌbskɹˈɪpʃən. ðæt sˈɛkənd lˈɪst hˈɛlpt hɜːɹ ɛksplˈeɪn wˌaɪ sˌʌm mˈʌnθs hæd sˈiːmd ɐfˈɔːɹdəbəl ʌntˈɪl ɐ lˈɑːɹdʒ bˈɪl ɚɹˈaɪvd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈɜːsənəl bˈʌdʒɪɾɪŋ/"
+  "ipa": "/ˈpɝ.sɪ.nəl ˈbʌ.dʒɪ.tɪŋ/",
+  "ipa_original": "/pˈɜːsənəl bˈʌdʒɪɾɪŋ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_09_18",
           "sentence": "The phrasebook has a section on restaurant dining for guests who need to ask about the menu.",
           "target": "restaurant dining",
-          "ipa": "ðə fɹˈeɪzbʊk hɐz ɐ sˈɛkʃən ˌɔn ɹˈɛstɹɑːnt dˈaɪnɪŋ fɔːɹ ɡˈɛsts hˌuː nˈiːd tʊ ˈæsk ɐbˌaʊt ðə mˈɛnjuː."
+          "ipa": "/ðə ˈfɹeɪz.ˌbʊk hæz ə ˈsɛk.ʃən ɑn ˈɹɛ.stɚ.ˌɑnt ˈdaɪ.nɪŋ fɚ ɡɛsts hu nid tə æsk ə.ˈbaʊt ðə ˈmɛ.nju/",
+          "ipa_original": "ðə fɹˈeɪzbʊk hɐz ɐ sˈɛkʃən ˌɔn ɹˈɛstɹɑːnt dˈaɪnɪŋ fɔːɹ ɡˈɛsts hˌuː nˈiːd tʊ ˈæsk ɐbˌaʊt ðə mˈɛnjuː.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈɛstɹɑːnt dˈaɪnɪŋ/"
+  "ipa": "/ˈɹɛ.stɚ.ˌɑnt ˈdaɪ.nɪŋ/",
+  "ipa_original": "/ɹˈɛstɹɑːnt dˈaɪnɪŋ/",
+  "ipa_accent": "en-US"
 }

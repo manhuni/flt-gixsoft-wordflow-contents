@@ -20,10 +20,14 @@
           "id": "ex_life_09_14",
           "sentence": "They invited their new neighbors over for dinner on Friday.",
           "target": "dinner",
-          "ipa": "ðeɪ ɪnvˈaɪɾᵻd ðɛɹ nˈuː nˈeɪbɚz ˌoʊvɚ fɔːɹ dˈɪnɚɹ ˌɔn fɹˈaɪdeɪ."
+          "ipa": "/ðeɪ ˌɪn.ˈvaɪ.təd ðɛɹ nu ˈneɪ.bɚz ˈoʊ.vɚ fɚ ˈdɪ.nɚ ɑn ˈfɹaɪ.di/",
+          "ipa_original": "ðeɪ ɪnvˈaɪɾᵻd ðɛɹ nˈuː nˈeɪbɚz ˌoʊvɚ fɔːɹ dˈɪnɚɹ ˌɔn fɹˈaɪdeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɪnɚ/"
+  "ipa": "/ˈdɪ.nɚ/",
+  "ipa_original": "/dˈɪnɚ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_12_13",
           "sentence": "Before agreeing to the deal, the couple asked a banker to explain loans and interest.",
           "target": "loans and interest",
-          "ipa": "bᵻfˌɔːɹ ɐɡɹˈiːɪŋ tə ðə dˈiːl, ðə kˈʌpəl ˈæskt ɐ bˈæŋkɚ tʊ ɛksplˈeɪn lˈoʊnz ænd ˈɪntɹɛst."
+          "ipa": "/bɪ.ˈfɔɹ ə.ˈɡɹi.ɪŋ tə ðə dil ðə ˈkʌ.pəl æskt ə ˈbæŋ.kɚ tə ɪk.ˈspleɪn loʊnz ənd ˈɪn.tɹəst/",
+          "ipa_original": "bᵻfˌɔːɹ ɐɡɹˈiːɪŋ tə ðə dˈiːl, ðə kˈʌpəl ˈæskt ɐ bˈæŋkɚ tʊ ɛksplˈeɪn lˈoʊnz ænd ˈɪntɹɛst.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈoʊnz ænd ˈɪntɹɛst/"
+  "ipa": "/loʊnz ənd ˈɪn.tɹəst/",
+  "ipa_original": "/lˈoʊnz ænd ˈɪntɹɛst/",
+  "ipa_accent": "en-US"
 }

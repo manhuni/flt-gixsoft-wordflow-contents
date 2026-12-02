@@ -20,10 +20,14 @@
           "id": "ex_life_05_11",
           "sentence": "She decided to leave the group chat instead of giving in to peer pressure.",
           "target": "peer pressure",
-          "ipa": "ʃiː dᵻsˈaɪdᵻd tə lˈiːv ðə ɡɹˈuːp tʃˈæt ɪnstˈɛd ʌv ɡˈɪvɪŋ ɪn tə pˈɪɹ pɹˈɛʃɚ."
+          "ipa": "/ʃi ˌdɪ.ˈsaɪ.dɪd tə liv ðə ɡɹup tʃæt ˌɪn.ˈstɛd əv ˈɡɪ.vɪŋ ɪn tə pɪɹ ˈpɹɛ.ʃɚ/",
+          "ipa_original": "ʃiː dᵻsˈaɪdᵻd tə lˈiːv ðə ɡɹˈuːp tʃˈæt ɪnstˈɛd ʌv ɡˈɪvɪŋ ɪn tə pˈɪɹ pɹˈɛʃɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈɪɹ pɹˈɛʃɚ/"
+  "ipa": "/pɪɹ ˈpɹɛ.ʃɚ/",
+  "ipa_original": "/pˈɪɹ pɹˈɛʃɚ/",
+  "ipa_accent": "en-US"
 }

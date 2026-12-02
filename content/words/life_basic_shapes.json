@@ -20,10 +20,14 @@
           "id": "ex_life_02_10",
           "sentence": "The teacher put basic shapes on the wall, including a circle and a square.",
           "target": "basic shapes",
-          "ipa": "ðə tˈiːtʃɚ pˌʊt bˈeɪsɪk ʃˈeɪps ɔnðə wˈɔːl, ɪŋklˈuːdɪŋ ɐ sˈɜːkəl ænd ɐ skwˈɛɹ."
+          "ipa": "/ðə ˈti.tʃɚ pʊt ˈbeɪ.sɪk ʃeɪps ɑn ðə wɔl ˌɪn.ˈklu.dɪŋ ə ˈsɝ.kəl ənd ə skwɛɹ/",
+          "ipa_original": "ðə tˈiːtʃɚ pˌʊt bˈeɪsɪk ʃˈeɪps ɔnðə wˈɔːl, ɪŋklˈuːdɪŋ ɐ sˈɜːkəl ænd ɐ skwˈɛɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪsɪk ʃˈeɪps/"
+  "ipa": "/ˈbeɪ.sɪk ʃeɪps/",
+  "ipa_original": "/bˈeɪsɪk ʃˈeɪps/",
+  "ipa_accent": "en-US"
 }

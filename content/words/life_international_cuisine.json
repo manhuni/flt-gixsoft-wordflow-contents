@@ -20,10 +20,14 @@
           "id": "ex_life_09_28",
           "sentence": "The festival introduced visitors to international cuisine from more than fifteen countries.",
           "target": "international cuisine",
-          "ipa": "ðə fˈɛstɪvəl ˌɪntɹədˈuːst vˈɪzɪɾɚz tʊ ˌɪntɚnˈæʃənəl kwᵻzˈiːn fɹʌm mˈɔːɹ ðɐn fˈɪftiːn kˈʌntɹiz."
+          "ipa": "/ðə ˈfɛ.stə.vəl ˌɪn.tɹə.ˈdust ˈvɪ.zɪ.tɚz tə ˌɪn.tɚ.ˈnæ.ʃə.nəl kwɪ.ˈzin fɹʌm mɔɹ ðæn fɪf.ˈtin ˈkʌn.tɹiz/",
+          "ipa_original": "ðə fˈɛstɪvəl ˌɪntɹədˈuːst vˈɪzɪɾɚz tʊ ˌɪntɚnˈæʃənəl kwᵻzˈiːn fɹʌm mˈɔːɹ ðɐn fˈɪftiːn kˈʌntɹiz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌɪntɚnˈæʃənəl kwᵻzˈiːn/"
+  "ipa": "/ˌɪn.tɚ.ˈnæ.ʃə.nəl kwɪ.ˈzin/",
+  "ipa_original": "/ˌɪntɚnˈæʃənəl kwᵻzˈiːn/",
+  "ipa_accent": "en-US"
 }

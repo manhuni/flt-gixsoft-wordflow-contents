@@ -3,7 +3,7 @@
   "text": "revise hard",
   "type": "PHRASE",
   "frequency": 250,
-  "ipa": "/rɪˈvaɪz hɑːrd/",
+  "ipa": "/ɹɪ.ˈvaɪz hɑɹd/",
   "forms": [],
   "topic_ids": [
     "topic_study"
@@ -22,9 +22,13 @@
           "sentence": "We revised hard for three weeks.",
           "target": "revised hard",
           "cefr": "B2",
-          "ipa": "wiː ɹᵻvˈaɪzd hˈɑːɹd fɔːɹ θɹˈiː wˈiːks"
+          "ipa": "/wi ɹɪ.ˈvaɪzd hɑɹd fɚ θɹi wiks/",
+          "ipa_original": "wiː ɹᵻvˈaɪzd hˈɑːɹd fɔːɹ θɹˈiː wˈiːks",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈvaɪz hɑːrd/",
+  "ipa_accent": "en-US"
 }

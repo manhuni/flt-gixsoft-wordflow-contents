@@ -3,7 +3,7 @@
   "text": "settle on",
   "type": "PHRASE",
   "frequency": 350,
-  "ipa": "/ˈsɛtl ɑːn/",
+  "ipa": "/ˈsɛ.təl ɑn/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "We settled on the small blue one.",
           "target": "settled on",
           "cefr": "B1",
-          "ipa": "wiː sˈɛɾəld ɔnðə smˈɔːl blˈuː wˌʌn"
+          "ipa": "/wi ˈsɛ.təld ɑn ðə smɔl blu wʌn/",
+          "ipa_original": "wiː sˈɛɾəld ɔnðə smˈɔːl blˈuː wˌʌn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈsɛtl ɑːn/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_02_12",
           "sentence": "The children used cups on the table to practice numbers and counting during snack time.",
           "target": "numbers and counting",
-          "ipa": "ðə tʃˈɪldɹən jˈuːzd kˈʌps ɔnðə tˈeɪbəl tə pɹˈæktɪs nˈʌmbɚz ænd kˈaʊntɪŋ dˈʊɹɹɪŋ snˈæk tˈaɪm."
+          "ipa": "/ðə ˈtʃɪl.dɹən juzd kʌps ɑn ðə ˈteɪ.bəl tə ˈpɹæk.təs ˈnʌm.bɚz ənd ˈkaʊn.tɪŋ ˈdʊ.ɹɪŋ snæk taɪm/",
+          "ipa_original": "ðə tʃˈɪldɹən jˈuːzd kˈʌps ɔnðə tˈeɪbəl tə pɹˈæktɪs nˈʌmbɚz ænd kˈaʊntɪŋ dˈʊɹɹɪŋ snˈæk tˈaɪm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/nˈʌmbɚz ænd kˈaʊntɪŋ/"
+  "ipa": "/ˈnʌm.bɚz ənd ˈkaʊn.tɪŋ/",
+  "ipa_original": "/nˈʌmbɚz ænd kˈaʊntɪŋ/",
+  "ipa_accent": "en-US"
 }

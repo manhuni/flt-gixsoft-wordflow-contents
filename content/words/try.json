@@ -3,7 +3,7 @@
   "text": "try",
   "type": "WORD",
   "frequency": 900,
-  "ipa": "/traɪ/",
+  "ipa": "/tɹaɪ/",
   "forms": [
     "tries",
     "tried",
@@ -26,16 +26,22 @@
           "sentence": "Try again if the door does not open.",
           "target": "Try",
           "cefr": "A2",
-          "ipa": "tɹˈaɪ ɐɡˈɛn ɪf ðə dˈoːɹ dʌznˌɑːt ˈoʊpən"
+          "ipa": "/tɹaɪ ə.ˈɡɛn ɪf ðə dɔɹ dʌz nɑt ˈoʊ.pən/",
+          "ipa_original": "tɹˈaɪ ɐɡˈɛn ɪf ðə dˈoːɹ dʌznˌɑːt ˈoʊpən",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_try_2",
           "sentence": "I tried the soup and it was great.",
           "target": "tried",
           "cefr": "A2",
-          "ipa": "aɪ tɹˈaɪd ðə sˈuːp ænd ɪt wʌz ɡɹˈeɪt"
+          "ipa": "/aɪ tɹaɪd ðə sup ənd ɪt wəz ɡɹeɪt/",
+          "ipa_original": "aɪ tɹˈaɪd ðə sˈuːp ænd ɪt wʌz ɡɹˈeɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/traɪ/",
+  "ipa_accent": "en-US"
 }

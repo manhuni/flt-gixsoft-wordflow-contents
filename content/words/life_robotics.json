@@ -20,10 +20,14 @@
           "id": "ex_life_17_22",
           "sentence": "In the robotics workshop, we assembled a machine that could follow a line.",
           "target": "robotics",
-          "ipa": "ɪnðə ɹoʊbˈɑːɾɪks wˈɜːkʃɑːp, wiː ɐsˈɛmbəld ɐ məʃˈiːn ðæt kʊd fˈɑːloʊ ɐ lˈaɪn."
+          "ipa": "/ɪn ðə ˌɹoʊ.ˈbɑ.tɪks ˈwɝk.ˌʃɑp wi ə.ˈsɛm.bəld ə mə.ˈʃin ðæt kʊd ˈfɑ.loʊ ə laɪn/",
+          "ipa_original": "ɪnðə ɹoʊbˈɑːɾɪks wˈɜːkʃɑːp, wiː ɐsˈɛmbəld ɐ məʃˈiːn ðæt kʊd fˈɑːloʊ ɐ lˈaɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹoʊbˈɑːɾɪks/"
+  "ipa": "/ˌɹoʊ.ˈbɑ.tɪks/",
+  "ipa_original": "/ɹoʊbˈɑːɾɪks/",
+  "ipa_accent": "en-US"
 }

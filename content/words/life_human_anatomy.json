@@ -20,10 +20,14 @@
           "id": "ex_life_10_01",
           "sentence": "The human anatomy class used a model to show where several major organs sit.",
           "target": "human anatomy",
-          "ipa": "ðə hjˈuːmən ɐnˈæɾəmi klˈæs jˈuːzd ɐ mˈɑːdəl tə ʃˈoʊ wˌɛɹ sˈɛvɹəl mˈeɪdʒɚɹ ˈɔːɹɡənz sˈɪt."
+          "ipa": "/ðə ˈhju.mən ə.ˈnæ.tə.mi klæs juzd ə ˈmɑ.dəl tə ʃoʊ wɛɹ ˈsɛv.ɹəl ˈmeɪ.dʒɚ ˈɔɹ.ɡənz sɪt/",
+          "ipa_original": "ðə hjˈuːmən ɐnˈæɾəmi klˈæs jˈuːzd ɐ mˈɑːdəl tə ʃˈoʊ wˌɛɹ sˈɛvɹəl mˈeɪdʒɚɹ ˈɔːɹɡənz sˈɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hjˈuːmən ɐnˈæɾəmi/"
+  "ipa": "/ˈhju.mən ə.ˈnæ.tə.mi/",
+  "ipa_original": "/hjˈuːmən ɐnˈæɾəmi/",
+  "ipa_accent": "en-US"
 }

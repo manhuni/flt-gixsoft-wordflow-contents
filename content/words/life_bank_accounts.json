@@ -20,10 +20,14 @@
           "id": "ex_life_12_04",
           "sentence": "They opened separate bank accounts so they could track household and business costs.",
           "target": "bank accounts",
-          "ipa": "ðeɪ ˈoʊpənd sˈɛpɹət bˈæŋk ɐkˈaʊnts sˌoʊ ðeɪ kʊd tɹˈæk hˈaʊshoʊld ænd bˈɪznəs kˈɔsts."
+          "ipa": "/ðeɪ ˈoʊ.pənd ˈsɛ.pɚ.ˌeɪt bæŋk ə.ˈkaʊnts soʊ ðeɪ kʊd tɹæk ˈhaʊs.ˌhoʊld ənd ˈbɪz.nəs kɑsts/",
+          "ipa_original": "ðeɪ ˈoʊpənd sˈɛpɹət bˈæŋk ɐkˈaʊnts sˌoʊ ðeɪ kʊd tɹˈæk hˈaʊshoʊld ænd bˈɪznəs kˈɔsts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈæŋk ɐkˈaʊnts/"
+  "ipa": "/bæŋk ə.ˈkaʊnts/",
+  "ipa_original": "/bˈæŋk ɐkˈaʊnts/",
+  "ipa_accent": "en-US"
 }

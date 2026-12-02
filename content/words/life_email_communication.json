@@ -20,10 +20,14 @@
           "id": "ex_life_14_25",
           "sentence": "We use email communication to confirm decisions that the whole team will need to reference.",
           "target": "email communication",
-          "ipa": "wiː jˈuːz ˈiːmeɪl kəmjˌuːnɪkˈeɪʃən tə kənfˈɜːm dᵻsˈɪʒənz ðætðə hˈoʊl tˈiːm wɪl nˈiːd tə ɹˈɛfɹəns."
+          "ipa": "/wi juz i.ˈmeɪl kə.ˌmju.nə.ˈkeɪ.ʃən tə kən.ˈfɝm dɪ.ˈsɪ.ʒənz ðæt ðə hoʊl tim wɪl nid tə ˈɹɛ.fɚ.əns/",
+          "ipa_original": "wiː jˈuːz ˈiːmeɪl kəmjˌuːnɪkˈeɪʃən tə kənfˈɜːm dᵻsˈɪʒənz ðætðə hˈoʊl tˈiːm wɪl nˈiːd tə ɹˈɛfɹəns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈiːmeɪl kəmjˌuːnɪkˈeɪʃən/"
+  "ipa": "/i.ˈmeɪl kə.ˌmju.nə.ˈkeɪ.ʃən/",
+  "ipa_original": "/ˈiːmeɪl kəmjˌuːnɪkˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

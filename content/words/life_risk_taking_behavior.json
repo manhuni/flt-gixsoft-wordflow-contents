@@ -20,10 +20,14 @@
           "id": "ex_life_05_22",
           "sentence": "The story compared careful choices with risk-taking behavior, such as crossing a road for a dare.",
           "target": "risk-taking behavior",
-          "ipa": "ðə stˈɔːɹi kəmpˈɛɹd kˈɛɹfəl tʃˈɔɪsᵻz wɪð ɹˈɪsktˈeɪkɪŋ bᵻhˈeɪvjɚ, sˈʌtʃ ɐz kɹˈɔsɪŋ ɐ ɹˈoʊd fɚɹə dˈɛɹ."
+          "ipa": "/ðə ˈstɔ.ɹi kəm.ˈpɛɹd ˈkɛɹ.fəl ˈtʃɔɪ.səz wɪð ɹɪsk ˈteɪ.kɪŋ bɪ.ˈheɪ.vjɚ sʌtʃ æz ˈkɹɔ.sɪŋ ə ɹoʊd fɚ ə dɛɹ/",
+          "ipa_original": "ðə stˈɔːɹi kəmpˈɛɹd kˈɛɹfəl tʃˈɔɪsᵻz wɪð ɹˈɪsktˈeɪkɪŋ bᵻhˈeɪvjɚ, sˈʌtʃ ɐz kɹˈɔsɪŋ ɐ ɹˈoʊd fɚɹə dˈɛɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈɪsktˈeɪkɪŋ bᵻhˈeɪvjɚ/"
+  "ipa": "/ɹɪsk ˈteɪ.kɪŋ bɪ.ˈheɪ.vjɚ/",
+  "ipa_original": "/ɹˈɪsktˈeɪkɪŋ bᵻhˈeɪvjɚ/",
+  "ipa_accent": "en-US"
 }

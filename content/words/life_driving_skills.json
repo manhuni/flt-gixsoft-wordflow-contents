@@ -20,10 +20,14 @@
           "id": "ex_life_15_09",
           "sentence": "She practiced her driving skills on quiet roads before going onto the highway.",
           "target": "driving skills",
-          "ipa": "ʃiː pɹˈæktɪst hɜː dɹˈaɪvɪŋ skˈɪlz ˌɔn kwˈaɪət ɹˈoʊdz bᵻfˌɔːɹ ɡˌoʊɪŋ ˌɑːntʊ ðə hˈaɪweɪ."
+          "ipa": "/ʃi ˈpɹæk.təst hɝ ˈdɹaɪ.vɪŋ skɪlz ɑn ˈkwaɪ.ət ɹoʊdz bɪ.ˈfɔɹ ˈɡoʊ.ɪŋ ˈɑn.tu ðə ˈhaɪ.ˌweɪ/",
+          "ipa_original": "ʃiː pɹˈæktɪst hɜː dɹˈaɪvɪŋ skˈɪlz ˌɔn kwˈaɪət ɹˈoʊdz bᵻfˌɔːɹ ɡˌoʊɪŋ ˌɑːntʊ ðə hˈaɪweɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dɹˈaɪvɪŋ skˈɪlz/"
+  "ipa": "/ˈdɹaɪ.vɪŋ skɪlz/",
+  "ipa_original": "/dɹˈaɪvɪŋ skˈɪlz/",
+  "ipa_accent": "en-US"
 }

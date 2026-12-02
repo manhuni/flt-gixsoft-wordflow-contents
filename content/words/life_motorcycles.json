@@ -20,10 +20,14 @@
           "id": "ex_life_15_11",
           "sentence": "Two motorcycles pulled into separate spaces beside the entrance.",
           "target": "motorcycles",
-          "ipa": "tˈuː mˈoʊɾɚsˌaɪkəlz pˈʊld ˌɪntʊ sˈɛpɹət spˈeɪsᵻz bᵻsˌaɪd ðɪ ˈɛntɹəns."
+          "ipa": "/tu ˈmoʊ.tɚ.ˌsaɪ.kəlz pʊld ˈɪn.tu ˈsɛ.pɚ.ˌeɪt ˈspeɪ.səz bɪ.ˈsaɪd ði ˈɛn.tɹəns/",
+          "ipa_original": "tˈuː mˈoʊɾɚsˌaɪkəlz pˈʊld ˌɪntʊ sˈɛpɹət spˈeɪsᵻz bᵻsˌaɪd ðɪ ˈɛntɹəns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈoʊɾɚsˌaɪkəlz/"
+  "ipa": "/ˈmoʊ.tɚ.ˌsaɪ.kəlz/",
+  "ipa_original": "/mˈoʊɾɚsˌaɪkəlz/",
+  "ipa_accent": "en-US"
 }

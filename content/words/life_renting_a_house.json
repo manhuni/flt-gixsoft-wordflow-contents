@@ -20,10 +20,14 @@
           "id": "ex_life_08_04",
           "sentence": "When renting a house, they checked who was responsible for repairs.",
           "target": "renting a house",
-          "ipa": "wˌɛn ɹˈɛntɪŋ ɐ hˈaʊs, ðeɪ tʃˈɛkt hˌuː wʌz ɹᵻspˈɑːnsᵻbəl fɔːɹ ɹᵻpˈɛɹz."
+          "ipa": "/wɛn ˈɹɛn.tɪŋ ə haʊs ðeɪ tʃɛkt hu wəz ɹi.ˈspɑn.sə.bəl fɚ ɹɪ.ˈpɛɹz/",
+          "ipa_original": "wˌɛn ɹˈɛntɪŋ ɐ hˈaʊs, ðeɪ tʃˈɛkt hˌuː wʌz ɹᵻspˈɑːnsᵻbəl fɔːɹ ɹᵻpˈɛɹz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈɛntɪŋ ɐ hˈaʊs/"
+  "ipa": "/ˈɹɛn.tɪŋ ə haʊs/",
+  "ipa_original": "/ɹˈɛntɪŋ ɐ hˈaʊs/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_16_03",
           "sentence": "We checked our passports and visas before paying for the tickets.",
           "target": "passports and visas",
-          "ipa": "wiː tʃˈɛkt ˌaʊɚ pˈæspɔːɹts ænd vˈiːzəz bᵻfˌɔːɹ pˈeɪɪŋ fɚðə tˈɪkɪts."
+          "ipa": "/wi tʃɛkt ˈaʊ.ɚ ˈpæ.ˌspɔɹts ənd ˈvi.zəz bɪ.ˈfɔɹ ˈpeɪ.ɪŋ fɚ ðə ˈtɪ.kəts/",
+          "ipa_original": "wiː tʃˈɛkt ˌaʊɚ pˈæspɔːɹts ænd vˈiːzəz bᵻfˌɔːɹ pˈeɪɪŋ fɚðə tˈɪkɪts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈæspɔːɹts ænd vˈiːzəz/"
+  "ipa": "/ˈpæ.ˌspɔɹts ənd ˈvi.zəz/",
+  "ipa_original": "/pˈæspɔːɹts ænd vˈiːzəz/",
+  "ipa_accent": "en-US"
 }

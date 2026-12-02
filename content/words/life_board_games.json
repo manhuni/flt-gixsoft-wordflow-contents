@@ -20,10 +20,14 @@
           "id": "ex_life_22_17",
           "sentence": "We packed board games that were easy to teach to new players.",
           "target": "board games",
-          "ipa": "wiː pˈækt bˈɔːɹd ɡˈeɪmz ðæt wɜːɹ ˈiːzi tə tˈiːtʃ tə nˈuː plˈeɪɚz."
+          "ipa": "/wi pækt bɔɹd ɡeɪmz ðæt wɝ ˈi.zi tə titʃ tə nu ˈpleɪ.ɚz/",
+          "ipa_original": "wiː pˈækt bˈɔːɹd ɡˈeɪmz ðæt wɜːɹ ˈiːzi tə tˈiːtʃ tə nˈuː plˈeɪɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈɔːɹd ɡˈeɪmz/"
+  "ipa": "/bɔɹd ɡeɪmz/",
+  "ipa_original": "/bˈɔːɹd ɡˈeɪmz/",
+  "ipa_accent": "en-US"
 }

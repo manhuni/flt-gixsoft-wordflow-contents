@@ -20,10 +20,14 @@
           "id": "ex_life_15_02",
           "sentence": "Watch for temporary road signs when driving past construction work.",
           "target": "road signs",
-          "ipa": "wˈɑːtʃ fɔːɹ tˈɛmpɚɹˌɛɹi ɹˈoʊd sˈaɪnz wɛn dɹˈaɪvɪŋ pˈæst kənstɹˈʌkʃən wˈɜːk."
+          "ipa": "/wɑtʃ fɚ ˈtɛm.pɚ.ˌɛ.ɹi ɹoʊd saɪnz wɛn ˈdɹaɪ.vɪŋ pæst kən.ˈstɹʌk.ʃən wɝk/",
+          "ipa_original": "wˈɑːtʃ fɔːɹ tˈɛmpɚɹˌɛɹi ɹˈoʊd sˈaɪnz wɛn dɹˈaɪvɪŋ pˈæst kənstɹˈʌkʃən wˈɜːk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈoʊd sˈaɪnz/"
+  "ipa": "/ɹoʊd saɪnz/",
+  "ipa_original": "/ɹˈoʊd sˈaɪnz/",
+  "ipa_accent": "en-US"
 }

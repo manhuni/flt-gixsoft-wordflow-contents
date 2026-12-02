@@ -20,16 +20,22 @@
           "id": "ex_life_02_01",
           "sentence": "The toddler held the edge of the sofa while learning to walk.",
           "target": "learning to walk",
-          "ipa": "ðə tˈɑːdlɚ hˈɛld ðɪ ˈɛdʒ ʌvðə sˈoʊfə wˌaɪl lˈɜːnɪŋ tə wˈɔːk."
+          "ipa": "/ðə ˈtɑd.lɚ hɛld ði ɛdʒ əv ðə ˈsoʊ.fə waɪl ˈlɝ.nɪŋ tə wɔk/",
+          "ipa_original": "ðə tˈɑːdlɚ hˈɛld ðɪ ˈɛdʒ ʌvðə sˈoʊfə wˌaɪl lˈɜːnɪŋ tə wˈɔːk.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_02_reading",
           "sentence": "At first, learning to walk happened with both hands on the sofa. Over the next few weeks, Leila began to move between pieces of furniture without looking down. One afternoon, she crossed the space to her brother before anyone had time to cheer.",
           "target": "learning to walk",
-          "ipa": "æt fˈɜːst, lˈɜːnɪŋ tə wˈɔːk hˈæpənd wɪð bˈoʊθ hˈændz ɔnðə sˈoʊfə. ˌoʊvɚ ðə nˈɛkst fjˈuː wˈiːks, lˈeɪlə bɪɡˈæn tə mˈuːv bᵻtwˌiːn pˈiːsᵻz ʌv fˈɜːnɪtʃɚ wɪðˌaʊt lˈʊkɪŋ dˈaʊn. wˈʌn ˌæftɚnˈuːn, ʃiː kɹˈɔst ðə spˈeɪs tə hɜː bɹˈʌðɚ bᵻfˌɔːɹ ˈɛnɪwˌʌn hæd tˈaɪm tə tʃˈɪɹ."
+          "ipa": "/ət fɝst ˈlɝ.nɪŋ tə wɔk ˈhæ.pənd wɪð boʊθ hændz ɑn ðə ˈsoʊ.fə ˈoʊ.vɚ ðə nɛkst fju wiks ˈli.lə bɪ.ˈɡæn tə muv bɪ.ˈtwin ˈpi.səz əv ˈfɝ.nɪ.tʃɚ wɪ.ˈθaʊt ˈlʊ.kɪŋ daʊn wʌn ˌæf.tɚ.ˈnun ʃi kɹɔst ðə speɪs tə hɝ ˈbɹʌ.ðɚ bɪ.ˈfɔɹ ˈɛ.ni.ˌwʌn hæd taɪm tə tʃɪɹ/",
+          "ipa_original": "æt fˈɜːst, lˈɜːnɪŋ tə wˈɔːk hˈæpənd wɪð bˈoʊθ hˈændz ɔnðə sˈoʊfə. ˌoʊvɚ ðə nˈɛkst fjˈuː wˈiːks, lˈeɪlə bɪɡˈæn tə mˈuːv bᵻtwˌiːn pˈiːsᵻz ʌv fˈɜːnɪtʃɚ wɪðˌaʊt lˈʊkɪŋ dˈaʊn. wˈʌn ˌæftɚnˈuːn, ʃiː kɹˈɔst ðə spˈeɪs tə hɜː bɹˈʌðɚ bᵻfˌɔːɹ ˈɛnɪwˌʌn hæd tˈaɪm tə tʃˈɪɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɜːnɪŋ tə wˈɔːk/"
+  "ipa": "/ˈlɝ.nɪŋ tu wɔk/",
+  "ipa_original": "/lˈɜːnɪŋ tə wˈɔːk/",
+  "ipa_accent": "en-US"
 }

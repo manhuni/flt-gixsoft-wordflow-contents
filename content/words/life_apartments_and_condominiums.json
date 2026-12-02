@@ -20,10 +20,14 @@
           "id": "ex_life_08_02",
           "sentence": "The guide to apartments and condominiums explains the difference between renting a unit and owning it.",
           "target": "apartments and condominiums",
-          "ipa": "ðə ɡˈaɪd tʊ ɐpˈɑːɹtmənts ænd kˌɑːndəmˈɪniəmz ɛksplˈeɪnz ðə dˈɪfɹəns bᵻtwˌiːn ɹˈɛntɪŋ ɐ jˈuːnɪt ænd ˈoʊnɪŋ ɪt."
+          "ipa": "/ðə ɡaɪd tə ə.ˈpɑɹt.mənts ənd ˌkɑn.də.ˈmɪ.ni.əmz ɪk.ˈspleɪnz ðə ˈdɪ.fɚ.əns bɪ.ˈtwin ˈɹɛn.tɪŋ ə ˈju.nət ənd ˈoʊ.nɪŋ ɪt/",
+          "ipa_original": "ðə ɡˈaɪd tʊ ɐpˈɑːɹtmənts ænd kˌɑːndəmˈɪniəmz ɛksplˈeɪnz ðə dˈɪfɹəns bᵻtwˌiːn ɹˈɛntɪŋ ɐ jˈuːnɪt ænd ˈoʊnɪŋ ɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɐpˈɑːɹtmənts ænd kˌɑːndəmˈɪniəmz/"
+  "ipa": "/ə.ˈpɑɹt.mənts ənd ˌkɑn.də.ˈmɪ.ni.əmz/",
+  "ipa_original": "/ɐpˈɑːɹtmənts ænd kˌɑːndəmˈɪniəmz/",
+  "ipa_accent": "en-US"
 }

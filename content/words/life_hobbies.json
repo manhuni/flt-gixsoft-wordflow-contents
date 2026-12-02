@@ -20,10 +20,14 @@
           "id": "ex_life_04_19",
           "sentence": "They discovered that collecting shells was one of their shared hobbies.",
           "target": "hobbies",
-          "ipa": "ðeɪ dɪskˈʌvɚd ðæt kəlˈɛktɪŋ ʃˈɛlz wʌz wˈʌn ʌv ðɛɹ ʃˈɛɹd hˈɑːbɪz."
+          "ipa": "/ðeɪ dɪ.ˈskʌ.vɚd ðæt kə.ˈlɛk.tɪŋ ʃɛlz wəz wʌn əv ðɛɹ ʃɛɹd ˈhɑ.biz/",
+          "ipa_original": "ðeɪ dɪskˈʌvɚd ðæt kəlˈɛktɪŋ ʃˈɛlz wʌz wˈʌn ʌv ðɛɹ ʃˈɛɹd hˈɑːbɪz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈɑːbɪz/"
+  "ipa": "/ˈhɑ.biz/",
+  "ipa_original": "/hˈɑːbɪz/",
+  "ipa_accent": "en-US"
 }

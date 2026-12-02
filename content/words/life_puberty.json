@@ -20,10 +20,14 @@
           "id": "ex_life_05_01",
           "sentence": "The teacher explained that the changes of puberty begin at different ages.",
           "target": "puberty",
-          "ipa": "ðə tˈiːtʃɚɹ ɛksplˈeɪnd ðætðə tʃˈeɪndʒᵻz ʌv pjˈuːbɚɾi bɪɡˈɪn æt dˈɪfɹənt ˈeɪdʒᵻz."
+          "ipa": "/ðə ˈti.tʃɚ ɪk.ˈspleɪnd ðæt ðə ˈtʃeɪn.dʒəz əv ˈpju.bɚ.ti bɪ.ˈɡɪn ət ˈdɪ.fɚ.ənt ˈeɪ.dʒəz/",
+          "ipa_original": "ðə tˈiːtʃɚɹ ɛksplˈeɪnd ðætðə tʃˈeɪndʒᵻz ʌv pjˈuːbɚɾi bɪɡˈɪn æt dˈɪfɹənt ˈeɪdʒᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pjˈuːbɚɾi/"
+  "ipa": "/ˈpju.bɚ.ti/",
+  "ipa_original": "/pjˈuːbɚɾi/",
+  "ipa_accent": "en-US"
 }

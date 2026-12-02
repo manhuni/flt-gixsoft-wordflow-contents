@@ -20,10 +20,14 @@
           "id": "ex_life_23_04",
           "sentence": "Local libraries lend equipment as well as books.",
           "target": "libraries",
-          "ipa": "lˈoʊkəl lˈaɪbɹɛɹiz lˈɛnd ɪkwˈɪpmənt æz wˈɛl æz bˈʊks."
+          "ipa": "/ˈloʊ.kəl ˈlaɪ.bɹɛ.ˌɹiz lɛnd ɪ.ˈkwɪp.mənt æz wɛl æz bʊks/",
+          "ipa_original": "lˈoʊkəl lˈaɪbɹɛɹiz lˈɛnd ɪkwˈɪpmənt æz wˈɛl æz bˈʊks.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈaɪbɹɛɹiz/"
+  "ipa": "/ˈlaɪ.bɹɛ.ˌɹiz/",
+  "ipa_original": "/lˈaɪbɹɛɹiz/",
+  "ipa_accent": "en-US"
 }

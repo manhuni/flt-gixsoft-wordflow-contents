@@ -20,10 +20,14 @@
           "id": "ex_life_23_19",
           "sentence": "The community garden depends on volunteer work to stay open in summer.",
           "target": "volunteer work",
-          "ipa": "ðə kəmjˈuːnᵻɾi ɡˈɑːɹdən dᵻpˈɛndz ˌɔn vˌɑːləntˈɪɹ wˈɜːk tə stˈeɪ ˈoʊpən ɪn sˈʌmɚ."
+          "ipa": "/ðə kə.ˈmju.nə.ti ˈɡɑɹ.dən dɪ.ˈpɛndz ɑn ˌvɑ.lən.ˈtɪɹ wɝk tə steɪ ˈoʊ.pən ɪn ˈsʌ.mɚ/",
+          "ipa_original": "ðə kəmjˈuːnᵻɾi ɡˈɑːɹdən dᵻpˈɛndz ˌɔn vˌɑːləntˈɪɹ wˈɜːk tə stˈeɪ ˈoʊpən ɪn sˈʌmɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/vˌɑːləntˈɪɹ wˈɜːk/"
+  "ipa": "/ˌvɑ.lən.ˈtɪɹ wɝk/",
+  "ipa_original": "/vˌɑːləntˈɪɹ wˈɜːk/",
+  "ipa_accent": "en-US"
 }

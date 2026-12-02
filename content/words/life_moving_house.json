@@ -20,10 +20,14 @@
           "id": "ex_life_08_22",
           "sentence": "When moving house, she labeled every box with the room it belonged in.",
           "target": "moving house",
-          "ipa": "wˌɛn mˈuːvɪŋ hˈaʊs, ʃiː lˈeɪbəld ˈɛvɹi bˈɑːks wɪððə ɹˈuːm ɪt bᵻlˈɔŋd ˈɪn."
+          "ipa": "/wɛn ˈmu.vɪŋ haʊs ʃi ˈleɪ.bəld ˈɛ.vɚ.i bɑks wɪð ðə ɹum ɪt bɪ.ˈlɔŋd ɪn/",
+          "ipa_original": "wˌɛn mˈuːvɪŋ hˈaʊs, ʃiː lˈeɪbəld ˈɛvɹi bˈɑːks wɪððə ɹˈuːm ɪt bᵻlˈɔŋd ˈɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈuːvɪŋ hˈaʊs/"
+  "ipa": "/ˈmu.vɪŋ haʊs/",
+  "ipa_original": "/mˈuːvɪŋ hˈaʊs/",
+  "ipa_accent": "en-US"
 }

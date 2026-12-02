@@ -3,7 +3,7 @@
   "text": "storage",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈstɔːrɪdʒ/",
+  "ipa": "/ˈstɔ.ɹədʒ/",
   "forms": [],
   "topic_ids": [
     "topic_technology"
@@ -22,16 +22,22 @@
           "sentence": "The photos take up a lot of storage.",
           "target": "storage",
           "cefr": "B1",
-          "ipa": "ðə fˈoʊɾoʊz tˈeɪk ˌʌp ɐ lˈɑːt ʌv stˈoːɹɪdʒ"
+          "ipa": "/ðə ˈfoʊ.ˌtoʊz teɪk ʌp ə lɑt əv ˈstɔ.ɹədʒ/",
+          "ipa_original": "ðə fˈoʊɾoʊz tˈeɪk ˌʌp ɐ lˈɑːt ʌv stˈoːɹɪdʒ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_storage_2",
           "sentence": "The tablet has no storage left for new games.",
           "target": "storage",
           "cefr": "B1",
-          "ipa": "ðə tˈæblət hɐz nˈoʊ stˈoːɹɪdʒ lˈɛft fɔːɹ nˈuː ɡˈeɪmz"
+          "ipa": "/ðə ˈtæ.blət hæz noʊ ˈstɔ.ɹədʒ lɛft fɚ nu ɡeɪmz/",
+          "ipa_original": "ðə tˈæblət hɐz nˈoʊ stˈoːɹɪdʒ lˈɛft fɔːɹ nˈuː ɡˈeɪmz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈstɔːrɪdʒ/",
+  "ipa_accent": "en-US"
 }

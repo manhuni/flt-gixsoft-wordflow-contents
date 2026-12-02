@@ -20,10 +20,14 @@
           "id": "ex_life_13_17",
           "sentence": "He called customer service to ask why his package had arrived damaged.",
           "target": "customer service",
-          "ipa": "hiː kˈɔːld kˈʌstəmɚ sˈɜːvɪs tʊ ˈæsk wˌaɪ hɪz pˈækɪdʒ hæd ɚɹˈaɪvd dˈæmɪdʒd."
+          "ipa": "/hi kɔld ˈkʌ.stə.mɚ ˈsɝ.vəs tə æsk waɪ hɪz ˈpæ.kədʒ hæd ɚ.ˈaɪvd ˈdæ.mədʒd/",
+          "ipa_original": "hiː kˈɔːld kˈʌstəmɚ sˈɜːvɪs tʊ ˈæsk wˌaɪ hɪz pˈækɪdʒ hæd ɚɹˈaɪvd dˈæmɪdʒd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈʌstəmɚ sˈɜːvɪs/"
+  "ipa": "/ˈkʌ.stə.mɚ ˈsɝ.vəs/",
+  "ipa_original": "/kˈʌstəmɚ sˈɜːvɪs/",
+  "ipa_accent": "en-US"
 }

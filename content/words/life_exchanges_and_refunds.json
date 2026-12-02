@@ -20,10 +20,14 @@
           "id": "ex_life_13_15",
           "sentence": "The sign on the receipt explains how the shop handles exchanges and refunds.",
           "target": "exchanges and refunds",
-          "ipa": "ðə sˈaɪn ɔnðə ɹᵻsˈiːt ɛksplˈeɪnz hˌaʊ ðə ʃˈɑːp hˈændəlz ɛkstʃˈeɪndʒᵻz ænd ɹᵻfˈʌndz."
+          "ipa": "/ðə saɪn ɑn ðə ɹɪ.ˈsit ɪk.ˈspleɪnz haʊ ðə ʃɑp ˈhæn.dəlz ɪks.ˈtʃeɪn.dʒəz ənd ɹɪ.ˈfʌndz/",
+          "ipa_original": "ðə sˈaɪn ɔnðə ɹᵻsˈiːt ɛksplˈeɪnz hˌaʊ ðə ʃˈɑːp hˈændəlz ɛkstʃˈeɪndʒᵻz ænd ɹᵻfˈʌndz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɛkstʃˈeɪndʒᵻz ænd ɹᵻfˈʌndz/"
+  "ipa": "/ɪks.ˈtʃeɪn.dʒəz ənd ɹɪ.ˈfʌndz/",
+  "ipa_original": "/ɛkstʃˈeɪndʒᵻz ænd ɹᵻfˈʌndz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_24_16",
           "sentence": "After losing a job, he made a budget for the next few months.",
           "target": "losing a job",
-          "ipa": "ˈæftɚ lˈuːzɪŋ ɐ dʒˈɑːb, hiː mˌeɪd ɐ bˈʌdʒɪt fɚðə nˈɛkst fjˈuː mˈʌnθs."
+          "ipa": "/ˈæf.tɚ ˈlu.zɪŋ ə dʒɑb hi meɪd ə ˈbʌ.dʒɪt fɚ ðə nɛkst fju mʌnθs/",
+          "ipa_original": "ˈæftɚ lˈuːzɪŋ ɐ dʒˈɑːb, hiː mˌeɪd ɐ bˈʌdʒɪt fɚðə nˈɛkst fjˈuː mˈʌnθs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈuːzɪŋ ɐ dʒˈɑːb/"
+  "ipa": "/ˈlu.zɪŋ ə dʒɑb/",
+  "ipa_original": "/lˈuːzɪŋ ɐ dʒˈɑːb/",
+  "ipa_accent": "en-US"
 }

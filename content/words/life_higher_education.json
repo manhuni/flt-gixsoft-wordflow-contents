@@ -20,10 +20,14 @@
           "id": "ex_life_06_04",
           "sentence": "The town offers higher education through a technical college and a university.",
           "target": "higher education",
-          "ipa": "ðə tˈaʊn ˈɔfɚz hˈaɪɚɹ ˌɛdʒuːkˈeɪʃən θɹuː ɐ tˈɛknɪkəl kˈɑːlɪdʒ ænd ɐ jˌuːnɪvˈɜːsᵻɾi."
+          "ipa": "/ðə taʊn ˈɔ.fɚz ˈhaɪ.ɚ ˌɛ.dʒə.ˈkeɪ.ʃən θɹu ə ˈtɛk.nɪ.kəl ˈkɑ.lɪdʒ ənd ə ˌju.nə.ˈvɝ.sə.ti/",
+          "ipa_original": "ðə tˈaʊn ˈɔfɚz hˈaɪɚɹ ˌɛdʒuːkˈeɪʃən θɹuː ɐ tˈɛknɪkəl kˈɑːlɪdʒ ænd ɐ jˌuːnɪvˈɜːsᵻɾi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈaɪɚɹ ˌɛdʒuːkˈeɪʃən/"
+  "ipa": "/ˈhaɪ.ɚ ˌɛ.dʒə.ˈkeɪ.ʃən/",
+  "ipa_original": "/hˈaɪɚɹ ˌɛdʒuːkˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

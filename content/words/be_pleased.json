@@ -3,7 +3,7 @@
   "text": "be pleased",
   "type": "PHRASE",
   "frequency": 350,
-  "ipa": "/bi pliːzd/",
+  "ipa": "/bi plizd/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "We were pleased with the way the team worked.",
           "target": "pleased",
           "cefr": "B1",
-          "ipa": "wiː wɜː plˈiːzd wɪððə wˈeɪ ðə tˈiːm wˈɜːkt"
+          "ipa": "/wi wɝ plizd wɪð ðə weɪ ðə tim wɝkt/",
+          "ipa_original": "wiː wɜː plˈiːzd wɪððə wˈeɪ ðə tˈiːm wˈɜːkt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bi pliːzd/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_16_23",
           "sentence": "For backpacking, she picked a small bag and packed clothes she could wash by hand.",
           "target": "backpacking",
-          "ipa": "fɔːɹ bˈækpækɪŋ, ʃiː pˈɪkt ɐ smˈɔːl bˈæɡ ænd pˈækt klˈoʊðz ʃiː kʊd wˈɑːʃ baɪ hˈænd."
+          "ipa": "/fɚ ˈbæk.ˌpæ.kɪŋ ʃi pɪkt ə smɔl bæɡ ənd pækt kloʊðz ʃi kʊd wɑʃ baɪ hænd/",
+          "ipa_original": "fɔːɹ bˈækpækɪŋ, ʃiː pˈɪkt ɐ smˈɔːl bˈæɡ ænd pˈækt klˈoʊðz ʃiː kʊd wˈɑːʃ baɪ hˈænd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈækpækɪŋ/"
+  "ipa": "/ˈbæk.ˌpæ.kɪŋ/",
+  "ipa_original": "/bˈækpækɪŋ/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "grateful",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈɡreɪtfl/",
+  "ipa": "/ˈɡɹeɪt.fəl/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,16 +22,22 @@
           "sentence": "I am grateful for all the help you gave me.",
           "target": "grateful",
           "cefr": "B1",
-          "ipa": "aɪɐm ɡɹˈeɪtfəl fɔːɹ ˈɔːl ðə hˈɛlp juː ɡˈeɪv mˌiː"
+          "ipa": "/aɪ æm ˈɡɹeɪt.fəl fɚ ɔl ðə hɛlp ju ɡeɪv mi/",
+          "ipa_original": "aɪɐm ɡɹˈeɪtfəl fɔːɹ ˈɔːl ðə hˈɛlp juː ɡˈeɪv mˌiː",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_grateful_2",
           "sentence": "She was grateful to her neighbour for the food.",
           "target": "grateful",
           "cefr": "B1",
-          "ipa": "ʃiː wʌz ɡɹˈeɪtfəl tə hɜː nˈeɪbɚ fɚðə fˈuːd"
+          "ipa": "/ʃi wəz ˈɡɹeɪt.fəl tə hɝ ˈneɪ.bɚ fɚ ðə fud/",
+          "ipa_original": "ʃiː wʌz ɡɹˈeɪtfəl tə hɜː nˈeɪbɚ fɚðə fˈuːd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɡreɪtfl/",
+  "ipa_accent": "en-US"
 }

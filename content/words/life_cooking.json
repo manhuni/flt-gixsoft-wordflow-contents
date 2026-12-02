@@ -20,10 +20,14 @@
           "id": "ex_life_08_15",
           "sentence": "Their son learned some basic cooking by helping prepare dinner.",
           "target": "cooking",
-          "ipa": "ðɛɹ sˈʌn lˈɜːnd sˌʌm bˈeɪsɪk kˈʊkɪŋ baɪ hˈɛlpɪŋ pɹɪpˈɛɹ dˈɪnɚ."
+          "ipa": "/ðɛɹ sʌn lɝnd sʌm ˈbeɪ.sɪk ˈkʊ.kɪŋ baɪ ˈhɛl.pɪŋ pɹi.ˈpɛɹ ˈdɪ.nɚ/",
+          "ipa_original": "ðɛɹ sˈʌn lˈɜːnd sˌʌm bˈeɪsɪk kˈʊkɪŋ baɪ hˈɛlpɪŋ pɹɪpˈɛɹ dˈɪnɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈʊkɪŋ/"
+  "ipa": "/ˈkʊ.kɪŋ/",
+  "ipa_original": "/kˈʊkɪŋ/",
+  "ipa_accent": "en-US"
 }

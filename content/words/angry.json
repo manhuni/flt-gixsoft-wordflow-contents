@@ -3,7 +3,7 @@
   "text": "angry",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ˈæŋɡri/",
+  "ipa": "/ˈæŋ.ɡɹi/",
   "forms": [
     "angrier",
     "angriest"
@@ -25,16 +25,22 @@
           "sentence": "My father was angry about the broken window.",
           "target": "angry",
           "cefr": "A2",
-          "ipa": "maɪ fˈɑːðɚ wʌz ˈæŋɡɹi ɐbˌaʊt ðə bɹˈoʊkən wˈɪndoʊ"
+          "ipa": "/maɪ ˈfɑ.ðɚ wəz ˈæŋ.ɡɹi ə.ˈbaʊt ðə ˈbɹoʊ.kən ˈwɪn.doʊ/",
+          "ipa_original": "maɪ fˈɑːðɚ wʌz ˈæŋɡɹi ɐbˌaʊt ðə bɹˈoʊkən wˈɪndoʊ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_angry_2",
           "sentence": "She got angry when nobody answered the phone.",
           "target": "angry",
           "cefr": "A2",
-          "ipa": "ʃiː ɡɑːt ˈæŋɡɹi wɛn nˈoʊbɑːdi ˈænsɚd ðə fˈoʊn"
+          "ipa": "/ʃi ɡɑt ˈæŋ.ɡɹi wɛn ˈnoʊ.ˌbɑ.ˌdi ˈæn.sɚd ðə foʊn/",
+          "ipa_original": "ʃiː ɡɑːt ˈæŋɡɹi wɛn nˈoʊbɑːdi ˈænsɚd ðə fˈoʊn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈæŋɡri/",
+  "ipa_accent": "en-US"
 }

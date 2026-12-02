@@ -20,10 +20,14 @@
           "id": "ex_life_04_11",
           "sentence": "The school moved two examinations because the hall would be used for a concert.",
           "target": "examinations",
-          "ipa": "ðə skˈuːl mˈuːvd tˈuː ɛɡzˌæmᵻnˈeɪʃənz bɪkˈʌz ðə hˈɔːl wʊd biː jˈuːzd fɚɹə kˈɑːnsɚt."
+          "ipa": "/ðə skul muvd tu ɪɡ.ˌzæ.mə.ˈneɪ.ʃənz bɪ.ˈkɔz ðə hɔl wʊd bi juzd fɚ ə ˈkɑn.sɚt/",
+          "ipa_original": "ðə skˈuːl mˈuːvd tˈuː ɛɡzˌæmᵻnˈeɪʃənz bɪkˈʌz ðə hˈɔːl wʊd biː jˈuːzd fɚɹə kˈɑːnsɚt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɛɡzˌæmᵻnˈeɪʃənz/"
+  "ipa": "/ɪɡ.ˌzæ.mə.ˈneɪ.ʃənz/",
+  "ipa_original": "/ɛɡzˌæmᵻnˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

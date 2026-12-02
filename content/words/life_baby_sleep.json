@@ -20,10 +20,14 @@
           "id": "ex_life_01_13",
           "sentence": "The grandparents lowered their voices to avoid interrupting baby sleep.",
           "target": "baby sleep",
-          "ipa": "ðə ɡɹˈændpɛɹənts lˈoʊɚd ðɛɹ vˈɔɪsᵻz tʊ ɐvˈɔɪd ˌɪntɚɹˈʌptɪŋ bˈeɪbi slˈiːp."
+          "ipa": "/ðə ˈɡɹænd.ˌpɛ.ɹənts ˈloʊ.ɚd ðɛɹ ˈvɔɪ.səz tə ə.ˈvɔɪd ˌɪn.tɚ.ˈʌp.tɪŋ ˈbeɪ.bi slip/",
+          "ipa_original": "ðə ɡɹˈændpɛɹənts lˈoʊɚd ðɛɹ vˈɔɪsᵻz tʊ ɐvˈɔɪd ˌɪntɚɹˈʌptɪŋ bˈeɪbi slˈiːp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi slˈiːp/"
+  "ipa": "/ˈbeɪ.bi slip/",
+  "ipa_original": "/bˈeɪbi slˈiːp/",
+  "ipa_accent": "en-US"
 }

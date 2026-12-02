@@ -23,24 +23,32 @@
           "sentence": "I wrote an outline before starting the essay.",
           "target": "outline",
           "cefr": "B1",
-          "ipa": "aɪ ɹˈoʊt ɐn ˈaʊtlaɪn bᵻfˌoːɹ stˈɑːɹɾɪŋ ðɪ ˈɛseɪ"
+          "ipa": "/aɪ ɹoʊt ən ˈaʊt.ˌlaɪn bɪ.ˈfɔɹ ˈstɑɹ.tɪŋ ði ɛ.ˈseɪ/",
+          "ipa_original": "aɪ ɹˈoʊt ɐn ˈaʊtlaɪn bᵻfˌoːɹ stˈɑːɹɾɪŋ ðɪ ˈɛseɪ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_outline_1_2",
           "sentence": "The outline shows what each section will cover.",
           "target": "outline",
           "cefr": "B1",
-          "ipa": "ðɪ ˈaʊtlaɪn ʃˈoʊz wʌt ˈiːtʃ sˈɛkʃən wɪl kˈʌvɚ"
+          "ipa": "/ði ˈaʊt.ˌlaɪn ʃoʊz wʌt itʃ ˈsɛk.ʃən wɪl ˈkʌ.vɚ/",
+          "ipa_original": "ðɪ ˈaʊtlaɪn ʃˈoʊz wʌt ˈiːtʃ sˈɛkʃən wɪl kˈʌvɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_outline_11",
           "sentence": "Writing guide: Make an outline after reading the assignment question. Put your main answer at the top, then write a short heading for each point you need to explain.\n\nUnder each heading, add an example or a source. If two headings make the same point, combine them before writing a draft.",
           "target": "outline",
           "cefr": "B1",
-          "ipa": "ɹˈaɪɾɪŋ ɡˈaɪd mˌeɪk ɐn ˈaʊtlaɪn ˈæftɚ ɹˈiːdɪŋ ðɪ ɐsˈaɪnmənt kwˈɛstʃən pˌʊt jʊɹ mˈeɪn ˈænsɚɹ æt ðə tˈɑːp ðˈɛn ɹˈaɪt ɐ ʃˈɔːɹt hˈɛdɪŋ fɔːɹ ˈiːtʃ pˈɔɪnt juː nˈiːd tʊ ɛksplˈeɪn\n\nˌʌndɚɹ ˈiːtʃ hˈɛdɪŋ ˈæd ɐn ɛɡzˈæmpəl ɔːɹ ɐ sˈoːɹs ɪf tˈuː hˈɛdɪŋz mˌeɪk ðə sˈeɪm pˈɔɪnt kəmbˈaɪn ðˌɛm bᵻfˌoːɹ ɹˈaɪɾɪŋ ɐ dɹˈæft"
+          "ipa": "/ˈɹaɪ.tɪŋ ɡaɪd meɪk ən ˈaʊt.ˌlaɪn ˈæf.tɚ ˈɹi.dɪŋ ði ə.ˈsaɪn.mənt ˈkwɛs.tʃən pʊt jɔɹ meɪn ˈæn.sɚ ət ðə tɑp ðɛn ɹaɪt ə ʃɔɹt ˈhɛ.dɪŋ fɚ itʃ pɔɪnt ju nid tə ɪk.ˈspleɪn ˈʌn.dɚ itʃ ˈhɛ.dɪŋ æd ən ɪɡ.ˈzæm.pəl ɔɹ ə sɔɹs ɪf tu ˈhɛ.dɪŋz meɪk ðə seɪm pɔɪnt ˈkɑm.baɪn ðɛm bɪ.ˈfɔɹ ˈɹaɪ.tɪŋ ə dɹæft/",
+          "ipa_original": "ɹˈaɪɾɪŋ ɡˈaɪd mˌeɪk ɐn ˈaʊtlaɪn ˈæftɚ ɹˈiːdɪŋ ðɪ ɐsˈaɪnmənt kwˈɛstʃən pˌʊt jʊɹ mˈeɪn ˈænsɚɹ æt ðə tˈɑːp ðˈɛn ɹˈaɪt ɐ ʃˈɔːɹt hˈɛdɪŋ fɔːɹ ˈiːtʃ pˈɔɪnt juː nˈiːd tʊ ɛksplˈeɪn\n\nˌʌndɚɹ ˈiːtʃ hˈɛdɪŋ ˈæd ɐn ɛɡzˈæmpəl ɔːɹ ɐ sˈoːɹs ɪf tˈuː hˈɛdɪŋz mˌeɪk ðə sˈeɪm pˈɔɪnt kəmbˈaɪn ðˌɛm bᵻfˌoːɹ ɹˈaɪɾɪŋ ɐ dɹˈæft",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈaʊtlaɪn/"
+  "ipa": "/ˈaʊt.ˌlaɪn/",
+  "ipa_original": "/ˈaʊtlaɪn/",
+  "ipa_accent": "en-US"
 }

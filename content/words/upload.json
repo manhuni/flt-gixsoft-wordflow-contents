@@ -3,7 +3,7 @@
   "text": "upload",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈʌploʊd/",
+  "ipa": "/ˈʌ.ˌploʊd/",
   "forms": [
     "uploads",
     "uploaded",
@@ -26,16 +26,22 @@
           "sentence": "Upload the photo and send the link.",
           "target": "Upload",
           "cefr": "B1",
-          "ipa": "ˈʌploʊd ðə fˈoʊɾoʊ ænd sˈɛnd ðə lˈɪŋk"
+          "ipa": "/ˈʌ.ˌploʊd ðə ˈfoʊ.ˌtoʊ ənd sɛnd ðə lɪŋk/",
+          "ipa_original": "ˈʌploʊd ðə fˈoʊɾoʊ ænd sˈɛnd ðə lˈɪŋk",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_upload_2",
           "sentence": "The upload finished after ten minutes.",
           "target": "upload",
           "cefr": "B1",
-          "ipa": "ðɪ ˈʌploʊd fˈɪnɪʃt ˈæftɚ tˈɛn mˈɪnɪts"
+          "ipa": "/ði ˈʌ.ˌploʊd ˈfɪ.nɪʃt ˈæf.tɚ tɛn ˈmɪ.nəts/",
+          "ipa_original": "ðɪ ˈʌploʊd fˈɪnɪʃt ˈæftɚ tˈɛn mˈɪnɪts",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈʌploʊd/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_09_04",
           "sentence": "The restaurant received fresh seafood from the harbor every morning.",
           "target": "seafood",
-          "ipa": "ðə ɹˈɛstɹɑːnt ɹᵻsˈiːvd fɹˈɛʃ sˈiːfuːd fɹʌmðə hˈɑːɹbɚɹ ˈɛvɹi mˈɔːɹnɪŋ."
+          "ipa": "/ðə ˈɹɛ.stɚ.ˌɑnt ɹə.ˈsivd fɹɛʃ ˈsi.ˌfud fɹʌm ðə ˈhɑɹ.bɚ ˈɛ.vɚ.i ˈmɔɹ.nɪŋ/",
+          "ipa_original": "ðə ɹˈɛstɹɑːnt ɹᵻsˈiːvd fɹˈɛʃ sˈiːfuːd fɹʌmðə hˈɑːɹbɚɹ ˈɛvɹi mˈɔːɹnɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈiːfuːd/"
+  "ipa": "/ˈsi.ˌfud/",
+  "ipa_original": "/sˈiːfuːd/",
+  "ipa_accent": "en-US"
 }

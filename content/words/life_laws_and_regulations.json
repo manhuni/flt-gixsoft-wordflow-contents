@@ -20,10 +20,14 @@
           "id": "ex_life_21_01",
           "sentence": "Businesses should check which laws and regulations apply before opening a new shop.",
           "target": "laws and regulations",
-          "ipa": "bˈɪznəsᵻz ʃˌʊd tʃˈɛk wˌɪtʃ lˈɔːz ænd ɹˌɛɡjʊlˈeɪʃənz ɐplˈaɪ bᵻfˌɔːɹ ˈoʊpənɪŋ ɐ nˈuː ʃˈɑːp."
+          "ipa": "/ˈbɪz.nə.səz ʃʊd tʃɛk wɪtʃ lɔz ənd ˌɹɛɡ.jə.ˈleɪ.ʃənz ə.ˈplaɪ bɪ.ˈfɔɹ ˈoʊ.pə.nɪŋ ə nu ʃɑp/",
+          "ipa_original": "bˈɪznəsᵻz ʃˌʊd tʃˈɛk wˌɪtʃ lˈɔːz ænd ɹˌɛɡjʊlˈeɪʃənz ɐplˈaɪ bᵻfˌɔːɹ ˈoʊpənɪŋ ɐ nˈuː ʃˈɑːp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɔːz ænd ɹˌɛɡjʊlˈeɪʃənz/"
+  "ipa": "/lɔz ənd ˌɹɛɡ.jə.ˈleɪ.ʃənz/",
+  "ipa_original": "/lˈɔːz ænd ɹˌɛɡjʊlˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

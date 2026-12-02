@@ -20,10 +20,14 @@
           "id": "ex_life_03_16",
           "sentence": "Taking turns in a group game helped them build social skills.",
           "target": "social skills",
-          "ipa": "tˈeɪkɪŋ tˈɜːnz ɪn ɐ ɡɹˈuːp ɡˈeɪm hˈɛlpt ðˌɛm bˈɪld sˈoʊʃəl skˈɪlz."
+          "ipa": "/ˈteɪ.kɪŋ tɝnz ɪn ə ɡɹup ɡeɪm hɛlpt ðɛm bɪld ˈsoʊ.ʃəl skɪlz/",
+          "ipa_original": "tˈeɪkɪŋ tˈɜːnz ɪn ɐ ɡɹˈuːp ɡˈeɪm hˈɛlpt ðˌɛm bˈɪld sˈoʊʃəl skˈɪlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈoʊʃəl skˈɪlz/"
+  "ipa": "/ˈsoʊ.ʃəl skɪlz/",
+  "ipa_original": "/sˈoʊʃəl skˈɪlz/",
+  "ipa_accent": "en-US"
 }

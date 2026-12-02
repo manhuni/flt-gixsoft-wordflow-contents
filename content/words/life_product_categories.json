@@ -20,10 +20,14 @@
           "id": "ex_life_13_07",
           "sentence": "The store arranges its product categories by what shoppers are most likely to look for together.",
           "target": "product categories",
-          "ipa": "ðə stˈɔːɹ ɚɹˈeɪndʒᵻz ɪts pɹˈɑːdʌkt kˈæɾɪɡɚɹiz baɪ wʌt ʃˈɑːpɚz ɑːɹ mˈoʊst lˈaɪkli tə lˈʊk fɔːɹ təɡˈɛðɚ."
+          "ipa": "/ðə stɔɹ ɚ.ˈeɪn.dʒɪz ɪts ˈpɹɑ.dəkt ˈkæ.tə.ˌɡɔ.ɹiz baɪ wʌt ˈʃɑ.pɚz ɑɹ moʊst ˈlaɪ.kli tə lʊk fɚ tə.ˈɡɛ.ðɚ/",
+          "ipa_original": "ðə stˈɔːɹ ɚɹˈeɪndʒᵻz ɪts pɹˈɑːdʌkt kˈæɾɪɡɚɹiz baɪ wʌt ʃˈɑːpɚz ɑːɹ mˈoʊst lˈaɪkli tə lˈʊk fɔːɹ təɡˈɛðɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈɑːdʌkt kˈæɾɪɡɚɹiz/"
+  "ipa": "/ˈpɹɑ.dəkt ˈkæ.tə.ˌɡɔ.ɹiz/",
+  "ipa_original": "/pɹˈɑːdʌkt kˈæɾɪɡɚɹiz/",
+  "ipa_accent": "en-US"
 }

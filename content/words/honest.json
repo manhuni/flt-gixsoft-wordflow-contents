@@ -3,7 +3,7 @@
   "text": "honest",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈɑːnɪst/",
+  "ipa": "/ˈɑ.nəst/",
   "forms": [
     "honest"
   ],
@@ -24,16 +24,22 @@
           "sentence": "To be honest, I did not like the film.",
           "target": "honest",
           "cefr": "A2",
-          "ipa": "təbi ˈɑːnɪst aɪ dɪdnˌɑːt lˈaɪk ðə fˈɪlm"
+          "ipa": "/tə bi ˈɑ.nəst aɪ dɪd nɑt laɪk ðə fɪlm/",
+          "ipa_original": "təbi ˈɑːnɪst aɪ dɪdnˌɑːt lˈaɪk ðə fˈɪlm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_honest_2",
           "sentence": "An honest answer is better than a nice one.",
           "target": "honest",
           "cefr": "A2",
-          "ipa": "ɐn ˈɑːnɪst ˈænsɚɹ ɪz bˈɛɾɚ ðˌænə nˈaɪs wˌʌn"
+          "ipa": "/ən ˈɑ.nəst ˈæn.sɚ ɪz ˈbɛ.tɚ ðæn ə naɪs wʌn/",
+          "ipa_original": "ɐn ˈɑːnɪst ˈænsɚɹ ɪz bˈɛɾɚ ðˌænə nˈaɪs wˌʌn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɑːnɪst/",
+  "ipa_accent": "en-US"
 }

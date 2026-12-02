@@ -20,10 +20,14 @@
           "id": "ex_life_04_16",
           "sentence": "The pair developed close friendships while working together on the class garden.",
           "target": "friendships",
-          "ipa": "ðə pˈɛɹ dɪvˈɛləpt klˈoʊs fɹˈɛndʃɪps wˌaɪl wˈɜːkɪŋ təɡˌɛðɚɹ ɔnðə klˈæs ɡˈɑːɹdən."
+          "ipa": "/ðə pɛɹ dɪ.ˈvɛ.ləpt kloʊs ˈfɹɛnd.ʃɪps waɪl ˈwɝ.kɪŋ tə.ˈɡɛ.ðɚ ɑn ðə klæs ˈɡɑɹ.dən/",
+          "ipa_original": "ðə pˈɛɹ dɪvˈɛləpt klˈoʊs fɹˈɛndʃɪps wˌaɪl wˈɜːkɪŋ təɡˌɛðɚɹ ɔnðə klˈæs ɡˈɑːɹdən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fɹˈɛndʃɪps/"
+  "ipa": "/ˈfɹɛnd.ʃɪps/",
+  "ipa_original": "/fɹˈɛndʃɪps/",
+  "ipa_accent": "en-US"
 }

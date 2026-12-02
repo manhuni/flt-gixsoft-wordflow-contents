@@ -20,10 +20,14 @@
           "id": "ex_life_07_25",
           "sentence": "Their photo albums preserve family memories that would otherwise be forgotten.",
           "target": "family memories",
-          "ipa": "ðɛɹ fˈoʊɾoʊ ˈælbəmz pɹɪzˈɜːv fˈæmɪli mˈɛmɚɹiz ðæt wʊd ˈʌðɚwˌaɪz biː fɚɡˈɑːʔn̩."
+          "ipa": "/ðɛɹ ˈfoʊ.ˌtoʊ ˈæl.bəmz pɹə.ˈzɝv ˈfæ.mə.li ˈmɛ.mɚ.iz ðæt wʊd ˈʌ.ðɚ.ˌwaɪz bi fɚ.ˈɡɑ.tən/",
+          "ipa_original": "ðɛɹ fˈoʊɾoʊ ˈælbəmz pɹɪzˈɜːv fˈæmɪli mˈɛmɚɹiz ðæt wʊd ˈʌðɚwˌaɪz biː fɚɡˈɑːʔn̩.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli mˈɛmɚɹiz/"
+  "ipa": "/ˈfæ.mə.li ˈmɛ.mɚ.iz/",
+  "ipa_original": "/fˈæmɪli mˈɛmɚɹiz/",
+  "ipa_accent": "en-US"
 }

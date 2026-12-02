@@ -3,7 +3,7 @@
   "text": "privacy",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/ˈpraɪvəsi/",
+  "ipa": "/ˈpɹaɪ.və.si/",
   "forms": [],
   "topic_ids": [
     "topic_technology"
@@ -22,16 +22,22 @@
           "sentence": "The app asks about privacy before it starts.",
           "target": "privacy",
           "cefr": "B1",
-          "ipa": "ðɪ ˈæp ˈæsks ɐbˌaʊt pɹˈaɪvəsi bᵻfˌoːɹ ɪt stˈɑːɹts"
+          "ipa": "/ði æp æsks ə.ˈbaʊt ˈpɹaɪ.və.si bɪ.ˈfɔɹ ɪt stɑɹts/",
+          "ipa_original": "ðɪ ˈæp ˈæsks ɐbˌaʊt pɹˈaɪvəsi bᵻfˌoːɹ ɪt stˈɑːɹts",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_privacy_2",
           "sentence": "You can use the site without giving up any privacy.",
           "target": "privacy",
           "cefr": "B1",
-          "ipa": "juː kæn jˈuːz ðə sˈaɪt wɪðˌaʊt ɡˈɪvɪŋ ˌʌp ˌɛni pɹˈaɪvəsi"
+          "ipa": "/ju kən juz ðə saɪt wɪ.ˈθaʊt ˈɡɪ.vɪŋ ʌp ˈɛ.ni ˈpɹaɪ.və.si/",
+          "ipa_original": "juː kæn jˈuːz ðə sˈaɪt wɪðˌaʊt ɡˈɪvɪŋ ˌʌp ˌɛni pɹˈaɪvəsi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈpraɪvəsi/",
+  "ipa_accent": "en-US"
 }

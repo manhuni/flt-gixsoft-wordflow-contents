@@ -3,7 +3,7 @@
   "text": "recipe",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈrɛsəpi/",
+  "ipa": "/ˈɹɛ.sə.pi/",
   "forms": [
     "recipes"
   ],
@@ -24,16 +24,22 @@
           "sentence": "This recipe needs only four things.",
           "target": "recipe",
           "cefr": "B1",
-          "ipa": "ðɪs ɹˈɛsᵻpˌiː nˈiːdz ˈoʊnli fˈoːɹ θˈɪŋz"
+          "ipa": "/ðɪs ˈɹɛ.sə.pi nidz ˈoʊn.li fɔɹ θɪŋz/",
+          "ipa_original": "ðɪs ɹˈɛsᵻpˌiː nˈiːdz ˈoʊnli fˈoːɹ θˈɪŋz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_recipe_2",
           "sentence": "She found the recipe on a cooking site.",
           "target": "recipe",
           "cefr": "B1",
-          "ipa": "ʃiː fˈaʊnd ðə ɹˈɛsᵻpˌiː ˌɔn ɐ kˈʊkɪŋ sˈaɪt"
+          "ipa": "/ʃi faʊnd ðə ˈɹɛ.sə.pi ɑn ə ˈkʊ.kɪŋ saɪt/",
+          "ipa_original": "ʃiː fˈaʊnd ðə ɹˈɛsᵻpˌiː ˌɔn ɐ kˈʊkɪŋ sˈaɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈrɛsəpi/",
+  "ipa_accent": "en-US"
 }

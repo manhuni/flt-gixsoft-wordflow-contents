@@ -20,10 +20,14 @@
           "id": "ex_life_10_03",
           "sentence": "We used a model of a hand to study bones and muscles.",
           "target": "bones and muscles",
-          "ipa": "wiː jˈuːzd ɐ mˈɑːdəl əvə hˈænd tə stˈʌdi bˈoʊnz ænd mˈʌsəlz."
+          "ipa": "/wi juzd ə ˈmɑ.dəl əv ə hænd tə ˈstʌ.di boʊnz ənd ˈmʌ.səlz/",
+          "ipa_original": "wiː jˈuːzd ɐ mˈɑːdəl əvə hˈænd tə stˈʌdi bˈoʊnz ænd mˈʌsəlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈoʊnz ænd mˈʌsəlz/"
+  "ipa": "/boʊnz ənd ˈmʌ.səlz/",
+  "ipa_original": "/bˈoʊnz ænd mˈʌsəlz/",
+  "ipa_accent": "en-US"
 }

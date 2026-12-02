@@ -20,10 +20,14 @@
           "id": "ex_life_06_18",
           "sentence": "A list of inexpensive recipes helped with cooking for yourself between classes.",
           "target": "cooking for yourself",
-          "ipa": "ɐ lˈɪst ʌv ˌɪnɛkspˈɛnsɪv ɹˈɛsᵻpˌiːz hˈɛlpt wɪð kˈʊkɪŋ fɔːɹ jɔːɹsˈɛlf bᵻtwˌiːn klˈæsᵻz."
+          "ipa": "/ə lɪst əv ˌɪ.nɪk.ˈspɛn.sɪv ˈɹɛ.sə.piz hɛlpt wɪð ˈkʊ.kɪŋ fɚ jɚ.ˈsɛlf bɪ.ˈtwin ˈklæ.səz/",
+          "ipa_original": "ɐ lˈɪst ʌv ˌɪnɛkspˈɛnsɪv ɹˈɛsᵻpˌiːz hˈɛlpt wɪð kˈʊkɪŋ fɔːɹ jɔːɹsˈɛlf bᵻtwˌiːn klˈæsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈʊkɪŋ fɔːɹ jɔːɹsˈɛlf/"
+  "ipa": "/ˈkʊ.kɪŋ fɔɹ jɚ.ˈsɛlf/",
+  "ipa_original": "/kˈʊkɪŋ fɔːɹ jɔːɹsˈɛlf/",
+  "ipa_accent": "en-US"
 }

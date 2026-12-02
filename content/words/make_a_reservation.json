@@ -3,7 +3,7 @@
   "text": "make a reservation",
   "type": "PHRASE",
   "frequency": 350,
-  "ipa": "/meɪk ə ˌrɛzərˈveɪʃn/",
+  "ipa": "/meɪk ə ˌɹɛ.zɚ.ˈveɪ.ʃən/",
   "forms": [],
   "topic_ids": [
     "topic_travel"
@@ -22,9 +22,13 @@
           "sentence": "Call the hotel to make a reservation.",
           "target": "make a reservation",
           "cefr": "B1",
-          "ipa": "kˈɔːl ðə hoʊtˈɛl tə mˌeɪk ɐ ɹˌɛzɚvˈeɪʃən"
+          "ipa": "/kɔl ðə hoʊ.ˈtɛl tə meɪk ə ˌɹɛ.zɚ.ˈveɪ.ʃən/",
+          "ipa_original": "kˈɔːl ðə hoʊtˈɛl tə mˌeɪk ɐ ɹˌɛzɚvˈeɪʃən",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/meɪk ə ˌrɛzərˈveɪʃn/",
+  "ipa_accent": "en-US"
 }

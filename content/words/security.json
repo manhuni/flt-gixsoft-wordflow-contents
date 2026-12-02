@@ -3,7 +3,7 @@
   "text": "security",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/sɪˈkjʊrəti/",
+  "ipa": "/sɪ.ˈkjʊ.ɹə.ti/",
   "forms": [],
   "topic_ids": [
     "topic_technology"
@@ -22,16 +22,22 @@
           "sentence": "Security at the bank is very tight.",
           "target": "Security",
           "cefr": "B1",
-          "ipa": "sᵻkjˈʊɹɹᵻɾi æt ðə bˈæŋk ɪz vˈɛɹi tˈaɪt"
+          "ipa": "/sɪ.ˈkjʊ.ɹə.ti ət ðə bæŋk ɪz ˈvɛ.ɹi taɪt/",
+          "ipa_original": "sᵻkjˈʊɹɹᵻɾi æt ðə bˈæŋk ɪz vˈɛɹi tˈaɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_security_2",
           "sentence": "The password is the first line of security.",
           "target": "security",
           "cefr": "B1",
-          "ipa": "ðə pˈæswɜːd ɪz ðə fˈɜːst lˈaɪn ʌv sᵻkjˈʊɹɹᵻɾi"
+          "ipa": "/ðə ˈpæ.ˌswɝd ɪz ðə fɝst laɪn əv sɪ.ˈkjʊ.ɹə.ti/",
+          "ipa_original": "ðə pˈæswɜːd ɪz ðə fˈɜːst lˈaɪn ʌv sᵻkjˈʊɹɹᵻɾi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/sɪˈkjʊrəti/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_17_19",
           "sentence": "The bank warns customers about online scams that ask for an urgent transfer.",
           "target": "online scams",
-          "ipa": "ðə bˈæŋk wˈɔːɹnz kˈʌstəmɚz ɐbˌaʊt ˈɑːnlaɪn skˈæmz ðæt ˈæsk fɚɹən ˈɜːdʒənt tɹˈænsfɜː."
+          "ipa": "/ðə bæŋk wɔɹnz ˈkʌ.stə.mɚz ə.ˈbaʊt ˈɔn.ˌlaɪn skæmz ðæt æsk fɚ ən ˈɝ.dʒənt tɹæns.ˈfɝ/",
+          "ipa_original": "ðə bˈæŋk wˈɔːɹnz kˈʌstəmɚz ɐbˌaʊt ˈɑːnlaɪn skˈæmz ðæt ˈæsk fɚɹən ˈɜːdʒənt tɹˈænsfɜː.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːnlaɪn skˈæmz/"
+  "ipa": "/ˈɔn.ˌlaɪn skæmz/",
+  "ipa_original": "/ˈɑːnlaɪn skˈæmz/",
+  "ipa_accent": "en-US"
 }

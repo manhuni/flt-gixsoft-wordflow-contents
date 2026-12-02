@@ -3,7 +3,7 @@
   "text": "airport",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ˈɛrpɔːrt/",
+  "ipa": "/ˈɛɹ.ˌpɔɹt/",
   "forms": [
     "airports"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The airport is forty minutes from the city.",
           "target": "airport",
           "cefr": "A2",
-          "ipa": "ðɪ ˈɛɹpoːɹt ɪz fˈɔːɹɾi mˈɪnɪts fɹʌmðə sˈɪɾi"
+          "ipa": "/ði ˈɛɹ.ˌpɔɹt ɪz ˈfɔɹ.ti ˈmɪ.nəts fɹʌm ðə ˈsɪ.ti/",
+          "ipa_original": "ðɪ ˈɛɹpoːɹt ɪz fˈɔːɹɾi mˈɪnɪts fɹʌmðə sˈɪɾi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_airport_2",
           "sentence": "We waited at the airport for three hours.",
           "target": "airport",
           "cefr": "A2",
-          "ipa": "wiː wˈeɪɾᵻd æt ðɪ ˈɛɹpoːɹt fɔːɹ θɹˈiː ˈaʊɚz"
+          "ipa": "/wi ˈweɪ.tɪd ət ði ˈɛɹ.ˌpɔɹt fɚ θɹi ˈaʊ.ɚz/",
+          "ipa_original": "wiː wˈeɪɾᵻd æt ðɪ ˈɛɹpoːɹt fɔːɹ θɹˈiː ˈaʊɚz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɛrpɔːrt/",
+  "ipa_accent": "en-US"
 }

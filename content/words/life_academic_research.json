@@ -20,10 +20,14 @@
           "id": "ex_life_06_05",
           "sentence": "The workshop on academic research showed students how to credit the authors they cite.",
           "target": "academic research",
-          "ipa": "ðə wˈɜːkʃɑːp ˌɔn ˌækədˈɛmɪk ɹᵻsˈɜːtʃ ʃˈoʊd stˈuːdənts hˌaʊ tə kɹˈɛdɪt ðɪ ˈɔːθɚz ðeɪ sˈaɪt."
+          "ipa": "/ðə ˈwɝk.ˌʃɑp ɑn ˌæ.kə.ˈdɛ.mɪk ɹi.ˈsɝtʃ ʃoʊd ˈstu.dənts haʊ tə ˈkɹɛ.dət ði ˈɔ.θɚz ðeɪ saɪt/",
+          "ipa_original": "ðə wˈɜːkʃɑːp ˌɔn ˌækədˈɛmɪk ɹᵻsˈɜːtʃ ʃˈoʊd stˈuːdənts hˌaʊ tə kɹˈɛdɪt ðɪ ˈɔːθɚz ðeɪ sˈaɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌækədˈɛmɪk ɹᵻsˈɜːtʃ/"
+  "ipa": "/ˌæ.kə.ˈdɛ.mɪk ɹi.ˈsɝtʃ/",
+  "ipa_original": "/ˌækədˈɛmɪk ɹᵻsˈɜːtʃ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_22_25",
           "sentence": "Our guide to gym and fitness suggests starting with exercises you can repeat comfortably.",
           "target": "gym and fitness",
-          "ipa": "ˌaʊɚ ɡˈaɪd tə dʒˈɪm ænd fˈɪtnəs sədʒˈɛsts stˈɑːɹɾɪŋ wɪð ˈɛksɚsˌaɪzᵻz juː kæn ɹᵻpˈiːt kˈʌmftəbli."
+          "ipa": "/ˈaʊ.ɚ ɡaɪd tə dʒɪm ənd ˈfɪt.nəs sə.ˈdʒɛsts ˈstɑɹ.tɪŋ wɪð ˈɛk.sɚ.ˌsaɪ.zəz ju kən ɹɪ.ˈpit ˈkʌm.fɚ.tə.bli/",
+          "ipa_original": "ˌaʊɚ ɡˈaɪd tə dʒˈɪm ænd fˈɪtnəs sədʒˈɛsts stˈɑːɹɾɪŋ wɪð ˈɛksɚsˌaɪzᵻz juː kæn ɹᵻpˈiːt kˈʌmftəbli.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dʒˈɪm ænd fˈɪtnəs/"
+  "ipa": "/dʒɪm ənd ˈfɪt.nəs/",
+  "ipa_original": "/dʒˈɪm ænd fˈɪtnəs/",
+  "ipa_accent": "en-US"
 }

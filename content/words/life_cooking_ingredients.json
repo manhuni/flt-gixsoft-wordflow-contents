@@ -20,10 +20,14 @@
           "id": "ex_life_09_09",
           "sentence": "Before starting, she put the cooking ingredients on the counter in the order she needed them.",
           "target": "cooking ingredients",
-          "ipa": "bᵻfˌɔːɹ stˈɑːɹɾɪŋ, ʃiː pˌʊt ðə kˈʊkɪŋ ɪŋɡɹˈiːdiənts ɔnðə kˈaʊntɚɹ ɪnðɪ ˈɔːɹdɚ ʃiː nˈiːdᵻd ðˌɛm."
+          "ipa": "/bɪ.ˈfɔɹ ˈstɑɹ.tɪŋ ʃi pʊt ðə ˈkʊ.kɪŋ ˌɪn.ˈɡɹi.di.ənts ɑn ðə ˈkaʊn.tɚ ɪn ði ˈɔɹ.dɚ ʃi ˈni.dəd ðɛm/",
+          "ipa_original": "bᵻfˌɔːɹ stˈɑːɹɾɪŋ, ʃiː pˌʊt ðə kˈʊkɪŋ ɪŋɡɹˈiːdiənts ɔnðə kˈaʊntɚɹ ɪnðɪ ˈɔːɹdɚ ʃiː nˈiːdᵻd ðˌɛm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈʊkɪŋ ɪŋɡɹˈiːdiənts/"
+  "ipa": "/ˈkʊ.kɪŋ ˌɪn.ˈɡɹi.di.ənts/",
+  "ipa_original": "/kˈʊkɪŋ ɪŋɡɹˈiːdiənts/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_09_26",
           "sentence": "She told the staff about her food allergies before placing an order.",
           "target": "food allergies",
-          "ipa": "ʃiː tˈoʊld ðə stˈæf ɐbˌaʊt hɜː fˈuːd ˈælɚdʒiz bᵻfˌɔːɹ plˈeɪsɪŋ ɐn ˈɔːɹdɚ."
+          "ipa": "/ʃi toʊld ðə stæf ə.ˈbaʊt hɝ fud ˈæ.lɚ.dʒiz bɪ.ˈfɔɹ ˈpleɪ.sɪŋ ən ˈɔɹ.dɚ/",
+          "ipa_original": "ʃiː tˈoʊld ðə stˈæf ɐbˌaʊt hɜː fˈuːd ˈælɚdʒiz bᵻfˌɔːɹ plˈeɪsɪŋ ɐn ˈɔːɹdɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈuːd ˈælɚdʒiz/"
+  "ipa": "/fud ˈæ.lɚ.dʒiz/",
+  "ipa_original": "/fˈuːd ˈælɚdʒiz/",
+  "ipa_accent": "en-US"
 }

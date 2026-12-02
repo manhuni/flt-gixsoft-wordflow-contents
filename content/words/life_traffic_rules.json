@@ -20,10 +20,14 @@
           "id": "ex_life_15_05",
           "sentence": "We reviewed the traffic rules before teaching our visitor to cycle in town.",
           "target": "traffic rules",
-          "ipa": "wiː ɹᵻvjˈuːd ðə tɹˈæfɪk ɹˈuːlz bᵻfˌɔːɹ tˈiːtʃɪŋ ˌaʊɚ vˈɪzɪɾɚ tə sˈaɪkəl ɪn tˈaʊn."
+          "ipa": "/wi ɹi.ˈvjud ðə ˈtɹæ.fɪk ɹulz bɪ.ˈfɔɹ ˈti.tʃɪŋ ˈaʊ.ɚ ˈvɪ.zɪ.tɚ tə ˈsaɪ.kəl ɪn taʊn/",
+          "ipa_original": "wiː ɹᵻvjˈuːd ðə tɹˈæfɪk ɹˈuːlz bᵻfˌɔːɹ tˈiːtʃɪŋ ˌaʊɚ vˈɪzɪɾɚ tə sˈaɪkəl ɪn tˈaʊn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈæfɪk ɹˈuːlz/"
+  "ipa": "/ˈtɹæ.fɪk ɹulz/",
+  "ipa_original": "/tɹˈæfɪk ɹˈuːlz/",
+  "ipa_accent": "en-US"
 }

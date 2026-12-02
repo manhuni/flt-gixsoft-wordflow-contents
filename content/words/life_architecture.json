@@ -21,16 +21,22 @@
           "id": "ex_life_19_16",
           "sentence": "The exhibition on architecture included drawings of homes adapted to different climates.",
           "target": "architecture",
-          "ipa": "ðɪ ɛksɪbˈɪʃən ˌɔn ˈɑːɹkɪtˌɛktʃɚɹ ɪŋklˈuːdᵻd dɹˈɔːɪŋz ʌv hˈoʊmz ɐdˈæptᵻd tə dˈɪfɹənt klˈaɪməts."
+          "ipa": "/ði ˌɛk.sə.ˈbɪ.ʃən ɑn ˈɑɹ.kə.ˌtɛk.tʃɚ ˌɪn.ˈklu.dəd ˈdɹɔ.ɪŋz əv hoʊmz ə.ˈdæp.tɪd tə ˈdɪ.fɚ.ənt ˈklaɪ.məts/",
+          "ipa_original": "ðɪ ɛksɪbˈɪʃən ˌɔn ˈɑːɹkɪtˌɛktʃɚɹ ɪŋklˈuːdᵻd dɹˈɔːɪŋz ʌv hˈoʊmz ɐdˈæptᵻd tə dˈɪfɹənt klˈaɪməts.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_22_06",
           "sentence": "The walking tour focused on the architecture of the older buildings downtown.",
           "target": "architecture",
-          "ipa": "ðə wˈɔːkɪŋ tˈʊɹ fˈoʊkəst ɔnðɪ ˈɑːɹkɪtˌɛktʃɚɹ ʌvðɪ ˈoʊldɚ bˈɪldɪŋz dˈaʊntaʊn."
+          "ipa": "/ðə ˈwɔ.kɪŋ tʊɹ ˈfoʊ.kəst ɑn ði ˈɑɹ.kə.ˌtɛk.tʃɚ əv ði ˈoʊl.dɚ ˈbɪl.dɪŋz ˌdaʊn.ˈtaʊn/",
+          "ipa_original": "ðə wˈɔːkɪŋ tˈʊɹ fˈoʊkəst ɔnðɪ ˈɑːɹkɪtˌɛktʃɚɹ ʌvðɪ ˈoʊldɚ bˈɪldɪŋz dˈaʊntaʊn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːɹkɪtˌɛktʃɚ/"
+  "ipa": "/ˈɑɹ.kə.ˌtɛk.tʃɚ/",
+  "ipa_original": "/ˈɑːɹkɪtˌɛktʃɚ/",
+  "ipa_accent": "en-US"
 }

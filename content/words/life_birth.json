@@ -20,10 +20,14 @@
           "id": "ex_life_24_01",
           "sentence": "The parents announced the birth after they had both had time to rest.",
           "target": "birth",
-          "ipa": "ðə pˈɛɹənts ɐnˈaʊnst ðə bˈɜːθ ˈæftɚ ðeɪ hæd bˈoʊθ hæd tˈaɪm tə ɹˈɛst."
+          "ipa": "/ðə ˈpɛ.ɹənts ə.ˈnaʊnst ðə bɝθ ˈæf.tɚ ðeɪ hæd boʊθ hæd taɪm tə ɹɛst/",
+          "ipa_original": "ðə pˈɛɹənts ɐnˈaʊnst ðə bˈɜːθ ˈæftɚ ðeɪ hæd bˈoʊθ hæd tˈaɪm tə ɹˈɛst.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈɜːθ/"
+  "ipa": "/bɝθ/",
+  "ipa_original": "/bˈɜːθ/",
+  "ipa_accent": "en-US"
 }

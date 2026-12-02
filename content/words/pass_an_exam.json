@@ -3,7 +3,7 @@
   "text": "pass an exam",
   "type": "PHRASE",
   "frequency": 350,
-  "ipa": "/pæs ən ɪɡˈzæm/",
+  "ipa": "/pæs æn ɪɡ.ˈzæm/",
   "forms": [],
   "topic_ids": [
     "topic_study"
@@ -22,9 +22,13 @@
           "sentence": "He passed an exam with a high mark.",
           "target": "passed an exam",
           "cefr": "B1",
-          "ipa": "hiː pˈæst ɐn ɛɡzˈæm wɪð ɐ hˈaɪ mˈɑːɹk"
+          "ipa": "/hi pæst ən ɪɡ.ˈzæm wɪð ə haɪ mɑɹk/",
+          "ipa_original": "hiː pˈæst ɐn ɛɡzˈæm wɪð ɐ hˈaɪ mˈɑːɹk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/pæs ən ɪɡˈzæm/",
+  "ipa_accent": "en-US"
 }

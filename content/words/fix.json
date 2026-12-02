@@ -27,16 +27,22 @@
           "sentence": "Can you fix the tap in the kitchen?",
           "target": "fix",
           "cefr": "A2",
-          "ipa": "kæn juː fˈɪks ðə tˈæp ɪnðə kˈɪtʃən"
+          "ipa": "/kən ju fɪks ðə tæp ɪn ðə ˈkɪ.tʃən/",
+          "ipa_original": "kæn juː fˈɪks ðə tˈæp ɪnðə kˈɪtʃən",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_fix_2",
           "sentence": "They fixed the problem with a new update.",
           "target": "fixed",
           "cefr": "A2",
-          "ipa": "ðeɪ fˈɪkst ðə pɹˈɑːbləm wɪð ɐ nˈuː ˈʌpdeɪt"
+          "ipa": "/ðeɪ fɪkst ðə ˈpɹɑ.bləm wɪð ə nu əp.ˈdeɪt/",
+          "ipa_original": "ðeɪ fˈɪkst ðə pɹˈɑːbləm wɪð ɐ nˈuː ˈʌpdeɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/fɪks/",
+  "ipa_accent": "en-US"
 }

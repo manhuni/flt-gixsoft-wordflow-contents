@@ -20,10 +20,14 @@
           "id": "ex_life_14_01",
           "sentence": "A friendly hello can open a conversation; keep your greetings brief if someone is in a hurry.",
           "target": "greetings",
-          "ipa": "ɐ fɹˈɛndli həlˈoʊ kæn ˈoʊpən ɐ kɑːnvɚsˈeɪʃən; kˈiːp jʊɹ ɡɹˈiːɾɪŋz bɹˈiːf ɪf sˈʌmwʌn ɪz ɪn ɐ hˈɜːɹi."
+          "ipa": "/ə ˈfɹɛnd.li hə.ˈloʊ kən ˈoʊ.pən ə ˌkɑn.vɚ.ˈseɪ.ʃən kip jɔɹ ˈɡɹi.tɪŋz bɹif ɪf ˈsʌm.ˌwʌn ɪz ɪn ə ˈhɝ.i/",
+          "ipa_original": "ɐ fɹˈɛndli həlˈoʊ kæn ˈoʊpən ɐ kɑːnvɚsˈeɪʃən; kˈiːp jʊɹ ɡɹˈiːɾɪŋz bɹˈiːf ɪf sˈʌmwʌn ɪz ɪn ɐ hˈɜːɹi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡɹˈiːɾɪŋz/"
+  "ipa": "/ˈɡɹi.tɪŋz/",
+  "ipa_original": "/ɡɹˈiːɾɪŋz/",
+  "ipa_accent": "en-US"
 }

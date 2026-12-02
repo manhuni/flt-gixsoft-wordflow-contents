@@ -20,10 +20,14 @@
           "id": "ex_life_20_10",
           "sentence": "Public holidays can affect opening hours and bus schedules.",
           "target": "holidays",
-          "ipa": "pˈʌblɪk hˈɑːlɪdˌeɪz kæn ɐfˈɛkt ˈoʊpənɪŋ ˈaʊɚz ænd bˈʌs skˈɛdʒuːlz."
+          "ipa": "/ˈpʌ.blɪk ˈhɑ.lə.ˌdeɪz kən ə.ˈfɛkt ˈoʊ.pə.nɪŋ ˈaʊ.ɚz ənd bʌs ˈskɛ.dʒʊlz/",
+          "ipa_original": "pˈʌblɪk hˈɑːlɪdˌeɪz kæn ɐfˈɛkt ˈoʊpənɪŋ ˈaʊɚz ænd bˈʌs skˈɛdʒuːlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈɑːlɪdˌeɪz/"
+  "ipa": "/ˈhɑ.lə.ˌdeɪz/",
+  "ipa_original": "/hˈɑːlɪdˌeɪz/",
+  "ipa_accent": "en-US"
 }

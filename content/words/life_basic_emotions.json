@@ -20,10 +20,14 @@
           "id": "ex_life_02_15",
           "sentence": "The puppet faces showed basic emotions such as anger, fear, and joy.",
           "target": "basic emotions",
-          "ipa": "ðə pˈʌpɪt fˈeɪsᵻz ʃˈoʊd bˈeɪsɪk ɪmˈoʊʃənz sˈʌtʃ ɐz ˈæŋɡɚ, fˈɪɹ, ænd dʒˈɔɪ."
+          "ipa": "/ðə ˈpʌ.pət ˈfeɪ.səz ʃoʊd ˈbeɪ.sɪk ɪ.ˈmoʊ.ʃənz sʌtʃ æz ˈæŋ.ɡɚ fɪɹ ənd dʒɔɪ/",
+          "ipa_original": "ðə pˈʌpɪt fˈeɪsᵻz ʃˈoʊd bˈeɪsɪk ɪmˈoʊʃənz sˈʌtʃ ɐz ˈæŋɡɚ, fˈɪɹ, ænd dʒˈɔɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪsɪk ɪmˈoʊʃənz/"
+  "ipa": "/ˈbeɪ.sɪk ɪ.ˈmoʊ.ʃənz/",
+  "ipa_original": "/bˈeɪsɪk ɪmˈoʊʃənz/",
+  "ipa_accent": "en-US"
 }

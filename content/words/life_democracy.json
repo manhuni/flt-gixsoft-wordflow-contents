@@ -20,10 +20,14 @@
           "id": "ex_life_21_08",
           "sentence": "The lesson on democracy considered how people can take part between elections.",
           "target": "democracy",
-          "ipa": "ðə lˈɛsən ˌɔn dᵻmˈɑːkɹəsi kənsˈɪdɚd hˌaʊ pˈiːpəl kæn tˈeɪk pˈɑːɹt bᵻtwˌiːn ᵻlˈɛkʃənz."
+          "ipa": "/ðə ˈlɛ.sən ɑn dɪ.ˈmɑ.kɹə.si kən.ˈsɪ.dɚd haʊ ˈpi.pəl kən teɪk pɑɹt bɪ.ˈtwin ɪ.ˈlɛk.ʃənz/",
+          "ipa_original": "ðə lˈɛsən ˌɔn dᵻmˈɑːkɹəsi kənsˈɪdɚd hˌaʊ pˈiːpəl kæn tˈeɪk pˈɑːɹt bᵻtwˌiːn ᵻlˈɛkʃənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dᵻmˈɑːkɹəsi/"
+  "ipa": "/dɪ.ˈmɑ.kɹə.si/",
+  "ipa_original": "/dᵻmˈɑːkɹəsi/",
+  "ipa_accent": "en-US"
 }

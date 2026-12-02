@@ -20,10 +20,14 @@
           "id": "ex_life_10_04",
           "sentence": "The brain and nervous system unit explains how messages travel between the brain and fingers.",
           "target": "brain and nervous system",
-          "ipa": "ðə bɹˈeɪn ænd nˈɜːvəs sˈɪstəm jˈuːnɪt ɛksplˈeɪnz hˌaʊ mˈɛsɪdʒᵻz tɹˈævəl bᵻtwˌiːn ðə bɹˈeɪn ænd fˈɪŋɡɚz."
+          "ipa": "/ðə bɹeɪn ənd ˈnɝ.vəs ˈsɪ.stəm ˈju.nət ɪk.ˈspleɪnz haʊ ˈmɛ.sə.dʒəz ˈtɹæ.vəl bɪ.ˈtwin ðə bɹeɪn ənd ˈfɪŋ.ɡɚz/",
+          "ipa_original": "ðə bɹˈeɪn ænd nˈɜːvəs sˈɪstəm jˈuːnɪt ɛksplˈeɪnz hˌaʊ mˈɛsɪdʒᵻz tɹˈævəl bᵻtwˌiːn ðə bɹˈeɪn ænd fˈɪŋɡɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bɹˈeɪn ænd nˈɜːvəs sˈɪstəm/"
+  "ipa": "/bɹeɪn ənd ˈnɝ.vəs ˈsɪ.stəm/",
+  "ipa_original": "/bɹˈeɪn ænd nˈɜːvəs sˈɪstəm/",
+  "ipa_accent": "en-US"
 }

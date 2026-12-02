@@ -20,10 +20,14 @@
           "id": "ex_life_16_02",
           "sentence": "Keep copies of your travel documents somewhere you can reach without mobile data.",
           "target": "travel documents",
-          "ipa": "kˈiːp kˈɑːpɪz ʌv jʊɹ tɹˈævəl dˈɑːkjuːmənts sˈʌmwɛɹ juː kæn ɹˈiːtʃ wɪðˌaʊt mˈoʊbəl dˈeɪɾə."
+          "ipa": "/kip ˈkɑ.piz əv jɔɹ ˈtɹæ.vəl ˈdɑ.kjə.mənts ˈsʌm.ˌwɛɹ ju kən ɹitʃ wɪ.ˈθaʊt ˈmoʊ.bəl ˈdeɪ.tə/",
+          "ipa_original": "kˈiːp kˈɑːpɪz ʌv jʊɹ tɹˈævəl dˈɑːkjuːmənts sˈʌmwɛɹ juː kæn ɹˈiːtʃ wɪðˌaʊt mˈoʊbəl dˈeɪɾə.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈævəl dˈɑːkjuːmənts/"
+  "ipa": "/ˈtɹæ.vəl ˈdɑ.kjə.mənts/",
+  "ipa_original": "/tɹˈævəl dˈɑːkjuːmənts/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_10_21",
           "sentence": "The clinic asked him to bring a record of his vaccinations.",
           "target": "vaccinations",
-          "ipa": "ðə klˈɪnɪk ˈæskt hˌɪm tə bɹˈɪŋ ɐ ɹˈɛkɚd ʌv hɪz vˌæksᵻnˈeɪʃənz."
+          "ipa": "/ðə ˈklɪ.nɪk æskt hɪm tə bɹɪŋ ə ˈɹɛ.kɚd əv hɪz ˌvæk.sə.ˈneɪ.ʃənz/",
+          "ipa_original": "ðə klˈɪnɪk ˈæskt hˌɪm tə bɹˈɪŋ ɐ ɹˈɛkɚd ʌv hɪz vˌæksᵻnˈeɪʃənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/vˌæksᵻnˈeɪʃənz/"
+  "ipa": "/ˌvæk.sə.ˈneɪ.ʃənz/",
+  "ipa_original": "/vˌæksᵻnˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

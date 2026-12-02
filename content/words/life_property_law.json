@@ -20,10 +20,14 @@
           "id": "ex_life_21_17",
           "sentence": "The course on property law explained which records show who owns a piece of land.",
           "target": "property law",
-          "ipa": "ðə kˈɔːɹs ˌɔn pɹˈɑːpɚɾi lˈɔː ɛksplˈeɪnd wˌɪtʃ ɹᵻkˈɔːɹdz ʃˈoʊ hˌuː ˈoʊnz ɐ pˈiːs ʌv lˈænd."
+          "ipa": "/ðə kɔɹs ɑn ˈpɹɑ.pɚ.ti lɔ ɪk.ˈspleɪnd wɪtʃ ɹə.ˈkɔɹdz ʃoʊ hu oʊnz ə pis əv lænd/",
+          "ipa_original": "ðə kˈɔːɹs ˌɔn pɹˈɑːpɚɾi lˈɔː ɛksplˈeɪnd wˌɪtʃ ɹᵻkˈɔːɹdz ʃˈoʊ hˌuː ˈoʊnz ɐ pˈiːs ʌv lˈænd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈɑːpɚɾi lˈɔː/"
+  "ipa": "/ˈpɹɑ.pɚ.ti lɔ/",
+  "ipa_original": "/pɹˈɑːpɚɾi lˈɔː/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_08_21",
           "sentence": "Outdoor lighting was one change they considered for home security.",
           "target": "home security",
-          "ipa": "aʊtdˈɔːɹ lˈaɪɾɪŋ wʌz wˈʌn tʃˈeɪndʒ ðeɪ kənsˈɪdɚd fɔːɹ hˈoʊm sᵻkjˈʊɹɹᵻɾi."
+          "ipa": "/ˈaʊt.ˌdɔɹ ˈlaɪ.tɪŋ wəz wʌn tʃeɪndʒ ðeɪ kən.ˈsɪ.dɚd fɚ hoʊm sɪ.ˈkjʊ.ɹə.ti/",
+          "ipa_original": "aʊtdˈɔːɹ lˈaɪɾɪŋ wʌz wˈʌn tʃˈeɪndʒ ðeɪ kənsˈɪdɚd fɔːɹ hˈoʊm sᵻkjˈʊɹɹᵻɾi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈoʊm sᵻkjˈʊɹɹᵻɾi/"
+  "ipa": "/hoʊm sɪ.ˈkjʊ.ɹə.ti/",
+  "ipa_original": "/hˈoʊm sᵻkjˈʊɹɹᵻɾi/",
+  "ipa_accent": "en-US"
 }

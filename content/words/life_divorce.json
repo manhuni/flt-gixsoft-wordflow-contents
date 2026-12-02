@@ -21,16 +21,22 @@
           "id": "ex_life_07_14",
           "sentence": "After the divorce, they arranged separate homes near their children’s school.",
           "target": "divorce",
-          "ipa": "ˈæftɚ ðə dᵻvˈɔːɹs, ðeɪ ɚɹˈeɪndʒd sˈɛpɹət hˈoʊmz nˌɪɹ ðɛɹ tʃˈɪldɹənz skˈuːl."
+          "ipa": "/ˈæf.tɚ ðə dɪ.ˈvɔɹs ðeɪ ɚ.ˈeɪndʒd ˈsɛ.pɚ.ˌeɪt hoʊmz nɪɹ ðɛɹ ˈtʃɪl.dɹənz skul/",
+          "ipa_original": "ˈæftɚ ðə dᵻvˈɔːɹs, ðeɪ ɚɹˈeɪndʒd sˈɛpɹət hˈoʊmz nˌɪɹ ðɛɹ tʃˈɪldɹənz skˈuːl.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_22",
           "sentence": "After the divorce, the parents agreed on a schedule that worked for both households.",
           "target": "divorce",
-          "ipa": "ˈæftɚ ðə dᵻvˈɔːɹs, ðə pˈɛɹənts ɐɡɹˈiːd ˌɔn ɐ skˈɛdʒuːl ðæt wˈɜːkt fɔːɹ bˈoʊθ hˈaʊshoʊldz."
+          "ipa": "/ˈæf.tɚ ðə dɪ.ˈvɔɹs ðə ˈpɛ.ɹənts ə.ˈɡɹid ɑn ə ˈskɛ.dʒʊl ðæt wɝkt fɚ boʊθ ˈhaʊs.ˌhoʊldz/",
+          "ipa_original": "ˈæftɚ ðə dᵻvˈɔːɹs, ðə pˈɛɹənts ɐɡɹˈiːd ˌɔn ɐ skˈɛdʒuːl ðæt wˈɜːkt fɔːɹ bˈoʊθ hˈaʊshoʊldz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dᵻvˈɔːɹs/"
+  "ipa": "/dɪ.ˈvɔɹs/",
+  "ipa_original": "/dᵻvˈɔːɹs/",
+  "ipa_accent": "en-US"
 }

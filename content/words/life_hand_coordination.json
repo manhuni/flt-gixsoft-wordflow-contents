@@ -20,10 +20,14 @@
           "id": "ex_life_02_05",
           "sentence": "Fitting pegs into holes was a playful way to practice hand coordination.",
           "target": "hand coordination",
-          "ipa": "fˈɪɾɪŋ pˈɛɡz ˌɪntʊ hˈoʊlz wʌzɐ plˈeɪfəl wˈeɪ tə pɹˈæktɪs hˈænd koʊˈɔːɹdᵻnˈeɪʃən."
+          "ipa": "/ˈfɪ.tɪŋ pɛɡz ˈɪn.tu hoʊlz wəz ə ˈpleɪ.fəl weɪ tə ˈpɹæk.təs hænd koʊ.ˌɔɹ.də.ˈneɪ.ʃən/",
+          "ipa_original": "fˈɪɾɪŋ pˈɛɡz ˌɪntʊ hˈoʊlz wʌzɐ plˈeɪfəl wˈeɪ tə pɹˈæktɪs hˈænd koʊˈɔːɹdᵻnˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈænd koʊˈɔːɹdᵻnˈeɪʃən/"
+  "ipa": "/hænd koʊ.ˌɔɹ.də.ˈneɪ.ʃən/",
+  "ipa_original": "/hˈænd koʊˈɔːɹdᵻnˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

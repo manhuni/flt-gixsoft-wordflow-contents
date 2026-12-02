@@ -20,10 +20,14 @@
           "id": "ex_life_23_11",
           "sentence": "Several fire stations took part in a joint training exercise.",
           "target": "fire stations",
-          "ipa": "sˈɛvɹəl fˈaɪɚ stˈeɪʃənz tˈʊk pˈɑːɹt ɪn ɐ dʒˈɔɪnt tɹˈeɪnɪŋ ˈɛksɚsˌaɪz."
+          "ipa": "/ˈsɛv.ɹəl ˈfaɪ.ɚ ˈsteɪ.ʃənz tʊk pɑɹt ɪn ə dʒɔɪnt ˈtɹeɪ.nɪŋ ˈɛk.sɚ.ˌsaɪz/",
+          "ipa_original": "sˈɛvɹəl fˈaɪɚ stˈeɪʃənz tˈʊk pˈɑːɹt ɪn ɐ dʒˈɔɪnt tɹˈeɪnɪŋ ˈɛksɚsˌaɪz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈaɪɚ stˈeɪʃənz/"
+  "ipa": "/ˈfaɪ.ɚ ˈsteɪ.ʃənz/",
+  "ipa_original": "/fˈaɪɚ stˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

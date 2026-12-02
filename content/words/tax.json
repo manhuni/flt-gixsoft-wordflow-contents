@@ -26,16 +26,22 @@
           "sentence": "Everyone has to pay tax on their income.",
           "target": "tax",
           "cefr": "B1",
-          "ipa": "ˈɛvɹɪwˌʌn hɐz tə pˈeɪ tˈæks ˌɔn ðɛɹ ˈɪŋkʌm"
+          "ipa": "/ˈɛv.ɹi.ˌwʌn hæz tə peɪ tæks ɑn ðɛɹ ˈɪn.ˌkʌm/",
+          "ipa_original": "ˈɛvɹɪwˌʌn hɐz tə pˈeɪ tˈæks ˌɔn ðɛɹ ˈɪŋkʌm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_tax_2",
           "sentence": "The shop added the tax to the price at the till.",
           "target": "tax",
           "cefr": "B1",
-          "ipa": "ðə ʃˈɑːp ˈædᵻd ðə tˈæks tə ðə pɹˈaɪs æt ðə tˈɪl"
+          "ipa": "/ðə ʃɑp ˈæ.dəd ðə tæks tə ðə pɹaɪs ət ðə tɪl/",
+          "ipa_original": "ðə ʃˈɑːp ˈædᵻd ðə tˈæks tə ðə pɹˈaɪs æt ðə tˈɪl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tæks/",
+  "ipa_accent": "en-US"
 }

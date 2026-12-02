@@ -20,10 +20,14 @@
           "id": "ex_life_10_07",
           "sentence": "The teacher used a diagram of the digestive system to trace the route of a meal.",
           "target": "digestive system",
-          "ipa": "ðə tˈiːtʃɚ jˈuːzd ɐ dˈaɪəɡɹˌæm ʌvðə daɪdʒˈɛstɪv sˈɪstəm tə tɹˈeɪs ðə ɹˈaʊt əvə mˈiːl."
+          "ipa": "/ðə ˈti.tʃɚ juzd ə ˈdaɪ.ə.ˌɡɹæm əv ðə daɪ.ˈdʒɛ.stɪv ˈsɪ.stəm tə tɹeɪs ðə ɹut əv ə mil/",
+          "ipa_original": "ðə tˈiːtʃɚ jˈuːzd ɐ dˈaɪəɡɹˌæm ʌvðə daɪdʒˈɛstɪv sˈɪstəm tə tɹˈeɪs ðə ɹˈaʊt əvə mˈiːl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/daɪdʒˈɛstɪv sˈɪstəm/"
+  "ipa": "/daɪ.ˈdʒɛ.stɪv ˈsɪ.stəm/",
+  "ipa_original": "/daɪdʒˈɛstɪv sˈɪstəm/",
+  "ipa_accent": "en-US"
 }

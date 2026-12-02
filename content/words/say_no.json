@@ -22,9 +22,13 @@
           "sentence": "It is fine to say no to a request like that.",
           "target": "say no",
           "cefr": "A2",
-          "ipa": "ɪɾ ɪz fˈaɪn tə sˈeɪ nˈoʊ tʊ ɐ ɹᵻkwˈɛst lˈaɪk ðˈæt"
+          "ipa": "/ɪt ɪz faɪn tə seɪ noʊ tə ə ɹɪ.ˈkwɛst laɪk ðæt/",
+          "ipa_original": "ɪɾ ɪz fˈaɪn tə sˈeɪ nˈoʊ tʊ ɐ ɹᵻkwˈɛst lˈaɪk ðˈæt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/seɪ noʊ/",
+  "ipa_accent": "en-US"
 }

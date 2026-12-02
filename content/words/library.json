@@ -3,7 +3,7 @@
   "text": "library",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/ˈlaɪbrəri/",
+  "ipa": "/ˈlaɪ.bɹɛ.ˌɹi/",
   "forms": [
     "libraries"
   ],
@@ -24,16 +24,22 @@
           "sentence": "I borrowed three books from the library.",
           "target": "library",
           "cefr": "A2",
-          "ipa": "aɪ bˈɑːɹoʊd θɹˈiː bˈʊks fɹʌmðə lˈaɪbɹɛɹi"
+          "ipa": "/aɪ ˈbɑ.ˌɹoʊd θɹi bʊks fɹʌm ðə ˈlaɪ.bɹɛ.ˌɹi/",
+          "ipa_original": "aɪ bˈɑːɹoʊd θɹˈiː bˈʊks fɹʌmðə lˈaɪbɹɛɹi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_library_2",
           "sentence": "The library closes at nine in the evening.",
           "target": "library",
           "cefr": "A2",
-          "ipa": "ðə lˈaɪbɹɛɹi klˈoʊzᵻz æt nˈaɪn ɪnðɪ ˈiːvnɪŋ"
+          "ipa": "/ðə ˈlaɪ.bɹɛ.ˌɹi ˈkloʊ.zɪz ət naɪn ɪn ði ˈiv.nɪŋ/",
+          "ipa_original": "ðə lˈaɪbɹɛɹi klˈoʊzᵻz æt nˈaɪn ɪnðɪ ˈiːvnɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈlaɪbrəri/",
+  "ipa_accent": "en-US"
 }

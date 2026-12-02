@@ -20,10 +20,14 @@
           "id": "ex_life_15_08",
           "sentence": "The rental company asked to see both of our driving licenses before handing over the keys.",
           "target": "driving licenses",
-          "ipa": "ðə ɹˈɛntəl kˈʌmpəni ˈæskt tə sˈiː bˈoʊθ ʌv ˌaʊɚ dɹˈaɪvɪŋ lˈaɪsənsᵻz bᵻfˌɔːɹ hˈændɪŋ ˌoʊvɚ ðə kˈiːz."
+          "ipa": "/ðə ˈɹɛn.təl ˈkʌm.pə.ˌni æskt tə si boʊθ əv ˈaʊ.ɚ ˈdɹaɪ.vɪŋ ˈlaɪ.sən.sɪz bɪ.ˈfɔɹ ˈhæn.dɪŋ ˈoʊ.vɚ ðə kiz/",
+          "ipa_original": "ðə ɹˈɛntəl kˈʌmpəni ˈæskt tə sˈiː bˈoʊθ ʌv ˌaʊɚ dɹˈaɪvɪŋ lˈaɪsənsᵻz bᵻfˌɔːɹ hˈændɪŋ ˌoʊvɚ ðə kˈiːz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dɹˈaɪvɪŋ lˈaɪsənsᵻz/"
+  "ipa": "/ˈdɹaɪ.vɪŋ ˈlaɪ.sən.sɪz/",
+  "ipa_original": "/dɹˈaɪvɪŋ lˈaɪsənsᵻz/",
+  "ipa_accent": "en-US"
 }

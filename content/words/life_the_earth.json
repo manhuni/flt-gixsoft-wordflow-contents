@@ -20,10 +20,14 @@
           "id": "ex_life_18_01",
           "sentence": "From orbit, astronauts can see the curve of the Earth against the darkness of space.",
           "target": "the Earth",
-          "ipa": "fɹʌm ˈɔːɹbɪt, ˈæstɹənˌɔːts kæn sˈiː ðə kˈɜːv ʌvðɪ ˈɜːθ ɐɡˈɛnst ðə dˈɑːɹknəs ʌv spˈeɪs."
+          "ipa": "/fɹʌm ˈɔɹ.bət ˈæ.stɹə.ˌnɔts kən si ðə kɝv əv ði ɝθ ə.ˈɡɛnst ðə ˈdɑɹk.nəs əv speɪs/",
+          "ipa_original": "fɹʌm ˈɔːɹbɪt, ˈæstɹənˌɔːts kæn sˈiː ðə kˈɜːv ʌvðɪ ˈɜːθ ɐɡˈɛnst ðə dˈɑːɹknəs ʌv spˈeɪs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ðɪ ˈɜːθ/"
+  "ipa": "/ðə ɝθ/",
+  "ipa_original": "/ðɪ ˈɜːθ/",
+  "ipa_accent": "en-US"
 }

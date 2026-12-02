@@ -20,10 +20,14 @@
           "id": "ex_life_03_07",
           "sentence": "Picture books with short captions helped the children practice early reading.",
           "target": "early reading",
-          "ipa": "pˈɪktʃɚ bˈʊks wɪð ʃˈɔːɹt kˈæpʃənz hˈɛlpt ðə tʃˈɪldɹən pɹˈæktɪs ˈɜːli ɹˈiːdɪŋ."
+          "ipa": "/ˈpɪk.tʃɚ bʊks wɪð ʃɔɹt ˈkæp.ʃənz hɛlpt ðə ˈtʃɪl.dɹən ˈpɹæk.təs ˈɝ.li ˈɹi.dɪŋ/",
+          "ipa_original": "pˈɪktʃɚ bˈʊks wɪð ʃˈɔːɹt kˈæpʃənz hˈɛlpt ðə tʃˈɪldɹən pɹˈæktɪs ˈɜːli ɹˈiːdɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɜːli ɹˈiːdɪŋ/"
+  "ipa": "/ˈɝ.li ˈɹi.dɪŋ/",
+  "ipa_original": "/ˈɜːli ɹˈiːdɪŋ/",
+  "ipa_accent": "en-US"
 }

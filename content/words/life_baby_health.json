@@ -20,10 +20,14 @@
           "id": "ex_life_01_18",
           "sentence": "The parents kept notes about feeding and sleep to discuss baby health at their next visit.",
           "target": "baby health",
-          "ipa": "ðə pˈɛɹənts kˈɛpt nˈoʊts ɐbˌaʊt fˈiːdɪŋ ænd slˈiːp tə dɪskˈʌs bˈeɪbi hˈɛlθ æt ðɛɹ nˈɛkst vˈɪzɪt."
+          "ipa": "/ðə ˈpɛ.ɹənts kɛpt noʊts ə.ˈbaʊt ˈfi.dɪŋ ənd slip tə dɪ.ˈskʌs ˈbeɪ.bi hɛlθ ət ðɛɹ nɛkst ˈvɪ.zɪt/",
+          "ipa_original": "ðə pˈɛɹənts kˈɛpt nˈoʊts ɐbˌaʊt fˈiːdɪŋ ænd slˈiːp tə dɪskˈʌs bˈeɪbi hˈɛlθ æt ðɛɹ nˈɛkst vˈɪzɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi hˈɛlθ/"
+  "ipa": "/ˈbeɪ.bi hɛlθ/",
+  "ipa_original": "/bˈeɪbi hˈɛlθ/",
+  "ipa_accent": "en-US"
 }

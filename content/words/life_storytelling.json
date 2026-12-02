@@ -21,16 +21,22 @@
           "id": "ex_life_03_09",
           "sentence": "The class used three pictures to practice storytelling from beginning to end.",
           "target": "storytelling",
-          "ipa": "ðə klˈæs jˈuːzd θɹˈiː pˈɪktʃɚz tə pɹˈæktɪs stˈɔːɹɪtˌɛlɪŋ fɹʌm bɪɡˈɪnɪŋ tʊ ˈɛnd."
+          "ipa": "/ðə klæs juzd θɹi ˈpɪk.tʃɚz tə ˈpɹæk.təs ˈstɔ.ɹi.ˌtɛ.lɪŋ fɹʌm bɪ.ˈɡɪ.nɪŋ tə ɛnd/",
+          "ipa_original": "ðə klˈæs jˈuːzd θɹˈiː pˈɪktʃɚz tə pɹˈæktɪs stˈɔːɹɪtˌɛlɪŋ fɹʌm bɪɡˈɪnɪŋ tʊ ˈɛnd.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_14_20",
           "sentence": "Good storytelling helps listeners picture the scene before the action begins.",
           "target": "storytelling",
-          "ipa": "ɡˈʊd stˈɔːɹɪtˌɛlɪŋ hˈɛlps lˈɪsənɚz pˈɪktʃɚ ðə sˈiːn bᵻfˌɔːɹ ðɪ ˈækʃən bɪɡˈɪnz."
+          "ipa": "/ɡʊd ˈstɔ.ɹi.ˌtɛ.lɪŋ hɛlps ˈlɪ.sə.nɚz ˈpɪk.tʃɚ ðə sin bɪ.ˈfɔɹ ði ˈæk.ʃən bɪ.ˈɡɪnz/",
+          "ipa_original": "ɡˈʊd stˈɔːɹɪtˌɛlɪŋ hˈɛlps lˈɪsənɚz pˈɪktʃɚ ðə sˈiːn bᵻfˌɔːɹ ðɪ ˈækʃən bɪɡˈɪnz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/stˈɔːɹɪtˌɛlɪŋ/"
+  "ipa": "/ˈstɔ.ɹi.ˌtɛ.lɪŋ/",
+  "ipa_original": "/stˈɔːɹɪtˌɛlɪŋ/",
+  "ipa_accent": "en-US"
 }

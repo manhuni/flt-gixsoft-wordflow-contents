@@ -20,10 +20,14 @@
           "id": "ex_life_21_18",
           "sentence": "The local advice center provides general information about family law.",
           "target": "family law",
-          "ipa": "ðə lˈoʊkəl ɐdvˈaɪs sˈɛntɚ pɹəvˈaɪdz dʒˈɛnɚɹəl ˌɪnfɚmˈeɪʃən ɐbˌaʊt fˈæmɪli lˈɔː."
+          "ipa": "/ðə ˈloʊ.kəl æd.ˈvaɪs ˈsɛn.tɚ pɹə.ˈvaɪdz ˈdʒɛ.nɚ.əl ˌɪn.fɚ.ˈmeɪ.ʃən ə.ˈbaʊt ˈfæ.mə.li lɔ/",
+          "ipa_original": "ðə lˈoʊkəl ɐdvˈaɪs sˈɛntɚ pɹəvˈaɪdz dʒˈɛnɚɹəl ˌɪnfɚmˈeɪʃən ɐbˌaʊt fˈæmɪli lˈɔː.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli lˈɔː/"
+  "ipa": "/ˈfæ.mə.li lɔ/",
+  "ipa_original": "/fˈæmɪli lˈɔː/",
+  "ipa_accent": "en-US"
 }

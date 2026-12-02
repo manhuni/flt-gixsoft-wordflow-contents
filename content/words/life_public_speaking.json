@@ -20,10 +20,14 @@
           "id": "ex_life_14_26",
           "sentence": "For public speaking, I practice aloud and mark where to slow down.",
           "target": "public speaking",
-          "ipa": "fɔːɹ pˈʌblɪk spˈiːkɪŋ, aɪ pɹˈæktɪs ɐlˈaʊd ænd mˈɑːɹk wˌɛɹ tə slˈoʊ dˈaʊn."
+          "ipa": "/fɚ ˈpʌ.blɪk ˈspi.kɪŋ aɪ ˈpɹæk.təs ə.ˈlaʊd ənd mɑɹk wɛɹ tə sloʊ daʊn/",
+          "ipa_original": "fɔːɹ pˈʌblɪk spˈiːkɪŋ, aɪ pɹˈæktɪs ɐlˈaʊd ænd mˈɑːɹk wˌɛɹ tə slˈoʊ dˈaʊn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈʌblɪk spˈiːkɪŋ/"
+  "ipa": "/ˈpʌ.blɪk ˈspi.kɪŋ/",
+  "ipa_original": "/pˈʌblɪk spˈiːkɪŋ/",
+  "ipa_accent": "en-US"
 }

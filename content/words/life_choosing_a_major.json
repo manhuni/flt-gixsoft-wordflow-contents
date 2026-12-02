@@ -20,10 +20,14 @@
           "id": "ex_life_06_03",
           "sentence": "During choosing a major, she compared courses before deciding on environmental science.",
           "target": "choosing a major",
-          "ipa": "dˈʊɹɹɪŋ tʃˈuːzɪŋ ɐ mˈeɪdʒɚ, ʃiː kəmpˈɛɹd kˈɔːɹsᵻz bᵻfˌɔːɹ dᵻsˈaɪdɪŋ ˌɔn ɛnvˌaɪɹənmˈɛntəl sˈaɪəns."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈtʃu.zɪŋ ə ˈmeɪ.dʒɚ ʃi kəm.ˈpɛɹd ˈkɔɹ.səz bɪ.ˈfɔɹ ˌdɪ.ˈsaɪ.dɪŋ ɑn ɪn.ˌvaɪ.ɹən.ˈmɛn.təl ˈsaɪ.əns/",
+          "ipa_original": "dˈʊɹɹɪŋ tʃˈuːzɪŋ ɐ mˈeɪdʒɚ, ʃiː kəmpˈɛɹd kˈɔːɹsᵻz bᵻfˌɔːɹ dᵻsˈaɪdɪŋ ˌɔn ɛnvˌaɪɹənmˈɛntəl sˈaɪəns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈuːzɪŋ ɐ mˈeɪdʒɚ/"
+  "ipa": "/ˈtʃu.zɪŋ ə ˈmeɪ.dʒɚ/",
+  "ipa_original": "/tʃˈuːzɪŋ ɐ mˈeɪdʒɚ/",
+  "ipa_accent": "en-US"
 }

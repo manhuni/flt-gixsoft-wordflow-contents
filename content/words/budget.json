@@ -3,7 +3,7 @@
   "text": "budget",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈbʌdʒɪt/",
+  "ipa": "/ˈbʌ.dʒɪt/",
   "forms": [
     "budgets",
     "budgeted"
@@ -26,23 +26,31 @@
           "sentence": "The project went over budget by ten percent.",
           "target": "budget",
           "cefr": "B1",
-          "ipa": "ðə pɹˈɑːdʒɛkt wɛnt ˌoʊvɚ bˈʌdʒɪt baɪ tˈɛn pɚsˈɛnt"
+          "ipa": "/ðə ˈpɹɑ.dʒɛkt wɛnt ˈoʊ.vɚ ˈbʌ.dʒɪt baɪ tɛn pɚ.ˈsɛnt/",
+          "ipa_original": "ðə pɹˈɑːdʒɛkt wɛnt ˌoʊvɚ bˈʌdʒɪt baɪ tˈɛn pɚsˈɛnt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_budget_2",
           "sentence": "We set aside a small budget for tools.",
           "target": "budget",
           "cefr": "B1",
-          "ipa": "wiː sˈɛt ɐsˈaɪd ɐ smˈɔːl bˈʌdʒɪt fɔːɹ tˈuːlz"
+          "ipa": "/wi sɛt ə.ˈsaɪd ə smɔl ˈbʌ.dʒɪt fɚ tulz/",
+          "ipa_original": "wiː sˈɛt ɐsˈaɪd ɐ smˈɔːl bˈʌdʒɪt fɔːɹ tˈuːlz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_budget_9",
           "sentence": "Planning worksheet: Start the monthly budget with expenses you expect every month, such as housing and transport. Set aside a separate amount for costs that occur occasionally.\n\nAt the end of the month, compare the plan with what you spent. Adjust categories that turned out to be unrealistic.",
           "target": "budget",
           "cefr": "B1",
-          "ipa": "plˈænɪŋ wˈɜːkʃiːt stˈɑːɹt ðə mˈʌnθli bˈʌdʒɪt wɪð ɛkspˈɛnsᵻz juː ɛkspˈɛkt ˈɛvɹi mˈʌnθ sˈʌtʃ ɐz hˈaʊzɪŋ ænd tɹˈænspoːɹt sˈɛt ɐsˈaɪd ɐ sˈɛpɹət ɐmˈaʊnt fɔːɹ kˈɔsts ðæt əkˈɜːɹ əkˈeɪʒənəli\n\næt ðɪ ˈɛnd ʌvðə mˈʌnθ kəmpˈɛɹ ðə plˈæn wɪð wʌt juː spˈɛnt ɐdʒˈʌst kˈæɾɪɡɚɹiz ðæt tˈɜːnd ˈaʊt təbi ʌnɹiːəlˈɪstɪk"
+          "ipa": "/ˈplæ.nɪŋ ˈwɝk.ˌʃit stɑɹt ðə ˈmʌnθ.li ˈbʌ.dʒɪt wɪð ɪk.ˈspɛn.səz ju ɪk.ˈspɛkt ˈɛ.vɚ.i mʌnθ sʌtʃ æz ˈhaʊ.zɪŋ ənd tɹæn.ˈspɔɹt sɛt ə.ˈsaɪd ə ˈsɛ.pɚ.ˌeɪt ə.ˈmaʊnt fɚ kɑsts ðæt ə.ˈkɝ ə.ˈkeɪ.ʒə.nə.li ət ði ɛnd əv ðə mʌnθ kəm.ˈpɛɹ ðə plæn wɪð wʌt ju spɛnt ə.ˈdʒʌst ˈkæ.tə.ˌɡɔ.ɹiz ðæt tɝnd aʊt tə bi ən.ˌɹi.ˈlɪ.stɪk/",
+          "ipa_original": "plˈænɪŋ wˈɜːkʃiːt stˈɑːɹt ðə mˈʌnθli bˈʌdʒɪt wɪð ɛkspˈɛnsᵻz juː ɛkspˈɛkt ˈɛvɹi mˈʌnθ sˈʌtʃ ɐz hˈaʊzɪŋ ænd tɹˈænspoːɹt sˈɛt ɐsˈaɪd ɐ sˈɛpɹət ɐmˈaʊnt fɔːɹ kˈɔsts ðæt əkˈɜːɹ əkˈeɪʒənəli\n\næt ðɪ ˈɛnd ʌvðə mˈʌnθ kəmpˈɛɹ ðə plˈæn wɪð wʌt juː spˈɛnt ɐdʒˈʌst kˈæɾɪɡɚɹiz ðæt tˈɜːnd ˈaʊt təbi ʌnɹiːəlˈɪstɪk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈbʌdʒɪt/",
+  "ipa_accent": "en-US"
 }

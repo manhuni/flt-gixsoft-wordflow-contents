@@ -26,16 +26,22 @@
           "sentence": "I wish you a happy birthday.",
           "target": "wish",
           "cefr": "B1",
-          "ipa": "aɪ wˈɪʃ juː ɐ hˈæpi bˈɜːθdeɪ"
+          "ipa": "/aɪ wɪʃ ju ə ˈhæ.pi ˈbɝθ.ˌdeɪ/",
+          "ipa_original": "aɪ wˈɪʃ juː ɐ hˈæpi bˈɜːθdeɪ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_wish_2",
           "sentence": "She wished she had more time.",
           "target": "wished",
           "cefr": "B1",
-          "ipa": "ʃiː wˈɪʃt ʃiː hæd mˈoːɹ tˈaɪm"
+          "ipa": "/ʃi wɪʃt ʃi hæd mɔɹ taɪm/",
+          "ipa_original": "ʃiː wˈɪʃt ʃiː hæd mˈoːɹ tˈaɪm",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/wɪʃ/",
+  "ipa_accent": "en-US"
 }

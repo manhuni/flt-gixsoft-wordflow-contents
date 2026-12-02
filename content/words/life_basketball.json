@@ -20,10 +20,14 @@
           "id": "ex_life_22_19",
           "sentence": "At basketball practice, we worked on moving quickly between offense and defense.",
           "target": "basketball",
-          "ipa": "æt bˈæskɪtbˌɔːl pɹˈæktɪs, wiː wˈɜːkt ˌɔn mˈuːvɪŋ kwˈɪkli bᵻtwˌiːn əfˈɛns ænd dᵻfˈɛns."
+          "ipa": "/ət ˈbæ.skət.ˌbɔl ˈpɹæk.təs wi wɝkt ɑn ˈmu.vɪŋ ˈkwɪ.kli bɪ.ˈtwin ə.ˈfɛns ənd dɪ.ˈfɛns/",
+          "ipa_original": "æt bˈæskɪtbˌɔːl pɹˈæktɪs, wiː wˈɜːkt ˌɔn mˈuːvɪŋ kwˈɪkli bᵻtwˌiːn əfˈɛns ænd dᵻfˈɛns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈæskɪtbˌɔːl/"
+  "ipa": "/ˈbæ.skət.ˌbɔl/",
+  "ipa_original": "/bˈæskɪtbˌɔːl/",
+  "ipa_accent": "en-US"
 }

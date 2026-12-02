@@ -20,10 +20,14 @@
           "id": "ex_life_04_17",
           "sentence": "When it rained, the cousins taught each other several childhood games they could play inside.",
           "target": "childhood games",
-          "ipa": "wˌɛn ɪt ɹˈeɪnd, ðə kˈʌzənz tˈɔːt ˈiːtʃ ˈʌðɚ sˈɛvɹəl tʃˈaɪldhʊd ɡˈeɪmz ðeɪ kʊd plˈeɪ ɪnsˈaɪd."
+          "ipa": "/wɛn ɪt ɹeɪnd ðə ˈkʌ.zənz tɔt itʃ ˈʌ.ðɚ ˈsɛv.ɹəl ˈtʃaɪld.ˌhʊd ɡeɪmz ðeɪ kʊd pleɪ ˌɪn.ˈsaɪd/",
+          "ipa_original": "wˌɛn ɪt ɹˈeɪnd, ðə kˈʌzənz tˈɔːt ˈiːtʃ ˈʌðɚ sˈɛvɹəl tʃˈaɪldhʊd ɡˈeɪmz ðeɪ kʊd plˈeɪ ɪnsˈaɪd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈaɪldhʊd ɡˈeɪmz/"
+  "ipa": "/ˈtʃaɪld.ˌhʊd ɡeɪmz/",
+  "ipa_original": "/tʃˈaɪldhʊd ɡˈeɪmz/",
+  "ipa_accent": "en-US"
 }

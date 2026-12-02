@@ -20,10 +20,14 @@
           "id": "ex_life_21_10",
           "sentence": "The police asked witnesses to stay nearby until someone could speak with them.",
           "target": "police",
-          "ipa": "ðə pəlˈiːs ˈæskt wˈɪtnəsᵻz tə stˈeɪ nˈɪɹbaɪ ʌntˈɪl sˈʌmwʌn kʊd spˈiːk wɪð ðˌɛm."
+          "ipa": "/ðə pə.ˈlis æskt ˈwɪt.nə.səz tə steɪ ˌnɪɹ.ˈbaɪ ən.ˈtɪl ˈsʌm.ˌwʌn kʊd spik wɪð ðɛm/",
+          "ipa_original": "ðə pəlˈiːs ˈæskt wˈɪtnəsᵻz tə stˈeɪ nˈɪɹbaɪ ʌntˈɪl sˈʌmwʌn kʊd spˈiːk wɪð ðˌɛm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pəlˈiːs/"
+  "ipa": "/pə.ˈlis/",
+  "ipa_original": "/pəlˈiːs/",
+  "ipa_accent": "en-US"
 }

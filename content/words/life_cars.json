@@ -20,10 +20,14 @@
           "id": "ex_life_15_10",
           "sentence": "The cars queued behind the bus until it was safe to pass.",
           "target": "cars",
-          "ipa": "ðə kˈɑːɹz kjˈuːd bᵻhˌaɪnd ðə bˈʌs ʌntˈɪl ɪt wʌz sˈeɪf tə pˈæs."
+          "ipa": "/ðə kɑɹz kjud bɪ.ˈhaɪnd ðə bʌs ən.ˈtɪl ɪt wəz seɪf tə pæs/",
+          "ipa_original": "ðə kˈɑːɹz kjˈuːd bᵻhˌaɪnd ðə bˈʌs ʌntˈɪl ɪt wʌz sˈeɪf tə pˈæs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɑːɹz/"
+  "ipa": "/kɑɹz/",
+  "ipa_original": "/kˈɑːɹz/",
+  "ipa_accent": "en-US"
 }

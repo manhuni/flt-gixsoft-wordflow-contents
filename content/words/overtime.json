@@ -3,7 +3,7 @@
   "text": "overtime",
   "type": "WORD",
   "frequency": 450,
-  "ipa": "/ˈoʊvərtaɪm/",
+  "ipa": "/ˈoʊ.vɚ.ˌtaɪm/",
   "forms": [],
   "topic_ids": [
     "topic_work"
@@ -22,16 +22,22 @@
           "sentence": "I worked overtime three nights this week.",
           "target": "overtime",
           "cefr": "B2",
-          "ipa": "aɪ wˈɜːkt ˈoʊvɚtˌaɪm θɹˈiː nˈaɪts ðɪs wˈiːk"
+          "ipa": "/aɪ wɝkt ˈoʊ.vɚ.ˌtaɪm θɹi naɪts ðɪs wik/",
+          "ipa_original": "aɪ wˈɜːkt ˈoʊvɚtˌaɪm θɹˈiː nˈaɪts ðɪs wˈiːk",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_overtime_2",
           "sentence": "The company pays extra money for overtime at the weekend.",
           "target": "overtime",
           "cefr": "B2",
-          "ipa": "ðə kˈʌmpəni pˈeɪz ˈɛkstɹə mˈʌni fɔːɹ ˈoʊvɚtˌaɪm æt ðə wˈiːkɛnd"
+          "ipa": "/ðə ˈkʌm.pə.ˌni peɪz ˈɛk.stɹə ˈmʌ.ni fɚ ˈoʊ.vɚ.ˌtaɪm ət ðə ˈwi.ˌkɛnd/",
+          "ipa_original": "ðə kˈʌmpəni pˈeɪz ˈɛkstɹə mˈʌni fɔːɹ ˈoʊvɚtˌaɪm æt ðə wˈiːkɛnd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈoʊvərtaɪm/",
+  "ipa_accent": "en-US"
 }

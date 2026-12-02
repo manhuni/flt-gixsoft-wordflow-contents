@@ -20,16 +20,22 @@
           "id": "ex_life_16_01",
           "sentence": "During travel planning, we left an extra day for delays and checked which attractions needed reservations.",
           "target": "travel planning",
-          "ipa": "dˈʊɹɹɪŋ tɹˈævəl plˈænɪŋ, wiː lˈɛft ɐn ˈɛkstɹə dˈeɪ fɔːɹ dᵻlˈeɪz ænd tʃˈɛkt wˌɪtʃ ɐtɹˈækʃənz nˈiːdᵻd ɹˌɛzɚvˈeɪʃənz."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈtɹæ.vəl ˈplæ.nɪŋ wi lɛft ən ˈɛk.stɹə deɪ fɚ dɪ.ˈleɪz ənd tʃɛkt wɪtʃ ə.ˈtɹæk.ʃənz ˈni.dəd ˌɹɛ.zɚ.ˈveɪ.ʃənz/",
+          "ipa_original": "dˈʊɹɹɪŋ tɹˈævəl plˈænɪŋ, wiː lˈɛft ɐn ˈɛkstɹə dˈeɪ fɔːɹ dᵻlˈeɪz ænd tʃˈɛkt wˌɪtʃ ɐtɹˈækʃənz nˈiːdᵻd ɹˌɛzɚvˈeɪʃənz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_16_reading",
           "sentence": "During travel planning, we set aside one day with no reservations. When heavy rain closed the walking trail, that spare day let us move the hike and visit a museum instead. We were glad the whole trip did not depend on one forecast.",
           "target": "travel planning",
-          "ipa": "dˈʊɹɹɪŋ tɹˈævəl plˈænɪŋ, wiː sˈɛt ɐsˈaɪd wˈʌn dˈeɪ wɪð nˈoʊ ɹˌɛzɚvˈeɪʃənz. wˌɛn hˈɛvi ɹˈeɪn klˈoʊzd ðə wˈɔːkɪŋ tɹˈeɪl, ðæt spˈɛɹ dˈeɪ lˈɛt ˌʌs mˈuːv ðə hˈaɪk ænd vˈɪzɪt ɐ mjuːzˈiəm ɪnstˈɛd. wiː wɜː ɡlˈæd ðə hˈoʊl tɹˈɪp dɪdnˌɑːt dᵻpˈɛnd ˌɔn wˈʌn fˈɔːɹkæst."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈtɹæ.vəl ˈplæ.nɪŋ wi sɛt ə.ˈsaɪd wʌn deɪ wɪð noʊ ˌɹɛ.zɚ.ˈveɪ.ʃənz wɛn ˈhɛ.vi ɹeɪn kloʊzd ðə ˈwɔ.kɪŋ tɹeɪl ðæt spɛɹ deɪ lɛt ʌs muv ðə haɪk ənd ˈvɪ.zɪt ə mju.ˈzi.əm ˌɪn.ˈstɛd wi wɝ ɡlæd ðə hoʊl tɹɪp dɪd nɑt dɪ.ˈpɛnd ɑn wʌn ˈfɔɹ.ˌkæst/",
+          "ipa_original": "dˈʊɹɹɪŋ tɹˈævəl plˈænɪŋ, wiː sˈɛt ɐsˈaɪd wˈʌn dˈeɪ wɪð nˈoʊ ɹˌɛzɚvˈeɪʃənz. wˌɛn hˈɛvi ɹˈeɪn klˈoʊzd ðə wˈɔːkɪŋ tɹˈeɪl, ðæt spˈɛɹ dˈeɪ lˈɛt ˌʌs mˈuːv ðə hˈaɪk ænd vˈɪzɪt ɐ mjuːzˈiəm ɪnstˈɛd. wiː wɜː ɡlˈæd ðə hˈoʊl tɹˈɪp dɪdnˌɑːt dᵻpˈɛnd ˌɔn wˈʌn fˈɔːɹkæst.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈævəl plˈænɪŋ/"
+  "ipa": "/ˈtɹæ.vəl ˈplæ.nɪŋ/",
+  "ipa_original": "/tɹˈævəl plˈænɪŋ/",
+  "ipa_accent": "en-US"
 }

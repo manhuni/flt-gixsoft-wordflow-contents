@@ -20,10 +20,14 @@
           "id": "ex_life_08_12",
           "sentence": "The shop sells household appliances that make everyday jobs easier.",
           "target": "household appliances",
-          "ipa": "ðə ʃˈɑːp sˈɛlz hˈaʊshoʊld ɐplˈaɪənsᵻz ðæt mˌeɪk ˈɛvɹɪdˌeɪ dʒˈɑːbz ˈiːziɚ."
+          "ipa": "/ðə ʃɑp sɛlz ˈhaʊs.ˌhoʊld ə.ˈplaɪ.ən.səz ðæt meɪk ˌɛv.ɹi.ˈdeɪ dʒɑbz ˈi.zi.ɚ/",
+          "ipa_original": "ðə ʃˈɑːp sˈɛlz hˈaʊshoʊld ɐplˈaɪənsᵻz ðæt mˌeɪk ˈɛvɹɪdˌeɪ dʒˈɑːbz ˈiːziɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈaʊshoʊld ɐplˈaɪənsᵻz/"
+  "ipa": "/ˈhaʊs.ˌhoʊld ə.ˈplaɪ.ən.səz/",
+  "ipa_original": "/hˈaʊshoʊld ɐplˈaɪənsᵻz/",
+  "ipa_accent": "en-US"
 }

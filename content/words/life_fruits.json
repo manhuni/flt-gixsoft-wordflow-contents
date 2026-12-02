@@ -20,10 +20,14 @@
           "id": "ex_life_09_01",
           "sentence": "At the market the seller offered two fruits that we had never tasted before.",
           "target": "fruits",
-          "ipa": "æt ðə mˈɑːɹkɪt ðə sˈɛlɚɹ ˈɔfɚd tˈuː fɹˈuːts ðæt wiː hæd nˈɛvɚ tˈeɪstᵻd bᵻfˈɔːɹ."
+          "ipa": "/ət ðə ˈmɑɹ.kət ðə ˈsɛ.lɚ ˈɔ.fɚd tu fɹuts ðæt wi hæd ˈnɛ.vɚ ˈteɪ.stɪd bɪ.ˈfɔɹ/",
+          "ipa_original": "æt ðə mˈɑːɹkɪt ðə sˈɛlɚɹ ˈɔfɚd tˈuː fɹˈuːts ðæt wiː hæd nˈɛvɚ tˈeɪstᵻd bᵻfˈɔːɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fɹˈuːts/"
+  "ipa": "/fɹuts/",
+  "ipa_original": "/fɹˈuːts/",
+  "ipa_accent": "en-US"
 }

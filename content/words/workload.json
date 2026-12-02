@@ -22,17 +22,23 @@
           "sentence": "We shared the workload across the team.",
           "target": "workload",
           "cefr": "B2",
-          "ipa": "wiː ʃˈɛɹd ðə wˈɜːkloʊd əkɹˌɑːs ðə tˈiːm"
+          "ipa": "/wi ʃɛɹd ðə ˈwɝ.ˌkloʊd ə.ˈkɹɔs ðə tim/",
+          "ipa_original": "wiː ʃˈɛɹd ðə wˈɜːkloʊd əkɹˌɑːs ðə tˈiːm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_workload_1_2",
           "sentence": "Her workload increased after the project started.",
           "target": "workload",
           "cefr": "B2",
-          "ipa": "hɜː wˈɜːkloʊd ɪŋkɹˈiːst ˈæftɚ ðə pɹˈɑːdʒɛkt stˈɑːɹɾᵻd"
+          "ipa": "/hɝ ˈwɝ.ˌkloʊd ˌɪn.ˈkɹist ˈæf.tɚ ðə ˈpɹɑ.dʒɛkt ˈstɑɹ.tɪd/",
+          "ipa_original": "hɜː wˈɜːkloʊd ɪŋkɹˈiːst ˈæftɚ ðə pɹˈɑːdʒɛkt stˈɑːɹɾᵻd",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɜːkloʊd/"
+  "ipa": "/ˈwɝ.ˌkloʊd/",
+  "ipa_original": "/wˈɜːkloʊd/",
+  "ipa_accent": "en-US"
 }

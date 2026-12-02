@@ -20,10 +20,14 @@
           "id": "ex_life_11_09",
           "sentence": "The handbook lists employee benefits such as paid leave and access to training.",
           "target": "employee benefits",
-          "ipa": "ðə hˈændbʊk lˈɪsts ɛmplˈɔɪiː bˈɛnɪfˌɪts sˈʌtʃ ɐz pˈeɪd lˈiːv ænd ˈæksɛs tə tɹˈeɪnɪŋ."
+          "ipa": "/ðə ˈhænd.ˌbʊk lɪsts ɛm.ˈplɔɪ.i ˈbɛ.nə.fɪts sʌtʃ æz peɪd liv ənd ˈæk.ˌsɛs tə ˈtɹeɪ.nɪŋ/",
+          "ipa_original": "ðə hˈændbʊk lˈɪsts ɛmplˈɔɪiː bˈɛnɪfˌɪts sˈʌtʃ ɐz pˈeɪd lˈiːv ænd ˈæksɛs tə tɹˈeɪnɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɛmplˈɔɪiː bˈɛnɪfˌɪts/"
+  "ipa": "/ɛm.ˈplɔɪ.i ˈbɛ.nə.fɪts/",
+  "ipa_original": "/ɛmplˈɔɪiː bˈɛnɪfˌɪts/",
+  "ipa_accent": "en-US"
 }

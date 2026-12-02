@@ -20,10 +20,14 @@
           "id": "ex_life_05_20",
           "sentence": "Doing her own laundry and keeping a budget gave her more independence.",
           "target": "independence",
-          "ipa": "dˌuːɪŋ hɜːɹ ˈoʊn lˈɔːndɹi ænd kˈiːpɪŋ ɐ bˈʌdʒɪt ɡˈeɪv hɜː mˈɔːɹ ˌɪndᵻpˈɛndəns."
+          "ipa": "/ˈdu.ɪŋ hɝ oʊn ˈlɔn.dɹi ənd ˈki.pɪŋ ə ˈbʌ.dʒɪt ɡeɪv hɝ mɔɹ ˌɪn.dɪ.ˈpɛn.dəns/",
+          "ipa_original": "dˌuːɪŋ hɜːɹ ˈoʊn lˈɔːndɹi ænd kˈiːpɪŋ ɐ bˈʌdʒɪt ɡˈeɪv hɜː mˈɔːɹ ˌɪndᵻpˈɛndəns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌɪndᵻpˈɛndəns/"
+  "ipa": "/ˌɪn.dɪ.ˈpɛn.dəns/",
+  "ipa_original": "/ˌɪndᵻpˈɛndəns/",
+  "ipa_accent": "en-US"
 }

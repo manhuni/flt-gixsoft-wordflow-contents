@@ -3,7 +3,7 @@
   "text": "sleep",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/sliːp/",
+  "ipa": "/slip/",
   "forms": [
     "sleeps",
     "slept",
@@ -26,7 +26,9 @@
           "sentence": "I did not sleep well last night.",
           "target": "sleep",
           "cefr": "A2",
-          "ipa": "aɪ dɪdnˌɑːt slˈiːp wˈɛl lˈæst nˈaɪt"
+          "ipa": "/aɪ dɪd nɑt slip wɛl læst naɪt/",
+          "ipa_original": "aɪ dɪdnˌɑːt slˈiːp wˈɛl lˈæst nˈaɪt",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -43,9 +45,13 @@
           "sentence": "A good night of sleep does wonders.",
           "target": "sleep",
           "cefr": "A2",
-          "ipa": "ɐ ɡˈʊd nˈaɪt ʌv slˈiːp dˈʌz wˈʌndɚz"
+          "ipa": "/ə ɡʊd naɪt əv slip dʌz ˈwʌn.dɚz/",
+          "ipa_original": "ɐ ɡˈʊd nˈaɪt ʌv slˈiːp dˈʌz wˈʌndɚz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/sliːp/",
+  "ipa_accent": "en-US"
 }

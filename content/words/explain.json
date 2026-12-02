@@ -3,7 +3,7 @@
   "text": "explain",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ɪkˈspleɪn/",
+  "ipa": "/ɪk.ˈspleɪn/",
   "forms": [
     "explains",
     "explained",
@@ -26,16 +26,22 @@
           "sentence": "Can you explain the rule again?",
           "target": "explain",
           "cefr": "A2",
-          "ipa": "kæn juː ɛksplˈeɪn ðə ɹˈuːl ɐɡˈɛn"
+          "ipa": "/kən ju ɪk.ˈspleɪn ðə ɹul ə.ˈɡɛn/",
+          "ipa_original": "kæn juː ɛksplˈeɪn ðə ɹˈuːl ɐɡˈɛn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_explain_2",
           "sentence": "He explained the problem in two sentences.",
           "target": "explained",
           "cefr": "A2",
-          "ipa": "hiː ɛksplˈeɪnd ðə pɹˈɑːbləm ɪn tˈuː sˈɛntənsᵻz"
+          "ipa": "/hi ɪk.ˈspleɪnd ðə ˈpɹɑ.bləm ɪn tu ˈsɛn.tən.səz/",
+          "ipa_original": "hiː ɛksplˈeɪnd ðə pɹˈɑːbləm ɪn tˈuː sˈɛntənsᵻz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɪkˈspleɪn/",
+  "ipa_accent": "en-US"
 }

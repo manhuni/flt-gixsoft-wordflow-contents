@@ -20,10 +20,14 @@
           "id": "ex_life_12_25",
           "sentence": "The museum lecture on inheritance and wealth examined how property passes between generations.",
           "target": "inheritance and wealth",
-          "ipa": "ðə mjuːzˈiəm lˈɛktʃɚɹ ˌɔn ɪnhˈɛɹɪtəns ænd wˈɛlθ ɛɡzˈæmɪnd hˌaʊ pɹˈɑːpɚɾi pˈæsᵻz bᵻtwˌiːn dʒˌɛnɚɹˈeɪʃənz."
+          "ipa": "/ðə mju.ˈzi.əm ˈlɛk.tʃɚ ɑn ˌɪn.ˈhɛ.ɹə.təns ənd wɛlθ ɪɡ.ˈzæ.mənd haʊ ˈpɹɑ.pɚ.ti ˈpæ.səz bɪ.ˈtwin ˌdʒɛ.nɚ.ˈeɪ.ʃənz/",
+          "ipa_original": "ðə mjuːzˈiəm lˈɛktʃɚɹ ˌɔn ɪnhˈɛɹɪtəns ænd wˈɛlθ ɛɡzˈæmɪnd hˌaʊ pɹˈɑːpɚɾi pˈæsᵻz bᵻtwˌiːn dʒˌɛnɚɹˈeɪʃənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɪnhˈɛɹɪtəns ænd wˈɛlθ/"
+  "ipa": "/ˌɪn.ˈhɛ.ɹə.təns ənd wɛlθ/",
+  "ipa_original": "/ɪnhˈɛɹɪtəns ænd wˈɛlθ/",
+  "ipa_accent": "en-US"
 }

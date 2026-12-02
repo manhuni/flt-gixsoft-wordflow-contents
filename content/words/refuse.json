@@ -3,7 +3,7 @@
   "text": "refuse",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/rɪˈfjuːz/",
+  "ipa": "/ɹə.ˈfjuz/",
   "forms": [
     "refuses",
     "refused",
@@ -26,16 +26,22 @@
           "sentence": "He refused to pay for the damage.",
           "target": "refused",
           "cefr": "B1",
-          "ipa": "hiː ɹᵻfjˈuːzd tə pˈeɪ fɚðə dˈæmɪdʒ"
+          "ipa": "/hi ɹə.ˈfjuzd tə peɪ fɚ ðə ˈdæ.mədʒ/",
+          "ipa_original": "hiː ɹᵻfjˈuːzd tə pˈeɪ fɚðə dˈæmɪdʒ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_refuse_2",
           "sentence": "They refused our offer politely.",
           "target": "refused",
           "cefr": "B1",
-          "ipa": "ðeɪ ɹᵻfjˈuːzd ˌaʊɚɹ ˈɔfɚ pəlˈaɪtli"
+          "ipa": "/ðeɪ ɹə.ˈfjuzd ˈaʊ.ɚ ˈɔ.fɚ pə.ˈlaɪt.li/",
+          "ipa_original": "ðeɪ ɹᵻfjˈuːzd ˌaʊɚɹ ˈɔfɚ pəlˈaɪtli",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈfjuːz/",
+  "ipa_accent": "en-US"
 }

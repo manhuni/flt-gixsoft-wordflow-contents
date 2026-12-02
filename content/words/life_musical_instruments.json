@@ -20,10 +20,14 @@
           "id": "ex_life_22_08",
           "sentence": "The musical instruments were packed away after the band finished its rehearsal.",
           "target": "musical instruments",
-          "ipa": "ðə mjˈuːzɪkəl ˈɪnstɹəmənts wɜː pˈækt ɐwˈeɪ ˈæftɚ ðə bˈænd fˈɪnɪʃt ɪts ɹᵻhˈɜːsəl."
+          "ipa": "/ðə ˈmju.zɪ.kəl ˈɪn.stɹə.mənts wɝ pækt ə.ˈweɪ ˈæf.tɚ ðə bænd ˈfɪ.nɪʃt ɪts ɹɪ.ˈhɝ.səl/",
+          "ipa_original": "ðə mjˈuːzɪkəl ˈɪnstɹəmənts wɜː pˈækt ɐwˈeɪ ˈæftɚ ðə bˈænd fˈɪnɪʃt ɪts ɹᵻhˈɜːsəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mjˈuːzɪkəl ˈɪnstɹəmənts/"
+  "ipa": "/ˈmju.zɪ.kəl ˈɪn.stɹə.mənts/",
+  "ipa_original": "/mjˈuːzɪkəl ˈɪnstɹəmənts/",
+  "ipa_accent": "en-US"
 }

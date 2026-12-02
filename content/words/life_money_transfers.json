@@ -20,10 +20,14 @@
           "id": "ex_life_12_06",
           "sentence": "She compared the fees for money transfers before sending funds to her family.",
           "target": "money transfers",
-          "ipa": "ʃiː kəmpˈɛɹd ðə fˈiːz fɔːɹ mˈʌni tɹˈænsfɜːz bᵻfˌɔːɹ sˈɛndɪŋ fˈʌndz tə hɜː fˈæmɪli."
+          "ipa": "/ʃi kəm.ˈpɛɹd ðə fiz fɚ ˈmʌ.ni tɹæns.ˈfɝz bɪ.ˈfɔɹ ˈsɛn.dɪŋ fʌndz tə hɝ ˈfæ.mə.li/",
+          "ipa_original": "ʃiː kəmpˈɛɹd ðə fˈiːz fɔːɹ mˈʌni tɹˈænsfɜːz bᵻfˌɔːɹ sˈɛndɪŋ fˈʌndz tə hɜː fˈæmɪli.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈʌni tɹˈænsfɜːz/"
+  "ipa": "/ˈmʌ.ni tɹæns.ˈfɝz/",
+  "ipa_original": "/mˈʌni tɹˈænsfɜːz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_05_15",
           "sentence": "The adviser asked about her career interests before suggesting a visit to a design studio.",
           "target": "career interests",
-          "ipa": "ðɪ ɐdvˈaɪzɚɹ ˈæskt ɐbˌaʊt hɜː kɚɹˈɪɹ ˈɪntɹɛsts bᵻfˌɔːɹ sədʒˈɛstɪŋ ɐ vˈɪzɪt tʊ ɐ dɪzˈaɪn stˈuːdɪˌoʊ."
+          "ipa": "/ði æd.ˈvaɪ.zɚ æskt ə.ˈbaʊt hɝ kɚ.ˈɪɹ ˈɪn.tɹəsts bɪ.ˈfɔɹ sə.ˈdʒɛ.stɪŋ ə ˈvɪ.zɪt tə ə dɪ.ˈzaɪn ˈstu.di.ˌoʊ/",
+          "ipa_original": "ðɪ ɐdvˈaɪzɚɹ ˈæskt ɐbˌaʊt hɜː kɚɹˈɪɹ ˈɪntɹɛsts bᵻfˌɔːɹ sədʒˈɛstɪŋ ɐ vˈɪzɪt tʊ ɐ dɪzˈaɪn stˈuːdɪˌoʊ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɚɹˈɪɹ ˈɪntɹɛsts/"
+  "ipa": "/kɚ.ˈɪɹ ˈɪn.tɹəsts/",
+  "ipa_original": "/kɚɹˈɪɹ ˈɪntɹɛsts/",
+  "ipa_accent": "en-US"
 }

@@ -23,17 +23,23 @@
           "sentence": "We prepared dinner in the communal kitchen.",
           "target": "communal",
           "cefr": "B2",
-          "ipa": "wiː pɹɪpˈɛɹd dˈɪnɚɹ ɪnðə kəmjˈuːnəl kˈɪtʃən"
+          "ipa": "/wi pɹi.ˈpɛɹd ˈdɪ.nɚ ɪn ðə kə.ˈmju.nəl ˈkɪ.tʃən/",
+          "ipa_original": "wiː pɹɪpˈɛɹd dˈɪnɚɹ ɪnðə kəmjˈuːnəl kˈɪtʃən",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_communal_1_2",
           "sentence": "The building has a communal garden.",
           "target": "communal",
           "cefr": "B2",
-          "ipa": "ðə bˈɪldɪŋ hɐz ɐ kəmjˈuːnəl ɡˈɑːɹdən"
+          "ipa": "/ðə ˈbɪl.dɪŋ hæz ə kə.ˈmju.nəl ˈɡɑɹ.dən/",
+          "ipa_original": "ðə bˈɪldɪŋ hɐz ɐ kəmjˈuːnəl ɡˈɑːɹdən",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kəmjˈuːnəl/"
+  "ipa": "/kə.ˈmju.nəl/",
+  "ipa_original": "/kəmjˈuːnəl/",
+  "ipa_accent": "en-US"
 }

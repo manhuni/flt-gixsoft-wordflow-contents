@@ -3,7 +3,7 @@
   "text": "report",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/rɪˈpɔːrt/",
+  "ipa": "/ɹi.ˈpɔɹt/",
   "forms": [
     "reports",
     "reported",
@@ -26,16 +26,22 @@
           "sentence": "She wrote a short report about the accident.",
           "target": "report",
           "cefr": "B1",
-          "ipa": "ʃiː ɹˈoʊt ɐ ʃˈɔːɹt ɹᵻpˈoːɹt ɐbˌaʊt ðɪ ˈæksɪdənt"
+          "ipa": "/ʃi ɹoʊt ə ʃɔɹt ɹi.ˈpɔɹt ə.ˈbaʊt ði ˈæk.sə.dənt/",
+          "ipa_original": "ʃiː ɹˈoʊt ɐ ʃˈɔːɹt ɹᵻpˈoːɹt ɐbˌaʊt ðɪ ˈæksɪdənt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_report_2",
           "sentence": "The sales report comes out every Monday.",
           "target": "report",
           "cefr": "B1",
-          "ipa": "ðə sˈeɪlz ɹᵻpˈoːɹt kˈʌmz ˈaʊt ˈɛvɹi mˈʌndeɪ"
+          "ipa": "/ðə seɪlz ɹi.ˈpɔɹt kʌmz aʊt ˈɛ.vɚ.i ˈmʌn.di/",
+          "ipa_original": "ðə sˈeɪlz ɹᵻpˈoːɹt kˈʌmz ˈaʊt ˈɛvɹi mˈʌndeɪ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈpɔːrt/",
+  "ipa_accent": "en-US"
 }

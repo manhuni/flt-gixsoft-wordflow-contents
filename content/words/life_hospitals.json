@@ -21,16 +21,22 @@
           "id": "ex_life_10_14",
           "sentence": "There are two hospitals in town, but only one has an emergency department.",
           "target": "hospitals",
-          "ipa": "ðɛɹˌɑːɹ tˈuː hˈɑːspɪɾəlz ɪn tˈaʊn, bˌʌt ˈoʊnli wˈʌn hɐz ɐn ɪmˈɜːdʒənsi dᵻpˈɑːɹtmənt."
+          "ipa": "/ðɛɹ ɑɹ tu ˈhɑ.ˌspɪ.təlz ɪn taʊn bʌt ˈoʊn.li wʌn hæz ən ɪ.ˈmɝ.dʒən.si dɪ.ˈpɑɹt.mənt/",
+          "ipa_original": "ðɛɹˌɑːɹ tˈuː hˈɑːspɪɾəlz ɪn tˈaʊn, bˌʌt ˈoʊnli wˈʌn hɐz ɐn ɪmˈɜːdʒənsi dᵻpˈɑːɹtmənt.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_23_06",
           "sentence": "The hospitals published a list of clinics that were open on the holiday.",
           "target": "hospitals",
-          "ipa": "ðə hˈɑːspɪɾəlz pˈʌblɪʃt ɐ lˈɪst ʌv klˈɪnɪks ðæt wɜːɹ ˈoʊpən ɔnðə hˈɑːlɪdˌeɪ."
+          "ipa": "/ðə ˈhɑ.ˌspɪ.təlz ˈpʌ.blɪʃt ə lɪst əv ˈklɪ.nɪks ðæt wɝ ˈoʊ.pən ɑn ðə ˈhɑ.lə.ˌdeɪ/",
+          "ipa_original": "ðə hˈɑːspɪɾəlz pˈʌblɪʃt ɐ lˈɪst ʌv klˈɪnɪks ðæt wɜːɹ ˈoʊpən ɔnðə hˈɑːlɪdˌeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈɑːspɪɾəlz/"
+  "ipa": "/ˈhɑ.ˌspɪ.təlz/",
+  "ipa_original": "/hˈɑːspɪɾəlz/",
+  "ipa_accent": "en-US"
 }

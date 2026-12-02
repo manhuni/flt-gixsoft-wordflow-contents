@@ -3,7 +3,7 @@
   "text": "invoice",
   "type": "WORD",
   "frequency": 500,
-  "ipa": "/ˈɪnvɔɪs/",
+  "ipa": "/ˈɪn.vɔɪs/",
   "forms": [
     "invoices",
     "invoiced",
@@ -27,16 +27,22 @@
           "sentence": "We sent the invoice on the first of the month.",
           "target": "invoice",
           "cefr": "B2",
-          "ipa": "wiː sˈɛnt ðɪ ˈɪnvɔɪs ɔnðə fˈɜːst ʌvðə mˈʌnθ"
+          "ipa": "/wi sɛnt ði ˈɪn.vɔɪs ɑn ðə fɝst əv ðə mʌnθ/",
+          "ipa_original": "wiː sˈɛnt ðɪ ˈɪnvɔɪs ɔnðə fˈɜːst ʌvðə mˈʌnθ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_invoice_2",
           "sentence": "Please pay this invoice within fourteen days.",
           "target": "invoice",
           "cefr": "B2",
-          "ipa": "plˈiːz pˈeɪ ðɪs ˈɪnvɔɪs wɪðˌɪn fˈoːɹtiːn dˈeɪz"
+          "ipa": "/pliz peɪ ðɪs ˈɪn.vɔɪs wɪ.ˈðɪn ˌfɔɹ.ˈtin deɪz/",
+          "ipa_original": "plˈiːz pˈeɪ ðɪs ˈɪnvɔɪs wɪðˌɪn fˈoːɹtiːn dˈeɪz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɪnvɔɪs/",
+  "ipa_accent": "en-US"
 }

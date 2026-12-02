@@ -3,7 +3,7 @@
   "text": "network",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/ˈnɛtwɜːrk/",
+  "ipa": "/ˈnɛ.ˌtwɝk/",
   "forms": [
     "networks"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The network is down in the whole building.",
           "target": "network",
           "cefr": "B1",
-          "ipa": "ðə nˈɛtwɜːk ɪz dˌaʊn ɪnðə hˈoʊl bˈɪldɪŋ"
+          "ipa": "/ðə ˈnɛ.ˌtwɝk ɪz daʊn ɪn ðə hoʊl ˈbɪl.dɪŋ/",
+          "ipa_original": "ðə nˈɛtwɜːk ɪz dˌaʊn ɪnðə hˈoʊl bˈɪldɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_network_2",
           "sentence": "She built a network of small shops across the city.",
           "target": "network",
           "cefr": "B1",
-          "ipa": "ʃiː bˈɪlt ɐ nˈɛtwɜːk ʌv smˈɔːl ʃˈɑːps əkɹˌɑːs ðə sˈɪɾi"
+          "ipa": "/ʃi bɪlt ə ˈnɛ.ˌtwɝk əv smɔl ʃɑps ə.ˈkɹɔs ðə ˈsɪ.ti/",
+          "ipa_original": "ʃiː bˈɪlt ɐ nˈɛtwɜːk ʌv smˈɔːl ʃˈɑːps əkɹˌɑːs ðə sˈɪɾi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈnɛtwɜːrk/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_04_02",
           "sentence": "On Fridays, children choose the order in which they review their school subjects.",
           "target": "school subjects",
-          "ipa": "ˌɔn fɹˈaɪdeɪz, tʃˈɪldɹən tʃˈuːz ðɪ ˈɔːɹdɚ ɪnwˌɪtʃ ðeɪ ɹᵻvjˈuː ðɛɹ skˈuːl sˈʌbdʒɛkts."
+          "ipa": "/ɑn ˈfɹaɪ.diz ˈtʃɪl.dɹən tʃuz ði ˈɔɹ.dɚ ɪn wɪtʃ ðeɪ ˌɹi.ˈvju ðɛɹ skul ˈsʌb.dʒɪkts/",
+          "ipa_original": "ˌɔn fɹˈaɪdeɪz, tʃˈɪldɹən tʃˈuːz ðɪ ˈɔːɹdɚ ɪnwˌɪtʃ ðeɪ ɹᵻvjˈuː ðɛɹ skˈuːl sˈʌbdʒɛkts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/skˈuːl sˈʌbdʒɛkts/"
+  "ipa": "/skul ˈsʌb.dʒɪkts/",
+  "ipa_original": "/skˈuːl sˈʌbdʒɛkts/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_21_07",
           "sentence": "Officials shared the dates of the local elections several weeks in advance.",
           "target": "elections",
-          "ipa": "əfˈɪʃəlz ʃˈɛɹd ðə dˈeɪts ʌvðə lˈoʊkəl ᵻlˈɛkʃənz sˈɛvɹəl wˈiːks ɪn ɐdvˈæns."
+          "ipa": "/ə.ˈfɪ.ʃəlz ʃɛɹd ðə deɪts əv ðə ˈloʊ.kəl ɪ.ˈlɛk.ʃənz ˈsɛv.ɹəl wiks ɪn əd.ˈvæns/",
+          "ipa_original": "əfˈɪʃəlz ʃˈɛɹd ðə dˈeɪts ʌvðə lˈoʊkəl ᵻlˈɛkʃənz sˈɛvɹəl wˈiːks ɪn ɐdvˈæns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ᵻlˈɛkʃənz/"
+  "ipa": "/ɪ.ˈlɛk.ʃənz/",
+  "ipa_original": "/ᵻlˈɛkʃənz/",
+  "ipa_accent": "en-US"
 }

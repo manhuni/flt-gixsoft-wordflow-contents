@@ -20,10 +20,14 @@
           "id": "ex_life_22_18",
           "sentence": "The football coach ended practice with a short passing drill.",
           "target": "football",
-          "ipa": "ðə fˈʊtbɔːl kˈoʊtʃ ˈɛndᵻd pɹˈæktɪs wɪð ɐ ʃˈɔːɹt pˈæsɪŋ dɹˈɪl."
+          "ipa": "/ðə ˈfʊt.ˌbɔl koʊtʃ ˈɛn.dəd ˈpɹæk.təs wɪð ə ʃɔɹt ˈpæ.sɪŋ dɹɪl/",
+          "ipa_original": "ðə fˈʊtbɔːl kˈoʊtʃ ˈɛndᵻd pɹˈæktɪs wɪð ɐ ʃˈɔːɹt pˈæsɪŋ dɹˈɪl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈʊtbɔːl/"
+  "ipa": "/ˈfʊt.ˌbɔl/",
+  "ipa_original": "/fˈʊtbɔːl/",
+  "ipa_accent": "en-US"
 }

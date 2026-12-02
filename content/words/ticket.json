@@ -3,7 +3,7 @@
   "text": "ticket",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ˈtɪkɪt/",
+  "ipa": "/ˈtɪ.kət/",
   "forms": [
     "tickets"
   ],
@@ -24,16 +24,22 @@
           "sentence": "Show your ticket at the gate.",
           "target": "ticket",
           "cefr": "A2",
-          "ipa": "ʃˈoʊ jʊɹ tˈɪkɪt æt ðə ɡˈeɪt"
+          "ipa": "/ʃoʊ jɔɹ ˈtɪ.kət ət ðə ɡeɪt/",
+          "ipa_original": "ʃˈoʊ jʊɹ tˈɪkɪt æt ðə ɡˈeɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_ticket_2",
           "sentence": "I bought a return ticket to Manchester.",
           "target": "ticket",
           "cefr": "A2",
-          "ipa": "aɪ bˈɔːt ɐ ɹᵻtˈɜːn tˈɪkɪt tə mˈæntʃɛstɚ"
+          "ipa": "/aɪ bɑt ə ɹɪ.ˈtɝn ˈtɪ.kət tə ˈmæn.ˌtʃɛ.stɚ/",
+          "ipa_original": "aɪ bˈɔːt ɐ ɹᵻtˈɜːn tˈɪkɪt tə mˈæntʃɛstɚ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈtɪkɪt/",
+  "ipa_accent": "en-US"
 }

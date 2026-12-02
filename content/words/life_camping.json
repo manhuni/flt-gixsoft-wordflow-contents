@@ -21,16 +21,22 @@
           "id": "ex_life_16_22",
           "sentence": "Before camping, we checked whether the campsite had drinking water.",
           "target": "camping",
-          "ipa": "bᵻfˌɔːɹ kˈæmpɪŋ, wiː tʃˈɛkt wˈɛðɚ ðə kˈæmpsaɪt hæd dɹˈɪŋkɪŋ wˈɔːɾɚ."
+          "ipa": "/bɪ.ˈfɔɹ ˈkæm.pɪŋ wi tʃɛkt ˈwɛ.ðɚ ðə ˈkæmp.ˌsaɪt hæd ˈdɹɪŋ.kɪŋ ˈwɔ.tɚ/",
+          "ipa_original": "bᵻfˌɔːɹ kˈæmpɪŋ, wiː tʃˈɛkt wˈɛðɚ ðə kˈæmpsaɪt hæd dɹˈɪŋkɪŋ wˈɔːɾɚ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_22_27",
           "sentence": "We postponed camping when overnight storms were forecast.",
           "target": "camping",
-          "ipa": "wiː poʊstpˈoʊnd kˈæmpɪŋ wɛn ˌoʊvɚnˈaɪt stˈɔːɹmz wɜː fˈɔːɹkæst."
+          "ipa": "/wi poʊst.ˈpoʊnd ˈkæm.pɪŋ wɛn ˌoʊ.vɚ.ˈnaɪt stɔɹmz wɝ ˈfɔɹ.ˌkæst/",
+          "ipa_original": "wiː poʊstpˈoʊnd kˈæmpɪŋ wɛn ˌoʊvɚnˈaɪt stˈɔːɹmz wɜː fˈɔːɹkæst.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈæmpɪŋ/"
+  "ipa": "/ˈkæm.pɪŋ/",
+  "ipa_original": "/kˈæmpɪŋ/",
+  "ipa_accent": "en-US"
 }

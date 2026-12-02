@@ -3,7 +3,7 @@
   "text": "boarding",
   "type": "WORD",
   "frequency": 450,
-  "ipa": "/ˈbɔːrdɪŋ/",
+  "ipa": "/ˈbɔɹ.dɪŋ/",
   "forms": [],
   "topic_ids": [
     "topic_travel"
@@ -22,16 +22,22 @@
           "sentence": "Boarding starts thirty minutes before the flight.",
           "target": "Boarding",
           "cefr": "B1",
-          "ipa": "bˈoːɹdɪŋ stˈɑːɹts θˈɜːɾi mˈɪnɪts bᵻfˌoːɹ ðə flˈaɪt"
+          "ipa": "/ˈbɔɹ.dɪŋ stɑɹts ˈθɝ.ˌdi ˈmɪ.nəts bɪ.ˈfɔɹ ðə flaɪt/",
+          "ipa_original": "bˈoːɹdɪŋ stˈɑːɹts θˈɜːɾi mˈɪnɪts bᵻfˌoːɹ ðə flˈaɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_boarding_2",
           "sentence": "The boarding gate has changed to number nine.",
           "target": "boarding",
           "cefr": "B1",
-          "ipa": "ðə bˈoːɹdɪŋ ɡˈeɪt hɐz tʃˈeɪndʒd tə nˈʌmbɚ nˈaɪn"
+          "ipa": "/ðə ˈbɔɹ.dɪŋ ɡeɪt hæz tʃeɪndʒd tə ˈnʌm.bɚ naɪn/",
+          "ipa_original": "ðə bˈoːɹdɪŋ ɡˈeɪt hɐz tʃˈeɪndʒd tə nˈʌmbɚ nˈaɪn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈbɔːrdɪŋ/",
+  "ipa_accent": "en-US"
 }

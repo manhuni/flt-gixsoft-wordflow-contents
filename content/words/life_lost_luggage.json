@@ -20,10 +20,14 @@
           "id": "ex_life_16_20",
           "sentence": "For lost luggage, keep your baggage receipt until your bag has arrived.",
           "target": "lost luggage",
-          "ipa": "fɔːɹ lˈɔst lˈʌɡɪdʒ, kˈiːp jʊɹ bˈæɡɪdʒ ɹᵻsˈiːt ʌntˈɪl jʊɹ bˈæɡ hɐz ɚɹˈaɪvd."
+          "ipa": "/fɚ lɔst ˈlʌ.ɡədʒ kip jɔɹ ˈbæ.ɡədʒ ɹɪ.ˈsit ən.ˈtɪl jɔɹ bæɡ hæz ɚ.ˈaɪvd/",
+          "ipa_original": "fɔːɹ lˈɔst lˈʌɡɪdʒ, kˈiːp jʊɹ bˈæɡɪdʒ ɹᵻsˈiːt ʌntˈɪl jʊɹ bˈæɡ hɐz ɚɹˈaɪvd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɔst lˈʌɡɪdʒ/"
+  "ipa": "/lɔst ˈlʌ.ɡədʒ/",
+  "ipa_original": "/lˈɔst lˈʌɡɪdʒ/",
+  "ipa_accent": "en-US"
 }

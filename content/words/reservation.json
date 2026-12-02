@@ -3,7 +3,7 @@
   "text": "reservation",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/ˌrɛzərˈveɪʃn/",
+  "ipa": "/ˌɹɛ.zɚ.ˈveɪ.ʃən/",
   "forms": [
     "reservations"
   ],
@@ -24,16 +24,22 @@
           "sentence": "I have a reservation for a table for two.",
           "target": "reservation",
           "cefr": "B1",
-          "ipa": "aɪ hæv ɐ ɹˌɛzɚvˈeɪʃən fɚɹə tˈeɪbəl fɔːɹ tˈuː"
+          "ipa": "/aɪ hæv ə ˌɹɛ.zɚ.ˈveɪ.ʃən fɚ ə ˈteɪ.bəl fɚ tu/",
+          "ipa_original": "aɪ hæv ɐ ɹˌɛzɚvˈeɪʃən fɚɹə tˈeɪbəl fɔːɹ tˈuː",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_reservation_2",
           "sentence": "They took my hotel reservation without asking.",
           "target": "reservation",
           "cefr": "B1",
-          "ipa": "ðeɪ tˈʊk maɪ hoʊtˈɛl ɹˌɛzɚvˈeɪʃən wɪðˌaʊt ˈæskɪŋ"
+          "ipa": "/ðeɪ tʊk maɪ hoʊ.ˈtɛl ˌɹɛ.zɚ.ˈveɪ.ʃən wɪ.ˈθaʊt ˈæ.skɪŋ/",
+          "ipa_original": "ðeɪ tˈʊk maɪ hoʊtˈɛl ɹˌɛzɚvˈeɪʃən wɪðˌaʊt ˈæskɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˌrɛzərˈveɪʃn/",
+  "ipa_accent": "en-US"
 }

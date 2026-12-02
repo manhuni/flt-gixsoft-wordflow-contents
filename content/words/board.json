@@ -3,7 +3,7 @@
   "text": "board",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/bɔːrd/",
+  "ipa": "/bɔɹd/",
   "forms": [
     "boards",
     "boarded",
@@ -26,16 +26,22 @@
           "sentence": "Passengers board from gate twelve.",
           "target": "board",
           "cefr": "B1",
-          "ipa": "pˈæsɪndʒɚz bˈoːɹd fɹʌm ɡˈeɪt twˈɛlv"
+          "ipa": "/ˈpæ.sən.dʒɚz bɔɹd fɹʌm ɡeɪt twɛlv/",
+          "ipa_original": "pˈæsɪndʒɚz bˈoːɹd fɹʌm ɡˈeɪt twˈɛlv",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_board_2",
           "sentence": "We boarded the plane in Paris.",
           "target": "boarded",
           "cefr": "B1",
-          "ipa": "wiː bˈoːɹdᵻd ðə plˈeɪn ɪn pˈæɹɪs"
+          "ipa": "/wi ˈbɔɹ.dəd ðə pleɪn ɪn ˈpɛ.ɹɪs/",
+          "ipa_original": "wiː bˈoːɹdᵻd ðə plˈeɪn ɪn pˈæɹɪs",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bɔːrd/",
+  "ipa_accent": "en-US"
 }

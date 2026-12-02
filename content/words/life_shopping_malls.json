@@ -20,10 +20,14 @@
           "id": "ex_life_13_04",
           "sentence": "On rainy days, families often meet at indoor shopping malls.",
           "target": "shopping malls",
-          "ipa": "ˌɔn ɹˈeɪni dˈeɪz, fˈæmɪliz ˈɔfən mˈiːt æɾ ˈɪndɔːɹ ʃˈɑːpɪŋ mˈɔːlz."
+          "ipa": "/ɑn ˈɹeɪ.ni deɪz ˈfæ.mə.liz ˈɔ.fən mit ət ˈɪn.ˌdɔɹ ˈʃɑ.pɪŋ mɔlz/",
+          "ipa_original": "ˌɔn ɹˈeɪni dˈeɪz, fˈæmɪliz ˈɔfən mˈiːt æɾ ˈɪndɔːɹ ʃˈɑːpɪŋ mˈɔːlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ʃˈɑːpɪŋ mˈɔːlz/"
+  "ipa": "/ˈʃɑ.pɪŋ mɔlz/",
+  "ipa_original": "/ʃˈɑːpɪŋ mˈɔːlz/",
+  "ipa_accent": "en-US"
 }

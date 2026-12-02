@@ -20,10 +20,14 @@
           "id": "ex_life_17_02",
           "sentence": "We updated our computer hardware so the computers could handle larger video files.",
           "target": "computer hardware",
-          "ipa": "wiː ʌpdˈeɪɾᵻd ˌaʊɚ kəmpjˈuːɾɚ hˈɑːɹdwɛɹ sˌoʊ ðə kəmpjˈuːɾɚz kʊd hˈændəl lˈɑːɹdʒɚ vˈɪdɪoʊ fˈaɪlz."
+          "ipa": "/wi əp.ˈdeɪ.tɪd ˈaʊ.ɚ kəm.ˈpju.tɚ ˈhɑɹ.ˌdwɛɹ soʊ ðə kəm.ˈpju.tɚz kʊd ˈhæn.dəl ˈlɑɹ.dʒɚ ˈvɪ.di.oʊ faɪlz/",
+          "ipa_original": "wiː ʌpdˈeɪɾᵻd ˌaʊɚ kəmpjˈuːɾɚ hˈɑːɹdwɛɹ sˌoʊ ðə kəmpjˈuːɾɚz kʊd hˈændəl lˈɑːɹdʒɚ vˈɪdɪoʊ fˈaɪlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kəmpjˈuːɾɚ hˈɑːɹdwɛɹ/"
+  "ipa": "/kəm.ˈpju.tɚ ˈhɑɹ.ˌdwɛɹ/",
+  "ipa_original": "/kəmpjˈuːɾɚ hˈɑːɹdwɛɹ/",
+  "ipa_accent": "en-US"
 }

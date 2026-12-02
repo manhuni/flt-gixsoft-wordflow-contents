@@ -20,10 +20,14 @@
           "id": "ex_life_10_10",
           "sentence": "The nurse asked when the first symptoms appeared and how long they had lasted.",
           "target": "symptoms",
-          "ipa": "ðə nˈɜːs ˈæskt wɛn ðə fˈɜːst sˈɪmptəmz ɐpˈɪɹd ænd hˌaʊ lˈɔŋ ðeɪ hæd lˈæstᵻd."
+          "ipa": "/ðə nɝs æskt wɛn ðə fɝst ˈsɪmp.təmz ə.ˈpɪɹd ənd haʊ lɔŋ ðeɪ hæd ˈlæ.stəd/",
+          "ipa_original": "ðə nˈɜːs ˈæskt wɛn ðə fˈɜːst sˈɪmptəmz ɐpˈɪɹd ænd hˌaʊ lˈɔŋ ðeɪ hæd lˈæstᵻd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈɪmptəmz/"
+  "ipa": "/ˈsɪmp.təmz/",
+  "ipa_original": "/sˈɪmptəmz/",
+  "ipa_accent": "en-US"
 }

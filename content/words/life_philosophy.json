@@ -20,10 +20,14 @@
           "id": "ex_life_20_16",
           "sentence": "Our discussion of philosophy began with what it means to act fairly.",
           "target": "philosophy",
-          "ipa": "ˌaʊɚ dɪskˈʌʃən ʌv fɪlˈɑːsəfi bɪɡˈæn wɪð wʌt ɪt mˈiːnz tʊ ˈækt fˈɛɹli."
+          "ipa": "/ˈaʊ.ɚ dɪ.ˈskʌ.ʃən əv fə.ˈlɑ.sə.fi bɪ.ˈɡæn wɪð wʌt ɪt minz tə ækt ˈfɛɹ.li/",
+          "ipa_original": "ˌaʊɚ dɪskˈʌʃən ʌv fɪlˈɑːsəfi bɪɡˈæn wɪð wʌt ɪt mˈiːnz tʊ ˈækt fˈɛɹli.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fɪlˈɑːsəfi/"
+  "ipa": "/fə.ˈlɑ.sə.fi/",
+  "ipa_original": "/fɪlˈɑːsəfi/",
+  "ipa_accent": "en-US"
 }

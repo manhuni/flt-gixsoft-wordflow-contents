@@ -20,10 +20,14 @@
           "id": "ex_life_14_12",
           "sentence": "Before offering help, ask whether the person would like assistance.",
           "target": "offering help",
-          "ipa": "bᵻfˌɔːɹ ˈɔfɚɹɪŋ hˈɛlp, ˈæsk wˈɛðɚ ðə pˈɜːsən wʊd lˈaɪk ɐsˈɪstəns."
+          "ipa": "/bɪ.ˈfɔɹ ˈɔ.fɚ.ɪŋ hɛlp æsk ˈwɛ.ðɚ ðə ˈpɝ.sən wʊd laɪk ə.ˈsɪ.stəns/",
+          "ipa_original": "bᵻfˌɔːɹ ˈɔfɚɹɪŋ hˈɛlp, ˈæsk wˈɛðɚ ðə pˈɜːsən wʊd lˈaɪk ɐsˈɪstəns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɔfɚɹɪŋ hˈɛlp/"
+  "ipa": "/ˈɔ.fɚ.ɪŋ hɛlp/",
+  "ipa_original": "/ˈɔfɚɹɪŋ hˈɛlp/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_19_17",
           "sentence": "The museum displayed inventions that changed how people light and heat their homes.",
           "target": "inventions",
-          "ipa": "ðə mjuːzˈiəm dɪsplˈeɪd ɪnvˈɛnʃənz ðæt tʃˈeɪndʒd hˌaʊ pˈiːpəl lˈaɪt ænd hˈiːt ðɛɹ hˈoʊmz."
+          "ipa": "/ðə mju.ˈzi.əm dɪ.ˈspleɪd ˌɪn.ˈvɛn.ʃənz ðæt tʃeɪndʒd haʊ ˈpi.pəl laɪt ənd hit ðɛɹ hoʊmz/",
+          "ipa_original": "ðə mjuːzˈiəm dɪsplˈeɪd ɪnvˈɛnʃənz ðæt tʃˈeɪndʒd hˌaʊ pˈiːpəl lˈaɪt ænd hˈiːt ðɛɹ hˈoʊmz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɪnvˈɛnʃənz/"
+  "ipa": "/ˌɪn.ˈvɛn.ʃənz/",
+  "ipa_original": "/ɪnvˈɛnʃənz/",
+  "ipa_accent": "en-US"
 }

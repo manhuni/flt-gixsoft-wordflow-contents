@@ -3,7 +3,7 @@
   "text": "clean",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/kliːn/",
+  "ipa": "/klin/",
   "forms": [
     "cleans",
     "cleaned",
@@ -26,16 +26,22 @@
           "sentence": "Please clean the table after lunch.",
           "target": "clean",
           "cefr": "A2",
-          "ipa": "plˈiːz klˈiːn ðə tˈeɪbəl ˈæftɚ lˈʌntʃ"
+          "ipa": "/pliz klin ðə ˈteɪ.bəl ˈæf.tɚ lʌntʃ/",
+          "ipa_original": "plˈiːz klˈiːn ðə tˈeɪbəl ˈæftɚ lˈʌntʃ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_clean_2",
           "sentence": "We cleaned the kitchen before we left.",
           "target": "cleaned",
           "cefr": "A2",
-          "ipa": "wiː klˈiːnd ðə kˈɪtʃən bᵻfˌoːɹ wiː lˈɛft"
+          "ipa": "/wi klind ðə ˈkɪ.tʃən bɪ.ˈfɔɹ wi lɛft/",
+          "ipa_original": "wiː klˈiːnd ðə kˈɪtʃən bᵻfˌoːɹ wiː lˈɛft",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/kliːn/",
+  "ipa_accent": "en-US"
 }

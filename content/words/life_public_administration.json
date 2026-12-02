@@ -20,10 +20,14 @@
           "id": "ex_life_21_09",
           "sentence": "The public administration office issues permits and answers questions about public services.",
           "target": "public administration",
-          "ipa": "ðə pˈʌblɪk ɐdmˌɪnɪstɹˈeɪʃən ˈɑːfɪs ˈɪʃuːz pˈɜːmɪts ænd ˈænsɚz kwˈɛstʃənz ɐbˌaʊt pˈʌblɪk sˈɜːvɪsᵻz."
+          "ipa": "/ðə ˈpʌ.blɪk æd.ˌmɪ.nɪ.ˈstɹeɪ.ʃən ˈɔ.fɪs ˈɪ.ʃuz pɚ.ˈmɪts ənd ˈæn.sɚz ˈkwɛs.tʃənz ə.ˈbaʊt ˈpʌ.blɪk ˈsɝ.və.səz/",
+          "ipa_original": "ðə pˈʌblɪk ɐdmˌɪnɪstɹˈeɪʃən ˈɑːfɪs ˈɪʃuːz pˈɜːmɪts ænd ˈænsɚz kwˈɛstʃənz ɐbˌaʊt pˈʌblɪk sˈɜːvɪsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈʌblɪk ɐdmˌɪnɪstɹˈeɪʃən/"
+  "ipa": "/ˈpʌ.blɪk æd.ˌmɪ.nɪ.ˈstɹeɪ.ʃən/",
+  "ipa_original": "/pˈʌblɪk ɐdmˌɪnɪstɹˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

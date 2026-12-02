@@ -20,10 +20,14 @@
           "id": "ex_life_20_20",
           "sentence": "The museum's world heritage display explains why some landmarks receive international protection.",
           "target": "world heritage",
-          "ipa": "ðə mjuːzˈiəmz wˈɜːld hˈɛɹɪɾɪdʒ dɪsplˈeɪ ɛksplˈeɪnz wˌaɪ sˌʌm lˈændmɑːɹks ɹᵻsˈiːv ˌɪntɚnˈæʃənəl pɹətˈɛkʃən."
+          "ipa": "/ðə mju.ˈzi.əmz wɝld ˈhɛ.ɹə.tədʒ dɪ.ˈspleɪ ɪk.ˈspleɪnz waɪ sʌm ˈlænd.ˌmɑɹks ɹə.ˈsiv ˌɪn.tɚ.ˈnæ.ʃə.nəl pɹə.ˈtɛk.ʃən/",
+          "ipa_original": "ðə mjuːzˈiəmz wˈɜːld hˈɛɹɪɾɪdʒ dɪsplˈeɪ ɛksplˈeɪnz wˌaɪ sˌʌm lˈændmɑːɹks ɹᵻsˈiːv ˌɪntɚnˈæʃənəl pɹətˈɛkʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɜːld hˈɛɹɪɾɪdʒ/"
+  "ipa": "/wɝld ˈhɛ.ɹə.tədʒ/",
+  "ipa_original": "/wˈɜːld hˈɛɹɪɾɪdʒ/",
+  "ipa_accent": "en-US"
 }

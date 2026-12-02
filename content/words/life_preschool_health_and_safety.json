@@ -20,10 +20,14 @@
           "id": "ex_life_03_20",
           "sentence": "The preschool health and safety session showed teachers how to record an incident and contact a parent.",
           "target": "preschool health and safety",
-          "ipa": "ðə pɹˈiːskuːl hˈɛlθ ænd sˈeɪfti sˈɛʃən ʃˈoʊd tˈiːtʃɚz hˌaʊ tə ɹᵻkˈɔːɹd ɐn ˈɪnsɪdənt ænd kˈɑːntækt ɐ pˈɛɹənt."
+          "ipa": "/ðə pɹi.ˈskul hɛlθ ənd ˈseɪf.ti ˈsɛ.ʃən ʃoʊd ˈti.tʃɚz haʊ tə ɹɪ.ˈkɔɹd ən ˈɪn.sə.dənt ənd ˈkɑn.ˌtækt ə ˈpɛ.ɹənt/",
+          "ipa_original": "ðə pɹˈiːskuːl hˈɛlθ ænd sˈeɪfti sˈɛʃən ʃˈoʊd tˈiːtʃɚz hˌaʊ tə ɹᵻkˈɔːɹd ɐn ˈɪnsɪdənt ænd kˈɑːntækt ɐ pˈɛɹənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈiːskuːl hˈɛlθ ænd sˈeɪfti/"
+  "ipa": "/pɹi.ˈskul hɛlθ ənd ˈseɪf.ti/",
+  "ipa_original": "/pɹˈiːskuːl hˈɛlθ ænd sˈeɪfti/",
+  "ipa_accent": "en-US"
 }

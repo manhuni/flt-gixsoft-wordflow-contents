@@ -20,10 +20,14 @@
           "id": "ex_life_18_14",
           "sentence": "Several insects moved from flower to flower in the garden.",
           "target": "insects",
-          "ipa": "sˈɛvɹəl ˈɪnsɛkts mˈuːvd fɹʌm flˈaʊɚ tə flˈaʊɚɹ ɪnðə ɡˈɑːɹdən."
+          "ipa": "/ˈsɛv.ɹəl ˈɪn.ˌsɛkts muvd fɹʌm ˈflaʊ.ɚ tə ˈflaʊ.ɚ ɪn ðə ˈɡɑɹ.dən/",
+          "ipa_original": "sˈɛvɹəl ˈɪnsɛkts mˈuːvd fɹʌm flˈaʊɚ tə flˈaʊɚɹ ɪnðə ɡˈɑːɹdən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɪnsɛkts/"
+  "ipa": "/ˈɪn.ˌsɛkts/",
+  "ipa_original": "/ˈɪnsɛkts/",
+  "ipa_accent": "en-US"
 }

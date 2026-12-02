@@ -20,10 +20,14 @@
           "id": "ex_life_19_25",
           "sentence": "The anthropology researchers documented how families in the region passed on their skills.",
           "target": "anthropology",
-          "ipa": "ðɪ ˌænθɹəpˈɑːlədʒi ɹᵻsˈɜːtʃɚz dˈɑːkjuːməntᵻd hˌaʊ fˈæmɪliz ɪnðə ɹˈiːdʒən pˈæst ˌɔn ðɛɹ skˈɪlz."
+          "ipa": "/ði ˌæn.θɹə.ˈpɑ.lə.dʒi ˈɹi.sɚ.tʃɚz ˈdɑ.kjə.ˌmɛn.təd haʊ ˈfæ.mə.liz ɪn ðə ˈɹi.dʒən pæst ɑn ðɛɹ skɪlz/",
+          "ipa_original": "ðɪ ˌænθɹəpˈɑːlədʒi ɹᵻsˈɜːtʃɚz dˈɑːkjuːməntᵻd hˌaʊ fˈæmɪliz ɪnðə ɹˈiːdʒən pˈæst ˌɔn ðɛɹ skˈɪlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌænθɹəpˈɑːlədʒi/"
+  "ipa": "/ˌæn.θɹə.ˈpɑ.lə.dʒi/",
+  "ipa_original": "/ˌænθɹəpˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

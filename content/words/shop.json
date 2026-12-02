@@ -3,7 +3,7 @@
   "text": "shop",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/ʃɑːp/",
+  "ipa": "/ʃɑp/",
   "forms": [
     "shops",
     "shopped",
@@ -27,7 +27,9 @@
           "sentence": "We shop for vegetables on the market.",
           "target": "shop",
           "cefr": "A2",
-          "ipa": "wiː ʃˈɑːp fɔːɹ vˈɛdʒɪɾəbəlz ɔnðə mˈɑːɹkɪt"
+          "ipa": "/wi ʃɑp fɚ ˈvɛdʒ.tə.bəlz ɑn ðə ˈmɑɹ.kət/",
+          "ipa_original": "wiː ʃˈɑːp fɔːɹ vˈɛdʒɪɾəbəlz ɔnðə mˈɑːɹkɪt",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -44,9 +46,13 @@
           "sentence": "The shop on the corner sells bread.",
           "target": "shop",
           "cefr": "A2",
-          "ipa": "ðə ʃˈɑːp ɔnðə kˈɔːɹnɚ sˈɛlz bɹˈɛd"
+          "ipa": "/ðə ʃɑp ɑn ðə ˈkɔɹ.nɚ sɛlz bɹɛd/",
+          "ipa_original": "ðə ʃˈɑːp ɔnðə kˈɔːɹnɚ sˈɛlz bɹˈɛd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ʃɑːp/",
+  "ipa_accent": "en-US"
 }

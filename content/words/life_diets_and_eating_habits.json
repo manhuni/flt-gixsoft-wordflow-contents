@@ -20,10 +20,14 @@
           "id": "ex_life_09_25",
           "sentence": "The class compared diets and eating habits across households with different routines.",
           "target": "diets and eating habits",
-          "ipa": "ðə klˈæs kəmpˈɛɹd dˈaɪəts ænd ˈiːɾɪŋ hˈæbɪts əkɹˌɑːs hˈaʊshoʊldz wɪð dˈɪfɹənt ɹuːtˈiːnz."
+          "ipa": "/ðə klæs kəm.ˈpɛɹd ˈdaɪ.ɪts ənd ˈi.tɪŋ ˈhæ.bəts ə.ˈkɹɔs ˈhaʊs.ˌhoʊldz wɪð ˈdɪ.fɚ.ənt ɹu.ˈtinz/",
+          "ipa_original": "ðə klˈæs kəmpˈɛɹd dˈaɪəts ænd ˈiːɾɪŋ hˈæbɪts əkɹˌɑːs hˈaʊshoʊldz wɪð dˈɪfɹənt ɹuːtˈiːnz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈaɪəts ænd ˈiːɾɪŋ hˈæbɪts/"
+  "ipa": "/ˈdaɪ.ɪts ənd ˈi.tɪŋ ˈhæ.bəts/",
+  "ipa_original": "/dˈaɪəts ænd ˈiːɾɪŋ hˈæbɪts/",
+  "ipa_accent": "en-US"
 }

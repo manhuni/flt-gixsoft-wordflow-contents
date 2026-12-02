@@ -20,10 +20,14 @@
           "id": "ex_life_24_24",
           "sentence": "After losing loved ones, some people find shared routines harder than special occasions.",
           "target": "losing loved ones",
-          "ipa": "ˈæftɚ lˈuːzɪŋ lˈʌvd wˌʌnz, sˌʌm pˈiːpəl fˈaɪnd ʃˈɛɹd ɹuːtˈiːnz hˈɑːɹdɚ ðɐn spˈɛʃəl əkˈeɪʒənz."
+          "ipa": "/ˈæf.tɚ ˈlu.zɪŋ lʌvd wʌnz sʌm ˈpi.pəl faɪnd ʃɛɹd ɹu.ˈtinz ˈhɑɹ.dɚ ðæn ˈspɛ.ʃəl ə.ˈkeɪ.ʒənz/",
+          "ipa_original": "ˈæftɚ lˈuːzɪŋ lˈʌvd wˌʌnz, sˌʌm pˈiːpəl fˈaɪnd ʃˈɛɹd ɹuːtˈiːnz hˈɑːɹdɚ ðɐn spˈɛʃəl əkˈeɪʒənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈuːzɪŋ lˈʌvd wˌʌnz/"
+  "ipa": "/ˈlu.zɪŋ lʌvd wʌnz/",
+  "ipa_original": "/lˈuːzɪŋ lˈʌvd wˌʌnz/",
+  "ipa_accent": "en-US"
 }

@@ -21,16 +21,22 @@
           "id": "ex_life_08_05",
           "sentence": "While buying a house, they paid for an inspection before making their final decision.",
           "target": "buying a house",
-          "ipa": "wˌaɪl bˈaɪɪŋ ɐ hˈaʊs, ðeɪ pˈeɪd fɚɹən ɪnspˈɛkʃən bᵻfˌɔːɹ mˌeɪkɪŋ ðɛɹ fˈaɪnəl dᵻsˈɪʒən."
+          "ipa": "/waɪl ˈbaɪ.ɪŋ ə haʊs ðeɪ peɪd fɚ ən ˌɪn.ˈspɛk.ʃən bɪ.ˈfɔɹ ˈmeɪ.kɪŋ ðɛɹ ˈfaɪ.nəl dɪ.ˈsɪ.ʒən/",
+          "ipa_original": "wˌaɪl bˈaɪɪŋ ɐ hˈaʊs, ðeɪ pˈeɪd fɚɹən ɪnspˈɛkʃən bᵻfˌɔːɹ mˌeɪkɪŋ ðɛɹ fˈaɪnəl dᵻsˈɪʒən.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_13",
           "sentence": "When buying a house, we listed the repairs we would need to make before we moved in.",
           "target": "buying a house",
-          "ipa": "wˌɛn bˈaɪɪŋ ɐ hˈaʊs, wiː lˈɪstᵻd ðə ɹᵻpˈɛɹz wiː wʊd nˈiːd tə mˌeɪk bᵻfˌɔːɹ wiː mˈuːvd ˈɪn."
+          "ipa": "/wɛn ˈbaɪ.ɪŋ ə haʊs wi ˈlɪ.stəd ðə ɹɪ.ˈpɛɹz wi wʊd nid tə meɪk bɪ.ˈfɔɹ wi muvd ɪn/",
+          "ipa_original": "wˌɛn bˈaɪɪŋ ɐ hˈaʊs, wiː lˈɪstᵻd ðə ɹᵻpˈɛɹz wiː wʊd nˈiːd tə mˌeɪk bᵻfˌɔːɹ wiː mˈuːvd ˈɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈaɪɪŋ ɐ hˈaʊs/"
+  "ipa": "/ˈbaɪ.ɪŋ ə haʊs/",
+  "ipa_original": "/bˈaɪɪŋ ɐ hˈaʊs/",
+  "ipa_accent": "en-US"
 }

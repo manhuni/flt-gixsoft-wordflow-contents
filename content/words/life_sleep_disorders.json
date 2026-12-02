@@ -20,10 +20,14 @@
           "id": "ex_life_10_26",
           "sentence": "The article about sleep disorders describes how a specialist records changes in sleep.",
           "target": "sleep disorders",
-          "ipa": "ðɪ ˈɑːɹɾɪkəl ɐbˌaʊt slˈiːp dɪsˈɔːɹdɚz dᵻskɹˈaɪbz hˌaʊ ɐ spˈɛʃəlˌɪst ɹˈɛkɚdz tʃˈeɪndʒᵻz ɪn slˈiːp."
+          "ipa": "/ði ˈɑɹ.tə.kəl ə.ˈbaʊt slip dɪ.ˈsɔɹ.dɚz dɪ.ˈskɹaɪbz haʊ ə ˈspɛ.ʃə.ləst ɹə.ˈkɔɹdz ˈtʃeɪn.dʒəz ɪn slip/",
+          "ipa_original": "ðɪ ˈɑːɹɾɪkəl ɐbˌaʊt slˈiːp dɪsˈɔːɹdɚz dᵻskɹˈaɪbz hˌaʊ ɐ spˈɛʃəlˌɪst ɹˈɛkɚdz tʃˈeɪndʒᵻz ɪn slˈiːp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/slˈiːp dɪsˈɔːɹdɚz/"
+  "ipa": "/slip dɪ.ˈsɔɹ.dɚz/",
+  "ipa_original": "/slˈiːp dɪsˈɔːɹdɚz/",
+  "ipa_accent": "en-US"
 }

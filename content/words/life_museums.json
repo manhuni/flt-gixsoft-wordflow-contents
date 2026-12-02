@@ -21,16 +21,22 @@
           "id": "ex_life_16_09",
           "sentence": "The museums on our itinerary both offered audio guides.",
           "target": "museums",
-          "ipa": "ðə mjuːzˈiəmz ˌɔn ˌaʊɚɹ aɪtˈɪnɚɹˌɛɹi bˈoʊθ ˈɔfɚd ˈɔːdɪˌoʊ ɡˈaɪdz."
+          "ipa": "/ðə mju.ˈzi.əmz ɑn ˈaʊ.ɚ aɪ.ˈtɪ.nɚ.ˌɛ.ɹi boʊθ ˈɔ.fɚd ˈɑ.di.ˌoʊ ɡaɪdz/",
+          "ipa_original": "ðə mjuːzˈiəmz ˌɔn ˌaʊɚɹ aɪtˈɪnɚɹˌɛɹi bˈoʊθ ˈɔfɚd ˈɔːdɪˌoʊ ɡˈaɪdz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_23_05",
           "sentence": "Our city's museums include a small gallery devoted to local crafts.",
           "target": "museums",
-          "ipa": "ˌaʊɚ sˈɪɾiz mjuːzˈiəmz ɪŋklˈuːd ɐ smˈɔːl ɡˈælɚɹi dɪvˈoʊɾᵻd tə lˈoʊkəl kɹˈæfts."
+          "ipa": "/ˈaʊ.ɚ ˈsɪ.tiz mju.ˈzi.əmz ˌɪn.ˈklud ə smɔl ˈɡæ.lɚ.i dɪ.ˈvoʊ.tɪd tə ˈloʊ.kəl kɹæfts/",
+          "ipa_original": "ˌaʊɚ sˈɪɾiz mjuːzˈiəmz ɪŋklˈuːd ɐ smˈɔːl ɡˈælɚɹi dɪvˈoʊɾᵻd tə lˈoʊkəl kɹˈæfts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mjuːzˈiəmz/"
+  "ipa": "/mju.ˈzi.əmz/",
+  "ipa_original": "/mjuːzˈiəmz/",
+  "ipa_accent": "en-US"
 }

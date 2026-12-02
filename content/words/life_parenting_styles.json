@@ -20,10 +20,14 @@
           "id": "ex_life_07_18",
           "sentence": "The workshop used role-play to compare different parenting styles.",
           "target": "parenting styles",
-          "ipa": "ðə wˈɜːkʃɑːp jˈuːzd ɹˈoʊlplˈeɪ tə kəmpˈɛɹ dˈɪfɹənt pˈɛɹəntɪŋ stˈaɪlz."
+          "ipa": "/ðə ˈwɝk.ˌʃɑp juzd ɹoʊl pleɪ tə kəm.ˈpɛɹ ˈdɪ.fɚ.ənt ˈpɛ.ɹən.tɪŋ staɪlz/",
+          "ipa_original": "ðə wˈɜːkʃɑːp jˈuːzd ɹˈoʊlplˈeɪ tə kəmpˈɛɹ dˈɪfɹənt pˈɛɹəntɪŋ stˈaɪlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈɛɹəntɪŋ stˈaɪlz/"
+  "ipa": "/ˈpɛ.ɹən.tɪŋ staɪlz/",
+  "ipa_original": "/pˈɛɹəntɪŋ stˈaɪlz/",
+  "ipa_accent": "en-US"
 }

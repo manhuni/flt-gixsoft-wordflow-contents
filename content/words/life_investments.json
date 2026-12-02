@@ -20,10 +20,14 @@
           "id": "ex_life_12_16",
           "sentence": "They read about different investments before discussing how much risk each carried.",
           "target": "investments",
-          "ipa": "ðeɪ ɹˈiːd ɐbˌaʊt dˈɪfɹənt ɪnvˈɛstmənts bᵻfˌɔːɹ dɪskˈʌsɪŋ hˌaʊ mˈʌtʃ ɹˈɪsk ˈiːtʃ kˈæɹid."
+          "ipa": "/ðeɪ ɹɛd ə.ˈbaʊt ˈdɪ.fɚ.ənt ˌɪn.ˈvɛst.mənts bɪ.ˈfɔɹ dɪ.ˈskʌ.sɪŋ haʊ mʌtʃ ɹɪsk itʃ ˈkæ.ɹid/",
+          "ipa_original": "ðeɪ ɹˈiːd ɐbˌaʊt dˈɪfɹənt ɪnvˈɛstmənts bᵻfˌɔːɹ dɪskˈʌsɪŋ hˌaʊ mˈʌtʃ ɹˈɪsk ˈiːtʃ kˈæɹid.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɪnvˈɛstmənts/"
+  "ipa": "/ˌɪn.ˈvɛst.mənts/",
+  "ipa_original": "/ɪnvˈɛstmənts/",
+  "ipa_accent": "en-US"
 }

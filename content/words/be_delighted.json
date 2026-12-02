@@ -3,7 +3,7 @@
   "text": "be delighted",
   "type": "PHRASE",
   "frequency": 300,
-  "ipa": "/bi dɪˈlaɪtɪd/",
+  "ipa": "/bi dɪ.ˈlaɪ.təd/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "She was delighted by the news.",
           "target": "delighted",
           "cefr": "B2",
-          "ipa": "ʃiː wʌz dᵻlˈaɪɾᵻd baɪ ðə nˈuːz"
+          "ipa": "/ʃi wəz dɪ.ˈlaɪ.təd baɪ ðə nuz/",
+          "ipa_original": "ʃiː wʌz dᵻlˈaɪɾᵻd baɪ ðə nˈuːz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bi dɪˈlaɪtɪd/",
+  "ipa_accent": "en-US"
 }

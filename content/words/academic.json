@@ -3,7 +3,7 @@
   "text": "academic",
   "type": "WORD",
   "frequency": 550,
-  "ipa": "/ˌækəˈdɛmɪk/",
+  "ipa": "/ˌæ.kə.ˈdɛ.mɪk/",
   "forms": [
     "academics",
     "academically"
@@ -25,16 +25,22 @@
           "sentence": "She has a strong academic record.",
           "target": "academic",
           "cefr": "B2",
-          "ipa": "ʃiː hɐz ɐ stɹˈɔŋ ˌækədˈɛmɪk ɹˈɛkɚd"
+          "ipa": "/ʃi hæz ə stɹɔŋ ˌæ.kə.ˈdɛ.mɪk ˈɹɛ.kɚd/",
+          "ipa_original": "ʃiː hɐz ɐ stɹˈɔŋ ˌækədˈɛmɪk ɹˈɛkɚd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_academic_2",
           "sentence": "The journal publishes academic research every month.",
           "target": "academic",
           "cefr": "B2",
-          "ipa": "ðə dʒˈɜːnəl pˈʌblɪʃᵻz ˌækədˈɛmɪk ɹᵻsˈɜːtʃ ˈɛvɹi mˈʌnθ"
+          "ipa": "/ðə ˈdʒɝ.nəl ˈpʌ.blɪ.ʃəz ˌæ.kə.ˈdɛ.mɪk ɹi.ˈsɝtʃ ˈɛ.vɚ.i mʌnθ/",
+          "ipa_original": "ðə dʒˈɜːnəl pˈʌblɪʃᵻz ˌækədˈɛmɪk ɹᵻsˈɜːtʃ ˈɛvɹi mˈʌnθ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˌækəˈdɛmɪk/",
+  "ipa_accent": "en-US"
 }

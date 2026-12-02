@@ -20,10 +20,14 @@
           "id": "ex_life_18_03",
           "sentence": "The exhibition on countries and nations explained why national boundaries have changed over time.",
           "target": "countries and nations",
-          "ipa": "ðɪ ɛksɪbˈɪʃən ˌɔn kˈʌntɹiz ænd nˈeɪʃənz ɛksplˈeɪnd wˌaɪ nˈæʃənəl bˈaʊndɚɹiz hæv tʃˈeɪndʒd ˌoʊvɚ tˈaɪm."
+          "ipa": "/ði ˌɛk.sə.ˈbɪ.ʃən ɑn ˈkʌn.tɹiz ənd ˈneɪ.ʃənz ɪk.ˈspleɪnd waɪ ˈnæ.ʃə.nəl ˈbaʊn.dɚ.iz hæv tʃeɪndʒd ˈoʊ.vɚ taɪm/",
+          "ipa_original": "ðɪ ɛksɪbˈɪʃən ˌɔn kˈʌntɹiz ænd nˈeɪʃənz ɛksplˈeɪnd wˌaɪ nˈæʃənəl bˈaʊndɚɹiz hæv tʃˈeɪndʒd ˌoʊvɚ tˈaɪm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈʌntɹiz ænd nˈeɪʃənz/"
+  "ipa": "/ˈkʌn.tɹiz ənd ˈneɪ.ʃənz/",
+  "ipa_original": "/kˈʌntɹiz ænd nˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

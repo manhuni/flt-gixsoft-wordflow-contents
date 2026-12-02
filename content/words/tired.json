@@ -3,7 +3,7 @@
   "text": "tired",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/ˈtaɪərd/",
+  "ipa": "/ˈtaɪ.ɚd/",
   "forms": [],
   "topic_ids": [
     "topic_daily"
@@ -22,16 +22,22 @@
           "sentence": "I am too tired to walk home.",
           "target": "tired",
           "cefr": "A2",
-          "ipa": "aɪɐm tˈuː tˈaɪɚd tə wˈɔːk hˈoʊm"
+          "ipa": "/aɪ æm tu ˈtaɪ.ɚd tə wɔk hoʊm/",
+          "ipa_original": "aɪɐm tˈuː tˈaɪɚd tə wˈɔːk hˈoʊm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_tired_2",
           "sentence": "The children looked tired after the trip.",
           "target": "tired",
           "cefr": "A2",
-          "ipa": "ðə tʃˈɪldɹən lˈʊkt tˈaɪɚd ˈæftɚ ðə tɹˈɪp"
+          "ipa": "/ðə ˈtʃɪl.dɹən lʊkt ˈtaɪ.ɚd ˈæf.tɚ ðə tɹɪp/",
+          "ipa_original": "ðə tʃˈɪldɹən lˈʊkt tˈaɪɚd ˈæftɚ ðə tɹˈɪp",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈtaɪərd/",
+  "ipa_accent": "en-US"
 }

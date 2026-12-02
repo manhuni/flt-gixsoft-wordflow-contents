@@ -23,21 +23,27 @@
           "sentence": "I commute by train three days a week.",
           "target": "commute",
           "cefr": "B1",
-          "ipa": "aɪ kəmjˈuːt baɪ tɹˈeɪn θɹˈiː dˈeɪz ɐ wˈiːk"
+          "ipa": "/aɪ kə.ˈmjut baɪ tɹeɪn θɹi deɪz ə wik/",
+          "ipa_original": "aɪ kəmjˈuːt baɪ tɹˈeɪn θɹˈiː dˈeɪz ɐ wˈiːk",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_commute_1_2",
           "sentence": "They commute together when their shifts start at the same time.",
           "target": "commute",
           "cefr": "B1",
-          "ipa": "ðeɪ kəmjˈuːt təɡˌɛðɚ wɛn ðɛɹ ʃˈɪfts stˈɑːɹt æt ðə sˈeɪm tˈaɪm"
+          "ipa": "/ðeɪ kə.ˈmjut tə.ˈɡɛ.ðɚ wɛn ðɛɹ ʃɪfts stɑɹt ət ðə seɪm taɪm/",
+          "ipa_original": "ðeɪ kəmjˈuːt təɡˌɛðɚ wɛn ðɛɹ ʃˈɪfts stˈɑːɹt æt ðə sˈeɪm tˈaɪm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_commute_6",
           "sentence": "Travel diary: I commute by bus because parking near the office is limited. On days when I start early, I walk to the station and catch the first service.\n\nThis month I am trying a later bus on Fridays. It gives me time to have breakfast before leaving.",
           "target": "commute",
           "cefr": "B1",
-          "ipa": "tɹˈævəl dˈaɪɚɹi aɪ kəmjˈuːt baɪ bˈʌs bɪkˈʌz pˈɑːɹkɪŋ nˌɪɹ ðɪ ˈɑːfɪs ɪz lˈɪmɪɾᵻd ˌɔn dˈeɪz wɛn aɪ stˈɑːɹt ˈɜːli aɪ wˈɔːk tə ðə stˈeɪʃən ænd kˈætʃ ðə fˈɜːst sˈɜːvɪs\n\nðɪs mˈʌnθ aɪɐm tɹˈaɪɪŋ ɐ lˈeɪɾɚ bˈʌs ˌɔn fɹˈaɪdeɪz ɪt ɡˈɪvz mˌiː tˈaɪm tə hæv bɹˈɛkfəst bᵻfˌoːɹ lˈiːvɪŋ"
+          "ipa": "/ˈtɹæ.vəl ˈdaɪ.ɚ.i aɪ kə.ˈmjut baɪ bʌs bɪ.ˈkɔz ˈpɑɹ.kɪŋ nɪɹ ði ˈɔ.fɪs ɪz ˈlɪ.mə.təd ɑn deɪz wɛn aɪ stɑɹt ˈɝ.li aɪ wɔk tə ðə ˈsteɪ.ʃən ənd kætʃ ðə fɝst ˈsɝ.vəs ðɪs mʌnθ aɪ æm ˈtɹaɪ.ɪŋ ə ˈleɪ.tɚ bʌs ɑn ˈfɹaɪ.diz ɪt ɡɪvz mi taɪm tə hæv ˈbɹɛk.fəst bɪ.ˈfɔɹ ˈli.vɪŋ/",
+          "ipa_original": "tɹˈævəl dˈaɪɚɹi aɪ kəmjˈuːt baɪ bˈʌs bɪkˈʌz pˈɑːɹkɪŋ nˌɪɹ ðɪ ˈɑːfɪs ɪz lˈɪmɪɾᵻd ˌɔn dˈeɪz wɛn aɪ stˈɑːɹt ˈɜːli aɪ wˈɔːk tə ðə stˈeɪʃən ænd kˈætʃ ðə fˈɜːst sˈɜːvɪs\n\nðɪs mˈʌnθ aɪɐm tɹˈaɪɪŋ ɐ lˈeɪɾɚ bˈʌs ˌɔn fɹˈaɪdeɪz ɪt ɡˈɪvz mˌiː tˈaɪm tə hæv bɹˈɛkfəst bᵻfˌoːɹ lˈiːvɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -55,24 +61,32 @@
           "sentence": "My commute takes forty minutes.",
           "target": "commute",
           "cefr": "B1",
-          "ipa": "maɪ kəmjˈuːt tˈeɪks fˈɔːɹɾi mˈɪnɪts"
+          "ipa": "/maɪ kə.ˈmjut teɪks ˈfɔɹ.ti ˈmɪ.nəts/",
+          "ipa_original": "maɪ kəmjˈuːt tˈeɪks fˈɔːɹɾi mˈɪnɪts",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_commute_2_2",
           "sentence": "I read during my commute.",
           "target": "commute",
           "cefr": "B1",
-          "ipa": "aɪ ɹˈiːd dˈʊɹɹɪŋ maɪ kəmjˈuːt"
+          "ipa": "/aɪ ɹid ˈdʊ.ɹɪŋ maɪ kə.ˈmjut/",
+          "ipa_original": "aɪ ɹˈiːd dˈʊɹɹɪŋ maɪ kəmjˈuːt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_commute_7",
           "sentence": "Staff survey: How long is your usual commute from home to your main workplace? Count the time spent walking to a stop and waiting for a connection.\n\nIf your schedule varies, answer for the journey you made most often last month.",
           "target": "commute",
           "cefr": "B1",
-          "ipa": "stˈæf sˈɜːveɪ hˌaʊ lˈɔŋ ɪz jʊɹ jˈuːʒuːəl kəmjˈuːt fɹʌm hˈoʊm tə jʊɹ mˈeɪn wˈɜːkpleɪs kˈaʊnt ðə tˈaɪm spˈɛnt wˈɔːkɪŋ tʊ ɐ stˈɑːp ænd wˈeɪɾɪŋ fɚɹə kənˈɛkʃən\n\nɪf jʊɹ skˈɛdʒuːl vˈɛɹiz ˈænsɚ fɚðə dʒˈɜːni juː mˌeɪd mˈoʊst ˈɔfən lˈæst mˈʌnθ"
+          "ipa": "/stæf sɚ.ˈveɪ haʊ lɔŋ ɪz jɔɹ ˈju.ʒə.wəl kə.ˈmjut fɹʌm hoʊm tə jɔɹ meɪn ˈwɝk.ˌpleɪs kaʊnt ðə taɪm spɛnt ˈwɔ.kɪŋ tə ə stɑp ənd ˈweɪ.tɪŋ fɚ ə kə.ˈnɛk.ʃən ɪf jɔɹ ˈskɛ.dʒʊl ˈvɛ.ɹiz ˈæn.sɚ fɚ ðə ˈdʒɝ.ni ju meɪd moʊst ˈɔ.fən læst mʌnθ/",
+          "ipa_original": "stˈæf sˈɜːveɪ hˌaʊ lˈɔŋ ɪz jʊɹ jˈuːʒuːəl kəmjˈuːt fɹʌm hˈoʊm tə jʊɹ mˈeɪn wˈɜːkpleɪs kˈaʊnt ðə tˈaɪm spˈɛnt wˈɔːkɪŋ tʊ ɐ stˈɑːp ænd wˈeɪɾɪŋ fɚɹə kənˈɛkʃən\n\nɪf jʊɹ skˈɛdʒuːl vˈɛɹiz ˈænsɚ fɚðə dʒˈɜːni juː mˌeɪd mˈoʊst ˈɔfən lˈæst mˈʌnθ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kəmjˈuːt/"
+  "ipa": "/kə.ˈmjut/",
+  "ipa_original": "/kəmjˈuːt/",
+  "ipa_accent": "en-US"
 }

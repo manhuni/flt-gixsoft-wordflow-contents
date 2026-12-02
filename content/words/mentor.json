@@ -23,17 +23,23 @@
           "sentence": "My mentor helped me prepare for the interview.",
           "target": "mentor",
           "cefr": "B2",
-          "ipa": "maɪ mˈɛntoːɹ hˈɛlpt mˌiː pɹɪpˈɛɹ fɚðɪ ˈɪntɚvjˌuː"
+          "ipa": "/maɪ ˈmɛn.ˌtɔɹ hɛlpt mi pɹi.ˈpɛɹ fɚ ði ˈɪn.tɚ.ˌvju/",
+          "ipa_original": "maɪ mˈɛntoːɹ hˈɛlpt mˌiː pɹɪpˈɛɹ fɚðɪ ˈɪntɚvjˌuː",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_mentor_1_2",
           "sentence": "The new teacher meets with a mentor every month.",
           "target": "mentor",
           "cefr": "B2",
-          "ipa": "ðə nˈuː tˈiːtʃɚ mˈiːts wɪð ɐ mˈɛntoːɹ ˈɛvɹi mˈʌnθ"
+          "ipa": "/ðə nu ˈti.tʃɚ mits wɪð ə ˈmɛn.ˌtɔɹ ˈɛ.vɚ.i mʌnθ/",
+          "ipa_original": "ðə nˈuː tˈiːtʃɚ mˈiːts wɪð ɐ mˈɛntoːɹ ˈɛvɹi mˈʌnθ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɛntɔːɹ/"
+  "ipa": "/ˈmɛn.ˌtɔɹ/",
+  "ipa_original": "/mˈɛntɔːɹ/",
+  "ipa_accent": "en-US"
 }

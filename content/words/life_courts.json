@@ -20,10 +20,14 @@
           "id": "ex_life_21_13",
           "sentence": "The courts can require documents to be filed before a hearing.",
           "target": "courts",
-          "ipa": "ðə kˈɔːɹts kæn ɹᵻkwˈaɪɚ dˈɑːkjuːmənts təbi fˈaɪld bᵻfˌɔːɹ ɐ hˈɪɹɪŋ."
+          "ipa": "/ðə kɔɹts kən ˌɹi.ˈkwaɪ.ɚ ˈdɑ.kjə.mənts tə bi faɪld bɪ.ˈfɔɹ ə ˈhi.ɹɪŋ/",
+          "ipa_original": "ðə kˈɔːɹts kæn ɹᵻkwˈaɪɚ dˈɑːkjuːmənts təbi fˈaɪld bᵻfˌɔːɹ ɐ hˈɪɹɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɔːɹts/"
+  "ipa": "/kɔɹts/",
+  "ipa_original": "/kˈɔːɹts/",
+  "ipa_accent": "en-US"
 }

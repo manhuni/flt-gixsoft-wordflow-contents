@@ -20,10 +20,14 @@
           "id": "ex_life_02_16",
           "sentence": "When the game ended, the teacher stayed calm through two noisy tantrums.",
           "target": "tantrums",
-          "ipa": "wˌɛn ðə ɡˈeɪm ˈɛndᵻd, ðə tˈiːtʃɚ stˈeɪd kˈɑːm θɹuː tˈuː nˈɔɪzi tˈæntɹəmz."
+          "ipa": "/wɛn ðə ɡeɪm ˈɛn.dəd ðə ˈti.tʃɚ steɪd kɑm θɹu tu ˈnɔɪ.zi ˈtæn.tɹəmz/",
+          "ipa_original": "wˌɛn ðə ɡˈeɪm ˈɛndᵻd, ðə tˈiːtʃɚ stˈeɪd kˈɑːm θɹuː tˈuː nˈɔɪzi tˈæntɹəmz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈæntɹəmz/"
+  "ipa": "/ˈtæn.tɹəmz/",
+  "ipa_original": "/tˈæntɹəmz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_11_05",
           "sentence": "The workshop gives examples of resumes and cover letters for people applying for their first position.",
           "target": "resumes and cover letters",
-          "ipa": "ðə wˈɜːkʃɑːp ɡˈɪvz ɛɡzˈæmpəlz ʌv ɹᵻzˈuːmz ænd kˈʌvɚ lˈɛɾɚz fɔːɹ pˈiːpəl ɐplˈaɪɪŋ fɔːɹ ðɛɹ fˈɜːst pəzˈɪʃən."
+          "ipa": "/ðə ˈwɝk.ˌʃɑp ɡɪvz ɪɡ.ˈzæm.pəlz əv ɹɪ.ˈzumz ənd ˈkʌ.vɚ ˈlɛ.tɚz fɚ ˈpi.pəl ə.ˈplaɪ.ɪŋ fɚ ðɛɹ fɝst pə.ˈzɪ.ʃən/",
+          "ipa_original": "ðə wˈɜːkʃɑːp ɡˈɪvz ɛɡzˈæmpəlz ʌv ɹᵻzˈuːmz ænd kˈʌvɚ lˈɛɾɚz fɔːɹ pˈiːpəl ɐplˈaɪɪŋ fɔːɹ ðɛɹ fˈɜːst pəzˈɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻzˈuːmz ænd kˈʌvɚ lˈɛɾɚz/"
+  "ipa": "/ɹɪ.ˈzumz ənd ˈkʌ.vɚ ˈlɛ.tɚz/",
+  "ipa_original": "/ɹᵻzˈuːmz ænd kˈʌvɚ lˈɛɾɚz/",
+  "ipa_accent": "en-US"
 }

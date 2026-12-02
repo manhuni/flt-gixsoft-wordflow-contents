@@ -20,10 +20,14 @@
           "id": "ex_life_24_06",
           "sentence": "Before moving out, we agreed who would keep the furniture we had shared.",
           "target": "moving out",
-          "ipa": "bᵻfˌɔːɹ mˈuːvɪŋ ˈaʊt, wiː ɐɡɹˈiːd hˌuː wʊd kˈiːp ðə fˈɜːnɪtʃɚ wiː hæd ʃˈɛɹd."
+          "ipa": "/bɪ.ˈfɔɹ ˈmu.vɪŋ aʊt wi ə.ˈɡɹid hu wʊd kip ðə ˈfɝ.nɪ.tʃɚ wi hæd ʃɛɹd/",
+          "ipa_original": "bᵻfˌɔːɹ mˈuːvɪŋ ˈaʊt, wiː ɐɡɹˈiːd hˌuː wʊd kˈiːp ðə fˈɜːnɪtʃɚ wiː hæd ʃˈɛɹd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈuːvɪŋ ˈaʊt/"
+  "ipa": "/ˈmu.vɪŋ aʊt/",
+  "ipa_original": "/mˈuːvɪŋ ˈaʊt/",
+  "ipa_accent": "en-US"
 }

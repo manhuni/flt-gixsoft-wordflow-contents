@@ -20,10 +20,14 @@
           "id": "ex_life_03_10",
           "sentence": "After reading fairy tales, the children drew their own magical characters.",
           "target": "fairy tales",
-          "ipa": "ˈæftɚ ɹˈiːdɪŋ fˈɛɹi tˈeɪlz, ðə tʃˈɪldɹən dɹˈuː ðɛɹ ˈoʊn mˈædʒɪkəl kˈæɹɪktɚz."
+          "ipa": "/ˈæf.tɚ ˈɹi.dɪŋ ˈfɛ.ɹi teɪlz ðə ˈtʃɪl.dɹən dɹu ðɛɹ oʊn ˈmæ.dʒɪ.kəl ˈkæ.ɹək.tɚz/",
+          "ipa_original": "ˈæftɚ ɹˈiːdɪŋ fˈɛɹi tˈeɪlz, ðə tʃˈɪldɹən dɹˈuː ðɛɹ ˈoʊn mˈædʒɪkəl kˈæɹɪktɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɛɹi tˈeɪlz/"
+  "ipa": "/ˈfɛ.ɹi teɪlz/",
+  "ipa_original": "/fˈɛɹi tˈeɪlz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_06_01",
           "sentence": "A club fair helped him discover what university life could be like outside lectures.",
           "target": "university life",
-          "ipa": "ɐ klˈʌb fˈɛɹ hˈɛlpt hˌɪm dɪskˈʌvɚ wʌt jˌuːnɪvˈɜːsᵻɾi lˈaɪf kʊd biː lˈaɪk aʊtsˈaɪd lˈɛktʃɚz."
+          "ipa": "/ə klʌb fɛɹ hɛlpt hɪm dɪ.ˈskʌ.vɚ wʌt ˌju.nə.ˈvɝ.sə.ti laɪf kʊd bi laɪk ˌaʊt.ˈsaɪd ˈlɛk.tʃɚz/",
+          "ipa_original": "ɐ klˈʌb fˈɛɹ hˈɛlpt hˌɪm dɪskˈʌvɚ wʌt jˌuːnɪvˈɜːsᵻɾi lˈaɪf kʊd biː lˈaɪk aʊtsˈaɪd lˈɛktʃɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/jˌuːnɪvˈɜːsᵻɾi lˈaɪf/"
+  "ipa": "/ˌju.nə.ˈvɝ.sə.ti laɪf/",
+  "ipa_original": "/jˌuːnɪvˈɜːsᵻɾi lˈaɪf/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_12_15",
           "sentence": "The report explained that credit scores are calculated differently in different countries.",
           "target": "credit scores",
-          "ipa": "ðə ɹᵻpˈɔːɹt ɛksplˈeɪnd ðæt kɹˈɛdɪt skˈɔːɹz ɑːɹ kˈælkjʊlˌeɪɾᵻd dˈɪfɹəntli ɪn dˈɪfɹənt kˈʌntɹiz."
+          "ipa": "/ðə ɹi.ˈpɔɹt ɪk.ˈspleɪnd ðæt ˈkɹɛ.dət skɔɹz ɑɹ ˈkæl.kjə.ˌleɪ.tɪd ˈdɪ.fɹənt.li ɪn ˈdɪ.fɚ.ənt ˈkʌn.tɹiz/",
+          "ipa_original": "ðə ɹᵻpˈɔːɹt ɛksplˈeɪnd ðæt kɹˈɛdɪt skˈɔːɹz ɑːɹ kˈælkjʊlˌeɪɾᵻd dˈɪfɹəntli ɪn dˈɪfɹənt kˈʌntɹiz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɹˈɛdɪt skˈɔːɹz/"
+  "ipa": "/ˈkɹɛ.dət skɔɹz/",
+  "ipa_original": "/kɹˈɛdɪt skˈɔːɹz/",
+  "ipa_accent": "en-US"
 }

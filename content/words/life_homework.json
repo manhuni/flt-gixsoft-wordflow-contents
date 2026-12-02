@@ -20,10 +20,14 @@
           "id": "ex_life_04_10",
           "sentence": "I finished my homework at the kitchen table before dinner.",
           "target": "homework",
-          "ipa": "aɪ fˈɪnɪʃt maɪ hˈoʊmwɜːk æt ðə kˈɪtʃən tˈeɪbəl bᵻfˌɔːɹ dˈɪnɚ."
+          "ipa": "/aɪ ˈfɪ.nɪʃt maɪ ˈhoʊm.ˌwɝk ət ðə ˈkɪ.tʃən ˈteɪ.bəl bɪ.ˈfɔɹ ˈdɪ.nɚ/",
+          "ipa_original": "aɪ fˈɪnɪʃt maɪ hˈoʊmwɜːk æt ðə kˈɪtʃən tˈeɪbəl bᵻfˌɔːɹ dˈɪnɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈoʊmwɜːk/"
+  "ipa": "/ˈhoʊm.ˌwɝk/",
+  "ipa_original": "/hˈoʊmwɜːk/",
+  "ipa_accent": "en-US"
 }

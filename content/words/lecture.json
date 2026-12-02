@@ -3,7 +3,7 @@
   "text": "lecture",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈlɛktʃər/",
+  "ipa": "/ˈlɛk.tʃɚ/",
   "forms": [
     "lectures"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The lecture starts at half past two.",
           "target": "lecture",
           "cefr": "B1",
-          "ipa": "ðə lˈɛktʃɚ stˈɑːɹts æt hˈæf pˈæst tˈuː"
+          "ipa": "/ðə ˈlɛk.tʃɚ stɑɹts ət hæf pæst tu/",
+          "ipa_original": "ðə lˈɛktʃɚ stˈɑːɹts æt hˈæf pˈæst tˈuː",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_lecture_2",
           "sentence": "I fell asleep during the long lecture.",
           "target": "lecture",
           "cefr": "B1",
-          "ipa": "aɪ fˈɛl ɐslˈiːp dˈʊɹɹɪŋ ðə lˈɔŋ lˈɛktʃɚ"
+          "ipa": "/aɪ fɛl ə.ˈslip ˈdʊ.ɹɪŋ ðə lɔŋ ˈlɛk.tʃɚ/",
+          "ipa_original": "aɪ fˈɛl ɐslˈiːp dˈʊɹɹɪŋ ðə lˈɔŋ lˈɛktʃɚ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈlɛktʃər/",
+  "ipa_accent": "en-US"
 }

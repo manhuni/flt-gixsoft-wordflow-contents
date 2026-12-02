@@ -20,10 +20,14 @@
           "id": "ex_life_06_16",
           "sentence": "They asked whether heating was included before renting an apartment near the station.",
           "target": "renting an apartment",
-          "ipa": "ðeɪ ˈæskt wˈɛðɚ hˈiːɾɪŋ wʌz ɪŋklˈuːdᵻd bᵻfˌɔːɹ ɹˈɛntɪŋ ɐn ɐpˈɑːɹtmənt nˌɪɹ ðə stˈeɪʃən."
+          "ipa": "/ðeɪ æskt ˈwɛ.ðɚ ˈhi.tɪŋ wəz ˌɪn.ˈklu.dəd bɪ.ˈfɔɹ ˈɹɛn.tɪŋ ən ə.ˈpɑɹt.mənt nɪɹ ðə ˈsteɪ.ʃən/",
+          "ipa_original": "ðeɪ ˈæskt wˈɛðɚ hˈiːɾɪŋ wʌz ɪŋklˈuːdᵻd bᵻfˌɔːɹ ɹˈɛntɪŋ ɐn ɐpˈɑːɹtmənt nˌɪɹ ðə stˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈɛntɪŋ ɐn ɐpˈɑːɹtmənt/"
+  "ipa": "/ˈɹɛn.tɪŋ æn ə.ˈpɑɹt.mənt/",
+  "ipa_original": "/ɹˈɛntɪŋ ɐn ɐpˈɑːɹtmənt/",
+  "ipa_accent": "en-US"
 }

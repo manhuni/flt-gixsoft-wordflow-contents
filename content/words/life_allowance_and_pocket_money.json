@@ -20,10 +20,14 @@
           "id": "ex_life_04_21",
           "sentence": "She saved part of her allowance and pocket money to buy a book at the fair.",
           "target": "allowance and pocket money",
-          "ipa": "ʃiː sˈeɪvd pˈɑːɹt ʌv hɜːɹ ɐlˈaʊəns ænd pˈɑːkɪt mˈʌni tə bˈaɪ ɐ bˈʊk æt ðə fˈɛɹ."
+          "ipa": "/ʃi seɪvd pɑɹt əv hɝ ə.ˈlaʊ.əns ənd ˈpɑ.kət ˈmʌ.ni tə baɪ ə bʊk ət ðə fɛɹ/",
+          "ipa_original": "ʃiː sˈeɪvd pˈɑːɹt ʌv hɜːɹ ɐlˈaʊəns ænd pˈɑːkɪt mˈʌni tə bˈaɪ ɐ bˈʊk æt ðə fˈɛɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɐlˈaʊəns ænd pˈɑːkɪt mˈʌni/"
+  "ipa": "/ə.ˈlaʊ.əns ənd ˈpɑ.kət ˈmʌ.ni/",
+  "ipa_original": "/ɐlˈaʊəns ænd pˈɑːkɪt mˈʌni/",
+  "ipa_accent": "en-US"
 }

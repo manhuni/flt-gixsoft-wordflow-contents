@@ -20,10 +20,14 @@
           "id": "ex_life_13_03",
           "sentence": "Small grocery stores often stock products that large shops do not carry.",
           "target": "grocery stores",
-          "ipa": "smˈɔːl ɡɹˈoʊsɚɹi stˈɔːɹz ˈɔfən stˈɑːk pɹˈɑːdʌkts ðæt lˈɑːɹdʒ ʃˈɑːps duːnˌɑːt kˈæɹi."
+          "ipa": "/smɔl ˈɡɹoʊ.sɚ.i stɔɹz ˈɔ.fən stɑk ˈpɹɑ.dəkts ðæt lɑɹdʒ ʃɑps du nɑt ˈkæ.ɹi/",
+          "ipa_original": "smˈɔːl ɡɹˈoʊsɚɹi stˈɔːɹz ˈɔfən stˈɑːk pɹˈɑːdʌkts ðæt lˈɑːɹdʒ ʃˈɑːps duːnˌɑːt kˈæɹi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡɹˈoʊsɚɹi stˈɔːɹz/"
+  "ipa": "/ˈɡɹoʊ.sɚ.i stɔɹz/",
+  "ipa_original": "/ɡɹˈoʊsɚɹi stˈɔːɹz/",
+  "ipa_accent": "en-US"
 }

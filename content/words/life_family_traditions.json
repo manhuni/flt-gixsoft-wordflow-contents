@@ -21,16 +21,22 @@
           "id": "ex_life_07_03",
           "sentence": "One of their family traditions is to make the same orange cake every winter.",
           "target": "family traditions",
-          "ipa": "wˈʌn ʌv ðɛɹ fˈæmɪli tɹɐdˈɪʃənz ɪz tə mˌeɪk ðə sˈeɪm ˈɔɹɪndʒ kˈeɪk ˈɛvɹi wˈɪntɚ."
+          "ipa": "/wʌn əv ðɛɹ ˈfæ.mə.li tɹə.ˈdɪ.ʃənz ɪz tə meɪk ðə seɪm ˈɔ.ɹəndʒ keɪk ˈɛ.vɚ.i ˈwɪn.tɚ/",
+          "ipa_original": "wˈʌn ʌv ðɛɹ fˈæmɪli tɹɐdˈɪʃənz ɪz tə mˌeɪk ðə sˈeɪm ˈɔɹɪndʒ kˈeɪk ˈɛvɹi wˈɪntɚ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_20_13",
           "sentence": "One of our family traditions is to tell the same story whenever the whole family gathers.",
           "target": "family traditions",
-          "ipa": "wˈʌn ʌv ˌaʊɚ fˈæmɪli tɹɐdˈɪʃənz ɪz tə tˈɛl ðə sˈeɪm stˈɔːɹi wɛnˌɛvɚ ðə hˈoʊl fˈæmɪli ɡˈæðɚz."
+          "ipa": "/wʌn əv ˈaʊ.ɚ ˈfæ.mə.li tɹə.ˈdɪ.ʃənz ɪz tə tɛl ðə seɪm ˈstɔ.ɹi wɛ.ˈnɛ.vɚ ðə hoʊl ˈfæ.mə.li ˈɡæ.ðɚz/",
+          "ipa_original": "wˈʌn ʌv ˌaʊɚ fˈæmɪli tɹɐdˈɪʃənz ɪz tə tˈɛl ðə sˈeɪm stˈɔːɹi wɛnˌɛvɚ ðə hˈoʊl fˈæmɪli ɡˈæðɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli tɹɐdˈɪʃənz/"
+  "ipa": "/ˈfæ.mə.li tɹə.ˈdɪ.ʃənz/",
+  "ipa_original": "/fˈæmɪli tɹɐdˈɪʃənz/",
+  "ipa_accent": "en-US"
 }

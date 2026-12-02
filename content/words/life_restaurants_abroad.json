@@ -20,10 +20,14 @@
           "id": "ex_life_16_17",
           "sentence": "When choosing restaurants abroad, I look for menus that explain the ingredients.",
           "target": "restaurants abroad",
-          "ipa": "wˌɛn tʃˈuːzɪŋ ɹˈɛstɹɑːnts ɐbɹˈɔːd, aɪ lˈʊk fɔːɹ mˈɛnjuːz ðæt ɛksplˈeɪn ðɪ ɪŋɡɹˈiːdiənts."
+          "ipa": "/wɛn ˈtʃu.zɪŋ ˈɹɛ.stɚ.ˌɑnts ə.ˈbɹɔd aɪ lʊk fɚ ˈmɛ.njuz ðæt ɪk.ˈspleɪn ði ˌɪn.ˈɡɹi.di.ənts/",
+          "ipa_original": "wˌɛn tʃˈuːzɪŋ ɹˈɛstɹɑːnts ɐbɹˈɔːd, aɪ lˈʊk fɔːɹ mˈɛnjuːz ðæt ɛksplˈeɪn ðɪ ɪŋɡɹˈiːdiənts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈɛstɹɑːnts ɐbɹˈɔːd/"
+  "ipa": "/ˈɹɛ.stɚ.ˌɑnts ə.ˈbɹɔd/",
+  "ipa_original": "/ɹˈɛstɹɑːnts ɐbɹˈɔːd/",
+  "ipa_accent": "en-US"
 }

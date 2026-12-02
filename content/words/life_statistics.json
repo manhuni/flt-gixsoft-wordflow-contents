@@ -20,10 +20,14 @@
           "id": "ex_life_19_20",
           "sentence": "We used statistics to compare the average score of each group.",
           "target": "statistics",
-          "ipa": "wiː jˈuːzd stɐtˈɪstɪks tə kəmpˈɛɹ ðɪ ˈævɹɪdʒ skˈɔːɹ ʌv ˈiːtʃ ɡɹˈuːp."
+          "ipa": "/wi juzd stə.ˈtɪ.stɪks tə kəm.ˈpɛɹ ði ˈæ.vɚ.ɪdʒ skɔɹ əv itʃ ɡɹup/",
+          "ipa_original": "wiː jˈuːzd stɐtˈɪstɪks tə kəmpˈɛɹ ðɪ ˈævɹɪdʒ skˈɔːɹ ʌv ˈiːtʃ ɡɹˈuːp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/stɐtˈɪstɪks/"
+  "ipa": "/stə.ˈtɪ.stɪks/",
+  "ipa_original": "/stɐtˈɪstɪks/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_20_05",
           "sentence": "The authors disagree on which historical events marked the biggest change.",
           "target": "historical events",
-          "ipa": "ðɪ ˈɔːθɚz dˌɪsɐɡɹˈiː ˌɔn wˌɪtʃ hɪstˈɔːɹɪkəl ᵻvˈɛnts mˈɑːɹkt ðə bˈɪɡɪst tʃˈeɪndʒ."
+          "ipa": "/ði ˈɔ.θɚz dɪ.sə.ˈɡɹi ɑn wɪtʃ hɪ.ˈstɔ.ɹɪ.kəl ɪ.ˈvɛnts mɑɹkt ðə ˈbɪ.ɡəst tʃeɪndʒ/",
+          "ipa_original": "ðɪ ˈɔːθɚz dˌɪsɐɡɹˈiː ˌɔn wˌɪtʃ hɪstˈɔːɹɪkəl ᵻvˈɛnts mˈɑːɹkt ðə bˈɪɡɪst tʃˈeɪndʒ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hɪstˈɔːɹɪkəl ᵻvˈɛnts/"
+  "ipa": "/hɪ.ˈstɔ.ɹɪ.kəl ɪ.ˈvɛnts/",
+  "ipa_original": "/hɪstˈɔːɹɪkəl ᵻvˈɛnts/",
+  "ipa_accent": "en-US"
 }

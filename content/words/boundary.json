@@ -23,17 +23,23 @@
           "sentence": "It is reasonable to set a boundary around your free time.",
           "target": "boundary",
           "cefr": "B2",
-          "ipa": "ɪɾ ɪz ɹˈiːzənəbəl tə sˈɛt ɐ bˈaʊndɚɹi ɚɹˈaʊnd jʊɹ fɹˈiː tˈaɪm"
+          "ipa": "/ɪt ɪz ˈɹi.zə.nə.bəl tə sɛt ə ˈbaʊn.dɚ.i ɚ.ˈaʊnd jɔɹ fɹi taɪm/",
+          "ipa_original": "ɪɾ ɪz ɹˈiːzənəbəl tə sˈɛt ɐ bˈaʊndɚɹi ɚɹˈaʊnd jʊɹ fɹˈiː tˈaɪm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_boundary_1_2",
           "sentence": "Respect the boundary they explained to you.",
           "target": "boundary",
           "cefr": "B2",
-          "ipa": "ɹᵻspˈɛkt ðə bˈaʊndɚɹi ðeɪ ɛksplˈeɪnd tə juː"
+          "ipa": "/ɹɪ.ˈspɛkt ðə ˈbaʊn.dɚ.i ðeɪ ɪk.ˈspleɪnd tə ju/",
+          "ipa_original": "ɹᵻspˈɛkt ðə bˈaʊndɚɹi ðeɪ ɛksplˈeɪnd tə juː",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈaʊndɚɹi/"
+  "ipa": "/ˈbaʊn.dɚ.i/",
+  "ipa_original": "/bˈaʊndɚɹi/",
+  "ipa_accent": "en-US"
 }

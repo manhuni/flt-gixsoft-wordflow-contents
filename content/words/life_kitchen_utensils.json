@@ -20,10 +20,14 @@
           "id": "ex_life_09_11",
           "sentence": "The drawer contained kitchen utensils for measuring, stirring, and serving food.",
           "target": "kitchen utensils",
-          "ipa": "ðə dɹˈɔːɹ kəntˈeɪnd kˈɪtʃən juːtˈɛnsəlz fɔːɹ mˈɛʒɚɹɪŋ, stˈɜːɹɪŋ, ænd sˈɜːvɪŋ fˈuːd."
+          "ipa": "/ðə dɹɔɹ kən.ˈteɪnd ˈkɪ.tʃən ju.ˈtɛn.səlz fɚ ˈmɛ.ʒɚ.ɪŋ ˈstɝ.ɪŋ ənd ˈsɝ.vɪŋ fud/",
+          "ipa_original": "ðə dɹˈɔːɹ kəntˈeɪnd kˈɪtʃən juːtˈɛnsəlz fɔːɹ mˈɛʒɚɹɪŋ, stˈɜːɹɪŋ, ænd sˈɜːvɪŋ fˈuːd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɪtʃən juːtˈɛnsəlz/"
+  "ipa": "/ˈkɪ.tʃən ju.ˈtɛn.səlz/",
+  "ipa_original": "/kˈɪtʃən juːtˈɛnsəlz/",
+  "ipa_accent": "en-US"
 }

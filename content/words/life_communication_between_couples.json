@@ -20,10 +20,14 @@
           "id": "ex_life_07_12",
           "sentence": "The counselor’s class on communication between couples gave each person time to listen without interrupting.",
           "target": "communication between couples",
-          "ipa": "ðə kˈaʊnsəlɚz klˈæs ˌɔn kəmjˌuːnɪkˈeɪʃən bᵻtwˌiːn kˈʌpəlz ɡˈeɪv ˈiːtʃ pˈɜːsən tˈaɪm tə lˈɪsən wɪðˌaʊt ˌɪntɚɹˈʌptɪŋ."
+          "ipa": "/ðə ˈkaʊn.sə.lɚz klæs ɑn kə.ˌmju.nə.ˈkeɪ.ʃən bɪ.ˈtwin ˈkʌ.pəlz ɡeɪv itʃ ˈpɝ.sən taɪm tə ˈlɪ.sən wɪ.ˈθaʊt ˌɪn.tɚ.ˈʌp.tɪŋ/",
+          "ipa_original": "ðə kˈaʊnsəlɚz klˈæs ˌɔn kəmjˌuːnɪkˈeɪʃən bᵻtwˌiːn kˈʌpəlz ɡˈeɪv ˈiːtʃ pˈɜːsən tˈaɪm tə lˈɪsən wɪðˌaʊt ˌɪntɚɹˈʌptɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kəmjˌuːnɪkˈeɪʃən bᵻtwˌiːn kˈʌpəlz/"
+  "ipa": "/kə.ˌmju.nə.ˈkeɪ.ʃən bɪ.ˈtwin ˈkʌ.pəlz/",
+  "ipa_original": "/kəmjˌuːnɪkˈeɪʃən bᵻtwˌiːn kˈʌpəlz/",
+  "ipa_accent": "en-US"
 }

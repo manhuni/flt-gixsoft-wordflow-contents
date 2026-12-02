@@ -23,24 +23,32 @@
           "sentence": "We added compost to the garden soil.",
           "target": "compost",
           "cefr": "B1",
-          "ipa": "wiː ˈædᵻd kˈɑːmpoʊst tə ðə ɡˈɑːɹdən sˈɔɪl"
+          "ipa": "/wi ˈæ.dəd ˈkɑm.poʊst tə ðə ˈɡɑɹ.dən sɔɪl/",
+          "ipa_original": "wiː ˈædᵻd kˈɑːmpoʊst tə ðə ɡˈɑːɹdən sˈɔɪl",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_compost_1_2",
           "sentence": "The leaves will break down into compost.",
           "target": "compost",
           "cefr": "B1",
-          "ipa": "ðə lˈiːvz wɪl bɹˈeɪk dˌaʊn ˌɪntʊ kˈɑːmpoʊst"
+          "ipa": "/ðə livz wɪl bɹeɪk daʊn ˈɪn.tu ˈkɑm.poʊst/",
+          "ipa_original": "ðə lˈiːvz wɪl bɹˈeɪk dˌaʊn ˌɪntʊ kˈɑːmpoʊst",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_compost_27",
           "sentence": "Garden guide: Mix the compost into the soil before planting the new seedlings. Break up large lumps and spread the material evenly across the bed.\n\nKeep some of the finished material in a covered bin for later. Put fresh plant scraps in the separate pile that is still breaking down.",
           "target": "compost",
           "cefr": "B1",
-          "ipa": "ɡˈɑːɹdən ɡˈaɪd mˈɪks ðə kˈɑːmpoʊst ˌɪntʊ ðə sˈɔɪl bᵻfˌoːɹ plˈæntɪŋ ðə nˈuː sˈiːdlɪŋz bɹˈeɪk ˌʌp lˈɑːɹdʒ lˈʌmps ænd spɹˈɛd ðə mətˈɪɹiəl ˈiːvənli əkɹˌɑːs ðə bˈɛd\n\nkˈiːp sˌʌm ʌvðə fˈɪnɪʃt mətˈɪɹiəl ɪn ɐ kˈʌvɚd bˈɪn fɔːɹ lˈeɪɾɚ pˌʊt fɹˈɛʃ plˈænt skɹˈæps ɪnðə sˈɛpɹət pˈaɪl ðæt ɪz stˈɪl bɹˈeɪkɪŋ dˈaʊn"
+          "ipa": "/ˈɡɑɹ.dən ɡaɪd mɪks ðə ˈkɑm.poʊst ˈɪn.tu ðə sɔɪl bɪ.ˈfɔɹ ˈplæn.tɪŋ ðə nu ˈsid.lɪŋz bɹeɪk ʌp lɑɹdʒ lʌmps ənd spɹɛd ðə mə.ˈtɪ.ɹi.əl ˈi.vən.li ə.ˈkɹɔs ðə bɛd kip sʌm əv ðə ˈfɪ.nɪʃt mə.ˈtɪ.ɹi.əl ɪn ə ˈkʌ.vɚd bɪn fɚ ˈleɪ.tɚ pʊt fɹɛʃ plænt skɹæps ɪn ðə ˈsɛ.pɚ.ˌeɪt paɪl ðæt ɪz stɪl ˈbɹeɪ.kɪŋ daʊn/",
+          "ipa_original": "ɡˈɑːɹdən ɡˈaɪd mˈɪks ðə kˈɑːmpoʊst ˌɪntʊ ðə sˈɔɪl bᵻfˌoːɹ plˈæntɪŋ ðə nˈuː sˈiːdlɪŋz bɹˈeɪk ˌʌp lˈɑːɹdʒ lˈʌmps ænd spɹˈɛd ðə mətˈɪɹiəl ˈiːvənli əkɹˌɑːs ðə bˈɛd\n\nkˈiːp sˌʌm ʌvðə fˈɪnɪʃt mətˈɪɹiəl ɪn ɐ kˈʌvɚd bˈɪn fɔːɹ lˈeɪɾɚ pˌʊt fɹˈɛʃ plˈænt skɹˈæps ɪnðə sˈɛpɹət pˈaɪl ðæt ɪz stˈɪl bɹˈeɪkɪŋ dˈaʊn",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɑːmpoʊst/"
+  "ipa": "/ˈkɑm.poʊst/",
+  "ipa_original": "/kˈɑːmpoʊst/",
+  "ipa_accent": "en-US"
 }

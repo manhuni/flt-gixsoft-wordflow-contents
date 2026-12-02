@@ -20,10 +20,14 @@
           "id": "ex_life_19_06",
           "sentence": "In genetics, the class considered why siblings can share some traits and differ in others.",
           "target": "genetics",
-          "ipa": "ɪn dʒɪnˈɛɾɪks, ðə klˈæs kənsˈɪdɚd wˌaɪ sˈɪblɪŋz kæn ʃˈɛɹ sˌʌm tɹˈeɪts ænd dˈɪfɚɹ ɪn ˈʌðɚz."
+          "ipa": "/ɪn dʒə.ˈnɛ.tɪks ðə klæs kən.ˈsɪ.dɚd waɪ ˈsɪ.blɪŋz kən ʃɛɹ sʌm tɹeɪts ənd ˈdɪ.fɚ ɪn ˈʌ.ðɚz/",
+          "ipa_original": "ɪn dʒɪnˈɛɾɪks, ðə klˈæs kənsˈɪdɚd wˌaɪ sˈɪblɪŋz kæn ʃˈɛɹ sˌʌm tɹˈeɪts ænd dˈɪfɚɹ ɪn ˈʌðɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dʒɪnˈɛɾɪks/"
+  "ipa": "/dʒə.ˈnɛ.tɪks/",
+  "ipa_original": "/dʒɪnˈɛɾɪks/",
+  "ipa_accent": "en-US"
 }

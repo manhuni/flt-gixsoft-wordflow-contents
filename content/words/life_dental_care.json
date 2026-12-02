@@ -20,10 +20,14 @@
           "id": "ex_life_10_22",
           "sentence": "The new school arranged a short session on dental care with a local dentist.",
           "target": "dental care",
-          "ipa": "ðə nˈuː skˈuːl ɚɹˈeɪndʒd ɐ ʃˈɔːɹt sˈɛʃən ˌɔn dˈɛntəl kˈɛɹ wɪð ɐ lˈoʊkəl dˈɛntɪst."
+          "ipa": "/ðə nu skul ɚ.ˈeɪndʒd ə ʃɔɹt ˈsɛ.ʃən ɑn ˈdɛn.təl kɛɹ wɪð ə ˈloʊ.kəl ˈdɛn.təst/",
+          "ipa_original": "ðə nˈuː skˈuːl ɚɹˈeɪndʒd ɐ ʃˈɔːɹt sˈɛʃən ˌɔn dˈɛntəl kˈɛɹ wɪð ɐ lˈoʊkəl dˈɛntɪst.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɛntəl kˈɛɹ/"
+  "ipa": "/ˈdɛn.təl kɛɹ/",
+  "ipa_original": "/dˈɛntəl kˈɛɹ/",
+  "ipa_accent": "en-US"
 }

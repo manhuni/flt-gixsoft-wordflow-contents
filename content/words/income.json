@@ -3,7 +3,7 @@
   "text": "income",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈɪnkʌm/",
+  "ipa": "/ˈɪn.ˌkʌm/",
   "forms": [],
   "topic_ids": [
     "topic_money"
@@ -22,16 +22,22 @@
           "sentence": "She has a second income from teaching music.",
           "target": "income",
           "cefr": "B1",
-          "ipa": "ʃiː hɐz ɐ sˈɛkənd ˈɪŋkʌm fɹʌm tˈiːtʃɪŋ mjˈuːzɪk"
+          "ipa": "/ʃi hæz ə ˈsɛ.kənd ˈɪn.ˌkʌm fɹʌm ˈti.tʃɪŋ ˈmju.zɪk/",
+          "ipa_original": "ʃiː hɐz ɐ sˈɛkənd ˈɪŋkʌm fɹʌm tˈiːtʃɪŋ mjˈuːzɪk",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_income_2",
           "sentence": "Most of the income goes into the savings account.",
           "target": "income",
           "cefr": "B1",
-          "ipa": "mˈoʊst əv ðɪ ˈɪŋkʌm ɡoʊz ˌɪntʊ ðə sˈeɪvɪŋz ɐkˈaʊnt"
+          "ipa": "/moʊst əv ði ˈɪn.ˌkʌm ɡoʊz ˈɪn.tu ðə ˈseɪ.vɪŋz ə.ˈkaʊnt/",
+          "ipa_original": "mˈoʊst əv ðɪ ˈɪŋkʌm ɡoʊz ˌɪntʊ ðə sˈeɪvɪŋz ɐkˈaʊnt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɪnkʌm/",
+  "ipa_accent": "en-US"
 }

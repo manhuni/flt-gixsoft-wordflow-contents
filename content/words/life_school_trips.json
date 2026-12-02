@@ -20,10 +20,14 @@
           "id": "ex_life_04_15",
           "sentence": "The teacher sent a permission form for next month’s school trips.",
           "target": "school trips",
-          "ipa": "ðə tˈiːtʃɚ sˈɛnt ɐ pɚmˈɪʃən fˈɔːɹm fɔːɹ nˈɛkst mˈʌnθz skˈuːl tɹˈɪps."
+          "ipa": "/ðə ˈti.tʃɚ sɛnt ə pɚ.ˈmɪ.ʃən fɔɹm fɚ nɛkst mʌnθs skul tɹɪps/",
+          "ipa_original": "ðə tˈiːtʃɚ sˈɛnt ɐ pɚmˈɪʃən fˈɔːɹm fɔːɹ nˈɛkst mˈʌnθz skˈuːl tɹˈɪps.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/skˈuːl tɹˈɪps/"
+  "ipa": "/skul tɹɪps/",
+  "ipa_original": "/skˈuːl tɹˈɪps/",
+  "ipa_accent": "en-US"
 }

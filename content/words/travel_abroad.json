@@ -3,7 +3,7 @@
   "text": "travel abroad",
   "type": "PHRASE",
   "frequency": 400,
-  "ipa": "/ˈtrævl əˈbrɔːd/",
+  "ipa": "/ˈtɹæ.vəl ə.ˈbɹɔd/",
   "forms": [],
   "topic_ids": [
     "topic_travel"
@@ -22,9 +22,13 @@
           "sentence": "They travel abroad twice a year.",
           "target": "travel abroad",
           "cefr": "A2",
-          "ipa": "ðeɪ tɹˈævəl ɐbɹˈɔːd twˈaɪs ɐ jˈɪɹ"
+          "ipa": "/ðeɪ ˈtɹæ.vəl ə.ˈbɹɔd twaɪs ə jɪɹ/",
+          "ipa_original": "ðeɪ tɹˈævəl ɐbɹˈɔːd twˈaɪs ɐ jˈɪɹ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈtrævl əˈbrɔːd/",
+  "ipa_accent": "en-US"
 }

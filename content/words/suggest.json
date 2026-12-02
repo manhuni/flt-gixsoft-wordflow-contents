@@ -3,7 +3,7 @@
   "text": "suggest",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/səˈdʒɛst/",
+  "ipa": "/sə.ˈdʒɛst/",
   "forms": [
     "suggests",
     "suggested",
@@ -27,16 +27,22 @@
           "sentence": "I suggest starting with the easy part.",
           "target": "suggest",
           "cefr": "B1",
-          "ipa": "aɪ sədʒˈɛst stˈɑːɹɾɪŋ wɪððɪ ˈiːzi pˈɑːɹt"
+          "ipa": "/aɪ sə.ˈdʒɛst ˈstɑɹ.tɪŋ wɪð ði ˈi.zi pɑɹt/",
+          "ipa_original": "aɪ sədʒˈɛst stˈɑːɹɾɪŋ wɪððɪ ˈiːzi pˈɑːɹt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_suggest_2",
           "sentence": "He suggested a walk in the park.",
           "target": "suggested",
           "cefr": "B1",
-          "ipa": "hiː sədʒˈɛstᵻd ɐ wˈɔːk ɪnðə pˈɑːɹk"
+          "ipa": "/hi sə.ˈdʒɛ.stɪd ə wɔk ɪn ðə pɑɹk/",
+          "ipa_original": "hiː sədʒˈɛstᵻd ɐ wˈɔːk ɪnðə pˈɑːɹk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/səˈdʒɛst/",
+  "ipa_accent": "en-US"
 }

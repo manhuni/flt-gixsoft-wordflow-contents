@@ -20,10 +20,14 @@
           "id": "ex_life_09_27",
           "sentence": "The local fair had a stall for vegetarian and vegan food next to the bakery.",
           "target": "vegetarian and vegan food",
-          "ipa": "ðə lˈoʊkəl fˈɛɹ hæd ɐ stˈɔːl fɔːɹ vˌɛdʒɪtˈɛɹiən ænd vˈiːɡən fˈuːd nˈɛkst tə ðə bˈeɪkɚɹi."
+          "ipa": "/ðə ˈloʊ.kəl fɛɹ hæd ə stɔl fɚ ˌvɛ.dʒə.ˈtɛ.ˌɹi.ən ənd ˈvɛ.ɡən fud nɛkst tə ðə ˈbeɪ.kɚ.i/",
+          "ipa_original": "ðə lˈoʊkəl fˈɛɹ hæd ɐ stˈɔːl fɔːɹ vˌɛdʒɪtˈɛɹiən ænd vˈiːɡən fˈuːd nˈɛkst tə ðə bˈeɪkɚɹi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/vˌɛdʒɪtˈɛɹiən ænd vˈiːɡən fˈuːd/"
+  "ipa": "/ˌvɛ.dʒə.ˈtɛ.ˌɹi.ən ənd ˈvɛ.ɡən fud/",
+  "ipa_original": "/vˌɛdʒɪtˈɛɹiən ænd vˈiːɡən fˈuːd/",
+  "ipa_accent": "en-US"
 }

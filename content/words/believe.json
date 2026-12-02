@@ -3,7 +3,7 @@
   "text": "believe",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/bɪˈliːv/",
+  "ipa": "/bɪ.ˈliv/",
   "forms": [
     "believes",
     "believed",
@@ -26,16 +26,22 @@
           "sentence": "I believe he has told the truth.",
           "target": "believe",
           "cefr": "A2",
-          "ipa": "aɪ bᵻlˈiːv hiː hɐz tˈoʊld ðə tɹˈuːθ"
+          "ipa": "/aɪ bɪ.ˈliv hi hæz toʊld ðə tɹuθ/",
+          "ipa_original": "aɪ bᵻlˈiːv hiː hɐz tˈoʊld ðə tɹˈuːθ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_believe_2",
           "sentence": "Nobody believes that story any more.",
           "target": "believes",
           "cefr": "A2",
-          "ipa": "nˈoʊbɑːdi bᵻlˈiːvz ðæt stˈoːɹi ˌɛni mˈoːɹ"
+          "ipa": "/ˈnoʊ.ˌbɑ.ˌdi bɪ.ˈlivz ðæt ˈstɔ.ɹi ˈɛ.ni mɔɹ/",
+          "ipa_original": "nˈoʊbɑːdi bᵻlˈiːvz ðæt stˈoːɹi ˌɛni mˈoːɹ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bɪˈliːv/",
+  "ipa_accent": "en-US"
 }

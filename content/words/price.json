@@ -3,7 +3,7 @@
   "text": "price",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/praɪs/",
+  "ipa": "/pɹaɪs/",
   "forms": [
     "prices"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The price is written under the picture.",
           "target": "price",
           "cefr": "A2",
-          "ipa": "ðə pɹˈaɪs ɪz ɹˈɪʔn̩ ˌʌndɚ ðə pˈɪktʃɚ"
+          "ipa": "/ðə pɹaɪs ɪz ˈɹɪ.tən ˈʌn.dɚ ðə ˈpɪk.tʃɚ/",
+          "ipa_original": "ðə pɹˈaɪs ɪz ɹˈɪʔn̩ ˌʌndɚ ðə pˈɪktʃɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_price_2",
           "sentence": "The price went up in the spring.",
           "target": "price",
           "cefr": "A2",
-          "ipa": "ðə pɹˈaɪs wɛnt ˌʌp ɪnðə spɹˈɪŋ"
+          "ipa": "/ðə pɹaɪs wɛnt ʌp ɪn ðə spɹɪŋ/",
+          "ipa_original": "ðə pɹˈaɪs wɛnt ˌʌp ɪnðə spɹˈɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/praɪs/",
+  "ipa_accent": "en-US"
 }

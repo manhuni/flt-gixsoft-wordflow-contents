@@ -20,10 +20,14 @@
           "id": "ex_life_25_06",
           "sentence": "Ramps and handrails make the building easier to use for people with mobility problems.",
           "target": "mobility problems",
-          "ipa": "ɹˈæmps ænd hˈændɹeɪlz mˌeɪk ðə bˈɪldɪŋ ˈiːziɚ tə jˈuːz fɔːɹ pˈiːpəl wɪð moʊbˈɪlᵻɾi pɹˈɑːbləmz."
+          "ipa": "/ɹæmps ənd ˈhæn.ˌdɹeɪlz meɪk ðə ˈbɪl.dɪŋ ˈi.zi.ɚ tə juz fɚ ˈpi.pəl wɪð moʊ.ˈbɪ.lə.ti ˈpɹɑ.bləmz/",
+          "ipa_original": "ɹˈæmps ænd hˈændɹeɪlz mˌeɪk ðə bˈɪldɪŋ ˈiːziɚ tə jˈuːz fɔːɹ pˈiːpəl wɪð moʊbˈɪlᵻɾi pɹˈɑːbləmz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/moʊbˈɪlᵻɾi pɹˈɑːbləmz/"
+  "ipa": "/moʊ.ˈbɪ.lə.ti ˈpɹɑ.bləmz/",
+  "ipa_original": "/moʊbˈɪlᵻɾi pɹˈɑːbləmz/",
+  "ipa_accent": "en-US"
 }

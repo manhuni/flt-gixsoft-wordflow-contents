@@ -20,10 +20,14 @@
           "id": "ex_life_05_10",
           "sentence": "The story treats teenage relationships as a mix of friendship, affection, and learning boundaries.",
           "target": "teenage relationships",
-          "ipa": "ðə stˈɔːɹi tɹˈiːts tˈiːneɪdʒ ɹᵻlˈeɪʃənʃˌɪps æz ɐ mˈɪks ʌv fɹˈɛndʃɪp, ɐfˈɛkʃən, ænd lˈɜːnɪŋ bˈaʊndɚɹiz."
+          "ipa": "/ðə ˈstɔ.ɹi tɹits ˈti.ˌneɪdʒ ɹi.ˈleɪ.ʃən.ˌʃɪps æz ə mɪks əv ˈfɹɛnd.ʃɪp ə.ˈfɛk.ʃən ənd ˈlɝ.nɪŋ ˈbaʊn.dɚ.iz/",
+          "ipa_original": "ðə stˈɔːɹi tɹˈiːts tˈiːneɪdʒ ɹᵻlˈeɪʃənʃˌɪps æz ɐ mˈɪks ʌv fɹˈɛndʃɪp, ɐfˈɛkʃən, ænd lˈɜːnɪŋ bˈaʊndɚɹiz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈiːneɪdʒ ɹᵻlˈeɪʃənʃˌɪps/"
+  "ipa": "/ˈti.ˌneɪdʒ ɹi.ˈleɪ.ʃən.ˌʃɪps/",
+  "ipa_original": "/tˈiːneɪdʒ ɹᵻlˈeɪʃənʃˌɪps/",
+  "ipa_accent": "en-US"
 }

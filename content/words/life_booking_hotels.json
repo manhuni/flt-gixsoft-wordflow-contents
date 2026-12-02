@@ -20,10 +20,14 @@
           "id": "ex_life_16_05",
           "sentence": "Before booking hotels, we checked whether we could cancel without a fee.",
           "target": "booking hotels",
-          "ipa": "bᵻfˌɔːɹ bˈʊkɪŋ hoʊtˈɛlz, wiː tʃˈɛkt wˈɛðɚ wiː kʊd kˈænsəl wɪðˌaʊt ɐ fˈiː."
+          "ipa": "/bɪ.ˈfɔɹ ˈbʊ.kɪŋ hoʊ.ˈtɛlz wi tʃɛkt ˈwɛ.ðɚ wi kʊd ˈkæn.səl wɪ.ˈθaʊt ə fi/",
+          "ipa_original": "bᵻfˌɔːɹ bˈʊkɪŋ hoʊtˈɛlz, wiː tʃˈɛkt wˈɛðɚ wiː kʊd kˈænsəl wɪðˌaʊt ɐ fˈiː.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈʊkɪŋ hoʊtˈɛlz/"
+  "ipa": "/ˈbʊ.kɪŋ hoʊ.ˈtɛlz/",
+  "ipa_original": "/bˈʊkɪŋ hoʊtˈɛlz/",
+  "ipa_accent": "en-US"
 }

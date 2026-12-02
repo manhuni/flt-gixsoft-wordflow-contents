@@ -3,7 +3,7 @@
   "text": "polite",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/pəˈlaɪt/",
+  "ipa": "/pə.ˈlaɪt/",
   "forms": [
     "politer",
     "politest"
@@ -25,16 +25,22 @@
           "sentence": "He was polite even when he was busy.",
           "target": "polite",
           "cefr": "A2",
-          "ipa": "hiː wʌz pəlˈaɪt ˈiːvən wɛn hiː wʌz bˈɪzi"
+          "ipa": "/hi wəz pə.ˈlaɪt ˈi.vɪn wɛn hi wəz ˈbɪ.zi/",
+          "ipa_original": "hiː wʌz pəlˈaɪt ˈiːvən wɛn hiː wʌz bˈɪzi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_polite_2",
           "sentence": "It is polite to say thank you.",
           "target": "polite",
           "cefr": "A2",
-          "ipa": "ɪɾ ɪz pəlˈaɪt tə sˈeɪ θˈæŋk juː"
+          "ipa": "/ɪt ɪz pə.ˈlaɪt tə seɪ θæŋk ju/",
+          "ipa_original": "ɪɾ ɪz pəlˈaɪt tə sˈeɪ θˈæŋk juː",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/pəˈlaɪt/",
+  "ipa_accent": "en-US"
 }

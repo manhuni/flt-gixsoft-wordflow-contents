@@ -3,7 +3,7 @@
   "text": "charge",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/tʃɑːrdʒ/",
+  "ipa": "/tʃɑɹdʒ/",
   "forms": [
     "charges",
     "charged",
@@ -26,14 +26,18 @@
           "sentence": "Charge the phone every night.",
           "target": "Charge",
           "cefr": "B1",
-          "ipa": "tʃˈɑːɹdʒ ðə fˈoʊn ˈɛvɹi nˈaɪt"
+          "ipa": "/tʃɑɹdʒ ðə foʊn ˈɛ.vɚ.i naɪt/",
+          "ipa_original": "tʃˈɑːɹdʒ ðə fˈoʊn ˈɛvɹi nˈaɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_charge_19",
           "sentence": "Device guide: Charge the tablet before a long trip, and bring a cable that fits the charging port. The battery indicator shows when the tablet is ready to unplug.\n\nIf the indicator stays dark, try a different outlet. Check that the cable is fully connected at both ends.",
           "target": "Charge",
           "cefr": "B1",
-          "ipa": "dɪvˈaɪs ɡˈaɪd tʃˈɑːɹdʒ ðə tˈæblət bᵻfˌoːɹ ɐ lˈɔŋ tɹˈɪp ænd bɹˈɪŋ ɐ kˈeɪbəl ðæt fˈɪts ðə tʃˈɑːɹdʒɪŋ pˈoːɹt ðə bˈæɾɚɹi ˈɪndᵻkˌeɪɾɚ ʃˈoʊz wɛn ðə tˈæblət ɪz ɹˈɛdi tʊ ʌnplˈʌɡ\n\nɪf ðɪ ˈɪndᵻkˌeɪɾɚ stˈeɪz dˈɑːɹk tɹˈaɪ ɐ dˈɪfɹənt ˈaʊtlɛt tʃˈɛk ðætðə kˈeɪbəl ɪz fˈʊli kənˈɛktᵻd æt bˈoʊθ ˈɛndz"
+          "ipa": "/dɪ.ˈvaɪs ɡaɪd tʃɑɹdʒ ðə ˈtæ.blət bɪ.ˈfɔɹ ə lɔŋ tɹɪp ənd bɹɪŋ ə ˈkeɪ.bəl ðæt fɪts ðə ˈtʃɑɹ.dʒɪŋ pɔɹt ðə ˈbæ.tɚ.i ˈɪn.də.ˌkeɪ.tɚ ʃoʊz wɛn ðə ˈtæ.blət ɪz ˈɹɛ.di tə ən.ˈplʌɡ ɪf ði ˈɪn.də.ˌkeɪ.tɚ steɪz dɑɹk tɹaɪ ə ˈdɪ.fɚ.ənt ˈaʊt.ˌlɛt tʃɛk ðæt ðə ˈkeɪ.bəl ɪz ˈfʊ.li kə.ˈnɛk.tɪd ət boʊθ ɛndz/",
+          "ipa_original": "dɪvˈaɪs ɡˈaɪd tʃˈɑːɹdʒ ðə tˈæblət bᵻfˌoːɹ ɐ lˈɔŋ tɹˈɪp ænd bɹˈɪŋ ɐ kˈeɪbəl ðæt fˈɪts ðə tʃˈɑːɹdʒɪŋ pˈoːɹt ðə bˈæɾɚɹi ˈɪndᵻkˌeɪɾɚ ʃˈoʊz wɛn ðə tˈæblət ɪz ɹˈɛdi tʊ ʌnplˈʌɡ\n\nɪf ðɪ ˈɪndᵻkˌeɪɾɚ stˈeɪz dˈɑːɹk tɹˈaɪ ɐ dˈɪfɹənt ˈaʊtlɛt tʃˈɛk ðætðə kˈeɪbəl ɪz fˈʊli kənˈɛktᵻd æt bˈoʊθ ˈɛndz",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -51,16 +55,22 @@
           "sentence": "The shop charges a fee to deliver the order.",
           "target": "charges",
           "cefr": "B1",
-          "ipa": "ðə ʃˈɑːp tʃˈɑːɹdʒᵻz ɐ fˈiː tə dᵻlˈɪvɚ ðɪ ˈɔːɹdɚ"
+          "ipa": "/ðə ʃɑp ˈtʃɑɹ.dʒəz ə fi tə dɪ.ˈlɪ.vɚ ði ˈɔɹ.dɚ/",
+          "ipa_original": "ðə ʃˈɑːp tʃˈɑːɹdʒᵻz ɐ fˈiː tə dᵻlˈɪvɚ ðɪ ˈɔːɹdɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_charge_20",
           "sentence": "Service quote: The courier charges a fixed amount for the first parcel and a smaller amount for each additional parcel in the same delivery.\n\nThe quote lists each fee separately. Check the total before you confirm the order, especially if you are sending items to different addresses.",
           "target": "charges",
           "cefr": "B1",
-          "ipa": "sˈɜːvɪs kwˈoʊt ðə kˈɜːɹiɚ tʃˈɑːɹdʒᵻz ɐ fˈɪkst ɐmˈaʊnt fɚðə fˈɜːst pˈɑːɹsəl ænd ɐ smˈɔːlɚɹ ɐmˈaʊnt fɔːɹ ˈiːtʃ ɐdˈɪʃənəl pˈɑːɹsəl ɪnðə sˈeɪm dᵻlˈɪvɚɹi\n\nðə kwˈoʊt lˈɪsts ˈiːtʃ fˈiː sˈɛpɹətli tʃˈɛk ðə tˈoʊɾəl bᵻfˌoːɹ juː kənfˈɜːm ðɪ ˈɔːɹdɚ ɪspˈɛʃəli ɪf juː ɑːɹ sˈɛndɪŋ ˈaɪɾəmz tə dˈɪfɹənt ɐdɹˈɛsᵻz"
+          "ipa": "/ˈsɝ.vəs kwoʊt ðə ˈkɝ.i.ɚ ˈtʃɑɹ.dʒəz ə fɪkst ə.ˈmaʊnt fɚ ðə fɝst ˈpɑɹ.səl ənd ə ˈsmɔ.lɚ ə.ˈmaʊnt fɚ itʃ ə.ˈdɪ.ʃə.nəl ˈpɑɹ.səl ɪn ðə seɪm dɪ.ˈlɪ.vɚ.i ðə kwoʊt lɪsts itʃ fi ˈsɛ.pɚ.ət.li tʃɛk ðə ˈtoʊ.təl bɪ.ˈfɔɹ ju kən.ˈfɝm ði ˈɔɹ.dɚ ə.ˈspɛʃ.li ɪf ju ɑɹ ˈsɛn.dɪŋ ˈaɪ.təmz tə ˈdɪ.fɚ.ənt ˌæ.ˈdɹɛ.sɪz/",
+          "ipa_original": "sˈɜːvɪs kwˈoʊt ðə kˈɜːɹiɚ tʃˈɑːɹdʒᵻz ɐ fˈɪkst ɐmˈaʊnt fɚðə fˈɜːst pˈɑːɹsəl ænd ɐ smˈɔːlɚɹ ɐmˈaʊnt fɔːɹ ˈiːtʃ ɐdˈɪʃənəl pˈɑːɹsəl ɪnðə sˈeɪm dᵻlˈɪvɚɹi\n\nðə kwˈoʊt lˈɪsts ˈiːtʃ fˈiː sˈɛpɹətli tʃˈɛk ðə tˈoʊɾəl bᵻfˌoːɹ juː kənfˈɜːm ðɪ ˈɔːɹdɚ ɪspˈɛʃəli ɪf juː ɑːɹ sˈɛndɪŋ ˈaɪɾəmz tə dˈɪfɹənt ɐdɹˈɛsᵻz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tʃɑːrdʒ/",
+  "ipa_accent": "en-US"
 }

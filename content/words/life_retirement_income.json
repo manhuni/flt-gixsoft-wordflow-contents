@@ -20,10 +20,14 @@
           "id": "ex_life_25_08",
           "sentence": "Before leaving work, she estimated her retirement income for the next few years.",
           "target": "retirement income",
-          "ipa": "bᵻfˌɔːɹ lˈiːvɪŋ wˈɜːk, ʃiː ˈɛstᵻmˌeɪɾᵻd hɜː ɹᵻtˈaɪɚmənt ˈɪŋkʌm fɚðə nˈɛkst fjˈuː jˈɪɹz."
+          "ipa": "/bɪ.ˈfɔɹ ˈli.vɪŋ wɝk ʃi ˈɛ.stə.ˌmeɪ.təd hɝ ɹi.ˈtaɪ.ɚ.mənt ˈɪn.ˌkʌm fɚ ðə nɛkst fju jɪɹz/",
+          "ipa_original": "bᵻfˌɔːɹ lˈiːvɪŋ wˈɜːk, ʃiː ˈɛstᵻmˌeɪɾᵻd hɜː ɹᵻtˈaɪɚmənt ˈɪŋkʌm fɚðə nˈɛkst fjˈuː jˈɪɹz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻtˈaɪɚmənt ˈɪŋkʌm/"
+  "ipa": "/ɹi.ˈtaɪ.ɚ.mənt ˈɪn.ˌkʌm/",
+  "ipa_original": "/ɹᵻtˈaɪɚmənt ˈɪŋkʌm/",
+  "ipa_accent": "en-US"
 }

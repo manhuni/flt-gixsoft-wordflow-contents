@@ -20,10 +20,14 @@
           "id": "ex_life_21_22",
           "sentence": "Cyclists and motorists must both follow traffic law at the junction.",
           "target": "traffic law",
-          "ipa": "sˈaɪklɪsts ænd mˈoʊɾɚɹˌɪsts mˈʌst bˈoʊθ fˈɑːloʊ tɹˈæfɪk lˈɔː æt ðə dʒˈʌŋkʃən."
+          "ipa": "/ˈsaɪ.kə.lɪsts ənd ˈmoʊ.tɚ.əsts mʌst boʊθ ˈfɑ.loʊ ˈtɹæ.fɪk lɔ ət ðə ˈdʒʌŋk.ʃən/",
+          "ipa_original": "sˈaɪklɪsts ænd mˈoʊɾɚɹˌɪsts mˈʌst bˈoʊθ fˈɑːloʊ tɹˈæfɪk lˈɔː æt ðə dʒˈʌŋkʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈæfɪk lˈɔː/"
+  "ipa": "/ˈtɹæ.fɪk lɔ/",
+  "ipa_original": "/tɹˈæfɪk lˈɔː/",
+  "ipa_accent": "en-US"
 }

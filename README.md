@@ -14,7 +14,13 @@ Repo này là nguồn nội dung đang chạy của WordFlow. Sửa JSON trên G
 
 Mỗi **nghĩa** trong `senses` là một node. Link nối hai ID nghĩa, ví dụ `sn_meeting_1` và `sn_schedule_1`. File SQLite và manifest ở thư mục gốc do workflow tạo.
 
-Các ví dụ và bài đọc nằm trong `examples` của nghĩa tương ứng. Khi sửa câu, cập nhật cả `target` và IPA toàn câu. IPA mới dùng cách phát âm Anh Mỹ từ eSpeak NG. Khi sửa bản dịch tiếng Việt của một mục trong danh sách, cập nhật cả `translations.json` và hàng tham chiếu trong bảng danh mục.
+Các ví dụ và bài đọc nằm trong `examples` của nghĩa tương ứng. Khi sửa câu, cập nhật cả `target` và IPA toàn câu. Khi sửa bản dịch tiếng Việt của một mục trong danh sách, cập nhật cả `translations.json` và hàng tham chiếu trong bảng danh mục.
+
+## Kiểm tra IPA
+
+- Mỗi từ và ví dụ cần `ipa_accent` và `ipa` có cặp dấu bao đầy đủ. Validator hỗ trợ `en-US`, `en-GB`, phiên âm âm vị `/…/` và phiên âm ngữ âm `[…]`. Kho hiện dùng hồ sơ Anh Mỹ.
+- Kiểm tra một mục bằng `python tools/ipa_validator.py --accent en-US sing "/sɪŋ/"`. Thêm `--context` để kiểm tra câu. Pipeline chặn ký tự, cấu trúc, âm vị và sai lệch đã xác định, đồng thời in vị trí và mã Unicode.
+- `VALID` cần khớp nguồn độc lập theo đúng accent. `UNVERIFIED` đã qua kiểm tra cấu trúc và âm vị nhưng chưa có đối chiếu độc lập. Nguồn tham chiếu Anh Mỹ hiện có trong `tools/ipa_references.json`, trích từ CMUdict theo commit cố định và kèm giấy phép. Bảng `ipa_validation` trong SQLite lưu trạng thái và bản IPA gốc.
 
 ## Sửa bằng giao diện GitHub
 

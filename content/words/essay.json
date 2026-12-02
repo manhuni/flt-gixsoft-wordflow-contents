@@ -3,7 +3,7 @@
   "text": "essay",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈɛseɪ/",
+  "ipa": "/ɛ.ˈseɪ/",
   "forms": [
     "essays"
   ],
@@ -24,16 +24,22 @@
           "sentence": "I have to write an essay about city life.",
           "target": "essay",
           "cefr": "B1",
-          "ipa": "aɪ hæv tə ɹˈaɪt ɐn ˈɛseɪ ɐbˌaʊt sˈɪɾi lˈaɪf"
+          "ipa": "/aɪ hæv tə ɹaɪt ən ɛ.ˈseɪ ə.ˈbaʊt ˈsɪ.ti laɪf/",
+          "ipa_original": "aɪ hæv tə ɹˈaɪt ɐn ˈɛseɪ ɐbˌaʊt sˈɪɾi lˈaɪf",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_essay_2",
           "sentence": "Her essay about the war won a prize.",
           "target": "essay",
           "cefr": "B1",
-          "ipa": "hɜːɹ ˈɛseɪ ɐbˌaʊt ðə wˈɔːɹ wˈʌn ɐ pɹˈaɪz"
+          "ipa": "/hɝ ɛ.ˈseɪ ə.ˈbaʊt ðə wɔɹ wʌn ə pɹaɪz/",
+          "ipa_original": "hɜːɹ ˈɛseɪ ɐbˌaʊt ðə wˈɔːɹ wˈʌn ɐ pɹˈaɪz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɛseɪ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_10_23",
           "sentence": "The library has a leaflet on eye care with words people might hear at an eye exam.",
           "target": "eye care",
-          "ipa": "ðə lˈaɪbɹɛɹi hɐz ɐ lˈiːflɪt ˌɔn ˈaɪ kˈɛɹ wɪð wˈɜːdz pˈiːpəl mˌaɪt hˈɪɹ æɾ ɐn ˈaɪ ɛɡzˈæm."
+          "ipa": "/ðə ˈlaɪ.bɹɛ.ˌɹi hæz ə ˈli.flət ɑn aɪ kɛɹ wɪð wɝdz ˈpi.pəl maɪt hiɹ ət ən aɪ ɪɡ.ˈzæm/",
+          "ipa_original": "ðə lˈaɪbɹɛɹi hɐz ɐ lˈiːflɪt ˌɔn ˈaɪ kˈɛɹ wɪð wˈɜːdz pˈiːpəl mˌaɪt hˈɪɹ æɾ ɐn ˈaɪ ɛɡzˈæm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈaɪ kˈɛɹ/"
+  "ipa": "/aɪ kɛɹ/",
+  "ipa_original": "/ˈaɪ kˈɛɹ/",
+  "ipa_accent": "en-US"
 }

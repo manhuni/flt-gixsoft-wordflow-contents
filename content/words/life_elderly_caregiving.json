@@ -20,10 +20,14 @@
           "id": "ex_life_25_15",
           "sentence": "The elderly caregiving network offered short breaks for people looking after relatives.",
           "target": "elderly caregiving",
-          "ipa": "ðɪ ˈɛldɚli kˈɛɹɡɪvɪŋ nˈɛtwɜːk ˈɔfɚd ʃˈɔːɹt bɹˈeɪks fɔːɹ pˈiːpəl lˈʊkɪŋ ˈæftɚ ɹˈɛlətˌɪvz."
+          "ipa": "/ði ˈɛl.dɚ.li ˈkɛɹ.ˌɡɪ.vɪŋ ˈnɛ.ˌtwɝk ˈɔ.fɚd ʃɔɹt bɹeɪks fɚ ˈpi.pəl ˈlʊ.kɪŋ ˈæf.tɚ ˈɹɛ.lə.tɪvz/",
+          "ipa_original": "ðɪ ˈɛldɚli kˈɛɹɡɪvɪŋ nˈɛtwɜːk ˈɔfɚd ʃˈɔːɹt bɹˈeɪks fɔːɹ pˈiːpəl lˈʊkɪŋ ˈæftɚ ɹˈɛlətˌɪvz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɛldɚli kˈɛɹɡɪvɪŋ/"
+  "ipa": "/ˈɛl.dɚ.li ˈkɛɹ.ˌɡɪ.vɪŋ/",
+  "ipa_original": "/ˈɛldɚli kˈɛɹɡɪvɪŋ/",
+  "ipa_accent": "en-US"
 }

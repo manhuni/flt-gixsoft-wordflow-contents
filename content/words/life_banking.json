@@ -20,10 +20,14 @@
           "id": "ex_life_12_03",
           "sentence": "The evening class on banking shows what a bank statement looks like.",
           "target": "banking",
-          "ipa": "ðɪ ˈiːvnɪŋ klˈæs ˌɔn bˈæŋkɪŋ ʃˈoʊz wʌt ɐ bˈæŋk stˈeɪtmənt lˈʊks lˈaɪk."
+          "ipa": "/ði ˈiv.nɪŋ klæs ɑn ˈbæŋ.kɪŋ ʃoʊz wʌt ə bæŋk ˈsteɪt.mənt lʊks laɪk/",
+          "ipa_original": "ðɪ ˈiːvnɪŋ klˈæs ˌɔn bˈæŋkɪŋ ʃˈoʊz wʌt ɐ bˈæŋk stˈeɪtmənt lˈʊks lˈaɪk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈæŋkɪŋ/"
+  "ipa": "/ˈbæŋ.kɪŋ/",
+  "ipa_original": "/bˈæŋkɪŋ/",
+  "ipa_accent": "en-US"
 }

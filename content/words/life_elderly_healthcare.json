@@ -20,10 +20,14 @@
           "id": "ex_life_25_04",
           "sentence": "The local elderly healthcare program coordinates visits when patients see several specialists.",
           "target": "elderly healthcare",
-          "ipa": "ðə lˈoʊkəl ˈɛldɚli hˈɛlθkɛɹ pɹˈoʊɡɹæm koʊˈɔːɹdᵻnəts vˈɪzɪts wɛn pˈeɪʃənts sˈiː sˈɛvɹəl spˈɛʃəlˌɪsts."
+          "ipa": "/ðə ˈloʊ.kəl ˈɛl.dɚ.li ˈhɛlθ.ˌkɛɹ ˈpɹoʊ.ˌɡɹæm koʊ.ˈɔɹ.də.nəts ˈvɪ.zɪts wɛn ˈpeɪ.ʃənts si ˈsɛv.ɹəl ˈspɛ.ʃə.ləsts/",
+          "ipa_original": "ðə lˈoʊkəl ˈɛldɚli hˈɛlθkɛɹ pɹˈoʊɡɹæm koʊˈɔːɹdᵻnəts vˈɪzɪts wɛn pˈeɪʃənts sˈiː sˈɛvɹəl spˈɛʃəlˌɪsts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɛldɚli hˈɛlθkɛɹ/"
+  "ipa": "/ˈɛl.dɚ.li ˈhɛlθ.ˌkɛɹ/",
+  "ipa_original": "/ˈɛldɚli hˈɛlθkɛɹ/",
+  "ipa_accent": "en-US"
 }

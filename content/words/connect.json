@@ -3,7 +3,7 @@
   "text": "connect",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/kəˈnɛkt/",
+  "ipa": "/kə.ˈnɛkt/",
   "forms": [
     "connects",
     "connected",
@@ -26,16 +26,22 @@
           "sentence": "Connect the cable to the blue port.",
           "target": "Connect",
           "cefr": "A2",
-          "ipa": "kənˈɛkt ðə kˈeɪbəl tə ðə blˈuː pˈoːɹt"
+          "ipa": "/kə.ˈnɛkt ðə ˈkeɪ.bəl tə ðə blu pɔɹt/",
+          "ipa_original": "kənˈɛkt ðə kˈeɪbəl tə ðə blˈuː pˈoːɹt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_connect_2",
           "sentence": "The app cannot connect to the server.",
           "target": "connect",
           "cefr": "A2",
-          "ipa": "ðɪ ˈæp kænˈɑːt kənˈɛkt tə ðə sˈɜːvɚ"
+          "ipa": "/ði æp ˈkæ.nɑt kə.ˈnɛkt tə ðə ˈsɝ.vɚ/",
+          "ipa_original": "ðɪ ˈæp kænˈɑːt kənˈɛkt tə ðə sˈɜːvɚ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/kəˈnɛkt/",
+  "ipa_accent": "en-US"
 }

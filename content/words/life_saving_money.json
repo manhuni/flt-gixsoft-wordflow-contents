@@ -21,16 +21,22 @@
           "id": "ex_life_06_20",
           "sentence": "Packing a lunch instead of buying one helped her with saving money.",
           "target": "saving money",
-          "ipa": "pˈækɪŋ ɐ lˈʌntʃ ɪnstˈɛd ʌv bˈaɪɪŋ wˈʌn hˈɛlpt hɜː wɪð sˈeɪvɪŋ mˈʌni."
+          "ipa": "/ˈpæ.kɪŋ ə lʌntʃ ˌɪn.ˈstɛd əv ˈbaɪ.ɪŋ wʌn hɛlpt hɝ wɪð ˈseɪ.vɪŋ ˈmʌ.ni/",
+          "ipa_original": "pˈækɪŋ ɐ lˈʌntʃ ɪnstˈɛd ʌv bˈaɪɪŋ wˈʌn hˈɛlpt hɜː wɪð sˈeɪvɪŋ mˈʌni.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_12_11",
           "sentence": "She found that planning meals helped with saving money.",
           "target": "saving money",
-          "ipa": "ʃiː fˈaʊnd ðæt plˈænɪŋ mˈiːlz hˈɛlpt wɪð sˈeɪvɪŋ mˈʌni."
+          "ipa": "/ʃi faʊnd ðæt ˈplæ.nɪŋ milz hɛlpt wɪð ˈseɪ.vɪŋ ˈmʌ.ni/",
+          "ipa_original": "ʃiː fˈaʊnd ðæt plˈænɪŋ mˈiːlz hˈɛlpt wɪð sˈeɪvɪŋ mˈʌni.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈeɪvɪŋ mˈʌni/"
+  "ipa": "/ˈseɪ.vɪŋ ˈmʌ.ni/",
+  "ipa_original": "/sˈeɪvɪŋ mˈʌni/",
+  "ipa_accent": "en-US"
 }

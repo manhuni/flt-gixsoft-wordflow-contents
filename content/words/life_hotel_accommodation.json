@@ -20,10 +20,14 @@
           "id": "ex_life_16_06",
           "sentence": "Our hotel accommodation had a small kitchen and a lift wide enough for a wheelchair.",
           "target": "hotel accommodation",
-          "ipa": "ˌaʊɚ hoʊtˈɛl ɐkˌɑːmədˈeɪʃən hæd ɐ smˈɔːl kˈɪtʃən ænd ɐ lˈɪft wˈaɪd ɪnˈʌf fɚɹə wˈiːltʃɛɹ."
+          "ipa": "/ˈaʊ.ɚ hoʊ.ˈtɛl ə.ˌkɑ.mə.ˈdeɪ.ʃən hæd ə smɔl ˈkɪ.tʃən ənd ə lɪft waɪd ɪ.ˈnʌf fɚ ə ˈwil.ˌtʃɛɹ/",
+          "ipa_original": "ˌaʊɚ hoʊtˈɛl ɐkˌɑːmədˈeɪʃən hæd ɐ smˈɔːl kˈɪtʃən ænd ɐ lˈɪft wˈaɪd ɪnˈʌf fɚɹə wˈiːltʃɛɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hoʊtˈɛl ɐkˌɑːmədˈeɪʃən/"
+  "ipa": "/hoʊ.ˈtɛl ə.ˌkɑ.mə.ˈdeɪ.ʃən/",
+  "ipa_original": "/hoʊtˈɛl ɐkˌɑːmədˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

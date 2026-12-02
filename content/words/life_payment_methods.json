@@ -20,10 +20,14 @@
           "id": "ex_life_13_12",
           "sentence": "The sign beside the register lists accepted payment methods.",
           "target": "payment methods",
-          "ipa": "ðə sˈaɪn bᵻsˌaɪd ðə ɹˈɛdʒɪstɚ lˈɪsts ɐksˈɛptᵻd pˈeɪmənt mˈɛθədz."
+          "ipa": "/ðə saɪn bɪ.ˈsaɪd ðə ˈɹɛ.dʒɪ.stɚ lɪsts æk.ˈsɛp.tɪd ˈpeɪ.mənt ˈmɛ.θədz/",
+          "ipa_original": "ðə sˈaɪn bᵻsˌaɪd ðə ɹˈɛdʒɪstɚ lˈɪsts ɐksˈɛptᵻd pˈeɪmənt mˈɛθədz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈeɪmənt mˈɛθədz/"
+  "ipa": "/ˈpeɪ.mənt ˈmɛ.θədz/",
+  "ipa_original": "/pˈeɪmənt mˈɛθədz/",
+  "ipa_accent": "en-US"
 }

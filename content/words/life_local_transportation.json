@@ -20,10 +20,14 @@
           "id": "ex_life_16_16",
           "sentence": "We asked about local transportation so we could visit the market without hiring a car.",
           "target": "local transportation",
-          "ipa": "wiː ˈæskt ɐbˌaʊt lˈoʊkəl tɹænspɔːɹtˈeɪʃən sˌoʊ wiː kʊd vˈɪzɪt ðə mˈɑːɹkɪt wɪðˌaʊt hˈaɪɚɹɪŋ ɐ kˈɑːɹ."
+          "ipa": "/wi æskt ə.ˈbaʊt ˈloʊ.kəl ˌtɹæn.spɚ.ˈteɪ.ʃən soʊ wi kʊd ˈvɪ.zɪt ðə ˈmɑɹ.kət wɪ.ˈθaʊt ˈhaɪ.ɹɪŋ ə kɑɹ/",
+          "ipa_original": "wiː ˈæskt ɐbˌaʊt lˈoʊkəl tɹænspɔːɹtˈeɪʃən sˌoʊ wiː kʊd vˈɪzɪt ðə mˈɑːɹkɪt wɪðˌaʊt hˈaɪɚɹɪŋ ɐ kˈɑːɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈoʊkəl tɹænspɔːɹtˈeɪʃən/"
+  "ipa": "/ˈloʊ.kəl ˌtɹæn.spɚ.ˈteɪ.ʃən/",
+  "ipa_original": "/lˈoʊkəl tɹænspɔːɹtˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

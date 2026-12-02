@@ -3,7 +3,7 @@
   "text": "work abroad",
   "type": "PHRASE",
   "frequency": 350,
-  "ipa": "/wɜːrk əˈbrɔːrd/",
+  "ipa": "/wɝk ə.ˈbɹɔd/",
   "forms": [],
   "topic_ids": [
     "topic_travel",
@@ -23,9 +23,13 @@
           "sentence": "He worked abroad for three years.",
           "target": "worked abroad",
           "cefr": "B1",
-          "ipa": "hiː wˈɜːkt ɐbɹˈɔːd fɔːɹ θɹˈiː jˈɪɹz"
+          "ipa": "/hi wɝkt ə.ˈbɹɔd fɚ θɹi jɪɹz/",
+          "ipa_original": "hiː wˈɜːkt ɐbɹˈɔːd fɔːɹ θɹˈiː jˈɪɹz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/wɜːrk əˈbrɔːrd/",
+  "ipa_accent": "en-US"
 }

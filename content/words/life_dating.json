@@ -20,10 +20,14 @@
           "id": "ex_life_05_19",
           "sentence": "She talked with a friend about her first experience of dating.",
           "target": "dating",
-          "ipa": "ʃiː tˈɔːkt wɪð ɐ fɹˈɛnd ɐbˌaʊt hɜː fˈɜːst ɛkspˈiəɹɪəns ʌv dˈeɪɾɪŋ."
+          "ipa": "/ʃi tɔkt wɪð ə fɹɛnd ə.ˈbaʊt hɝ fɝst ɪk.ˈspɪ.ɹi.əns əv ˈdeɪ.tɪŋ/",
+          "ipa_original": "ʃiː tˈɔːkt wɪð ɐ fɹˈɛnd ɐbˌaʊt hɜː fˈɜːst ɛkspˈiəɹɪəns ʌv dˈeɪɾɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈeɪɾɪŋ/"
+  "ipa": "/ˈdeɪ.tɪŋ/",
+  "ipa_original": "/dˈeɪɾɪŋ/",
+  "ipa_accent": "en-US"
 }

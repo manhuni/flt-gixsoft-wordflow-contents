@@ -3,7 +3,7 @@
   "text": "make up your mind",
   "type": "PHRASE",
   "frequency": 450,
-  "ipa": "/meɪk ʌp jʊr maɪnd/",
+  "ipa": "/meɪk ʌp jɔɹ maɪnd/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "You have to make up your mind by Friday.",
           "target": "make up your mind",
           "cefr": "B1",
-          "ipa": "juː hæv tə mˌeɪk ˌʌp jʊɹ mˈaɪnd baɪ fɹˈaɪdeɪ"
+          "ipa": "/ju hæv tə meɪk ʌp jɔɹ maɪnd baɪ ˈfɹaɪ.di/",
+          "ipa_original": "juː hæv tə mˌeɪk ˌʌp jʊɹ mˈaɪnd baɪ fɹˈaɪdeɪ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/meɪk ʌp jʊr maɪnd/",
+  "ipa_accent": "en-US"
 }

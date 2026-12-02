@@ -20,10 +20,14 @@
           "id": "ex_life_20_04",
           "sentence": "The modern history exhibit connected old factory records with interviews from the workers.",
           "target": "modern history",
-          "ipa": "ðə mˈɑːdɚn hˈɪstɚɹi ɛɡzˈɪbɪt kənˈɛktᵻd ˈoʊld fˈæktɚɹi ɹˈɛkɚdz wɪð ˈɪntɚvjˌuːz fɹʌmðə wˈɜːkɚz."
+          "ipa": "/ðə ˈmɑ.dɚn ˈhɪ.stɚ.i ɪɡ.ˈzɪ.bɪt kə.ˈnɛk.tɪd oʊld ˈfæk.tɚ.i ɹə.ˈkɔɹdz wɪð ˈɪn.tɚ.ˌvjuz fɹʌm ðə ˈwɝ.kɚz/",
+          "ipa_original": "ðə mˈɑːdɚn hˈɪstɚɹi ɛɡzˈɪbɪt kənˈɛktᵻd ˈoʊld fˈæktɚɹi ɹˈɛkɚdz wɪð ˈɪntɚvjˌuːz fɹʌmðə wˈɜːkɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɑːdɚn hˈɪstɚɹi/"
+  "ipa": "/ˈmɑ.dɚn ˈhɪ.stɚ.i/",
+  "ipa_original": "/mˈɑːdɚn hˈɪstɚɹi/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_19_13",
           "sentence": "The meteorology team collects temperature and wind readings each hour.",
           "target": "meteorology",
-          "ipa": "ðə mˌiːɾɪɔːɹˈɑːlədʒi tˈiːm kəlˈɛkts tˈɛmpɹɪtʃɚ ænd wˈɪnd ɹˈiːdɪŋz ˈiːtʃ ˈaʊɚ."
+          "ipa": "/ðə ˌmi.ti.ɚ.ˈɑ.lə.dʒi tim kə.ˈlɛkts ˈtɛm.pɹə.tʃɚ ənd waɪnd ˈɹi.dɪŋz itʃ ˈaʊ.ɚ/",
+          "ipa_original": "ðə mˌiːɾɪɔːɹˈɑːlədʒi tˈiːm kəlˈɛkts tˈɛmpɹɪtʃɚ ænd wˈɪnd ɹˈiːdɪŋz ˈiːtʃ ˈaʊɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˌiːɾɪɔːɹˈɑːlədʒi/"
+  "ipa": "/ˌmi.ti.ɚ.ˈɑ.lə.dʒi/",
+  "ipa_original": "/mˌiːɾɪɔːɹˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

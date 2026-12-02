@@ -20,10 +20,14 @@
           "id": "ex_life_12_20",
           "sentence": "She read the insurance policy closely to find out when she could make a claim.",
           "target": "insurance",
-          "ipa": "ʃiː ɹˈiːd ðɪ ɪnʃˈʊɹɹəns pˈɑːlɪsi klˈoʊsli tə fˈaɪnd ˈaʊt wɛn ʃiː kʊd mˌeɪk ɐ klˈeɪm."
+          "ipa": "/ʃi ɹɛd ði ˌɪn.ˈʃʊ.ɹəns ˈpɑ.lə.si ˈkloʊ.sli tə faɪnd aʊt wɛn ʃi kʊd meɪk ə kleɪm/",
+          "ipa_original": "ʃiː ɹˈiːd ðɪ ɪnʃˈʊɹɹəns pˈɑːlɪsi klˈoʊsli tə fˈaɪnd ˈaʊt wɛn ʃiː kʊd mˌeɪk ɐ klˈeɪm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɪnʃˈʊɹɹəns/"
+  "ipa": "/ˌɪn.ˈʃʊ.ɹəns/",
+  "ipa_original": "/ɪnʃˈʊɹɹəns/",
+  "ipa_accent": "en-US"
 }

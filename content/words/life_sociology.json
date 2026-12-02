@@ -20,10 +20,14 @@
           "id": "ex_life_19_24",
           "sentence": "The sociology course examined how work patterns affect neighborhood life.",
           "target": "sociology",
-          "ipa": "ðə sˌoʊsɪˈɑːlədʒi kˈɔːɹs ɛɡzˈæmɪnd hˌaʊ wˈɜːk pˈætɚnz ɐfˈɛkt nˈeɪbɚhˌʊd lˈaɪf."
+          "ipa": "/ðə ˌsoʊ.si.ˈɑ.lə.dʒi kɔɹs ɪɡ.ˈzæ.mənd haʊ wɝk ˈpæ.tɚnz ə.ˈfɛkt ˈneɪ.bɚ.ˌhʊd laɪf/",
+          "ipa_original": "ðə sˌoʊsɪˈɑːlədʒi kˈɔːɹs ɛɡzˈæmɪnd hˌaʊ wˈɜːk pˈætɚnz ɐfˈɛkt nˈeɪbɚhˌʊd lˈaɪf.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˌoʊsɪˈɑːlədʒi/"
+  "ipa": "/ˌsoʊ.si.ˈɑ.lə.dʒi/",
+  "ipa_original": "/sˌoʊsɪˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

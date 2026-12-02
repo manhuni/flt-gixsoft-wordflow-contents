@@ -3,7 +3,7 @@
   "text": "proud",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/praʊd/",
+  "ipa": "/pɹaʊd/",
   "forms": [
     "prouder",
     "proudest"
@@ -25,16 +25,22 @@
           "sentence": "I am proud of what we did together.",
           "target": "proud",
           "cefr": "B1",
-          "ipa": "aɪɐm pɹˈaʊd ʌv wʌt wiː dˈɪd təɡˈɛðɚ"
+          "ipa": "/aɪ æm pɹaʊd əv wʌt wi dɪd tə.ˈɡɛ.ðɚ/",
+          "ipa_original": "aɪɐm pɹˈaʊd ʌv wʌt wiː dˈɪd təɡˈɛðɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_proud_2",
           "sentence": "His parents were proud of the good news.",
           "target": "proud",
           "cefr": "B1",
-          "ipa": "hɪz pˈɛɹənts wɜː pɹˈaʊd ʌvðə ɡˈʊd nˈuːz"
+          "ipa": "/hɪz ˈpɛ.ɹənts wɝ pɹaʊd əv ðə ɡʊd nuz/",
+          "ipa_original": "hɪz pˈɛɹənts wɜː pɹˈaʊd ʌvðə ɡˈʊd nˈuːz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/praʊd/",
+  "ipa_accent": "en-US"
 }

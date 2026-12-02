@@ -3,7 +3,7 @@
   "text": "meal",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/miːl/",
+  "ipa": "/mil/",
   "forms": [
     "meals"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The meal was ready in half an hour.",
           "target": "meal",
           "cefr": "A2",
-          "ipa": "ðə mˈiːl wʌz ɹˈɛdi ɪn hˈæf ɐn ˈaʊɚ"
+          "ipa": "/ðə mil wəz ˈɹɛ.di ɪn hæf ən ˈaʊ.ɚ/",
+          "ipa_original": "ðə mˈiːl wʌz ɹˈɛdi ɪn hˈæf ɐn ˈaʊɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_meal_2",
           "sentence": "We never skip the biggest meal of the day.",
           "target": "meal",
           "cefr": "A2",
-          "ipa": "wiː nˈɛvɚ skˈɪp ðə bˈɪɡɪst mˈiːl ʌvðə dˈeɪ"
+          "ipa": "/wi ˈnɛ.vɚ skɪp ðə ˈbɪ.ɡəst mil əv ðə deɪ/",
+          "ipa_original": "wiː nˈɛvɚ skˈɪp ðə bˈɪɡɪst mˈiːl ʌvðə dˈeɪ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/miːl/",
+  "ipa_accent": "en-US"
 }

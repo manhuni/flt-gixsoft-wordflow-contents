@@ -20,10 +20,14 @@
           "id": "ex_life_19_23",
           "sentence": "In psychology, the group discussed why people remember some events more clearly than others.",
           "target": "psychology",
-          "ipa": "ɪn saɪkˈɑːlədʒi, ðə ɡɹˈuːp dɪskˈʌst wˌaɪ pˈiːpəl ɹᵻmˈɛmbɚ sˌʌm ᵻvˈɛnts mˈɔːɹ klˈɪɹli ðɐn ˈʌðɚz."
+          "ipa": "/ɪn saɪ.ˈkɑ.lə.dʒi ðə ɡɹup dɪ.ˈskʌst waɪ ˈpi.pəl ɹɪ.ˈmɛm.bɚ sʌm ɪ.ˈvɛnts mɔɹ ˈklɪɹ.li ðæn ˈʌ.ðɚz/",
+          "ipa_original": "ɪn saɪkˈɑːlədʒi, ðə ɡɹˈuːp dɪskˈʌst wˌaɪ pˈiːpəl ɹᵻmˈɛmbɚ sˌʌm ᵻvˈɛnts mˈɔːɹ klˈɪɹli ðɐn ˈʌðɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/saɪkˈɑːlədʒi/"
+  "ipa": "/saɪ.ˈkɑ.lə.dʒi/",
+  "ipa_original": "/saɪkˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_09_16",
           "sentence": "The cafe kept its desserts in a small glass case near the counter.",
           "target": "desserts",
-          "ipa": "ðə kˈæfeɪ kˈɛpt ɪts dɪzˈɜːts ɪn ɐ smˈɔːl ɡlˈæs kˈeɪs nˌɪɹ ðə kˈaʊntɚ."
+          "ipa": "/ðə kə.ˈfeɪ kɛpt ɪts dɪ.ˈzɝts ɪn ə smɔl ɡlæs keɪs nɪɹ ðə ˈkaʊn.tɚ/",
+          "ipa_original": "ðə kˈæfeɪ kˈɛpt ɪts dɪzˈɜːts ɪn ɐ smˈɔːl ɡlˈæs kˈeɪs nˌɪɹ ðə kˈaʊntɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dɪzˈɜːts/"
+  "ipa": "/dɪ.ˈzɝts/",
+  "ipa_original": "/dɪzˈɜːts/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_15_12",
           "sentence": "We locked our bicycles at the station and continued by train.",
           "target": "bicycles",
-          "ipa": "wiː lˈɑːkt ˌaʊɚ bˈaɪsɪkəlz æt ðə stˈeɪʃən ænd kəntˈɪnjuːd baɪ tɹˈeɪn."
+          "ipa": "/wi lɑkt ˈaʊ.ɚ ˈbaɪ.sɪ.kəlz ət ðə ˈsteɪ.ʃən ənd kən.ˈtɪ.njud baɪ tɹeɪn/",
+          "ipa_original": "wiː lˈɑːkt ˌaʊɚ bˈaɪsɪkəlz æt ðə stˈeɪʃən ænd kəntˈɪnjuːd baɪ tɹˈeɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈaɪsɪkəlz/"
+  "ipa": "/ˈbaɪ.sɪ.kəlz/",
+  "ipa_original": "/bˈaɪsɪkəlz/",
+  "ipa_accent": "en-US"
 }

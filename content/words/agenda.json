@@ -3,7 +3,7 @@
   "text": "agenda",
   "type": "WORD",
   "frequency": 500,
-  "ipa": "/əˈdʒɛndə/",
+  "ipa": "/ə.ˈdʒɛn.də/",
   "forms": [
     "agendas"
   ],
@@ -24,16 +24,22 @@
           "sentence": "Please send the agenda before the meeting.",
           "target": "agenda",
           "cefr": "B2",
-          "ipa": "plˈiːz sˈɛnd ðɪ ɐdʒˈɛndə bᵻfˌoːɹ ðə mˈiːɾɪŋ"
+          "ipa": "/pliz sɛnd ði ə.ˈdʒɛn.də bɪ.ˈfɔɹ ðə ˈmi.tɪŋ/",
+          "ipa_original": "plˈiːz sˈɛnd ðɪ ɐdʒˈɛndə bᵻfˌoːɹ ðə mˈiːɾɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_agenda_2",
           "sentence": "The first point on the agenda is the new budget.",
           "target": "agenda",
           "cefr": "B2",
-          "ipa": "ðə fˈɜːst pˈɔɪnt ɔnðɪ ɐdʒˈɛndə ɪz ðə nˈuː bˈʌdʒɪt"
+          "ipa": "/ðə fɝst pɔɪnt ɑn ði ə.ˈdʒɛn.də ɪz ðə nu ˈbʌ.dʒɪt/",
+          "ipa_original": "ðə fˈɜːst pˈɔɪnt ɔnðɪ ɐdʒˈɛndə ɪz ðə nˈuː bˈʌdʒɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/əˈdʒɛndə/",
+  "ipa_accent": "en-US"
 }

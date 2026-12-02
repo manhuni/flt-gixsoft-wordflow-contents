@@ -20,10 +20,14 @@
           "id": "ex_life_04_12",
           "sentence": "The school timetable showed that music was just before lunch on Thursday.",
           "target": "school timetable",
-          "ipa": "ðə skˈuːl tˈaɪmteɪbəl ʃˈoʊd ðæt mjˈuːzɪk wʌz dʒˈʌst bᵻfˌɔːɹ lˈʌntʃ ˌɔn θˈɜːzdeɪ."
+          "ipa": "/ðə skul ˈtaɪm.ˌteɪ.bəl ʃoʊd ðæt ˈmju.zɪk wəz dʒʌst bɪ.ˈfɔɹ lʌntʃ ɑn ˈθɝz.ˌdeɪ/",
+          "ipa_original": "ðə skˈuːl tˈaɪmteɪbəl ʃˈoʊd ðæt mjˈuːzɪk wʌz dʒˈʌst bᵻfˌɔːɹ lˈʌntʃ ˌɔn θˈɜːzdeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/skˈuːl tˈaɪmteɪbəl/"
+  "ipa": "/skul ˈtaɪm.ˌteɪ.bəl/",
+  "ipa_original": "/skˈuːl tˈaɪmteɪbəl/",
+  "ipa_accent": "en-US"
 }

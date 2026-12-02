@@ -20,16 +20,22 @@
           "id": "ex_life_10_16",
           "sentence": "She put all her medical appointments in the same calendar.",
           "target": "medical appointments",
-          "ipa": "ʃiː pˌʊt ˈɔːl hɜː mˈɛdɪkəl ɐpˈɔɪntmənts ɪnðə sˈeɪm kˈæləndɚ."
+          "ipa": "/ʃi pʊt ɔl hɝ ˈmɛ.də.kəl ə.ˈpɔɪnt.mənts ɪn ðə seɪm ˈkæ.lən.dɚ/",
+          "ipa_original": "ʃiː pˌʊt ˈɔːl hɜː mˈɛdɪkəl ɐpˈɔɪntmənts ɪnðə sˈeɪm kˈæləndɚ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_10_reading",
           "sentence": "At one of his medical appointments, Ash brought a short record of when he felt uncomfortable and what he was doing at the time. The clinician used the dates to ask more focused questions. Before leaving, Ash checked that he understood when to come back.",
           "target": "medical appointments",
-          "ipa": "æt wˈʌn ʌv hɪz mˈɛdɪkəl ɐpˈɔɪntmənts, ˈæʃ bɹˈɔːt ɐ ʃˈɔːɹt ɹˈɛkɚd ʌv wɛn hiː fˈɛlt ʌŋkˈʌmftəbəl ænd wʌt hiː wʌz dˌuːɪŋ æt ðə tˈaɪm. ðə klɪnˈɪʃən jˈuːzd ðə dˈeɪts tʊ ˈæsk mˈɔːɹ fˈoʊkəst kwˈɛstʃənz. bᵻfˌɔːɹ lˈiːvɪŋ, ˈæʃ tʃˈɛkt ðæt hiː ˌʌndɚstˈʊd wɛn tə kˈʌm bˈæk."
+          "ipa": "/ət wʌn əv hɪz ˈmɛ.də.kəl ə.ˈpɔɪnt.mənts æʃ bɹɔt ə ʃɔɹt ˈɹɛ.kɚd əv wɛn hi fɛlt ən.ˈkʌm.fɚ.tə.bəl ənd wʌt hi wəz ˈdu.ɪŋ ət ðə taɪm ðə klɪ.ˈnɪ.ʃən juzd ðə deɪts tə æsk mɔɹ ˈfoʊ.kəst ˈkwɛs.tʃənz bɪ.ˈfɔɹ ˈli.vɪŋ æʃ tʃɛkt ðæt hi ˌʌn.dɚ.ˈstʊd wɛn tə kʌm bæk/",
+          "ipa_original": "æt wˈʌn ʌv hɪz mˈɛdɪkəl ɐpˈɔɪntmənts, ˈæʃ bɹˈɔːt ɐ ʃˈɔːɹt ɹˈɛkɚd ʌv wɛn hiː fˈɛlt ʌŋkˈʌmftəbəl ænd wʌt hiː wʌz dˌuːɪŋ æt ðə tˈaɪm. ðə klɪnˈɪʃən jˈuːzd ðə dˈeɪts tʊ ˈæsk mˈɔːɹ fˈoʊkəst kwˈɛstʃənz. bᵻfˌɔːɹ lˈiːvɪŋ, ˈæʃ tʃˈɛkt ðæt hiː ˌʌndɚstˈʊd wɛn tə kˈʌm bˈæk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɛdɪkəl ɐpˈɔɪntmənts/"
+  "ipa": "/ˈmɛ.də.kəl ə.ˈpɔɪnt.mənts/",
+  "ipa_original": "/mˈɛdɪkəl ɐpˈɔɪntmənts/",
+  "ipa_accent": "en-US"
 }

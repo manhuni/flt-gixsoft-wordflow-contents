@@ -3,7 +3,7 @@
   "text": "grade",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ɡreɪd/",
+  "ipa": "/ɡɹeɪd/",
   "forms": [
     "grades"
   ],
@@ -24,16 +24,22 @@
           "sentence": "She got a good grade in the history test.",
           "target": "grade",
           "cefr": "B1",
-          "ipa": "ʃiː ɡɑːt ɐ ɡˈʊd ɡɹˈeɪd ɪnðə hˈɪstɚɹi tˈɛst"
+          "ipa": "/ʃi ɡɑt ə ɡʊd ɡɹeɪd ɪn ðə ˈhɪ.stɚ.i tɛst/",
+          "ipa_original": "ʃiː ɡɑːt ɐ ɡˈʊd ɡɹˈeɪd ɪnðə hˈɪstɚɹi tˈɛst",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_grade_2",
           "sentence": "My grade went up after I started studying with a friend.",
           "target": "grade",
           "cefr": "B1",
-          "ipa": "maɪ ɡɹˈeɪd wɛnt ˌʌp ˈæftɚɹ aɪ stˈɑːɹɾᵻd stˈʌdiɪŋ wɪð ɐ fɹˈɛnd"
+          "ipa": "/maɪ ɡɹeɪd wɛnt ʌp ˈæf.tɚ aɪ ˈstɑɹ.tɪd ˈstʌ.di.ɪŋ wɪð ə fɹɛnd/",
+          "ipa_original": "maɪ ɡɹˈeɪd wɛnt ˌʌp ˈæftɚɹ aɪ stˈɑːɹɾᵻd stˈʌdiɪŋ wɪð ɐ fɹˈɛnd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɡreɪd/",
+  "ipa_accent": "en-US"
 }

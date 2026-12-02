@@ -3,7 +3,7 @@
   "text": "rude",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ruːd/",
+  "ipa": "/ɹud/",
   "forms": [
     "ruder",
     "rudest"
@@ -25,16 +25,22 @@
           "sentence": "It is rude to read the phone during a meal.",
           "target": "rude",
           "cefr": "A2",
-          "ipa": "ɪɾ ɪz ɹˈuːd tə ɹˈiːd ðə fˈoʊn dˈʊɹɹɪŋ ɐ mˈiːl"
+          "ipa": "/ɪt ɪz ɹud tə ɹid ðə foʊn ˈdʊ.ɹɪŋ ə mil/",
+          "ipa_original": "ɪɾ ɪz ɹˈuːd tə ɹˈiːd ðə fˈoʊn dˈʊɹɹɪŋ ɐ mˈiːl",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_rude_2",
           "sentence": "The waiter was rude to the last table.",
           "target": "rude",
           "cefr": "A2",
-          "ipa": "ðə wˈeɪɾɚ wʌz ɹˈuːd tə ðə lˈæst tˈeɪbəl"
+          "ipa": "/ðə ˈweɪ.tɚ wəz ɹud tə ðə læst ˈteɪ.bəl/",
+          "ipa_original": "ðə wˈeɪɾɚ wʌz ɹˈuːd tə ðə lˈæst tˈeɪbəl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ruːd/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "battery",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈbætəri/",
+  "ipa": "/ˈbæ.tɚ.i/",
   "forms": [
     "batteries"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The battery is almost empty.",
           "target": "battery",
           "cefr": "A2",
-          "ipa": "ðə bˈæɾɚɹi ɪz ˈɔːlmoʊst ˈɛmpti"
+          "ipa": "/ðə ˈbæ.tɚ.i ɪz ˈɔl.ˌmoʊst ˈɛmp.ti/",
+          "ipa_original": "ðə bˈæɾɚɹi ɪz ˈɔːlmoʊst ˈɛmpti",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_battery_2",
           "sentence": "A new battery lasts about a day.",
           "target": "battery",
           "cefr": "A2",
-          "ipa": "ɐ nˈuː bˈæɾɚɹi lˈæsts ɐbˌaʊt ɐ dˈeɪ"
+          "ipa": "/ə nu ˈbæ.tɚ.i læsts ə.ˈbaʊt ə deɪ/",
+          "ipa_original": "ɐ nˈuː bˈæɾɚɹi lˈæsts ɐbˌaʊt ɐ dˈeɪ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈbætəri/",
+  "ipa_accent": "en-US"
 }

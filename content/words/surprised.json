@@ -3,7 +3,7 @@
   "text": "surprised",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/sərˈpraɪzd/",
+  "ipa": "/sɚ.ˈpɹaɪzd/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,16 +22,22 @@
           "sentence": "I was surprised by the size of the house.",
           "target": "surprised",
           "cefr": "A2",
-          "ipa": "aɪ wʌz sɚpɹˈaɪzd baɪ ðə sˈaɪz ʌvðə hˈaʊs"
+          "ipa": "/aɪ wəz sɚ.ˈpɹaɪzd baɪ ðə saɪz əv ðə haʊs/",
+          "ipa_original": "aɪ wʌz sɚpɹˈaɪzd baɪ ðə sˈaɪz ʌvðə hˈaʊs",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_surprised_2",
           "sentence": "She looked surprised when she saw the cake.",
           "target": "surprised",
           "cefr": "A2",
-          "ipa": "ʃiː lˈʊkt sɚpɹˈaɪzd wɛn ʃiː sˈɔː ðə kˈeɪk"
+          "ipa": "/ʃi lʊkt sɚ.ˈpɹaɪzd wɛn ʃi sɔ ðə keɪk/",
+          "ipa_original": "ʃiː lˈʊkt sɚpɹˈaɪzd wɛn ʃiː sˈɔː ðə kˈeɪk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/sərˈpraɪzd/",
+  "ipa_accent": "en-US"
 }

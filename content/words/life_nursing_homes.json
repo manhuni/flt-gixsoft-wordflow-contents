@@ -20,10 +20,14 @@
           "id": "ex_life_25_14",
           "sentence": "The families visited several nursing homes before making a decision.",
           "target": "nursing homes",
-          "ipa": "ðə fˈæmɪliz vˈɪzɪɾᵻd sˈɛvɹəl nˈɜːsɪŋ hˈoʊmz bᵻfˌɔːɹ mˌeɪkɪŋ ɐ dᵻsˈɪʒən."
+          "ipa": "/ðə ˈfæ.mə.liz ˈvɪ.zɪ.tɪd ˈsɛv.ɹəl ˈnɝ.sɪŋ hoʊmz bɪ.ˈfɔɹ ˈmeɪ.kɪŋ ə dɪ.ˈsɪ.ʒən/",
+          "ipa_original": "ðə fˈæmɪliz vˈɪzɪɾᵻd sˈɛvɹəl nˈɜːsɪŋ hˈoʊmz bᵻfˌɔːɹ mˌeɪkɪŋ ɐ dᵻsˈɪʒən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/nˈɜːsɪŋ hˈoʊmz/"
+  "ipa": "/ˈnɝ.sɪŋ hoʊmz/",
+  "ipa_original": "/nˈɜːsɪŋ hˈoʊmz/",
+  "ipa_accent": "en-US"
 }

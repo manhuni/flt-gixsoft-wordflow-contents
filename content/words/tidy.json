@@ -3,7 +3,7 @@
   "text": "tidy",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/ˈtaɪdi/",
+  "ipa": "/ˈtaɪ.di/",
   "forms": [
     "tidies",
     "tidied",
@@ -26,16 +26,22 @@
           "sentence": "Tidy your desk before you go home.",
           "target": "Tidy",
           "cefr": "B1",
-          "ipa": "tˈaɪdi jʊɹ dˈɛsk bᵻfˌoːɹ juː ɡˌoʊ hˈoʊm"
+          "ipa": "/ˈtaɪ.di jɔɹ dɛsk bɪ.ˈfɔɹ ju ɡoʊ hoʊm/",
+          "ipa_original": "tˈaɪdi jʊɹ dˈɛsk bᵻfˌoːɹ juː ɡˌoʊ hˈoʊm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_tidy_2",
           "sentence": "She tidied the room in ten minutes.",
           "target": "tidied",
           "cefr": "B1",
-          "ipa": "ʃiː tˈaɪdid ðə ɹˈuːm ɪn tˈɛn mˈɪnɪts"
+          "ipa": "/ʃi ˈtaɪ.did ðə ɹum ɪn tɛn ˈmɪ.nəts/",
+          "ipa_original": "ʃiː tˈaɪdid ðə ɹˈuːm ɪn tˈɛn mˈɪnɪts",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈtaɪdi/",
+  "ipa_accent": "en-US"
 }

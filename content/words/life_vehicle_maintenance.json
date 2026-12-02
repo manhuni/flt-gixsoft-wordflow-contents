@@ -20,10 +20,14 @@
           "id": "ex_life_15_14",
           "sentence": "Regular vehicle maintenance helped us find a small coolant leak before the trip.",
           "target": "vehicle maintenance",
-          "ipa": "ɹˈɛɡjʊlɚ vˈiəkəl mˈeɪntənəns hˈɛlpt ˌʌs fˈaɪnd ɐ smˈɔːl kˈuːlənt lˈiːk bᵻfˌɔːɹ ðə tɹˈɪp."
+          "ipa": "/ˈɹɛɡ.jə.lɚ ˈvi.hɪ.kəl ˈmeɪn.tə.nəns hɛlpt ʌs faɪnd ə smɔl ˈku.lənt lik bɪ.ˈfɔɹ ðə tɹɪp/",
+          "ipa_original": "ɹˈɛɡjʊlɚ vˈiəkəl mˈeɪntənəns hˈɛlpt ˌʌs fˈaɪnd ɐ smˈɔːl kˈuːlənt lˈiːk bᵻfˌɔːɹ ðə tɹˈɪp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/vˈiəkəl mˈeɪntənəns/"
+  "ipa": "/ˈvi.hɪ.kəl ˈmeɪn.tə.nəns/",
+  "ipa_original": "/vˈiəkəl mˈeɪntənəns/",
+  "ipa_accent": "en-US"
 }

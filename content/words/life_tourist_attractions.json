@@ -20,10 +20,14 @@
           "id": "ex_life_16_08",
           "sentence": "We chose two tourist attractions within walking distance of the station.",
           "target": "tourist attractions",
-          "ipa": "wiː tʃˈoʊz tˈuː tˈʊɹɹɪst ɐtɹˈækʃənz wɪðˌɪn wˈɔːkɪŋ dˈɪstəns ʌvðə stˈeɪʃən."
+          "ipa": "/wi tʃoʊz tu ˈtʊ.ɹəst ə.ˈtɹæk.ʃənz wɪ.ˈðɪn ˈwɔ.kɪŋ ˈdɪ.stəns əv ðə ˈsteɪ.ʃən/",
+          "ipa_original": "wiː tʃˈoʊz tˈuː tˈʊɹɹɪst ɐtɹˈækʃənz wɪðˌɪn wˈɔːkɪŋ dˈɪstəns ʌvðə stˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈʊɹɹɪst ɐtɹˈækʃənz/"
+  "ipa": "/ˈtʊ.ɹəst ə.ˈtɹæk.ʃənz/",
+  "ipa_original": "/tˈʊɹɹɪst ɐtɹˈækʃənz/",
+  "ipa_accent": "en-US"
 }

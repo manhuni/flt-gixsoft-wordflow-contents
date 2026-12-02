@@ -20,10 +20,14 @@
           "id": "ex_life_16_19",
           "sentence": "The hotel kept a spare charger and a list of phone numbers for common travel problems.",
           "target": "travel problems",
-          "ipa": "ðə hoʊtˈɛl kˈɛpt ɐ spˈɛɹ tʃˈɑːɹdʒɚ ænd ɐ lˈɪst ʌv fˈoʊn nˈʌmbɚz fɔːɹ kˈɑːmən tɹˈævəl pɹˈɑːbləmz."
+          "ipa": "/ðə hoʊ.ˈtɛl kɛpt ə spɛɹ ˈtʃɑɹ.dʒɚ ənd ə lɪst əv foʊn ˈnʌm.bɚz fɚ ˈkɑ.mən ˈtɹæ.vəl ˈpɹɑ.bləmz/",
+          "ipa_original": "ðə hoʊtˈɛl kˈɛpt ɐ spˈɛɹ tʃˈɑːɹdʒɚ ænd ɐ lˈɪst ʌv fˈoʊn nˈʌmbɚz fɔːɹ kˈɑːmən tɹˈævəl pɹˈɑːbləmz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈævəl pɹˈɑːbləmz/"
+  "ipa": "/ˈtɹæ.vəl ˈpɹɑ.bləmz/",
+  "ipa_original": "/tɹˈævəl pɹˈɑːbləmz/",
+  "ipa_accent": "en-US"
 }

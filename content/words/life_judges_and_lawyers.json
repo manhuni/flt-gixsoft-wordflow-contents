@@ -20,10 +20,14 @@
           "id": "ex_life_21_14",
           "sentence": "At the careers fair, judges and lawyers described their different roles in a courtroom.",
           "target": "judges and lawyers",
-          "ipa": "æt ðə kɚɹˈɪɹz fˈɛɹ, dʒˈʌdʒᵻz ænd lˈɔɪɚz dᵻskɹˈaɪbd ðɛɹ dˈɪfɹənt ɹˈoʊlz ɪn ɐ kˈɔːɹtɹuːm."
+          "ipa": "/ət ðə kɚ.ˈɪɹz fɛɹ ˈdʒʌ.dʒɪz ənd ˈlɔ.jɚz dɪ.ˈskɹaɪbd ðɛɹ ˈdɪ.fɚ.ənt ɹoʊlz ɪn ə ˈkɔɹ.ˌtɹum/",
+          "ipa_original": "æt ðə kɚɹˈɪɹz fˈɛɹ, dʒˈʌdʒᵻz ænd lˈɔɪɚz dᵻskɹˈaɪbd ðɛɹ dˈɪfɹənt ɹˈoʊlz ɪn ɐ kˈɔːɹtɹuːm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dʒˈʌdʒᵻz ænd lˈɔɪɚz/"
+  "ipa": "/ˈdʒʌ.dʒɪz ənd ˈlɔ.jɚz/",
+  "ipa_original": "/dʒˈʌdʒᵻz ænd lˈɔɪɚz/",
+  "ipa_accent": "en-US"
 }

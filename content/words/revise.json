@@ -3,7 +3,7 @@
   "text": "revise",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/rɪˈvaɪz/",
+  "ipa": "/ɹɪ.ˈvaɪz/",
   "forms": [
     "revises",
     "revised",
@@ -26,16 +26,22 @@
           "sentence": "I am revising for my exam this weekend.",
           "target": "revising",
           "cefr": "B1",
-          "ipa": "aɪɐm ɹᵻvˈaɪzɪŋ fɔːɹ maɪ ɛɡzˈæm ðɪs wˈiːkɛnd"
+          "ipa": "/aɪ æm ɹɪ.ˈvaɪ.zɪŋ fɚ maɪ ɪɡ.ˈzæm ðɪs ˈwi.ˌkɛnd/",
+          "ipa_original": "aɪɐm ɹᵻvˈaɪzɪŋ fɔːɹ maɪ ɛɡzˈæm ðɪs wˈiːkɛnd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_revise_2",
           "sentence": "He revised the whole chapter before the test.",
           "target": "revised",
           "cefr": "B1",
-          "ipa": "hiː ɹᵻvˈaɪzd ðə hˈoʊl tʃˈæptɚ bᵻfˌoːɹ ðə tˈɛst"
+          "ipa": "/hi ɹɪ.ˈvaɪzd ðə hoʊl ˈtʃæp.tɚ bɪ.ˈfɔɹ ðə tɛst/",
+          "ipa_original": "hiː ɹᵻvˈaɪzd ðə hˈoʊl tʃˈæptɚ bᵻfˌoːɹ ðə tˈɛst",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈvaɪz/",
+  "ipa_accent": "en-US"
 }

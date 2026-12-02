@@ -20,10 +20,14 @@
           "id": "ex_life_08_13",
           "sentence": "A short list made the Saturday cleaning easier to share.",
           "target": "cleaning",
-          "ipa": "ɐ ʃˈɔːɹt lˈɪst mˌeɪd ðə sˈæɾɚdˌeɪ klˈiːnɪŋ ˈiːziɚ tə ʃˈɛɹ."
+          "ipa": "/ə ʃɔɹt lɪst meɪd ðə ˈsæ.tɚ.di ˈkli.nɪŋ ˈi.zi.ɚ tə ʃɛɹ/",
+          "ipa_original": "ɐ ʃˈɔːɹt lˈɪst mˌeɪd ðə sˈæɾɚdˌeɪ klˈiːnɪŋ ˈiːziɚ tə ʃˈɛɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/klˈiːnɪŋ/"
+  "ipa": "/ˈkli.nɪŋ/",
+  "ipa_original": "/klˈiːnɪŋ/",
+  "ipa_accent": "en-US"
 }

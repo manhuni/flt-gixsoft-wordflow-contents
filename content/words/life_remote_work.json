@@ -20,10 +20,14 @@
           "id": "ex_life_11_25",
           "sentence": "When the team switched to remote work, they agreed on a time for weekly calls.",
           "target": "remote work",
-          "ipa": "wˌɛn ðə tˈiːm swˈɪtʃt tə ɹᵻmˈoʊt wˈɜːk, ðeɪ ɐɡɹˈiːd ˌɔn ɐ tˈaɪm fɔːɹ wˈiːkli kˈɔːlz."
+          "ipa": "/wɛn ðə tim swɪtʃt tə ɹɪ.ˈmoʊt wɝk ðeɪ ə.ˈɡɹid ɑn ə taɪm fɚ ˈwi.kli kɔlz/",
+          "ipa_original": "wˌɛn ðə tˈiːm swˈɪtʃt tə ɹᵻmˈoʊt wˈɜːk, ðeɪ ɐɡɹˈiːd ˌɔn ɐ tˈaɪm fɔːɹ wˈiːkli kˈɔːlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻmˈoʊt wˈɜːk/"
+  "ipa": "/ɹɪ.ˈmoʊt wɝk/",
+  "ipa_original": "/ɹᵻmˈoʊt wˈɜːk/",
+  "ipa_accent": "en-US"
 }

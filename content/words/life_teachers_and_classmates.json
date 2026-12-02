@@ -20,10 +20,14 @@
           "id": "ex_life_03_04",
           "sentence": "On the first day, the children learned the names of their teachers and classmates.",
           "target": "teachers and classmates",
-          "ipa": "ɔnðə fˈɜːst dˈeɪ, ðə tʃˈɪldɹən lˈɜːnd ðə nˈeɪmz ʌv ðɛɹ tˈiːtʃɚz ænd klˈæsmeɪts."
+          "ipa": "/ɑn ðə fɝst deɪ ðə ˈtʃɪl.dɹən lɝnd ðə neɪmz əv ðɛɹ ˈti.tʃɚz ənd ˈklæ.ˌsmeɪts/",
+          "ipa_original": "ɔnðə fˈɜːst dˈeɪ, ðə tʃˈɪldɹən lˈɜːnd ðə nˈeɪmz ʌv ðɛɹ tˈiːtʃɚz ænd klˈæsmeɪts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈiːtʃɚz ænd klˈæsmeɪts/"
+  "ipa": "/ˈti.tʃɚz ənd ˈklæ.ˌsmeɪts/",
+  "ipa_original": "/tˈiːtʃɚz ænd klˈæsmeɪts/",
+  "ipa_accent": "en-US"
 }

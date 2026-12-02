@@ -20,10 +20,14 @@
           "id": "ex_life_18_15",
           "sentence": "The team counts marine life along the coast to track changes in the habitat.",
           "target": "marine life",
-          "ipa": "ðə tˈiːm kˈaʊnts mɚɹˈiːn lˈaɪf ɐlˈɔŋ ðə kˈoʊst tə tɹˈæk tʃˈeɪndʒᵻz ɪnðə hˈæbɪtˌæt."
+          "ipa": "/ðə tim kaʊnts mɚ.ˈin laɪf ə.ˈlɔŋ ðə koʊst tə tɹæk ˈtʃeɪn.dʒəz ɪn ðə ˈhæ.bə.ˌtæt/",
+          "ipa_original": "ðə tˈiːm kˈaʊnts mɚɹˈiːn lˈaɪf ɐlˈɔŋ ðə kˈoʊst tə tɹˈæk tʃˈeɪndʒᵻz ɪnðə hˈæbɪtˌæt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mɚɹˈiːn lˈaɪf/"
+  "ipa": "/mɚ.ˈin laɪf/",
+  "ipa_original": "/mɚɹˈiːn lˈaɪf/",
+  "ipa_accent": "en-US"
 }

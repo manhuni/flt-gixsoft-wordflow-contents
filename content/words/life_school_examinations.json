@@ -20,10 +20,14 @@
           "id": "ex_life_05_14",
           "sentence": "The library opened early during school examinations so students could revise before class.",
           "target": "school examinations",
-          "ipa": "ðə lˈaɪbɹɛɹi ˈoʊpənd ˈɜːli dˈʊɹɹɪŋ skˈuːl ɛɡzˌæmᵻnˈeɪʃənz sˌoʊ stˈuːdənts kʊd ɹᵻvˈaɪz bᵻfˌɔːɹ klˈæs."
+          "ipa": "/ðə ˈlaɪ.bɹɛ.ˌɹi ˈoʊ.pənd ˈɝ.li ˈdʊ.ɹɪŋ skul ɪɡ.ˌzæ.mə.ˈneɪ.ʃənz soʊ ˈstu.dənts kʊd ɹɪ.ˈvaɪz bɪ.ˈfɔɹ klæs/",
+          "ipa_original": "ðə lˈaɪbɹɛɹi ˈoʊpənd ˈɜːli dˈʊɹɹɪŋ skˈuːl ɛɡzˌæmᵻnˈeɪʃənz sˌoʊ stˈuːdənts kʊd ɹᵻvˈaɪz bᵻfˌɔːɹ klˈæs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/skˈuːl ɛɡzˌæmᵻnˈeɪʃənz/"
+  "ipa": "/skul ɪɡ.ˌzæ.mə.ˈneɪ.ʃənz/",
+  "ipa_original": "/skˈuːl ɛɡzˌæmᵻnˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

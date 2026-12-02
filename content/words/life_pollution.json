@@ -20,10 +20,14 @@
           "id": "ex_life_18_21",
           "sentence": "The report measured pollution from vehicles close to the school.",
           "target": "pollution",
-          "ipa": "ðə ɹᵻpˈɔːɹt mˈɛʒɚd pəlˈuːʃən fɹʌm vˈiəkəlz klˈoʊs tə ðə skˈuːl."
+          "ipa": "/ðə ɹi.ˈpɔɹt ˈmɛ.ʒɚd pə.ˈlu.ʃən fɹʌm ˈvi.hɪ.kəlz kloʊs tə ðə skul/",
+          "ipa_original": "ðə ɹᵻpˈɔːɹt mˈɛʒɚd pəlˈuːʃən fɹʌm vˈiəkəlz klˈoʊs tə ðə skˈuːl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pəlˈuːʃən/"
+  "ipa": "/pə.ˈlu.ʃən/",
+  "ipa_original": "/pəlˈuːʃən/",
+  "ipa_accent": "en-US"
 }

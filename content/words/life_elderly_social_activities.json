@@ -20,10 +20,14 @@
           "id": "ex_life_25_12",
           "sentence": "The community calendar lists elderly social activities such as walking clubs and lunch groups.",
           "target": "elderly social activities",
-          "ipa": "ðə kəmjˈuːnᵻɾi kˈæləndɚ lˈɪsts ˈɛldɚli sˈoʊʃəl æktˈɪvᵻɾiz sˈʌtʃ ɐz wˈɔːkɪŋ klˈʌbz ænd lˈʌntʃ ɡɹˈuːps."
+          "ipa": "/ðə kə.ˈmju.nə.ti ˈkæ.lən.dɚ lɪsts ˈɛl.dɚ.li ˈsoʊ.ʃəl æk.ˈtɪ.və.tiz sʌtʃ æz ˈwɔ.kɪŋ klʌbz ənd lʌntʃ ɡɹups/",
+          "ipa_original": "ðə kəmjˈuːnᵻɾi kˈæləndɚ lˈɪsts ˈɛldɚli sˈoʊʃəl æktˈɪvᵻɾiz sˈʌtʃ ɐz wˈɔːkɪŋ klˈʌbz ænd lˈʌntʃ ɡɹˈuːps.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɛldɚli sˈoʊʃəl æktˈɪvᵻɾiz/"
+  "ipa": "/ˈɛl.dɚ.li ˈsoʊ.ʃəl æk.ˈtɪ.və.tiz/",
+  "ipa_original": "/ˈɛldɚli sˈoʊʃəl æktˈɪvᵻɾiz/",
+  "ipa_accent": "en-US"
 }

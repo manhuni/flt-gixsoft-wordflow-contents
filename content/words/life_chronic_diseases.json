@@ -20,10 +20,14 @@
           "id": "ex_life_25_05",
           "sentence": "People with chronic diseases may need to manage their symptoms over many years.",
           "target": "chronic diseases",
-          "ipa": "pˈiːpəl wɪð kɹˈɑːnɪk dɪzˈiːzᵻz mˈeɪ nˈiːd tə mˈænɪdʒ ðɛɹ sˈɪmptəmz ˌoʊvɚ mˈɛni jˈɪɹz."
+          "ipa": "/ˈpi.pəl wɪð ˈkɹɑ.nɪk dɪ.ˈzi.zəz meɪ nid tə ˈmæ.nədʒ ðɛɹ ˈsɪmp.təmz ˈoʊ.vɚ ˈmɛ.ni jɪɹz/",
+          "ipa_original": "pˈiːpəl wɪð kɹˈɑːnɪk dɪzˈiːzᵻz mˈeɪ nˈiːd tə mˈænɪdʒ ðɛɹ sˈɪmptəmz ˌoʊvɚ mˈɛni jˈɪɹz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɹˈɑːnɪk dɪzˈiːzᵻz/"
+  "ipa": "/ˈkɹɑ.nɪk dɪ.ˈzi.zəz/",
+  "ipa_original": "/kɹˈɑːnɪk dɪzˈiːzᵻz/",
+  "ipa_accent": "en-US"
 }

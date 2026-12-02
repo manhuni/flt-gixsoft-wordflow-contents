@@ -3,7 +3,7 @@
   "text": "crash",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/kræʃ/",
+  "ipa": "/kɹæʃ/",
   "forms": [
     "crashes",
     "crashed",
@@ -26,16 +26,22 @@
           "sentence": "The app crashed twice while I was typing.",
           "target": "crashed",
           "cefr": "B1",
-          "ipa": "ðɪ ˈæp kɹˈæʃt twˈaɪs wˌaɪl aɪ wʌz tˈaɪpɪŋ"
+          "ipa": "/ði æp kɹæʃt twaɪs waɪl aɪ wəz ˈtaɪ.pɪŋ/",
+          "ipa_original": "ðɪ ˈæp kɹˈæʃt twˈaɪs wˌaɪl aɪ wʌz tˈaɪpɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_crash_2",
           "sentence": "The old program crashes on every large file.",
           "target": "crashes",
           "cefr": "B1",
-          "ipa": "ðɪ ˈoʊld pɹˈoʊɡɹæm kɹˈæʃᵻz ˌɔn ˈɛvɹi lˈɑːɹdʒ fˈaɪl"
+          "ipa": "/ði oʊld ˈpɹoʊ.ˌɡɹæm ˈkɹæ.ʃɪz ɑn ˈɛ.vɚ.i lɑɹdʒ faɪl/",
+          "ipa_original": "ðɪ ˈoʊld pɹˈoʊɡɹæm kɹˈæʃᵻz ˌɔn ˈɛvɹi lˈɑːɹdʒ fˈaɪl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/kræʃ/",
+  "ipa_accent": "en-US"
 }

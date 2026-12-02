@@ -3,7 +3,7 @@
   "text": "study hard",
   "type": "PHRASE",
   "frequency": 350,
-  "ipa": "/ˈstʌdi hɑːrd/",
+  "ipa": "/ˈstʌ.di hɑɹd/",
   "forms": [],
   "topic_ids": [
     "topic_study"
@@ -22,9 +22,13 @@
           "sentence": "If you study hard, the exam will be easy.",
           "target": "study hard",
           "cefr": "A2",
-          "ipa": "ɪf juː stˈʌdi hˈɑːɹd ðɪ ɛɡzˈæm wɪl biː ˈiːzi"
+          "ipa": "/ɪf ju ˈstʌ.di hɑɹd ði ɪɡ.ˈzæm wɪl bi ˈi.zi/",
+          "ipa_original": "ɪf juː stˈʌdi hˈɑːɹd ðɪ ɛɡzˈæm wɪl biː ˈiːzi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈstʌdi hɑːrd/",
+  "ipa_accent": "en-US"
 }

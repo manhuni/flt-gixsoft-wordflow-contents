@@ -21,16 +21,22 @@
           "id": "ex_life_06_13",
           "sentence": "At his first job, he learned to ask for feedback at the end of each shift.",
           "target": "first job",
-          "ipa": "æt hɪz fˈɜːst dʒˈɑːb, hiː lˈɜːnd tʊ ˈæsk fɔːɹ fˈiːdbæk æt ðɪ ˈɛnd ʌv ˈiːtʃ ʃˈɪft."
+          "ipa": "/ət hɪz fɝst dʒɑb hi lɝnd tə æsk fɚ ˈfid.ˌbæk ət ði ɛnd əv itʃ ʃɪft/",
+          "ipa_original": "æt hɪz fˈɜːst dʒˈɑːb, hiː lˈɜːnd tʊ ˈæsk fɔːɹ fˈiːdbæk æt ðɪ ˈɛnd ʌv ˈiːtʃ ʃˈɪft.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_05",
           "sentence": "My first job taught me how to work with customers during busy shifts.",
           "target": "first job",
-          "ipa": "maɪ fˈɜːst dʒˈɑːb tˈɔːt mˌiː hˌaʊ tə wˈɜːk wɪð kˈʌstəmɚz dˈʊɹɹɪŋ bˈɪzi ʃˈɪfts."
+          "ipa": "/maɪ fɝst dʒɑb tɔt mi haʊ tə wɝk wɪð ˈkʌ.stə.mɚz ˈdʊ.ɹɪŋ ˈbɪ.zi ʃɪfts/",
+          "ipa_original": "maɪ fˈɜːst dʒˈɑːb tˈɔːt mˌiː hˌaʊ tə wˈɜːk wɪð kˈʌstəmɚz dˈʊɹɹɪŋ bˈɪzi ʃˈɪfts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɜːst dʒˈɑːb/"
+  "ipa": "/fɝst dʒɑb/",
+  "ipa_original": "/fˈɜːst dʒˈɑːb/",
+  "ipa_accent": "en-US"
 }

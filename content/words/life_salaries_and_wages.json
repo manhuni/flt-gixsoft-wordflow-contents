@@ -20,10 +20,14 @@
           "id": "ex_life_11_08",
           "sentence": "The report compares salaries and wages across several occupations.",
           "target": "salaries and wages",
-          "ipa": "ðə ɹᵻpˈɔːɹt kəmpˈɛɹz sˈælɚɹiz ænd wˈeɪdʒᵻz əkɹˌɑːs sˈɛvɹəl ˌɑːkjʊpˈeɪʃənz."
+          "ipa": "/ðə ɹi.ˈpɔɹt kəm.ˈpɛɹz ˈsæ.lɚ.iz ənd ˈweɪ.dʒəz ə.ˈkɹɔs ˈsɛv.ɹəl ˌɑ.kjə.ˈpeɪ.ʃənz/",
+          "ipa_original": "ðə ɹᵻpˈɔːɹt kəmpˈɛɹz sˈælɚɹiz ænd wˈeɪdʒᵻz əkɹˌɑːs sˈɛvɹəl ˌɑːkjʊpˈeɪʃənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈælɚɹiz ænd wˈeɪdʒᵻz/"
+  "ipa": "/ˈsæ.lɚ.iz ənd ˈweɪ.dʒəz/",
+  "ipa_original": "/sˈælɚɹiz ænd wˈeɪdʒᵻz/",
+  "ipa_accent": "en-US"
 }

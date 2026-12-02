@@ -20,10 +20,14 @@
           "id": "ex_life_10_28",
           "sentence": "The center offered physical fitness classes at three levels.",
           "target": "physical fitness",
-          "ipa": "ðə sˈɛntɚɹ ˈɔfɚd fˈɪzɪkəl fˈɪtnəs klˈæsᵻz æt θɹˈiː lˈɛvəlz."
+          "ipa": "/ðə ˈsɛn.tɚ ˈɔ.fɚd ˈfɪ.zɪ.kəl ˈfɪt.nəs ˈklæ.səz ət θɹi ˈlɛ.vəlz/",
+          "ipa_original": "ðə sˈɛntɚɹ ˈɔfɚd fˈɪzɪkəl fˈɪtnəs klˈæsᵻz æt θɹˈiː lˈɛvəlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɪzɪkəl fˈɪtnəs/"
+  "ipa": "/ˈfɪ.zɪ.kəl ˈfɪt.nəs/",
+  "ipa_original": "/fˈɪzɪkəl fˈɪtnəs/",
+  "ipa_accent": "en-US"
 }

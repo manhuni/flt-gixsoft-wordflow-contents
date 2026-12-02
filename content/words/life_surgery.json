@@ -20,10 +20,14 @@
           "id": "ex_life_10_20",
           "sentence": "Before the surgery, the hospital gave him a number to call if he had any questions.",
           "target": "surgery",
-          "ipa": "bᵻfˌɔːɹ ðə sˈɜːdʒɚɹi, ðə hˈɑːspɪɾəl ɡˈeɪv hˌɪm ɐ nˈʌmbɚ tə kˈɔːl ɪf hiː hˌæd ˌɛni kwˈɛstʃənz."
+          "ipa": "/bɪ.ˈfɔɹ ðə ˈsɝ.dʒɚ.i ðə ˈhɑ.ˌspɪ.təl ɡeɪv hɪm ə ˈnʌm.bɚ tə kɔl ɪf hi hæd ˈɛ.ni ˈkwɛs.tʃənz/",
+          "ipa_original": "bᵻfˌɔːɹ ðə sˈɜːdʒɚɹi, ðə hˈɑːspɪɾəl ɡˈeɪv hˌɪm ɐ nˈʌmbɚ tə kˈɔːl ɪf hiː hˌæd ˌɛni kwˈɛstʃənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈɜːdʒɚɹi/"
+  "ipa": "/ˈsɝ.dʒɚ.i/",
+  "ipa_original": "/sˈɜːdʒɚɹi/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "hungry",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ˈhʌŋɡri/",
+  "ipa": "/ˈhʌŋ.ɡɹi/",
   "forms": [],
   "topic_ids": [
     "topic_daily"
@@ -22,16 +22,22 @@
           "sentence": "Are you hungry? There is soup in the kitchen.",
           "target": "hungry",
           "cefr": "A2",
-          "ipa": "ɑːɹ juː hˈʌŋɡɹi ðɛɹ ɪz sˈuːp ɪnðə kˈɪtʃən"
+          "ipa": "/ɑɹ ju ˈhʌŋ.ɡɹi ðɛɹ ɪz sup ɪn ðə ˈkɪ.tʃən/",
+          "ipa_original": "ɑːɹ juː hˈʌŋɡɹi ðɛɹ ɪz sˈuːp ɪnðə kˈɪtʃən",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_hungry_2",
           "sentence": "The walk made everyone hungry.",
           "target": "hungry",
           "cefr": "A2",
-          "ipa": "ðə wˈɔːk mˌeɪd ˈɛvɹɪwˌʌn hˈʌŋɡɹi"
+          "ipa": "/ðə wɔk meɪd ˈɛv.ɹi.ˌwʌn ˈhʌŋ.ɡɹi/",
+          "ipa_original": "ðə wˈɔːk mˌeɪd ˈɛvɹɪwˌʌn hˈʌŋɡɹi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈhʌŋɡri/",
+  "ipa_accent": "en-US"
 }

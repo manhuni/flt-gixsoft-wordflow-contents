@@ -20,10 +20,14 @@
           "id": "ex_life_06_15",
           "sentence": "The employer offered training as part of professional development.",
           "target": "professional development",
-          "ipa": "ðɪ ɛmplˈɔɪɚɹ ˈɔfɚd tɹˈeɪnɪŋ æz pˈɑːɹt ʌv pɹəfˈɛʃənəl dɪvˈɛləpmənt."
+          "ipa": "/ði ɛm.ˈplɔɪ.ɚ ˈɔ.fɚd ˈtɹeɪ.nɪŋ æz pɑɹt əv pɹə.ˈfɛ.ʃə.nəl dɪ.ˈvɛ.ləp.mənt/",
+          "ipa_original": "ðɪ ɛmplˈɔɪɚɹ ˈɔfɚd tɹˈeɪnɪŋ æz pˈɑːɹt ʌv pɹəfˈɛʃənəl dɪvˈɛləpmənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹəfˈɛʃənəl dɪvˈɛləpmənt/"
+  "ipa": "/pɹə.ˈfɛ.ʃə.nəl dɪ.ˈvɛ.ləp.mənt/",
+  "ipa_original": "/pɹəfˈɛʃənəl dɪvˈɛləpmənt/",
+  "ipa_accent": "en-US"
 }

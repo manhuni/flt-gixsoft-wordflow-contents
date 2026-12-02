@@ -3,7 +3,7 @@
   "text": "calm",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/kɑːm/",
+  "ipa": "/kɑm/",
   "forms": [
     "calmer",
     "calmest"
@@ -25,16 +25,22 @@
           "sentence": "Stay calm and follow the signs.",
           "target": "calm",
           "cefr": "A2",
-          "ipa": "stˈeɪ kˈɑːm ænd fˈɑːloʊ ðə sˈaɪnz"
+          "ipa": "/steɪ kɑm ənd ˈfɑ.loʊ ðə saɪnz/",
+          "ipa_original": "stˈeɪ kˈɑːm ænd fˈɑːloʊ ðə sˈaɪnz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_calm_2",
           "sentence": "The sea was calm in the morning.",
           "target": "calm",
           "cefr": "A2",
-          "ipa": "ðə sˈiː wʌz kˈɑːm ɪnðə mˈɔːɹnɪŋ"
+          "ipa": "/ðə si wəz kɑm ɪn ðə ˈmɔɹ.nɪŋ/",
+          "ipa_original": "ðə sˈiː wʌz kˈɑːm ɪnðə mˈɔːɹnɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/kɑːm/",
+  "ipa_accent": "en-US"
 }

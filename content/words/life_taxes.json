@@ -20,10 +20,14 @@
           "id": "ex_life_12_21",
           "sentence": "She put aside time to gather paperwork for her taxes.",
           "target": "taxes",
-          "ipa": "ʃiː pˌʊt ɐsˈaɪd tˈaɪm tə ɡˈæðɚ pˈeɪpɚwˌɜːk fɔːɹ hɜː tˈæksᵻz."
+          "ipa": "/ʃi pʊt ə.ˈsaɪd taɪm tə ˈɡæ.ðɚ ˈpeɪ.pɚ.ˌwɝk fɚ hɝ ˈtæk.səz/",
+          "ipa_original": "ʃiː pˌʊt ɐsˈaɪd tˈaɪm tə ɡˈæðɚ pˈeɪpɚwˌɜːk fɔːɹ hɜː tˈæksᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈæksᵻz/"
+  "ipa": "/ˈtæk.səz/",
+  "ipa_original": "/tˈæksᵻz/",
+  "ipa_accent": "en-US"
 }

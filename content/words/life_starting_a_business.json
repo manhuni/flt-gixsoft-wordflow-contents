@@ -20,10 +20,14 @@
           "id": "ex_life_24_14",
           "sentence": "Before starting a business, she tested whether customers would pay for the service.",
           "target": "starting a business",
-          "ipa": "bᵻfˌɔːɹ stˈɑːɹɾɪŋ ɐ bˈɪznəs, ʃiː tˈɛstᵻd wˈɛðɚ kˈʌstəmɚz wʊd pˈeɪ fɚðə sˈɜːvɪs."
+          "ipa": "/bɪ.ˈfɔɹ ˈstɑɹ.tɪŋ ə ˈbɪz.nəs ʃi ˈtɛ.stɪd ˈwɛ.ðɚ ˈkʌ.stə.mɚz wʊd peɪ fɚ ðə ˈsɝ.vəs/",
+          "ipa_original": "bᵻfˌɔːɹ stˈɑːɹɾɪŋ ɐ bˈɪznəs, ʃiː tˈɛstᵻd wˈɛðɚ kˈʌstəmɚz wʊd pˈeɪ fɚðə sˈɜːvɪs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/stˈɑːɹɾɪŋ ɐ bˈɪznəs/"
+  "ipa": "/ˈstɑɹ.tɪŋ ə ˈbɪz.nəs/",
+  "ipa_original": "/stˈɑːɹɾɪŋ ɐ bˈɪznəs/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_24_08",
           "sentence": "In the novel, falling in love happens slowly as the two characters get to know each other.",
           "target": "falling in love",
-          "ipa": "ɪnðə nˈɑːvəl, fˈɔːlɪŋ ɪn lˈʌv hˈæpənz slˈoʊli æz ðə tˈuː kˈæɹɪktɚz ɡɛt tə nˈoʊ ˈiːtʃ ˈʌðɚ."
+          "ipa": "/ɪn ðə ˈnɑ.vəl ˈfɑ.lɪŋ ɪn lʌv ˈhæ.pənz ˈsloʊ.li æz ðə tu ˈkæ.ɹək.tɚz ɡɛt tə noʊ itʃ ˈʌ.ðɚ/",
+          "ipa_original": "ɪnðə nˈɑːvəl, fˈɔːlɪŋ ɪn lˈʌv hˈæpənz slˈoʊli æz ðə tˈuː kˈæɹɪktɚz ɡɛt tə nˈoʊ ˈiːtʃ ˈʌðɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɔːlɪŋ ɪn lˈʌv/"
+  "ipa": "/ˈfɑ.lɪŋ ɪn lʌv/",
+  "ipa_original": "/fˈɔːlɪŋ ɪn lˈʌv/",
+  "ipa_accent": "en-US"
 }

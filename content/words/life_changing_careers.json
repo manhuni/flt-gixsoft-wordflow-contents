@@ -20,10 +20,14 @@
           "id": "ex_life_24_15",
           "sentence": "For someone changing careers, a short course can be a way to test a new line of work.",
           "target": "changing careers",
-          "ipa": "fɔːɹ sˈʌmwʌn tʃˈeɪndʒɪŋ kɚɹˈɪɹz, ɐ ʃˈɔːɹt kˈɔːɹs kæn biː ɐ wˈeɪ tə tˈɛst ɐ nˈuː lˈaɪn ʌv wˈɜːk."
+          "ipa": "/fɚ ˈsʌm.ˌwʌn ˈtʃeɪn.dʒɪŋ kɚ.ˈɪɹz ə ʃɔɹt kɔɹs kən bi ə weɪ tə tɛst ə nu laɪn əv wɝk/",
+          "ipa_original": "fɔːɹ sˈʌmwʌn tʃˈeɪndʒɪŋ kɚɹˈɪɹz, ɐ ʃˈɔːɹt kˈɔːɹs kæn biː ɐ wˈeɪ tə tˈɛst ɐ nˈuː lˈaɪn ʌv wˈɜːk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈeɪndʒɪŋ kɚɹˈɪɹz/"
+  "ipa": "/ˈtʃeɪn.dʒɪŋ kɚ.ˈɪɹz/",
+  "ipa_original": "/tʃˈeɪndʒɪŋ kɚɹˈɪɹz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_11_03",
           "sentence": "The interview with her mentor helped her compare several career choices.",
           "target": "career choices",
-          "ipa": "ðɪ ˈɪntɚvjˌuː wɪð hɜː mˈɛntɔːɹ hˈɛlpt hɜː kəmpˈɛɹ sˈɛvɹəl kɚɹˈɪɹ tʃˈɔɪsᵻz."
+          "ipa": "/ði ˈɪn.tɚ.ˌvju wɪð hɝ ˈmɛn.ˌtɔɹ hɛlpt hɝ kəm.ˈpɛɹ ˈsɛv.ɹəl kɚ.ˈɪɹ ˈtʃɔɪ.səz/",
+          "ipa_original": "ðɪ ˈɪntɚvjˌuː wɪð hɜː mˈɛntɔːɹ hˈɛlpt hɜː kəmpˈɛɹ sˈɛvɹəl kɚɹˈɪɹ tʃˈɔɪsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɚɹˈɪɹ tʃˈɔɪsᵻz/"
+  "ipa": "/kɚ.ˈɪɹ ˈtʃɔɪ.səz/",
+  "ipa_original": "/kɚɹˈɪɹ tʃˈɔɪsᵻz/",
+  "ipa_accent": "en-US"
 }

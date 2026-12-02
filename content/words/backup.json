@@ -22,24 +22,32 @@
           "sentence": "Make a backup before you replace the phone.",
           "target": "backup",
           "cefr": "B1",
-          "ipa": "mˌeɪk ɐ bˈækʌp bᵻfˌoːɹ juː ɹᵻplˈeɪs ðə fˈoʊn"
+          "ipa": "/meɪk ə ˈbæ.ˌkʌp bɪ.ˈfɔɹ ju ˌɹi.ˈpleɪs ðə foʊn/",
+          "ipa_original": "mˌeɪk ɐ bˈækʌp bᵻfˌoːɹ juː ɹᵻplˈeɪs ðə fˈoʊn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_backup_1_2",
           "sentence": "I restored the files from a backup.",
           "target": "backup",
           "cefr": "B1",
-          "ipa": "aɪ ɹᵻstˈoːɹd ðə fˈaɪlz fɹʌm ɐ bˈækʌp"
+          "ipa": "/aɪ ɹɪ.ˈstɔɹd ðə faɪlz fɹʌm ə ˈbæ.ˌkʌp/",
+          "ipa_original": "aɪ ɹᵻstˈoːɹd ðə fˈaɪlz fɹʌm ɐ bˈækʌp",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_backup_17",
           "sentence": "Support guide: Make a backup before moving your files to a new device. Keep a copy somewhere separate from the old device and check that it opens.\n\nAfter the move, compare a few folders with the originals. Wait until you have checked the important files before erasing anything.",
           "target": "backup",
           "cefr": "B1",
-          "ipa": "səpˈoːɹt ɡˈaɪd mˌeɪk ɐ bˈækʌp bᵻfˌoːɹ mˈuːvɪŋ jʊɹ fˈaɪlz tʊ ɐ nˈuː dɪvˈaɪs kˈiːp ɐ kˈɑːpi sˈʌmwɛɹ sˈɛpɹət fɹʌmðɪ ˈoʊld dɪvˈaɪs ænd tʃˈɛk ðˌɐɾɪt ˈoʊpənz\n\nˈæftɚ ðə mˈuːv kəmpˈɛɹ ɐ fjˈuː fˈoʊldɚz wɪððɪ ɚɹˈɪdʒɪnəlz wˈeɪt ʌntˈɪl juː hæv tʃˈɛkt ðɪ ɪmpˈoːɹtənt fˈaɪlz bᵻfˌoːɹ ᵻɹˈeɪsɪŋ ˈɛnɪθˌɪŋ"
+          "ipa": "/sə.ˈpɔɹt ɡaɪd meɪk ə ˈbæ.ˌkʌp bɪ.ˈfɔɹ ˈmu.vɪŋ jɔɹ faɪlz tə ə nu dɪ.ˈvaɪs kip ə ˈkɑ.pi ˈsʌm.ˌwɛɹ ˈsɛ.pɚ.ˌeɪt fɹʌm ði oʊld dɪ.ˈvaɪs ənd tʃɛk ðæt ɪt ˈoʊ.pənz ˈæf.tɚ ðə muv kəm.ˈpɛɹ ə fju ˈfoʊl.dɚz wɪð ði ɚ.ˈɪ.dʒə.nəlz weɪt ən.ˈtɪl ju hæv tʃɛkt ði ˌɪm.ˈpɔɹ.tənt faɪlz bɪ.ˈfɔɹ ɪ.ˈɹeɪ.sɪŋ ˈɛ.ni.ˌθɪŋ/",
+          "ipa_original": "səpˈoːɹt ɡˈaɪd mˌeɪk ɐ bˈækʌp bᵻfˌoːɹ mˈuːvɪŋ jʊɹ fˈaɪlz tʊ ɐ nˈuː dɪvˈaɪs kˈiːp ɐ kˈɑːpi sˈʌmwɛɹ sˈɛpɹət fɹʌmðɪ ˈoʊld dɪvˈaɪs ænd tʃˈɛk ðˌɐɾɪt ˈoʊpənz\n\nˈæftɚ ðə mˈuːv kəmpˈɛɹ ɐ fjˈuː fˈoʊldɚz wɪððɪ ɚɹˈɪdʒɪnəlz wˈeɪt ʌntˈɪl juː hæv tʃˈɛkt ðɪ ɪmpˈoːɹtənt fˈaɪlz bᵻfˌoːɹ ᵻɹˈeɪsɪŋ ˈɛnɪθˌɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈækʌp/"
+  "ipa": "/ˈbæ.ˌkʌp/",
+  "ipa_original": "/bˈækʌp/",
+  "ipa_accent": "en-US"
 }

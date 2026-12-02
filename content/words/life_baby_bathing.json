@@ -20,10 +20,14 @@
           "id": "ex_life_01_12",
           "sentence": "We put a fresh towel next to the tub before baby bathing.",
           "target": "baby bathing",
-          "ipa": "wiː pˌʊt ɐ fɹˈɛʃ tˈaʊəl nˈɛkst tə ðə tˈʌb bᵻfˌɔːɹ bˈeɪbi bˈeɪðɪŋ."
+          "ipa": "/wi pʊt ə fɹɛʃ ˈtaʊ.əl nɛkst tə ðə tʌb bɪ.ˈfɔɹ ˈbeɪ.bi ˈbeɪ.ðɪŋ/",
+          "ipa_original": "wiː pˌʊt ɐ fɹˈɛʃ tˈaʊəl nˈɛkst tə ðə tˈʌb bᵻfˌɔːɹ bˈeɪbi bˈeɪðɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi bˈeɪðɪŋ/"
+  "ipa": "/ˈbeɪ.bi ˈbeɪ.ðɪŋ/",
+  "ipa_original": "/bˈeɪbi bˈeɪðɪŋ/",
+  "ipa_accent": "en-US"
 }

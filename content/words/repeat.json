@@ -3,7 +3,7 @@
   "text": "repeat",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/rɪˈpiːt/",
+  "ipa": "/ɹɪ.ˈpit/",
   "forms": [
     "repeats",
     "repeated",
@@ -26,16 +26,22 @@
           "sentence": "Could you repeat the question?",
           "target": "repeat",
           "cefr": "A2",
-          "ipa": "kʊd juː ɹᵻpˈiːt ðə kwˈɛstʃən"
+          "ipa": "/kʊd ju ɹɪ.ˈpit ðə ˈkwɛs.tʃən/",
+          "ipa_original": "kʊd juː ɹᵻpˈiːt ðə kwˈɛstʃən",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_repeat_2",
           "sentence": "The message repeated itself three times.",
           "target": "repeated",
           "cefr": "A2",
-          "ipa": "ðə mˈɛsɪdʒ ɹᵻpˈiːɾᵻd ɪtsˈɛlf θɹˈiː tˈaɪmz"
+          "ipa": "/ðə ˈmɛ.sədʒ ɹɪ.ˈpi.tɪd ˌɪt.ˈsɛlf θɹi taɪmz/",
+          "ipa_original": "ðə mˈɛsɪdʒ ɹᵻpˈiːɾᵻd ɪtsˈɛlf θɹˈiː tˈaɪmz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈpiːt/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_13_16",
           "sentence": "They compared the warranties before buying two similar appliances.",
           "target": "warranties",
-          "ipa": "ðeɪ kəmpˈɛɹd ðə wˈɔːɹəntiz bᵻfˌɔːɹ bˈaɪɪŋ tˈuː sˈɪmɪlɚɹ ɐplˈaɪənsᵻz."
+          "ipa": "/ðeɪ kəm.ˈpɛɹd ðə ˈwɔ.ɹən.tiz bɪ.ˈfɔɹ ˈbaɪ.ɪŋ tu ˈsɪ.mə.lɚ ə.ˈplaɪ.ən.səz/",
+          "ipa_original": "ðeɪ kəmpˈɛɹd ðə wˈɔːɹəntiz bᵻfˌɔːɹ bˈaɪɪŋ tˈuː sˈɪmɪlɚɹ ɐplˈaɪənsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɔːɹəntiz/"
+  "ipa": "/ˈwɔ.ɹən.tiz/",
+  "ipa_original": "/wˈɔːɹəntiz/",
+  "ipa_accent": "en-US"
 }

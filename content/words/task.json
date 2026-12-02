@@ -24,16 +24,22 @@
           "sentence": "Finish the task before you leave for the day.",
           "target": "task",
           "cefr": "A2",
-          "ipa": "fˈɪnɪʃ ðə tˈæsk bᵻfˌoːɹ juː lˈiːv fɚðə dˈeɪ"
+          "ipa": "/ˈfɪ.nɪʃ ðə tæsk bɪ.ˈfɔɹ ju liv fɚ ðə deɪ/",
+          "ipa_original": "fˈɪnɪʃ ðə tˈæsk bᵻfˌoːɹ juː lˈiːv fɚðə dˈeɪ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_task_2",
           "sentence": "The team broke the big task into smaller steps.",
           "target": "task",
           "cefr": "A2",
-          "ipa": "ðə tˈiːm bɹˈoʊk ðə bˈɪɡ tˈæsk ˌɪntʊ smˈɔːlɚ stˈɛps"
+          "ipa": "/ðə tim bɹoʊk ðə bɪɡ tæsk ˈɪn.tu ˈsmɔ.lɚ stɛps/",
+          "ipa_original": "ðə tˈiːm bɹˈoʊk ðə bˈɪɡ tˈæsk ˌɪntʊ smˈɔːlɚ stˈɛps",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tæsk/",
+  "ipa_accent": "en-US"
 }

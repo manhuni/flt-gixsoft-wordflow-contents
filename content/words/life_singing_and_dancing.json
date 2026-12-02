@@ -20,10 +20,14 @@
           "id": "ex_life_03_13",
           "sentence": "We finished the party with singing and dancing around the room.",
           "target": "singing and dancing",
-          "ipa": "wiː fˈɪnɪʃt ðə pˈɑːɹɾi wɪð sˈɪŋɪŋ ænd dˈænsɪŋ ɚɹˈaʊnd ðə ɹˈuːm."
+          "ipa": "/wi ˈfɪ.nɪʃt ðə ˈpɑɹ.ti wɪð ˈsɪŋ.ɪŋ ənd ˈdæn.sɪŋ ɚ.ˈaʊnd ðə ɹum/",
+          "ipa_original": "wiː fˈɪnɪʃt ðə pˈɑːɹɾi wɪð sˈɪŋɪŋ ænd dˈænsɪŋ ɚɹˈaʊnd ðə ɹˈuːm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈɪŋɪŋ ænd dˈænsɪŋ/"
+  "ipa": "/ˈsɪŋ.ɪŋ ənd ˈdæn.sɪŋ/",
+  "ipa_original": "/sˈɪŋɪŋ ænd dˈænsɪŋ/",
+  "ipa_accent": "en-US"
 }

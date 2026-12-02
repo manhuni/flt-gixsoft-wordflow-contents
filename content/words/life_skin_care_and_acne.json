@@ -20,10 +20,14 @@
           "id": "ex_life_05_04",
           "sentence": "The class on skin care and acne explained the difference between a spot and a scar.",
           "target": "skin care and acne",
-          "ipa": "ðə klˈæs ˌɔn skˈɪn kˈɛɹ ænd ˈækni ɛksplˈeɪnd ðə dˈɪfɹəns bᵻtwˌiːn ɐ spˈɑːt ænd ɐ skˈɑːɹ."
+          "ipa": "/ðə klæs ɑn skɪn kɛɹ ənd ˈæk.ni ɪk.ˈspleɪnd ðə ˈdɪ.fɚ.əns bɪ.ˈtwin ə spɑt ənd ə skɑɹ/",
+          "ipa_original": "ðə klˈæs ˌɔn skˈɪn kˈɛɹ ænd ˈækni ɛksplˈeɪnd ðə dˈɪfɹəns bᵻtwˌiːn ɐ spˈɑːt ænd ɐ skˈɑːɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/skˈɪn kˈɛɹ ænd ˈækni/"
+  "ipa": "/skɪn kɛɹ ənd ˈæk.ni/",
+  "ipa_original": "/skˈɪn kˈɛɹ ænd ˈækni/",
+  "ipa_accent": "en-US"
 }

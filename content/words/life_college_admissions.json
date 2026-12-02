@@ -20,10 +20,14 @@
           "id": "ex_life_06_02",
           "sentence": "The information page on college admissions listed application deadlines and required documents.",
           "target": "college admissions",
-          "ipa": "ðɪ ˌɪnfɚmˈeɪʃən pˈeɪdʒ ˌɔn kˈɑːlɪdʒ ɐdmˈɪʃənz lˈɪstᵻd ˌæplɪkˈeɪʃən dˈɛdlaɪnz ænd ɹᵻkwˈaɪɚd dˈɑːkjuːmənts."
+          "ipa": "/ði ˌɪn.fɚ.ˈmeɪ.ʃən peɪdʒ ɑn ˈkɑ.lɪdʒ æd.ˈmɪ.ʃənz ˈlɪ.stəd ˌæ.plə.ˈkeɪ.ʃən ˈdɛd.ˌlaɪnz ənd ɹi.ˈkwaɪ.ɚd ˈdɑ.kjə.mənts/",
+          "ipa_original": "ðɪ ˌɪnfɚmˈeɪʃən pˈeɪdʒ ˌɔn kˈɑːlɪdʒ ɐdmˈɪʃənz lˈɪstᵻd ˌæplɪkˈeɪʃən dˈɛdlaɪnz ænd ɹᵻkwˈaɪɚd dˈɑːkjuːmənts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɑːlɪdʒ ɐdmˈɪʃənz/"
+  "ipa": "/ˈkɑ.lɪdʒ æd.ˈmɪ.ʃənz/",
+  "ipa_original": "/kˈɑːlɪdʒ ɐdmˈɪʃənz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_20_17",
           "sentence": "In the literature group, we compared how two novels described the same kind of journey.",
           "target": "literature",
-          "ipa": "ɪnðə lˈɪɾɚɹᵻtʃɚ ɡɹˈuːp, wiː kəmpˈɛɹd hˌaʊ tˈuː nˈɑːvəlz dᵻskɹˈaɪbd ðə sˈeɪm kˈaɪnd ʌv dʒˈɜːni."
+          "ipa": "/ɪn ðə ˈlɪ.tɚ.ə.tʃɚ ɡɹup wi kəm.ˈpɛɹd haʊ tu ˈnɑ.vəlz dɪ.ˈskɹaɪbd ðə seɪm kaɪnd əv ˈdʒɝ.ni/",
+          "ipa_original": "ɪnðə lˈɪɾɚɹᵻtʃɚ ɡɹˈuːp, wiː kəmpˈɛɹd hˌaʊ tˈuː nˈɑːvəlz dᵻskɹˈaɪbd ðə sˈeɪm kˈaɪnd ʌv dʒˈɜːni.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɪɾɚɹᵻtʃɚ/"
+  "ipa": "/ˈlɪ.tɚ.ə.tʃɚ/",
+  "ipa_original": "/lˈɪɾɚɹᵻtʃɚ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_09_05",
           "sentence": "Milk, yogurt, and cheese are examples of dairy products.",
           "target": "dairy products",
-          "ipa": "mˈɪlk, jˈoʊɡɚt, ænd tʃˈiːz ɑːɹ ɛɡzˈæmpəlz ʌv dˈɛɹi pɹˈɑːdʌkts."
+          "ipa": "/mɪlk ˈjoʊ.ɡɚt ənd tʃiz ɑɹ ɪɡ.ˈzæm.pəlz əv ˈdɛ.ɹi ˈpɹɑ.dəkts/",
+          "ipa_original": "mˈɪlk, jˈoʊɡɚt, ænd tʃˈiːz ɑːɹ ɛɡzˈæmpəlz ʌv dˈɛɹi pɹˈɑːdʌkts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɛɹi pɹˈɑːdʌkts/"
+  "ipa": "/ˈdɛ.ɹi ˈpɹɑ.dəkts/",
+  "ipa_original": "/dˈɛɹi pɹˈɑːdʌkts/",
+  "ipa_accent": "en-US"
 }

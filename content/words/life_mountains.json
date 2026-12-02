@@ -20,10 +20,14 @@
           "id": "ex_life_16_12",
           "sentence": "We had a clear view of the mountains before the clouds rolled in.",
           "target": "mountains",
-          "ipa": "wiː hæd ɐ klˈɪɹ vjˈuː ʌvðə mˈaʊntɪnz bᵻfˌɔːɹ ðə klˈaʊdz ɹˈoʊld ˈɪn."
+          "ipa": "/wi hæd ə klɪɹ vju əv ðə ˈmaʊn.tənz bɪ.ˈfɔɹ ðə klaʊdz ɹoʊld ɪn/",
+          "ipa_original": "wiː hæd ɐ klˈɪɹ vjˈuː ʌvðə mˈaʊntɪnz bᵻfˌɔːɹ ðə klˈaʊdz ɹˈoʊld ˈɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈaʊntɪnz/"
+  "ipa": "/ˈmaʊn.tənz/",
+  "ipa_original": "/mˈaʊntɪnz/",
+  "ipa_accent": "en-US"
 }

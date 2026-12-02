@@ -20,10 +20,14 @@
           "id": "ex_life_01_04",
           "sentence": "The visitors spoke softly because the newborn babies in the nursery were asleep.",
           "target": "newborn babies",
-          "ipa": "ðə vˈɪzɪɾɚz spˈoʊk sˈɔftli bɪkˈʌz ðə nˈuːbɔːɹn bˈeɪbiz ɪnðə nˈɜːsɚɹi wɜːɹ ɐslˈiːp."
+          "ipa": "/ðə ˈvɪ.zɪ.tɚz spoʊk ˈsɔft.li bɪ.ˈkɔz ðə ˈnu.bɔɹn ˈbeɪ.biz ɪn ðə ˈnɝ.sɚ.i wɝ ə.ˈslip/",
+          "ipa_original": "ðə vˈɪzɪɾɚz spˈoʊk sˈɔftli bɪkˈʌz ðə nˈuːbɔːɹn bˈeɪbiz ɪnðə nˈɜːsɚɹi wɜːɹ ɐslˈiːp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/nˈuːbɔːɹn bˈeɪbiz/"
+  "ipa": "/ˈnu.bɔɹn ˈbeɪ.biz/",
+  "ipa_original": "/nˈuːbɔːɹn bˈeɪbiz/",
+  "ipa_accent": "en-US"
 }

@@ -20,16 +20,22 @@
           "id": "ex_life_17_14",
           "sentence": "We copied the project to cloud storage so the rest of the team could review it.",
           "target": "cloud storage",
-          "ipa": "wiː kˈɑːpɪd ðə pɹˈɑːdʒɛkt tə klˈaʊd stˈɔːɹɪdʒ sˌoʊ ðə ɹˈɛst ʌvðə tˈiːm kʊd ɹᵻvjˈuː ɪt."
+          "ipa": "/wi ˈkɑ.pid ðə ˈpɹɑ.dʒɛkt tə klaʊd ˈstɔ.ɹədʒ soʊ ðə ɹɛst əv ðə tim kʊd ˌɹi.ˈvju ɪt/",
+          "ipa_original": "wiː kˈɑːpɪd ðə pɹˈɑːdʒɛkt tə klˈaʊd stˈɔːɹɪdʒ sˌoʊ ðə ɹˈɛst ʌvðə tˈiːm kʊd ɹᵻvjˈuː ɪt.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_17_reading",
           "sentence": "For cloud storage, our group chose a shared folder and agreed on how files would be named. One student kept a local copy so the presentation could still open if the connection failed. We tested that copy before leaving for the event.",
           "target": "cloud storage",
-          "ipa": "fɔːɹ klˈaʊd stˈɔːɹɪdʒ, ˌaʊɚ ɡɹˈuːp tʃˈoʊz ɐ ʃˈɛɹd fˈoʊldɚ ænd ɐɡɹˈiːd ˌɔn hˌaʊ fˈaɪlz wʊd biː nˈeɪmd. wˈʌn stˈuːdənt kˈɛpt ɐ lˈoʊkəl kˈɑːpi sˌoʊ ðə pɹˌɛzəntˈeɪʃən kʊd stˈɪl ˈoʊpən ɪf ðə kənˈɛkʃən fˈeɪld. wiː tˈɛstᵻd ðæt kˈɑːpi bᵻfˌɔːɹ lˈiːvɪŋ fɚðɪ ᵻvˈɛnt."
+          "ipa": "/fɚ klaʊd ˈstɔ.ɹədʒ ˈaʊ.ɚ ɡɹup tʃoʊz ə ʃɛɹd ˈfoʊl.dɚ ənd ə.ˈɡɹid ɑn haʊ faɪlz wʊd bi neɪmd wʌn ˈstu.dənt kɛpt ə ˈloʊ.kəl ˈkɑ.pi soʊ ðə ˌpɹɛ.zən.ˈteɪ.ʃən kʊd stɪl ˈoʊ.pən ɪf ðə kə.ˈnɛk.ʃən feɪld wi ˈtɛ.stɪd ðæt ˈkɑ.pi bɪ.ˈfɔɹ ˈli.vɪŋ fɚ ði ɪ.ˈvɛnt/",
+          "ipa_original": "fɔːɹ klˈaʊd stˈɔːɹɪdʒ, ˌaʊɚ ɡɹˈuːp tʃˈoʊz ɐ ʃˈɛɹd fˈoʊldɚ ænd ɐɡɹˈiːd ˌɔn hˌaʊ fˈaɪlz wʊd biː nˈeɪmd. wˈʌn stˈuːdənt kˈɛpt ɐ lˈoʊkəl kˈɑːpi sˌoʊ ðə pɹˌɛzəntˈeɪʃən kʊd stˈɪl ˈoʊpən ɪf ðə kənˈɛkʃən fˈeɪld. wiː tˈɛstᵻd ðæt kˈɑːpi bᵻfˌɔːɹ lˈiːvɪŋ fɚðɪ ᵻvˈɛnt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/klˈaʊd stˈɔːɹɪdʒ/"
+  "ipa": "/klaʊd ˈstɔ.ɹədʒ/",
+  "ipa_original": "/klˈaʊd stˈɔːɹɪdʒ/",
+  "ipa_accent": "en-US"
 }

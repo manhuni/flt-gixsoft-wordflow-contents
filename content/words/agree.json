@@ -3,7 +3,7 @@
   "text": "agree",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/əˈɡriː/",
+  "ipa": "/ə.ˈɡɹi/",
   "forms": [
     "agrees",
     "agreed",
@@ -26,16 +26,22 @@
           "sentence": "I agree with you about the plan.",
           "target": "agree",
           "cefr": "A2",
-          "ipa": "aɪ ɐɡɹˈiː wɪð juː ɐbˌaʊt ðə plˈæn"
+          "ipa": "/aɪ ə.ˈɡɹi wɪð ju ə.ˈbaʊt ðə plæn/",
+          "ipa_original": "aɪ ɐɡɹˈiː wɪð juː ɐbˌaʊt ðə plˈæn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_agree_2",
           "sentence": "We agreed to meet at eight.",
           "target": "agreed",
           "cefr": "A2",
-          "ipa": "wiː ɐɡɹˈiːd tə mˈiːt æɾ ˈeɪt"
+          "ipa": "/wi ə.ˈɡɹid tə mit ət eɪt/",
+          "ipa_original": "wiː ɐɡɹˈiːd tə mˈiːt æɾ ˈeɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/əˈɡriː/",
+  "ipa_accent": "en-US"
 }

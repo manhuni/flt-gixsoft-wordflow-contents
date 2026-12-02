@@ -20,10 +20,14 @@
           "id": "ex_life_14_16",
           "sentence": "Genuine apologies acknowledge what happened and explain how you will put it right.",
           "target": "apologies",
-          "ipa": "dʒˈɛnjuːɪn ɐpˈɑːlədʒiz ɐknˈɑːlɪdʒ wʌt hˈæpənd ænd ɛksplˈeɪn hˌaʊ juː wɪl pˌʊt ɪt ɹˈaɪt."
+          "ipa": "/ˈdʒɛ.njə.wən ə.ˈpɑ.lə.ˌdʒiz æk.ˈnɑ.lɪdʒ wʌt ˈhæ.pənd ənd ɪk.ˈspleɪn haʊ ju wɪl pʊt ɪt ɹaɪt/",
+          "ipa_original": "dʒˈɛnjuːɪn ɐpˈɑːlədʒiz ɐknˈɑːlɪdʒ wʌt hˈæpənd ænd ɛksplˈeɪn hˌaʊ juː wɪl pˌʊt ɪt ɹˈaɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɐpˈɑːlədʒiz/"
+  "ipa": "/ə.ˈpɑ.lə.ˌdʒiz/",
+  "ipa_original": "/ɐpˈɑːlədʒiz/",
+  "ipa_accent": "en-US"
 }

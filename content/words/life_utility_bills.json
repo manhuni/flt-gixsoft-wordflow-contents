@@ -20,10 +20,14 @@
           "id": "ex_life_08_23",
           "sentence": "The landlord said rent did not include utility bills.",
           "target": "utility bills",
-          "ipa": "ðə lˈændlɔːɹd sˈɛd ɹˈɛnt dɪdnˌɑːt ɪŋklˈuːd juːtˈɪlᵻɾi bˈɪlz."
+          "ipa": "/ðə ˈlænd.ˌlɔɹd sɛd ɹɛnt dɪd nɑt ˌɪn.ˈklud ju.ˈtɪ.lə.ti bɪlz/",
+          "ipa_original": "ðə lˈændlɔːɹd sˈɛd ɹˈɛnt dɪdnˌɑːt ɪŋklˈuːd juːtˈɪlᵻɾi bˈɪlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/juːtˈɪlᵻɾi bˈɪlz/"
+  "ipa": "/ju.ˈtɪ.lə.ti bɪlz/",
+  "ipa_original": "/juːtˈɪlᵻɾi bˈɪlz/",
+  "ipa_accent": "en-US"
 }

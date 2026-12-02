@@ -20,10 +20,14 @@
           "id": "ex_life_05_12",
           "sentence": "In high school, students can join clubs and choose some of their own courses.",
           "target": "high school",
-          "ipa": "ɪn hˈaɪ skˈuːl, stˈuːdənts kæn dʒˈɔɪn klˈʌbz ænd tʃˈuːz sˌʌm ʌv ðɛɹ ˈoʊn kˈɔːɹsᵻz."
+          "ipa": "/ɪn haɪ skul ˈstu.dənts kən dʒɔɪn klʌbz ənd tʃuz sʌm əv ðɛɹ oʊn ˈkɔɹ.səz/",
+          "ipa_original": "ɪn hˈaɪ skˈuːl, stˈuːdənts kæn dʒˈɔɪn klˈʌbz ænd tʃˈuːz sˌʌm ʌv ðɛɹ ˈoʊn kˈɔːɹsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈaɪ skˈuːl/"
+  "ipa": "/haɪ skul/",
+  "ipa_original": "/hˈaɪ skˈuːl/",
+  "ipa_accent": "en-US"
 }

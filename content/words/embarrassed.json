@@ -3,7 +3,7 @@
   "text": "embarrassed",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ɪmˈbærəst/",
+  "ipa": "/ɪm.ˈbɛ.ɹəst/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,16 +22,22 @@
           "sentence": "I felt embarrassed when I dropped the papers.",
           "target": "embarrassed",
           "cefr": "B1",
-          "ipa": "aɪ fˈɛlt ɛmbˈæɹəst wɛn aɪ dɹˈɑːpt ðə pˈeɪpɚz"
+          "ipa": "/aɪ fɛlt ɪm.ˈbɛ.ɹəst wɛn aɪ dɹɑpt ðə ˈpeɪ.pɚz/",
+          "ipa_original": "aɪ fˈɛlt ɛmbˈæɹəst wɛn aɪ dɹˈɑːpt ðə pˈeɪpɚz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_embarrassed_2",
           "sentence": "The mistake embarrassed the whole team.",
           "target": "embarrassed",
           "cefr": "B1",
-          "ipa": "ðə mɪstˈeɪk ɛmbˈæɹəst ðə hˈoʊl tˈiːm"
+          "ipa": "/ðə mɪ.ˈsteɪk ɪm.ˈbɛ.ɹəst ðə hoʊl tim/",
+          "ipa_original": "ðə mɪstˈeɪk ɛmbˈæɹəst ðə hˈoʊl tˈiːm",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɪmˈbærəst/",
+  "ipa_accent": "en-US"
 }

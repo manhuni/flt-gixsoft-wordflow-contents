@@ -20,10 +20,14 @@
           "id": "ex_life_12_02",
           "sentence": "At the market some vendors still prefer cash and coins to card payments.",
           "target": "cash and coins",
-          "ipa": "æt ðə mˈɑːɹkɪt sˌʌm vˈɛndɚz stˈɪl pɹɪfˈɜː kˈæʃ ænd kˈɔɪnz tə kˈɑːɹd pˈeɪmənts."
+          "ipa": "/ət ðə ˈmɑɹ.kət sʌm ˈvɛn.dɚz stɪl pɹə.ˈfɝ kæʃ ənd kɔɪnz tə kɑɹd ˈpeɪ.mənts/",
+          "ipa_original": "æt ðə mˈɑːɹkɪt sˌʌm vˈɛndɚz stˈɪl pɹɪfˈɜː kˈæʃ ænd kˈɔɪnz tə kˈɑːɹd pˈeɪmənts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈæʃ ænd kˈɔɪnz/"
+  "ipa": "/kæʃ ənd kɔɪnz/",
+  "ipa_original": "/kˈæʃ ænd kˈɔɪnz/",
+  "ipa_accent": "en-US"
 }

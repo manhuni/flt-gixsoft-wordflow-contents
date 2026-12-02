@@ -3,7 +3,7 @@
   "text": "patient",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈpeɪʃnt/",
+  "ipa": "/ˈpeɪ.ʃənt/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,16 +22,22 @@
           "sentence": "Please be patient, the doctor will call you soon.",
           "target": "patient",
           "cefr": "B1",
-          "ipa": "plˈiːz biː pˈeɪʃənt ðə dˈɑːktɚ wɪl kˈɔːl juː sˈuːn"
+          "ipa": "/pliz bi ˈpeɪ.ʃənt ðə ˈdɑk.tɚ wɪl kɔl ju sun/",
+          "ipa_original": "plˈiːz biː pˈeɪʃənt ðə dˈɑːktɚ wɪl kˈɔːl juː sˈuːn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_patient_2",
           "sentence": "She is patient with young children.",
           "target": "patient",
           "cefr": "B1",
-          "ipa": "ʃiː ɪz pˈeɪʃənt wɪð jˈʌŋ tʃˈɪldɹən"
+          "ipa": "/ʃi ɪz ˈpeɪ.ʃənt wɪð jʌŋ ˈtʃɪl.dɹən/",
+          "ipa_original": "ʃiː ɪz pˈeɪʃənt wɪð jˈʌŋ tʃˈɪldɹən",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈpeɪʃnt/",
+  "ipa_accent": "en-US"
 }

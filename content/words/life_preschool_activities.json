@@ -20,10 +20,14 @@
           "id": "ex_life_03_02",
           "sentence": "The schedule of preschool activities included painting, singing, and quiet reading.",
           "target": "preschool activities",
-          "ipa": "ðə skˈɛdʒuːl ʌv pɹˈiːskuːl æktˈɪvᵻɾiz ɪŋklˈuːdᵻd pˈeɪntɪŋ, sˈɪŋɪŋ, ænd kwˈaɪət ɹˈiːdɪŋ."
+          "ipa": "/ðə ˈskɛ.dʒʊl əv pɹi.ˈskul æk.ˈtɪ.və.tiz ˌɪn.ˈklu.dəd ˈpeɪn.tɪŋ ˈsɪŋ.ɪŋ ənd ˈkwaɪ.ət ˈɹi.dɪŋ/",
+          "ipa_original": "ðə skˈɛdʒuːl ʌv pɹˈiːskuːl æktˈɪvᵻɾiz ɪŋklˈuːdᵻd pˈeɪntɪŋ, sˈɪŋɪŋ, ænd kwˈaɪət ɹˈiːdɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈiːskuːl æktˈɪvᵻɾiz/"
+  "ipa": "/pɹi.ˈskul æk.ˈtɪ.və.tiz/",
+  "ipa_original": "/pɹˈiːskuːl æktˈɪvᵻɾiz/",
+  "ipa_accent": "en-US"
 }

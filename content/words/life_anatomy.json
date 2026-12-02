@@ -20,10 +20,14 @@
           "id": "ex_life_19_05",
           "sentence": "Understanding anatomy helped her identify the muscles shown in the illustration.",
           "target": "anatomy",
-          "ipa": "ˌʌndɚstˈændɪŋ ɐnˈæɾəmi hˈɛlpt hɜːɹ aɪdˈɛntᵻfˌaɪ ðə mˈʌsəlz ʃˈoʊn ɪnðɪ ˌɪləstɹˈeɪʃən."
+          "ipa": "/ˌʌn.dɚ.ˈstæn.dɪŋ ə.ˈnæ.tə.mi hɛlpt hɝ aɪ.ˈdɛn.tə.ˌfaɪ ðə ˈmʌ.səlz ʃoʊn ɪn ði ˌɪ.lə.ˈstɹeɪ.ʃən/",
+          "ipa_original": "ˌʌndɚstˈændɪŋ ɐnˈæɾəmi hˈɛlpt hɜːɹ aɪdˈɛntᵻfˌaɪ ðə mˈʌsəlz ʃˈoʊn ɪnðɪ ˌɪləstɹˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɐnˈæɾəmi/"
+  "ipa": "/ə.ˈnæ.tə.mi/",
+  "ipa_original": "/ɐnˈæɾəmi/",
+  "ipa_accent": "en-US"
 }

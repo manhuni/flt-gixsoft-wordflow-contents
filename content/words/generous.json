@@ -3,7 +3,7 @@
   "text": "generous",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈdʒɛnərəs/",
+  "ipa": "/ˈdʒɛ.nɚ.əs/",
   "forms": [
     "more generous",
     "most generous"
@@ -25,16 +25,22 @@
           "sentence": "He was generous and shared his lunch.",
           "target": "generous",
           "cefr": "B1",
-          "ipa": "hiː wʌz dʒˈɛnɚɹəs ænd ʃˈɛɹd hɪz lˈʌntʃ"
+          "ipa": "/hi wəz ˈdʒɛ.nɚ.əs ənd ʃɛɹd hɪz lʌntʃ/",
+          "ipa_original": "hiː wʌz dʒˈɛnɚɹəs ænd ʃˈɛɹd hɪz lˈʌntʃ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_generous_2",
           "sentence": "The offer was generous for a first job.",
           "target": "generous",
           "cefr": "B1",
-          "ipa": "ðɪ ˈɔfɚ wʌz dʒˈɛnɚɹəs fɚɹə fˈɜːst dʒˈɑːb"
+          "ipa": "/ði ˈɔ.fɚ wəz ˈdʒɛ.nɚ.əs fɚ ə fɝst dʒɑb/",
+          "ipa_original": "ðɪ ˈɔfɚ wʌz dʒˈɛnɚɹəs fɚɹə fˈɜːst dʒˈɑːb",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈdʒɛnərəs/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_17_15",
           "sentence": "Sort your digital files by year so you can find older records later.",
           "target": "digital files",
-          "ipa": "sˈɔːɹt jʊɹ dˈɪdʒɪɾəl fˈaɪlz baɪ jˈɪɹ sˌoʊ juː kæn fˈaɪnd ˈoʊldɚ ɹˈɛkɚdz lˈeɪɾɚ."
+          "ipa": "/sɔɹt jɔɹ ˈdɪ.dʒə.təl faɪlz baɪ jɪɹ soʊ ju kən faɪnd ˈoʊl.dɚ ɹə.ˈkɔɹdz ˈleɪ.tɚ/",
+          "ipa_original": "sˈɔːɹt jʊɹ dˈɪdʒɪɾəl fˈaɪlz baɪ jˈɪɹ sˌoʊ juː kæn fˈaɪnd ˈoʊldɚ ɹˈɛkɚdz lˈeɪɾɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɪdʒɪɾəl fˈaɪlz/"
+  "ipa": "/ˈdɪ.dʒə.təl faɪlz/",
+  "ipa_original": "/dˈɪdʒɪɾəl fˈaɪlz/",
+  "ipa_accent": "en-US"
 }

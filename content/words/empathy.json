@@ -22,24 +22,32 @@
           "sentence": "She listened with empathy when I described the problem.",
           "target": "empathy",
           "cefr": "B2",
-          "ipa": "ʃiː lˈɪsənd wɪð ˈɛmpəθi wɛn aɪ dᵻskɹˈaɪbd ðə pɹˈɑːbləm"
+          "ipa": "/ʃi ˈlɪ.sənd wɪð ˈɛm.pə.θi wɛn aɪ dɪ.ˈskɹaɪbd ðə ˈpɹɑ.bləm/",
+          "ipa_original": "ʃiː lˈɪsənd wɪð ˈɛmpəθi wɛn aɪ dᵻskɹˈaɪbd ðə pɹˈɑːbləm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_empathy_1_2",
           "sentence": "The exercise helps learners develop empathy.",
           "target": "empathy",
           "cefr": "B2",
-          "ipa": "ðɪ ˈɛksɚsˌaɪz hˈɛlps lˈɜːnɚz dɪvˈɛləp ˈɛmpəθi"
+          "ipa": "/ði ˈɛk.sɚ.ˌsaɪz hɛlps ˈlɝ.nɚz dɪ.ˈvɛ.ləp ˈɛm.pə.θi/",
+          "ipa_original": "ðɪ ˈɛksɚsˌaɪz hˈɛlps lˈɜːnɚz dɪvˈɛləp ˈɛmpəθi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_empathy_25",
           "sentence": "Conversation guide: Show empathy by letting the other person finish their story before offering a solution. You can ask what felt most difficult and check whether you understood their concern.\n\nIf they want help, ask what kind would be useful. They may want practical advice, or they may simply want someone to listen.",
           "target": "empathy",
           "cefr": "B2",
-          "ipa": "kɑːnvɚsˈeɪʃən ɡˈaɪd ʃˈoʊ ˈɛmpəθi baɪ lˈɛɾɪŋ ðɪ ˈʌðɚ pˈɜːsən fˈɪnɪʃ ðɛɹ stˈoːɹi bᵻfˌoːɹ ˈɔfɚɹɪŋ ɐ səlˈuːʃən juː kæn ˈæsk wʌt fˈɛlt mˈoʊst dˈɪfɪkəlt ænd tʃˈɛk wˈɛðɚ juː ˌʌndɚstˈʊd ðɛɹ kənsˈɜːn\n\nɪf ðeɪ wˈɔnt hˈɛlp ˈæsk wʌt kˈaɪnd wʊd biː jˈuːsfəl ðeɪ mˈeɪ wˈɔnt pɹˈæktɪkəl ɐdvˈaɪs ɔːɹ ðeɪ mˈeɪ sˈɪmpli wˈɔnt sˈʌmwʌn tə lˈɪsən"
+          "ipa": "/ˌkɑn.vɚ.ˈseɪ.ʃən ɡaɪd ʃoʊ ˈɛm.pə.θi baɪ ˈlɛ.tɪŋ ði ˈʌ.ðɚ ˈpɝ.sən ˈfɪ.nɪʃ ðɛɹ ˈstɔ.ɹi bɪ.ˈfɔɹ ˈɔ.fɚ.ɪŋ ə sə.ˈlu.ʃən ju kən æsk wʌt fɛlt moʊst ˈdɪ.fə.kəlt ənd tʃɛk ˈwɛ.ðɚ ju ˌʌn.dɚ.ˈstʊd ðɛɹ kən.ˈsɝn ɪf ðeɪ wɑnt hɛlp æsk wʌt kaɪnd wʊd bi ˈjus.fəl ðeɪ meɪ wɑnt ˈpɹæk.tə.kəl æd.ˈvaɪs ɔɹ ðeɪ meɪ ˈsɪm.pli wɑnt ˈsʌm.ˌwʌn tə ˈlɪ.sən/",
+          "ipa_original": "kɑːnvɚsˈeɪʃən ɡˈaɪd ʃˈoʊ ˈɛmpəθi baɪ lˈɛɾɪŋ ðɪ ˈʌðɚ pˈɜːsən fˈɪnɪʃ ðɛɹ stˈoːɹi bᵻfˌoːɹ ˈɔfɚɹɪŋ ɐ səlˈuːʃən juː kæn ˈæsk wʌt fˈɛlt mˈoʊst dˈɪfɪkəlt ænd tʃˈɛk wˈɛðɚ juː ˌʌndɚstˈʊd ðɛɹ kənsˈɜːn\n\nɪf ðeɪ wˈɔnt hˈɛlp ˈæsk wʌt kˈaɪnd wʊd biː jˈuːsfəl ðeɪ mˈeɪ wˈɔnt pɹˈæktɪkəl ɐdvˈaɪs ɔːɹ ðeɪ mˈeɪ sˈɪmpli wˈɔnt sˈʌmwʌn tə lˈɪsən",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɛmpəθi/"
+  "ipa": "/ˈɛm.pə.θi/",
+  "ipa_original": "/ˈɛmpəθi/",
+  "ipa_accent": "en-US"
 }

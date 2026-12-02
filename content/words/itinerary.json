@@ -3,7 +3,7 @@
   "text": "itinerary",
   "type": "WORD",
   "frequency": 350,
-  "ipa": "/aɪˈtɪnəreri/",
+  "ipa": "/aɪ.ˈtɪ.nɚ.ˌɛ.ɹi/",
   "forms": [
     "itineraries"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The travel agent sent us the itinerary.",
           "target": "itinerary",
           "cefr": "B2",
-          "ipa": "ðə tɹˈævəl ˈeɪdʒənt sˈɛnt ˌʌs ðɪ aɪtˈɪnɚɹˌɛɹi"
+          "ipa": "/ðə ˈtɹæ.vəl ˈeɪ.dʒənt sɛnt ʌs ði aɪ.ˈtɪ.nɚ.ˌɛ.ɹi/",
+          "ipa_original": "ðə tɹˈævəl ˈeɪdʒənt sˈɛnt ˌʌs ðɪ aɪtˈɪnɚɹˌɛɹi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_itinerary_2",
           "sentence": "Our itinerary has three stops in Italy.",
           "target": "itinerary",
           "cefr": "B2",
-          "ipa": "ˌaʊɚɹ aɪtˈɪnɚɹˌɛɹi hɐz θɹˈiː stˈɑːps ɪn ˈɪɾəli"
+          "ipa": "/ˈaʊ.ɚ aɪ.ˈtɪ.nɚ.ˌɛ.ɹi hæz θɹi stɑps ɪn ˈɪ.tə.li/",
+          "ipa_original": "ˌaʊɚɹ aɪtˈɪnɚɹˌɛɹi hɐz θɹˈiː stˈɑːps ɪn ˈɪɾəli",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/aɪˈtɪnəreri/",
+  "ipa_accent": "en-US"
 }

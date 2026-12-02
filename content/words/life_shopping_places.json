@@ -20,10 +20,14 @@
           "id": "ex_life_13_01",
           "sentence": "The class compared different shopping places, from street markets to department stores.",
           "target": "shopping places",
-          "ipa": "ðə klˈæs kəmpˈɛɹd dˈɪfɹənt ʃˈɑːpɪŋ plˈeɪsᵻz, fɹʌm stɹˈiːt mˈɑːɹkɪts tə dᵻpˈɑːɹtmənt stˈɔːɹz."
+          "ipa": "/ðə klæs kəm.ˈpɛɹd ˈdɪ.fɚ.ənt ˈʃɑ.pɪŋ ˈpleɪ.səz fɹʌm stɹit ˈmɑɹ.kəts tə dɪ.ˈpɑɹt.mənt stɔɹz/",
+          "ipa_original": "ðə klˈæs kəmpˈɛɹd dˈɪfɹənt ʃˈɑːpɪŋ plˈeɪsᵻz, fɹʌm stɹˈiːt mˈɑːɹkɪts tə dᵻpˈɑːɹtmənt stˈɔːɹz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ʃˈɑːpɪŋ plˈeɪsᵻz/"
+  "ipa": "/ˈʃɑ.pɪŋ ˈpleɪ.səz/",
+  "ipa_original": "/ʃˈɑːpɪŋ plˈeɪsᵻz/",
+  "ipa_accent": "en-US"
 }

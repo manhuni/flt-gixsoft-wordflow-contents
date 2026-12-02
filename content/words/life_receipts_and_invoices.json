@@ -20,10 +20,14 @@
           "id": "ex_life_13_13",
           "sentence": "She kept her receipts and invoices in a folder in case she needed to check a charge.",
           "target": "receipts and invoices",
-          "ipa": "ʃiː kˈɛpt hɜː ɹᵻsˈiːts ænd ˈɪnvɔɪsᵻz ɪn ɐ fˈoʊldɚɹ ɪn kˈeɪs ʃiː nˈiːdᵻd tə tʃˈɛk ɐ tʃˈɑːɹdʒ."
+          "ipa": "/ʃi kɛpt hɝ ɹɪ.ˈsits ənd ˈɪn.vɔɪ.sɪz ɪn ə ˈfoʊl.dɚ ɪn keɪs ʃi ˈni.dəd tə tʃɛk ə tʃɑɹdʒ/",
+          "ipa_original": "ʃiː kˈɛpt hɜː ɹᵻsˈiːts ænd ˈɪnvɔɪsᵻz ɪn ɐ fˈoʊldɚɹ ɪn kˈeɪs ʃiː nˈiːdᵻd tə tʃˈɛk ɐ tʃˈɑːɹdʒ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻsˈiːts ænd ˈɪnvɔɪsᵻz/"
+  "ipa": "/ɹɪ.ˈsits ənd ˈɪn.vɔɪ.sɪz/",
+  "ipa_original": "/ɹᵻsˈiːts ænd ˈɪnvɔɪsᵻz/",
+  "ipa_accent": "en-US"
 }

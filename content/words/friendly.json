@@ -3,7 +3,7 @@
   "text": "friendly",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/ˈfrɛndli/",
+  "ipa": "/ˈfɹɛnd.li/",
   "forms": [
     "friendlier",
     "friendliest"
@@ -25,16 +25,22 @@
           "sentence": "The people here are friendly to newcomers.",
           "target": "friendly",
           "cefr": "A2",
-          "ipa": "ðə pˈiːpəl hˈɪɹ ɑːɹ fɹˈɛndli tə nˈuːkʌmɚz"
+          "ipa": "/ðə ˈpi.pəl hiɹ ɑɹ ˈfɹɛnd.li tə ˈnu.ˌkʌ.mɚz/",
+          "ipa_original": "ðə pˈiːpəl hˈɪɹ ɑːɹ fɹˈɛndli tə nˈuːkʌmɚz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_friendly_2",
           "sentence": "She gave me a friendly smile.",
           "target": "friendly",
           "cefr": "A2",
-          "ipa": "ʃiː ɡˈeɪv mˌiː ɐ fɹˈɛndli smˈaɪl"
+          "ipa": "/ʃi ɡeɪv mi ə ˈfɹɛnd.li smaɪl/",
+          "ipa_original": "ʃiː ɡˈeɪv mˌiː ɐ fɹˈɛndli smˈaɪl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈfrɛndli/",
+  "ipa_accent": "en-US"
 }

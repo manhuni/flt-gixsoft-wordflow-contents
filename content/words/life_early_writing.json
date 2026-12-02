@@ -20,10 +20,14 @@
           "id": "ex_life_03_08",
           "sentence": "They started early writing by drawing lines and copying the letters in their names.",
           "target": "early writing",
-          "ipa": "ðeɪ stˈɑːɹɾᵻd ˈɜːli ɹˈaɪɾɪŋ baɪ dɹˈɔːɪŋ lˈaɪnz ænd kˈɑːpɪɪŋ ðə lˈɛɾɚz ɪn ðɛɹ nˈeɪmz."
+          "ipa": "/ðeɪ ˈstɑɹ.tɪd ˈɝ.li ˈɹaɪ.tɪŋ baɪ ˈdɹɔ.ɪŋ laɪnz ənd ˈkɑ.pi.ɪŋ ðə ˈlɛ.tɚz ɪn ðɛɹ neɪmz/",
+          "ipa_original": "ðeɪ stˈɑːɹɾᵻd ˈɜːli ɹˈaɪɾɪŋ baɪ dɹˈɔːɪŋ lˈaɪnz ænd kˈɑːpɪɪŋ ðə lˈɛɾɚz ɪn ðɛɹ nˈeɪmz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɜːli ɹˈaɪɾɪŋ/"
+  "ipa": "/ˈɝ.li ˈɹaɪ.tɪŋ/",
+  "ipa_original": "/ˈɜːli ɹˈaɪɾɪŋ/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "weather",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/ˈwɛðər/",
+  "ipa": "/ˈwɛ.ðɚ/",
   "forms": [],
   "topic_ids": [
     "topic_daily",
@@ -24,14 +24,18 @@
           "sentence": "The weather is warm and dry today.",
           "target": "weather",
           "cefr": "A2",
-          "ipa": "ðə wˈɛðɚɹ ɪz wˈɔːɹm ænd dɹˈaɪ tədˈeɪ"
+          "ipa": "/ðə ˈwɛ.ðɚ ɪz wɔɹm ənd dɹaɪ tə.ˈdeɪ/",
+          "ipa_original": "ðə wˈɛðɚɹ ɪz wˈɔːɹm ænd dɹˈaɪ tədˈeɪ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_weather_2",
           "sentence": "Bad weather stopped the flight for two hours.",
           "target": "weather",
           "cefr": "A2",
-          "ipa": "bˈæd wˈɛðɚ stˈɑːpt ðə flˈaɪt fɔːɹ tˈuː ˈaʊɚz"
+          "ipa": "/bæd ˈwɛ.ðɚ stɑpt ðə flaɪt fɚ tu ˈaʊ.ɚz/",
+          "ipa_original": "bˈæd wˈɛðɚ stˈɑːpt ðə flˈaɪt fɔːɹ tˈuː ˈaʊɚz",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -47,9 +51,13 @@
           "id": "ex_life_18_16",
           "sentence": "The weather changed quickly, so we ended the walk before the rain arrived.",
           "target": "weather",
-          "ipa": "ðə wˈɛðɚ tʃˈeɪndʒd kwˈɪkli, sˌoʊ wiː ˈɛndᵻd ðə wˈɔːk bᵻfˌɔːɹ ðə ɹˈeɪn ɚɹˈaɪvd."
+          "ipa": "/ðə ˈwɛ.ðɚ tʃeɪndʒd ˈkwɪ.kli soʊ wi ˈɛn.dəd ðə wɔk bɪ.ˈfɔɹ ðə ɹeɪn ɚ.ˈaɪvd/",
+          "ipa_original": "ðə wˈɛðɚ tʃˈeɪndʒd kwˈɪkli, sˌoʊ wiː ˈɛndᵻd ðə wˈɔːk bᵻfˌɔːɹ ðə ɹˈeɪn ɚɹˈaɪvd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈwɛðər/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "grocery",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈɡroʊsəri/",
+  "ipa": "/ˈɡɹoʊ.sɚ.i/",
   "forms": [
     "groceries"
   ],
@@ -24,16 +24,22 @@
           "sentence": "I do the grocery shopping on Saturdays.",
           "target": "grocery",
           "cefr": "B1",
-          "ipa": "aɪ dˈuː ðə ɡɹˈoʊsɚɹi ʃˈɑːpɪŋ ˌɔn sˈæɾɚdˌeɪz"
+          "ipa": "/aɪ du ðə ˈɡɹoʊ.sɚ.i ˈʃɑ.pɪŋ ɑn ˈsæ.tɚ.diz/",
+          "ipa_original": "aɪ dˈuː ðə ɡɹˈoʊsɚɹi ʃˈɑːpɪŋ ˌɔn sˈæɾɚdˌeɪz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_grocery_2",
           "sentence": "The groceries came home in two bags.",
           "target": "groceries",
           "cefr": "B1",
-          "ipa": "ðə ɡɹˈoʊsɚɹiz kˈeɪm hˈoʊm ɪn tˈuː bˈæɡz"
+          "ipa": "/ðə ˈɡɹoʊ.sɚ.iz keɪm hoʊm ɪn tu bæɡz/",
+          "ipa_original": "ðə ɡɹˈoʊsɚɹiz kˈeɪm hˈoʊm ɪn tˈuː bˈæɡz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɡroʊsəri/",
+  "ipa_accent": "en-US"
 }

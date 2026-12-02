@@ -20,10 +20,14 @@
           "id": "ex_life_19_02",
           "sentence": "In physics, we measured how far a ball rolled down different slopes.",
           "target": "physics",
-          "ipa": "ɪn fˈɪzɪks, wiː mˈɛʒɚd hˌaʊ fˈɑːɹ ɐ bˈɔːl ɹˈoʊld dˌaʊn dˈɪfɹənt slˈoʊps."
+          "ipa": "/ɪn ˈfɪ.zɪks wi ˈmɛ.ʒɚd haʊ fɑɹ ə bɔl ɹoʊld daʊn ˈdɪ.fɚ.ənt sloʊps/",
+          "ipa_original": "ɪn fˈɪzɪks, wiː mˈɛʒɚd hˌaʊ fˈɑːɹ ɐ bˈɔːl ɹˈoʊld dˌaʊn dˈɪfɹənt slˈoʊps.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɪzɪks/"
+  "ipa": "/ˈfɪ.zɪks/",
+  "ipa_original": "/fˈɪzɪks/",
+  "ipa_accent": "en-US"
 }

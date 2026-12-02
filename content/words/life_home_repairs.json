@@ -20,10 +20,14 @@
           "id": "ex_life_08_17",
           "sentence": "They asked a professional to estimate the cost of the home repairs.",
           "target": "home repairs",
-          "ipa": "ðeɪ ˈæskt ɐ pɹəfˈɛʃənəl tʊ ˈɛstᵻmˌeɪt ðə kˈɔst ʌvðə hˈoʊm ɹᵻpˈɛɹz."
+          "ipa": "/ðeɪ æskt ə pɹə.ˈfɛ.ʃə.nəl tə ˈɛ.stə.mət ðə kɑst əv ðə hoʊm ɹɪ.ˈpɛɹz/",
+          "ipa_original": "ðeɪ ˈæskt ɐ pɹəfˈɛʃənəl tʊ ˈɛstᵻmˌeɪt ðə kˈɔst ʌvðə hˈoʊm ɹᵻpˈɛɹz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈoʊm ɹᵻpˈɛɹz/"
+  "ipa": "/hoʊm ɹɪ.ˈpɛɹz/",
+  "ipa_original": "/hˈoʊm ɹᵻpˈɛɹz/",
+  "ipa_accent": "en-US"
 }

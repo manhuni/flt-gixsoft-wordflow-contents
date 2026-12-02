@@ -3,7 +3,7 @@
   "text": "negotiate",
   "type": "WORD",
   "frequency": 500,
-  "ipa": "/nɪˈɡoʊʃieɪt/",
+  "ipa": "/nə.ˈɡoʊ.ʃi.ˌeɪt/",
   "forms": [
     "negotiates",
     "negotiated",
@@ -26,16 +26,22 @@
           "sentence": "We negotiated a better price for the contract.",
           "target": "negotiated",
           "cefr": "B2",
-          "ipa": "wiː nᵻɡˈoʊʃɪˌeɪɾᵻd ɐ bˈɛɾɚ pɹˈaɪs fɚðə kˈɑːntɹækt"
+          "ipa": "/wi nə.ˈɡoʊ.ʃi.ˌeɪ.təd ə ˈbɛ.tɚ pɹaɪs fɚ ðə ˈkɑn.ˌtɹækt/",
+          "ipa_original": "wiː nᵻɡˈoʊʃɪˌeɪɾᵻd ɐ bˈɛɾɚ pɹˈaɪs fɚðə kˈɑːntɹækt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_negotiate_2",
           "sentence": "They are still negotiating with the landlord.",
           "target": "negotiating",
           "cefr": "B2",
-          "ipa": "ðeɪ ɑːɹ stˈɪl nᵻɡˈoʊʃɪˌeɪɾɪŋ wɪððə lˈændlɔːɹd"
+          "ipa": "/ðeɪ ɑɹ stɪl nɪ.ˈɡoʊ.ʃi.ˌeɪ.tɪŋ wɪð ðə ˈlænd.ˌlɔɹd/",
+          "ipa_original": "ðeɪ ɑːɹ stˈɪl nᵻɡˈoʊʃɪˌeɪɾɪŋ wɪððə lˈændlɔːɹd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/nɪˈɡoʊʃieɪt/",
+  "ipa_accent": "en-US"
 }

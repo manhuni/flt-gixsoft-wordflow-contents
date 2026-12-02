@@ -20,10 +20,14 @@
           "id": "ex_life_15_06",
           "sentence": "The safety report counted traffic violations such as speeding and failing to yield.",
           "target": "traffic violations",
-          "ipa": "ðə sˈeɪfti ɹᵻpˈɔːɹt kˈaʊntᵻd tɹˈæfɪk vaɪəlˈeɪʃənz sˈʌtʃ ɐz spˈiːdɪŋ ænd fˈeɪlɪŋ tə jˈiːld."
+          "ipa": "/ðə ˈseɪf.ti ɹi.ˈpɔɹt ˈkaʊn.tɪd ˈtɹæ.fɪk vaɪ.ə.ˈleɪ.ʃənz sʌtʃ æz ˈspi.dɪŋ ənd ˈfeɪ.lɪŋ tə jild/",
+          "ipa_original": "ðə sˈeɪfti ɹᵻpˈɔːɹt kˈaʊntᵻd tɹˈæfɪk vaɪəlˈeɪʃənz sˈʌtʃ ɐz spˈiːdɪŋ ænd fˈeɪlɪŋ tə jˈiːld.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈæfɪk vaɪəlˈeɪʃənz/"
+  "ipa": "/ˈtɹæ.fɪk vaɪ.ə.ˈleɪ.ʃənz/",
+  "ipa_original": "/tɹˈæfɪk vaɪəlˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

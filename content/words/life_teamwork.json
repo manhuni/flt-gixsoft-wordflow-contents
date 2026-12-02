@@ -20,10 +20,14 @@
           "id": "ex_life_11_16",
           "sentence": "Good teamwork helped the group solve the problem before the deadline.",
           "target": "teamwork",
-          "ipa": "ɡˈʊd tˈiːmwɜːk hˈɛlpt ðə ɡɹˈuːp sˈɑːlv ðə pɹˈɑːbləm bᵻfˌɔːɹ ðə dˈɛdlaɪn."
+          "ipa": "/ɡʊd ˈtim.ˌwɝk hɛlpt ðə ɡɹup sɑlv ðə ˈpɹɑ.bləm bɪ.ˈfɔɹ ðə ˈdɛd.ˌlaɪn/",
+          "ipa_original": "ɡˈʊd tˈiːmwɜːk hˈɛlpt ðə ɡɹˈuːp sˈɑːlv ðə pɹˈɑːbləm bᵻfˌɔːɹ ðə dˈɛdlaɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈiːmwɜːk/"
+  "ipa": "/ˈtim.ˌwɝk/",
+  "ipa_original": "/tˈiːmwɜːk/",
+  "ipa_accent": "en-US"
 }

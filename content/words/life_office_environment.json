@@ -20,10 +20,14 @@
           "id": "ex_life_11_11",
           "sentence": "The company changed its office environment by adding a quiet room and more shared desks.",
           "target": "office environment",
-          "ipa": "ðə kˈʌmpəni tʃˈeɪndʒd ɪts ˈɑːfɪs ɛnvˈaɪɹənmənt baɪ ˈædɪŋ ɐ kwˈaɪət ɹˈuːm ænd mˈɔːɹ ʃˈɛɹd dˈɛsks."
+          "ipa": "/ðə ˈkʌm.pə.ˌni tʃeɪndʒd ɪts ˈɔ.fɪs ɪn.ˈvaɪ.ɹən.mənt baɪ ˈæ.dɪŋ ə ˈkwaɪ.ət ɹum ənd mɔɹ ʃɛɹd dɛsks/",
+          "ipa_original": "ðə kˈʌmpəni tʃˈeɪndʒd ɪts ˈɑːfɪs ɛnvˈaɪɹənmənt baɪ ˈædɪŋ ɐ kwˈaɪət ɹˈuːm ænd mˈɔːɹ ʃˈɛɹd dˈɛsks.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːfɪs ɛnvˈaɪɹənmənt/"
+  "ipa": "/ˈɔ.fɪs ɪn.ˈvaɪ.ɹən.mənt/",
+  "ipa_original": "/ˈɑːfɪs ɛnvˈaɪɹənmənt/",
+  "ipa_accent": "en-US"
 }

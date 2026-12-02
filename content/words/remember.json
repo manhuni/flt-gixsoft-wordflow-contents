@@ -3,7 +3,7 @@
   "text": "remember",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/rɪˈmɛmbər/",
+  "ipa": "/ɹɪ.ˈmɛm.bɚ/",
   "forms": [
     "remembers",
     "remembered",
@@ -26,16 +26,22 @@
           "sentence": "Remember to lock the door.",
           "target": "Remember",
           "cefr": "A2",
-          "ipa": "ɹᵻmˈɛmbɚ tə lˈɑːk ðə dˈoːɹ"
+          "ipa": "/ɹɪ.ˈmɛm.bɚ tə lɑk ðə dɔɹ/",
+          "ipa_original": "ɹᵻmˈɛmbɚ tə lˈɑːk ðə dˈoːɹ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_remember_2",
           "sentence": "I still remember her first day at work.",
           "target": "remember",
           "cefr": "A2",
-          "ipa": "aɪ stˈɪl ɹᵻmˈɛmbɚ hɜː fˈɜːst dˈeɪ æt wˈɜːk"
+          "ipa": "/aɪ stɪl ɹɪ.ˈmɛm.bɚ hɝ fɝst deɪ ət wɝk/",
+          "ipa_original": "aɪ stˈɪl ɹᵻmˈɛmbɚ hɜː fˈɜːst dˈeɪ æt wˈɜːk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈmɛmbər/",
+  "ipa_accent": "en-US"
 }

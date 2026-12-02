@@ -20,10 +20,14 @@
           "id": "ex_life_05_13",
           "sentence": "The report on academic performance included attendance as well as grades.",
           "target": "academic performance",
-          "ipa": "ðə ɹᵻpˈɔːɹt ˌɔn ˌækədˈɛmɪk pɚfˈɔːɹməns ɪŋklˈuːdᵻd ɐtˈɛndəns æz wˈɛl æz ɡɹˈeɪdz."
+          "ipa": "/ðə ɹi.ˈpɔɹt ɑn ˌæ.kə.ˈdɛ.mɪk pɚ.ˈfɔɹ.məns ˌɪn.ˈklu.dəd ə.ˈtɛn.dəns æz wɛl æz ɡɹeɪdz/",
+          "ipa_original": "ðə ɹᵻpˈɔːɹt ˌɔn ˌækədˈɛmɪk pɚfˈɔːɹməns ɪŋklˈuːdᵻd ɐtˈɛndəns æz wˈɛl æz ɡɹˈeɪdz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌækədˈɛmɪk pɚfˈɔːɹməns/"
+  "ipa": "/ˌæ.kə.ˈdɛ.mɪk pɚ.ˈfɔɹ.məns/",
+  "ipa_original": "/ˌækədˈɛmɪk pɚfˈɔːɹməns/",
+  "ipa_accent": "en-US"
 }

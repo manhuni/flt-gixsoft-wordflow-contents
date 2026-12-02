@@ -3,7 +3,7 @@
   "text": "contract",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈkɑːntrækt/",
+  "ipa": "/ˈkɑn.ˌtɹækt/",
   "forms": [
     "contracts"
   ],
@@ -24,16 +24,22 @@
           "sentence": "Both sides signed the contract yesterday.",
           "target": "contract",
           "cefr": "B2",
-          "ipa": "bˈoʊθ sˈaɪdz sˈaɪnd ðə kˈɑːntɹækt jˈɛstɚdˌeɪ"
+          "ipa": "/boʊθ saɪdz saɪnd ðə ˈkɑn.ˌtɹækt ˈjɛ.stɚ.ˌdeɪ/",
+          "ipa_original": "bˈoʊθ sˈaɪdz sˈaɪnd ðə kˈɑːntɹækt jˈɛstɚdˌeɪ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_contract_2",
           "sentence": "Read the contract carefully before you sign it.",
           "target": "contract",
           "cefr": "B2",
-          "ipa": "ɹˈiːd ðə kˈɑːntɹækt kˈɛɹfəli bᵻfˌoːɹ juː sˈaɪn ɪt"
+          "ipa": "/ɹid ðə ˈkɑn.ˌtɹækt ˈkɛɹ.fə.li bɪ.ˈfɔɹ ju saɪn ɪt/",
+          "ipa_original": "ɹˈiːd ðə kˈɑːntɹækt kˈɛɹfəli bᵻfˌoːɹ juː sˈaɪn ɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈkɑːntrækt/",
+  "ipa_accent": "en-US"
 }

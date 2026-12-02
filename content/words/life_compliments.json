@@ -20,10 +20,14 @@
           "id": "ex_life_14_15",
           "sentence": "She gave specific compliments about the way her teammate organized the presentation.",
           "target": "compliments",
-          "ipa": "ʃiː ɡˈeɪv spəsˈɪfɪk kˈɑːmplɪmənts ɐbˌaʊt ðə wˈeɪ hɜː tˈiːmeɪt ˈɔːɹɡənˌaɪzd ðə pɹˌɛzəntˈeɪʃən."
+          "ipa": "/ʃi ɡeɪv spə.ˈsɪ.fɪk ˈkɑm.plə.mɛnts ə.ˈbaʊt ðə weɪ hɝ ˈti.ˌmeɪt ˈɔɹ.ɡə.ˌnaɪzd ðə ˌpɹɛ.zən.ˈteɪ.ʃən/",
+          "ipa_original": "ʃiː ɡˈeɪv spəsˈɪfɪk kˈɑːmplɪmənts ɐbˌaʊt ðə wˈeɪ hɜː tˈiːmeɪt ˈɔːɹɡənˌaɪzd ðə pɹˌɛzəntˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɑːmplɪmənts/"
+  "ipa": "/ˈkɑm.plə.mɛnts/",
+  "ipa_original": "/kˈɑːmplɪmənts/",
+  "ipa_accent": "en-US"
 }

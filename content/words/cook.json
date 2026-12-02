@@ -26,16 +26,22 @@
           "sentence": "We cook dinner together on Sundays.",
           "target": "cook",
           "cefr": "A2",
-          "ipa": "wiː kˈʊk dˈɪnɚ təɡˌɛðɚɹ ˌɔn sˈʌndeɪz"
+          "ipa": "/wi kʊk ˈdɪ.nɚ tə.ˈɡɛ.ðɚ ɑn ˈsʌn.ˌdeɪz/",
+          "ipa_original": "wiː kˈʊk dˈɪnɚ təɡˌɛðɚɹ ˌɔn sˈʌndeɪz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_cook_2",
           "sentence": "He cooked rice and vegetables for the family.",
           "target": "cooked",
           "cefr": "A2",
-          "ipa": "hiː kˈʊkt ɹˈaɪs ænd vˈɛdʒɪɾəbəlz fɚðə fˈæmɪli"
+          "ipa": "/hi kʊkt ɹaɪs ənd ˈvɛdʒ.tə.bəlz fɚ ðə ˈfæ.mə.li/",
+          "ipa_original": "hiː kˈʊkt ɹˈaɪs ænd vˈɛdʒɪɾəbəlz fɚðə fˈæmɪli",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/kʊk/",
+  "ipa_accent": "en-US"
 }

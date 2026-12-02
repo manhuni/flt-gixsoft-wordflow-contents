@@ -3,7 +3,7 @@
   "text": "thesis",
   "type": "WORD",
   "frequency": 450,
-  "ipa": "/ˈθiːsɪs/",
+  "ipa": "/ˈθi.səs/",
   "forms": [
     "theses"
   ],
@@ -24,16 +24,22 @@
           "sentence": "She is writing her thesis about the history of the city.",
           "target": "thesis",
           "cefr": "B2",
-          "ipa": "ʃiː ɪz ɹˈaɪɾɪŋ hɜː θˈiːsɪs ɐbˌaʊt ðə hˈɪstɚɹi ʌvðə sˈɪɾi"
+          "ipa": "/ʃi ɪz ˈɹaɪ.tɪŋ hɝ ˈθi.səs ə.ˈbaʊt ðə ˈhɪ.stɚ.i əv ðə ˈsɪ.ti/",
+          "ipa_original": "ʃiː ɪz ɹˈaɪɾɪŋ hɜː θˈiːsɪs ɐbˌaʊt ðə hˈɪstɚɹi ʌvðə sˈɪɾi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_thesis_2",
           "sentence": "A thesis is usually a long piece of academic writing.",
           "target": "thesis",
           "cefr": "B2",
-          "ipa": "ɐ θˈiːsɪs ɪz jˈuːʒuːəli ɐ lˈɔŋ pˈiːs ʌv ˌækədˈɛmɪk ɹˈaɪɾɪŋ"
+          "ipa": "/ə ˈθi.səs ɪz ˈju.ʒə.wə.li ə lɔŋ pis əv ˌæ.kə.ˈdɛ.mɪk ˈɹaɪ.tɪŋ/",
+          "ipa_original": "ɐ θˈiːsɪs ɪz jˈuːʒuːəli ɐ lˈɔŋ pˈiːs ʌv ˌækədˈɛmɪk ɹˈaɪɾɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈθiːsɪs/",
+  "ipa_accent": "en-US"
 }

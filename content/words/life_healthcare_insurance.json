@@ -20,10 +20,14 @@
           "id": "ex_life_10_30",
           "sentence": "She called to find out what her healthcare insurance would cover.",
           "target": "healthcare insurance",
-          "ipa": "ʃiː kˈɔːld tə fˈaɪnd ˈaʊt wʌt hɜː hˈɛlθkɛɹ ɪnʃˈʊɹɹəns wʊd kˈʌvɚ."
+          "ipa": "/ʃi kɔld tə faɪnd aʊt wʌt hɝ ˈhɛlθ.ˌkɛɹ ˌɪn.ˈʃʊ.ɹəns wʊd ˈkʌ.vɚ/",
+          "ipa_original": "ʃiː kˈɔːld tə fˈaɪnd ˈaʊt wʌt hɜː hˈɛlθkɛɹ ɪnʃˈʊɹɹəns wʊd kˈʌvɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈɛlθkɛɹ ɪnʃˈʊɹɹəns/"
+  "ipa": "/ˈhɛlθ.ˌkɛɹ ˌɪn.ˈʃʊ.ɹəns/",
+  "ipa_original": "/hˈɛlθkɛɹ ɪnʃˈʊɹɹəns/",
+  "ipa_accent": "en-US"
 }

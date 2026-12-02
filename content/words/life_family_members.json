@@ -20,10 +20,14 @@
           "id": "ex_life_07_01",
           "sentence": "At the reunion she used an old photo to introduce three family members she had never met.",
           "target": "family members",
-          "ipa": "æt ðə ɹˌiːjˈuːniən ʃiː jˈuːzd ɐn ˈoʊld fˈoʊɾoʊ tʊ ˌɪntɹədˈuːs θɹˈiː fˈæmɪli mˈɛmbɚz ʃiː hæd nˈɛvɚ mˈɛt."
+          "ipa": "/ət ðə ɹi.ˈu.njən ʃi juzd ən oʊld ˈfoʊ.ˌtoʊ tə ˌɪn.tɹə.ˈdus θɹi ˈfæ.mə.li ˈmɛm.bɚz ʃi hæd ˈnɛ.vɚ mɛt/",
+          "ipa_original": "æt ðə ɹˌiːjˈuːniən ʃiː jˈuːzd ɐn ˈoʊld fˈoʊɾoʊ tʊ ˌɪntɹədˈuːs θɹˈiː fˈæmɪli mˈɛmbɚz ʃiː hæd nˈɛvɚ mˈɛt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli mˈɛmbɚz/"
+  "ipa": "/ˈfæ.mə.li ˈmɛm.bɚz/",
+  "ipa_original": "/fˈæmɪli mˈɛmbɚz/",
+  "ipa_accent": "en-US"
 }

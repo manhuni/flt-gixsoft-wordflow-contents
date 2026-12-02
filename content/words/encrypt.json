@@ -22,17 +22,23 @@
           "sentence": "The app can encrypt files before sending them.",
           "target": "encrypt",
           "cefr": "B2",
-          "ipa": "ðɪ ˈæp kæn ɛŋkɹˈɪpt fˈaɪlz bᵻfˌoːɹ sˈɛndɪŋ ðˌɛm"
+          "ipa": "/ði æp kən ɛn.ˈkɹɪpt faɪlz bɪ.ˈfɔɹ ˈsɛn.dɪŋ ðɛm/",
+          "ipa_original": "ðɪ ˈæp kæn ɛŋkɹˈɪpt fˈaɪlz bᵻfˌoːɹ sˈɛndɪŋ ðˌɛm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_encrypt_1_2",
           "sentence": "Please encrypt the backup before storing it online.",
           "target": "encrypt",
           "cefr": "B2",
-          "ipa": "plˈiːz ɛŋkɹˈɪpt ðə bˈækʌp bᵻfˌoːɹ stˈoːɹɪŋ ɪɾ ˈɑːnlaɪn"
+          "ipa": "/pliz ɛn.ˈkɹɪpt ðə ˈbæ.ˌkʌp bɪ.ˈfɔɹ ˈstɔ.ɹɪŋ ɪt ˈɔn.ˌlaɪn/",
+          "ipa_original": "plˈiːz ɛŋkɹˈɪpt ðə bˈækʌp bᵻfˌoːɹ stˈoːɹɪŋ ɪɾ ˈɑːnlaɪn",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɛŋkɹˈɪpt/"
+  "ipa": "/ɛn.ˈkɹɪpt/",
+  "ipa_original": "/ɛŋkɹˈɪpt/",
+  "ipa_accent": "en-US"
 }

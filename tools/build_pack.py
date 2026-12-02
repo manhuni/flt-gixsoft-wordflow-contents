@@ -16,6 +16,23 @@ CREATE TABLE content_meta (
   value TEXT NOT NULL
 );
 
+CREATE TABLE ipa_validation (
+  id TEXT PRIMARY KEY,
+  word TEXT NOT NULL,
+  accent TEXT NOT NULL,
+  ipa TEXT NOT NULL,
+  original_ipa TEXT NOT NULL,
+  transcription_type TEXT NOT NULL,
+  validation_status TEXT NOT NULL,
+  validation_errors TEXT NOT NULL,
+  unicode_validation TEXT NOT NULL,
+  phoneme_validation TEXT NOT NULL,
+  reference_source TEXT,
+  reference_match_status TEXT NOT NULL,
+  validator_version TEXT NOT NULL,
+  validated_at TEXT NOT NULL
+);
+
 CREATE TABLE topic (
   id TEXT PRIMARY KEY,
   name TEXT NOT NULL
@@ -259,6 +276,16 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
         list(meta.items()),
     )
 
+    cursor.executemany(
+        """INSERT INTO ipa_validation VALUES (
+        :id, :word, :accent, :ipa, :original_ipa, :transcription_type,
+        :validation_status, :validation_errors, :unicode_validation, :phoneme_validation,
+        :reference_source, :reference_match_status, :validator_version, :validated_at
+        )""",
+        ({**entry, "validation_errors": json.dumps(entry["validation_errors"], ensure_ascii=False)}
+         for entry in corpus.get("ipa_validation", [])),
+    )
+
     for topic in corpus.get("topics", []):
         cursor.execute(
             "INSERT INTO topic (id, name) VALUES (?, ?)",
@@ -319,6 +346,10 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
         sentence = example["sentence"]
         target = example.get("target") or ""
         start, end = code_points(sentence, target)
+        ipa = example.get("ipa")
+        # Released clients already add phonemic slashes to the example display.
+        if ipa and ipa.startswith("/") and ipa.endswith("/"):
+            ipa = ipa[1:-1]
         cursor.execute(
             "INSERT INTO example (id, sense_id, sentence, target_start, target_end, cefr, ipa) "
             "VALUES (?, ?, ?, ?, ?, ?, ?)",
@@ -329,7 +360,7 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
                 start,
                 end,
                 example.get("cefr"),
-                example.get("ipa"),
+                ipa,
             ),
         )
 

@@ -23,17 +23,23 @@
           "sentence": "Finishing the first chapter was a milestone for the team.",
           "target": "milestone",
           "cefr": "B2",
-          "ipa": "fˈɪnɪʃɪŋ ðə fˈɜːst tʃˈæptɚ wʌzɐ mˈaɪlstoʊn fɚðə tˈiːm"
+          "ipa": "/ˈfɪ.nɪ.ʃɪŋ ðə fɝst ˈtʃæp.tɚ wəz ə ˈmaɪl.ˌstoʊn fɚ ðə tim/",
+          "ipa_original": "fˈɪnɪʃɪŋ ðə fˈɜːst tʃˈæptɚ wʌzɐ mˈaɪlstoʊn fɚðə tˈiːm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_milestone_1_2",
           "sentence": "The next milestone is a working prototype.",
           "target": "milestone",
           "cefr": "B2",
-          "ipa": "ðə nˈɛkst mˈaɪlstoʊn ɪz ɐ wˈɜːkɪŋ pɹˈoʊɾoʊtˌaɪp"
+          "ipa": "/ðə nɛkst ˈmaɪl.ˌstoʊn ɪz ə ˈwɝ.kɪŋ ˈpɹoʊ.tə.ˌtaɪp/",
+          "ipa_original": "ðə nˈɛkst mˈaɪlstoʊn ɪz ɐ wˈɜːkɪŋ pɹˈoʊɾoʊtˌaɪp",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈaɪlstoʊn/"
+  "ipa": "/ˈmaɪl.ˌstoʊn/",
+  "ipa_original": "/mˈaɪlstoʊn/",
+  "ipa_accent": "en-US"
 }

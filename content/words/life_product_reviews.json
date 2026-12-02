@@ -20,16 +20,22 @@
           "id": "ex_life_13_21",
           "sentence": "She read several product reviews to see what buyers thought of the camera.",
           "target": "product reviews",
-          "ipa": "ʃiː ɹˈiːd sˈɛvɹəl pɹˈɑːdʌkt ɹᵻvjˈuːz tə sˈiː wʌt bˈaɪɚz θˈɔːt ʌvðə kˈæmɹə."
+          "ipa": "/ʃi ɹɛd ˈsɛv.ɹəl ˈpɹɑ.dəkt ɹi.ˈvjuz tə si wʌt ˈbaɪ.ɚz θɔt əv ðə ˈkæ.mɚ.ə/",
+          "ipa_original": "ʃiː ɹˈiːd sˈɛvɹəl pɹˈɑːdʌkt ɹᵻvjˈuːz tə sˈiː wʌt bˈaɪɚz θˈɔːt ʌvðə kˈæmɹə.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_13_reading",
           "sentence": "We compared several product reviews for the same backpack. Comments about the stitching were more useful to us than the average rating because we planned to carry it every day. We also checked whether the reviewers had used the bag for more than a weekend.",
           "target": "product reviews",
-          "ipa": "wiː kəmpˈɛɹd sˈɛvɹəl pɹˈɑːdʌkt ɹᵻvjˈuːz fɚðə sˈeɪm bˈækpæk. kˈɑːmɛnts ɐbˌaʊt ðə stˈɪtʃɪŋ wɜː mˈɔːɹ jˈuːsfəl tʊ ˌʌs ðɐn ðɪ ˈævɹɪdʒ ɹˈeɪɾɪŋ bɪkˈʌz wiː plˈænd tə kˈæɹi ɪɾ ˈɛvɹi dˈeɪ. wiː ˈɔːlsoʊ tʃˈɛkt wˈɛðɚ ðə ɹᵻvjˈuːɚz hæd jˈuːzd ðə bˈæɡ fɔːɹ mˈɔːɹ ðˌænə wˈiːkɛnd."
+          "ipa": "/wi kəm.ˈpɛɹd ˈsɛv.ɹəl ˈpɹɑ.dəkt ɹi.ˈvjuz fɚ ðə seɪm ˈbæk.ˌpæk ˈkɑ.mɛnts ə.ˈbaʊt ðə ˈstɪ.tʃɪŋ wɝ mɔɹ ˈjus.fəl tə ʌs ðæn ði ˈæ.vɚ.ɪdʒ ˈɹeɪ.tɪŋ bɪ.ˈkɔz wi plænd tə ˈkæ.ɹi ɪt ˈɛ.vɚ.i deɪ wi ˈɔl.soʊ tʃɛkt ˈwɛ.ðɚ ðə ɹi.ˈvju.ɚz hæd juzd ðə bæɡ fɚ mɔɹ ðæn ə ˈwi.ˌkɛnd/",
+          "ipa_original": "wiː kəmpˈɛɹd sˈɛvɹəl pɹˈɑːdʌkt ɹᵻvjˈuːz fɚðə sˈeɪm bˈækpæk. kˈɑːmɛnts ɐbˌaʊt ðə stˈɪtʃɪŋ wɜː mˈɔːɹ jˈuːsfəl tʊ ˌʌs ðɐn ðɪ ˈævɹɪdʒ ɹˈeɪɾɪŋ bɪkˈʌz wiː plˈænd tə kˈæɹi ɪɾ ˈɛvɹi dˈeɪ. wiː ˈɔːlsoʊ tʃˈɛkt wˈɛðɚ ðə ɹᵻvjˈuːɚz hæd jˈuːzd ðə bˈæɡ fɔːɹ mˈɔːɹ ðˌænə wˈiːkɛnd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈɑːdʌkt ɹᵻvjˈuːz/"
+  "ipa": "/ˈpɹɑ.dəkt ɹi.ˈvjuz/",
+  "ipa_original": "/pɹˈɑːdʌkt ɹᵻvjˈuːz/",
+  "ipa_accent": "en-US"
 }

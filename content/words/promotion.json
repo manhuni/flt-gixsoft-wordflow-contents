@@ -3,7 +3,7 @@
   "text": "promotion",
   "type": "WORD",
   "frequency": 550,
-  "ipa": "/prəˈmoʊʃn/",
+  "ipa": "/pɹə.ˈmoʊ.ʃən/",
   "forms": [
     "promotions"
   ],
@@ -24,16 +24,22 @@
           "sentence": "She got a promotion and a bigger team.",
           "target": "promotion",
           "cefr": "B2",
-          "ipa": "ʃiː ɡɑːt ɐ pɹəmˈoʊʃən ænd ɐ bˈɪɡɚ tˈiːm"
+          "ipa": "/ʃi ɡɑt ə pɹə.ˈmoʊ.ʃən ənd ə ˈbɪ.ɡɚ tim/",
+          "ipa_original": "ʃiː ɡɑːt ɐ pɹəmˈoʊʃən ænd ɐ bˈɪɡɚ tˈiːm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_promotion_2",
           "sentence": "The promotion came with more responsibility.",
           "target": "promotion",
           "cefr": "B2",
-          "ipa": "ðə pɹəmˈoʊʃən kˈeɪm wɪð mˈoːɹ ɹᵻspˌɑːnsəbˈɪlᵻɾi"
+          "ipa": "/ðə pɹə.ˈmoʊ.ʃən keɪm wɪð mɔɹ ɹi.ˌspɑn.sə.ˈbɪ.lə.ti/",
+          "ipa_original": "ðə pɹəmˈoʊʃən kˈeɪm wɪð mˈoːɹ ɹᵻspˌɑːnsəbˈɪlᵻɾi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/prəˈmoʊʃn/",
+  "ipa_accent": "en-US"
 }

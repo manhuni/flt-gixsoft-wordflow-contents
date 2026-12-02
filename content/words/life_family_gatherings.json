@@ -20,16 +20,22 @@
           "id": "ex_life_07_04",
           "sentence": "The cousins plan their family gatherings around a date when most people can travel.",
           "target": "family gatherings",
-          "ipa": "ðə kˈʌzənz plˈæn ðɛɹ fˈæmɪli ɡˈæðɚɹɪŋz ɚɹˈaʊnd ɐ dˈeɪt wɛn mˈoʊst pˈiːpəl kæn tɹˈævəl."
+          "ipa": "/ðə ˈkʌ.zənz plæn ðɛɹ ˈfæ.mə.li ˈɡæ.ðɚ.ɪŋz ɚ.ˈaʊnd ə deɪt wɛn moʊst ˈpi.pəl kən ˈtɹæ.vəl/",
+          "ipa_original": "ðə kˈʌzənz plˈæn ðɛɹ fˈæmɪli ɡˈæðɚɹɪŋz ɚɹˈaʊnd ɐ dˈeɪt wɛn mˈoʊst pˈiːpəl kæn tɹˈævəl.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_07_reading",
           "sentence": "Our family gatherings used to happen at the oldest aunt's house. When she moved to a smaller apartment, we began taking turns hosting. The location changed, but we kept the habit of asking someone new to tell the first story.",
           "target": "family gatherings",
-          "ipa": "ˌaʊɚ fˈæmɪli ɡˈæðɚɹɪŋz jˈuːzd tə hˈæpən æt ðɪ ˈoʊldɪst ˈænts hˈaʊs. wˌɛn ʃiː mˈuːvd tʊ ɐ smˈɔːlɚɹ ɐpˈɑːɹtmənt, wiː bɪɡˈæn tˈeɪkɪŋ tˈɜːnz hˈoʊstɪŋ. ðə loʊkˈeɪʃən tʃˈeɪndʒd, bˌʌt wiː kˈɛpt ðə hˈæbɪt ʌv ˈæskɪŋ sˈʌmwʌn nˈuː tə tˈɛl ðə fˈɜːst stˈɔːɹi."
+          "ipa": "/ˈaʊ.ɚ ˈfæ.mə.li ˈɡæ.ðɚ.ɪŋz juzd tə ˈhæ.pən ət ði ˈoʊl.dəst ænts haʊs wɛn ʃi muvd tə ə ˈsmɔ.lɚ ə.ˈpɑɹt.mənt wi bɪ.ˈɡæn ˈteɪ.kɪŋ tɝnz ˈhoʊ.stɪŋ ðə loʊ.ˈkeɪ.ʃən tʃeɪndʒd bʌt wi kɛpt ðə ˈhæ.bət əv ˈæ.skɪŋ ˈsʌm.ˌwʌn nu tə tɛl ðə fɝst ˈstɔ.ɹi/",
+          "ipa_original": "ˌaʊɚ fˈæmɪli ɡˈæðɚɹɪŋz jˈuːzd tə hˈæpən æt ðɪ ˈoʊldɪst ˈænts hˈaʊs. wˌɛn ʃiː mˈuːvd tʊ ɐ smˈɔːlɚɹ ɐpˈɑːɹtmənt, wiː bɪɡˈæn tˈeɪkɪŋ tˈɜːnz hˈoʊstɪŋ. ðə loʊkˈeɪʃən tʃˈeɪndʒd, bˌʌt wiː kˈɛpt ðə hˈæbɪt ʌv ˈæskɪŋ sˈʌmwʌn nˈuː tə tˈɛl ðə fˈɜːst stˈɔːɹi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli ɡˈæðɚɹɪŋz/"
+  "ipa": "/ˈfæ.mə.li ˈɡæ.ðɚ.ɪŋz/",
+  "ipa_original": "/fˈæmɪli ɡˈæðɚɹɪŋz/",
+  "ipa_accent": "en-US"
 }

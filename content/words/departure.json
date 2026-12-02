@@ -3,7 +3,7 @@
   "text": "departure",
   "type": "WORD",
   "frequency": 550,
-  "ipa": "/dɪˈpɑːrtʃər/",
+  "ipa": "/dɪ.ˈpɑɹ.tʃɚ/",
   "forms": [
     "departures"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The departure time is printed on the ticket.",
           "target": "departure",
           "cefr": "B1",
-          "ipa": "ðə dᵻpˈɑːɹtʃɚ tˈaɪm ɪz pɹˈɪntᵻd ɔnðə tˈɪkɪt"
+          "ipa": "/ðə dɪ.ˈpɑɹ.tʃɚ taɪm ɪz ˈpɹɪn.tɪd ɑn ðə ˈtɪ.kət/",
+          "ipa_original": "ðə dᵻpˈɑːɹtʃɚ tˈaɪm ɪz pɹˈɪntᵻd ɔnðə tˈɪkɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_departure_2",
           "sentence": "We left early because of the departure time.",
           "target": "departure",
           "cefr": "B1",
-          "ipa": "wiː lˈɛft ˈɜːli bɪkˈʌz ʌvðə dᵻpˈɑːɹtʃɚ tˈaɪm"
+          "ipa": "/wi lɛft ˈɝ.li bɪ.ˈkɔz əv ðə dɪ.ˈpɑɹ.tʃɚ taɪm/",
+          "ipa_original": "wiː lˈɛft ˈɜːli bɪkˈʌz ʌvðə dᵻpˈɑːɹtʃɚ tˈaɪm",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/dɪˈpɑːrtʃər/",
+  "ipa_accent": "en-US"
 }

@@ -27,16 +27,22 @@
           "sentence": "I bought bread and milk on the way home.",
           "target": "bought",
           "cefr": "A2",
-          "ipa": "aɪ bˈɔːt bɹˈɛd ænd mˈɪlk ɔnðə wˈeɪ hˈoʊm"
+          "ipa": "/aɪ bɑt bɹɛd ənd mɪlk ɑn ðə weɪ hoʊm/",
+          "ipa_original": "aɪ bˈɔːt bɹˈɛd ænd mˈɪlk ɔnðə wˈeɪ hˈoʊm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_buy_2",
           "sentence": "Where did you buy that chair?",
           "target": "buy",
           "cefr": "A2",
-          "ipa": "wˌɛɹ dˈɪd juː bˈaɪ ðæt tʃˈɛɹ"
+          "ipa": "/wɛɹ dɪd ju baɪ ðæt tʃɛɹ/",
+          "ipa_original": "wˌɛɹ dˈɪd juː bˈaɪ ðæt tʃˈɛɹ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/baɪ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_11_14",
           "sentence": "During their presentations, the speakers used one chart to explain each result.",
           "target": "presentations",
-          "ipa": "dˈʊɹɹɪŋ ðɛɹ pɹˌɛzəntˈeɪʃənz, ðə spˈiːkɚz jˈuːzd wˈʌn tʃˈɑːɹt tʊ ɛksplˈeɪn ˈiːtʃ ɹɪzˈʌlt."
+          "ipa": "/ˈdʊ.ɹɪŋ ðɛɹ ˌpɹɛ.zən.ˈteɪ.ʃənz ðə ˈspi.kɚz juzd wʌn tʃɑɹt tə ɪk.ˈspleɪn itʃ ɹɪ.ˈzʌlt/",
+          "ipa_original": "dˈʊɹɹɪŋ ðɛɹ pɹˌɛzəntˈeɪʃənz, ðə spˈiːkɚz jˈuːzd wˈʌn tʃˈɑːɹt tʊ ɛksplˈeɪn ˈiːtʃ ɹɪzˈʌlt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˌɛzəntˈeɪʃənz/"
+  "ipa": "/ˌpɹɛ.zən.ˈteɪ.ʃənz/",
+  "ipa_original": "/pɹˌɛzəntˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

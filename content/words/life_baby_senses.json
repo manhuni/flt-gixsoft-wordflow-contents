@@ -20,10 +20,14 @@
           "id": "ex_life_01_06",
           "sentence": "Voices, gentle touch, and changing light give baby senses different things to notice.",
           "target": "baby senses",
-          "ipa": "vˈɔɪsᵻz, dʒˈɛntəl tˈʌtʃ, ænd tʃˈeɪndʒɪŋ lˈaɪt ɡˈɪv bˈeɪbi sˈɛnsᵻz dˈɪfɹənt θˈɪŋz tə nˈoʊɾɪs."
+          "ipa": "/ˈvɔɪ.səz ˈdʒɛn.təl tʌtʃ ənd ˈtʃeɪn.dʒɪŋ laɪt ɡɪv ˈbeɪ.bi ˈsɛn.sɪz ˈdɪ.fɚ.ənt θɪŋz tə ˈnoʊ.təs/",
+          "ipa_original": "vˈɔɪsᵻz, dʒˈɛntəl tˈʌtʃ, ænd tʃˈeɪndʒɪŋ lˈaɪt ɡˈɪv bˈeɪbi sˈɛnsᵻz dˈɪfɹənt θˈɪŋz tə nˈoʊɾɪs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi sˈɛnsᵻz/"
+  "ipa": "/ˈbeɪ.bi ˈsɛn.sɪz/",
+  "ipa_original": "/bˈeɪbi sˈɛnsᵻz/",
+  "ipa_accent": "en-US"
 }

@@ -21,16 +21,22 @@
           "id": "ex_life_05_02",
           "sentence": "The article describes physical changes such as getting taller and developing a deeper voice.",
           "target": "physical changes",
-          "ipa": "ðɪ ˈɑːɹɾɪkəl dᵻskɹˈaɪbz fˈɪzɪkəl tʃˈeɪndʒᵻz sˈʌtʃ ɐz ɡˌɛɾɪŋ tˈɔːlɚ ænd dɪvˈɛləpɪŋ ɐ dˈiːpɚ vˈɔɪs."
+          "ipa": "/ði ˈɑɹ.tə.kəl dɪ.ˈskɹaɪbz ˈfɪ.zɪ.kəl ˈtʃeɪn.dʒəz sʌtʃ æz ˈɡɛ.tɪŋ ˈtɔ.lɚ ənd dɪ.ˈvɛ.lə.pɪŋ ə ˈdi.pɚ vɔɪs/",
+          "ipa_original": "ðɪ ˈɑːɹɾɪkəl dᵻskɹˈaɪbz fˈɪzɪkəl tʃˈeɪndʒᵻz sˈʌtʃ ɐz ɡˌɛɾɪŋ tˈɔːlɚ ænd dɪvˈɛləpɪŋ ɐ dˈiːpɚ vˈɔɪs.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_25_02",
           "sentence": "Some physical changes develop gradually and become more noticeable over time.",
           "target": "physical changes",
-          "ipa": "sˌʌm fˈɪzɪkəl tʃˈeɪndʒᵻz dɪvˈɛləp ɡɹˈædʒuːəli ænd bɪkˌʌm mˈɔːɹ nˈoʊɾɪsəbəl ˌoʊvɚ tˈaɪm."
+          "ipa": "/sʌm ˈfɪ.zɪ.kəl ˈtʃeɪn.dʒəz dɪ.ˈvɛ.ləp ˈɡɹæ.dʒu.ə.li ənd bɪ.ˈkʌm mɔɹ ˈnoʊ.tə.sə.bəl ˈoʊ.vɚ taɪm/",
+          "ipa_original": "sˌʌm fˈɪzɪkəl tʃˈeɪndʒᵻz dɪvˈɛləp ɡɹˈædʒuːəli ænd bɪkˌʌm mˈɔːɹ nˈoʊɾɪsəbəl ˌoʊvɚ tˈaɪm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɪzɪkəl tʃˈeɪndʒᵻz/"
+  "ipa": "/ˈfɪ.zɪ.kəl ˈtʃeɪn.dʒəz/",
+  "ipa_original": "/fˈɪzɪkəl tʃˈeɪndʒᵻz/",
+  "ipa_accent": "en-US"
 }

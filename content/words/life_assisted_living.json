@@ -20,16 +20,22 @@
           "id": "ex_life_25_13",
           "sentence": "They considered assisted living because he wanted his own room and help with meals.",
           "target": "assisted living",
-          "ipa": "ðeɪ kənsˈɪdɚd ɐsˈɪstᵻd lˈɪvɪŋ bɪkˈʌz hiː wˈɔntᵻd hɪz ˈoʊn ɹˈuːm ænd hˈɛlp wɪð mˈiːlz."
+          "ipa": "/ðeɪ kən.ˈsɪ.dɚd ə.ˈsɪ.stɪd ˈlɪ.vɪŋ bɪ.ˈkɔz hi ˈwɔn.tɪd hɪz oʊn ɹum ənd hɛlp wɪð milz/",
+          "ipa_original": "ðeɪ kənsˈɪdɚd ɐsˈɪstᵻd lˈɪvɪŋ bɪkˈʌz hiː wˈɔntᵻd hɪz ˈoʊn ɹˈuːm ænd hˈɛlp wɪð mˈiːlz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_25_reading",
           "sentence": "When the family began discussing assisted living, Sam asked his grandfather which routines mattered most to him. His grandfather wanted to keep making his own breakfast even if he accepted help with laundry. That distinction gave the family a clearer idea of what kind of housing to look for.",
           "target": "assisted living",
-          "ipa": "wˌɛn ðə fˈæmɪli bɪɡˈæn dɪskˈʌsɪŋ ɐsˈɪstᵻd lˈɪvɪŋ, sˈæm ˈæskt hɪz ɡɹˈændfɑːðɚ wˌɪtʃ ɹuːtˈiːnz mˈæɾɚd mˈoʊst tə hˌɪm. hɪz ɡɹˈændfɑːðɚ wˈɔntᵻd tə kˈiːp mˌeɪkɪŋ hɪz ˈoʊn bɹˈɛkfəst ˈiːvən ɪf hiː ɐksˈɛptᵻd hˈɛlp wɪð lˈɔːndɹi. ðæt dɪstˈɪŋkʃən ɡˈeɪv ðə fˈæmɪli ɐ klˈɪɹɚɹ aɪdˈiə ʌv wʌt kˈaɪnd ʌv hˈaʊzɪŋ tə lˈʊk fɔːɹ."
+          "ipa": "/wɛn ðə ˈfæ.mə.li bɪ.ˈɡæn dɪ.ˈskʌ.sɪŋ ə.ˈsɪ.stɪd ˈlɪ.vɪŋ sæm æskt hɪz ˈɡɹænd.ˌfɑ.ðɚ wɪtʃ ɹu.ˈtinz ˈmæ.tɚd moʊst tə hɪm hɪz ˈɡɹænd.ˌfɑ.ðɚ ˈwɔn.tɪd tə kip ˈmeɪ.kɪŋ hɪz oʊn ˈbɹɛk.fəst ˈi.vɪn ɪf hi æk.ˈsɛp.tɪd hɛlp wɪð ˈlɔn.dɹi ðæt dɪ.ˈstɪŋk.ʃən ɡeɪv ðə ˈfæ.mə.li ə ˈklɪ.ɹɚ aɪ.ˈdi.ə əv wʌt kaɪnd əv ˈhaʊ.zɪŋ tə lʊk fɚ/",
+          "ipa_original": "wˌɛn ðə fˈæmɪli bɪɡˈæn dɪskˈʌsɪŋ ɐsˈɪstᵻd lˈɪvɪŋ, sˈæm ˈæskt hɪz ɡɹˈændfɑːðɚ wˌɪtʃ ɹuːtˈiːnz mˈæɾɚd mˈoʊst tə hˌɪm. hɪz ɡɹˈændfɑːðɚ wˈɔntᵻd tə kˈiːp mˌeɪkɪŋ hɪz ˈoʊn bɹˈɛkfəst ˈiːvən ɪf hiː ɐksˈɛptᵻd hˈɛlp wɪð lˈɔːndɹi. ðæt dɪstˈɪŋkʃən ɡˈeɪv ðə fˈæmɪli ɐ klˈɪɹɚɹ aɪdˈiə ʌv wʌt kˈaɪnd ʌv hˈaʊzɪŋ tə lˈʊk fɔːɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɐsˈɪstᵻd lˈɪvɪŋ/"
+  "ipa": "/ə.ˈsɪ.stɪd ˈlɪ.vɪŋ/",
+  "ipa_original": "/ɐsˈɪstᵻd lˈɪvɪŋ/",
+  "ipa_accent": "en-US"
 }

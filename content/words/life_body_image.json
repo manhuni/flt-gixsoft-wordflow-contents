@@ -20,10 +20,14 @@
           "id": "ex_life_05_08",
           "sentence": "They discussed how edited photos might affect body image.",
           "target": "body image",
-          "ipa": "ðeɪ dɪskˈʌst hˌaʊ ˈɛdɪɾᵻd fˈoʊɾoʊz mˌaɪt ɐfˈɛkt bˈɑːdi ˈɪmɪdʒ."
+          "ipa": "/ðeɪ dɪ.ˈskʌst haʊ ˈɛ.də.təd ˈfoʊ.ˌtoʊz maɪt ə.ˈfɛkt ˈbɑ.di ˈɪ.mədʒ/",
+          "ipa_original": "ðeɪ dɪskˈʌst hˌaʊ ˈɛdɪɾᵻd fˈoʊɾoʊz mˌaɪt ɐfˈɛkt bˈɑːdi ˈɪmɪdʒ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈɑːdi ˈɪmɪdʒ/"
+  "ipa": "/ˈbɑ.di ˈɪ.mədʒ/",
+  "ipa_original": "/bˈɑːdi ˈɪmɪdʒ/",
+  "ipa_accent": "en-US"
 }

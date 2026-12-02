@@ -20,10 +20,14 @@
           "id": "ex_life_18_24",
           "sentence": "The region is studying how climate change will affect the timing of its rainfall.",
           "target": "climate change",
-          "ipa": "ðə ɹˈiːdʒən ɪz stˈʌdiɪŋ hˌaʊ klˈaɪmət tʃˈeɪndʒ wɪl ɐfˈɛkt ðə tˈaɪmɪŋ ʌv ɪts ɹˈeɪnfɔːl."
+          "ipa": "/ðə ˈɹi.dʒən ɪz ˈstʌ.di.ɪŋ haʊ ˈklaɪ.mət tʃeɪndʒ wɪl ə.ˈfɛkt ðə ˈtaɪ.mɪŋ əv ɪts ˈɹeɪn.ˌfɔl/",
+          "ipa_original": "ðə ɹˈiːdʒən ɪz stˈʌdiɪŋ hˌaʊ klˈaɪmət tʃˈeɪndʒ wɪl ɐfˈɛkt ðə tˈaɪmɪŋ ʌv ɪts ɹˈeɪnfɔːl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/klˈaɪmət tʃˈeɪndʒ/"
+  "ipa": "/ˈklaɪ.mət tʃeɪndʒ/",
+  "ipa_original": "/klˈaɪmət tʃˈeɪndʒ/",
+  "ipa_accent": "en-US"
 }

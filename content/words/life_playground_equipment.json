@@ -20,10 +20,14 @@
           "id": "ex_life_03_15",
           "sentence": "The new playground equipment included a small slide and two swings.",
           "target": "playground equipment",
-          "ipa": "ðə nˈuː plˈeɪɡɹaʊnd ɪkwˈɪpmənt ɪŋklˈuːdᵻd ɐ smˈɔːl slˈaɪd ænd tˈuː swˈɪŋz."
+          "ipa": "/ðə nu ˈpleɪ.ˌɡɹaʊnd ɪ.ˈkwɪp.mənt ˌɪn.ˈklu.dəd ə smɔl slaɪd ənd tu swɪŋz/",
+          "ipa_original": "ðə nˈuː plˈeɪɡɹaʊnd ɪkwˈɪpmənt ɪŋklˈuːdᵻd ɐ smˈɔːl slˈaɪd ænd tˈuː swˈɪŋz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/plˈeɪɡɹaʊnd ɪkwˈɪpmənt/"
+  "ipa": "/ˈpleɪ.ˌɡɹaʊnd ɪ.ˈkwɪp.mənt/",
+  "ipa_original": "/plˈeɪɡɹaʊnd ɪkwˈɪpmənt/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_15_04",
           "sentence": "Fresh road markings made it easier to see where the bus lane began.",
           "target": "road markings",
-          "ipa": "fɹˈɛʃ ɹˈoʊd mˈɑːɹkɪŋz mˌeɪd ɪɾ ˈiːziɚ tə sˈiː wˌɛɹ ðə bˈʌs lˈeɪn bɪɡˈæn."
+          "ipa": "/fɹɛʃ ɹoʊd ˈmɑɹ.kɪŋz meɪd ɪt ˈi.zi.ɚ tə si wɛɹ ðə bʌs leɪn bɪ.ˈɡæn/",
+          "ipa_original": "fɹˈɛʃ ɹˈoʊd mˈɑːɹkɪŋz mˌeɪd ɪɾ ˈiːziɚ tə sˈiː wˌɛɹ ðə bˈʌs lˈeɪn bɪɡˈæn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈoʊd mˈɑːɹkɪŋz/"
+  "ipa": "/ɹoʊd ˈmɑɹ.kɪŋz/",
+  "ipa_original": "/ɹˈoʊd mˈɑːɹkɪŋz/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "tutor",
   "type": "WORD",
   "frequency": 550,
-  "ipa": "/ˈtuːtər/",
+  "ipa": "/ˈtu.tɚ/",
   "forms": [
     "tutors",
     "tutored"
@@ -25,16 +25,22 @@
           "sentence": "My tutor helps me twice a week.",
           "target": "tutor",
           "cefr": "B1",
-          "ipa": "maɪ tˈuːɾɚ hˈɛlps mˌiː twˈaɪs ɐ wˈiːk"
+          "ipa": "/maɪ ˈtu.tɚ hɛlps mi twaɪs ə wik/",
+          "ipa_original": "maɪ tˈuːɾɚ hˈɛlps mˌiː twˈaɪs ɐ wˈiːk",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_tutor_2",
           "sentence": "The school offers a free tutor for new students.",
           "target": "tutor",
           "cefr": "B1",
-          "ipa": "ðə skˈuːl ˈɔfɚz ɐ fɹˈiː tˈuːɾɚ fɔːɹ nˈuː stˈuːdənts"
+          "ipa": "/ðə skul ˈɔ.fɚz ə fɹi ˈtu.tɚ fɚ nu ˈstu.dənts/",
+          "ipa_original": "ðə skˈuːl ˈɔfɚz ɐ fɹˈiː tˈuːɾɚ fɔːɹ nˈuː stˈuːdənts",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈtuːtər/",
+  "ipa_accent": "en-US"
 }

@@ -20,16 +20,22 @@
           "id": "ex_life_19_19",
           "sentence": "The chapter on research methods explained how to choose a sample and record observations.",
           "target": "research methods",
-          "ipa": "ðə tʃˈæptɚɹ ˌɔn ɹᵻsˈɜːtʃ mˈɛθədz ɛksplˈeɪnd hˌaʊ tə tʃˈuːz ɐ sˈæmpəl ænd ɹˈɛkɚd ɑːbzɚvˈeɪʃənz."
+          "ipa": "/ðə ˈtʃæp.tɚ ɑn ɹi.ˈsɝtʃ ˈmɛ.θədz ɪk.ˈspleɪnd haʊ tə tʃuz ə ˈsæm.pəl ənd ɹɪ.ˈkɔɹd ˌɑb.zɚ.ˈveɪ.ʃənz/",
+          "ipa_original": "ðə tʃˈæptɚɹ ˌɔn ɹᵻsˈɜːtʃ mˈɛθədz ɛksplˈeɪnd hˌaʊ tə tʃˈuːz ɐ sˈæmpəl ænd ɹˈɛkɚd ɑːbzɚvˈeɪʃənz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_19_reading",
           "sentence": "For our class project about research methods, we chose one question about seed growth. Each group measured seedlings at the same time every morning and recorded missed observations. At the end, we compared patterns before deciding how much confidence to place in the results.",
           "target": "research methods",
-          "ipa": "fɔːɹ ˌaʊɚ klˈæs pɹˈɑːdʒɛkt ɐbˌaʊt ɹᵻsˈɜːtʃ mˈɛθədz, wiː tʃˈoʊz wˈʌn kwˈɛstʃən ɐbˌaʊt sˈiːd ɡɹˈoʊθ. ˈiːtʃ ɡɹˈuːp mˈɛʒɚd sˈiːdlɪŋz æt ðə sˈeɪm tˈaɪm ˈɛvɹi mˈɔːɹnɪŋ ænd ɹᵻkˈɔːɹdᵻd mˈɪst ɑːbzɚvˈeɪʃənz. æt ðɪ ˈɛnd, wiː kəmpˈɛɹd pˈætɚnz bᵻfˌɔːɹ dᵻsˈaɪdɪŋ hˌaʊ mˈʌtʃ kˈɑːnfɪdəns tə plˈeɪs ɪnðə ɹɪzˈʌlts."
+          "ipa": "/fɚ ˈaʊ.ɚ klæs ˈpɹɑ.dʒɛkt ə.ˈbaʊt ɹi.ˈsɝtʃ ˈmɛ.θədz wi tʃoʊz wʌn ˈkwɛs.tʃən ə.ˈbaʊt sid ɡɹoʊθ itʃ ɡɹup ˈmɛ.ʒɚd ˈsid.lɪŋz ət ðə seɪm taɪm ˈɛ.vɚ.i ˈmɔɹ.nɪŋ ənd ɹə.ˈkɔɹ.dɪd mɪst ˌɑb.zɚ.ˈveɪ.ʃənz ət ði ɛnd wi kəm.ˈpɛɹd ˈpæ.tɚnz bɪ.ˈfɔɹ ˌdɪ.ˈsaɪ.dɪŋ haʊ mʌtʃ ˈkɑn.fə.dəns tə pleɪs ɪn ðə ɹɪ.ˈzʌlts/",
+          "ipa_original": "fɔːɹ ˌaʊɚ klˈæs pɹˈɑːdʒɛkt ɐbˌaʊt ɹᵻsˈɜːtʃ mˈɛθədz, wiː tʃˈoʊz wˈʌn kwˈɛstʃən ɐbˌaʊt sˈiːd ɡɹˈoʊθ. ˈiːtʃ ɡɹˈuːp mˈɛʒɚd sˈiːdlɪŋz æt ðə sˈeɪm tˈaɪm ˈɛvɹi mˈɔːɹnɪŋ ænd ɹᵻkˈɔːɹdᵻd mˈɪst ɑːbzɚvˈeɪʃənz. æt ðɪ ˈɛnd, wiː kəmpˈɛɹd pˈætɚnz bᵻfˌɔːɹ dᵻsˈaɪdɪŋ hˌaʊ mˈʌtʃ kˈɑːnfɪdəns tə plˈeɪs ɪnðə ɹɪzˈʌlts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻsˈɜːtʃ mˈɛθədz/"
+  "ipa": "/ɹi.ˈsɝtʃ ˈmɛ.θədz/",
+  "ipa_original": "/ɹᵻsˈɜːtʃ mˈɛθədz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_02_04",
           "sentence": "The music class encouraged body movement through clapping, stretching, and stepping.",
           "target": "body movement",
-          "ipa": "ðə mjˈuːzɪk klˈæs ɛŋkˈɜːɹɪdʒd bˈɑːdi mˈuːvmənt θɹuː klˈæpɪŋ, stɹˈɛtʃɪŋ, ænd stˈɛpɪŋ."
+          "ipa": "/ðə ˈmju.zɪk klæs ɛn.ˈkɝ.ɪdʒd ˈbɑ.di ˈmuv.mənt θɹu ˈklæ.pɪŋ ˈstɹɛ.tʃɪŋ ənd ˈstɛ.pɪŋ/",
+          "ipa_original": "ðə mjˈuːzɪk klˈæs ɛŋkˈɜːɹɪdʒd bˈɑːdi mˈuːvmənt θɹuː klˈæpɪŋ, stɹˈɛtʃɪŋ, ænd stˈɛpɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈɑːdi mˈuːvmənt/"
+  "ipa": "/ˈbɑ.di ˈmuv.mənt/",
+  "ipa_original": "/bˈɑːdi mˈuːvmənt/",
+  "ipa_accent": "en-US"
 }

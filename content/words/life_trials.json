@@ -20,10 +20,14 @@
           "id": "ex_life_21_15",
           "sentence": "The documentary followed two trials from the opening statements to the verdicts.",
           "target": "trials",
-          "ipa": "ðə dˌɑːkjuːmˈɛntɚɹi fˈɑːloʊd tˈuː tɹˈaɪəlz fɹʌmðɪ ˈoʊpənɪŋ stˈeɪtmənts tə ðə vˈɜːdɪkts."
+          "ipa": "/ðə ˌdɑ.kjə.ˈmɛn.tɚ.i ˈfɑ.loʊd tu ˈtɹaɪ.əlz fɹʌm ði ˈoʊ.pə.nɪŋ ˈsteɪt.mənts tə ðə ˈvɝ.dɪkts/",
+          "ipa_original": "ðə dˌɑːkjuːmˈɛntɚɹi fˈɑːloʊd tˈuː tɹˈaɪəlz fɹʌmðɪ ˈoʊpənɪŋ stˈeɪtmənts tə ðə vˈɜːdɪkts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈaɪəlz/"
+  "ipa": "/ˈtɹaɪ.əlz/",
+  "ipa_original": "/tɹˈaɪəlz/",
+  "ipa_accent": "en-US"
 }

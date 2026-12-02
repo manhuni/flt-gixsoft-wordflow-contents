@@ -20,10 +20,14 @@
           "id": "ex_life_18_05",
           "sentence": "Local teams monitor the rivers and lakes for changes in water quality.",
           "target": "rivers and lakes",
-          "ipa": "lˈoʊkəl tˈiːmz mˈɑːnɪɾɚ ðə ɹˈɪvɚz ænd lˈeɪks fɔːɹ tʃˈeɪndʒᵻz ɪn wˈɔːɾɚ kwˈɔlᵻɾi."
+          "ipa": "/ˈloʊ.kəl timz ˈmɑ.nə.tɚ ðə ˈɹɪ.vɚz ənd leɪks fɚ ˈtʃeɪn.dʒəz ɪn ˈwɔ.tɚ ˈkwɑ.lə.ti/",
+          "ipa_original": "lˈoʊkəl tˈiːmz mˈɑːnɪɾɚ ðə ɹˈɪvɚz ænd lˈeɪks fɔːɹ tʃˈeɪndʒᵻz ɪn wˈɔːɾɚ kwˈɔlᵻɾi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈɪvɚz ænd lˈeɪks/"
+  "ipa": "/ˈɹɪ.vɚz ənd leɪks/",
+  "ipa_original": "/ɹˈɪvɚz ænd lˈeɪks/",
+  "ipa_accent": "en-US"
 }

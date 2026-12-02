@@ -20,10 +20,14 @@
           "id": "ex_life_12_22",
           "sentence": "The accounting course taught students how to record a sale and check the balance.",
           "target": "accounting",
-          "ipa": "ðɪ ɐkˈaʊntɪŋ kˈɔːɹs tˈɔːt stˈuːdənts hˌaʊ tə ɹᵻkˈɔːɹd ɐ sˈeɪl ænd tʃˈɛk ðə bˈæləns."
+          "ipa": "/ði ə.ˈkaʊn.tɪŋ kɔɹs tɔt ˈstu.dənts haʊ tə ɹɪ.ˈkɔɹd ə seɪl ənd tʃɛk ðə ˈbæ.ləns/",
+          "ipa_original": "ðɪ ɐkˈaʊntɪŋ kˈɔːɹs tˈɔːt stˈuːdənts hˌaʊ tə ɹᵻkˈɔːɹd ɐ sˈeɪl ænd tʃˈɛk ðə bˈæləns.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɐkˈaʊntɪŋ/"
+  "ipa": "/ə.ˈkaʊn.tɪŋ/",
+  "ipa_original": "/ɐkˈaʊntɪŋ/",
+  "ipa_accent": "en-US"
 }

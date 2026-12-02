@@ -20,16 +20,22 @@
           "id": "ex_life_11_13",
           "sentence": "The project manager sends an agenda before important meetings.",
           "target": "meetings",
-          "ipa": "ðə pɹˈɑːdʒɛkt mˈænɪdʒɚ sˈɛndz ɐn ɐdʒˈɛndə bᵻfˌɔːɹ ɪmpˈɔːɹtənt mˈiːɾɪŋz."
+          "ipa": "/ðə ˈpɹɑ.dʒɛkt ˈmæ.nə.dʒɚ sɛndz ən ə.ˈdʒɛn.də bɪ.ˈfɔɹ ˌɪm.ˈpɔɹ.tənt ˈmi.tɪŋz/",
+          "ipa_original": "ðə pɹˈɑːdʒɛkt mˈænɪdʒɚ sˈɛndz ɐn ɐdʒˈɛndə bᵻfˌɔːɹ ɪmpˈɔːɹtənt mˈiːɾɪŋz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_11_reading",
           "sentence": "Our manager introduced shorter meetings and sent the questions out in advance. People could add notes if they were unable to attend. At the end of each call, one person read back what we had decided and who would take the next step.",
           "target": "meetings",
-          "ipa": "ˌaʊɚ mˈænɪdʒɚɹ ˌɪntɹədˈuːst ʃˈɔːɹɾɚ mˈiːɾɪŋz ænd sˈɛnt ðə kwˈɛstʃənz ˈaʊt ɪn ɐdvˈæns. pˈiːpəl kʊd ˈæd nˈoʊts ɪf ðeɪ wɜːɹ ʌnˈeɪbəl tʊ ɐtˈɛnd. æt ðɪ ˈɛnd ʌv ˈiːtʃ kˈɔːl, wˈʌn pˈɜːsən ɹˈiːd bˈæk wʌt wiː hæd dᵻsˈaɪdᵻd ænd hˌuː wʊd tˈeɪk ðə nˈɛkst stˈɛp."
+          "ipa": "/ˈaʊ.ɚ ˈmæ.nə.dʒɚ ˌɪn.tɹə.ˈdust ˈʃɔɹ.tɚ ˈmi.tɪŋz ənd sɛnt ðə ˈkwɛs.tʃənz aʊt ɪn əd.ˈvæns ˈpi.pəl kʊd æd noʊts ɪf ðeɪ wɝ ə.ˈneɪ.bəl tə ə.ˈtɛnd ət ði ɛnd əv itʃ kɔl wʌn ˈpɝ.sən ɹɛd bæk wʌt wi hæd ˌdɪ.ˈsaɪ.dɪd ənd hu wʊd teɪk ðə nɛkst stɛp/",
+          "ipa_original": "ˌaʊɚ mˈænɪdʒɚɹ ˌɪntɹədˈuːst ʃˈɔːɹɾɚ mˈiːɾɪŋz ænd sˈɛnt ðə kwˈɛstʃənz ˈaʊt ɪn ɐdvˈæns. pˈiːpəl kʊd ˈæd nˈoʊts ɪf ðeɪ wɜːɹ ʌnˈeɪbəl tʊ ɐtˈɛnd. æt ðɪ ˈɛnd ʌv ˈiːtʃ kˈɔːl, wˈʌn pˈɜːsən ɹˈiːd bˈæk wʌt wiː hæd dᵻsˈaɪdᵻd ænd hˌuː wʊd tˈeɪk ðə nˈɛkst stˈɛp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈiːɾɪŋz/"
+  "ipa": "/ˈmi.tɪŋz/",
+  "ipa_original": "/mˈiːɾɪŋz/",
+  "ipa_accent": "en-US"
 }

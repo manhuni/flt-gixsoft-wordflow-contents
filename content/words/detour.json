@@ -22,17 +22,23 @@
           "sentence": "We took a detour around the roadworks.",
           "target": "detour",
           "cefr": "B1",
-          "ipa": "wiː tˈʊk ɐ dˈiːtʊɹ ɚɹˈaʊnd ðə ɹˈoʊdwɜːks"
+          "ipa": "/wi tʊk ə dɪ.ˈtʊɹ ɚ.ˈaʊnd ðə ˈɹoʊd.ˌwɝks/",
+          "ipa_original": "wiː tˈʊk ɐ dˈiːtʊɹ ɚɹˈaʊnd ðə ɹˈoʊdwɜːks",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_detour_1_2",
           "sentence": "A short detour led us past the river.",
           "target": "detour",
           "cefr": "B1",
-          "ipa": "ɐ ʃˈɔːɹt dˈiːtʊɹ lˈɛd ˌʌs pˈæst ðə ɹˈɪvɚ"
+          "ipa": "/ə ʃɔɹt dɪ.ˈtʊɹ lɛd ʌs pæst ðə ˈɹɪ.vɚ/",
+          "ipa_original": "ɐ ʃˈɔːɹt dˈiːtʊɹ lˈɛd ˌʌs pˈæst ðə ɹˈɪvɚ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈiːtʊɹ/"
+  "ipa": "/dɪ.ˈtʊɹ/",
+  "ipa_original": "/dˈiːtʊɹ/",
+  "ipa_accent": "en-US"
 }

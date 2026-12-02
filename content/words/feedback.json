@@ -3,7 +3,7 @@
   "text": "feedback",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈfiːdbæk/",
+  "ipa": "/ˈfid.ˌbæk/",
   "forms": [],
   "topic_ids": [
     "topic_work",
@@ -23,23 +23,31 @@
           "sentence": "The teacher gave useful feedback on my essay.",
           "target": "feedback",
           "cefr": "B1",
-          "ipa": "ðə tˈiːtʃɚ ɡˈeɪv jˈuːsfəl fˈiːdbæk ˌɔn maɪ ˈɛseɪ"
+          "ipa": "/ðə ˈti.tʃɚ ɡeɪv ˈjus.fəl ˈfid.ˌbæk ɑn maɪ ɛ.ˈseɪ/",
+          "ipa_original": "ðə tˈiːtʃɚ ɡˈeɪv jˈuːsfəl fˈiːdbæk ˌɔn maɪ ˈɛseɪ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_feedback_2",
           "sentence": "We asked for feedback before we changed the plan.",
           "target": "feedback",
           "cefr": "B1",
-          "ipa": "wiː ˈæskt fɔːɹ fˈiːdbæk bᵻfˌoːɹ wiː tʃˈeɪndʒd ðə plˈæn"
+          "ipa": "/wi æskt fɚ ˈfid.ˌbæk bɪ.ˈfɔɹ wi tʃeɪndʒd ðə plæn/",
+          "ipa_original": "wiː ˈæskt fɔːɹ fˈiːdbæk bᵻfˌoːɹ wiː tʃˈeɪndʒd ðə plˈæn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_feedback_5",
           "sentence": "Workshop note: Give feedback on one specific choice the speaker made, such as the order of the slides or how they introduced the topic.\n\nStart by explaining what you noticed. Then suggest one change the speaker could try instead of listing everything that could be improved.",
           "target": "feedback",
           "cefr": "B1",
-          "ipa": "wˈɜːkʃɑːp nˈoʊt ɡˈɪv fˈiːdbæk ˌɔn wˈʌn spəsˈɪfɪk tʃˈɔɪs ðə spˈiːkɚ mˈeɪd sˈʌtʃ ɐz ðɪ ˈɔːɹdɚɹ ʌvðə slˈaɪdz ɔːɹ hˌaʊ ðeɪ ˌɪntɹədˈuːst ðə tˈɑːpɪk\n\nstˈɑːɹt baɪ ɛksplˈeɪnɪŋ wʌt juː nˈoʊɾɪst ðˈɛn sədʒˈɛst wˈʌn tʃˈeɪndʒ ðə spˈiːkɚ kʊd tɹˈaɪ ɪnstˈɛd ʌv lˈɪstɪŋ ˈɛvɹɪθˌɪŋ ðæt kʊd biː ɪmpɹˈuːvd"
+          "ipa": "/ˈwɝk.ˌʃɑp noʊt ɡɪv ˈfid.ˌbæk ɑn wʌn spə.ˈsɪ.fɪk tʃɔɪs ðə ˈspi.kɚ meɪd sʌtʃ æz ði ˈɔɹ.dɚ əv ðə slaɪdz ɔɹ haʊ ðeɪ ˌɪn.tɹə.ˈdust ðə ˈtɑ.pɪk stɑɹt baɪ ɪk.ˈspleɪ.nɪŋ wʌt ju ˈnoʊ.təst ðɛn sə.ˈdʒɛst wʌn tʃeɪndʒ ðə ˈspi.kɚ kʊd tɹaɪ ˌɪn.ˈstɛd əv ˈlɪ.stɪŋ ˈɛv.ɹi.ˌθɪŋ ðæt kʊd bi ˌɪm.ˈpɹuvd/",
+          "ipa_original": "wˈɜːkʃɑːp nˈoʊt ɡˈɪv fˈiːdbæk ˌɔn wˈʌn spəsˈɪfɪk tʃˈɔɪs ðə spˈiːkɚ mˈeɪd sˈʌtʃ ɐz ðɪ ˈɔːɹdɚɹ ʌvðə slˈaɪdz ɔːɹ hˌaʊ ðeɪ ˌɪntɹədˈuːst ðə tˈɑːpɪk\n\nstˈɑːɹt baɪ ɛksplˈeɪnɪŋ wʌt juː nˈoʊɾɪst ðˈɛn sədʒˈɛst wˈʌn tʃˈeɪndʒ ðə spˈiːkɚ kʊd tɹˈaɪ ɪnstˈɛd ʌv lˈɪstɪŋ ˈɛvɹɪθˌɪŋ ðæt kʊd biː ɪmpɹˈuːvd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈfiːdbæk/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "afford",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/əˈfɔːrd/",
+  "ipa": "/ə.ˈfɔɹd/",
   "forms": [
     "affords",
     "afforded"
@@ -25,16 +25,22 @@
           "sentence": "I cannot afford a new laptop this year.",
           "target": "afford",
           "cefr": "A2",
-          "ipa": "aɪ kænˈɑːt ɐfˈoːɹd ɐ nˈuː lˈæptɑːp ðɪs jˈɪɹ"
+          "ipa": "/aɪ ˈkæ.nɑt ə.ˈfɔɹd ə nu ˈlæp.ˌtɑp ðɪs jɪɹ/",
+          "ipa_original": "aɪ kænˈɑːt ɐfˈoːɹd ɐ nˈuː lˈæptɑːp ðɪs jˈɪɹ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_afford_2",
           "sentence": "They saved for months so they could afford the trip.",
           "target": "afford",
           "cefr": "A2",
-          "ipa": "ðeɪ sˈeɪvd fɔːɹ mˈʌnθs sˌoʊ ðeɪ kʊd ɐfˈoːɹd ðə tɹˈɪp"
+          "ipa": "/ðeɪ seɪvd fɚ mʌnθs soʊ ðeɪ kʊd ə.ˈfɔɹd ðə tɹɪp/",
+          "ipa_original": "ðeɪ sˈeɪvd fɔːɹ mˈʌnθs sˌoʊ ðeɪ kʊd ɐfˈoːɹd ðə tɹˈɪp",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/əˈfɔːrd/",
+  "ipa_accent": "en-US"
 }

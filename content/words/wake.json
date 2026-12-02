@@ -26,16 +26,22 @@
           "sentence": "I wake up at six every morning.",
           "target": "wake",
           "cefr": "A2",
-          "ipa": "aɪ wˈeɪk ˌʌp æt sˈɪks ˈɛvɹi mˈɔːɹnɪŋ"
+          "ipa": "/aɪ weɪk ʌp ət sɪks ˈɛ.vɚ.i ˈmɔɹ.nɪŋ/",
+          "ipa_original": "aɪ wˈeɪk ˌʌp æt sˈɪks ˈɛvɹi mˈɔːɹnɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_wake_2",
           "sentence": "She woke up late and missed the train.",
           "target": "woke",
           "cefr": "A2",
-          "ipa": "ʃiː wˈoʊk ˌʌp lˈeɪt ænd mˈɪst ðə tɹˈeɪn"
+          "ipa": "/ʃi woʊk ʌp leɪt ənd mɪst ðə tɹeɪn/",
+          "ipa_original": "ʃiː wˈoʊk ˌʌp lˈeɪt ænd mˈɪst ðə tɹˈeɪn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/weɪk/",
+  "ipa_accent": "en-US"
 }

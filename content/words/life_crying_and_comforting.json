@@ -20,10 +20,14 @@
           "id": "ex_life_01_14",
           "sentence": "The chapter on crying and comforting follows a parent who learns which songs calm her child.",
           "target": "crying and comforting",
-          "ipa": "ðə tʃˈæptɚɹ ˌɔn kɹˈaɪɪŋ ænd kˈʌmfɚɾɪŋ fˈɑːloʊz ɐ pˈɛɹənt hˌuː lˈɜːnz wˌɪtʃ sˈɔŋz kˈɑːm hɜː tʃˈaɪld."
+          "ipa": "/ðə ˈtʃæp.tɚ ɑn ˈkɹaɪ.ɪŋ ənd ˈkʌm.fɚ.tɪŋ ˈfɑ.loʊz ə ˈpɛ.ɹənt hu lɝnz wɪtʃ sɔŋz kɑm hɝ tʃaɪld/",
+          "ipa_original": "ðə tʃˈæptɚɹ ˌɔn kɹˈaɪɪŋ ænd kˈʌmfɚɾɪŋ fˈɑːloʊz ɐ pˈɛɹənt hˌuː lˈɜːnz wˌɪtʃ sˈɔŋz kˈɑːm hɜː tʃˈaɪld.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɹˈaɪɪŋ ænd kˈʌmfɚɾɪŋ/"
+  "ipa": "/ˈkɹaɪ.ɪŋ ənd ˈkʌm.fɚ.tɪŋ/",
+  "ipa_original": "/kɹˈaɪɪŋ ænd kˈʌmfɚɾɪŋ/",
+  "ipa_accent": "en-US"
 }

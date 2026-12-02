@@ -20,10 +20,14 @@
           "id": "ex_life_14_17",
           "sentence": "He expressed his gratitude in a note to the neighbors who had brought over dinner.",
           "target": "gratitude",
-          "ipa": "hiː ɛkspɹˈɛst hɪz ɡɹˈæɾɪtˌuːd ɪn ɐ nˈoʊt tə ðə nˈeɪbɚz hˌuː hæd bɹˈɔːt ˌoʊvɚ dˈɪnɚ."
+          "ipa": "/hi ɪk.ˈspɹɛst hɪz ˈɡɹæ.tə.ˌtud ɪn ə noʊt tə ðə ˈneɪ.bɚz hu hæd bɹɔt ˈoʊ.vɚ ˈdɪ.nɚ/",
+          "ipa_original": "hiː ɛkspɹˈɛst hɪz ɡɹˈæɾɪtˌuːd ɪn ɐ nˈoʊt tə ðə nˈeɪbɚz hˌuː hæd bɹˈɔːt ˌoʊvɚ dˈɪnɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡɹˈæɾɪtˌuːd/"
+  "ipa": "/ˈɡɹæ.tə.ˌtud/",
+  "ipa_original": "/ɡɹˈæɾɪtˌuːd/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_15_21",
           "sentence": "The island depends on sea transportation to bring in food and building supplies.",
           "target": "sea transportation",
-          "ipa": "ðɪ ˈaɪlənd dᵻpˈɛndz ˌɔn sˈiː tɹænspɔːɹtˈeɪʃən tə bɹˈɪŋ ɪn fˈuːd ænd bˈɪldɪŋ səplˈaɪz."
+          "ipa": "/ði ˈaɪ.lənd dɪ.ˈpɛndz ɑn si ˌtɹæn.spɚ.ˈteɪ.ʃən tə bɹɪŋ ɪn fud ənd ˈbɪl.dɪŋ sə.ˈplaɪz/",
+          "ipa_original": "ðɪ ˈaɪlənd dᵻpˈɛndz ˌɔn sˈiː tɹænspɔːɹtˈeɪʃən tə bɹˈɪŋ ɪn fˈuːd ænd bˈɪldɪŋ səplˈaɪz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈiː tɹænspɔːɹtˈeɪʃən/"
+  "ipa": "/si ˌtɹæn.spɚ.ˈteɪ.ʃən/",
+  "ipa_original": "/sˈiː tɹænspɔːɹtˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

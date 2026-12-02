@@ -20,10 +20,14 @@
           "id": "ex_life_07_20",
           "sentence": "During the discussion on family planning, the nurse asked about the couple’s long-term goals.",
           "target": "family planning",
-          "ipa": "dˈʊɹɹɪŋ ðə dɪskˈʌʃən ˌɔn fˈæmɪli plˈænɪŋ, ðə nˈɜːs ˈæskt ɐbˌaʊt ðə kˈʌpəlz lˈɔŋtˈɜːm ɡˈoʊlz."
+          "ipa": "/ˈdʊ.ɹɪŋ ðə dɪ.ˈskʌ.ʃən ɑn ˈfæ.mə.li ˈplæ.nɪŋ ðə nɝs æskt ə.ˈbaʊt ðə ˈkʌ.pəlz lɔŋ tɝm ɡoʊlz/",
+          "ipa_original": "dˈʊɹɹɪŋ ðə dɪskˈʌʃən ˌɔn fˈæmɪli plˈænɪŋ, ðə nˈɜːs ˈæskt ɐbˌaʊt ðə kˈʌpəlz lˈɔŋtˈɜːm ɡˈoʊlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli plˈænɪŋ/"
+  "ipa": "/ˈfæ.mə.li ˈplæ.nɪŋ/",
+  "ipa_original": "/fˈæmɪli plˈænɪŋ/",
+  "ipa_accent": "en-US"
 }

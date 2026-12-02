@@ -3,7 +3,7 @@
   "text": "confident",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈkɑːnfɪdənt/",
+  "ipa": "/ˈkɑn.fə.dənt/",
   "forms": [
     "more confident",
     "most confident"
@@ -25,16 +25,22 @@
           "sentence": "She felt confident after the practice test.",
           "target": "confident",
           "cefr": "B1",
-          "ipa": "ʃiː fˈɛlt kˈɑːnfɪdənt ˈæftɚ ðə pɹˈæktɪs tˈɛst"
+          "ipa": "/ʃi fɛlt ˈkɑn.fə.dənt ˈæf.tɚ ðə ˈpɹæk.təs tɛst/",
+          "ipa_original": "ʃiː fˈɛlt kˈɑːnfɪdənt ˈæftɚ ðə pɹˈæktɪs tˈɛst",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_confident_2",
           "sentence": "He is confident that the plan will work.",
           "target": "confident",
           "cefr": "B1",
-          "ipa": "hiː ɪz kˈɑːnfɪdənt ðætðə plˈæn wɪl wˈɜːk"
+          "ipa": "/hi ɪz ˈkɑn.fə.dənt ðæt ðə plæn wɪl wɝk/",
+          "ipa_original": "hiː ɪz kˈɑːnfɪdənt ðætðə plˈæn wɪl wˈɜːk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈkɑːnfɪdənt/",
+  "ipa_accent": "en-US"
 }

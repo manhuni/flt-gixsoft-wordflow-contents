@@ -23,17 +23,23 @@
           "sentence": "I ordered a small portion of rice.",
           "target": "portion",
           "cefr": "B1",
-          "ipa": "aɪ ˈɔːɹdɚd ɐ smˈɔːl pˈoːɹʃən ʌv ɹˈaɪs"
+          "ipa": "/aɪ ˈɔɹ.dɚd ə smɔl ˈpɔɹ.ʃən əv ɹaɪs/",
+          "ipa_original": "aɪ ˈɔːɹdɚd ɐ smˈɔːl pˈoːɹʃən ʌv ɹˈaɪs",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_portion_1_2",
           "sentence": "Save a portion for anyone who arrives late.",
           "target": "portion",
           "cefr": "B1",
-          "ipa": "sˈeɪv ɐ pˈoːɹʃən fɔːɹ ˈɛnɪwˌʌn hˌuː ɚɹˈaɪvz lˈeɪt"
+          "ipa": "/seɪv ə ˈpɔɹ.ʃən fɚ ˈɛ.ni.ˌwʌn hu ɚ.ˈaɪvz leɪt/",
+          "ipa_original": "sˈeɪv ɐ pˈoːɹʃən fɔːɹ ˈɛnɪwˌʌn hˌuː ɚɹˈaɪvz lˈeɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈɔːɹʃən/"
+  "ipa": "/ˈpɔɹ.ʃən/",
+  "ipa_original": "/pˈɔːɹʃən/",
+  "ipa_accent": "en-US"
 }

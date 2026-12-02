@@ -20,10 +20,14 @@
           "id": "ex_life_14_24",
           "sentence": "During telephone conversations with customers, repeat dates and numbers so they can correct any errors.",
           "target": "telephone conversations",
-          "ipa": "dˈʊɹɹɪŋ tˈɛlᵻfˌoʊn kɑːnvɚsˈeɪʃənz wɪð kˈʌstəmɚz, ɹᵻpˈiːt dˈeɪts ænd nˈʌmbɚz sˌoʊ ðeɪ kæn kɚɹˈɛkt ˌɛni ˈɛɹɚz."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈtɛ.lə.ˌfoʊn ˌkɑn.vɚ.ˈseɪ.ʃənz wɪð ˈkʌ.stə.mɚz ɹɪ.ˈpit deɪts ənd ˈnʌm.bɚz soʊ ðeɪ kən kɚ.ˈɛkt ˈɛ.ni ˈɛ.ɹɚz/",
+          "ipa_original": "dˈʊɹɹɪŋ tˈɛlᵻfˌoʊn kɑːnvɚsˈeɪʃənz wɪð kˈʌstəmɚz, ɹᵻpˈiːt dˈeɪts ænd nˈʌmbɚz sˌoʊ ðeɪ kæn kɚɹˈɛkt ˌɛni ˈɛɹɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈɛlᵻfˌoʊn kɑːnvɚsˈeɪʃənz/"
+  "ipa": "/ˈtɛ.lə.ˌfoʊn ˌkɑn.vɚ.ˈseɪ.ʃənz/",
+  "ipa_original": "/tˈɛlᵻfˌoʊn kɑːnvɚsˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

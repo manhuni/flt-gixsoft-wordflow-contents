@@ -20,10 +20,14 @@
           "id": "ex_life_14_11",
           "sentence": "In the library, try making requests quietly and give the other person time to reply.",
           "target": "making requests",
-          "ipa": "ɪnðə lˈaɪbɹɛɹi, tɹˈaɪ mˌeɪkɪŋ ɹᵻkwˈɛsts kwˈaɪətli ænd ɡˈɪv ðɪ ˈʌðɚ pˈɜːsən tˈaɪm tə ɹᵻplˈaɪ."
+          "ipa": "/ɪn ðə ˈlaɪ.bɹɛ.ˌɹi tɹaɪ ˈmeɪ.kɪŋ ɹɪ.ˈkwɛsts ˈkwaɪ.ət.li ənd ɡɪv ði ˈʌ.ðɚ ˈpɝ.sən taɪm tə ɹɪ.ˈplaɪ/",
+          "ipa_original": "ɪnðə lˈaɪbɹɛɹi, tɹˈaɪ mˌeɪkɪŋ ɹᵻkwˈɛsts kwˈaɪətli ænd ɡˈɪv ðɪ ˈʌðɚ pˈɜːsən tˈaɪm tə ɹᵻplˈaɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˌeɪkɪŋ ɹᵻkwˈɛsts/"
+  "ipa": "/ˈmeɪ.kɪŋ ɹɪ.ˈkwɛsts/",
+  "ipa_original": "/mˌeɪkɪŋ ɹᵻkwˈɛsts/",
+  "ipa_accent": "en-US"
 }

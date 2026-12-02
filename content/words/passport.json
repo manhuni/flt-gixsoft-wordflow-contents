@@ -3,7 +3,7 @@
   "text": "passport",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈpæspɔːrt/",
+  "ipa": "/ˈpæ.ˌspɔɹt/",
   "forms": [
     "passports"
   ],
@@ -24,16 +24,22 @@
           "sentence": "Take your passport with you to the border.",
           "target": "passport",
           "cefr": "A2",
-          "ipa": "tˈeɪk jʊɹ pˈæspoːɹt wɪð juː tə ðə bˈoːɹdɚ"
+          "ipa": "/teɪk jɔɹ ˈpæ.ˌspɔɹt wɪð ju tə ðə ˈbɔɹ.dɚ/",
+          "ipa_original": "tˈeɪk jʊɹ pˈæspoːɹt wɪð juː tə ðə bˈoːɹdɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_passport_2",
           "sentence": "My passport expires next year.",
           "target": "passport",
           "cefr": "A2",
-          "ipa": "maɪ pˈæspoːɹt ɛkspˈaɪɚz nˈɛkst jˈɪɹ"
+          "ipa": "/maɪ ˈpæ.ˌspɔɹt ɪk.ˈspaɪ.ɚz nɛkst jɪɹ/",
+          "ipa_original": "maɪ pˈæspoːɹt ɛkspˈaɪɚz nˈɛkst jˈɪɹ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈpæspɔːrt/",
+  "ipa_accent": "en-US"
 }

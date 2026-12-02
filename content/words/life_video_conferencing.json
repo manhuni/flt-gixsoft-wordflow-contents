@@ -20,10 +20,14 @@
           "id": "ex_life_17_13",
           "sentence": "During video conferencing, mute your microphone if you are in a noisy room.",
           "target": "video conferencing",
-          "ipa": "dˈʊɹɹɪŋ vˈɪdɪoʊ kˈɑːnfɹənsɪŋ, mjˈuːt jʊɹ mˈaɪkɹəfˌoʊn ɪf juː ɑːɹ ɪn ɐ nˈɔɪzi ɹˈuːm."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈvɪ.di.oʊ ˈkɑn.fɹən.sɪŋ mjut jɔɹ ˈmaɪ.kɹə.ˌfoʊn ɪf ju ɑɹ ɪn ə ˈnɔɪ.zi ɹum/",
+          "ipa_original": "dˈʊɹɹɪŋ vˈɪdɪoʊ kˈɑːnfɹənsɪŋ, mjˈuːt jʊɹ mˈaɪkɹəfˌoʊn ɪf juː ɑːɹ ɪn ɐ nˈɔɪzi ɹˈuːm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/vˈɪdɪoʊ kˈɑːnfɹənsɪŋ/"
+  "ipa": "/ˈvɪ.di.oʊ ˈkɑn.fɹən.sɪŋ/",
+  "ipa_original": "/vˈɪdɪoʊ kˈɑːnfɹənsɪŋ/",
+  "ipa_accent": "en-US"
 }

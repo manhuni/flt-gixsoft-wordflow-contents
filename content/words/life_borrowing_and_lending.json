@@ -20,10 +20,14 @@
           "id": "ex_life_12_12",
           "sentence": "The class on borrowing and lending used an example of two friends sharing tools.",
           "target": "borrowing and lending",
-          "ipa": "ðə klˈæs ˌɔn bˈɑːɹoʊɪŋ ænd lˈɛndɪŋ jˈuːzd ɐn ɛɡzˈæmpəl ʌv tˈuː fɹˈɛndz ʃˈɛɹɪŋ tˈuːlz."
+          "ipa": "/ðə klæs ɑn ˈbɑ.ɹoʊ.ɪŋ ənd ˈlɛn.dɪŋ juzd ən ɪɡ.ˈzæm.pəl əv tu fɹɛndz ˈʃɛ.ɹɪŋ tulz/",
+          "ipa_original": "ðə klˈæs ˌɔn bˈɑːɹoʊɪŋ ænd lˈɛndɪŋ jˈuːzd ɐn ɛɡzˈæmpəl ʌv tˈuː fɹˈɛndz ʃˈɛɹɪŋ tˈuːlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈɑːɹoʊɪŋ ænd lˈɛndɪŋ/"
+  "ipa": "/ˈbɑ.ɹoʊ.ɪŋ ənd ˈlɛn.dɪŋ/",
+  "ipa_original": "/bˈɑːɹoʊɪŋ ænd lˈɛndɪŋ/",
+  "ipa_accent": "en-US"
 }

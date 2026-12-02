@@ -3,7 +3,7 @@
   "text": "turn down",
   "type": "PHRASE",
   "frequency": 450,
-  "ipa": "/tɜːrn daʊn/",
+  "ipa": "/tɝn daʊn/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "She turned down the offer of a new job.",
           "target": "turned down",
           "cefr": "B1",
-          "ipa": "ʃiː tˈɜːnd dˌaʊn ðɪ ˈɔfɚɹ əvə nˈuː dʒˈɑːb"
+          "ipa": "/ʃi tɝnd daʊn ði ˈɔ.fɚ əv ə nu dʒɑb/",
+          "ipa_original": "ʃiː tˈɜːnd dˌaʊn ðɪ ˈɔfɚɹ əvə nˈuː dʒˈɑːb",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tɜːrn daʊn/",
+  "ipa_accent": "en-US"
 }

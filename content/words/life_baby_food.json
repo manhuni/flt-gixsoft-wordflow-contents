@@ -20,10 +20,14 @@
           "id": "ex_life_01_10",
           "sentence": "The jar of baby food contained mashed peas rather than pieces of vegetables.",
           "target": "baby food",
-          "ipa": "ðə dʒˈɑːɹ ʌv bˈeɪbi fˈuːd kəntˈeɪnd mˈæʃt pˈiːz ɹˈæðɚ ðɐn pˈiːsᵻz ʌv vˈɛdʒɪɾəbəlz."
+          "ipa": "/ðə dʒɑɹ əv ˈbeɪ.bi fud kən.ˈteɪnd mæʃt piz ˈɹæ.ðɚ ðæn ˈpi.səz əv ˈvɛdʒ.tə.bəlz/",
+          "ipa_original": "ðə dʒˈɑːɹ ʌv bˈeɪbi fˈuːd kəntˈeɪnd mˈæʃt pˈiːz ɹˈæðɚ ðɐn pˈiːsᵻz ʌv vˈɛdʒɪɾəbəlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi fˈuːd/"
+  "ipa": "/ˈbeɪ.bi fud/",
+  "ipa_original": "/bˈeɪbi fˈuːd/",
+  "ipa_accent": "en-US"
 }

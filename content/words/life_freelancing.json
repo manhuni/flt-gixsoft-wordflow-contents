@@ -20,10 +20,14 @@
           "id": "ex_life_11_24",
           "sentence": "She started freelancing after a friend asked her to design a website.",
           "target": "freelancing",
-          "ipa": "ʃiː stˈɑːɹɾᵻd fɹˈiːlænsɪŋ ˈæftɚɹ ɐ fɹˈɛnd ˈæskt hɜː tə dɪzˈaɪn ɐ wˈɛbsaɪt."
+          "ipa": "/ʃi ˈstɑɹ.tɪd ˈfɹi.ˌlæn.sɪŋ ˈæf.tɚ ə fɹɛnd æskt hɝ tə dɪ.ˈzaɪn ə ˈwɛb.ˌsaɪt/",
+          "ipa_original": "ʃiː stˈɑːɹɾᵻd fɹˈiːlænsɪŋ ˈæftɚɹ ɐ fɹˈɛnd ˈæskt hɜː tə dɪzˈaɪn ɐ wˈɛbsaɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fɹˈiːlænsɪŋ/"
+  "ipa": "/ˈfɹi.ˌlæn.sɪŋ/",
+  "ipa_original": "/fɹˈiːlænsɪŋ/",
+  "ipa_accent": "en-US"
 }

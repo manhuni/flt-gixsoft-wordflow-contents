@@ -20,10 +20,14 @@
           "id": "ex_life_11_22",
           "sentence": "He set a date to discuss his resignation with his manager.",
           "target": "resignation",
-          "ipa": "hiː sˈɛt ɐ dˈeɪt tə dɪskˈʌs hɪz ɹˌɛzɪɡnˈeɪʃən wɪð hɪz mˈænɪdʒɚ."
+          "ipa": "/hi sɛt ə deɪt tə dɪ.ˈskʌs hɪz ˌɹɛ.zəɡ.ˈneɪ.ʃən wɪð hɪz ˈmæ.nə.dʒɚ/",
+          "ipa_original": "hiː sˈɛt ɐ dˈeɪt tə dɪskˈʌs hɪz ɹˌɛzɪɡnˈeɪʃən wɪð hɪz mˈænɪdʒɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˌɛzɪɡnˈeɪʃən/"
+  "ipa": "/ˌɹɛ.zəɡ.ˈneɪ.ʃən/",
+  "ipa_original": "/ɹˌɛzɪɡnˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

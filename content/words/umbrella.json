@@ -3,7 +3,7 @@
   "text": "umbrella",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/ʌmˈbrɛlə/",
+  "ipa": "/əm.ˈbɹɛ.lə/",
   "forms": [
     "umbrellas"
   ],
@@ -25,16 +25,22 @@
           "sentence": "Take an umbrella, it is going to rain.",
           "target": "umbrella",
           "cefr": "A2",
-          "ipa": "tˈeɪk ɐn ʌmbɹˈɛlə ɪɾ ɪz ɡˌoʊɪŋ tə ɹˈeɪn"
+          "ipa": "/teɪk ən əm.ˈbɹɛ.lə ɪt ɪz ˈɡoʊ.ɪŋ tə ɹeɪn/",
+          "ipa_original": "tˈeɪk ɐn ʌmbɹˈɛlə ɪɾ ɪz ɡˌoʊɪŋ tə ɹˈeɪn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_umbrella_2",
           "sentence": "She put her umbrella in the bag by the door.",
           "target": "umbrella",
           "cefr": "A2",
-          "ipa": "ʃiː pˌʊt hɜːɹ ʌmbɹˈɛlə ɪnðə bˈæɡ baɪ ðə dˈoːɹ"
+          "ipa": "/ʃi pʊt hɝ əm.ˈbɹɛ.lə ɪn ðə bæɡ baɪ ðə dɔɹ/",
+          "ipa_original": "ʃiː pˌʊt hɜːɹ ʌmbɹˈɛlə ɪnðə bˈæɡ baɪ ðə dˈoːɹ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ʌmˈbrɛlə/",
+  "ipa_accent": "en-US"
 }

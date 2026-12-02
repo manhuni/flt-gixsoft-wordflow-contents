@@ -23,24 +23,32 @@
           "sentence": "We ate the leftovers for lunch.",
           "target": "leftovers",
           "cefr": "A2",
-          "ipa": "wiː ˈeɪt ðə lˈɛftoʊvɚz fɔːɹ lˈʌntʃ"
+          "ipa": "/wi eɪt ðə ˈlɛf.ˌtoʊ.vɚz fɚ lʌntʃ/",
+          "ipa_original": "wiː ˈeɪt ðə lˈɛftoʊvɚz fɔːɹ lˈʌntʃ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_leftovers_1_2",
           "sentence": "Store the leftovers in a covered container.",
           "target": "leftovers",
           "cefr": "A2",
-          "ipa": "stˈoːɹ ðə lˈɛftoʊvɚz ɪn ɐ kˈʌvɚd kəntˈeɪnɚ"
+          "ipa": "/stɔɹ ðə ˈlɛf.ˌtoʊ.vɚz ɪn ə ˈkʌ.vɚd kən.ˈteɪ.nɚ/",
+          "ipa_original": "stˈoːɹ ðə lˈɛftoʊvɚz ɪn ɐ kˈʌvɚd kəntˈeɪnɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_leftovers_22",
           "sentence": "Household note: The leftovers from dinner are in the shallow container on the middle shelf. There is enough for two lunches if you add some bread or rice.\n\nThe container with the blue lid holds the dressing. Pack it separately so the salad stays crisp until lunchtime.",
           "target": "leftovers",
           "cefr": "A2",
-          "ipa": "hˈaʊshoʊld nˈoʊt ðə lˈɛftoʊvɚz fɹʌm dˈɪnɚɹ ɑːɹ ɪnðə ʃˈæloʊ kəntˈeɪnɚɹ ɔnðə mˈɪdəl ʃˈɛlf ðɛɹ ɪz ɪnˈʌf fɔːɹ tˈuː lˈʌntʃᵻz ɪf juː ˈæd sˌʌm bɹˈɛd ɔːɹ ɹˈaɪs\n\nðə kəntˈeɪnɚ wɪððə blˈuː lˈɪd hˈoʊldz ðə dɹˈɛsɪŋ pˈæk ɪt sˈɛpɹətli sˌoʊ ðə sˈæləd stˈeɪz kɹˈɪsp ʌntˈɪl lˈʌntʃtaɪm"
+          "ipa": "/ˈhaʊs.ˌhoʊld noʊt ðə ˈlɛf.ˌtoʊ.vɚz fɹʌm ˈdɪ.nɚ ɑɹ ɪn ðə ˈʃæ.loʊ kən.ˈteɪ.nɚ ɑn ðə ˈmɪ.dəl ʃɛlf ðɛɹ ɪz ɪ.ˈnʌf fɚ tu ˈlʌn.tʃɪz ɪf ju æd sʌm bɹɛd ɔɹ ɹaɪs ðə kən.ˈteɪ.nɚ wɪð ðə blu lɪd hoʊldz ðə ˈdɹɛ.sɪŋ pæk ɪt ˈsɛ.pɚ.ət.li soʊ ðə ˈsæ.ləd steɪz kɹɪsp ən.ˈtɪl ˈlʌntʃ.ˌtaɪm/",
+          "ipa_original": "hˈaʊshoʊld nˈoʊt ðə lˈɛftoʊvɚz fɹʌm dˈɪnɚɹ ɑːɹ ɪnðə ʃˈæloʊ kəntˈeɪnɚɹ ɔnðə mˈɪdəl ʃˈɛlf ðɛɹ ɪz ɪnˈʌf fɔːɹ tˈuː lˈʌntʃᵻz ɪf juː ˈæd sˌʌm bɹˈɛd ɔːɹ ɹˈaɪs\n\nðə kəntˈeɪnɚ wɪððə blˈuː lˈɪd hˈoʊldz ðə dɹˈɛsɪŋ pˈæk ɪt sˈɛpɹətli sˌoʊ ðə sˈæləd stˈeɪz kɹˈɪsp ʌntˈɪl lˈʌntʃtaɪm",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɛftoʊvɚz/"
+  "ipa": "/ˈlɛf.ˌtoʊ.vɚz/",
+  "ipa_original": "/lˈɛftoʊvɚz/",
+  "ipa_accent": "en-US"
 }

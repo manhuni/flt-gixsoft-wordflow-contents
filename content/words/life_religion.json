@@ -20,10 +20,14 @@
           "id": "ex_life_20_14",
           "sentence": "The class discussed how religion can influence people's daily routines.",
           "target": "religion",
-          "ipa": "ðə klˈæs dɪskˈʌst hˌaʊ ɹᵻlˈɪdʒən kæn ˈɪnfluːəns pˈiːpəlz dˈeɪli ɹuːtˈiːnz."
+          "ipa": "/ðə klæs dɪ.ˈskʌst haʊ ɹɪ.ˈlɪ.dʒən kən ˈɪn.flu.əns ˈpi.pəlz ˈdeɪ.li ɹu.ˈtinz/",
+          "ipa_original": "ðə klˈæs dɪskˈʌst hˌaʊ ɹᵻlˈɪdʒən kæn ˈɪnfluːəns pˈiːpəlz dˈeɪli ɹuːtˈiːnz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻlˈɪdʒən/"
+  "ipa": "/ɹɪ.ˈlɪ.dʒən/",
+  "ipa_original": "/ɹᵻlˈɪdʒən/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_07_02",
           "sentence": "The novel follows family relationships through the disagreements that come with growing up.",
           "target": "family relationships",
-          "ipa": "ðə nˈɑːvəl fˈɑːloʊz fˈæmɪli ɹᵻlˈeɪʃənʃˌɪps θɹuː ðə dˌɪsɐɡɹˈiːmənts ðæt kˈʌm wɪð ɡɹˈoʊɪŋ ˈʌp."
+          "ipa": "/ðə ˈnɑ.vəl ˈfɑ.loʊz ˈfæ.mə.li ɹi.ˈleɪ.ʃən.ˌʃɪps θɹu ðə ˌdɪ.sə.ˈɡɹi.mənts ðæt kʌm wɪð ˈɡɹoʊ.ɪŋ ʌp/",
+          "ipa_original": "ðə nˈɑːvəl fˈɑːloʊz fˈæmɪli ɹᵻlˈeɪʃənʃˌɪps θɹuː ðə dˌɪsɐɡɹˈiːmənts ðæt kˈʌm wɪð ɡɹˈoʊɪŋ ˈʌp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli ɹᵻlˈeɪʃənʃˌɪps/"
+  "ipa": "/ˈfæ.mə.li ɹi.ˈleɪ.ʃən.ˌʃɪps/",
+  "ipa_original": "/fˈæmɪli ɹᵻlˈeɪʃənʃˌɪps/",
+  "ipa_accent": "en-US"
 }

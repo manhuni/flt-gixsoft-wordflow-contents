@@ -21,22 +21,30 @@
           "id": "ex_life_01_01",
           "sentence": "I wrote the dates of my first checkup on the calendar during my pregnancy.",
           "target": "pregnancy",
-          "ipa": "aɪ ɹˈoʊt ðə dˈeɪts ʌv maɪ fˈɜːst tʃˈɛkʌp ɔnðə kˈæləndɚ dˈʊɹɹɪŋ maɪ pɹˈɛɡnənsi."
+          "ipa": "/aɪ ɹoʊt ðə deɪts əv maɪ fɝst ˈtʃɛ.ˌkʌp ɑn ðə ˈkæ.lən.dɚ ˈdʊ.ɹɪŋ maɪ ˈpɹɛɡ.nən.si/",
+          "ipa_original": "aɪ ɹˈoʊt ðə dˈeɪts ʌv maɪ fˈɜːst tʃˈɛkʌp ɔnðə kˈæləndɚ dˈʊɹɹɪŋ maɪ pɹˈɛɡnənsi.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_01_reading",
           "sentence": "Our family kept a notebook by the front door for questions about pregnancy. When the midwife visited, we used it to remember what had happened since her last visit. Later, the notebook became a record of small changes we might otherwise have forgotten.",
           "target": "pregnancy",
-          "ipa": "ˌaʊɚ fˈæmɪli kˈɛpt ɐ nˈoʊtbʊk baɪ ðə fɹˈʌnt dˈɔːɹ fɔːɹ kwˈɛstʃənz ɐbˌaʊt pɹˈɛɡnənsi. wˌɛn ðə mˈɪdwaɪf vˈɪzɪɾᵻd, wiː jˈuːzd ɪt tə ɹᵻmˈɛmbɚ wʌt hæd hˈæpənd sˈɪns hɜː lˈæst vˈɪzɪt. lˈeɪɾɚ, ðə nˈoʊtbʊk bɪkˌeɪm ɐ ɹˈɛkɚd ʌv smˈɔːl tʃˈeɪndʒᵻz wiː mˌaɪt ˈʌðɚwˌaɪz hæv fɚɡˈɑːʔn̩."
+          "ipa": "/ˈaʊ.ɚ ˈfæ.mə.li kɛpt ə ˈnoʊt.ˌbʊk baɪ ðə fɹʌnt dɔɹ fɚ ˈkwɛs.tʃənz ə.ˈbaʊt ˈpɹɛɡ.nən.si wɛn ðə ˈmɪ.ˌdwaɪf ˈvɪ.zɪ.tɪd wi juzd ɪt tə ɹɪ.ˈmɛm.bɚ wʌt hæd ˈhæ.pənd sɪns hɝ læst ˈvɪ.zɪt ˈleɪ.tɚ ðə ˈnoʊt.ˌbʊk bɪ.ˈkeɪm ə ˈɹɛ.kɚd əv smɔl ˈtʃeɪn.dʒəz wi maɪt ˈʌ.ðɚ.ˌwaɪz hæv fɚ.ˈɡɑ.tən/",
+          "ipa_original": "ˌaʊɚ fˈæmɪli kˈɛpt ɐ nˈoʊtbʊk baɪ ðə fɹˈʌnt dˈɔːɹ fɔːɹ kwˈɛstʃənz ɐbˌaʊt pɹˈɛɡnənsi. wˌɛn ðə mˈɪdwaɪf vˈɪzɪɾᵻd, wiː jˈuːzd ɪt tə ɹᵻmˈɛmbɚ wʌt hæd hˈæpənd sˈɪns hɜː lˈæst vˈɪzɪt. lˈeɪɾɚ, ðə nˈoʊtbʊk bɪkˌeɪm ɐ ɹˈɛkɚd ʌv smˈɔːl tʃˈeɪndʒᵻz wiː mˌaɪt ˈʌðɚwˌaɪz hæv fɚɡˈɑːʔn̩.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_11",
           "sentence": "During her pregnancy, she arranged regular appointments with her healthcare team.",
           "target": "pregnancy",
-          "ipa": "dˈʊɹɹɪŋ hɜː pɹˈɛɡnənsi, ʃiː ɚɹˈeɪndʒd ɹˈɛɡjʊlɚɹ ɐpˈɔɪntmənts wɪð hɜː hˈɛlθkɛɹ tˈiːm."
+          "ipa": "/ˈdʊ.ɹɪŋ hɝ ˈpɹɛɡ.nən.si ʃi ɚ.ˈeɪndʒd ˈɹɛɡ.jə.lɚ ə.ˈpɔɪnt.mənts wɪð hɝ ˈhɛlθ.ˌkɛɹ tim/",
+          "ipa_original": "dˈʊɹɹɪŋ hɜː pɹˈɛɡnənsi, ʃiː ɚɹˈeɪndʒd ɹˈɛɡjʊlɚɹ ɐpˈɔɪntmənts wɪð hɜː hˈɛlθkɛɹ tˈiːm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈɛɡnənsi/"
+  "ipa": "/ˈpɹɛɡ.nən.si/",
+  "ipa_original": "/pɹˈɛɡnənsi/",
+  "ipa_accent": "en-US"
 }

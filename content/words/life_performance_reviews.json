@@ -20,10 +20,14 @@
           "id": "ex_life_11_20",
           "sentence": "The company holds performance reviews in which employees can discuss goals and ask for feedback.",
           "target": "performance reviews",
-          "ipa": "ðə kˈʌmpəni hˈoʊldz pɚfˈɔːɹməns ɹᵻvjˈuːz ɪnwˌɪtʃ ɛmplˈɔɪiːz kæn dɪskˈʌs ɡˈoʊlz ænd ˈæsk fɔːɹ fˈiːdbæk."
+          "ipa": "/ðə ˈkʌm.pə.ˌni hoʊldz pɚ.ˈfɔɹ.məns ɹi.ˈvjuz ɪn wɪtʃ ɛm.ˈplɔɪ.iz kən dɪ.ˈskʌs ɡoʊlz ənd æsk fɚ ˈfid.ˌbæk/",
+          "ipa_original": "ðə kˈʌmpəni hˈoʊldz pɚfˈɔːɹməns ɹᵻvjˈuːz ɪnwˌɪtʃ ɛmplˈɔɪiːz kæn dɪskˈʌs ɡˈoʊlz ænd ˈæsk fɔːɹ fˈiːdbæk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɚfˈɔːɹməns ɹᵻvjˈuːz/"
+  "ipa": "/pɚ.ˈfɔɹ.məns ɹi.ˈvjuz/",
+  "ipa_original": "/pɚfˈɔːɹməns ɹᵻvjˈuːz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_08_25",
           "sentence": "They checked the terms of their home insurance after a storm damaged the roof.",
           "target": "home insurance",
-          "ipa": "ðeɪ tʃˈɛkt ðə tˈɜːmz ʌv ðɛɹ hˈoʊm ɪnʃˈʊɹɹəns ˈæftɚɹ ɐ stˈɔːɹm dˈæmɪdʒd ðə ɹˈuːf."
+          "ipa": "/ðeɪ tʃɛkt ðə tɝmz əv ðɛɹ hoʊm ˌɪn.ˈʃʊ.ɹəns ˈæf.tɚ ə stɔɹm ˈdæ.mədʒd ðə ɹuf/",
+          "ipa_original": "ðeɪ tʃˈɛkt ðə tˈɜːmz ʌv ðɛɹ hˈoʊm ɪnʃˈʊɹɹəns ˈæftɚɹ ɐ stˈɔːɹm dˈæmɪdʒd ðə ɹˈuːf.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈoʊm ɪnʃˈʊɹɹəns/"
+  "ipa": "/hoʊm ˌɪn.ˈʃʊ.ɹəns/",
+  "ipa_original": "/hˈoʊm ɪnʃˈʊɹɹəns/",
+  "ipa_accent": "en-US"
 }

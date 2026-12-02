@@ -3,7 +3,7 @@
   "text": "reach a decision",
   "type": "PHRASE",
   "frequency": 400,
-  "ipa": "/riːtʃ ə dɪˈsɪʒn/",
+  "ipa": "/ɹitʃ ə dɪ.ˈsɪ.ʒən/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "The group reached a decision after two hours.",
           "target": "reached a decision",
           "cefr": "B2",
-          "ipa": "ðə ɡɹˈuːp ɹˈiːtʃt ɐ dᵻsˈɪʒən ˈæftɚ tˈuː ˈaʊɚz"
+          "ipa": "/ðə ɡɹup ɹitʃt ə dɪ.ˈsɪ.ʒən ˈæf.tɚ tu ˈaʊ.ɚz/",
+          "ipa_original": "ðə ɡɹˈuːp ɹˈiːtʃt ɐ dᵻsˈɪʒən ˈæftɚ tˈuː ˈaʊɚz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/riːtʃ ə dɪˈsɪʒn/",
+  "ipa_accent": "en-US"
 }

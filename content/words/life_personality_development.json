@@ -20,10 +20,14 @@
           "id": "ex_life_05_06",
           "sentence": "The class discussed how experiences and friendships influence personality development.",
           "target": "personality development",
-          "ipa": "ðə klˈæs dɪskˈʌst hˌaʊ ɛkspˈiəɹɪənsᵻz ænd fɹˈɛndʃɪps ˈɪnfluːəns pˌɜːsənˈælᵻɾi dɪvˈɛləpmənt."
+          "ipa": "/ðə klæs dɪ.ˈskʌst haʊ ɪk.ˈspɪ.ɹi.ən.sɪz ənd ˈfɹɛnd.ʃɪps ˈɪn.flu.əns ˌpɝ.sə.ˈnæ.lɪ.ti dɪ.ˈvɛ.ləp.mənt/",
+          "ipa_original": "ðə klˈæs dɪskˈʌst hˌaʊ ɛkspˈiəɹɪənsᵻz ænd fɹˈɛndʃɪps ˈɪnfluːəns pˌɜːsənˈælᵻɾi dɪvˈɛləpmənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˌɜːsənˈælᵻɾi dɪvˈɛləpmənt/"
+  "ipa": "/ˌpɝ.sə.ˈnæ.lɪ.ti dɪ.ˈvɛ.ləp.mənt/",
+  "ipa_original": "/pˌɜːsənˈælᵻɾi dɪvˈɛləpmənt/",
+  "ipa_accent": "en-US"
 }

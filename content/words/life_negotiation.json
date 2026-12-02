@@ -20,10 +20,14 @@
           "id": "ex_life_14_22",
           "sentence": "The negotiation covered delivery dates, costs, and what to do if a shipment was late.",
           "target": "negotiation",
-          "ipa": "ðə nᵻɡˌoʊʃɪˈeɪʃən kˈʌvɚd dᵻlˈɪvɚɹi dˈeɪts, kˈɔsts, ænd wʌt tə dˈuː ɪf ɐ ʃˈɪpmənt wʌz lˈeɪt."
+          "ipa": "/ðə nɪ.ˌɡoʊ.ʃi.ˈeɪ.ʃən ˈkʌ.vɚd dɪ.ˈlɪ.vɚ.i deɪts kɑsts ənd wʌt tə du ɪf ə ˈʃɪp.mənt wəz leɪt/",
+          "ipa_original": "ðə nᵻɡˌoʊʃɪˈeɪʃən kˈʌvɚd dᵻlˈɪvɚɹi dˈeɪts, kˈɔsts, ænd wʌt tə dˈuː ɪf ɐ ʃˈɪpmənt wʌz lˈeɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/nᵻɡˌoʊʃɪˈeɪʃən/"
+  "ipa": "/nɪ.ˌɡoʊ.ʃi.ˈeɪ.ʃən/",
+  "ipa_original": "/nᵻɡˌoʊʃɪˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

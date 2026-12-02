@@ -20,10 +20,14 @@
           "id": "ex_life_24_25",
           "sentence": "The book on death and funerals described ways communities remember the people who have died.",
           "target": "death and funerals",
-          "ipa": "ðə bˈʊk ˌɔn dˈɛθ ænd fjˈuːnɚɹəlz dᵻskɹˈaɪbd wˈeɪz kəmjˈuːnᵻɾiz ɹᵻmˈɛmbɚ ðə pˈiːpəl hˌuː hæv dˈaɪd."
+          "ipa": "/ðə bʊk ɑn dɛθ ənd ˈfju.nɚ.əlz dɪ.ˈskɹaɪbd weɪz kə.ˈmju.nə.tiz ɹɪ.ˈmɛm.bɚ ðə ˈpi.pəl hu hæv daɪd/",
+          "ipa_original": "ðə bˈʊk ˌɔn dˈɛθ ænd fjˈuːnɚɹəlz dᵻskɹˈaɪbd wˈeɪz kəmjˈuːnᵻɾiz ɹᵻmˈɛmbɚ ðə pˈiːpəl hˌuː hæv dˈaɪd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɛθ ænd fjˈuːnɚɹəlz/"
+  "ipa": "/dɛθ ənd ˈfju.nɚ.əlz/",
+  "ipa_original": "/dˈɛθ ænd fjˈuːnɚɹəlz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_17_24",
           "sentence": "The shop uses e-commerce to take orders from customers who cannot visit in person.",
           "target": "e-commerce",
-          "ipa": "ðə ʃˈɑːp jˈuːsᵻz ˈiːkˈɑːmɜːs tə tˈeɪk ˈɔːɹdɚz fɹʌm kˈʌstəmɚz hˌuː kænˈɑːt vˈɪzɪt ɪn pˈɜːsən."
+          "ipa": "/ðə ʃɑp ˈju.səz i ˈkɑ.mɚs tə teɪk ˈɔɹ.dɚz fɹʌm ˈkʌ.stə.mɚz hu ˈkæ.nɑt ˈvɪ.zɪt ɪn ˈpɝ.sən/",
+          "ipa_original": "ðə ʃˈɑːp jˈuːsᵻz ˈiːkˈɑːmɜːs tə tˈeɪk ˈɔːɹdɚz fɹʌm kˈʌstəmɚz hˌuː kænˈɑːt vˈɪzɪt ɪn pˈɜːsən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈiːkˈɑːmɜːs/"
+  "ipa": "/ˌi.ˈkɑ.mɚs/",
+  "ipa_original": "/ˈiːkˈɑːmɜːs/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_21_03",
           "sentence": "The exhibit on human rights included accounts from people seeking equal treatment.",
           "target": "human rights",
-          "ipa": "ðɪ ɛɡzˈɪbɪt ˌɔn hjˈuːmən ɹˈaɪts ɪŋklˈuːdᵻd ɐkˈaʊnts fɹʌm pˈiːpəl sˈiːkɪŋ ˈiːkwəl tɹˈiːtmənt."
+          "ipa": "/ði ɪɡ.ˈzɪ.bɪt ɑn ˈhju.mən ɹaɪts ˌɪn.ˈklu.dəd ə.ˈkaʊnts fɹʌm ˈpi.pəl ˈsi.kɪŋ ˈi.kwəl ˈtɹit.mənt/",
+          "ipa_original": "ðɪ ɛɡzˈɪbɪt ˌɔn hjˈuːmən ɹˈaɪts ɪŋklˈuːdᵻd ɐkˈaʊnts fɹʌm pˈiːpəl sˈiːkɪŋ ˈiːkwəl tɹˈiːtmənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hjˈuːmən ɹˈaɪts/"
+  "ipa": "/ˈhju.mən ɹaɪts/",
+  "ipa_original": "/hjˈuːmən ɹˈaɪts/",
+  "ipa_accent": "en-US"
 }

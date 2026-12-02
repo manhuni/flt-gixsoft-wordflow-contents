@@ -20,10 +20,14 @@
           "id": "ex_life_16_24",
           "sentence": "For international travel, check transit requirements as well as the rules at your destination.",
           "target": "international travel",
-          "ipa": "fɔːɹ ˌɪntɚnˈæʃənəl tɹˈævəl, tʃˈɛk tɹˈænsɪt ɹᵻkwˈaɪɚmənts æz wˈɛl æz ðə ɹˈuːlz æt jʊɹ dˌɛstɪnˈeɪʃən."
+          "ipa": "/fɚ ˌɪn.tɚ.ˈnæ.ʃə.nəl ˈtɹæ.vəl tʃɛk ˈtɹæn.zɪt ɹɪ.ˈkwaɪɹ.mənts æz wɛl æz ðə ɹulz ət jɔɹ ˌdɛ.stə.ˈneɪ.ʃən/",
+          "ipa_original": "fɔːɹ ˌɪntɚnˈæʃənəl tɹˈævəl, tʃˈɛk tɹˈænsɪt ɹᵻkwˈaɪɚmənts æz wˈɛl æz ðə ɹˈuːlz æt jʊɹ dˌɛstɪnˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌɪntɚnˈæʃənəl tɹˈævəl/"
+  "ipa": "/ˌɪn.tɚ.ˈnæ.ʃə.nəl ˈtɹæ.vəl/",
+  "ipa_original": "/ˌɪntɚnˈæʃənəl tɹˈævəl/",
+  "ipa_accent": "en-US"
 }

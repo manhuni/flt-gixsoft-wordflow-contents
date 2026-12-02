@@ -20,10 +20,14 @@
           "id": "ex_life_08_16",
           "sentence": "They started gardening with two pots of herbs on the balcony.",
           "target": "gardening",
-          "ipa": "ðeɪ stˈɑːɹɾᵻd ɡˈɑːɹdənɪŋ wɪð tˈuː pˈɑːts ʌv ˈɜːbz ɔnðə bˈælkəni."
+          "ipa": "/ðeɪ ˈstɑɹ.tɪd ˈɡɑɹ.də.nɪŋ wɪð tu pɑts əv ɝbz ɑn ðə ˈbæl.kə.ni/",
+          "ipa_original": "ðeɪ stˈɑːɹɾᵻd ɡˈɑːɹdənɪŋ wɪð tˈuː pˈɑːts ʌv ˈɜːbz ɔnðə bˈælkəni.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡˈɑːɹdənɪŋ/"
+  "ipa": "/ˈɡɑɹ.də.nɪŋ/",
+  "ipa_original": "/ɡˈɑːɹdənɪŋ/",
+  "ipa_accent": "en-US"
 }

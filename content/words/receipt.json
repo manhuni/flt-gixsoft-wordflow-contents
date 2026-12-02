@@ -22,24 +22,32 @@
           "sentence": "Keep the receipt in case you need a refund.",
           "target": "receipt",
           "cefr": "A2",
-          "ipa": "kˈiːp ðə ɹᵻsˈiːt ɪn kˈeɪs juː nˈiːd ɐ ɹˈiːfʌnd"
+          "ipa": "/kip ðə ɹɪ.ˈsit ɪn keɪs ju nid ə ɹɪ.ˈfʌnd/",
+          "ipa_original": "kˈiːp ðə ɹᵻsˈiːt ɪn kˈeɪs juː nˈiːd ɐ ɹˈiːfʌnd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_receipt_1_2",
           "sentence": "The shop sent a digital receipt after I paid.",
           "target": "receipt",
           "cefr": "A2",
-          "ipa": "ðə ʃˈɑːp sˈɛnt ɐ dˈɪdʒɪɾəl ɹᵻsˈiːt ˈæftɚɹ aɪ pˈeɪd"
+          "ipa": "/ðə ʃɑp sɛnt ə ˈdɪ.dʒə.təl ɹɪ.ˈsit ˈæf.tɚ aɪ peɪd/",
+          "ipa_original": "ðə ʃˈɑːp sˈɛnt ɐ dˈɪdʒɪɾəl ɹᵻsˈiːt ˈæftɚɹ aɪ pˈeɪd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_receipt_8",
           "sentence": "Store notice: Please keep your receipt if you want to exchange an item. For an online order, you can show the confirmation email on your phone.\n\nThe service desk will check the purchase date and explain which options apply. Original payment details may be needed for a refund.",
           "target": "receipt",
           "cefr": "A2",
-          "ipa": "stˈoːɹ nˈoʊɾɪs plˈiːz kˈiːp jʊɹ ɹᵻsˈiːt ɪf juː wˈɔnt tʊ ɛkstʃˈeɪndʒ ɐn ˈaɪɾəm fɚɹən ˈɑːnlaɪn ˈɔːɹdɚ juː kæn ʃˈoʊ ðə kɑːnfɚmˈeɪʃən ˈiːmeɪl ˌɔn jʊɹ fˈoʊn\n\nðə sˈɜːvɪs dˈɛsk wɪl tʃˈɛk ðə pˈɜːtʃɪs dˈeɪt ænd ɛksplˈeɪn wˌɪtʃ ˈɑːpʃənz ɐplˈaɪ ɚɹˈɪdʒɪnəl pˈeɪmənt diːtˈeɪlz mˈeɪ biː nˈiːdᵻd fɚɹɚ ɹˈiːfʌnd"
+          "ipa": "/stɔɹ ˈnoʊ.təs pliz kip jɔɹ ɹɪ.ˈsit ɪf ju wɑnt tə ɪks.ˈtʃeɪndʒ ən ˈaɪ.təm fɚ ən ˈɔn.ˌlaɪn ˈɔɹ.dɚ ju kən ʃoʊ ðə ˌkɑn.fɚ.ˈmeɪ.ʃən i.ˈmeɪl ɑn jɔɹ foʊn ðə ˈsɝ.vəs dɛsk wɪl tʃɛk ðə ˈpɝ.tʃəs deɪt ənd ɪk.ˈspleɪn wɪtʃ ˈɑp.ʃənz ə.ˈplaɪ ɚ.ˈɪ.dʒə.nəl ˈpeɪ.mənt dɪ.ˈteɪlz meɪ bi ˈni.dəd fɚ ə ɹɪ.ˈfʌnd/",
+          "ipa_original": "stˈoːɹ nˈoʊɾɪs plˈiːz kˈiːp jʊɹ ɹᵻsˈiːt ɪf juː wˈɔnt tʊ ɛkstʃˈeɪndʒ ɐn ˈaɪɾəm fɚɹən ˈɑːnlaɪn ˈɔːɹdɚ juː kæn ʃˈoʊ ðə kɑːnfɚmˈeɪʃən ˈiːmeɪl ˌɔn jʊɹ fˈoʊn\n\nðə sˈɜːvɪs dˈɛsk wɪl tʃˈɛk ðə pˈɜːtʃɪs dˈeɪt ænd ɛksplˈeɪn wˌɪtʃ ˈɑːpʃənz ɐplˈaɪ ɚɹˈɪdʒɪnəl pˈeɪmənt diːtˈeɪlz mˈeɪ biː nˈiːdᵻd fɚɹɚ ɹˈiːfʌnd",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻsˈiːt/"
+  "ipa": "/ɹɪ.ˈsit/",
+  "ipa_original": "/ɹᵻsˈiːt/",
+  "ipa_accent": "en-US"
 }

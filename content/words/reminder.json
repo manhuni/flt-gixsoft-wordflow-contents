@@ -3,7 +3,7 @@
   "text": "reminder",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/rɪˈmaɪndər/",
+  "ipa": "/ɹi.ˈmaɪn.dɚ/",
   "forms": [
     "reminders"
   ],
@@ -24,16 +24,22 @@
           "sentence": "Set a reminder so you do not forget the appointment.",
           "target": "reminder",
           "cefr": "B1",
-          "ipa": "sˈɛt ɐ ɹᵻmˈaɪndɚ sˌoʊ juː duːnˌɑːt fɚɡˈɛt ðɪ ɐpˈɔɪntmənt"
+          "ipa": "/sɛt ə ɹi.ˈmaɪn.dɚ soʊ ju du nɑt fɚ.ˈɡɛt ði ə.ˈpɔɪnt.mənt/",
+          "ipa_original": "sˈɛt ɐ ɹᵻmˈaɪndɚ sˌoʊ juː duːnˌɑːt fɚɡˈɛt ðɪ ɐpˈɔɪntmənt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_reminder_2",
           "sentence": "The calendar sent me a reminder about the payment.",
           "target": "reminder",
           "cefr": "B1",
-          "ipa": "ðə kˈæləndɚ sˈɛnt mˌiː ɐ ɹᵻmˈaɪndɚɹ ɐbˌaʊt ðə pˈeɪmənt"
+          "ipa": "/ðə ˈkæ.lən.dɚ sɛnt mi ə ɹi.ˈmaɪn.dɚ ə.ˈbaʊt ðə ˈpeɪ.mənt/",
+          "ipa_original": "ðə kˈæləndɚ sˈɛnt mˌiː ɐ ɹᵻmˈaɪndɚɹ ɐbˌaʊt ðə pˈeɪmənt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/rɪˈmaɪndər/",
+  "ipa_accent": "en-US"
 }

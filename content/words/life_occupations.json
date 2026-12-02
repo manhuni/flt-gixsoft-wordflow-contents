@@ -20,10 +20,14 @@
           "id": "ex_life_11_01",
           "sentence": "The career fair introduced students to occupations they had not considered.",
           "target": "occupations",
-          "ipa": "ðə kɚɹˈɪɹ fˈɛɹ ˌɪntɹədˈuːst stˈuːdənts tʊ ˌɑːkjʊpˈeɪʃənz ðeɪ hæd nˌɑːt kənsˈɪdɚd."
+          "ipa": "/ðə kɚ.ˈɪɹ fɛɹ ˌɪn.tɹə.ˈdust ˈstu.dənts tə ˌɑ.kjə.ˈpeɪ.ʃənz ðeɪ hæd nɑt kən.ˈsɪ.dɚd/",
+          "ipa_original": "ðə kɚɹˈɪɹ fˈɛɹ ˌɪntɹədˈuːst stˈuːdənts tʊ ˌɑːkjʊpˈeɪʃənz ðeɪ hæd nˌɑːt kənsˈɪdɚd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌɑːkjʊpˈeɪʃənz/"
+  "ipa": "/ˌɑ.kjə.ˈpeɪ.ʃənz/",
+  "ipa_original": "/ˌɑːkjʊpˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

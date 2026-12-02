@@ -20,10 +20,14 @@
           "id": "ex_life_02_06",
           "sentence": "During toilet training, the family set a spare set of clothes next to the bathroom.",
           "target": "toilet training",
-          "ipa": "dˈʊɹɹɪŋ tˈɔɪlɪt tɹˈeɪnɪŋ, ðə fˈæmɪli sˈɛt ɐ spˈɛɹ sˈɛt ʌv klˈoʊðz nˈɛkst tə ðə bˈæθɹuːm."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈtɔɪ.lət ˈtɹeɪ.nɪŋ ðə ˈfæ.mə.li sɛt ə spɛɹ sɛt əv kloʊðz nɛkst tə ðə ˈbæ.ˌθɹum/",
+          "ipa_original": "dˈʊɹɹɪŋ tˈɔɪlɪt tɹˈeɪnɪŋ, ðə fˈæmɪli sˈɛt ɐ spˈɛɹ sˈɛt ʌv klˈoʊðz nˈɛkst tə ðə bˈæθɹuːm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈɔɪlɪt tɹˈeɪnɪŋ/"
+  "ipa": "/ˈtɔɪ.lət ˈtɹeɪ.nɪŋ/",
+  "ipa_original": "/tˈɔɪlɪt tɹˈeɪnɪŋ/",
+  "ipa_accent": "en-US"
 }

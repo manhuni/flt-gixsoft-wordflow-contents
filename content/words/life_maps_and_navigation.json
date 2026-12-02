@@ -20,10 +20,14 @@
           "id": "ex_life_16_15",
           "sentence": "Our guide to maps and navigation emphasizes downloading the area before you lose your signal.",
           "target": "maps and navigation",
-          "ipa": "ˌaʊɚ ɡˈaɪd tə mˈæps ænd nˌævɪɡˈeɪʃən ˈɛmfɐsˌaɪzᵻz dˈaʊnloʊdɪŋ ðɪ ˈɛɹiə bᵻfˌɔːɹ juː lˈuːz jʊɹ sˈɪɡnəl."
+          "ipa": "/ˈaʊ.ɚ ɡaɪd tə mæps ənd ˌnæ.və.ˈɡeɪ.ʃən ˈɛm.fə.ˌsaɪ.zəz ˈdaʊn.ˌloʊ.dɪŋ ði ˈɛ.ɹi.ə bɪ.ˈfɔɹ ju luz jɔɹ ˈsɪɡ.nəl/",
+          "ipa_original": "ˌaʊɚ ɡˈaɪd tə mˈæps ænd nˌævɪɡˈeɪʃən ˈɛmfɐsˌaɪzᵻz dˈaʊnloʊdɪŋ ðɪ ˈɛɹiə bᵻfˌɔːɹ juː lˈuːz jʊɹ sˈɪɡnəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈæps ænd nˌævɪɡˈeɪʃən/"
+  "ipa": "/mæps ənd ˌnæ.və.ˈɡeɪ.ʃən/",
+  "ipa_original": "/mˈæps ænd nˌævɪɡˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_20_12",
           "sentence": "We asked the host to explain how the traditional food was prepared.",
           "target": "traditional food",
-          "ipa": "wiː ˈæskt ðə hˈoʊst tʊ ɛksplˈeɪn hˌaʊ ðə tɹɐdˈɪʃənəl fˈuːd wʌz pɹɪpˈɛɹd."
+          "ipa": "/wi æskt ðə hoʊst tə ɪk.ˈspleɪn haʊ ðə tɹə.ˈdɪ.ʃə.nəl fud wəz pɹi.ˈpɛɹd/",
+          "ipa_original": "wiː ˈæskt ðə hˈoʊst tʊ ɛksplˈeɪn hˌaʊ ðə tɹɐdˈɪʃənəl fˈuːd wʌz pɹɪpˈɛɹd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹɐdˈɪʃənəl fˈuːd/"
+  "ipa": "/tɹə.ˈdɪ.ʃə.nəl fud/",
+  "ipa_original": "/tɹɐdˈɪʃənəl fˈuːd/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_25_18",
           "sentence": "The information session on wills and inheritance explained which documents people often keep together.",
           "target": "wills and inheritance",
-          "ipa": "ðɪ ˌɪnfɚmˈeɪʃən sˈɛʃən ˌɔn wˈɪlz ænd ɪnhˈɛɹɪtəns ɛksplˈeɪnd wˌɪtʃ dˈɑːkjuːmənts pˈiːpəl ˈɔfən kˈiːp təɡˈɛðɚ."
+          "ipa": "/ði ˌɪn.fɚ.ˈmeɪ.ʃən ˈsɛ.ʃən ɑn wɪlz ənd ˌɪn.ˈhɛ.ɹə.təns ɪk.ˈspleɪnd wɪtʃ ˈdɑ.kjə.mənts ˈpi.pəl ˈɔ.fən kip tə.ˈɡɛ.ðɚ/",
+          "ipa_original": "ðɪ ˌɪnfɚmˈeɪʃən sˈɛʃən ˌɔn wˈɪlz ænd ɪnhˈɛɹɪtəns ɛksplˈeɪnd wˌɪtʃ dˈɑːkjuːmənts pˈiːpəl ˈɔfən kˈiːp təɡˈɛðɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɪlz ænd ɪnhˈɛɹɪtəns/"
+  "ipa": "/wɪlz ənd ˌɪn.ˈhɛ.ɹə.təns/",
+  "ipa_original": "/wˈɪlz ænd ɪnhˈɛɹɪtəns/",
+  "ipa_accent": "en-US"
 }

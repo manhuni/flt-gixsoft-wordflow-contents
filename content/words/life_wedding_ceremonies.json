@@ -20,10 +20,14 @@
           "id": "ex_life_07_09",
           "sentence": "The exhibition compares wedding ceremonies from several countries and communities.",
           "target": "wedding ceremonies",
-          "ipa": "ðɪ ɛksɪbˈɪʃən kəmpˈɛɹz wˈɛdɪŋ sˈɛɹᵻməniz fɹʌm sˈɛvɹəl kˈʌntɹiz ænd kəmjˈuːnᵻɾiz."
+          "ipa": "/ði ˌɛk.sə.ˈbɪ.ʃən kəm.ˈpɛɹz ˈwɛ.dɪŋ ˈsɛ.ɹə.ˌmoʊ.niz fɹʌm ˈsɛv.ɹəl ˈkʌn.tɹiz ənd kə.ˈmju.nə.tiz/",
+          "ipa_original": "ðɪ ɛksɪbˈɪʃən kəmpˈɛɹz wˈɛdɪŋ sˈɛɹᵻməniz fɹʌm sˈɛvɹəl kˈʌntɹiz ænd kəmjˈuːnᵻɾiz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɛdɪŋ sˈɛɹᵻməniz/"
+  "ipa": "/ˈwɛ.dɪŋ ˈsɛ.ɹə.ˌmoʊ.niz/",
+  "ipa_original": "/wˈɛdɪŋ sˈɛɹᵻməniz/",
+  "ipa_accent": "en-US"
 }

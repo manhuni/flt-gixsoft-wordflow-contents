@@ -20,10 +20,14 @@
           "id": "ex_life_25_20",
           "sentence": "The support group for grief and bereavement met in a quiet room at the library.",
           "target": "grief and bereavement",
-          "ipa": "ðə səpˈɔːɹt ɡɹˈuːp fɔːɹ ɡɹˈiːf ænd bˈɛɹiːvmənt mˈɛt ɪn ɐ kwˈaɪət ɹˈuːm æt ðə lˈaɪbɹɛɹi."
+          "ipa": "/ðə sə.ˈpɔɹt ɡɹup fɚ ɡɹif ənd bɚ.ˈiv.mənt mɛt ɪn ə ˈkwaɪ.ət ɹum ət ðə ˈlaɪ.bɹɛ.ˌɹi/",
+          "ipa_original": "ðə səpˈɔːɹt ɡɹˈuːp fɔːɹ ɡɹˈiːf ænd bˈɛɹiːvmənt mˈɛt ɪn ɐ kwˈaɪət ɹˈuːm æt ðə lˈaɪbɹɛɹi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡɹˈiːf ænd bˈɛɹiːvmənt/"
+  "ipa": "/ɡɹif ənd bɚ.ˈiv.mənt/",
+  "ipa_original": "/ɡɹˈiːf ænd bˈɛɹiːvmənt/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_08_18",
           "sentence": "The lights went out when there was a problem with the electricity.",
           "target": "electricity",
-          "ipa": "ðə lˈaɪts wɛnt ˈaʊt wɛn ðɛɹwˌʌz ɐ pɹˈɑːbləm wɪððɪ ᵻlɛktɹˈɪsᵻɾi."
+          "ipa": "/ðə laɪts wɛnt aʊt wɛn ðɛɹ wəz ə ˈpɹɑ.bləm wɪð ði ɪ.ˌlɛk.ˈtɹɪ.sə.ti/",
+          "ipa_original": "ðə lˈaɪts wɛnt ˈaʊt wɛn ðɛɹwˌʌz ɐ pɹˈɑːbləm wɪððɪ ᵻlɛktɹˈɪsᵻɾi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ᵻlɛktɹˈɪsᵻɾi/"
+  "ipa": "/ɪ.ˌlɛk.ˈtɹɪ.sə.ti/",
+  "ipa_original": "/ᵻlɛktɹˈɪsᵻɾi/",
+  "ipa_accent": "en-US"
 }

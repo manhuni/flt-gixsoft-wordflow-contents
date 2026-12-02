@@ -20,10 +20,14 @@
           "id": "ex_life_07_06",
           "sentence": "They made a chart of household responsibilities so everyone knew when to clean the kitchen.",
           "target": "household responsibilities",
-          "ipa": "ðeɪ mˌeɪd ɐ tʃˈɑːɹt ʌv hˈaʊshoʊld ɹᵻspˌɑːnsəbˈɪlᵻɾiz sˌoʊ ˈɛvɹɪwˌʌn nˈuː wɛn tə klˈiːn ðə kˈɪtʃən."
+          "ipa": "/ðeɪ meɪd ə tʃɑɹt əv ˈhaʊs.ˌhoʊld ɹi.ˌspɑn.sə.ˈbɪ.lə.tiz soʊ ˈɛv.ɹi.ˌwʌn nu wɛn tə klin ðə ˈkɪ.tʃən/",
+          "ipa_original": "ðeɪ mˌeɪd ɐ tʃˈɑːɹt ʌv hˈaʊshoʊld ɹᵻspˌɑːnsəbˈɪlᵻɾiz sˌoʊ ˈɛvɹɪwˌʌn nˈuː wɛn tə klˈiːn ðə kˈɪtʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈaʊshoʊld ɹᵻspˌɑːnsəbˈɪlᵻɾiz/"
+  "ipa": "/ˈhaʊs.ˌhoʊld ɹi.ˌspɑn.sə.ˈbɪ.lə.tiz/",
+  "ipa_original": "/hˈaʊshoʊld ɹᵻspˌɑːnsəbˈɪlᵻɾiz/",
+  "ipa_accent": "en-US"
 }

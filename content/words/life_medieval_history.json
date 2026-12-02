@@ -20,10 +20,14 @@
           "id": "ex_life_20_03",
           "sentence": "The medieval history gallery displayed tools once used by craftspeople in walled towns.",
           "target": "medieval history",
-          "ipa": "ðə mˈɛdɪˌiːvəl hˈɪstɚɹi ɡˈælɚɹi dɪsplˈeɪd tˈuːlz wˈʌns jˈuːzd baɪ kɹˈæftspiːpəl ɪn wˈɔːld tˈaʊnz."
+          "ipa": "/ðə mɪ.ˈdi.vəl ˈhɪ.stɚ.i ˈɡæ.lɚ.i dɪ.ˈspleɪd tulz wʌns juzd baɪ ˈkɹæft.ˌspi.pəl ɪn wɔld taʊnz/",
+          "ipa_original": "ðə mˈɛdɪˌiːvəl hˈɪstɚɹi ɡˈælɚɹi dɪsplˈeɪd tˈuːlz wˈʌns jˈuːzd baɪ kɹˈæftspiːpəl ɪn wˈɔːld tˈaʊnz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɛdɪˌiːvəl hˈɪstɚɹi/"
+  "ipa": "/mɪ.ˈdi.vəl ˈhɪ.stɚ.i/",
+  "ipa_original": "/mˈɛdɪˌiːvəl hˈɪstɚɹi/",
+  "ipa_accent": "en-US"
 }

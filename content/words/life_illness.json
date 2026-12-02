@@ -20,10 +20,14 @@
           "id": "ex_life_24_18",
           "sentence": "Her illness meant she had to cancel the trip and rest at home.",
           "target": "illness",
-          "ipa": "hɜːɹ ˈɪlnəs mˈɛnt ʃiː hædtə kˈænsəl ðə tɹˈɪp ænd ɹˈɛst æt hˈoʊm."
+          "ipa": "/hɝ ˈɪl.nəs mɛnt ʃi hæd tə ˈkæn.səl ðə tɹɪp ənd ɹɛst ət hoʊm/",
+          "ipa_original": "hɜːɹ ˈɪlnəs mˈɛnt ʃiː hædtə kˈænsəl ðə tɹˈɪp ænd ɹˈɛst æt hˈoʊm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɪlnəs/"
+  "ipa": "/ˈɪl.nəs/",
+  "ipa_original": "/ˈɪlnəs/",
+  "ipa_accent": "en-US"
 }

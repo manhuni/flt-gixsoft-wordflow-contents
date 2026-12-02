@@ -21,16 +21,22 @@
           "id": "ex_life_06_12",
           "sentence": "For job interviews, he practiced explaining what he had learned from volunteering.",
           "target": "job interviews",
-          "ipa": "fɔːɹ dʒˈɑːb ˈɪntɚvjˌuːz, hiː pɹˈæktɪst ɛksplˈeɪnɪŋ wʌt hiː hæd lˈɜːnd fɹʌm vˌɑːləntˈɪɹɪŋ."
+          "ipa": "/fɚ dʒɑb ˈɪn.tɚ.ˌvjuz hi ˈpɹæk.təst ɪk.ˈspleɪ.nɪŋ wʌt hi hæd lɝnd fɹʌm ˌvɔ.lən.ˈtɪ.ɹɪŋ/",
+          "ipa_original": "fɔːɹ dʒˈɑːb ˈɪntɚvjˌuːz, hiː pɹˈæktɪst ɛksplˈeɪnɪŋ wʌt hiː hæd lˈɜːnd fɹʌm vˌɑːləntˈɪɹɪŋ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_11_06",
           "sentence": "During job interviews, she explained how she handled a difficult shift.",
           "target": "job interviews",
-          "ipa": "dˈʊɹɹɪŋ dʒˈɑːb ˈɪntɚvjˌuːz, ʃiː ɛksplˈeɪnd hˌaʊ ʃiː hˈændəld ɐ dˈɪfɪkəlt ʃˈɪft."
+          "ipa": "/ˈdʊ.ɹɪŋ dʒɑb ˈɪn.tɚ.ˌvjuz ʃi ɪk.ˈspleɪnd haʊ ʃi ˈhæn.dəld ə ˈdɪ.fə.kəlt ʃɪft/",
+          "ipa_original": "dˈʊɹɹɪŋ dʒˈɑːb ˈɪntɚvjˌuːz, ʃiː ɛksplˈeɪnd hˌaʊ ʃiː hˈændəld ɐ dˈɪfɪkəlt ʃˈɪft.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dʒˈɑːb ˈɪntɚvjˌuːz/"
+  "ipa": "/dʒɑb ˈɪn.tɚ.ˌvjuz/",
+  "ipa_original": "/dʒˈɑːb ˈɪntɚvjˌuːz/",
+  "ipa_accent": "en-US"
 }

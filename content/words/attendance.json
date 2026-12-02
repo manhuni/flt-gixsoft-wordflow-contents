@@ -3,7 +3,7 @@
   "text": "attendance",
   "type": "WORD",
   "frequency": 500,
-  "ipa": "/əˈtɛndəns/",
+  "ipa": "/ə.ˈtɛn.dəns/",
   "forms": [],
   "topic_ids": [
     "topic_study"
@@ -22,16 +22,22 @@
           "sentence": "Attendance at the lecture is not compulsory.",
           "target": "Attendance",
           "cefr": "B2",
-          "ipa": "ɐtˈɛndəns æt ðə lˈɛktʃɚɹ ɪz nˌɑːt kəmpˈʌlsɚɹi"
+          "ipa": "/ə.ˈtɛn.dəns ət ðə ˈlɛk.tʃɚ ɪz nɑt kəm.ˈpʌl.sɚ.i/",
+          "ipa_original": "ɐtˈɛndəns æt ðə lˈɛktʃɚɹ ɪz nˌɑːt kəmpˈʌlsɚɹi",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_attendance_2",
           "sentence": "His attendance at work has been very good.",
           "target": "attendance",
           "cefr": "B2",
-          "ipa": "hɪz ɐtˈɛndəns æt wˈɜːk hˈæzbiːn vˈɛɹi ɡˈʊd"
+          "ipa": "/hɪz ə.ˈtɛn.dəns ət wɝk hæz bɪn ˈvɛ.ɹi ɡʊd/",
+          "ipa_original": "hɪz ɐtˈɛndəns æt wˈɜːk hˈæzbiːn vˈɛɹi ɡˈʊd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/əˈtɛndəns/",
+  "ipa_accent": "en-US"
 }

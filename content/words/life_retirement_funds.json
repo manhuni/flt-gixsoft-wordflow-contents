@@ -20,10 +20,14 @@
           "id": "ex_life_12_23",
           "sentence": "The seminar on retirement funds explained how regular contributions can add up over time.",
           "target": "retirement funds",
-          "ipa": "ðə sˈɛmɪnˌɑːɹ ˌɔn ɹᵻtˈaɪɚmənt fˈʌndz ɛksplˈeɪnd hˌaʊ ɹˈɛɡjʊlɚ kˌɑːntɹɪbjˈuːʃənz kæn ˈæd ˌʌp ˌoʊvɚ tˈaɪm."
+          "ipa": "/ðə ˈsɛ.mə.ˌnɑɹ ɑn ɹi.ˈtaɪ.ɚ.mənt fʌndz ɪk.ˈspleɪnd haʊ ˈɹɛɡ.jə.lɚ ˌkɑn.tɹəb.ˈju.ʃənz kən æd ʌp ˈoʊ.vɚ taɪm/",
+          "ipa_original": "ðə sˈɛmɪnˌɑːɹ ˌɔn ɹᵻtˈaɪɚmənt fˈʌndz ɛksplˈeɪnd hˌaʊ ɹˈɛɡjʊlɚ kˌɑːntɹɪbjˈuːʃənz kæn ˈæd ˌʌp ˌoʊvɚ tˈaɪm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻtˈaɪɚmənt fˈʌndz/"
+  "ipa": "/ɹi.ˈtaɪ.ɚ.mənt fʌndz/",
+  "ipa_original": "/ɹᵻtˈaɪɚmənt fˈʌndz/",
+  "ipa_accent": "en-US"
 }

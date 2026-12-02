@@ -3,7 +3,7 @@
   "text": "urgent",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈɜːrdʒənt/",
+  "ipa": "/ˈɝ.dʒənt/",
   "forms": [],
   "topic_ids": [
     "topic_work"
@@ -22,16 +22,22 @@
           "sentence": "There is an urgent message from the office.",
           "target": "urgent",
           "cefr": "A2",
-          "ipa": "ðɛɹ ɪz ɐn ˈɜːdʒənt mˈɛsɪdʒ fɹʌmðɪ ˈɑːfɪs"
+          "ipa": "/ðɛɹ ɪz ən ˈɝ.dʒənt ˈmɛ.sədʒ fɹʌm ði ˈɔ.fɪs/",
+          "ipa_original": "ðɛɹ ɪz ɐn ˈɜːdʒənt mˈɛsɪdʒ fɹʌmðɪ ˈɑːfɪs",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_urgent_2",
           "sentence": "This repair is urgent, the pipe is leaking.",
           "target": "urgent",
           "cefr": "A2",
-          "ipa": "ðɪs ɹᵻpˈɛɹ ɪz ˈɜːdʒənt ðə pˈaɪp ɪz lˈiːkɪŋ"
+          "ipa": "/ðɪs ɹɪ.ˈpɛɹ ɪz ˈɝ.dʒənt ðə paɪp ɪz ˈli.kɪŋ/",
+          "ipa_original": "ðɪs ɹᵻpˈɛɹ ɪz ˈɜːdʒənt ðə pˈaɪp ɪz lˈiːkɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɜːrdʒənt/",
+  "ipa_accent": "en-US"
 }

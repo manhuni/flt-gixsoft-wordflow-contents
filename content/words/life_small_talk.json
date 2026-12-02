@@ -20,16 +20,22 @@
           "id": "ex_life_14_19",
           "sentence": "We made small talk about the weather while waiting for the event to start.",
           "target": "small talk",
-          "ipa": "wiː mˌeɪd smˈɔːl tˈɔːk ɐbˌaʊt ðə wˈɛðɚ wˌaɪl wˈeɪɾɪŋ fɚðɪ ᵻvˈɛnt tə stˈɑːɹt."
+          "ipa": "/wi meɪd smɔl tɔk ə.ˈbaʊt ðə ˈwɛ.ðɚ waɪl ˈweɪ.tɪŋ fɚ ði ɪ.ˈvɛnt tə stɑɹt/",
+          "ipa_original": "wiː mˌeɪd smˈɔːl tˈɔːk ɐbˌaʊt ðə wˈɛðɚ wˌaɪl wˈeɪɾɪŋ fɚðɪ ᵻvˈɛnt tə stˈɑːɹt.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_14_reading",
           "sentence": "At the neighborhood dinner, small talk started with a comment about the crowded entrance. As the line moved, two strangers discovered they had been taking the same bus to work for months. Before leaving, they agreed to meet at the stop the following Monday.",
           "target": "small talk",
-          "ipa": "æt ðə nˈeɪbɚhˌʊd dˈɪnɚ, smˈɔːl tˈɔːk stˈɑːɹɾᵻd wɪð ɐ kˈɑːmɛnt ɐbˌaʊt ðə kɹˈaʊdᵻd ˈɛntɹəns. æz ðə lˈaɪn mˈuːvd, tˈuː stɹˈeɪndʒɚz dɪskˈʌvɚd ðeɪ hɐdbɪn tˈeɪkɪŋ ðə sˈeɪm bˈʌs tə wˈɜːk fɔːɹ mˈʌnθs. bᵻfˌɔːɹ lˈiːvɪŋ, ðeɪ ɐɡɹˈiːd tə mˈiːt æt ðə stˈɑːp ðə fˈɑːloʊɪŋ mˈʌndeɪ."
+          "ipa": "/ət ðə ˈneɪ.bɚ.ˌhʊd ˈdɪ.nɚ smɔl tɔk ˈstɑɹ.tɪd wɪð ə ˈkɑ.mɛnt ə.ˈbaʊt ðə ˈkɹaʊ.dəd ˈɛn.tɹəns æz ðə laɪn muvd tu ˈstɹeɪn.dʒɚz dɪ.ˈskʌ.vɚd ðeɪ hæd bɪn ˈteɪ.kɪŋ ðə seɪm bʌs tə wɝk fɚ mʌnθs bɪ.ˈfɔɹ ˈli.vɪŋ ðeɪ ə.ˈɡɹid tə mit ət ðə stɑp ðə ˈfɑ.loʊ.ɪŋ ˈmʌn.di/",
+          "ipa_original": "æt ðə nˈeɪbɚhˌʊd dˈɪnɚ, smˈɔːl tˈɔːk stˈɑːɹɾᵻd wɪð ɐ kˈɑːmɛnt ɐbˌaʊt ðə kɹˈaʊdᵻd ˈɛntɹəns. æz ðə lˈaɪn mˈuːvd, tˈuː stɹˈeɪndʒɚz dɪskˈʌvɚd ðeɪ hɐdbɪn tˈeɪkɪŋ ðə sˈeɪm bˈʌs tə wˈɜːk fɔːɹ mˈʌnθs. bᵻfˌɔːɹ lˈiːvɪŋ, ðeɪ ɐɡɹˈiːd tə mˈiːt æt ðə stˈɑːp ðə fˈɑːloʊɪŋ mˈʌndeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/smˈɔːl tˈɔːk/"
+  "ipa": "/smɔl tɔk/",
+  "ipa_original": "/smˈɔːl tˈɔːk/",
+  "ipa_accent": "en-US"
 }

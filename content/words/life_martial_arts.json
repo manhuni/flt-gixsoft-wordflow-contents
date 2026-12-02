@@ -20,10 +20,14 @@
           "id": "ex_life_22_24",
           "sentence": "The martial arts instructor checked that beginners could perform the movement safely.",
           "target": "martial arts",
-          "ipa": "ðə mˈɑːɹʃəl ˈɑːɹts ɪnstɹˈʌktɚ tʃˈɛkt ðæt bɪɡˈɪnɚz kʊd pɚfˈɔːɹm ðə mˈuːvmənt sˈeɪfli."
+          "ipa": "/ðə ˈmɑɹ.ʃəl ɑɹts ˌɪn.ˈstɹʌk.tɚ tʃɛkt ðæt bɪ.ˈɡɪ.nɚz kʊd pɚ.ˈfɔɹm ðə ˈmuv.mənt ˈseɪ.fli/",
+          "ipa_original": "ðə mˈɑːɹʃəl ˈɑːɹts ɪnstɹˈʌktɚ tʃˈɛkt ðæt bɪɡˈɪnɚz kʊd pɚfˈɔːɹm ðə mˈuːvmənt sˈeɪfli.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɑːɹʃəl ˈɑːɹts/"
+  "ipa": "/ˈmɑɹ.ʃəl ɑɹts/",
+  "ipa_original": "/mˈɑːɹʃəl ˈɑːɹts/",
+  "ipa_accent": "en-US"
 }

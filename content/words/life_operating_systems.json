@@ -20,10 +20,14 @@
           "id": "ex_life_17_04",
           "sentence": "These operating systems receive security updates on different schedules.",
           "target": "operating systems",
-          "ipa": "ðiːz ˈɑːpɚɹˌeɪɾɪŋ sˈɪstəmz ɹᵻsˈiːv sᵻkjˈʊɹɹᵻɾi ˈʌpdeɪts ˌɔn dˈɪfɹənt skˈɛdʒuːlz."
+          "ipa": "/ðiz ˈɑ.pɚ.ˌeɪ.tɪŋ ˈsɪ.stəmz ɹə.ˈsiv sɪ.ˈkjʊ.ɹə.ti əp.ˈdeɪts ɑn ˈdɪ.fɚ.ənt ˈskɛ.dʒʊlz/",
+          "ipa_original": "ðiːz ˈɑːpɚɹˌeɪɾɪŋ sˈɪstəmz ɹᵻsˈiːv sᵻkjˈʊɹɹᵻɾi ˈʌpdeɪts ˌɔn dˈɪfɹənt skˈɛdʒuːlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːpɚɹˌeɪɾɪŋ sˈɪstəmz/"
+  "ipa": "/ˈɑ.pɚ.ˌeɪ.tɪŋ ˈsɪ.stəmz/",
+  "ipa_original": "/ˈɑːpɚɹˌeɪɾɪŋ sˈɪstəmz/",
+  "ipa_accent": "en-US"
 }

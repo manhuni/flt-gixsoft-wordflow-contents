@@ -3,7 +3,7 @@
   "text": "install",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ɪnˈstɔːl/",
+  "ipa": "/ˌɪn.ˈstɔl/",
   "forms": [
     "installs",
     "installed",
@@ -26,16 +26,22 @@
           "sentence": "Install the app and sign in.",
           "target": "Install",
           "cefr": "A2",
-          "ipa": "ɪnstˈɔːl ðɪ ˈæp ænd sˈaɪn ˈɪn"
+          "ipa": "/ˌɪn.ˈstɔl ði æp ənd saɪn ɪn/",
+          "ipa_original": "ɪnstˈɔːl ðɪ ˈæp ænd sˈaɪn ˈɪn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_install_2",
           "sentence": "We installed the new program on ten computers.",
           "target": "installed",
           "cefr": "A2",
-          "ipa": "wiː ɪnstˈɔːld ðə nˈuː pɹˈoʊɡɹæm ˌɔn tˈɛn kəmpjˈuːɾɚz"
+          "ipa": "/wi ˌɪn.ˈstɔld ðə nu ˈpɹoʊ.ˌɡɹæm ɑn tɛn kəm.ˈpju.tɚz/",
+          "ipa_original": "wiː ɪnstˈɔːld ðə nˈuː pɹˈoʊɡɹæm ˌɔn tˈɛn kəmpjˈuːɾɚz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɪnˈstɔːl/",
+  "ipa_accent": "en-US"
 }

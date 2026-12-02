@@ -3,7 +3,7 @@
   "text": "journey",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/ˈdʒɜːrni/",
+  "ipa": "/ˈdʒɝ.ni/",
   "forms": [
     "journeys"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The journey home took six hours.",
           "target": "journey",
           "cefr": "A2",
-          "ipa": "ðə dʒˈɜːni hˈoʊm tˈʊk sˈɪks ˈaʊɚz"
+          "ipa": "/ðə ˈdʒɝ.ni hoʊm tʊk sɪks ˈaʊ.ɚz/",
+          "ipa_original": "ðə dʒˈɜːni hˈoʊm tˈʊk sˈɪks ˈaʊɚz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_journey_2",
           "sentence": "It was a long journey but the view was worth it.",
           "target": "journey",
           "cefr": "A2",
-          "ipa": "ɪt wʌzɐ lˈɔŋ dʒˈɜːni bˌʌt ðə vjˈuː wʌz wˈɜːθ ɪt"
+          "ipa": "/ɪt wəz ə lɔŋ ˈdʒɝ.ni bʌt ðə vju wəz wɝθ ɪt/",
+          "ipa_original": "ɪt wʌzɐ lˈɔŋ dʒˈɜːni bˌʌt ðə vjˈuː wʌz wˈɜːθ ɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈdʒɜːrni/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_02_18",
           "sentence": "The story about a friendly dog gave the class a way to discuss childhood fears.",
           "target": "childhood fears",
-          "ipa": "ðə stˈɔːɹi ɐbˌaʊt ɐ fɹˈɛndli dˈɑːɡ ɡˈeɪv ðə klˈæs ɐ wˈeɪ tə dɪskˈʌs tʃˈaɪldhʊd fˈɪɹz."
+          "ipa": "/ðə ˈstɔ.ɹi ə.ˈbaʊt ə ˈfɹɛnd.li dɔɡ ɡeɪv ðə klæs ə weɪ tə dɪ.ˈskʌs ˈtʃaɪld.ˌhʊd fɪɹz/",
+          "ipa_original": "ðə stˈɔːɹi ɐbˌaʊt ɐ fɹˈɛndli dˈɑːɡ ɡˈeɪv ðə klˈæs ɐ wˈeɪ tə dɪskˈʌs tʃˈaɪldhʊd fˈɪɹz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈaɪldhʊd fˈɪɹz/"
+  "ipa": "/ˈtʃaɪld.ˌhʊd fɪɹz/",
+  "ipa_original": "/tʃˈaɪldhʊd fˈɪɹz/",
+  "ipa_accent": "en-US"
 }

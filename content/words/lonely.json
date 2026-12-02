@@ -3,7 +3,7 @@
   "text": "lonely",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈloʊnli/",
+  "ipa": "/ˈloʊn.li/",
   "forms": [
     "lonelier",
     "loneliest"
@@ -25,16 +25,22 @@
           "sentence": "New students often feel lonely in the first weeks.",
           "target": "lonely",
           "cefr": "A2",
-          "ipa": "nˈuː stˈuːdənts ˈɔfən fˈiːl lˈoʊnli ɪnðə fˈɜːst wˈiːks"
+          "ipa": "/nu ˈstu.dənts ˈɔ.fən fil ˈloʊn.li ɪn ðə fɝst wiks/",
+          "ipa_original": "nˈuː stˈuːdənts ˈɔfən fˈiːl lˈoʊnli ɪnðə fˈɜːst wˈiːks",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_lonely_2",
           "sentence": "The house feels lonely at night.",
           "target": "lonely",
           "cefr": "A2",
-          "ipa": "ðə hˈaʊs fˈiːlz lˈoʊnli æt nˈaɪt"
+          "ipa": "/ðə haʊs filz ˈloʊn.li ət naɪt/",
+          "ipa_original": "ðə hˈaʊs fˈiːlz lˈoʊnli æt nˈaɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈloʊnli/",
+  "ipa_accent": "en-US"
 }

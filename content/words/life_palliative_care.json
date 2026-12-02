@@ -20,10 +20,14 @@
           "id": "ex_life_25_17",
           "sentence": "The palliative care team met with her to discuss ways to make daily life more comfortable.",
           "target": "palliative care",
-          "ipa": "ðə pˈæliətˌɪv kˈɛɹ tˈiːm mˈɛt wɪð hɜː tə dɪskˈʌs wˈeɪz tə mˌeɪk dˈeɪli lˈaɪf mˈɔːɹ kˈʌmftəbəl."
+          "ipa": "/ðə ˈpæ.li.ə.tɪv kɛɹ tim mɛt wɪð hɝ tə dɪ.ˈskʌs weɪz tə meɪk ˈdeɪ.li laɪf mɔɹ ˈkʌm.fɚ.tə.bəl/",
+          "ipa_original": "ðə pˈæliətˌɪv kˈɛɹ tˈiːm mˈɛt wɪð hɜː tə dɪskˈʌs wˈeɪz tə mˌeɪk dˈeɪli lˈaɪf mˈɔːɹ kˈʌmftəbəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈæliətˌɪv kˈɛɹ/"
+  "ipa": "/ˈpæ.li.ə.tɪv kɛɹ/",
+  "ipa_original": "/pˈæliətˌɪv kˈɛɹ/",
+  "ipa_accent": "en-US"
 }

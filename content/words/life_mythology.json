@@ -20,10 +20,14 @@
           "id": "ex_life_20_18",
           "sentence": "The mythology course looked at how stories about gods explained the natural world.",
           "target": "mythology",
-          "ipa": "ðə mɪθˈɑːlədʒi kˈɔːɹs lˈʊkt æt hˌaʊ stˈɔːɹiz ɐbˌaʊt ɡˈɑːdz ɛksplˈeɪnd ðə nˈætʃɚɹəl wˈɜːld."
+          "ipa": "/ðə mə.ˈθɑ.lə.ˌdʒi kɔɹs lʊkt ət haʊ ˈstɔ.ɹiz ə.ˈbaʊt ɡɑdz ɪk.ˈspleɪnd ðə ˈnæ.tʃɚ.əl wɝld/",
+          "ipa_original": "ðə mɪθˈɑːlədʒi kˈɔːɹs lˈʊkt æt hˌaʊ stˈɔːɹiz ɐbˌaʊt ɡˈɑːdz ɛksplˈeɪnd ðə nˈætʃɚɹəl wˈɜːld.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mɪθˈɑːlədʒi/"
+  "ipa": "/mə.ˈθɑ.lə.ˌdʒi/",
+  "ipa_original": "/mɪθˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

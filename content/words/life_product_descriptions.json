@@ -20,10 +20,14 @@
           "id": "ex_life_13_08",
           "sentence": "She compared the product descriptions to check what each box included.",
           "target": "product descriptions",
-          "ipa": "ʃiː kəmpˈɛɹd ðə pɹˈɑːdʌkt dᵻskɹˈɪpʃənz tə tʃˈɛk wʌt ˈiːtʃ bˈɑːks ɪŋklˈuːdᵻd."
+          "ipa": "/ʃi kəm.ˈpɛɹd ðə ˈpɹɑ.dəkt dɪ.ˈskɹɪp.ʃənz tə tʃɛk wʌt itʃ bɑks ˌɪn.ˈklu.dəd/",
+          "ipa_original": "ʃiː kəmpˈɛɹd ðə pɹˈɑːdʌkt dᵻskɹˈɪpʃənz tə tʃˈɛk wʌt ˈiːtʃ bˈɑːks ɪŋklˈuːdᵻd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈɑːdʌkt dᵻskɹˈɪpʃənz/"
+  "ipa": "/ˈpɹɑ.dəkt dɪ.ˈskɹɪp.ʃənz/",
+  "ipa_original": "/pɹˈɑːdʌkt dᵻskɹˈɪpʃənz/",
+  "ipa_accent": "en-US"
 }

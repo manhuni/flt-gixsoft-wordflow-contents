@@ -20,10 +20,14 @@
           "id": "ex_life_02_17",
           "sentence": "One child used the toy first, and the other waited while they practiced sharing and taking turns.",
           "target": "sharing and taking turns",
-          "ipa": "wˈʌn tʃˈaɪld jˈuːzd ðə tˈɔɪ fˈɜːst, ænd ðɪ ˈʌðɚ wˈeɪɾᵻd wˌaɪl ðeɪ pɹˈæktɪst ʃˈɛɹɪŋ ænd tˈeɪkɪŋ tˈɜːnz."
+          "ipa": "/wʌn tʃaɪld juzd ðə tɔɪ fɝst ənd ði ˈʌ.ðɚ ˈweɪ.tɪd waɪl ðeɪ ˈpɹæk.təst ˈʃɛ.ɹɪŋ ənd ˈteɪ.kɪŋ tɝnz/",
+          "ipa_original": "wˈʌn tʃˈaɪld jˈuːzd ðə tˈɔɪ fˈɜːst, ænd ðɪ ˈʌðɚ wˈeɪɾᵻd wˌaɪl ðeɪ pɹˈæktɪst ʃˈɛɹɪŋ ænd tˈeɪkɪŋ tˈɜːnz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ʃˈɛɹɪŋ ænd tˈeɪkɪŋ tˈɜːnz/"
+  "ipa": "/ˈʃɛ.ɹɪŋ ənd ˈteɪ.kɪŋ tɝnz/",
+  "ipa_original": "/ʃˈɛɹɪŋ ænd tˈeɪkɪŋ tˈɜːnz/",
+  "ipa_accent": "en-US"
 }

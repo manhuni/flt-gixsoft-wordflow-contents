@@ -20,10 +20,14 @@
           "id": "ex_life_11_19",
           "sentence": "Their supervisor helped resolve two workplace conflicts about schedules.",
           "target": "workplace conflicts",
-          "ipa": "ðɛɹ sˈuːpɚvˌaɪzɚ hˈɛlpt ɹᵻzˈɑːlv tˈuː wˈɜːkpleɪs kˈɑːnflɪkts ɐbˌaʊt skˈɛdʒuːlz."
+          "ipa": "/ðɛɹ ˈsu.pɚ.ˌvaɪ.zɚ hɛlpt ɹi.ˈzɑlv tu ˈwɝk.ˌpleɪs kən.ˈflɪkts ə.ˈbaʊt ˈskɛ.dʒʊlz/",
+          "ipa_original": "ðɛɹ sˈuːpɚvˌaɪzɚ hˈɛlpt ɹᵻzˈɑːlv tˈuː wˈɜːkpleɪs kˈɑːnflɪkts ɐbˌaʊt skˈɛdʒuːlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɜːkpleɪs kˈɑːnflɪkts/"
+  "ipa": "/ˈwɝk.ˌpleɪs kən.ˈflɪkts/",
+  "ipa_original": "/wˈɜːkpleɪs kˈɑːnflɪkts/",
+  "ipa_accent": "en-US"
 }

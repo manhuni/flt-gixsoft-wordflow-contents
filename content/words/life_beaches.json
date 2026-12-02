@@ -20,10 +20,14 @@
           "id": "ex_life_16_11",
           "sentence": "The busiest beaches had lifeguards and signs marking the swimming area.",
           "target": "beaches",
-          "ipa": "ðə bˈɪziɪst bˈiːtʃᵻz hæd lˈaɪfɡɑːɹdz ænd sˈaɪnz mˈɑːɹkɪŋ ðə swˈɪmɪŋ ˈɛɹiə."
+          "ipa": "/ðə ˈbɪ.zi.əst ˈbi.tʃəz hæd ˈlaɪf.ˌɡɑɹdz ənd saɪnz ˈmɑɹ.kɪŋ ðə ˈswɪ.mɪŋ ˈɛ.ɹi.ə/",
+          "ipa_original": "ðə bˈɪziɪst bˈiːtʃᵻz hæd lˈaɪfɡɑːɹdz ænd sˈaɪnz mˈɑːɹkɪŋ ðə swˈɪmɪŋ ˈɛɹiə.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈiːtʃᵻz/"
+  "ipa": "/ˈbi.tʃəz/",
+  "ipa_original": "/bˈiːtʃᵻz/",
+  "ipa_accent": "en-US"
 }

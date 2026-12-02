@@ -3,7 +3,7 @@
   "text": "describe",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/dɪˈskraɪb/",
+  "ipa": "/dɪ.ˈskɹaɪb/",
   "forms": [
     "describes",
     "described",
@@ -26,16 +26,22 @@
           "sentence": "Describe the house in three sentences.",
           "target": "Describe",
           "cefr": "B1",
-          "ipa": "dᵻskɹˈaɪb ðə hˈaʊs ɪn θɹˈiː sˈɛntənsᵻz"
+          "ipa": "/dɪ.ˈskɹaɪb ðə haʊs ɪn θɹi ˈsɛn.tən.səz/",
+          "ipa_original": "dᵻskɹˈaɪb ðə hˈaʊs ɪn θɹˈiː sˈɛntənsᵻz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_describe_2",
           "sentence": "She described the room in great detail.",
           "target": "described",
           "cefr": "B1",
-          "ipa": "ʃiː dᵻskɹˈaɪbd ðə ɹˈuːm ɪn ɡɹˈeɪt diːtˈeɪl"
+          "ipa": "/ʃi dɪ.ˈskɹaɪbd ðə ɹum ɪn ɡɹeɪt dɪ.ˈteɪl/",
+          "ipa_original": "ʃiː dᵻskɹˈaɪbd ðə ɹˈuːm ɪn ɡɹˈeɪt diːtˈeɪl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/dɪˈskraɪb/",
+  "ipa_accent": "en-US"
 }

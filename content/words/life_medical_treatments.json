@@ -20,10 +20,14 @@
           "id": "ex_life_10_19",
           "sentence": "The doctor explained the available medical treatments and asked the patient what mattered most to her.",
           "target": "medical treatments",
-          "ipa": "ðə dˈɑːktɚɹ ɛksplˈeɪnd ðɪ ɐvˈeɪləbəl mˈɛdɪkəl tɹˈiːtmənts ænd ˈæskt ðə pˈeɪʃənt wʌt mˈæɾɚd mˈoʊst tə hɜː."
+          "ipa": "/ðə ˈdɑk.tɚ ɪk.ˈspleɪnd ði ə.ˈveɪ.lə.bəl ˈmɛ.də.kəl ˈtɹit.mənts ənd æskt ðə ˈpeɪ.ʃənt wʌt ˈmæ.tɚd moʊst tə hɝ/",
+          "ipa_original": "ðə dˈɑːktɚɹ ɛksplˈeɪnd ðɪ ɐvˈeɪləbəl mˈɛdɪkəl tɹˈiːtmənts ænd ˈæskt ðə pˈeɪʃənt wʌt mˈæɾɚd mˈoʊst tə hɜː.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɛdɪkəl tɹˈiːtmənts/"
+  "ipa": "/ˈmɛ.də.kəl ˈtɹit.mənts/",
+  "ipa_original": "/mˈɛdɪkəl tɹˈiːtmənts/",
+  "ipa_accent": "en-US"
 }

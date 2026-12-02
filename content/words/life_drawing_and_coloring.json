@@ -20,10 +20,14 @@
           "id": "ex_life_02_09",
           "sentence": "She chose a green crayon for the leaves during drawing and coloring.",
           "target": "drawing and coloring",
-          "ipa": "ʃiː tʃˈoʊz ɐ ɡɹˈiːn kɹˈeɪɑːn fɚðə lˈiːvz dˈʊɹɹɪŋ dɹˈɔːɪŋ ænd kˈʌlɚɹɪŋ."
+          "ipa": "/ʃi tʃoʊz ə ɡɹin ˈkɹeɪ.ˌɑn fɚ ðə livz ˈdʊ.ɹɪŋ ˈdɹɔ.ɪŋ ənd ˈkʌ.lɚ.ɪŋ/",
+          "ipa_original": "ʃiː tʃˈoʊz ɐ ɡɹˈiːn kɹˈeɪɑːn fɚðə lˈiːvz dˈʊɹɹɪŋ dɹˈɔːɪŋ ænd kˈʌlɚɹɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dɹˈɔːɪŋ ænd kˈʌlɚɹɪŋ/"
+  "ipa": "/ˈdɹɔ.ɪŋ ənd ˈkʌ.lɚ.ɪŋ/",
+  "ipa_original": "/dɹˈɔːɪŋ ænd kˈʌlɚɹɪŋ/",
+  "ipa_accent": "en-US"
 }

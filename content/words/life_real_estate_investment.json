@@ -20,10 +20,14 @@
           "id": "ex_life_12_18",
           "sentence": "During the discussion on real estate investment, the group compared the expected rent with the costs of owning a home.",
           "target": "real estate investment",
-          "ipa": "dˈʊɹɹɪŋ ðə dɪskˈʌʃən ˌɔn ɹˈiːəl ᵻstˈeɪt ɪnvˈɛstmənt, ðə ɡɹˈuːp kəmpˈɛɹd ðɪ ɛkspˈɛktᵻd ɹˈɛnt wɪððə kˈɔsts ʌv ˈoʊnɪŋ ɐ hˈoʊm."
+          "ipa": "/ˈdʊ.ɹɪŋ ðə dɪ.ˈskʌ.ʃən ɑn ɹil ɪ.ˈsteɪt ˌɪn.ˈvɛst.mənt ðə ɡɹup kəm.ˈpɛɹd ði ɪk.ˈspɛk.təd ɹɛnt wɪð ðə kɑsts əv ˈoʊ.nɪŋ ə hoʊm/",
+          "ipa_original": "dˈʊɹɹɪŋ ðə dɪskˈʌʃən ˌɔn ɹˈiːəl ᵻstˈeɪt ɪnvˈɛstmənt, ðə ɡɹˈuːp kəmpˈɛɹd ðɪ ɛkspˈɛktᵻd ɹˈɛnt wɪððə kˈɔsts ʌv ˈoʊnɪŋ ɐ hˈoʊm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈiːəl ᵻstˈeɪt ɪnvˈɛstmənt/"
+  "ipa": "/ɹil ɪ.ˈsteɪt ˌɪn.ˈvɛst.mənt/",
+  "ipa_original": "/ɹˈiːəl ᵻstˈeɪt ɪnvˈɛstmənt/",
+  "ipa_accent": "en-US"
 }

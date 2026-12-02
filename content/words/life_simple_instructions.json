@@ -20,10 +20,14 @@
           "id": "ex_life_02_19",
           "sentence": "Put your coat on the hook is one of the simple instructions used at school.",
           "target": "simple instructions",
-          "ipa": "pˌʊt jʊɹ kˈoʊt ɔnðə hˈʊk ɪz wˈʌn ʌvðə sˈɪmpəl ɪnstɹˈʌkʃənz jˈuːzd æt skˈuːl."
+          "ipa": "/pʊt jɔɹ koʊt ɑn ðə hʊk ɪz wʌn əv ðə ˈsɪm.pəl ˌɪn.ˈstɹʌk.ʃənz juzd ət skul/",
+          "ipa_original": "pˌʊt jʊɹ kˈoʊt ɔnðə hˈʊk ɪz wˈʌn ʌvðə sˈɪmpəl ɪnstɹˈʌkʃənz jˈuːzd æt skˈuːl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈɪmpəl ɪnstɹˈʌkʃənz/"
+  "ipa": "/ˈsɪm.pəl ˌɪn.ˈstɹʌk.ʃənz/",
+  "ipa_original": "/sˈɪmpəl ɪnstɹˈʌkʃənz/",
+  "ipa_accent": "en-US"
 }

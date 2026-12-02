@@ -20,10 +20,14 @@
           "id": "ex_life_01_03",
           "sentence": "At the prenatal class, two parents asked what they should bring to the hospital for childbirth.",
           "target": "childbirth",
-          "ipa": "æt ðə pɹɪnˈeɪɾəl klˈæs, tˈuː pˈɛɹənts ˈæskt wʌt ðeɪ ʃˌʊd bɹˈɪŋ tə ðə hˈɑːspɪɾəl fɔːɹ tʃˈaɪldbɜːθ."
+          "ipa": "/ət ðə pɹi.ˈneɪ.təl klæs tu ˈpɛ.ɹənts æskt wʌt ðeɪ ʃʊd bɹɪŋ tə ðə ˈhɑ.ˌspɪ.təl fɚ ˈtʃaɪld.ˌbɝθ/",
+          "ipa_original": "æt ðə pɹɪnˈeɪɾəl klˈæs, tˈuː pˈɛɹənts ˈæskt wʌt ðeɪ ʃˌʊd bɹˈɪŋ tə ðə hˈɑːspɪɾəl fɔːɹ tʃˈaɪldbɜːθ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈaɪldbɜːθ/"
+  "ipa": "/ˈtʃaɪld.ˌbɝθ/",
+  "ipa_original": "/tʃˈaɪldbɜːθ/",
+  "ipa_accent": "en-US"
 }

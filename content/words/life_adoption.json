@@ -20,10 +20,14 @@
           "id": "ex_life_07_23",
           "sentence": "Before the adoption was complete, the family met with a social worker to ask about the next steps.",
           "target": "adoption",
-          "ipa": "bᵻfˌɔːɹ ðɪ ɐdˈɑːpʃən wʌz kəmplˈiːt, ðə fˈæmɪli mˈɛt wɪð ɐ sˈoʊʃəl wˈɜːkɚ tʊ ˈæsk ɐbˌaʊt ðə nˈɛkst stˈɛps."
+          "ipa": "/bɪ.ˈfɔɹ ði ə.ˈdɑp.ʃən wəz kəm.ˈplit ðə ˈfæ.mə.li mɛt wɪð ə ˈsoʊ.ʃəl ˈwɝ.kɚ tə æsk ə.ˈbaʊt ðə nɛkst stɛps/",
+          "ipa_original": "bᵻfˌɔːɹ ðɪ ɐdˈɑːpʃən wʌz kəmplˈiːt, ðə fˈæmɪli mˈɛt wɪð ɐ sˈoʊʃəl wˈɜːkɚ tʊ ˈæsk ɐbˌaʊt ðə nˈɛkst stˈɛps.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɐdˈɑːpʃən/"
+  "ipa": "/ə.ˈdɑp.ʃən/",
+  "ipa_original": "/ɐdˈɑːpʃən/",
+  "ipa_accent": "en-US"
 }

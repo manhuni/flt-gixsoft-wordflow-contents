@@ -20,10 +20,14 @@
           "id": "ex_life_14_02",
           "sentence": "During my self-introduction, I mentioned my name, my role, and one thing I enjoy.",
           "target": "self-introduction",
-          "ipa": "dˈʊɹɹɪŋ maɪ sˈɛlfˌɪntɹədˈʌkʃən, aɪ mˈɛnʃənd maɪ nˈeɪm, maɪ ɹˈoʊl, ænd wˈʌn θˈɪŋ aɪ ɛndʒˈɔɪ."
+          "ipa": "/ˈdʊ.ɹɪŋ maɪ sɛlf ˌɪn.tɹə.ˈdʌk.ʃən aɪ ˈmɛn.ʃənd maɪ neɪm maɪ ɹoʊl ənd wʌn θɪŋ aɪ ˌɛn.ˈdʒɔɪ/",
+          "ipa_original": "dˈʊɹɹɪŋ maɪ sˈɛlfˌɪntɹədˈʌkʃən, aɪ mˈɛnʃənd maɪ nˈeɪm, maɪ ɹˈoʊl, ænd wˈʌn θˈɪŋ aɪ ɛndʒˈɔɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈɛlfˌɪntɹədˈʌkʃən/"
+  "ipa": "/sɛlf ˌɪn.tɹə.ˈdʌk.ʃən/",
+  "ipa_original": "/sˈɛlfˌɪntɹədˈʌkʃən/",
+  "ipa_accent": "en-US"
 }

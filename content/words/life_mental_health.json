@@ -21,16 +21,22 @@
           "id": "ex_life_05_23",
           "sentence": "The school counselor ran a session on mental health and where students could seek support.",
           "target": "mental health",
-          "ipa": "ðə skˈuːl kˈaʊnsəlɚ ɹˈæn ɐ sˈɛʃən ˌɔn mˈɛntəl hˈɛlθ ænd wˌɛɹ stˈuːdənts kʊd sˈiːk səpˈɔːɹt."
+          "ipa": "/ðə skul ˈkaʊn.sə.lɚ ɹæn ə ˈsɛ.ʃən ɑn ˈmɛn.təl hɛlθ ənd wɛɹ ˈstu.dənts kʊd sik sə.ˈpɔɹt/",
+          "ipa_original": "ðə skˈuːl kˈaʊnsəlɚ ɹˈæn ɐ sˈɛʃən ˌɔn mˈɛntəl hˈɛlθ ænd wˌɛɹ stˈuːdənts kʊd sˈiːk səpˈɔːɹt.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_10_24",
           "sentence": "The workshop on mental health gave participants a list of local support options.",
           "target": "mental health",
-          "ipa": "ðə wˈɜːkʃɑːp ˌɔn mˈɛntəl hˈɛlθ ɡˈeɪv pɑːɹtˈɪsɪpənts ɐ lˈɪst ʌv lˈoʊkəl səpˈɔːɹt ˈɑːpʃənz."
+          "ipa": "/ðə ˈwɝk.ˌʃɑp ɑn ˈmɛn.təl hɛlθ ɡeɪv pɑɹ.ˈtɪ.sə.pənts ə lɪst əv ˈloʊ.kəl sə.ˈpɔɹt ˈɑp.ʃənz/",
+          "ipa_original": "ðə wˈɜːkʃɑːp ˌɔn mˈɛntəl hˈɛlθ ɡˈeɪv pɑːɹtˈɪsɪpənts ɐ lˈɪst ʌv lˈoʊkəl səpˈɔːɹt ˈɑːpʃənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɛntəl hˈɛlθ/"
+  "ipa": "/ˈmɛn.təl hɛlθ/",
+  "ipa_original": "/mˈɛntəl hˈɛlθ/",
+  "ipa_accent": "en-US"
 }

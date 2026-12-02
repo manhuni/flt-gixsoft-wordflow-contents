@@ -20,10 +20,14 @@
           "id": "ex_life_16_21",
           "sentence": "We read the travel insurance policy to see whether it covered the walking trip.",
           "target": "travel insurance",
-          "ipa": "wiː ɹˈiːd ðə tɹˈævəl ɪnʃˈʊɹɹəns pˈɑːlɪsi tə sˈiː wˈɛðɚɹ ɪt kˈʌvɚd ðə wˈɔːkɪŋ tɹˈɪp."
+          "ipa": "/wi ɹid ðə ˈtɹæ.vəl ˌɪn.ˈʃʊ.ɹəns ˈpɑ.lə.si tə si ˈwɛ.ðɚ ɪt ˈkʌ.vɚd ðə ˈwɔ.kɪŋ tɹɪp/",
+          "ipa_original": "wiː ɹˈiːd ðə tɹˈævəl ɪnʃˈʊɹɹəns pˈɑːlɪsi tə sˈiː wˈɛðɚɹ ɪt kˈʌvɚd ðə wˈɔːkɪŋ tɹˈɪp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈævəl ɪnʃˈʊɹɹəns/"
+  "ipa": "/ˈtɹæ.vəl ˌɪn.ˈʃʊ.ɹəns/",
+  "ipa_original": "/tɹˈævəl ɪnʃˈʊɹɹəns/",
+  "ipa_accent": "en-US"
 }

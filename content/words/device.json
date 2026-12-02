@@ -3,7 +3,7 @@
   "text": "device",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/dɪˈvaɪs/",
+  "ipa": "/dɪ.ˈvaɪs/",
   "forms": [
     "devices"
   ],
@@ -24,16 +24,22 @@
           "sentence": "This device keeps the temperature of the room.",
           "target": "device",
           "cefr": "A2",
-          "ipa": "ðɪs dɪvˈaɪs kˈiːps ðə tˈɛmpɹɪtʃɚɹ ʌvðə ɹˈuːm"
+          "ipa": "/ðɪs dɪ.ˈvaɪs kips ðə ˈtɛm.pɹə.tʃɚ əv ðə ɹum/",
+          "ipa_original": "ðɪs dɪvˈaɪs kˈiːps ðə tˈɛmpɹɪtʃɚɹ ʌvðə ɹˈuːm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_device_2",
           "sentence": "Every device in the office has the same password.",
           "target": "device",
           "cefr": "A2",
-          "ipa": "ˈɛvɹi dɪvˈaɪs ɪnðɪ ˈɑːfɪs hɐz ðə sˈeɪm pˈæswɜːd"
+          "ipa": "/ˈɛ.vɚ.i dɪ.ˈvaɪs ɪn ði ˈɔ.fɪs hæz ðə seɪm ˈpæ.ˌswɝd/",
+          "ipa_original": "ˈɛvɹi dɪvˈaɪs ɪnðɪ ˈɑːfɪs hɐz ðə sˈeɪm pˈæswɜːd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/dɪˈvaɪs/",
+  "ipa_accent": "en-US"
 }

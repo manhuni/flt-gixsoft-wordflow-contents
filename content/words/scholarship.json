@@ -3,7 +3,7 @@
   "text": "scholarship",
   "type": "WORD",
   "frequency": 500,
-  "ipa": "/ˈskɑːlərʃɪp/",
+  "ipa": "/ˈskɑ.lɚ.ˌʃɪp/",
   "forms": [
     "scholarships"
   ],
@@ -25,16 +25,22 @@
           "sentence": "She won a scholarship to study in Berlin.",
           "target": "scholarship",
           "cefr": "B2",
-          "ipa": "ʃiː wˈʌn ɐ skˈɑːlɚʃˌɪp tə stˈʌdi ɪn bɜːlˈɪn"
+          "ipa": "/ʃi wʌn ə ˈskɑ.lɚ.ˌʃɪp tə ˈstʌ.di ɪn bɚ.ˈlɪn/",
+          "ipa_original": "ʃiː wˈʌn ɐ skˈɑːlɚʃˌɪp tə stˈʌdi ɪn bɜːlˈɪn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_scholarship_2",
           "sentence": "The scholarship pays for the course and the books.",
           "target": "scholarship",
           "cefr": "B2",
-          "ipa": "ðə skˈɑːlɚʃˌɪp pˈeɪz fɚðə kˈoːɹs ænd ðə bˈʊks"
+          "ipa": "/ðə ˈskɑ.lɚ.ˌʃɪp peɪz fɚ ðə kɔɹs ənd ðə bʊks/",
+          "ipa_original": "ðə skˈɑːlɚʃˌɪp pˈeɪz fɚðə kˈoːɹs ænd ðə bˈʊks",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈskɑːlərʃɪp/",
+  "ipa_accent": "en-US"
 }

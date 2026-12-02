@@ -20,10 +20,14 @@
           "id": "ex_life_21_02",
           "sentence": "The advice clinic helped tenants understand their legal rights.",
           "target": "legal rights",
-          "ipa": "ðɪ ɐdvˈaɪs klˈɪnɪk hˈɛlpt tˈɛnənts ˌʌndɚstˈænd ðɛɹ lˈiːɡəl ɹˈaɪts."
+          "ipa": "/ði æd.ˈvaɪs ˈklɪ.nɪk hɛlpt ˈtɛ.nənts ˌʌn.dɚ.ˈstænd ðɛɹ ˈli.ɡəl ɹaɪts/",
+          "ipa_original": "ðɪ ɐdvˈaɪs klˈɪnɪk hˈɛlpt tˈɛnənts ˌʌndɚstˈænd ðɛɹ lˈiːɡəl ɹˈaɪts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈiːɡəl ɹˈaɪts/"
+  "ipa": "/ˈli.ɡəl ɹaɪts/",
+  "ipa_original": "/lˈiːɡəl ɹˈaɪts/",
+  "ipa_accent": "en-US"
 }

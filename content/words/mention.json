@@ -3,7 +3,7 @@
   "text": "mention",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈmɛnʃn/",
+  "ipa": "/ˈmɛn.ʃən/",
   "forms": [
     "mentions",
     "mentioned",
@@ -26,16 +26,22 @@
           "sentence": "He mentioned the price but not the date.",
           "target": "mentioned",
           "cefr": "B1",
-          "ipa": "hiː mˈɛnʃənd ðə pɹˈaɪs bˌʌt nˌɑːt ðə dˈeɪt"
+          "ipa": "/hi ˈmɛn.ʃənd ðə pɹaɪs bʌt nɑt ðə deɪt/",
+          "ipa_original": "hiː mˈɛnʃənd ðə pɹˈaɪs bˌʌt nˌɑːt ðə dˈeɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_mention_2",
           "sentence": "She mentioned a new shop near the station.",
           "target": "mentioned",
           "cefr": "B1",
-          "ipa": "ʃiː mˈɛnʃənd ɐ nˈuː ʃˈɑːp nˌɪɹ ðə stˈeɪʃən"
+          "ipa": "/ʃi ˈmɛn.ʃənd ə nu ʃɑp nɪɹ ðə ˈsteɪ.ʃən/",
+          "ipa_original": "ʃiː mˈɛnʃənd ɐ nˈuː ʃˈɑːp nˌɪɹ ðə stˈeɪʃən",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈmɛnʃn/",
+  "ipa_accent": "en-US"
 }

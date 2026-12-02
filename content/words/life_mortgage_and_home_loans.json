@@ -20,10 +20,14 @@
           "id": "ex_life_08_07",
           "sentence": "A bank adviser answered questions about mortgage and home loans at the community center.",
           "target": "mortgage and home loans",
-          "ipa": "ɐ bˈæŋk ɐdvˈaɪzɚɹ ˈænsɚd kwˈɛstʃənz ɐbˌaʊt mˈɔːɹɡɪdʒ ænd hˈoʊm lˈoʊnz æt ðə kəmjˈuːnᵻɾi sˈɛntɚ."
+          "ipa": "/ə bæŋk æd.ˈvaɪ.zɚ ˈæn.sɚd ˈkwɛs.tʃənz ə.ˈbaʊt ˈmɔɹ.ɡədʒ ənd hoʊm loʊnz ət ðə kə.ˈmju.nə.ti ˈsɛn.tɚ/",
+          "ipa_original": "ɐ bˈæŋk ɐdvˈaɪzɚɹ ˈænsɚd kwˈɛstʃənz ɐbˌaʊt mˈɔːɹɡɪdʒ ænd hˈoʊm lˈoʊnz æt ðə kəmjˈuːnᵻɾi sˈɛntɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɔːɹɡɪdʒ ænd hˈoʊm lˈoʊnz/"
+  "ipa": "/ˈmɔɹ.ɡədʒ ənd hoʊm loʊnz/",
+  "ipa_original": "/mˈɔːɹɡɪdʒ ænd hˈoʊm lˈoʊnz/",
+  "ipa_accent": "en-US"
 }

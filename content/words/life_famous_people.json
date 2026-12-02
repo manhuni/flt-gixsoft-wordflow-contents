@@ -20,10 +20,14 @@
           "id": "ex_life_20_06",
           "sentence": "The guide to famous people includes lesser-known people whose work had lasting effects.",
           "target": "famous people",
-          "ipa": "ðə ɡˈaɪd tə fˈeɪməs pˈiːpəl ɪŋklˈuːdz lˈɛsɚnˈoʊn pˈiːpəl hˌuːz wˈɜːk hæd lˈæstɪŋ ɪfˈɛkts."
+          "ipa": "/ðə ɡaɪd tə ˈfeɪ.məs ˈpi.pəl ˌɪn.ˈkludz ˈlɛ.sɚ noʊn ˈpi.pəl huz wɝk hæd ˈlæ.stɪŋ ɪ.ˈfɛkts/",
+          "ipa_original": "ðə ɡˈaɪd tə fˈeɪməs pˈiːpəl ɪŋklˈuːdz lˈɛsɚnˈoʊn pˈiːpəl hˌuːz wˈɜːk hæd lˈæstɪŋ ɪfˈɛkts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈeɪməs pˈiːpəl/"
+  "ipa": "/ˈfeɪ.məs ˈpi.pəl/",
+  "ipa_original": "/fˈeɪməs pˈiːpəl/",
+  "ipa_accent": "en-US"
 }

@@ -3,7 +3,7 @@
   "text": "mean",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/miːn/",
+  "ipa": "/min/",
   "forms": [
     "means",
     "meant",
@@ -26,7 +26,9 @@
           "sentence": "What does this word mean?",
           "target": "mean",
           "cefr": "A2",
-          "ipa": "wˌʌt dˈʌz ðɪs wˈɜːd mˈiːn"
+          "ipa": "/wʌt dʌz ðɪs wɝd min/",
+          "ipa_original": "wˌʌt dˈʌz ðɪs wˈɜːd mˈiːn",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -43,9 +45,13 @@
           "sentence": "I did not mean to make you angry.",
           "target": "mean",
           "cefr": "B1",
-          "ipa": "aɪ dɪdnˌɑːt mˈiːn tə mˌeɪk juː ˈæŋɡɹi"
+          "ipa": "/aɪ dɪd nɑt min tə meɪk ju ˈæŋ.ɡɹi/",
+          "ipa_original": "aɪ dɪdnˌɑːt mˈiːn tə mˌeɪk juː ˈæŋɡɹi",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/miːn/",
+  "ipa_accent": "en-US"
 }

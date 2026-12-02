@@ -26,16 +26,22 @@
           "sentence": "Tap the icon twice to open the file.",
           "target": "Tap",
           "cefr": "A2",
-          "ipa": "tˈæp ðɪ ˈaɪkɑːn twˈaɪs tʊ ˈoʊpən ðə fˈaɪl"
+          "ipa": "/tæp ði ˈaɪ.kɑn twaɪs tə ˈoʊ.pən ðə faɪl/",
+          "ipa_original": "tˈæp ðɪ ˈaɪkɑːn twˈaɪs tʊ ˈoʊpən ðə fˈaɪl",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_tap_2",
           "sentence": "He tapped the button and the light came on.",
           "target": "tapped",
           "cefr": "A2",
-          "ipa": "hiː tˈæpt ðə bˈʌʔn̩ ænd ðə lˈaɪt kˈeɪm ˈɔn"
+          "ipa": "/hi tæpt ðə ˈbʌ.tən ənd ðə laɪt keɪm ɑn/",
+          "ipa_original": "hiː tˈæpt ðə bˈʌʔn̩ ænd ðə lˈaɪt kˈeɪm ˈɔn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tæp/",
+  "ipa_accent": "en-US"
 }

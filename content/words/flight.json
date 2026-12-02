@@ -24,16 +24,22 @@
           "sentence": "My flight leaves at seven in the morning.",
           "target": "flight",
           "cefr": "A2",
-          "ipa": "maɪ flˈaɪt lˈiːvz æt sˈɛvən ɪnðə mˈɔːɹnɪŋ"
+          "ipa": "/maɪ flaɪt livz ət ˈsɛ.vən ɪn ðə ˈmɔɹ.nɪŋ/",
+          "ipa_original": "maɪ flˈaɪt lˈiːvz æt sˈɛvən ɪnðə mˈɔːɹnɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_flight_2",
           "sentence": "The flight to Rome was full.",
           "target": "flight",
           "cefr": "A2",
-          "ipa": "ðə flˈaɪt tə ɹˈoʊm wʌz fˈʊl"
+          "ipa": "/ðə flaɪt tə ɹoʊm wəz fʊl/",
+          "ipa_original": "ðə flˈaɪt tə ɹˈoʊm wʌz fˈʊl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/flaɪt/",
+  "ipa_accent": "en-US"
 }

@@ -22,17 +22,23 @@
           "sentence": "The shop offered a discount on older models.",
           "target": "discount",
           "cefr": "A2",
-          "ipa": "ðə ʃˈɑːp ˈɔfɚd ɐ dˈɪskaʊnt ˌɔn ˈoʊldɚ mˈɑːdəlz"
+          "ipa": "/ðə ʃɑp ˈɔ.fɚd ə dɪ.ˈskaʊnt ɑn ˈoʊl.dɚ ˈmɑ.dəlz/",
+          "ipa_original": "ðə ʃˈɑːp ˈɔfɚd ɐ dˈɪskaʊnt ˌɔn ˈoʊldɚ mˈɑːdəlz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_discount_1_2",
           "sentence": "Ask whether the price includes the discount.",
           "target": "discount",
           "cefr": "A2",
-          "ipa": "ˈæsk wˈɛðɚ ðə pɹˈaɪs ɪŋklˈuːdz ðə dˈɪskaʊnt"
+          "ipa": "/æsk ˈwɛ.ðɚ ðə pɹaɪs ˌɪn.ˈkludz ðə dɪ.ˈskaʊnt/",
+          "ipa_original": "ˈæsk wˈɛðɚ ðə pɹˈaɪs ɪŋklˈuːdz ðə dˈɪskaʊnt",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɪskaʊnt/"
+  "ipa": "/dɪ.ˈskaʊnt/",
+  "ipa_original": "/dˈɪskaʊnt/",
+  "ipa_accent": "en-US"
 }

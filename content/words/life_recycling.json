@@ -20,16 +20,22 @@
           "id": "ex_life_18_22",
           "sentence": "The recycling guide shows which bins accept glass and which take paper.",
           "target": "recycling",
-          "ipa": "ðə ɹᵻsˈaɪklɪŋ ɡˈaɪd ʃˈoʊz wˌɪtʃ bˈɪnz ɐksˈɛpt ɡlˈæs ænd wˌɪtʃ tˈeɪk pˈeɪpɚ."
+          "ipa": "/ðə ɹi.ˈsaɪ.kə.lɪŋ ɡaɪd ʃoʊz wɪtʃ bɪnz æk.ˈsɛpt ɡlæs ənd wɪtʃ teɪk ˈpeɪ.pɚ/",
+          "ipa_original": "ðə ɹᵻsˈaɪklɪŋ ɡˈaɪd ʃˈoʊz wˌɪtʃ bˈɪnz ɐksˈɛpt ɡlˈæs ænd wˌɪtʃ tˈeɪk pˈeɪpɚ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_18_reading",
           "sentence": "Our neighborhood introduced recycling after residents asked what happened to the waste they sorted. On a tour of the facility, we saw how paper and cans were separated. It helped explain why one dirty container could spoil material that was otherwise usable.",
           "target": "recycling",
-          "ipa": "ˌaʊɚ nˈeɪbɚhˌʊd ˌɪntɹədˈuːst ɹᵻsˈaɪklɪŋ ˈæftɚ ɹˈɛzᵻdənts ˈæskt wʌt hˈæpənd tə ðə wˈeɪst ðeɪ sˈɔːɹɾᵻd. ˌɔn ɐ tˈʊɹ ʌvðə fəsˈɪlᵻɾi, wiː sˈɔː hˌaʊ pˈeɪpɚ ænd kˈænz wɜː sˈɛpɚɹˌeɪɾᵻd. ɪt hˈɛlpt ɛksplˈeɪn wˌaɪ wˈʌn dˈɜːɾi kəntˈeɪnɚ kʊd spˈɔɪl mətˈɪɹiəl ðæt wʌz ˈʌðɚwˌaɪz jˈuːzəbəl."
+          "ipa": "/ˈaʊ.ɚ ˈneɪ.bɚ.ˌhʊd ˌɪn.tɹə.ˈdust ɹi.ˈsaɪ.kə.lɪŋ ˈæf.tɚ ˈɹɛ.zɪ.dənts æskt wʌt ˈhæ.pənd tə ðə weɪst ðeɪ ˈsɔɹ.tɪd ɑn ə tʊɹ əv ðə fə.ˈsɪ.lɪ.ti wi sɔ haʊ ˈpeɪ.pɚ ənd kænz wɝ ˈsɛ.pɚ.ˌeɪ.tɪd ɪt hɛlpt ɪk.ˈspleɪn waɪ wʌn ˈdɝ.ti kən.ˈteɪ.nɚ kʊd spɔɪl mə.ˈtɪ.ɹi.əl ðæt wəz ˈʌ.ðɚ.ˌwaɪz ˈju.zə.bəl/",
+          "ipa_original": "ˌaʊɚ nˈeɪbɚhˌʊd ˌɪntɹədˈuːst ɹᵻsˈaɪklɪŋ ˈæftɚ ɹˈɛzᵻdənts ˈæskt wʌt hˈæpənd tə ðə wˈeɪst ðeɪ sˈɔːɹɾᵻd. ˌɔn ɐ tˈʊɹ ʌvðə fəsˈɪlᵻɾi, wiː sˈɔː hˌaʊ pˈeɪpɚ ænd kˈænz wɜː sˈɛpɚɹˌeɪɾᵻd. ɪt hˈɛlpt ɛksplˈeɪn wˌaɪ wˈʌn dˈɜːɾi kəntˈeɪnɚ kʊd spˈɔɪl mətˈɪɹiəl ðæt wʌz ˈʌðɚwˌaɪz jˈuːzəbəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻsˈaɪklɪŋ/"
+  "ipa": "/ɹi.ˈsaɪ.kə.lɪŋ/",
+  "ipa_original": "/ɹᵻsˈaɪklɪŋ/",
+  "ipa_accent": "en-US"
 }

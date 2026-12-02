@@ -20,10 +20,14 @@
           "id": "ex_life_07_05",
           "sentence": "At their family meals everyone takes a turn telling one story from the day.",
           "target": "family meals",
-          "ipa": "æt ðɛɹ fˈæmɪli mˈiːlz ˈɛvɹɪwˌʌn tˈeɪks ɐ tˈɜːn tˈɛlɪŋ wˈʌn stˈɔːɹi fɹʌmðə dˈeɪ."
+          "ipa": "/ət ðɛɹ ˈfæ.mə.li milz ˈɛv.ɹi.ˌwʌn teɪks ə tɝn ˈtɛ.lɪŋ wʌn ˈstɔ.ɹi fɹʌm ðə deɪ/",
+          "ipa_original": "æt ðɛɹ fˈæmɪli mˈiːlz ˈɛvɹɪwˌʌn tˈeɪks ɐ tˈɜːn tˈɛlɪŋ wˈʌn stˈɔːɹi fɹʌmðə dˈeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli mˈiːlz/"
+  "ipa": "/ˈfæ.mə.li milz/",
+  "ipa_original": "/fˈæmɪli mˈiːlz/",
+  "ipa_accent": "en-US"
 }

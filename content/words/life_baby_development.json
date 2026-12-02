@@ -20,10 +20,14 @@
           "id": "ex_life_01_20",
           "sentence": "The book tracks baby development through milestones such as rolling over and reaching for objects.",
           "target": "baby development",
-          "ipa": "ðə bˈʊk tɹˈæks bˈeɪbi dɪvˈɛləpmənt θɹuː mˈaɪlstoʊnz sˈʌtʃ ɐz ɹˈoʊlɪŋ ˌoʊvɚ ænd ɹˈiːtʃɪŋ fɔːɹ ˈɑːbdʒɛkts."
+          "ipa": "/ðə bʊk tɹæks ˈbeɪ.bi dɪ.ˈvɛ.ləp.mənt θɹu ˈmaɪl.ˌstoʊnz sʌtʃ æz ˈɹoʊ.lɪŋ ˈoʊ.vɚ ənd ˈɹi.tʃɪŋ fɚ ˈɑb.dʒɛkts/",
+          "ipa_original": "ðə bˈʊk tɹˈæks bˈeɪbi dɪvˈɛləpmənt θɹuː mˈaɪlstoʊnz sˈʌtʃ ɐz ɹˈoʊlɪŋ ˌoʊvɚ ænd ɹˈiːtʃɪŋ fɔːɹ ˈɑːbdʒɛkts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi dɪvˈɛləpmənt/"
+  "ipa": "/ˈbeɪ.bi dɪ.ˈvɛ.ləp.mənt/",
+  "ipa_original": "/bˈeɪbi dɪvˈɛləpmənt/",
+  "ipa_accent": "en-US"
 }

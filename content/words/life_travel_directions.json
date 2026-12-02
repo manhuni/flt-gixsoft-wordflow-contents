@@ -20,10 +20,14 @@
           "id": "ex_life_16_14",
           "sentence": "The host gave us travel directions from the bus stop to the front door.",
           "target": "travel directions",
-          "ipa": "ðə hˈoʊst ɡˈeɪv ˌʌs tɹˈævəl dᵻɹˈɛkʃənz fɹʌmðə bˈʌs stˈɑːp tə ðə fɹˈʌnt dˈɔːɹ."
+          "ipa": "/ðə hoʊst ɡeɪv ʌs ˈtɹæ.vəl dɚ.ˈɛk.ʃənz fɹʌm ðə bʌs stɑp tə ðə fɹʌnt dɔɹ/",
+          "ipa_original": "ðə hˈoʊst ɡˈeɪv ˌʌs tɹˈævəl dᵻɹˈɛkʃənz fɹʌmðə bˈʌs stˈɑːp tə ðə fɹˈʌnt dˈɔːɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈævəl dᵻɹˈɛkʃənz/"
+  "ipa": "/ˈtɹæ.vəl dɚ.ˈɛk.ʃənz/",
+  "ipa_original": "/tɹˈævəl dᵻɹˈɛkʃənz/",
+  "ipa_accent": "en-US"
 }

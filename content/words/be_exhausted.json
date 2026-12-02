@@ -3,7 +3,7 @@
   "text": "be exhausted",
   "type": "IDIOM",
   "frequency": 350,
-  "ipa": "/bi ɪɡˈzɔːstɪd/",
+  "ipa": "/bi ɪɡ.ˈzɔ.stɪd/",
   "forms": [],
   "topic_ids": [
     "topic_people"
@@ -22,9 +22,13 @@
           "sentence": "The runners were exhausted after the last hill.",
           "target": "exhausted",
           "cefr": "B1",
-          "ipa": "ðə ɹˈʌnɚz wɜːɹ ɛɡzˈɔːstᵻd ˈæftɚ ðə lˈæst hˈɪl"
+          "ipa": "/ðə ˈɹʌ.nɚz wɝ ɪɡ.ˈzɔ.stɪd ˈæf.tɚ ðə læst hɪl/",
+          "ipa_original": "ðə ɹˈʌnɚz wɜːɹ ɛɡzˈɔːstᵻd ˈæftɚ ðə lˈæst hˈɪl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bi ɪɡˈzɔːstɪd/",
+  "ipa_accent": "en-US"
 }

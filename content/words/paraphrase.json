@@ -22,24 +22,32 @@
           "sentence": "Try to paraphrase the sentence in simpler words.",
           "target": "paraphrase",
           "cefr": "B2",
-          "ipa": "tɹˈaɪ tə pˈæɹəfɹˌeɪz ðə sˈɛntəns ɪn sˈɪmplɚ wˈɜːdz"
+          "ipa": "/tɹaɪ tə ˈpɛ.ɹə.ˌfɹeɪz ðə ˈsɛn.təns ɪn ˈsɪm.pə.lɚ wɝdz/",
+          "ipa_original": "tɹˈaɪ tə pˈæɹəfɹˌeɪz ðə sˈɛntəns ɪn sˈɪmplɚ wˈɜːdz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_paraphrase_1_2",
           "sentence": "We can paraphrase the argument and cite its source.",
           "target": "paraphrase",
           "cefr": "B2",
-          "ipa": "wiː kæn pˈæɹəfɹˌeɪz ðɪ ˈɑːɹɡjuːmənt ænd sˈaɪt ɪts sˈoːɹs"
+          "ipa": "/wi kən ˈpɛ.ɹə.ˌfɹeɪz ði ˈɑɹɡ.jə.mənt ənd saɪt ɪts sɔɹs/",
+          "ipa_original": "wiː kæn pˈæɹəfɹˌeɪz ðɪ ˈɑːɹɡjuːmənt ænd sˈaɪt ɪts sˈoːɹs",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_paraphrase_13",
           "sentence": "Study handout: Read the paragraph, then close the article and paraphrase the main idea in your own words. Check that you have kept the original meaning and avoided adding your opinion.\n\nIf you use the idea in an assignment, cite the source. Changing the wording does not change where the idea came from.",
           "target": "paraphrase",
           "cefr": "B2",
-          "ipa": "stˈʌdi hˈændaʊt ɹˈiːd ðə pˈæɹəɡɹˌæf ðˈɛn klˈoʊz ðɪ ˈɑːɹɾɪkəl ænd pˈæɹəfɹˌeɪz ðə mˈeɪn aɪdˈiə ɪn jʊɹ ˈoʊn wˈɜːdz tʃˈɛk ðæt juː hæv kˈɛpt ðɪ ɚɹˈɪdʒɪnəl mˈiːnɪŋ ænd ɐvˈɔɪdᵻd ˈædɪŋ jʊɹ əpˈɪniən\n\nɪf juː jˈuːz ðɪ aɪdˈiə ɪn ɐn ɐsˈaɪnmənt sˈaɪt ðə sˈoːɹs tʃˈeɪndʒɪŋ ðə wˈɜːdɪŋ dʌznˌɑːt tʃˈeɪndʒ wˌɛɹ ðɪ aɪdˈiə kˈeɪm fɹʌm"
+          "ipa": "/ˈstʌ.di ˈhæn.ˌdaʊt ɹid ðə ˈpæ.ɹə.ˌɡɹæf ðɛn kloʊz ði ˈɑɹ.tə.kəl ənd ˈpɛ.ɹə.ˌfɹeɪz ðə meɪn aɪ.ˈdi.ə ɪn jɔɹ oʊn wɝdz tʃɛk ðæt ju hæv kɛpt ði ɚ.ˈɪ.dʒə.nəl ˈmi.nɪŋ ənd ə.ˈvɔɪ.dɪd ˈæ.dɪŋ jɔɹ ə.ˈpɪ.njən ɪf ju juz ði aɪ.ˈdi.ə ɪn ən ə.ˈsaɪn.mənt saɪt ðə sɔɹs ˈtʃeɪn.dʒɪŋ ðə ˈwɝ.dɪŋ dʌz nɑt tʃeɪndʒ wɛɹ ði aɪ.ˈdi.ə keɪm fɹʌm/",
+          "ipa_original": "stˈʌdi hˈændaʊt ɹˈiːd ðə pˈæɹəɡɹˌæf ðˈɛn klˈoʊz ðɪ ˈɑːɹɾɪkəl ænd pˈæɹəfɹˌeɪz ðə mˈeɪn aɪdˈiə ɪn jʊɹ ˈoʊn wˈɜːdz tʃˈɛk ðæt juː hæv kˈɛpt ðɪ ɚɹˈɪdʒɪnəl mˈiːnɪŋ ænd ɐvˈɔɪdᵻd ˈædɪŋ jʊɹ əpˈɪniən\n\nɪf juː jˈuːz ðɪ aɪdˈiə ɪn ɐn ɐsˈaɪnmənt sˈaɪt ðə sˈoːɹs tʃˈeɪndʒɪŋ ðə wˈɜːdɪŋ dʌznˌɑːt tʃˈeɪndʒ wˌɛɹ ðɪ aɪdˈiə kˈeɪm fɹʌm",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈæɹəfɹˌeɪz/"
+  "ipa": "/ˈpɛ.ɹə.ˌfɹeɪz/",
+  "ipa_original": "/pˈæɹəfɹˌeɪz/",
+  "ipa_accent": "en-US"
 }

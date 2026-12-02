@@ -3,7 +3,7 @@
   "text": "download",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/ˈdaʊnloʊd/",
+  "ipa": "/ˈdaʊn.ˌloʊd/",
   "forms": [
     "downloads",
     "downloaded",
@@ -26,16 +26,22 @@
           "sentence": "Download the file before you leave the office.",
           "target": "Download",
           "cefr": "A2",
-          "ipa": "dˈaʊnloʊd ðə fˈaɪl bᵻfˌoːɹ juː lˈiːv ðɪ ˈɑːfɪs"
+          "ipa": "/ˈdaʊn.ˌloʊd ðə faɪl bɪ.ˈfɔɹ ju liv ði ˈɔ.fɪs/",
+          "ipa_original": "dˈaʊnloʊd ðə fˈaɪl bᵻfˌoːɹ juː lˈiːv ðɪ ˈɑːfɪs",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_download_2",
           "sentence": "I downloaded three songs for the train.",
           "target": "downloaded",
           "cefr": "A2",
-          "ipa": "aɪ dˈaʊnloʊdᵻd θɹˈiː sˈɔŋz fɚðə tɹˈeɪn"
+          "ipa": "/aɪ ˈdaʊn.ˌloʊ.dɪd θɹi sɔŋz fɚ ðə tɹeɪn/",
+          "ipa_original": "aɪ dˈaʊnloʊdᵻd θɹˈiː sˈɔŋz fɚðə tɹˈeɪn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈdaʊnloʊd/",
+  "ipa_accent": "en-US"
 }

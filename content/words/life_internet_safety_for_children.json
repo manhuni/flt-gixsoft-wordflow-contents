@@ -20,10 +20,14 @@
           "id": "ex_life_04_23",
           "sentence": "The workshop on internet safety for children used an example of a stranger asking for a home address.",
           "target": "internet safety for children",
-          "ipa": "ðə wˈɜːkʃɑːp ˌɔn ˈɪntɚnˌɛt sˈeɪfti fɔːɹ tʃˈɪldɹən jˈuːzd ɐn ɛɡzˈæmpəl əvə stɹˈeɪndʒɚɹ ˈæskɪŋ fɚɹə hˈoʊm ɐdɹˈɛs."
+          "ipa": "/ðə ˈwɝk.ˌʃɑp ɑn ˈɪn.tɚ.ˌnɛt ˈseɪf.ti fɚ ˈtʃɪl.dɹən juzd ən ɪɡ.ˈzæm.pəl əv ə ˈstɹeɪn.dʒɚ ˈæ.skɪŋ fɚ ə hoʊm ˈæ.ˌdɹɛs/",
+          "ipa_original": "ðə wˈɜːkʃɑːp ˌɔn ˈɪntɚnˌɛt sˈeɪfti fɔːɹ tʃˈɪldɹən jˈuːzd ɐn ɛɡzˈæmpəl əvə stɹˈeɪndʒɚɹ ˈæskɪŋ fɚɹə hˈoʊm ɐdɹˈɛs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɪntɚnˌɛt sˈeɪfti fɔːɹ tʃˈɪldɹən/"
+  "ipa": "/ˈɪn.tɚ.ˌnɛt ˈseɪf.ti fɔɹ ˈtʃɪl.dɹən/",
+  "ipa_original": "/ˈɪntɚnˌɛt sˈeɪfti fɔːɹ tʃˈɪldɹən/",
+  "ipa_accent": "en-US"
 }

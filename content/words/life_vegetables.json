@@ -20,10 +20,14 @@
           "id": "ex_life_09_02",
           "sentence": "The recipe starts with vegetables such as carrots, onions, and tomatoes.",
           "target": "vegetables",
-          "ipa": "ðə ɹˈɛsᵻpˌiː stˈɑːɹts wɪð vˈɛdʒɪɾəbəlz sˈʌtʃ ɐz kˈæɹəts, ˈʌniənz, ænd təmˈeɪɾoʊz."
+          "ipa": "/ðə ˈɹɛ.sə.pi stɑɹts wɪð ˈvɛdʒ.tə.bəlz sʌtʃ æz ˈkæ.ɹəts ˈʌ.njənz ənd tə.ˈmeɪ.toʊz/",
+          "ipa_original": "ðə ɹˈɛsᵻpˌiː stˈɑːɹts wɪð vˈɛdʒɪɾəbəlz sˈʌtʃ ɐz kˈæɹəts, ˈʌniənz, ænd təmˈeɪɾoʊz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/vˈɛdʒɪɾəbəlz/"
+  "ipa": "/ˈvɛdʒ.tə.bəlz/",
+  "ipa_original": "/vˈɛdʒɪɾəbəlz/",
+  "ipa_accent": "en-US"
 }

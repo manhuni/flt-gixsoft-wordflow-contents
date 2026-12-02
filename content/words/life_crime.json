@@ -20,10 +20,14 @@
           "id": "ex_life_21_11",
           "sentence": "Police records help researchers study changes in crime over time.",
           "target": "crime",
-          "ipa": "pəlˈiːs ɹˈɛkɚdz hˈɛlp ɹᵻsˈɜːtʃɚz stˈʌdi tʃˈeɪndʒᵻz ɪn kɹˈaɪm ˌoʊvɚ tˈaɪm."
+          "ipa": "/pə.ˈlis ɹə.ˈkɔɹdz hɛlp ˈɹi.sɚ.tʃɚz ˈstʌ.di ˈtʃeɪn.dʒəz ɪn kɹaɪm ˈoʊ.vɚ taɪm/",
+          "ipa_original": "pəlˈiːs ɹˈɛkɚdz hˈɛlp ɹᵻsˈɜːtʃɚz stˈʌdi tʃˈeɪndʒᵻz ɪn kɹˈaɪm ˌoʊvɚ tˈaɪm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɹˈaɪm/"
+  "ipa": "/kɹaɪm/",
+  "ipa_original": "/kɹˈaɪm/",
+  "ipa_accent": "en-US"
 }

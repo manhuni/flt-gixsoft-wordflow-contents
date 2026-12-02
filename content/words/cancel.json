@@ -3,7 +3,7 @@
   "text": "cancel",
   "type": "WORD",
   "frequency": 750,
-  "ipa": "/ˈkænsəl/",
+  "ipa": "/ˈkæn.səl/",
   "forms": [
     "cancels",
     "cancelled",
@@ -28,16 +28,22 @@
           "sentence": "The airline cancelled the flight because of the storm.",
           "target": "cancelled",
           "cefr": "A2",
-          "ipa": "ðɪ ˈɛɹlaɪn kˈænsəld ðə flˈaɪt bɪkˈʌz ʌvðə stˈoːɹm"
+          "ipa": "/ði ˈɛɹ.ˌlaɪn ˈkæn.səld ðə flaɪt bɪ.ˈkɔz əv ðə stɔɹm/",
+          "ipa_original": "ðɪ ˈɛɹlaɪn kˈænsəld ðə flˈaɪt bɪkˈʌz ʌvðə stˈoːɹm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_cancel_2",
           "sentence": "You can cancel the booking up to two days before.",
           "target": "cancel",
           "cefr": "A2",
-          "ipa": "juː kæn kˈænsəl ðə bˈʊkɪŋ ˌʌp tə tˈuː dˈeɪz bᵻfˈoːɹ"
+          "ipa": "/ju kən ˈkæn.səl ðə ˈbʊ.kɪŋ ʌp tə tu deɪz bɪ.ˈfɔɹ/",
+          "ipa_original": "juː kæn kˈænsəl ðə bˈʊkɪŋ ˌʌp tə tˈuː dˈeɪz bᵻfˈoːɹ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈkænsəl/",
+  "ipa_accent": "en-US"
 }

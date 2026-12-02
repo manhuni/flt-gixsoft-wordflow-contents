@@ -20,10 +20,14 @@
           "id": "ex_life_01_11",
           "sentence": "The changing bag held everything they needed for diapers and nappy changing on the trip.",
           "target": "diapers and nappy changing",
-          "ipa": "ðə tʃˈeɪndʒɪŋ bˈæɡ hˈɛld ˈɛvɹɪθˌɪŋ ðeɪ nˈiːdᵻd fɔːɹ dˈaɪpɚz ænd nˈæpi tʃˈeɪndʒɪŋ ɔnðə tɹˈɪp."
+          "ipa": "/ðə ˈtʃeɪn.dʒɪŋ bæɡ hɛld ˈɛv.ɹi.ˌθɪŋ ðeɪ ˈni.dəd fɚ ˈdaɪ.ə.pɚz ənd ˈnæ.pi ˈtʃeɪn.dʒɪŋ ɑn ðə tɹɪp/",
+          "ipa_original": "ðə tʃˈeɪndʒɪŋ bˈæɡ hˈɛld ˈɛvɹɪθˌɪŋ ðeɪ nˈiːdᵻd fɔːɹ dˈaɪpɚz ænd nˈæpi tʃˈeɪndʒɪŋ ɔnðə tɹˈɪp.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈaɪpɚz ænd nˈæpi tʃˈeɪndʒɪŋ/"
+  "ipa": "/ˈdaɪ.ə.pɚz ənd ˈnæ.pi ˈtʃeɪn.dʒɪŋ/",
+  "ipa_original": "/dˈaɪpɚz ænd nˈæpi tʃˈeɪndʒɪŋ/",
+  "ipa_accent": "en-US"
 }

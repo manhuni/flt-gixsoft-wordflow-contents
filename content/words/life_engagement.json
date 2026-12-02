@@ -21,16 +21,22 @@
           "id": "ex_life_07_08",
           "sentence": "Their families heard about the engagement over dinner on Saturday.",
           "target": "engagement",
-          "ipa": "ðɛɹ fˈæmɪliz hˈɜːd ɐbˌaʊt ðɪ ɛŋɡˈeɪdʒmənt ˌoʊvɚ dˈɪnɚɹ ˌɔn sˈæɾɚdˌeɪ."
+          "ipa": "/ðɛɹ ˈfæ.mə.liz hɝd ə.ˈbaʊt ði ɛn.ˈɡeɪdʒ.mənt ˈoʊ.vɚ ˈdɪ.nɚ ɑn ˈsæ.tɚ.di/",
+          "ipa_original": "ðɛɹ fˈæmɪliz hˈɜːd ɐbˌaʊt ðɪ ɛŋɡˈeɪdʒmənt ˌoʊvɚ dˈɪnɚɹ ˌɔn sˈæɾɚdˌeɪ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_09",
           "sentence": "They told both families about their engagement before making any public announcement.",
           "target": "engagement",
-          "ipa": "ðeɪ tˈoʊld bˈoʊθ fˈæmɪliz ɐbˌaʊt ðɛɹ ɛŋɡˈeɪdʒmənt bᵻfˌɔːɹ mˌeɪkɪŋ ˌɛni pˈʌblɪk ɐnˈaʊnsmənt."
+          "ipa": "/ðeɪ toʊld boʊθ ˈfæ.mə.liz ə.ˈbaʊt ðɛɹ ɛn.ˈɡeɪdʒ.mənt bɪ.ˈfɔɹ ˈmeɪ.kɪŋ ˈɛ.ni ˈpʌ.blɪk ə.ˈnaʊn.smənt/",
+          "ipa_original": "ðeɪ tˈoʊld bˈoʊθ fˈæmɪliz ɐbˌaʊt ðɛɹ ɛŋɡˈeɪdʒmənt bᵻfˌɔːɹ mˌeɪkɪŋ ˌɛni pˈʌblɪk ɐnˈaʊnsmənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɛŋɡˈeɪdʒmənt/"
+  "ipa": "/ɛn.ˈɡeɪdʒ.mənt/",
+  "ipa_original": "/ɛŋɡˈeɪdʒmənt/",
+  "ipa_accent": "en-US"
 }

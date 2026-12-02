@@ -20,10 +20,14 @@
           "id": "ex_life_09_22",
           "sentence": "The booklet compares food preservation techniques such as freezing and drying.",
           "target": "food preservation",
-          "ipa": "ðə bˈʊklɪt kəmpˈɛɹz fˈuːd pɹˌɛzɚvˈeɪʃən tɛknˈiːks sˈʌtʃ ɐz fɹˈiːzɪŋ ænd dɹˈaɪɪŋ."
+          "ipa": "/ðə ˈbʊ.klɪt kəm.ˈpɛɹz fud ˌpɹɛ.zɚ.ˈveɪ.ʃən tɛk.ˈniks sʌtʃ æz ˈfɹi.zɪŋ ənd ˈdɹaɪ.ɪŋ/",
+          "ipa_original": "ðə bˈʊklɪt kəmpˈɛɹz fˈuːd pɹˌɛzɚvˈeɪʃən tɛknˈiːks sˈʌtʃ ɐz fɹˈiːzɪŋ ænd dɹˈaɪɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈuːd pɹˌɛzɚvˈeɪʃən/"
+  "ipa": "/fud ˌpɹɛ.zɚ.ˈveɪ.ʃən/",
+  "ipa_original": "/fˈuːd pɹˌɛzɚvˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

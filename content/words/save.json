@@ -26,16 +26,22 @@
           "sentence": "I save a little money every month.",
           "target": "save",
           "cefr": "A2",
-          "ipa": "aɪ sˈeɪv ɐ lˈɪɾəl mˈʌni ˈɛvɹi mˈʌnθ"
+          "ipa": "/aɪ seɪv ə ˈlɪ.təl ˈmʌ.ni ˈɛ.vɚ.i mʌnθ/",
+          "ipa_original": "aɪ sˈeɪv ɐ lˈɪɾəl mˈʌni ˈɛvɹi mˈʌnθ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_save_2",
           "sentence": "She saved enough to buy a second-hand bike.",
           "target": "saved",
           "cefr": "A2",
-          "ipa": "ʃiː sˈeɪvd ɪnˈʌf tə bˈaɪ ɐ sˈɛkəndhˈænd bˈaɪk"
+          "ipa": "/ʃi seɪvd ɪ.ˈnʌf tə baɪ ə ˈsɛ.kənd hænd baɪk/",
+          "ipa_original": "ʃiː sˈeɪvd ɪnˈʌf tə bˈaɪ ɐ sˈɛkəndhˈænd bˈaɪk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/seɪv/",
+  "ipa_accent": "en-US"
 }

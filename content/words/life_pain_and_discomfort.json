@@ -20,10 +20,14 @@
           "id": "ex_life_10_11",
           "sentence": "The form has a space to describe any pain and discomfort you feel during your usual activities.",
           "target": "pain and discomfort",
-          "ipa": "ðə fˈɔːɹm hɐz ɐ spˈeɪs tə dᵻskɹˈaɪb ˌɛni pˈeɪn ænd dɪskˈʌmfɚt juː fˈiːl dˈʊɹɹɪŋ jʊɹ jˈuːʒuːəl æktˈɪvᵻɾiz."
+          "ipa": "/ðə fɔɹm hæz ə speɪs tə dɪ.ˈskɹaɪb ˈɛ.ni peɪn ənd dɪ.ˈskʌm.fɚt ju fil ˈdʊ.ɹɪŋ jɔɹ ˈju.ʒə.wəl æk.ˈtɪ.və.tiz/",
+          "ipa_original": "ðə fˈɔːɹm hɐz ɐ spˈeɪs tə dᵻskɹˈaɪb ˌɛni pˈeɪn ænd dɪskˈʌmfɚt juː fˈiːl dˈʊɹɹɪŋ jʊɹ jˈuːʒuːəl æktˈɪvᵻɾiz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈeɪn ænd dɪskˈʌmfɚt/"
+  "ipa": "/peɪn ənd dɪ.ˈskʌm.fɚt/",
+  "ipa_original": "/pˈeɪn ænd dɪskˈʌmfɚt/",
+  "ipa_accent": "en-US"
 }

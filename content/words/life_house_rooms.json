@@ -20,10 +20,14 @@
           "id": "ex_life_08_08",
           "sentence": "We took photographs of the house rooms before moving any boxes inside.",
           "target": "house rooms",
-          "ipa": "wiː tˈʊk fˈoʊɾəɡɹˌæfz ʌvðə hˈaʊs ɹˈuːmz bᵻfˌɔːɹ mˈuːvɪŋ ˌɛni bˈɑːksᵻz ɪnsˈaɪd."
+          "ipa": "/wi tʊk ˈfoʊ.tə.ˌɡɹæfs əv ðə haʊs ɹumz bɪ.ˈfɔɹ ˈmu.vɪŋ ˈɛ.ni ˈbɑk.səz ˌɪn.ˈsaɪd/",
+          "ipa_original": "wiː tˈʊk fˈoʊɾəɡɹˌæfz ʌvðə hˈaʊs ɹˈuːmz bᵻfˌɔːɹ mˈuːvɪŋ ˌɛni bˈɑːksᵻz ɪnsˈaɪd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈaʊs ɹˈuːmz/"
+  "ipa": "/haʊs ɹumz/",
+  "ipa_original": "/hˈaʊs ɹˈuːmz/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_06_07",
           "sentence": "A conversation with a neighbor made learning foreign languages feel useful outside class.",
           "target": "learning foreign languages",
-          "ipa": "ɐ kɑːnvɚsˈeɪʃən wɪð ɐ nˈeɪbɚ mˌeɪd lˈɜːnɪŋ fˈɔːɹən lˈæŋɡwɪdʒᵻz fˈiːl jˈuːsfəl aʊtsˈaɪd klˈæs."
+          "ipa": "/ə ˌkɑn.vɚ.ˈseɪ.ʃən wɪð ə ˈneɪ.bɚ meɪd ˈlɝ.nɪŋ ˈfɔ.ɹən ˈlæŋ.ɡwə.dʒəz fil ˈjus.fəl ˌaʊt.ˈsaɪd klæs/",
+          "ipa_original": "ɐ kɑːnvɚsˈeɪʃən wɪð ɐ nˈeɪbɚ mˌeɪd lˈɜːnɪŋ fˈɔːɹən lˈæŋɡwɪdʒᵻz fˈiːl jˈuːsfəl aʊtsˈaɪd klˈæs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɜːnɪŋ fˈɔːɹən lˈæŋɡwɪdʒᵻz/"
+  "ipa": "/ˈlɝ.nɪŋ ˈfɔ.ɹən ˈlæŋ.ɡwə.dʒəz/",
+  "ipa_original": "/lˈɜːnɪŋ fˈɔːɹən lˈæŋɡwɪdʒᵻz/",
+  "ipa_accent": "en-US"
 }

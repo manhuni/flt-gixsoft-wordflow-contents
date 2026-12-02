@@ -22,24 +22,32 @@
           "sentence": "We had a two-hour layover before our next flight.",
           "target": "layover",
           "cefr": "B2",
-          "ipa": "wiː hæd ɐ tˈuːˈaʊɚ lˈeɪoʊvɚ bᵻfˌoːɹ ˌaʊɚ nˈɛkst flˈaɪt"
+          "ipa": "/wi hæd ə tu ˈaʊ.ɚ ˈleɪ.ˌoʊ.vɚ bɪ.ˈfɔɹ ˈaʊ.ɚ nɛkst flaɪt/",
+          "ipa_original": "wiː hæd ɐ tˈuːˈaʊɚ lˈeɪoʊvɚ bᵻfˌoːɹ ˌaʊɚ nˈɛkst flˈaɪt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_layover_1_2",
           "sentence": "During the layover, I found a quiet place to read.",
           "target": "layover",
           "cefr": "B2",
-          "ipa": "dˈʊɹɹɪŋ ðə lˈeɪoʊvɚ aɪ fˈaʊnd ɐ kwˈaɪət plˈeɪs tə ɹˈiːd"
+          "ipa": "/ˈdʊ.ɹɪŋ ðə ˈleɪ.ˌoʊ.vɚ aɪ faʊnd ə ˈkwaɪ.ət pleɪs tə ɹid/",
+          "ipa_original": "dˈʊɹɹɪŋ ðə lˈeɪoʊvɚ aɪ fˈaʊnd ɐ kwˈaɪət plˈeɪs tə ɹˈiːd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_layover_14",
           "sentence": "Travel note: The first flight arrives at the far end of the terminal, and we have a short layover. Check the departure screen as soon as we enter the building.\n\nIf the second gate is nearby, there may be time to refill our water bottles. If the gate has changed, go there before stopping.",
           "target": "layover",
           "cefr": "B2",
-          "ipa": "tɹˈævəl nˈoʊt ðə fˈɜːst flˈaɪt ɚɹˈaɪvz æt ðə fˈɑːɹ ˈɛnd ʌvðə tˈɜːmɪnəl ænd wiː hæv ɐ ʃˈɔːɹt lˈeɪoʊvɚ tʃˈɛk ðə dᵻpˈɑːɹtʃɚ skɹˈiːn æz sˈuːn æz wiː ˈɛntɚ ðə bˈɪldɪŋ\n\nɪf ðə sˈɛkənd ɡˈeɪt ɪz nɪɹbˈaɪ ðɛɹ mˈeɪ biː tˈaɪm tə ɹᵻfˈɪl ˌaʊɚ wˈɔːɾɚ bˈɑːɾəlz ɪf ðə ɡˈeɪt hɐz tʃˈeɪndʒd ɡˌoʊ ðɛɹ bᵻfˌoːɹ stˈɑːpɪŋ"
+          "ipa": "/ˈtɹæ.vəl noʊt ðə fɝst flaɪt ɚ.ˈaɪvz ət ðə fɑɹ ɛnd əv ðə ˈtɝ.mə.nəl ənd wi hæv ə ʃɔɹt ˈleɪ.ˌoʊ.vɚ tʃɛk ðə dɪ.ˈpɑɹ.tʃɚ skɹin æz sun æz wi ˈɛn.tɚ ðə ˈbɪl.dɪŋ ɪf ðə ˈsɛ.kənd ɡeɪt ɪz ˌnɪɹ.ˈbaɪ ðɛɹ meɪ bi taɪm tə ˈɹi.fɪl ˈaʊ.ɚ ˈwɔ.tɚ ˈbɑ.təlz ɪf ðə ɡeɪt hæz tʃeɪndʒd ɡoʊ ðɛɹ bɪ.ˈfɔɹ ˈstɑ.pɪŋ/",
+          "ipa_original": "tɹˈævəl nˈoʊt ðə fˈɜːst flˈaɪt ɚɹˈaɪvz æt ðə fˈɑːɹ ˈɛnd ʌvðə tˈɜːmɪnəl ænd wiː hæv ɐ ʃˈɔːɹt lˈeɪoʊvɚ tʃˈɛk ðə dᵻpˈɑːɹtʃɚ skɹˈiːn æz sˈuːn æz wiː ˈɛntɚ ðə bˈɪldɪŋ\n\nɪf ðə sˈɛkənd ɡˈeɪt ɪz nɪɹbˈaɪ ðɛɹ mˈeɪ biː tˈaɪm tə ɹᵻfˈɪl ˌaʊɚ wˈɔːɾɚ bˈɑːɾəlz ɪf ðə ɡˈeɪt hɐz tʃˈeɪndʒd ɡˌoʊ ðɛɹ bᵻfˌoːɹ stˈɑːpɪŋ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈeɪoʊvɚ/"
+  "ipa": "/ˈleɪ.ˌoʊ.vɚ/",
+  "ipa_original": "/lˈeɪoʊvɚ/",
+  "ipa_accent": "en-US"
 }

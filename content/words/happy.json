@@ -3,7 +3,7 @@
   "text": "happy",
   "type": "WORD",
   "frequency": 900,
-  "ipa": "/ˈhæpi/",
+  "ipa": "/ˈhæ.pi/",
   "forms": [
     "happier",
     "happiest"
@@ -25,16 +25,22 @@
           "sentence": "She was happy with the result of the exam.",
           "target": "happy",
           "cefr": "A2",
-          "ipa": "ʃiː wʌz hˈæpi wɪððə ɹɪzˈʌlt ʌvðɪ ɛɡzˈæm"
+          "ipa": "/ʃi wəz ˈhæ.pi wɪð ðə ɹɪ.ˈzʌlt əv ði ɪɡ.ˈzæm/",
+          "ipa_original": "ʃiː wʌz hˈæpi wɪððə ɹɪzˈʌlt ʌvðɪ ɛɡzˈæm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_happy_2",
           "sentence": "The children looked happy when the ice cream came.",
           "target": "happy",
           "cefr": "A2",
-          "ipa": "ðə tʃˈɪldɹən lˈʊkt hˈæpi wɛn ðɪ ˈaɪs kɹˈiːm kˈeɪm"
+          "ipa": "/ðə ˈtʃɪl.dɹən lʊkt ˈhæ.pi wɛn ði aɪs kɹim keɪm/",
+          "ipa_original": "ðə tʃˈɪldɹən lˈʊkt hˈæpi wɛn ðɪ ˈaɪs kɹˈiːm kˈeɪm",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈhæpi/",
+  "ipa_accent": "en-US"
 }

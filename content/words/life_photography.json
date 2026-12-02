@@ -20,10 +20,14 @@
           "id": "ex_life_22_04",
           "sentence": "Her photography project documented how a city street changed throughout the day.",
           "target": "photography",
-          "ipa": "hɜː fətˈɑːɡɹəfi pɹˈɑːdʒɛkt dˈɑːkjuːməntᵻd hˌaʊ ɐ sˈɪɾi stɹˈiːt tʃˈeɪndʒd θɹuːˈaʊt ðə dˈeɪ."
+          "ipa": "/hɝ fə.ˈtɑ.ɡɹə.fi ˈpɹɑ.dʒɛkt ˈdɑ.kjə.ˌmɛn.təd haʊ ə ˈsɪ.ti stɹit tʃeɪndʒd θɹu.ˈaʊt ðə deɪ/",
+          "ipa_original": "hɜː fətˈɑːɡɹəfi pɹˈɑːdʒɛkt dˈɑːkjuːməntᵻd hˌaʊ ɐ sˈɪɾi stɹˈiːt tʃˈeɪndʒd θɹuːˈaʊt ðə dˈeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fətˈɑːɡɹəfi/"
+  "ipa": "/fə.ˈtɑ.ɡɹə.fi/",
+  "ipa_original": "/fətˈɑːɡɹəfi/",
+  "ipa_accent": "en-US"
 }

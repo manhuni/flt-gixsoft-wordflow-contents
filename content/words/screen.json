@@ -3,7 +3,7 @@
   "text": "screen",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/skriːn/",
+  "ipa": "/skɹin/",
   "forms": [
     "screens"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The sun makes the screen hard to read.",
           "target": "screen",
           "cefr": "A2",
-          "ipa": "ðə sˈʌn mˌeɪks ðə skɹˈiːn hˈɑːɹd tə ɹˈiːd"
+          "ipa": "/ðə sʌn meɪks ðə skɹin hɑɹd tə ɹid/",
+          "ipa_original": "ðə sˈʌn mˌeɪks ðə skɹˈiːn hˈɑːɹd tə ɹˈiːd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_screen_2",
           "sentence": "Turn the screen off when you leave the room.",
           "target": "screen",
           "cefr": "A2",
-          "ipa": "tˈɜːn ðə skɹˈiːn ˈɔf wɛn juː lˈiːv ðə ɹˈuːm"
+          "ipa": "/tɝn ðə skɹin ɔf wɛn ju liv ðə ɹum/",
+          "ipa_original": "tˈɜːn ðə skɹˈiːn ˈɔf wɛn juː lˈiːv ðə ɹˈuːm",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/skriːn/",
+  "ipa_accent": "en-US"
 }

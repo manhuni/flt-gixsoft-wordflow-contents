@@ -20,10 +20,14 @@
           "id": "ex_life_07_13",
           "sentence": "The couple asked for help when recurring relationship conflicts began to affect daily life.",
           "target": "relationship conflicts",
-          "ipa": "ðə kˈʌpəl ˈæskt fɔːɹ hˈɛlp wɛn ɹᵻkˈɜːɹɪŋ ɹᵻlˈeɪʃənʃˌɪp kˈɑːnflɪkts bɪɡˈæn tʊ ɐfˈɛkt dˈeɪli lˈaɪf."
+          "ipa": "/ðə ˈkʌ.pəl æskt fɚ hɛlp wɛn ɹɪ.ˈkɝ.ɪŋ ɹi.ˈleɪ.ʃən.ˌʃɪp kən.ˈflɪkts bɪ.ˈɡæn tə ə.ˈfɛkt ˈdeɪ.li laɪf/",
+          "ipa_original": "ðə kˈʌpəl ˈæskt fɔːɹ hˈɛlp wɛn ɹᵻkˈɜːɹɪŋ ɹᵻlˈeɪʃənʃˌɪp kˈɑːnflɪkts bɪɡˈæn tʊ ɐfˈɛkt dˈeɪli lˈaɪf.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻlˈeɪʃənʃˌɪp kˈɑːnflɪkts/"
+  "ipa": "/ɹi.ˈleɪ.ʃən.ˌʃɪp kən.ˈflɪkts/",
+  "ipa_original": "/ɹᵻlˈeɪʃənʃˌɪp kˈɑːnflɪkts/",
+  "ipa_accent": "en-US"
 }

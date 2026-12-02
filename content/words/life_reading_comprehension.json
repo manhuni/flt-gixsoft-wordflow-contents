@@ -20,10 +20,14 @@
           "id": "ex_life_04_07",
           "sentence": "To check reading comprehension, the teacher asked why the character changed her mind.",
           "target": "reading comprehension",
-          "ipa": "tə tʃˈɛk ɹˈiːdɪŋ kˌɑːmpɹihˈɛnʃən, ðə tˈiːtʃɚɹ ˈæskt wˌaɪ ðə kˈæɹɪktɚ tʃˈeɪndʒd hɜː mˈaɪnd."
+          "ipa": "/tə tʃɛk ˈɹi.dɪŋ ˌkɑm.pɹi.ˈhɛn.ʃən ðə ˈti.tʃɚ æskt waɪ ðə ˈkɛ.ɹɪk.tɚ tʃeɪndʒd hɝ maɪnd/",
+          "ipa_original": "tə tʃˈɛk ɹˈiːdɪŋ kˌɑːmpɹihˈɛnʃən, ðə tˈiːtʃɚɹ ˈæskt wˌaɪ ðə kˈæɹɪktɚ tʃˈeɪndʒd hɜː mˈaɪnd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈiːdɪŋ kˌɑːmpɹihˈɛnʃən/"
+  "ipa": "/ˈɹi.dɪŋ ˌkɑm.pɹi.ˈhɛn.ʃən/",
+  "ipa_original": "/ɹˈiːdɪŋ kˌɑːmpɹihˈɛnʃən/",
+  "ipa_accent": "en-US"
 }

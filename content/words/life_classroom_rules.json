@@ -20,10 +20,14 @@
           "id": "ex_life_03_18",
           "sentence": "One of the classroom rules asks everyone to put the crayons back after drawing.",
           "target": "classroom rules",
-          "ipa": "wˈʌn ʌvðə klˈæsɹuːm ɹˈuːlz ˈæsks ˈɛvɹɪwˌʌn tə pˌʊt ðə kɹˈeɪɑːnz bˈæk ˈæftɚ dɹˈɔːɪŋ."
+          "ipa": "/wʌn əv ðə ˈklæs.ˌɹum ɹulz æsks ˈɛv.ɹi.ˌwʌn tə pʊt ðə ˈkɹeɪ.ˌɑnz bæk ˈæf.tɚ ˈdɹɔ.ɪŋ/",
+          "ipa_original": "wˈʌn ʌvðə klˈæsɹuːm ɹˈuːlz ˈæsks ˈɛvɹɪwˌʌn tə pˌʊt ðə kɹˈeɪɑːnz bˈæk ˈæftɚ dɹˈɔːɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/klˈæsɹuːm ɹˈuːlz/"
+  "ipa": "/ˈklæs.ˌɹum ɹulz/",
+  "ipa_original": "/klˈæsɹuːm ɹˈuːlz/",
+  "ipa_accent": "en-US"
 }

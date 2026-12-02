@@ -20,10 +20,14 @@
           "id": "ex_life_09_07",
           "sentence": "The guide to bread and bakery describes how a neighborhood baker prepares the morning loaves.",
           "target": "bread and bakery",
-          "ipa": "ðə ɡˈaɪd tə bɹˈɛd ænd bˈeɪkɚɹi dᵻskɹˈaɪbz hˌaʊ ɐ nˈeɪbɚhˌʊd bˈeɪkɚ pɹɪpˈɛɹz ðə mˈɔːɹnɪŋ lˈoʊvz."
+          "ipa": "/ðə ɡaɪd tə bɹɛd ənd ˈbeɪ.kɚ.i dɪ.ˈskɹaɪbz haʊ ə ˈneɪ.bɚ.ˌhʊd ˈbeɪ.kɚ pɹi.ˈpɛɹz ðə ˈmɔɹ.nɪŋ loʊvz/",
+          "ipa_original": "ðə ɡˈaɪd tə bɹˈɛd ænd bˈeɪkɚɹi dᵻskɹˈaɪbz hˌaʊ ɐ nˈeɪbɚhˌʊd bˈeɪkɚ pɹɪpˈɛɹz ðə mˈɔːɹnɪŋ lˈoʊvz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bɹˈɛd ænd bˈeɪkɚɹi/"
+  "ipa": "/bɹɛd ənd ˈbeɪ.kɚ.i/",
+  "ipa_original": "/bɹˈɛd ænd bˈeɪkɚɹi/",
+  "ipa_accent": "en-US"
 }

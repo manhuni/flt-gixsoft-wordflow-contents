@@ -20,10 +20,14 @@
           "id": "ex_life_24_02",
           "sentence": "On my first day at school, a classmate showed me where to leave my bag.",
           "target": "first day at school",
-          "ipa": "ˌɔn maɪ fˈɜːst dˈeɪ æt skˈuːl, ɐ klˈæsmeɪt ʃˈoʊd mˌiː wˌɛɹ tə lˈiːv maɪ bˈæɡ."
+          "ipa": "/ɑn maɪ fɝst deɪ ət skul ə ˈklæ.ˌsmeɪt ʃoʊd mi wɛɹ tə liv maɪ bæɡ/",
+          "ipa_original": "ˌɔn maɪ fˈɜːst dˈeɪ æt skˈuːl, ɐ klˈæsmeɪt ʃˈoʊd mˌiː wˌɛɹ tə lˈiːv maɪ bˈæɡ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɜːst dˈeɪ æt skˈuːl/"
+  "ipa": "/fɝst deɪ æt skul/",
+  "ipa_original": "/fˈɜːst dˈeɪ æt skˈuːl/",
+  "ipa_accent": "en-US"
 }

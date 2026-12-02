@@ -20,10 +20,14 @@
           "id": "ex_life_19_07",
           "sentence": "The microbiology lab grew samples to compare microorganisms from different environments.",
           "target": "microbiology",
-          "ipa": "ðə mˌaɪkɹoʊbaɪˈɑːlədʒi lˈæb ɡɹˈuː sˈæmpəlz tə kəmpˈɛɹ mˌaɪkɹoʊˈɔːɹɡənˌɪzəmz fɹʌm dˈɪfɹənt ɛnvˈaɪɹənmənts."
+          "ipa": "/ðə ˌmaɪ.kɹoʊ.ˌbaɪ.ˈɑ.lə.dʒi læb ɡɹu ˈsæm.pəlz tə kəm.ˈpɛɹ ˌmaɪ.kɹoʊ.ˈɔɹ.ɡə.ˌnɪ.zəmz fɹʌm ˈdɪ.fɚ.ənt ɪn.ˈvaɪ.ɹən.mənts/",
+          "ipa_original": "ðə mˌaɪkɹoʊbaɪˈɑːlədʒi lˈæb ɡɹˈuː sˈæmpəlz tə kəmpˈɛɹ mˌaɪkɹoʊˈɔːɹɡənˌɪzəmz fɹʌm dˈɪfɹənt ɛnvˈaɪɹənmənts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˌaɪkɹoʊbaɪˈɑːlədʒi/"
+  "ipa": "/ˌmaɪ.kɹoʊ.ˌbaɪ.ˈɑ.lə.dʒi/",
+  "ipa_original": "/mˌaɪkɹoʊbaɪˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

@@ -21,16 +21,22 @@
           "id": "ex_life_07_07",
           "sentence": "They wanted to discuss money and work before making a commitment to marriage.",
           "target": "marriage",
-          "ipa": "ðeɪ wˈɔntᵻd tə dɪskˈʌs mˈʌni ænd wˈɜːk bᵻfˌɔːɹ mˌeɪkɪŋ ɐ kəmˈɪtmənt tə mˈæɹɪdʒ."
+          "ipa": "/ðeɪ ˈwɔn.tɪd tə dɪ.ˈskʌs ˈmʌ.ni ənd wɝk bɪ.ˈfɔɹ ˈmeɪ.kɪŋ ə kə.ˈmɪt.mənt tə ˈmɛ.ɹɪdʒ/",
+          "ipa_original": "ðeɪ wˈɔntᵻd tə dɪskˈʌs mˈʌni ænd wˈɜːk bᵻfˌɔːɹ mˌeɪkɪŋ ɐ kəmˈɪtmənt tə mˈæɹɪdʒ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_10",
           "sentence": "After their marriage, they took a few days away to visit relatives.",
           "target": "marriage",
-          "ipa": "ˈæftɚ ðɛɹ mˈæɹɪdʒ, ðeɪ tˈʊk ɐ fjˈuː dˈeɪz ɐwˈeɪ tə vˈɪzɪt ɹˈɛlətˌɪvz."
+          "ipa": "/ˈæf.tɚ ðɛɹ ˈmɛ.ɹɪdʒ ðeɪ tʊk ə fju deɪz ə.ˈweɪ tə ˈvɪ.zɪt ˈɹɛ.lə.tɪvz/",
+          "ipa_original": "ˈæftɚ ðɛɹ mˈæɹɪdʒ, ðeɪ tˈʊk ɐ fjˈuː dˈeɪz ɐwˈeɪ tə vˈɪzɪt ɹˈɛlətˌɪvz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈæɹɪdʒ/"
+  "ipa": "/ˈmɛ.ɹɪdʒ/",
+  "ipa_original": "/mˈæɹɪdʒ/",
+  "ipa_accent": "en-US"
 }

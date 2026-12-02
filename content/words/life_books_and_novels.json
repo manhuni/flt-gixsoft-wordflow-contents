@@ -20,10 +20,14 @@
           "id": "ex_life_22_14",
           "sentence": "The library display on books and novels included short reviews written by readers.",
           "target": "books and novels",
-          "ipa": "ðə lˈaɪbɹɛɹi dɪsplˈeɪ ˌɔn bˈʊks ænd nˈɑːvəlz ɪŋklˈuːdᵻd ʃˈɔːɹt ɹᵻvjˈuːz ɹˈɪʔn̩ baɪ ɹˈiːdɚz."
+          "ipa": "/ðə ˈlaɪ.bɹɛ.ˌɹi dɪ.ˈspleɪ ɑn bʊks ənd ˈnɑ.vəlz ˌɪn.ˈklu.dəd ʃɔɹt ɹi.ˈvjuz ˈɹɪ.tən baɪ ˈɹi.dɚz/",
+          "ipa_original": "ðə lˈaɪbɹɛɹi dɪsplˈeɪ ˌɔn bˈʊks ænd nˈɑːvəlz ɪŋklˈuːdᵻd ʃˈɔːɹt ɹᵻvjˈuːz ɹˈɪʔn̩ baɪ ɹˈiːdɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈʊks ænd nˈɑːvəlz/"
+  "ipa": "/bʊks ənd ˈnɑ.vəlz/",
+  "ipa_original": "/bˈʊks ænd nˈɑːvəlz/",
+  "ipa_accent": "en-US"
 }

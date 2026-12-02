@@ -20,10 +20,14 @@
           "id": "ex_life_07_19",
           "sentence": "The book on child education includes ideas for encouraging curiosity at home.",
           "target": "child education",
-          "ipa": "ðə bˈʊk ˌɔn tʃˈaɪld ˌɛdʒuːkˈeɪʃən ɪŋklˈuːdz aɪdˈiəz fɔːɹ ɛŋkˈɜːɹɪdʒɪŋ kjˌʊɹɹɪˈɔsᵻɾi æt hˈoʊm."
+          "ipa": "/ðə bʊk ɑn tʃaɪld ˌɛ.dʒə.ˈkeɪ.ʃən ˌɪn.ˈkludz aɪ.ˈdi.əz fɚ ɛn.ˈkɝ.ɪ.dʒɪŋ ˌkjʊ.ɹi.ˈɑ.sə.ti ət hoʊm/",
+          "ipa_original": "ðə bˈʊk ˌɔn tʃˈaɪld ˌɛdʒuːkˈeɪʃən ɪŋklˈuːdz aɪdˈiəz fɔːɹ ɛŋkˈɜːɹɪdʒɪŋ kjˌʊɹɹɪˈɔsᵻɾi æt hˈoʊm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈaɪld ˌɛdʒuːkˈeɪʃən/"
+  "ipa": "/tʃaɪld ˌɛ.dʒə.ˈkeɪ.ʃən/",
+  "ipa_original": "/tʃˈaɪld ˌɛdʒuːkˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

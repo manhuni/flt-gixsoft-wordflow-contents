@@ -3,7 +3,7 @@
   "text": "interview",
   "type": "WORD",
   "frequency": 700,
-  "ipa": "/ˈɪntərvjuː/",
+  "ipa": "/ˈɪn.tɚ.ˌvju/",
   "forms": [
     "interviews",
     "interviewed",
@@ -26,16 +26,22 @@
           "sentence": "I have a job interview on Monday morning.",
           "target": "interview",
           "cefr": "B1",
-          "ipa": "aɪ hæv ɐ dʒˈɑːb ˈɪntɚvjˌuː ˌɔn mˈʌndeɪ mˈɔːɹnɪŋ"
+          "ipa": "/aɪ hæv ə dʒɑb ˈɪn.tɚ.ˌvju ɑn ˈmʌn.di ˈmɔɹ.nɪŋ/",
+          "ipa_original": "aɪ hæv ɐ dʒˈɑːb ˈɪntɚvjˌuː ˌɔn mˈʌndeɪ mˈɔːɹnɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_interview_2",
           "sentence": "The interview lasted about thirty minutes.",
           "target": "interview",
           "cefr": "B1",
-          "ipa": "ðɪ ˈɪntɚvjˌuː lˈæstᵻd ɐbˌaʊt θˈɜːɾi mˈɪnɪts"
+          "ipa": "/ði ˈɪn.tɚ.ˌvju ˈlæ.stəd ə.ˈbaʊt ˈθɝ.ˌdi ˈmɪ.nəts/",
+          "ipa_original": "ðɪ ˈɪntɚvjˌuː lˈæstᵻd ɐbˌaʊt θˈɜːɾi mˈɪnɪts",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈɪntərvjuː/",
+  "ipa_accent": "en-US"
 }

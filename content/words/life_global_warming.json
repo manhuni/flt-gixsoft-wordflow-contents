@@ -20,10 +20,14 @@
           "id": "ex_life_18_25",
           "sentence": "The exhibit linked global warming to long-term changes in average temperatures.",
           "target": "global warming",
-          "ipa": "ðɪ ɛɡzˈɪbɪt lˈɪŋkt ɡlˈoʊbəl wˈɔːɹmɪŋ tə lˈɔŋtˈɜːm tʃˈeɪndʒᵻz ɪn ˈævɹɪdʒ tˈɛmpɹɪtʃɚz."
+          "ipa": "/ði ɪɡ.ˈzɪ.bɪt lɪŋkt ˈɡloʊ.bəl ˈwɔɹ.mɪŋ tə lɔŋ tɝm ˈtʃeɪn.dʒəz ɪn ˈæ.vɚ.ɪdʒ ˈtɛm.pɹə.tʃɚz/",
+          "ipa_original": "ðɪ ɛɡzˈɪbɪt lˈɪŋkt ɡlˈoʊbəl wˈɔːɹmɪŋ tə lˈɔŋtˈɜːm tʃˈeɪndʒᵻz ɪn ˈævɹɪdʒ tˈɛmpɹɪtʃɚz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡlˈoʊbəl wˈɔːɹmɪŋ/"
+  "ipa": "/ˈɡloʊ.bəl ˈwɔɹ.mɪŋ/",
+  "ipa_original": "/ɡlˈoʊbəl wˈɔːɹmɪŋ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_20_09",
           "sentence": "The festivals brought musicians and food vendors into the main square.",
           "target": "festivals",
-          "ipa": "ðə fˈɛstɪvəlz bɹˈɔːt mjuːzˈɪʃənz ænd fˈuːd vˈɛndɚz ˌɪntʊ ðə mˈeɪn skwˈɛɹ."
+          "ipa": "/ðə ˈfɛ.stə.vəlz bɹɔt mju.ˈzɪ.ʃənz ənd fud ˈvɛn.dɚz ˈɪn.tu ðə meɪn skwɛɹ/",
+          "ipa_original": "ðə fˈɛstɪvəlz bɹˈɔːt mjuːzˈɪʃənz ænd fˈuːd vˈɛndɚz ˌɪntʊ ðə mˈeɪn skwˈɛɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɛstɪvəlz/"
+  "ipa": "/ˈfɛ.stə.vəlz/",
+  "ipa_original": "/fˈɛstɪvəlz/",
+  "ipa_accent": "en-US"
 }

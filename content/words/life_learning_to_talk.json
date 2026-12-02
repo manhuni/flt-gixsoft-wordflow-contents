@@ -20,10 +20,14 @@
           "id": "ex_life_02_02",
           "sentence": "She pointed to the cup and listened to her dad say its name while learning to talk.",
           "target": "learning to talk",
-          "ipa": "ʃiː pˈɔɪntᵻd tə ðə kˈʌp ænd lˈɪsənd tə hɜː dˈæd sˈeɪ ɪts nˈeɪm wˌaɪl lˈɜːnɪŋ tə tˈɔːk."
+          "ipa": "/ʃi ˈpɔɪn.tɪd tə ðə kʌp ənd ˈlɪ.sənd tə hɝ dæd seɪ ɪts neɪm waɪl ˈlɝ.nɪŋ tə tɔk/",
+          "ipa_original": "ʃiː pˈɔɪntᵻd tə ðə kˈʌp ænd lˈɪsənd tə hɜː dˈæd sˈeɪ ɪts nˈeɪm wˌaɪl lˈɜːnɪŋ tə tˈɔːk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɜːnɪŋ tə tˈɔːk/"
+  "ipa": "/ˈlɝ.nɪŋ tu tɔk/",
+  "ipa_original": "/lˈɜːnɪŋ tə tˈɔːk/",
+  "ipa_accent": "en-US"
 }

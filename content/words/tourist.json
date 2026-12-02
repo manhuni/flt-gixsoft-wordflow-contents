@@ -3,7 +3,7 @@
   "text": "tourist",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈtʊrɪst/",
+  "ipa": "/ˈtʊ.ɹəst/",
   "forms": [
     "tourists"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The old town is full of tourists in summer.",
           "target": "tourists",
           "cefr": "A2",
-          "ipa": "ðɪ ˈoʊld tˈaʊn ɪz fˈʊl ʌv tˈʊɹɹɪsts ɪn sˈʌmɚ"
+          "ipa": "/ði oʊld taʊn ɪz fʊl əv ˈtʊ.ɹəsts ɪn ˈsʌ.mɚ/",
+          "ipa_original": "ðɪ ˈoʊld tˈaʊn ɪz fˈʊl ʌv tˈʊɹɹɪsts ɪn sˈʌmɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_tourist_2",
           "sentence": "He spoke to a tourist who had lost her way.",
           "target": "tourist",
           "cefr": "A2",
-          "ipa": "hiː spˈoʊk tʊ ɐ tˈʊɹɹɪst hˌuː hæd lˈɔst hɜː wˈeɪ"
+          "ipa": "/hi spoʊk tə ə ˈtʊ.ɹəst hu hæd lɔst hɝ weɪ/",
+          "ipa_original": "hiː spˈoʊk tʊ ɐ tˈʊɹɹɪst hˌuː hæd lˈɔst hɜː wˈeɪ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈtʊrɪst/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_15_15",
           "sentence": "The assignment on fuel and gas stations compared prices along three different routes.",
           "target": "fuel and gas stations",
-          "ipa": "ðɪ ɐsˈaɪnmənt ˌɔn fjˈuːəl ænd ɡˈæs stˈeɪʃənz kəmpˈɛɹd pɹˈaɪsᵻz ɐlˈɔŋ θɹˈiː dˈɪfɹənt ɹˈaʊts."
+          "ipa": "/ði ə.ˈsaɪn.mənt ɑn ˈfju.əl ənd ɡæs ˈsteɪ.ʃənz kəm.ˈpɛɹd ˈpɹaɪ.səz ə.ˈlɔŋ θɹi ˈdɪ.fɚ.ənt ɹuts/",
+          "ipa_original": "ðɪ ɐsˈaɪnmənt ˌɔn fjˈuːəl ænd ɡˈæs stˈeɪʃənz kəmpˈɛɹd pɹˈaɪsᵻz ɐlˈɔŋ θɹˈiː dˈɪfɹənt ɹˈaʊts.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fjˈuːəl ænd ɡˈæs stˈeɪʃənz/"
+  "ipa": "/ˈfju.əl ənd ɡæs ˈsteɪ.ʃənz/",
+  "ipa_original": "/fjˈuːəl ænd ɡˈæs stˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

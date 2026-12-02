@@ -20,10 +20,14 @@
           "id": "ex_life_07_10",
           "sentence": "During wedding planning they checked which guests would need somewhere to stay.",
           "target": "wedding planning",
-          "ipa": "dˈʊɹɹɪŋ wˈɛdɪŋ plˈænɪŋ ðeɪ tʃˈɛkt wˌɪtʃ ɡˈɛsts wʊd nˈiːd sˈʌmwɛɹ tə stˈeɪ."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈwɛ.dɪŋ ˈplæ.nɪŋ ðeɪ tʃɛkt wɪtʃ ɡɛsts wʊd nid ˈsʌm.ˌwɛɹ tə steɪ/",
+          "ipa_original": "dˈʊɹɹɪŋ wˈɛdɪŋ plˈænɪŋ ðeɪ tʃˈɛkt wˌɪtʃ ɡˈɛsts wʊd nˈiːd sˈʌmwɛɹ tə stˈeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɛdɪŋ plˈænɪŋ/"
+  "ipa": "/ˈwɛ.dɪŋ ˈplæ.nɪŋ/",
+  "ipa_original": "/wˈɛdɪŋ plˈænɪŋ/",
+  "ipa_accent": "en-US"
 }

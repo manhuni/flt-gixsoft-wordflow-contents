@@ -20,10 +20,14 @@
           "id": "ex_life_10_29",
           "sentence": "The story on preventive healthcare follows a family arranging routine checkups.",
           "target": "preventive healthcare",
-          "ipa": "ðə stˈɔːɹi ˌɔn pɹɪvˈɛntɪv hˈɛlθkɛɹ fˈɑːloʊz ɐ fˈæmɪli ɚɹˈeɪndʒɪŋ ɹuːtˈiːn tʃˈɛkʌps."
+          "ipa": "/ðə ˈstɔ.ɹi ɑn pɹɪ.ˈvɛn.tɪv ˈhɛlθ.ˌkɛɹ ˈfɑ.loʊz ə ˈfæ.mə.li ɚ.ˈeɪn.dʒɪŋ ɹu.ˈtin ˈtʃɛ.ˌkʌps/",
+          "ipa_original": "ðə stˈɔːɹi ˌɔn pɹɪvˈɛntɪv hˈɛlθkɛɹ fˈɑːloʊz ɐ fˈæmɪli ɚɹˈeɪndʒɪŋ ɹuːtˈiːn tʃˈɛkʌps.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹɪvˈɛntɪv hˈɛlθkɛɹ/"
+  "ipa": "/pɹɪ.ˈvɛn.tɪv ˈhɛlθ.ˌkɛɹ/",
+  "ipa_original": "/pɹɪvˈɛntɪv hˈɛlθkɛɹ/",
+  "ipa_accent": "en-US"
 }

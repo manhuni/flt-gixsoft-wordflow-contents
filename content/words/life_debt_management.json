@@ -20,10 +20,14 @@
           "id": "ex_life_12_14",
           "sentence": "The library’s debt management workshop covered words like balance, due date, and repayment.",
           "target": "debt management",
-          "ipa": "ðə lˈaɪbɹɛɹiz dˈɛt mˈænɪdʒmənt wˈɜːkʃɑːp kˈʌvɚd wˈɜːdz lˈaɪk bˈæləns, dˈuː dˈeɪt, ænd ɹᵻpˈeɪmənt."
+          "ipa": "/ðə ˈlaɪ.bɹɛ.ˌɹiz dɛt ˈmæ.nədʒ.mənt ˈwɝk.ˌʃɑp ˈkʌ.vɚd wɝdz laɪk ˈbæ.ləns du deɪt ənd ɹi.ˈpeɪ.mənt/",
+          "ipa_original": "ðə lˈaɪbɹɛɹiz dˈɛt mˈænɪdʒmənt wˈɜːkʃɑːp kˈʌvɚd wˈɜːdz lˈaɪk bˈæləns, dˈuː dˈeɪt, ænd ɹᵻpˈeɪmənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dˈɛt mˈænɪdʒmənt/"
+  "ipa": "/dɛt ˈmæ.nədʒ.mənt/",
+  "ipa_original": "/dˈɛt mˈænɪdʒmənt/",
+  "ipa_accent": "en-US"
 }

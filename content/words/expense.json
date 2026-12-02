@@ -3,7 +3,7 @@
   "text": "expense",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/ɪkˈspɛns/",
+  "ipa": "/ɪk.ˈspɛns/",
   "forms": [
     "expenses"
   ],
@@ -24,16 +24,22 @@
           "sentence": "Travel is the biggest expense for the team.",
           "target": "expense",
           "cefr": "B2",
-          "ipa": "tɹˈævəl ɪz ðə bˈɪɡɪst ɛkspˈɛns fɚðə tˈiːm"
+          "ipa": "/ˈtɹæ.vəl ɪz ðə ˈbɪ.ɡəst ɪk.ˈspɛns fɚ ðə tim/",
+          "ipa_original": "tɹˈævəl ɪz ðə bˈɪɡɪst ɛkspˈɛns fɚðə tˈiːm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_expense_2",
           "sentence": "The company pays the expenses of the trip.",
           "target": "expenses",
           "cefr": "B2",
-          "ipa": "ðə kˈʌmpəni pˈeɪz ðɪ ɛkspˈɛnsᵻz ʌvðə tɹˈɪp"
+          "ipa": "/ðə ˈkʌm.pə.ˌni peɪz ði ɪk.ˈspɛn.səz əv ðə tɹɪp/",
+          "ipa_original": "ðə kˈʌmpəni pˈeɪz ðɪ ɛkspˈɛnsᵻz ʌvðə tɹˈɪp",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɪkˈspɛns/",
+  "ipa_accent": "en-US"
 }

@@ -21,16 +21,22 @@
           "id": "ex_life_04_03",
           "sentence": "We used ten small blocks in mathematics to show how five plus five makes ten.",
           "target": "mathematics",
-          "ipa": "wiː jˈuːzd tˈɛn smˈɔːl blˈɑːks ɪn mˌæθɪmˈæɾɪks tə ʃˈoʊ hˌaʊ fˈaɪv plˈʌs fˈaɪv mˌeɪks tˈɛn."
+          "ipa": "/wi juzd tɛn smɔl blɑks ɪn ˌmæ.θə.ˈmæ.tɪks tə ʃoʊ haʊ faɪv plʌs faɪv meɪks tɛn/",
+          "ipa_original": "wiː jˈuːzd tˈɛn smˈɔːl blˈɑːks ɪn mˌæθɪmˈæɾɪks tə ʃˈoʊ hˌaʊ fˈaɪv plˈʌs fˈaɪv mˌeɪks tˈɛn.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_19_01",
           "sentence": "We used mathematics to estimate how much paint the room would need.",
           "target": "mathematics",
-          "ipa": "wiː jˈuːzd mˌæθɪmˈæɾɪks tʊ ˈɛstᵻmˌeɪt hˌaʊ mˈʌtʃ pˈeɪnt ðə ɹˈuːm wʊd nˈiːd."
+          "ipa": "/wi juzd ˌmæ.θə.ˈmæ.tɪks tə ˈɛ.stə.mət haʊ mʌtʃ peɪnt ðə ɹum wʊd nid/",
+          "ipa_original": "wiː jˈuːzd mˌæθɪmˈæɾɪks tʊ ˈɛstᵻmˌeɪt hˌaʊ mˈʌtʃ pˈeɪnt ðə ɹˈuːm wʊd nˈiːd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˌæθɪmˈæɾɪks/"
+  "ipa": "/ˌmæ.θə.ˈmæ.tɪks/",
+  "ipa_original": "/mˌæθɪmˈæɾɪks/",
+  "ipa_accent": "en-US"
 }

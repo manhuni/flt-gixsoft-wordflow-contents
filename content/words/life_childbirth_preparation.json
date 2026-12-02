@@ -20,10 +20,14 @@
           "id": "ex_life_07_17",
           "sentence": "The hospital offered a tour as part of childbirth preparation.",
           "target": "childbirth preparation",
-          "ipa": "ðə hˈɑːspɪɾəl ˈɔfɚd ɐ tˈʊɹ æz pˈɑːɹt ʌv tʃˈaɪldbɜːθ pɹˌɛpɚɹˈeɪʃən."
+          "ipa": "/ðə ˈhɑ.ˌspɪ.təl ˈɔ.fɚd ə tʊɹ æz pɑɹt əv ˈtʃaɪld.ˌbɝθ ˌpɹɛ.pɚ.ˈeɪ.ʃən/",
+          "ipa_original": "ðə hˈɑːspɪɾəl ˈɔfɚd ɐ tˈʊɹ æz pˈɑːɹt ʌv tʃˈaɪldbɜːθ pɹˌɛpɚɹˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tʃˈaɪldbɜːθ pɹˌɛpɚɹˈeɪʃən/"
+  "ipa": "/ˈtʃaɪld.ˌbɝθ ˌpɹɛ.pɚ.ˈeɪ.ʃən/",
+  "ipa_original": "/tʃˈaɪldbɜːθ pɹˌɛpɚɹˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

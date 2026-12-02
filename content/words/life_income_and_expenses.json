@@ -20,10 +20,14 @@
           "id": "ex_life_12_10",
           "sentence": "The household reviews its income and expenses at the end of each month.",
           "target": "income and expenses",
-          "ipa": "ðə hˈaʊshoʊld ɹᵻvjˈuːz ɪts ˈɪŋkʌm ænd ɛkspˈɛnsᵻz æt ðɪ ˈɛnd ʌv ˈiːtʃ mˈʌnθ."
+          "ipa": "/ðə ˈhaʊs.ˌhoʊld ɹi.ˈvjuz ɪts ˈɪn.ˌkʌm ənd ɪk.ˈspɛn.səz ət ði ɛnd əv itʃ mʌnθ/",
+          "ipa_original": "ðə hˈaʊshoʊld ɹᵻvjˈuːz ɪts ˈɪŋkʌm ænd ɛkspˈɛnsᵻz æt ðɪ ˈɛnd ʌv ˈiːtʃ mˈʌnθ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɪŋkʌm ænd ɛkspˈɛnsᵻz/"
+  "ipa": "/ˈɪn.ˌkʌm ənd ɪk.ˈspɛn.səz/",
+  "ipa_original": "/ˈɪŋkʌm ænd ɛkspˈɛnsᵻz/",
+  "ipa_accent": "en-US"
 }

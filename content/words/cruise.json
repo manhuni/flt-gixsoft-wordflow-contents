@@ -3,7 +3,7 @@
   "text": "cruise",
   "type": "WORD",
   "frequency": 550,
-  "ipa": "/kruːz/",
+  "ipa": "/kɹuz/",
   "forms": [
     "cruises",
     "cruised"
@@ -25,16 +25,22 @@
           "sentence": "We went on a short cruise along the coast.",
           "target": "cruise",
           "cefr": "B1",
-          "ipa": "wiː wɛnt ˌɔn ɐ ʃˈɔːɹt kɹˈuːz ɐlˈɔŋ ðə kˈoʊst"
+          "ipa": "/wi wɛnt ɑn ə ʃɔɹt kɹuz ə.ˈlɔŋ ðə koʊst/",
+          "ipa_original": "wiː wɛnt ˌɔn ɐ ʃˈɔːɹt kɹˈuːz ɐlˈɔŋ ðə kˈoʊst",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_cruise_2",
           "sentence": "The ship leaves on a Mediterranean cruise.",
           "target": "cruise",
           "cefr": "B1",
-          "ipa": "ðə ʃˈɪp lˈiːvz ˌɔn ɐ mˌɛdɪɾɪɹˈeɪniən kɹˈuːz"
+          "ipa": "/ðə ʃɪp livz ɑn ə ˌmɛ.də.tɚ.ˈeɪ.ni.ən kɹuz/",
+          "ipa_original": "ðə ʃˈɪp lˈiːvz ˌɔn ɐ mˌɛdɪɾɪɹˈeɪniən kɹˈuːz",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/kruːz/",
+  "ipa_accent": "en-US"
 }

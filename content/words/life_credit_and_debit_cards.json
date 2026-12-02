@@ -20,10 +20,14 @@
           "id": "ex_life_12_07",
           "sentence": "The leaflet on credit and debit cards explains when a payment is taken from your account.",
           "target": "credit and debit cards",
-          "ipa": "ðə lˈiːflɪt ˌɔn kɹˈɛdɪt ænd dˈɛbɪt kˈɑːɹdz ɛksplˈeɪnz wɛn ɐ pˈeɪmənt ɪz tˈeɪkən fɹʌm jʊɹ ɐkˈaʊnt."
+          "ipa": "/ðə ˈli.flət ɑn ˈkɹɛ.dət ənd ˈdɛ.bɪt kɑɹdz ɪk.ˈspleɪnz wɛn ə ˈpeɪ.mənt ɪz ˈteɪ.kən fɹʌm jɔɹ ə.ˈkaʊnt/",
+          "ipa_original": "ðə lˈiːflɪt ˌɔn kɹˈɛdɪt ænd dˈɛbɪt kˈɑːɹdz ɛksplˈeɪnz wɛn ɐ pˈeɪmənt ɪz tˈeɪkən fɹʌm jʊɹ ɐkˈaʊnt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kɹˈɛdɪt ænd dˈɛbɪt kˈɑːɹdz/"
+  "ipa": "/ˈkɹɛ.dət ənd ˈdɛ.bɪt kɑɹdz/",
+  "ipa_original": "/kɹˈɛdɪt ænd dˈɛbɪt kˈɑːɹdz/",
+  "ipa_accent": "en-US"
 }

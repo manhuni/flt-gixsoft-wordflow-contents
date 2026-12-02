@@ -20,10 +20,14 @@
           "id": "ex_life_10_09",
           "sentence": "The phrasebook explores common illnesses that travelers may need to describe.",
           "target": "common illnesses",
-          "ipa": "ðə fɹˈeɪzbʊk ɛksplˈɔːɹz kˈɑːmən ˈɪlnəsᵻz ðæt tɹˈævəlɚz mˈeɪ nˈiːd tə dᵻskɹˈaɪb."
+          "ipa": "/ðə ˈfɹeɪz.ˌbʊk ɪk.ˈsplɔɹz ˈkɑ.mən ˈɪl.nə.sɪz ðæt ˈtɹæ.və.lɚz meɪ nid tə dɪ.ˈskɹaɪb/",
+          "ipa_original": "ðə fɹˈeɪzbʊk ɛksplˈɔːɹz kˈɑːmən ˈɪlnəsᵻz ðæt tɹˈævəlɚz mˈeɪ nˈiːd tə dᵻskɹˈaɪb.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɑːmən ˈɪlnəsᵻz/"
+  "ipa": "/ˈkɑ.mən ˈɪl.nə.sɪz/",
+  "ipa_original": "/kˈɑːmən ˈɪlnəsᵻz/",
+  "ipa_accent": "en-US"
 }

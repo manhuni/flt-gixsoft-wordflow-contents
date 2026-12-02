@@ -20,10 +20,14 @@
           "id": "ex_life_07_21",
           "sentence": "Her grandparents told stories about arriving in the city when they were young.",
           "target": "grandparents",
-          "ipa": "hɜː ɡɹˈændpɛɹənts tˈoʊld stˈɔːɹiz ɐbˌaʊt ɚɹˈaɪvɪŋ ɪnðə sˈɪɾi wɛn ðeɪ wɜː jˈʌŋ."
+          "ipa": "/hɝ ˈɡɹænd.ˌpɛ.ɹənts toʊld ˈstɔ.ɹiz ə.ˈbaʊt ɚ.ˈaɪ.vɪŋ ɪn ðə ˈsɪ.ti wɛn ðeɪ wɝ jʌŋ/",
+          "ipa_original": "hɜː ɡɹˈændpɛɹənts tˈoʊld stˈɔːɹiz ɐbˌaʊt ɚɹˈaɪvɪŋ ɪnðə sˈɪɾi wɛn ðeɪ wɜː jˈʌŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡɹˈændpɛɹənts/"
+  "ipa": "/ˈɡɹænd.ˌpɛ.ɹənts/",
+  "ipa_original": "/ɡɹˈændpɛɹənts/",
+  "ipa_accent": "en-US"
 }

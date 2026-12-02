@@ -20,10 +20,14 @@
           "id": "ex_life_18_04",
           "sentence": "The mountains and hills around the valley made the road steep in places.",
           "target": "mountains and hills",
-          "ipa": "ðə mˈaʊntɪnz ænd hˈɪlz ɚɹˈaʊnd ðə vˈæli mˌeɪd ðə ɹˈoʊd stˈiːp ɪn plˈeɪsᵻz."
+          "ipa": "/ðə ˈmaʊn.tənz ənd hɪlz ɚ.ˈaʊnd ðə ˈvæ.li meɪd ðə ɹoʊd stip ɪn ˈpleɪ.səz/",
+          "ipa_original": "ðə mˈaʊntɪnz ænd hˈɪlz ɚɹˈaʊnd ðə vˈæli mˌeɪd ðə ɹˈoʊd stˈiːp ɪn plˈeɪsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈaʊntɪnz ænd hˈɪlz/"
+  "ipa": "/ˈmaʊn.tənz ənd hɪlz/",
+  "ipa_original": "/mˈaʊntɪnz ænd hˈɪlz/",
+  "ipa_accent": "en-US"
 }

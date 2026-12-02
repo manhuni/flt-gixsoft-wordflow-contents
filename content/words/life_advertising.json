@@ -20,10 +20,14 @@
           "id": "ex_life_13_19",
           "sentence": "The students compared the advertising for the same product in print and online.",
           "target": "advertising",
-          "ipa": "ðə stˈuːdənts kəmpˈɛɹd ðɪ ˈædvɚtˌaɪzɪŋ fɚðə sˈeɪm pɹˈɑːdʌkt ɪn pɹˈɪnt ænd ˈɑːnlaɪn."
+          "ipa": "/ðə ˈstu.dənts kəm.ˈpɛɹd ði ˈæd.vɚ.ˌtaɪ.zɪŋ fɚ ðə seɪm ˈpɹɑ.dəkt ɪn pɹɪnt ənd ˈɔn.ˌlaɪn/",
+          "ipa_original": "ðə stˈuːdənts kəmpˈɛɹd ðɪ ˈædvɚtˌaɪzɪŋ fɚðə sˈeɪm pɹˈɑːdʌkt ɪn pɹˈɪnt ænd ˈɑːnlaɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈædvɚtˌaɪzɪŋ/"
+  "ipa": "/ˈæd.vɚ.ˌtaɪ.zɪŋ/",
+  "ipa_original": "/ˈædvɚtˌaɪzɪŋ/",
+  "ipa_accent": "en-US"
 }

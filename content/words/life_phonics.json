@@ -20,10 +20,14 @@
           "id": "ex_life_03_06",
           "sentence": "During phonics, the class matched the letter M to the first sound in moon.",
           "target": "phonics",
-          "ipa": "dˈʊɹɹɪŋ fˈɑːnɪks, ðə klˈæs mˈætʃt ðə lˈɛɾɚɹ ˈɛm tə ðə fˈɜːst sˈaʊnd ɪn mˈuːn."
+          "ipa": "/ˈdʊ.ɹɪŋ ˈfɑ.nɪks ðə klæs mætʃt ðə ˈlɛ.tɚ ɛm tə ðə fɝst saʊnd ɪn mun/",
+          "ipa_original": "dˈʊɹɹɪŋ fˈɑːnɪks, ðə klˈæs mˈætʃt ðə lˈɛɾɚɹ ˈɛm tə ðə fˈɜːst sˈaʊnd ɪn mˈuːn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɑːnɪks/"
+  "ipa": "/ˈfɑ.nɪks/",
+  "ipa_original": "/fˈɑːnɪks/",
+  "ipa_accent": "en-US"
 }

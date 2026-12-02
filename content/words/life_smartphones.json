@@ -20,10 +20,14 @@
           "id": "ex_life_17_05",
           "sentence": "The students put their smartphones away during the discussion.",
           "target": "smartphones",
-          "ipa": "ðə stˈuːdənts pˌʊt ðɛɹ smˈɑːɹtfoʊnz ɐwˈeɪ dˈʊɹɹɪŋ ðə dɪskˈʌʃən."
+          "ipa": "/ðə ˈstu.dənts pʊt ðɛɹ ˈsmɑɹt.ˌfoʊnz ə.ˈweɪ ˈdʊ.ɹɪŋ ðə dɪ.ˈskʌ.ʃən/",
+          "ipa_original": "ðə stˈuːdənts pˌʊt ðɛɹ smˈɑːɹtfoʊnz ɐwˈeɪ dˈʊɹɹɪŋ ðə dɪskˈʌʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/smˈɑːɹtfoʊnz/"
+  "ipa": "/ˈsmɑɹt.ˌfoʊnz/",
+  "ipa_original": "/smˈɑːɹtfoʊnz/",
+  "ipa_accent": "en-US"
 }

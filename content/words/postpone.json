@@ -3,7 +3,7 @@
   "text": "postpone",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/pəˈspoʊn/",
+  "ipa": "/poʊst.ˈpoʊn/",
   "forms": [
     "postpones",
     "postponed",
@@ -26,16 +26,22 @@
           "sentence": "They postponed the meeting until the next week.",
           "target": "postponed",
           "cefr": "B1",
-          "ipa": "ðeɪ poʊstpˈoʊnd ðə mˈiːɾɪŋ ʌntˈɪl ðə nˈɛkst wˈiːk"
+          "ipa": "/ðeɪ poʊst.ˈpoʊnd ðə ˈmi.tɪŋ ən.ˈtɪl ðə nɛkst wik/",
+          "ipa_original": "ðeɪ poʊstpˈoʊnd ðə mˈiːɾɪŋ ʌntˈɪl ðə nˈɛkst wˈiːk",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_postpone_2",
           "sentence": "Rain may postpone the flight to Vienna.",
           "target": "postpone",
           "cefr": "B1",
-          "ipa": "ɹˈeɪn mˈeɪ poʊstpˈoʊn ðə flˈaɪt tə vɪˈɛnə"
+          "ipa": "/ɹeɪn meɪ poʊst.ˈpoʊn ðə flaɪt tə vi.ˈɛ.nə/",
+          "ipa_original": "ɹˈeɪn mˈeɪ poʊstpˈoʊn ðə flˈaɪt tə vɪˈɛnə",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/pəˈspoʊn/",
+  "ipa_accent": "en-US"
 }

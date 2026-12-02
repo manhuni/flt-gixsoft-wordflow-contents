@@ -20,10 +20,14 @@
           "id": "ex_life_12_01",
           "sentence": "The museum exhibit on money and currency includes older notes from around the world.",
           "target": "money and currency",
-          "ipa": "ðə mjuːzˈiəm ɛɡzˈɪbɪt ˌɔn mˈʌni ænd kˈɜːɹənsi ɪŋklˈuːdz ˈoʊldɚ nˈoʊts fɹʌm ɚɹˈaʊnd ðə wˈɜːld."
+          "ipa": "/ðə mju.ˈzi.əm ɪɡ.ˈzɪ.bɪt ɑn ˈmʌ.ni ənd ˈkɝ.ən.si ˌɪn.ˈkludz ˈoʊl.dɚ noʊts fɹʌm ɚ.ˈaʊnd ðə wɝld/",
+          "ipa_original": "ðə mjuːzˈiəm ɛɡzˈɪbɪt ˌɔn mˈʌni ænd kˈɜːɹənsi ɪŋklˈuːdz ˈoʊldɚ nˈoʊts fɹʌm ɚɹˈaʊnd ðə wˈɜːld.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈʌni ænd kˈɜːɹənsi/"
+  "ipa": "/ˈmʌ.ni ənd ˈkɝ.ən.si/",
+  "ipa_original": "/mˈʌni ænd kˈɜːɹənsi/",
+  "ipa_accent": "en-US"
 }

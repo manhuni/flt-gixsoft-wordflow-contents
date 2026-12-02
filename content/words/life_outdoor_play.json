@@ -20,10 +20,14 @@
           "id": "ex_life_03_14",
           "sentence": "The class put on raincoats so outdoor play could continue after a light shower.",
           "target": "outdoor play",
-          "ipa": "ðə klˈæs pˌʊt ˌɔn ɹˈeɪŋkoʊts sˌoʊ aʊtdˈɔːɹ plˈeɪ kʊd kəntˈɪnjuː ˈæftɚɹ ɐ lˈaɪt ʃˈaʊɚ."
+          "ipa": "/ðə klæs pʊt ɑn ˈɹeɪn.ˌkoʊts soʊ ˈaʊt.ˌdɔɹ pleɪ kʊd kən.ˈtɪ.nju ˈæf.tɚ ə laɪt ˈʃaʊ.ɚ/",
+          "ipa_original": "ðə klˈæs pˌʊt ˌɔn ɹˈeɪŋkoʊts sˌoʊ aʊtdˈɔːɹ plˈeɪ kʊd kəntˈɪnjuː ˈæftɚɹ ɐ lˈaɪt ʃˈaʊɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/aʊtdˈɔːɹ plˈeɪ/"
+  "ipa": "/ˈaʊt.ˌdɔɹ pleɪ/",
+  "ipa_original": "/aʊtdˈɔːɹ plˈeɪ/",
+  "ipa_accent": "en-US"
 }

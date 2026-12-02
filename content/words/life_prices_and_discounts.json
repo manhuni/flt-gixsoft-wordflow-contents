@@ -20,10 +20,14 @@
           "id": "ex_life_13_10",
           "sentence": "We checked the prices and discounts before choosing which model to buy.",
           "target": "prices and discounts",
-          "ipa": "wiː tʃˈɛkt ðə pɹˈaɪsᵻz ænd dˈɪskaʊnts bᵻfˌɔːɹ tʃˈuːzɪŋ wˌɪtʃ mˈɑːdəl tə bˈaɪ."
+          "ipa": "/wi tʃɛkt ðə ˈpɹaɪ.səz ənd dɪ.ˈskaʊnts bɪ.ˈfɔɹ ˈtʃu.zɪŋ wɪtʃ ˈmɑ.dəl tə baɪ/",
+          "ipa_original": "wiː tʃˈɛkt ðə pɹˈaɪsᵻz ænd dˈɪskaʊnts bᵻfˌɔːɹ tʃˈuːzɪŋ wˌɪtʃ mˈɑːdəl tə bˈaɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈaɪsᵻz ænd dˈɪskaʊnts/"
+  "ipa": "/ˈpɹaɪ.səz ənd dɪ.ˈskaʊnts/",
+  "ipa_original": "/pɹˈaɪsᵻz ænd dˈɪskaʊnts/",
+  "ipa_accent": "en-US"
 }

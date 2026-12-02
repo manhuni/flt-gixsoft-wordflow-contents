@@ -20,10 +20,14 @@
           "id": "ex_life_11_28",
           "sentence": "The adviser printed a list of questions about retirement planning for their next meeting.",
           "target": "retirement planning",
-          "ipa": "ðɪ ɐdvˈaɪzɚ pɹˈɪntᵻd ɐ lˈɪst ʌv kwˈɛstʃənz ɐbˌaʊt ɹᵻtˈaɪɚmənt plˈænɪŋ fɔːɹ ðɛɹ nˈɛkst mˈiːɾɪŋ."
+          "ipa": "/ði æd.ˈvaɪ.zɚ ˈpɹɪn.tɪd ə lɪst əv ˈkwɛs.tʃənz ə.ˈbaʊt ɹi.ˈtaɪ.ɚ.mənt ˈplæ.nɪŋ fɚ ðɛɹ nɛkst ˈmi.tɪŋ/",
+          "ipa_original": "ðɪ ɐdvˈaɪzɚ pɹˈɪntᵻd ɐ lˈɪst ʌv kwˈɛstʃənz ɐbˌaʊt ɹᵻtˈaɪɚmənt plˈænɪŋ fɔːɹ ðɛɹ nˈɛkst mˈiːɾɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻtˈaɪɚmənt plˈænɪŋ/"
+  "ipa": "/ɹi.ˈtaɪ.ɚ.mənt ˈplæ.nɪŋ/",
+  "ipa_original": "/ɹᵻtˈaɪɚmənt plˈænɪŋ/",
+  "ipa_accent": "en-US"
 }

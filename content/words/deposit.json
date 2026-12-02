@@ -3,7 +3,7 @@
   "text": "deposit",
   "type": "WORD",
   "frequency": 500,
-  "ipa": "/dɪˈpɑːzɪt/",
+  "ipa": "/də.ˈpɑ.zɪt/",
   "forms": [
     "deposits",
     "deposited"
@@ -25,16 +25,22 @@
           "sentence": "I left a deposit on the apartment.",
           "target": "deposit",
           "cefr": "B2",
-          "ipa": "aɪ lˈɛft ɐ dᵻpˈɑːzɪt ɔnðɪ ɐpˈɑːɹtmənt"
+          "ipa": "/aɪ lɛft ə də.ˈpɑ.zɪt ɑn ði ə.ˈpɑɹt.mənt/",
+          "ipa_original": "aɪ lˈɛft ɐ dᵻpˈɑːzɪt ɔnðɪ ɐpˈɑːɹtmənt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_deposit_2",
           "sentence": "The bank pays interest on your deposit.",
           "target": "deposit",
           "cefr": "B2",
-          "ipa": "ðə bˈæŋk pˈeɪz ˈɪntɹɛst ˌɔn jʊɹ dᵻpˈɑːzɪt"
+          "ipa": "/ðə bæŋk peɪz ˈɪn.tɹəst ɑn jɔɹ də.ˈpɑ.zɪt/",
+          "ipa_original": "ðə bˈæŋk pˈeɪz ˈɪntɹɛst ˌɔn jʊɹ dᵻpˈɑːzɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/dɪˈpɑːzɪt/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_19_04",
           "sentence": "In biology, the students observed which conditions helped seeds grow.",
           "target": "biology",
-          "ipa": "ɪn baɪˈɑːlədʒi, ðə stˈuːdənts əbzˈɜːvd wˌɪtʃ kəndˈɪʃənz hˈɛlpt sˈiːdz ɡɹˈoʊ."
+          "ipa": "/ɪn baɪ.ˈɑ.lə.dʒi ðə ˈstu.dənts əb.ˈzɝvd wɪtʃ kən.ˈdɪ.ʃənz hɛlpt sidz ɡɹoʊ/",
+          "ipa_original": "ɪn baɪˈɑːlədʒi, ðə stˈuːdənts əbzˈɜːvd wˌɪtʃ kəndˈɪʃənz hˈɛlpt sˈiːdz ɡɹˈoʊ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/baɪˈɑːlədʒi/"
+  "ipa": "/baɪ.ˈɑ.lə.dʒi/",
+  "ipa_original": "/baɪˈɑːlədʒi/",
+  "ipa_accent": "en-US"
 }

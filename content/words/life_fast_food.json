@@ -20,10 +20,14 @@
           "id": "ex_life_09_29",
           "sentence": "They stopped for fast food because they had little time before the bus arrived.",
           "target": "fast food",
-          "ipa": "ðeɪ stˈɑːpt fɔːɹ fˈæst fˈuːd bɪkˈʌz ðeɪ hæd lˈɪɾəl tˈaɪm bᵻfˌɔːɹ ðə bˈʌs ɚɹˈaɪvd."
+          "ipa": "/ðeɪ stɑpt fɚ fæst fud bɪ.ˈkɔz ðeɪ hæd ˈlɪ.təl taɪm bɪ.ˈfɔɹ ðə bʌs ɚ.ˈaɪvd/",
+          "ipa_original": "ðeɪ stˈɑːpt fɔːɹ fˈæst fˈuːd bɪkˈʌz ðeɪ hæd lˈɪɾəl tˈaɪm bᵻfˌɔːɹ ðə bˈʌs ɚɹˈaɪvd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæst fˈuːd/"
+  "ipa": "/fæst fud/",
+  "ipa_original": "/fˈæst fˈuːd/",
+  "ipa_accent": "en-US"
 }

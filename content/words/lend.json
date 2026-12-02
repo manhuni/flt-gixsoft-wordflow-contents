@@ -26,16 +26,22 @@
           "sentence": "The bank lent the business money for two years.",
           "target": "lent",
           "cefr": "B1",
-          "ipa": "ðə bˈæŋk lˈɛnt ðə bˈɪznəs mˈʌni fɔːɹ tˈuː jˈɪɹz"
+          "ipa": "/ðə bæŋk lɛnt ðə ˈbɪz.nəs ˈmʌ.ni fɚ tu jɪɹz/",
+          "ipa_original": "ðə bˈæŋk lˈɛnt ðə bˈɪznəs mˈʌni fɔːɹ tˈuː jˈɪɹz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_lend_2",
           "sentence": "Could you lend me your bike for an hour?",
           "target": "lend",
           "cefr": "B1",
-          "ipa": "kʊd juː lˈɛnd mˌiː jʊɹ bˈaɪk fɚɹən ˈaʊɚ"
+          "ipa": "/kʊd ju lɛnd mi jɔɹ baɪk fɚ ən ˈaʊ.ɚ/",
+          "ipa_original": "kʊd juː lˈɛnd mˌiː jʊɹ bˈaɪk fɚɹən ˈaʊɚ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/lɛnd/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_08_24",
           "sentence": "Their neighbors introduced themselves when they moved into the building.",
           "target": "neighbors",
-          "ipa": "ðɛɹ nˈeɪbɚz ˌɪntɹədˈuːst ðɛmsˈɛlvz wɛn ðeɪ mˈuːvd ˌɪntʊ ðə bˈɪldɪŋ."
+          "ipa": "/ðɛɹ ˈneɪ.bɚz ˌɪn.tɹə.ˈdust ðɛm.ˈsɛlvz wɛn ðeɪ muvd ˈɪn.tu ðə ˈbɪl.dɪŋ/",
+          "ipa_original": "ðɛɹ nˈeɪbɚz ˌɪntɹədˈuːst ðɛmsˈɛlvz wɛn ðeɪ mˈuːvd ˌɪntʊ ðə bˈɪldɪŋ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/nˈeɪbɚz/"
+  "ipa": "/ˈneɪ.bɚz/",
+  "ipa_original": "/nˈeɪbɚz/",
+  "ipa_accent": "en-US"
 }

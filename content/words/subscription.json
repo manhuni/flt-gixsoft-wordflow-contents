@@ -23,24 +23,32 @@
           "sentence": "The subscription renews every month.",
           "target": "subscription",
           "cefr": "B1",
-          "ipa": "ðə sʌbskɹˈɪpʃən ɹᵻnˈuːz ˈɛvɹi mˈʌnθ"
+          "ipa": "/ðə səb.ˈskɹɪp.ʃən ɹɪ.ˈnuz ˈɛ.vɚ.i mʌnθ/",
+          "ipa_original": "ðə sʌbskɹˈɪpʃən ɹᵻnˈuːz ˈɛvɹi mˈʌnθ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_subscription_1_2",
           "sentence": "I canceled my subscription before the free trial ended.",
           "target": "subscription",
           "cefr": "B1",
-          "ipa": "aɪ kˈænsəld maɪ sʌbskɹˈɪpʃən bᵻfˌoːɹ ðə fɹˈiː tɹˈaɪəl ˈɛndᵻd"
+          "ipa": "/aɪ ˈkæn.səld maɪ səb.ˈskɹɪp.ʃən bɪ.ˈfɔɹ ðə fɹi ˈtɹaɪ.əl ˈɛn.dəd/",
+          "ipa_original": "aɪ kˈænsəld maɪ sʌbskɹˈɪpʃən bᵻfˌoːɹ ðə fɹˈiː tɹˈaɪəl ˈɛndᵻd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_subscription_10",
           "sentence": "Account email: Your subscription ends next Monday. Download any files you want to keep before the end date.\n\nIf you renew, your saved preferences will still be available. If you choose the free plan, you can continue using the features included in that plan.",
           "target": "subscription",
           "cefr": "B1",
-          "ipa": "ɐkˈaʊnt ˈiːmeɪl jʊɹ sʌbskɹˈɪpʃən ˈɛndz nˈɛkst mˈʌndeɪ dˈaʊnloʊd ˌɛni fˈaɪlz juː wˈɔnt tə kˈiːp bᵻfˌoːɹ ðɪ ˈɛnd dˈeɪt\n\nɪf juː ɹᵻnˈuː jʊɹ sˈeɪvd pɹˈɛfɹənsᵻz wɪl stˈɪl biː ɐvˈeɪləbəl ɪf juː tʃˈuːz ðə fɹˈiː plˈæn juː kæn kəntˈɪnjuː jˈuːzɪŋ ðə fˈiːtʃɚz ɪŋklˈuːdᵻd ɪn ðæt plˈæn"
+          "ipa": "/ə.ˈkaʊnt i.ˈmeɪl jɔɹ səb.ˈskɹɪp.ʃən ɛndz nɛkst ˈmʌn.di ˈdaʊn.ˌloʊd ˈɛ.ni faɪlz ju wɑnt tə kip bɪ.ˈfɔɹ ði ɛnd deɪt ɪf ju ɹɪ.ˈnu jɔɹ seɪvd ˈpɹɛ.fɚ.ən.sɪz wɪl stɪl bi ə.ˈveɪ.lə.bəl ɪf ju tʃuz ðə fɹi plæn ju kən kən.ˈtɪ.nju ˈju.zɪŋ ðə ˈfi.tʃɚz ˌɪn.ˈklu.dəd ɪn ðæt plæn/",
+          "ipa_original": "ɐkˈaʊnt ˈiːmeɪl jʊɹ sʌbskɹˈɪpʃən ˈɛndz nˈɛkst mˈʌndeɪ dˈaʊnloʊd ˌɛni fˈaɪlz juː wˈɔnt tə kˈiːp bᵻfˌoːɹ ðɪ ˈɛnd dˈeɪt\n\nɪf juː ɹᵻnˈuː jʊɹ sˈeɪvd pɹˈɛfɹənsᵻz wɪl stˈɪl biː ɐvˈeɪləbəl ɪf juː tʃˈuːz ðə fɹˈiː plˈæn juː kæn kəntˈɪnjuː jˈuːzɪŋ ðə fˈiːtʃɚz ɪŋklˈuːdᵻd ɪn ðæt plˈæn",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sʌbskɹˈɪpʃən/"
+  "ipa": "/səb.ˈskɹɪp.ʃən/",
+  "ipa_original": "/sʌbskɹˈɪpʃən/",
+  "ipa_accent": "en-US"
 }

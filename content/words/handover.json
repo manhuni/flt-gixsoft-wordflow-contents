@@ -22,17 +22,23 @@
           "sentence": "We planned a short handover before my colleague took over.",
           "target": "handover",
           "cefr": "B2",
-          "ipa": "wiː plˈænd ɐ ʃˈɔːɹt hˈændoʊvɚ bᵻfˌoːɹ maɪ kˈɑːliːɡ tˈʊk ˈoʊvɚ"
+          "ipa": "/wi plænd ə ʃɔɹt ˈhæn.doʊ.vɚ bɪ.ˈfɔɹ maɪ ˈkɑ.liɡ tʊk ˈoʊ.vɚ/",
+          "ipa_original": "wiː plˈænd ɐ ʃˈɔːɹt hˈændoʊvɚ bᵻfˌoːɹ maɪ kˈɑːliːɡ tˈʊk ˈoʊvɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_handover_1_2",
           "sentence": "The handover included notes on unfinished tasks.",
           "target": "handover",
           "cefr": "B2",
-          "ipa": "ðə hˈændoʊvɚɹ ɪŋklˈuːdᵻd nˈoʊts ˌɔn ʌnfˈɪnɪʃt tˈæsks"
+          "ipa": "/ðə ˈhæn.doʊ.vɚ ˌɪn.ˈklu.dəd noʊts ɑn ən.ˈfɪ.nɪʃt tæsks/",
+          "ipa_original": "ðə hˈændoʊvɚɹ ɪŋklˈuːdᵻd nˈoʊts ˌɔn ʌnfˈɪnɪʃt tˈæsks",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/hˈændoʊvɚ/"
+  "ipa": "/ˈhæn.doʊ.vɚ/",
+  "ipa_original": "/hˈændoʊvɚ/",
+  "ipa_accent": "en-US"
 }

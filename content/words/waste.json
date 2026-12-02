@@ -27,16 +27,22 @@
           "sentence": "Do not waste your time on that old phone.",
           "target": "waste",
           "cefr": "B1",
-          "ipa": "duːnˌɑːt wˈeɪst jʊɹ tˈaɪm ˌɔn ðæt ˈoʊld fˈoʊn"
+          "ipa": "/du nɑt weɪst jɔɹ taɪm ɑn ðæt oʊld foʊn/",
+          "ipa_original": "duːnˌɑːt wˈeɪst jʊɹ tˈaɪm ˌɔn ðæt ˈoʊld fˈoʊn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_waste_2",
           "sentence": "We wasted two hours on the wrong address.",
           "target": "wasted",
           "cefr": "B1",
-          "ipa": "wiː wˈeɪstᵻd tˈuː ˈaʊɚz ɔnðə ɹˈɔŋ ɐdɹˈɛs"
+          "ipa": "/wi ˈweɪ.stɪd tu ˈaʊ.ɚz ɑn ðə ɹɔŋ ˈæ.ˌdɹɛs/",
+          "ipa_original": "wiː wˈeɪstᵻd tˈuː ˈaʊɚz ɔnðə ɹˈɔŋ ɐdɹˈɛs",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/weɪst/",
+  "ipa_accent": "en-US"
 }

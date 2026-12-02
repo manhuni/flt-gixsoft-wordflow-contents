@@ -20,10 +20,14 @@
           "id": "ex_life_04_18",
           "sentence": "The center offers sports for children at different skill levels, including swimming and basketball.",
           "target": "sports for children",
-          "ipa": "ðə sˈɛntɚɹ ˈɔfɚz spˈɔːɹts fɔːɹ tʃˈɪldɹən æt dˈɪfɹənt skˈɪl lˈɛvəlz, ɪŋklˈuːdɪŋ swˈɪmɪŋ ænd bˈæskɪtbˌɔːl."
+          "ipa": "/ðə ˈsɛn.tɚ ˈɔ.fɚz spɔɹts fɚ ˈtʃɪl.dɹən ət ˈdɪ.fɚ.ənt skɪl ˈlɛ.vəlz ˌɪn.ˈklu.dɪŋ ˈswɪ.mɪŋ ənd ˈbæ.skət.ˌbɔl/",
+          "ipa_original": "ðə sˈɛntɚɹ ˈɔfɚz spˈɔːɹts fɔːɹ tʃˈɪldɹən æt dˈɪfɹənt skˈɪl lˈɛvəlz, ɪŋklˈuːdɪŋ swˈɪmɪŋ ænd bˈæskɪtbˌɔːl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/spˈɔːɹts fɔːɹ tʃˈɪldɹən/"
+  "ipa": "/spɔɹts fɔɹ ˈtʃɪl.dɹən/",
+  "ipa_original": "/spˈɔːɹts fɔːɹ tʃˈɪldɹən/",
+  "ipa_accent": "en-US"
 }

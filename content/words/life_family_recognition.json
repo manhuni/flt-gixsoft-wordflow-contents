@@ -20,10 +20,14 @@
           "id": "ex_life_02_14",
           "sentence": "The teacher used family photos to encourage family recognition during a quiet activity.",
           "target": "family recognition",
-          "ipa": "ðə tˈiːtʃɚ jˈuːzd fˈæmɪli fˈoʊɾoʊz tʊ ɛŋkˈɜːɹɪdʒ fˈæmɪli ɹˌɛkəɡnˈɪʃən dˈʊɹɹɪŋ ɐ kwˈaɪət æktˈɪvᵻɾi."
+          "ipa": "/ðə ˈti.tʃɚ juzd ˈfæ.mə.li ˈfoʊ.ˌtoʊz tə ɛn.ˈkɝ.ɪdʒ ˈfæ.mə.li ˌɹɛ.kəɡ.ˈnɪ.ʃən ˈdʊ.ɹɪŋ ə ˈkwaɪ.ət æk.ˈtɪ.və.ti/",
+          "ipa_original": "ðə tˈiːtʃɚ jˈuːzd fˈæmɪli fˈoʊɾoʊz tʊ ɛŋkˈɜːɹɪdʒ fˈæmɪli ɹˌɛkəɡnˈɪʃən dˈʊɹɹɪŋ ɐ kwˈaɪət æktˈɪvᵻɾi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli ɹˌɛkəɡnˈɪʃən/"
+  "ipa": "/ˈfæ.mə.li ˌɹɛ.kəɡ.ˈnɪ.ʃən/",
+  "ipa_original": "/fˈæmɪli ɹˌɛkəɡnˈɪʃən/",
+  "ipa_accent": "en-US"
 }

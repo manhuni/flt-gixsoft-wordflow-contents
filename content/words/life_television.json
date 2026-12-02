@@ -20,10 +20,14 @@
           "id": "ex_life_22_13",
           "sentence": "The family moved the television away from the window to avoid glare.",
           "target": "television",
-          "ipa": "ðə fˈæmɪli mˈuːvd ðə tˈɛlᵻvˌɪʒən ɐwˈeɪ fɹʌmðə wˈɪndoʊ tʊ ɐvˈɔɪd ɡlˈɛɹ."
+          "ipa": "/ðə ˈfæ.mə.li muvd ðə ˈtɛ.lə.ˌvɪ.ʒən ə.ˈweɪ fɹʌm ðə ˈwɪn.doʊ tə ə.ˈvɔɪd ɡlɛɹ/",
+          "ipa_original": "ðə fˈæmɪli mˈuːvd ðə tˈɛlᵻvˌɪʒən ɐwˈeɪ fɹʌmðə wˈɪndoʊ tʊ ɐvˈɔɪd ɡlˈɛɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈɛlᵻvˌɪʒən/"
+  "ipa": "/ˈtɛ.lə.ˌvɪ.ʒən/",
+  "ipa_original": "/tˈɛlᵻvˌɪʒən/",
+  "ipa_accent": "en-US"
 }

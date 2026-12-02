@@ -20,10 +20,14 @@
           "id": "ex_life_19_15",
           "sentence": "The engineering team tested a bridge model before choosing a design.",
           "target": "engineering",
-          "ipa": "ðɪ ˌɛndʒɪnˈɪɹɪŋ tˈiːm tˈɛstᵻd ɐ bɹˈɪdʒ mˈɑːdəl bᵻfˌɔːɹ tʃˈuːzɪŋ ɐ dɪzˈaɪn."
+          "ipa": "/ði ˌɛn.dʒə.ˈnɪ.ɹɪŋ tim ˈtɛ.stɪd ə bɹɪdʒ ˈmɑ.dəl bɪ.ˈfɔɹ ˈtʃu.zɪŋ ə dɪ.ˈzaɪn/",
+          "ipa_original": "ðɪ ˌɛndʒɪnˈɪɹɪŋ tˈiːm tˈɛstᵻd ɐ bɹˈɪdʒ mˈɑːdəl bᵻfˌɔːɹ tʃˈuːzɪŋ ɐ dɪzˈaɪn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˌɛndʒɪnˈɪɹɪŋ/"
+  "ipa": "/ˌɛn.dʒə.ˈnɪ.ɹɪŋ/",
+  "ipa_original": "/ˌɛndʒɪnˈɪɹɪŋ/",
+  "ipa_accent": "en-US"
 }

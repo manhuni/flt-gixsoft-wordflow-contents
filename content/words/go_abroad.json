@@ -3,7 +3,7 @@
   "text": "go abroad",
   "type": "PHRASE",
   "frequency": 450,
-  "ipa": "/ɡoʊ əˈbrɔːd/",
+  "ipa": "/ɡoʊ ə.ˈbɹɔd/",
   "forms": [],
   "topic_ids": [
     "topic_travel"
@@ -22,9 +22,13 @@
           "sentence": "She wants to go abroad next summer.",
           "target": "go abroad",
           "cefr": "A2",
-          "ipa": "ʃiː wˈɔnts tə ɡˌoʊ ɐbɹˈɔːd nˈɛkst sˈʌmɚ"
+          "ipa": "/ʃi wɑnts tə ɡoʊ ə.ˈbɹɔd nɛkst ˈsʌ.mɚ/",
+          "ipa_original": "ʃiː wˈɔnts tə ɡˌoʊ ɐbɹˈɔːd nˈɛkst sˈʌmɚ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɡoʊ əˈbrɔːd/",
+  "ipa_accent": "en-US"
 }

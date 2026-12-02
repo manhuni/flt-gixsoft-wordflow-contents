@@ -20,10 +20,14 @@
           "id": "ex_life_22_16",
           "sentence": "Some video games offer difficulty settings that can be changed during play.",
           "target": "video games",
-          "ipa": "sˌʌm vˈɪdɪoʊ ɡˈeɪmz ˈɔfɚ dˈɪfɪkˌʌlti sˈɛɾɪŋz ðæt kæn biː tʃˈeɪndʒd dˈʊɹɹɪŋ plˈeɪ."
+          "ipa": "/sʌm ˈvɪ.di.oʊ ɡeɪmz ˈɔ.fɚ ˈdɪ.fə.kəl.ti ˈsɛ.tɪŋz ðæt kən bi tʃeɪndʒd ˈdʊ.ɹɪŋ pleɪ/",
+          "ipa_original": "sˌʌm vˈɪdɪoʊ ɡˈeɪmz ˈɔfɚ dˈɪfɪkˌʌlti sˈɛɾɪŋz ðæt kæn biː tʃˈeɪndʒd dˈʊɹɹɪŋ plˈeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/vˈɪdɪoʊ ɡˈeɪmz/"
+  "ipa": "/ˈvɪ.di.oʊ ɡeɪmz/",
+  "ipa_original": "/vˈɪdɪoʊ ɡˈeɪmz/",
+  "ipa_accent": "en-US"
 }

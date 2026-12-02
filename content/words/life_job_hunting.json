@@ -20,16 +20,22 @@
           "id": "ex_life_06_10",
           "sentence": "During job hunting, she kept a list of openings and dates for follow-up emails.",
           "target": "job hunting",
-          "ipa": "dˈʊɹɹɪŋ dʒˈɑːb hˈʌntɪŋ, ʃiː kˈɛpt ɐ lˈɪst ʌv ˈoʊpənɪŋz ænd dˈeɪts fɔːɹ fˈɑːloʊˌʌp ˈiːmeɪlz."
+          "ipa": "/ˈdʊ.ɹɪŋ dʒɑb ˈhʌn.tɪŋ ʃi kɛpt ə lɪst əv ˈoʊ.pə.nɪŋz ənd deɪts fɚ ˈfɑ.loʊ ʌp i.ˈmeɪlz/",
+          "ipa_original": "dˈʊɹɹɪŋ dʒˈɑːb hˈʌntɪŋ, ʃiː kˈɛpt ɐ lˈɪst ʌv ˈoʊpənɪŋz ænd dˈeɪts fɔːɹ fˈɑːloʊˌʌp ˈiːmeɪlz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_06_reading",
           "sentence": "For job hunting, Eli kept a spreadsheet of applications and wrote down whom he had spoken with. He realized he was applying for roles whose daily tasks he knew very little about. After talking with two people in the field, he changed which jobs he was looking for.",
           "target": "job hunting",
-          "ipa": "fɔːɹ dʒˈɑːb hˈʌntɪŋ, ᵻli kˈɛpt ɐ spɹˈɛdʃiːt ʌv ˌæplɪkˈeɪʃənz ænd ɹˈoʊt dˌaʊn hˈuːm hiː hæd spˈoʊkən wɪð. hiː ɹˈiːəlaɪzd hiː wʌz ɐplˈaɪɪŋ fɔːɹ ɹˈoʊlz hˌuːz dˈeɪli tˈæsks hiː nˈuː vˈɛɹi lˈɪɾəl ɐbˈaʊt. ˈæftɚ tˈɔːkɪŋ wɪð tˈuː pˈiːpəl ɪnðə fˈiːld, hiː tʃˈeɪndʒd wˌɪtʃ dʒˈɑːbz hiː wʌz lˈʊkɪŋ fɔːɹ."
+          "ipa": "/fɚ dʒɑb ˈhʌn.tɪŋ ˈi.laɪ kɛpt ə ˈspɹɛd.ˌʃit əv ˌæ.plə.ˈkeɪ.ʃənz ənd ɹoʊt daʊn hum hi hæd ˈspoʊ.kən wɪð hi ˈɹi.ə.ˌlaɪzd hi wəz ə.ˈplaɪ.ɪŋ fɚ ɹoʊlz huz ˈdeɪ.li tæsks hi nu ˈvɛ.ɹi ˈlɪ.təl ə.ˈbaʊt ˈæf.tɚ ˈtɔ.kɪŋ wɪð tu ˈpi.pəl ɪn ðə fild hi tʃeɪndʒd wɪtʃ dʒɑbz hi wəz ˈlʊ.kɪŋ fɚ/",
+          "ipa_original": "fɔːɹ dʒˈɑːb hˈʌntɪŋ, ᵻli kˈɛpt ɐ spɹˈɛdʃiːt ʌv ˌæplɪkˈeɪʃənz ænd ɹˈoʊt dˌaʊn hˈuːm hiː hæd spˈoʊkən wɪð. hiː ɹˈiːəlaɪzd hiː wʌz ɐplˈaɪɪŋ fɔːɹ ɹˈoʊlz hˌuːz dˈeɪli tˈæsks hiː nˈuː vˈɛɹi lˈɪɾəl ɐbˈaʊt. ˈæftɚ tˈɔːkɪŋ wɪð tˈuː pˈiːpəl ɪnðə fˈiːld, hiː tʃˈeɪndʒd wˌɪtʃ dʒˈɑːbz hiː wʌz lˈʊkɪŋ fɔːɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dʒˈɑːb hˈʌntɪŋ/"
+  "ipa": "/dʒɑb ˈhʌn.tɪŋ/",
+  "ipa_original": "/dʒˈɑːb hˈʌntɪŋ/",
+  "ipa_accent": "en-US"
 }

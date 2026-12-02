@@ -3,7 +3,7 @@
   "text": "luggage",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈlʌɡɪdʒ/",
+  "ipa": "/ˈlʌ.ɡədʒ/",
   "forms": [],
   "topic_ids": [
     "topic_travel"
@@ -22,16 +22,22 @@
           "sentence": "Please put your luggage under the seat.",
           "target": "luggage",
           "cefr": "A2",
-          "ipa": "plˈiːz pˌʊt jʊɹ lˈʌɡɪdʒ ˌʌndɚ ðə sˈiːt"
+          "ipa": "/pliz pʊt jɔɹ ˈlʌ.ɡədʒ ˈʌn.dɚ ðə sit/",
+          "ipa_original": "plˈiːz pˌʊt jʊɹ lˈʌɡɪdʒ ˌʌndɚ ðə sˈiːt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_luggage_2",
           "sentence": "My luggage did not arrive with the flight.",
           "target": "luggage",
           "cefr": "A2",
-          "ipa": "maɪ lˈʌɡɪdʒ dɪdnˌɑːt ɚɹˈaɪv wɪððə flˈaɪt"
+          "ipa": "/maɪ ˈlʌ.ɡədʒ dɪd nɑt ɚ.ˈaɪv wɪð ðə flaɪt/",
+          "ipa_original": "maɪ lˈʌɡɪdʒ dɪdnˌɑːt ɚɹˈaɪv wɪððə flˈaɪt",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈlʌɡɪdʒ/",
+  "ipa_accent": "en-US"
 }

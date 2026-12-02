@@ -20,10 +20,14 @@
           "id": "ex_life_14_08",
           "sentence": "When describing places, use landmarks to help someone picture the route.",
           "target": "describing places",
-          "ipa": "wˌɛn dᵻskɹˈaɪbɪŋ plˈeɪsᵻz, jˈuːs lˈændmɑːɹks tə hˈɛlp sˈʌmwʌn pˈɪktʃɚ ðə ɹˈaʊt."
+          "ipa": "/wɛn dɪ.ˈskɹaɪ.bɪŋ ˈpleɪ.səz juz ˈlænd.ˌmɑɹks tə hɛlp ˈsʌm.ˌwʌn ˈpɪk.tʃɚ ðə ɹut/",
+          "ipa_original": "wˌɛn dᵻskɹˈaɪbɪŋ plˈeɪsᵻz, jˈuːs lˈændmɑːɹks tə hˈɛlp sˈʌmwʌn pˈɪktʃɚ ðə ɹˈaʊt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dᵻskɹˈaɪbɪŋ plˈeɪsᵻz/"
+  "ipa": "/dɪ.ˈskɹaɪ.bɪŋ ˈpleɪ.səz/",
+  "ipa_original": "/dᵻskɹˈaɪbɪŋ plˈeɪsᵻz/",
+  "ipa_accent": "en-US"
 }

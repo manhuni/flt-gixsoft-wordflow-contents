@@ -20,10 +20,14 @@
           "id": "ex_life_24_03",
           "sentence": "For her, making friends in the new town was easier once she joined a sports club.",
           "target": "making friends",
-          "ipa": "fɔːɹ hɜː, mˌeɪkɪŋ fɹˈɛndz ɪnðə nˈuː tˈaʊn wʌz ˈiːziɚ wˈʌns ʃiː dʒˈɔɪnd ɐ spˈɔːɹts klˈʌb."
+          "ipa": "/fɚ hɝ ˈmeɪ.kɪŋ fɹɛndz ɪn ðə nu taʊn wəz ˈi.zi.ɚ wʌns ʃi dʒɔɪnd ə spɔɹts klʌb/",
+          "ipa_original": "fɔːɹ hɜː, mˌeɪkɪŋ fɹˈɛndz ɪnðə nˈuː tˈaʊn wʌz ˈiːziɚ wˈʌns ʃiː dʒˈɔɪnd ɐ spˈɔːɹts klˈʌb.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˌeɪkɪŋ fɹˈɛndz/"
+  "ipa": "/ˈmeɪ.kɪŋ fɹɛndz/",
+  "ipa_original": "/mˌeɪkɪŋ fɹˈɛndz/",
+  "ipa_accent": "en-US"
 }

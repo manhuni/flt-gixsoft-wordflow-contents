@@ -20,10 +20,14 @@
           "id": "ex_life_19_21",
           "sentence": "The logic exercise asked which conclusions followed from the information given.",
           "target": "logic",
-          "ipa": "ðə lˈɑːdʒɪk ˈɛksɚsˌaɪz ˈæskt wˌɪtʃ kəŋklˈuːʒənz fˈɑːloʊd fɹʌmðɪ ˌɪnfɚmˈeɪʃən ɡˈɪvən."
+          "ipa": "/ðə ˈlɑ.dʒɪk ˈɛk.sɚ.ˌsaɪz æskt wɪtʃ kən.ˈklu.ʒənz ˈfɑ.loʊd fɹʌm ði ˌɪn.fɚ.ˈmeɪ.ʃən ˈɡɪ.vən/",
+          "ipa_original": "ðə lˈɑːdʒɪk ˈɛksɚsˌaɪz ˈæskt wˌɪtʃ kəŋklˈuːʒənz fˈɑːloʊd fɹʌmðɪ ˌɪnfɚmˈeɪʃən ɡˈɪvən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈɑːdʒɪk/"
+  "ipa": "/ˈlɑ.dʒɪk/",
+  "ipa_original": "/lˈɑːdʒɪk/",
+  "ipa_accent": "en-US"
 }

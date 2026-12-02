@@ -20,10 +20,14 @@
           "id": "ex_life_10_13",
           "sentence": "The first aid course included a practice call to emergency services.",
           "target": "first aid",
-          "ipa": "ðə fˈɜːst ˈeɪd kˈɔːɹs ɪŋklˈuːdᵻd ɐ pɹˈæktɪs kˈɔːl tʊ ɪmˈɜːdʒənsi sˈɜːvɪsᵻz."
+          "ipa": "/ðə fɝst eɪd kɔɹs ˌɪn.ˈklu.dəd ə ˈpɹæk.təs kɔl tə ɪ.ˈmɝ.dʒən.si ˈsɝ.və.səz/",
+          "ipa_original": "ðə fˈɜːst ˈeɪd kˈɔːɹs ɪŋklˈuːdᵻd ɐ pɹˈæktɪs kˈɔːl tʊ ɪmˈɜːdʒənsi sˈɜːvɪsᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɜːst ˈeɪd/"
+  "ipa": "/fɝst eɪd/",
+  "ipa_original": "/fˈɜːst ˈeɪd/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_06_25",
           "sentence": "Joining a book club helped with building social networks after moving to the city.",
           "target": "building social networks",
-          "ipa": "dʒˈɔɪnɪŋ ɐ bˈʊk klˈʌb hˈɛlpt wɪð bˈɪldɪŋ sˈoʊʃəl nˈɛtwɜːks ˈæftɚ mˈuːvɪŋ tə ðə sˈɪɾi."
+          "ipa": "/ˈdʒɔɪ.nɪŋ ə bʊk klʌb hɛlpt wɪð ˈbɪl.dɪŋ ˈsoʊ.ʃəl ˈnɛ.ˌtwɝks ˈæf.tɚ ˈmu.vɪŋ tə ðə ˈsɪ.ti/",
+          "ipa_original": "dʒˈɔɪnɪŋ ɐ bˈʊk klˈʌb hˈɛlpt wɪð bˈɪldɪŋ sˈoʊʃəl nˈɛtwɜːks ˈæftɚ mˈuːvɪŋ tə ðə sˈɪɾi.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈɪldɪŋ sˈoʊʃəl nˈɛtwɜːks/"
+  "ipa": "/ˈbɪl.dɪŋ ˈsoʊ.ʃəl ˈnɛ.ˌtwɝks/",
+  "ipa_original": "/bˈɪldɪŋ sˈoʊʃəl nˈɛtwɜːks/",
+  "ipa_accent": "en-US"
 }

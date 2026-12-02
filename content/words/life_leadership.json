@@ -20,10 +20,14 @@
           "id": "ex_life_11_17",
           "sentence": "She showed leadership by listening before making a decision.",
           "target": "leadership",
-          "ipa": "ʃiː ʃˈoʊd lˈiːdɚʃˌɪp baɪ lˈɪsənɪŋ bᵻfˌɔːɹ mˌeɪkɪŋ ɐ dᵻsˈɪʒən."
+          "ipa": "/ʃi ʃoʊd ˈli.dɚ.ˌʃɪp baɪ ˈlɪ.sə.nɪŋ bɪ.ˈfɔɹ ˈmeɪ.kɪŋ ə dɪ.ˈsɪ.ʒən/",
+          "ipa_original": "ʃiː ʃˈoʊd lˈiːdɚʃˌɪp baɪ lˈɪsənɪŋ bᵻfˌɔːɹ mˌeɪkɪŋ ɐ dᵻsˈɪʒən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/lˈiːdɚʃˌɪp/"
+  "ipa": "/ˈli.dɚ.ˌʃɪp/",
+  "ipa_original": "/lˈiːdɚʃˌɪp/",
+  "ipa_accent": "en-US"
 }

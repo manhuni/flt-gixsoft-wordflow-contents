@@ -27,7 +27,9 @@
           "sentence": "We plan to leave after lunch.",
           "target": "plan",
           "cefr": "A2",
-          "ipa": "wiː plˈæn tə lˈiːv ˈæftɚ lˈʌntʃ"
+          "ipa": "/wi plæn tə liv ˈæf.tɚ lʌntʃ/",
+          "ipa_original": "wiː plˈæn tə lˈiːv ˈæftɚ lˈʌntʃ",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -44,9 +46,13 @@
           "sentence": "What is your plan for the weekend?",
           "target": "plan",
           "cefr": "A2",
-          "ipa": "wˌʌt ɪz jʊɹ plˈæn fɚðə wˈiːkɛnd"
+          "ipa": "/wʌt ɪz jɔɹ plæn fɚ ðə ˈwi.ˌkɛnd/",
+          "ipa_original": "wˌʌt ɪz jʊɹ plˈæn fɚðə wˈiːkɛnd",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/plæn/",
+  "ipa_accent": "en-US"
 }

@@ -20,16 +20,22 @@
           "id": "ex_life_22_21",
           "sentence": "The swimming instructor showed us how to breathe while moving through the water.",
           "target": "swimming",
-          "ipa": "ðə swˈɪmɪŋ ɪnstɹˈʌktɚ ʃˈoʊd ˌʌs hˌaʊ tə bɹˈiːð wˌaɪl mˈuːvɪŋ θɹuː ðə wˈɔːɾɚ."
+          "ipa": "/ðə ˈswɪ.mɪŋ ˌɪn.ˈstɹʌk.tɚ ʃoʊd ʌs haʊ tə bɹið waɪl ˈmu.vɪŋ θɹu ðə ˈwɔ.tɚ/",
+          "ipa_original": "ðə swˈɪmɪŋ ɪnstɹˈʌktɚ ʃˈoʊd ˌʌs hˌaʊ tə bɹˈiːð wˌaɪl mˈuːvɪŋ θɹuː ðə wˈɔːɾɚ.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_22_reading",
           "sentence": "The town started a swimming group for adults who were new to the pool. The first sessions focused on getting comfortable in shallow water and finding a pace people could maintain. By the end of the course, participants were comparing what helped them feel more at ease.",
           "target": "swimming",
-          "ipa": "ðə tˈaʊn stˈɑːɹɾᵻd ɐ swˈɪmɪŋ ɡɹˈuːp fɔːɹ ɐdˈʌlts hˌuː wɜː nˈuː tə ðə pˈuːl. ðə fˈɜːst sˈɛʃənz fˈoʊkəst ˌɔn ɡˌɛɾɪŋ kˈʌmftəbəl ɪn ʃˈæloʊ wˈɔːɾɚ ænd fˈaɪndɪŋ ɐ pˈeɪs pˈiːpəl kʊd meɪntˈeɪn. baɪ ðɪ ˈɛnd ʌvðə kˈɔːɹs, pɑːɹtˈɪsɪpənts wɜː kəmpˈɛɹɪŋ wʌt hˈɛlpt ðˌɛm fˈiːl mˈɔːɹ æɾ ˈiːz."
+          "ipa": "/ðə taʊn ˈstɑɹ.tɪd ə ˈswɪ.mɪŋ ɡɹup fɚ ə.ˈdʌlts hu wɝ nu tə ðə pul ðə fɝst ˈsɛ.ʃənz ˈfoʊ.kəst ɑn ˈɡɛ.tɪŋ ˈkʌm.fɚ.tə.bəl ɪn ˈʃæ.loʊ ˈwɔ.tɚ ənd ˈfaɪn.dɪŋ ə peɪs ˈpi.pəl kʊd meɪn.ˈteɪn baɪ ði ɛnd əv ðə kɔɹs pɑɹ.ˈtɪ.sə.pənts wɝ kəm.ˈpɛ.ɹɪŋ wʌt hɛlpt ðɛm fil mɔɹ ət iz/",
+          "ipa_original": "ðə tˈaʊn stˈɑːɹɾᵻd ɐ swˈɪmɪŋ ɡɹˈuːp fɔːɹ ɐdˈʌlts hˌuː wɜː nˈuː tə ðə pˈuːl. ðə fˈɜːst sˈɛʃənz fˈoʊkəst ˌɔn ɡˌɛɾɪŋ kˈʌmftəbəl ɪn ʃˈæloʊ wˈɔːɾɚ ænd fˈaɪndɪŋ ɐ pˈeɪs pˈiːpəl kʊd meɪntˈeɪn. baɪ ðɪ ˈɛnd ʌvðə kˈɔːɹs, pɑːɹtˈɪsɪpənts wɜː kəmpˈɛɹɪŋ wʌt hˈɛlpt ðˌɛm fˈiːl mˈɔːɹ æɾ ˈiːz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/swˈɪmɪŋ/"
+  "ipa": "/ˈswɪ.mɪŋ/",
+  "ipa_original": "/swˈɪmɪŋ/",
+  "ipa_accent": "en-US"
 }

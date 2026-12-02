@@ -20,10 +20,14 @@
           "id": "ex_life_23_17",
           "sentence": "The public housing office clarified which documents applicants needed.",
           "target": "public housing",
-          "ipa": "ðə pˈʌblɪk hˈaʊzɪŋ ˈɑːfɪs klˈæɹᵻfˌaɪd wˌɪtʃ dˈɑːkjuːmənts ˈæplɪkənts nˈiːdᵻd."
+          "ipa": "/ðə ˈpʌ.blɪk ˈhaʊ.zɪŋ ˈɔ.fɪs ˈklɛ.ɹə.ˌfaɪd wɪtʃ ˈdɑ.kjə.mənts ˈæ.plɪ.kənts ˈni.dəd/",
+          "ipa_original": "ðə pˈʌblɪk hˈaʊzɪŋ ˈɑːfɪs klˈæɹᵻfˌaɪd wˌɪtʃ dˈɑːkjuːmənts ˈæplɪkənts nˈiːdᵻd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈʌblɪk hˈaʊzɪŋ/"
+  "ipa": "/ˈpʌ.blɪk ˈhaʊ.zɪŋ/",
+  "ipa_original": "/pˈʌblɪk hˈaʊzɪŋ/",
+  "ipa_accent": "en-US"
 }

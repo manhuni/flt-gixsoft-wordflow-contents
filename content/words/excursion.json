@@ -3,7 +3,7 @@
   "text": "excursion",
   "type": "WORD",
   "frequency": 350,
-  "ipa": "/ɪkˈskɜːrʒn/",
+  "ipa": "/ɪk.ˈskɝ.ʒən/",
   "forms": [
     "excursions"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The school organized an excursion to the museum.",
           "target": "excursion",
           "cefr": "B2",
-          "ipa": "ðə skˈuːl ˈɔːɹɡənˌaɪzd ɐn ɛkskˈɜːʃən tə ðə mjuːzˈiəm"
+          "ipa": "/ðə skul ˈɔɹ.ɡə.ˌnaɪzd ən ɪk.ˈskɝ.ʒən tə ðə mju.ˈzi.əm/",
+          "ipa_original": "ðə skˈuːl ˈɔːɹɡənˌaɪzd ɐn ɛkskˈɜːʃən tə ðə mjuːzˈiəm",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_excursion_2",
           "sentence": "It was a day excursion to the old town.",
           "target": "excursion",
           "cefr": "B2",
-          "ipa": "ɪt wʌzɐ dˈeɪ ɛkskˈɜːʃən tə ðɪ ˈoʊld tˈaʊn"
+          "ipa": "/ɪt wəz ə deɪ ɪk.ˈskɝ.ʒən tə ði oʊld taʊn/",
+          "ipa_original": "ɪt wʌzɐ dˈeɪ ɛkskˈɜːʃən tə ðɪ ˈoʊld tˈaʊn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ɪkˈskɜːrʒn/",
+  "ipa_accent": "en-US"
 }

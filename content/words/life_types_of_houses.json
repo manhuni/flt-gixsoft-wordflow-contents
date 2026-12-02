@@ -20,10 +20,14 @@
           "id": "ex_life_08_01",
           "sentence": "The brochure compares types of houses, including detached houses and terraced homes.",
           "target": "types of houses",
-          "ipa": "ðə bɹoʊʃˈʊɹr kəmpˈɛɹz tˈaɪps ʌv hˈaʊzᵻz, ɪŋklˈuːdɪŋ dɪtˈætʃt hˈaʊzᵻz ænd tˈɛɹɪst hˈoʊmz."
+          "ipa": "/ðə bɹoʊ.ˈʃʊɹ kəm.ˈpɛɹz taɪps əv ˈhaʊ.səz ˌɪn.ˈklu.dɪŋ dɪ.ˈtætʃt ˈhaʊ.səz ənd ˈtɛ.ɹəst hoʊmz/",
+          "ipa_original": "ðə bɹoʊʃˈʊɹr kəmpˈɛɹz tˈaɪps ʌv hˈaʊzᵻz, ɪŋklˈuːdɪŋ dɪtˈætʃt hˈaʊzᵻz ænd tˈɛɹɪst hˈoʊmz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tˈaɪps ʌv hˈaʊzᵻz/"
+  "ipa": "/taɪps ʌv ˈhaʊ.səz/",
+  "ipa_original": "/tˈaɪps ʌv hˈaʊzᵻz/",
+  "ipa_accent": "en-US"
 }

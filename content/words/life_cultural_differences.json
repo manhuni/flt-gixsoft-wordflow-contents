@@ -20,10 +20,14 @@
           "id": "ex_life_16_18",
           "sentence": "Our guide described cultural differences we might notice when visiting someone's home.",
           "target": "cultural differences",
-          "ipa": "ˌaʊɚ ɡˈaɪd dᵻskɹˈaɪbd kˈʌltʃɚɹəl dˈɪfɹənsᵻz wiː mˌaɪt nˈoʊɾɪs wɛn vˈɪzɪɾɪŋ sˈʌmwʌnz hˈoʊm."
+          "ipa": "/ˈaʊ.ɚ ɡaɪd dɪ.ˈskɹaɪbd ˈkʌl.tʃɚ.əl ˈdɪ.fɚ.ən.sɪz wi maɪt ˈnoʊ.təs wɛn ˈvɪ.zɪ.tɪŋ ˈsʌm.ˌwʌnz hoʊm/",
+          "ipa_original": "ˌaʊɚ ɡˈaɪd dᵻskɹˈaɪbd kˈʌltʃɚɹəl dˈɪfɹənsᵻz wiː mˌaɪt nˈoʊɾɪs wɛn vˈɪzɪɾɪŋ sˈʌmwʌnz hˈoʊm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈʌltʃɚɹəl dˈɪfɹənsᵻz/"
+  "ipa": "/ˈkʌl.tʃɚ.əl ˈdɪ.fɚ.ən.sɪz/",
+  "ipa_original": "/kˈʌltʃɚɹəl dˈɪfɹənsᵻz/",
+  "ipa_accent": "en-US"
 }

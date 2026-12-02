@@ -24,21 +24,27 @@
           "sentence": "The train leaves from platform five.",
           "target": "platform",
           "cefr": "A2",
-          "ipa": "ðə tɹˈeɪn lˈiːvz fɹʌm plˈætfɔːɹm fˈaɪv"
+          "ipa": "/ðə tɹeɪn livz fɹʌm ˈplæt.ˌfɔɹm faɪv/",
+          "ipa_original": "ðə tɹˈeɪn lˈiːvz fɹʌm plˈætfɔːɹm fˈaɪv",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_platform_1_2",
           "sentence": "Passengers waited on the platform behind the line.",
           "target": "platform",
           "cefr": "A2",
-          "ipa": "pˈæsɪndʒɚz wˈeɪɾᵻd ɔnðə plˈætfɔːɹm bᵻhˌaɪnd ðə lˈaɪn"
+          "ipa": "/ˈpæ.sən.dʒɚz ˈweɪ.tɪd ɑn ðə ˈplæt.ˌfɔɹm bɪ.ˈhaɪnd ðə laɪn/",
+          "ipa_original": "pˈæsɪndʒɚz wˈeɪɾᵻd ɔnðə plˈætfɔːɹm bᵻhˌaɪnd ðə lˈaɪn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_platform_15",
           "sentence": "Station announcement: The evening train will leave from platform four today. Follow the signs through the underpass and wait behind the marked line.\n\nPassengers who need step-free access should use the lift beside the ticket office. Staff can help if the lift is out of service.",
           "target": "platform",
           "cefr": "A2",
-          "ipa": "stˈeɪʃən ɐnˈaʊnsmənt ðɪ ˈiːvnɪŋ tɹˈeɪn wɪl lˈiːv fɹʌm plˈætfɔːɹm fˈoːɹ tədˈeɪ fˈɑːloʊ ðə sˈaɪnz θɹuː ðɪ ˌʌndɚpˈæs ænd wˈeɪt bᵻhˌaɪnd ðə mˈɑːɹkt lˈaɪn\n\npˈæsɪndʒɚz hˌuː nˈiːd stˈɛpfɹˈiː ˈæksɛs ʃˌʊd jˈuːz ðə lˈɪft bᵻsˌaɪd ðə tˈɪkɪt ˈɑːfɪs stˈæf kæn hˈɛlp ɪf ðə lˈɪft ɪz ˌaʊɾəv sˈɜːvɪs"
+          "ipa": "/ˈsteɪ.ʃən ə.ˈnaʊn.smənt ði ˈiv.nɪŋ tɹeɪn wɪl liv fɹʌm ˈplæt.ˌfɔɹm fɔɹ tə.ˈdeɪ ˈfɑ.loʊ ðə saɪnz θɹu ði ˈʌn.dɚ.ˌpæs ənd weɪt bɪ.ˈhaɪnd ðə mɑɹkt laɪn ˈpæ.sən.dʒɚz hu nid stɛp fɹi ˈæk.ˌsɛs ʃʊd juz ðə lɪft bɪ.ˈsaɪd ðə ˈtɪ.kət ˈɔ.fɪs stæf kən hɛlp ɪf ðə lɪft ɪz aʊt əv ˈsɝ.vəs/",
+          "ipa_original": "stˈeɪʃən ɐnˈaʊnsmənt ðɪ ˈiːvnɪŋ tɹˈeɪn wɪl lˈiːv fɹʌm plˈætfɔːɹm fˈoːɹ tədˈeɪ fˈɑːloʊ ðə sˈaɪnz θɹuː ðɪ ˌʌndɚpˈæs ænd wˈeɪt bᵻhˌaɪnd ðə mˈɑːɹkt lˈaɪn\n\npˈæsɪndʒɚz hˌuː nˈiːd stˈɛpfɹˈiː ˈæksɛs ʃˌʊd jˈuːz ðə lˈɪft bᵻsˌaɪd ðə tˈɪkɪt ˈɑːfɪs stˈæf kæn hˈɛlp ɪf ðə lˈɪft ɪz ˌaʊɾəv sˈɜːvɪs",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -56,24 +62,32 @@
           "sentence": "The school uses an online platform for assignments.",
           "target": "platform",
           "cefr": "B2",
-          "ipa": "ðə skˈuːl jˈuːsᵻz ɐn ˈɑːnlaɪn plˈætfɔːɹm fɔːɹ ɐsˈaɪnmənts"
+          "ipa": "/ðə skul ˈju.səz ən ˈɔn.ˌlaɪn ˈplæt.ˌfɔɹm fɚ ə.ˈsaɪn.mənts/",
+          "ipa_original": "ðə skˈuːl jˈuːsᵻz ɐn ˈɑːnlaɪn plˈætfɔːɹm fɔːɹ ɐsˈaɪnmənts",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_platform_2_2",
           "sentence": "The platform lets learners share their practice recordings.",
           "target": "platform",
           "cefr": "B2",
-          "ipa": "ðə plˈætfɔːɹm lˈɛts lˈɜːnɚz ʃˈɛɹ ðɛɹ pɹˈæktɪs ɹᵻkˈoːɹdɪŋz"
+          "ipa": "/ðə ˈplæt.ˌfɔɹm lɛts ˈlɝ.nɚz ʃɛɹ ðɛɹ ˈpɹæk.təs ɹɪ.ˈkɔɹ.dɪŋz/",
+          "ipa_original": "ðə plˈætfɔːɹm lˈɛts lˈɜːnɚz ʃˈɛɹ ðɛɹ pɹˈæktɪs ɹᵻkˈoːɹdɪŋz",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_platform_16",
           "sentence": "Course email: The new learning platform combines the timetable, practice recordings, and assignment uploads. Sign in with the address you used to register for the course.\n\nOpen the sample assignment to check that uploads work. Contact the support desk if your course does not appear on the dashboard.",
           "target": "platform",
           "cefr": "B2",
-          "ipa": "kˈoːɹs ˈiːmeɪl ðə nˈuː lˈɜːnɪŋ plˈætfɔːɹm kəmbˈaɪnz ðə tˈaɪmteɪbəl pɹˈæktɪs ɹᵻkˈoːɹdɪŋz ænd ɐsˈaɪnmənt ˈʌploʊdz sˈaɪn ɪn wɪððɪ ɐdɹˈɛs juː jˈuːzd tə ɹˈɛdʒɪstɚ fɚðə kˈoːɹs\n\nˈoʊpən ðə sˈæmpəl ɐsˈaɪnmənt tə tʃˈɛk ðæt ˈʌploʊdz wˈɜːk kˈɑːntækt ðə səpˈoːɹt dˈɛsk ɪf jʊɹ kˈoːɹs dʌznˌɑːt ɐpˈɪɹ ɔnðə dˈæʃboːɹd"
+          "ipa": "/kɔɹs i.ˈmeɪl ðə nu ˈlɝ.nɪŋ ˈplæt.ˌfɔɹm kəm.ˈbaɪnz ðə ˈtaɪm.ˌteɪ.bəl ˈpɹæk.təs ɹɪ.ˈkɔɹ.dɪŋz ənd ə.ˈsaɪn.mənt ˈʌ.ˌploʊdz saɪn ɪn wɪð ði ˈæ.ˌdɹɛs ju juzd tə ˈɹɛ.dʒɪ.stɚ fɚ ðə kɔɹs ˈoʊ.pən ðə ˈsæm.pəl ə.ˈsaɪn.mənt tə tʃɛk ðæt ˈʌ.ˌploʊdz wɝk ˈkɑn.ˌtækt ðə sə.ˈpɔɹt dɛsk ɪf jɔɹ kɔɹs dʌz nɑt ə.ˈpɪɹ ɑn ðə ˈdæʃ.ˌbɔɹd/",
+          "ipa_original": "kˈoːɹs ˈiːmeɪl ðə nˈuː lˈɜːnɪŋ plˈætfɔːɹm kəmbˈaɪnz ðə tˈaɪmteɪbəl pɹˈæktɪs ɹᵻkˈoːɹdɪŋz ænd ɐsˈaɪnmənt ˈʌploʊdz sˈaɪn ɪn wɪððɪ ɐdɹˈɛs juː jˈuːzd tə ɹˈɛdʒɪstɚ fɚðə kˈoːɹs\n\nˈoʊpən ðə sˈæmpəl ɐsˈaɪnmənt tə tʃˈɛk ðæt ˈʌploʊdz wˈɜːk kˈɑːntækt ðə səpˈoːɹt dˈɛsk ɪf jʊɹ kˈoːɹs dʌznˌɑːt ɐpˈɪɹ ɔnðə dˈæʃboːɹd",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/plˈætfɔːɹm/"
+  "ipa": "/ˈplæt.ˌfɔɹm/",
+  "ipa_original": "/plˈætfɔːɹm/",
+  "ipa_accent": "en-US"
 }

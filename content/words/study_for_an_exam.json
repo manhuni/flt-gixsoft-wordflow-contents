@@ -3,7 +3,7 @@
   "text": "study for an exam",
   "type": "PHRASE",
   "frequency": 300,
-  "ipa": "/ˈstʌdi fər ən ɪɡˈzæm/",
+  "ipa": "/ˈstʌ.di fɔɹ æn ɪɡ.ˈzæm/",
   "forms": [],
   "topic_ids": [
     "topic_study"
@@ -22,9 +22,13 @@
           "sentence": "I study for an exam every evening this month.",
           "target": "study for an exam",
           "cefr": "B1",
-          "ipa": "aɪ stˈʌdi fɚɹən ɛɡzˈæm ˈɛvɹi ˈiːvnɪŋ ðɪs mˈʌnθ"
+          "ipa": "/aɪ ˈstʌ.di fɚ ən ɪɡ.ˈzæm ˈɛ.vɚ.i ˈiv.nɪŋ ðɪs mʌnθ/",
+          "ipa_original": "aɪ stˈʌdi fɚɹən ɛɡzˈæm ˈɛvɹi ˈiːvnɪŋ ðɪs mˈʌnθ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈstʌdi fər ən ɪɡˈzæm/",
+  "ipa_accent": "en-US"
 }

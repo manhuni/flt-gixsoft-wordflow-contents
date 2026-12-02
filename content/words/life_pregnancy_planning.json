@@ -20,10 +20,14 @@
           "id": "ex_life_07_16",
           "sentence": "The couple brought a list of questions about pregnancy planning to their appointment.",
           "target": "pregnancy planning",
-          "ipa": "ðə kˈʌpəl bɹˈɔːt ɐ lˈɪst ʌv kwˈɛstʃənz ɐbˌaʊt pɹˈɛɡnənsi plˈænɪŋ tə ðɛɹ ɐpˈɔɪntmənt."
+          "ipa": "/ðə ˈkʌ.pəl bɹɔt ə lɪst əv ˈkwɛs.tʃənz ə.ˈbaʊt ˈpɹɛɡ.nən.si ˈplæ.nɪŋ tə ðɛɹ ə.ˈpɔɪnt.mənt/",
+          "ipa_original": "ðə kˈʌpəl bɹˈɔːt ɐ lˈɪst ʌv kwˈɛstʃənz ɐbˌaʊt pɹˈɛɡnənsi plˈænɪŋ tə ðɛɹ ɐpˈɔɪntmənt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pɹˈɛɡnənsi plˈænɪŋ/"
+  "ipa": "/ˈpɹɛɡ.nən.si ˈplæ.nɪŋ/",
+  "ipa_original": "/pɹˈɛɡnənsi plˈænɪŋ/",
+  "ipa_accent": "en-US"
 }

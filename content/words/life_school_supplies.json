@@ -20,10 +20,14 @@
           "id": "ex_life_04_13",
           "sentence": "She packed her school supplies, including pencils and an exercise book.",
           "target": "school supplies",
-          "ipa": "ʃiː pˈækt hɜː skˈuːl səplˈaɪz, ɪŋklˈuːdɪŋ pˈɛnsəlz ænd ɐn ˈɛksɚsˌaɪz bˈʊk."
+          "ipa": "/ʃi pækt hɝ skul sə.ˈplaɪz ˌɪn.ˈklu.dɪŋ ˈpɛn.səlz ənd ən ˈɛk.sɚ.ˌsaɪz bʊk/",
+          "ipa_original": "ʃiː pˈækt hɜː skˈuːl səplˈaɪz, ɪŋklˈuːdɪŋ pˈɛnsəlz ænd ɐn ˈɛksɚsˌaɪz bˈʊk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/skˈuːl səplˈaɪz/"
+  "ipa": "/skul sə.ˈplaɪz/",
+  "ipa_original": "/skˈuːl səplˈaɪz/",
+  "ipa_accent": "en-US"
 }

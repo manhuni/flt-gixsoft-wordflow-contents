@@ -20,10 +20,14 @@
           "id": "ex_life_02_03",
           "sentence": "One of his first words was ball, which he said every time he saw one.",
           "target": "first words",
-          "ipa": "wˈʌn ʌv hɪz fˈɜːst wˈɜːdz wʌz bˈɔːl, wˌɪtʃ hiː sˈɛd ˈɛvɹi tˈaɪm hiː sˈɔː wˌʌn."
+          "ipa": "/wʌn əv hɪz fɝst wɝdz wəz bɔl wɪtʃ hi sɛd ˈɛ.vɚ.i taɪm hi sɔ wʌn/",
+          "ipa_original": "wˈʌn ʌv hɪz fˈɜːst wˈɜːdz wʌz bˈɔːl, wˌɪtʃ hiː sˈɛd ˈɛvɹi tˈaɪm hiː sˈɔː wˌʌn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈɜːst wˈɜːdz/"
+  "ipa": "/fɝst wɝdz/",
+  "ipa_original": "/fˈɜːst wˈɜːdz/",
+  "ipa_accent": "en-US"
 }

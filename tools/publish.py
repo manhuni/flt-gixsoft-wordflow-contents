@@ -10,6 +10,7 @@ from sqlite3 import Error as SqliteError
 from tempfile import TemporaryDirectory
 
 from build_pack import build
+from ipa_validator import BLOCKING, load_references, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
@@ -71,6 +72,31 @@ def validate_life_topics(corpus):
         raise ValueError("Every life chapter requires a reading with IPA")
 
 
+def validate_pronunciations(corpus):
+    references = load_references(ROOT / "tools" / "ipa_references.json")
+    audit = []
+    invalid = []
+    for kind, text_key in (("lexemes", "text"), ("examples", "sentence")):
+        for entry in corpus[kind]:
+            ipa = entry.get("ipa")
+            accent = entry.get("ipa_accent")
+            if not isinstance(ipa, str) or not ipa or not isinstance(accent, str):
+                invalid.append(f"{entry['id']}: IPA and an explicit ipa_accent are required")
+                continue
+            result = validate(entry[text_key], accent, ipa, references,
+                              original=entry.get("ipa_original"), context=kind == "examples")
+            audit.append({"id": entry["id"], **result})
+            for issue in result["validation_errors"]:
+                if issue["status"] in BLOCKING:
+                    invalid.append(f"{entry['id']}: {issue['status']} at {issue['position']}: "
+                                   f"{issue['sequence']!r} {' '.join(issue['code_points'])}: "
+                                   f"{issue['reason']}. Original input: {ipa!r}")
+    if invalid:
+        report = "\n".join(invalid[:40])
+        raise ValueError(f"{len(invalid)} IPA records blocked publication:\n{report}")
+    corpus["ipa_validation"] = audit
+
+
 def assemble(version):
     corpus = read(CONTENT / "pack.json")
     corpus.update(content_version=version, lexemes=[], senses=[], examples=[])
@@ -127,6 +153,7 @@ def assemble(version):
         if edge.get("tier", "free") not in {"free", "premium"}:
             raise ValueError(f"{edge['id']}: invalid tier")
     validate_life_topics(corpus)
+    validate_pronunciations(corpus)
     return corpus
 
 

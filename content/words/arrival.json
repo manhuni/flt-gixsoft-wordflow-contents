@@ -3,7 +3,7 @@
   "text": "arrival",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/əˈraɪvl/",
+  "ipa": "/ɚ.ˈaɪ.vəl/",
   "forms": [
     "arrivals"
   ],
@@ -24,16 +24,22 @@
           "sentence": "We waited an hour for the arrival of the train.",
           "target": "arrival",
           "cefr": "B1",
-          "ipa": "wiː wˈeɪɾᵻd ɐn ˈaʊɚ fɚðɪ ɚɹˈaɪvəl ʌvðə tɹˈeɪn"
+          "ipa": "/wi ˈweɪ.tɪd ən ˈaʊ.ɚ fɚ ði ɚ.ˈaɪ.vəl əv ðə tɹeɪn/",
+          "ipa_original": "wiː wˈeɪɾᵻd ɐn ˈaʊɚ fɚðɪ ɚɹˈaɪvəl ʌvðə tɹˈeɪn",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_arrival_2",
           "sentence": "On arrival, please go to desk three.",
           "target": "arrival",
           "cefr": "B1",
-          "ipa": "ˌɔn ɚɹˈaɪvəl plˈiːz ɡˌoʊ tə dˈɛsk θɹˈiː"
+          "ipa": "/ɑn ɚ.ˈaɪ.vəl pliz ɡoʊ tə dɛsk θɹi/",
+          "ipa_original": "ˌɔn ɚɹˈaɪvəl plˈiːz ɡˌoʊ tə dˈɛsk θɹˈiː",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/əˈraɪvl/",
+  "ipa_accent": "en-US"
 }

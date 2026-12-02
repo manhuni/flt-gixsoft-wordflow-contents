@@ -3,7 +3,7 @@
   "text": "cheap",
   "type": "WORD",
   "frequency": 800,
-  "ipa": "/tʃiːp/",
+  "ipa": "/tʃip/",
   "forms": [
     "cheaper",
     "cheapest"
@@ -25,16 +25,22 @@
           "sentence": "The shop at the corner is cheaper.",
           "target": "cheaper",
           "cefr": "A2",
-          "ipa": "ðə ʃˈɑːp æt ðə kˈɔːɹnɚɹ ɪz tʃˈiːpɚ"
+          "ipa": "/ðə ʃɑp ət ðə ˈkɔɹ.nɚ ɪz ˈtʃi.pɚ/",
+          "ipa_original": "ðə ʃˈɑːp æt ðə kˈɔːɹnɚɹ ɪz tʃˈiːpɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_cheap_2",
           "sentence": "These shoes are cheap but they last.",
           "target": "cheap",
           "cefr": "A2",
-          "ipa": "ðiːz ʃˈuːz ɑːɹ tʃˈiːp bˌʌt ðeɪ lˈæst"
+          "ipa": "/ðiz ʃuz ɑɹ tʃip bʌt ðeɪ læst/",
+          "ipa_original": "ðiːz ʃˈuːz ɑːɹ tʃˈiːp bˌʌt ðeɪ lˈæst",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tʃiːp/",
+  "ipa_accent": "en-US"
 }

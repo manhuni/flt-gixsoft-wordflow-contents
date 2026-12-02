@@ -20,10 +20,14 @@
           "id": "ex_life_14_05",
           "sentence": "When giving answers, pause briefly if you need time to think of a specific example.",
           "target": "giving answers",
-          "ipa": "wˌɛn ɡˈɪvɪŋ ˈænsɚz, pˈɔːz bɹˈiːfli ɪf juː nˈiːd tˈaɪm tə θˈɪŋk əvə spəsˈɪfɪk ɛɡzˈæmpəl."
+          "ipa": "/wɛn ˈɡɪ.vɪŋ ˈæn.sɚz pɔz ˈbɹi.fli ɪf ju nid taɪm tə θɪŋk əv ə spə.ˈsɪ.fɪk ɪɡ.ˈzæm.pəl/",
+          "ipa_original": "wˌɛn ɡˈɪvɪŋ ˈænsɚz, pˈɔːz bɹˈiːfli ɪf juː nˈiːd tˈaɪm tə θˈɪŋk əvə spəsˈɪfɪk ɛɡzˈæmpəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡˈɪvɪŋ ˈænsɚz/"
+  "ipa": "/ˈɡɪ.vɪŋ ˈæn.sɚz/",
+  "ipa_original": "/ɡˈɪvɪŋ ˈænsɚz/",
+  "ipa_accent": "en-US"
 }

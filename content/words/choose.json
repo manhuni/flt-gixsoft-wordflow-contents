@@ -3,7 +3,7 @@
   "text": "choose",
   "type": "WORD",
   "frequency": 850,
-  "ipa": "/tʃuːz/",
+  "ipa": "/tʃuz/",
   "forms": [
     "chooses",
     "chose",
@@ -27,16 +27,22 @@
           "sentence": "Choose the blue one, it is cheaper.",
           "target": "Choose",
           "cefr": "A2",
-          "ipa": "tʃˈuːz ðə blˈuː wˌʌn ɪɾ ɪz tʃˈiːpɚ"
+          "ipa": "/tʃuz ðə blu wʌn ɪt ɪz ˈtʃi.pɚ/",
+          "ipa_original": "tʃˈuːz ðə blˈuː wˌʌn ɪɾ ɪz tʃˈiːpɚ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_choose_2",
           "sentence": "She chose a quiet table near the window.",
           "target": "chose",
           "cefr": "A2",
-          "ipa": "ʃiː tʃˈoʊz ɐ kwˈaɪət tˈeɪbəl nˌɪɹ ðə wˈɪndoʊ"
+          "ipa": "/ʃi tʃoʊz ə ˈkwaɪ.ət ˈteɪ.bəl nɪɹ ðə ˈwɪn.doʊ/",
+          "ipa_original": "ʃiː tʃˈoʊz ɐ kwˈaɪət tˈeɪbəl nˌɪɹ ðə wˈɪndoʊ",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/tʃuːz/",
+  "ipa_accent": "en-US"
 }

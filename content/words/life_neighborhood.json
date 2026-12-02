@@ -20,10 +20,14 @@
           "id": "ex_life_23_01",
           "sentence": "The neighborhood organized a clean-up day after the storm.",
           "target": "neighborhood",
-          "ipa": "ðə nˈeɪbɚhˌʊd ˈɔːɹɡənˌaɪzd ɐ klˈiːnˌʌp dˈeɪ ˈæftɚ ðə stˈɔːɹm."
+          "ipa": "/ðə ˈneɪ.bɚ.ˌhʊd ˈɔɹ.ɡə.ˌnaɪzd ə klin ʌp deɪ ˈæf.tɚ ðə stɔɹm/",
+          "ipa_original": "ðə nˈeɪbɚhˌʊd ˈɔːɹɡənˌaɪzd ɐ klˈiːnˌʌp dˈeɪ ˈæftɚ ðə stˈɔːɹm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/nˈeɪbɚhˌʊd/"
+  "ipa": "/ˈneɪ.bɚ.ˌhʊd/",
+  "ipa_original": "/nˈeɪbɚhˌʊd/",
+  "ipa_accent": "en-US"
 }

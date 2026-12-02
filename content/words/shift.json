@@ -23,14 +23,18 @@
           "sentence": "My shift starts at six in the morning.",
           "target": "shift",
           "cefr": "B1",
-          "ipa": "maɪ ʃˈɪft stˈɑːɹts æt sˈɪks ɪnðə mˈɔːɹnɪŋ"
+          "ipa": "/maɪ ʃɪft stɑɹts ət sɪks ɪn ðə ˈmɔɹ.nɪŋ/",
+          "ipa_original": "maɪ ʃˈɪft stˈɑːɹts æt sˈɪks ɪnðə mˈɔːɹnɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_shift_1_2",
           "sentence": "Can you cover my shift tomorrow?",
           "target": "shift",
           "cefr": "B1",
-          "ipa": "kæn juː kˈʌvɚ maɪ ʃˈɪft təmˈɑːɹoʊ"
+          "ipa": "/kən ju ˈkʌ.vɚ maɪ ʃɪft tə.ˈmɑ.ˌɹoʊ/",
+          "ipa_original": "kæn juː kˈʌvɚ maɪ ʃˈɪft təmˈɑːɹoʊ",
+          "ipa_accent": "en-US"
         }
       ]
     },
@@ -48,17 +52,23 @@
           "sentence": "Can you shift the chair a little to the left?",
           "target": "shift",
           "cefr": "B2",
-          "ipa": "kæn juː ʃˈɪft ðə tʃˈɛɹ ɐ lˈɪɾəl tə ðə lˈɛft"
+          "ipa": "/kən ju ʃɪft ðə tʃɛɹ ə ˈlɪ.təl tə ðə lɛft/",
+          "ipa_original": "kæn juː ʃˈɪft ðə tʃˈɛɹ ɐ lˈɪɾəl tə ðə lˈɛft",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_shift_2_2",
           "sentence": "We need to shift the table away from the door.",
           "target": "shift",
           "cefr": "B2",
-          "ipa": "wiː nˈiːd tə ʃˈɪft ðə tˈeɪbəl ɐwˈeɪ fɹʌmðə dˈoːɹ"
+          "ipa": "/wi nid tə ʃɪft ðə ˈteɪ.bəl ə.ˈweɪ fɹʌm ðə dɔɹ/",
+          "ipa_original": "wiː nˈiːd tə ʃˈɪft ðə tˈeɪbəl ɐwˈeɪ fɹʌmðə dˈoːɹ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ʃˈɪft/"
+  "ipa": "/ʃɪft/",
+  "ipa_original": "/ʃˈɪft/",
+  "ipa_accent": "en-US"
 }

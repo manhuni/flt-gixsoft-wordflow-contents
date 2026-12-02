@@ -20,10 +20,14 @@
           "id": "ex_life_06_24",
           "sentence": "The adviser asked him to write down two personal goals for the coming year.",
           "target": "personal goals",
-          "ipa": "ðɪ ɐdvˈaɪzɚɹ ˈæskt hˌɪm tə ɹˈaɪt dˌaʊn tˈuː pˈɜːsənəl ɡˈoʊlz fɚðə kˈʌmɪŋ jˈɪɹ."
+          "ipa": "/ði æd.ˈvaɪ.zɚ æskt hɪm tə ɹaɪt daʊn tu ˈpɝ.sɪ.nəl ɡoʊlz fɚ ðə ˈkʌ.mɪŋ jɪɹ/",
+          "ipa_original": "ðɪ ɐdvˈaɪzɚɹ ˈæskt hˌɪm tə ɹˈaɪt dˌaʊn tˈuː pˈɜːsənəl ɡˈoʊlz fɚðə kˈʌmɪŋ jˈɪɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/pˈɜːsənəl ɡˈoʊlz/"
+  "ipa": "/ˈpɝ.sɪ.nəl ɡoʊlz/",
+  "ipa_original": "/pˈɜːsənəl ɡˈoʊlz/",
+  "ipa_accent": "en-US"
 }

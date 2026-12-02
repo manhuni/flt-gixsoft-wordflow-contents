@@ -20,10 +20,14 @@
           "id": "ex_life_10_17",
           "sentence": "The guide describes vocabulary you may hear during common medical examinations.",
           "target": "medical examinations",
-          "ipa": "ðə ɡˈaɪd dᵻskɹˈaɪbz voʊkˈæbjʊlˌɛɹi juː mˈeɪ hˈɪɹ dˈʊɹɹɪŋ kˈɑːmən mˈɛdɪkəl ɛɡzˌæmᵻnˈeɪʃənz."
+          "ipa": "/ðə ɡaɪd dɪ.ˈskɹaɪbz voʊ.ˈkæb.jə.ˌlɛ.ɹi ju meɪ hiɹ ˈdʊ.ɹɪŋ ˈkɑ.mən ˈmɛ.də.kəl ɪɡ.ˌzæ.mə.ˈneɪ.ʃənz/",
+          "ipa_original": "ðə ɡˈaɪd dᵻskɹˈaɪbz voʊkˈæbjʊlˌɛɹi juː mˈeɪ hˈɪɹ dˈʊɹɹɪŋ kˈɑːmən mˈɛdɪkəl ɛɡzˌæmᵻnˈeɪʃənz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈɛdɪkəl ɛɡzˌæmᵻnˈeɪʃənz/"
+  "ipa": "/ˈmɛ.də.kəl ɪɡ.ˌzæ.mə.ˈneɪ.ʃənz/",
+  "ipa_original": "/mˈɛdɪkəl ɛɡzˌæmᵻnˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

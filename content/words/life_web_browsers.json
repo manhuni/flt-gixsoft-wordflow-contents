@@ -20,10 +20,14 @@
           "id": "ex_life_17_09",
           "sentence": "Most web browsers let you save commonly visited pages as bookmarks.",
           "target": "web browsers",
-          "ipa": "mˈoʊst wˈɛb bɹˈaʊzɚz lˈɛt juː sˈeɪv kˈɑːmənli vˈɪzɪɾᵻd pˈeɪdʒᵻz æz bˈʊkmɑːɹks."
+          "ipa": "/moʊst wɛb ˈbɹaʊ.zɚz lɛt ju seɪv ˈkɑ.mən.li ˈvɪ.zɪ.tɪd ˈpeɪ.dʒəz æz ˈbʊk.mɑɹks/",
+          "ipa_original": "mˈoʊst wˈɛb bɹˈaʊzɚz lˈɛt juː sˈeɪv kˈɑːmənli vˈɪzɪɾᵻd pˈeɪdʒᵻz æz bˈʊkmɑːɹks.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈɛb bɹˈaʊzɚz/"
+  "ipa": "/wɛb ˈbɹaʊ.zɚz/",
+  "ipa_original": "/wˈɛb bɹˈaʊzɚz/",
+  "ipa_accent": "en-US"
 }

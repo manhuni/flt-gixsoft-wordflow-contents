@@ -20,10 +20,14 @@
           "id": "ex_life_10_27",
           "sentence": "The class on nutrition looked at a sample label from a packet of cereal.",
           "target": "nutrition",
-          "ipa": "ðə klˈæs ˌɔn njuːtɹˈɪʃən lˈʊkt æɾə sˈæmpəl lˈeɪbəl fɹʌm ɐ pˈækɪt ʌv sˈiəɹɪəl."
+          "ipa": "/ðə klæs ɑn nu.ˈtɹɪ.ʃən lʊkt ət ə ˈsæm.pəl ˈleɪ.bəl fɹʌm ə ˈpæ.kət əv ˈsɪ.ɹi.əl/",
+          "ipa_original": "ðə klˈæs ˌɔn njuːtɹˈɪʃən lˈʊkt æɾə sˈæmpəl lˈeɪbəl fɹʌm ɐ pˈækɪt ʌv sˈiəɹɪəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/njuːtɹˈɪʃən/"
+  "ipa": "/nu.ˈtɹɪ.ʃən/",
+  "ipa_original": "/njuːtɹˈɪʃən/",
+  "ipa_accent": "en-US"
 }

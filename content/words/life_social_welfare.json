@@ -20,10 +20,14 @@
           "id": "ex_life_23_18",
           "sentence": "The social welfare team helped the family find services they could apply for.",
           "target": "social welfare",
-          "ipa": "ðə sˈoʊʃəl wˈɛlfɛɹ tˈiːm hˈɛlpt ðə fˈæmɪli fˈaɪnd sˈɜːvɪsᵻz ðeɪ kʊd ɐplˈaɪ fɔːɹ."
+          "ipa": "/ðə ˈsoʊ.ʃəl ˈwɛl.ˌfɛɹ tim hɛlpt ðə ˈfæ.mə.li faɪnd ˈsɝ.və.səz ðeɪ kʊd ə.ˈplaɪ fɚ/",
+          "ipa_original": "ðə sˈoʊʃəl wˈɛlfɛɹ tˈiːm hˈɛlpt ðə fˈæmɪli fˈaɪnd sˈɜːvɪsᵻz ðeɪ kʊd ɐplˈaɪ fɔːɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈoʊʃəl wˈɛlfɛɹ/"
+  "ipa": "/ˈsoʊ.ʃəl ˈwɛl.ˌfɛɹ/",
+  "ipa_original": "/sˈoʊʃəl wˈɛlfɛɹ/",
+  "ipa_accent": "en-US"
 }

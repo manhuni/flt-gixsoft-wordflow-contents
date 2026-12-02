@@ -21,22 +21,30 @@
           "id": "ex_life_04_06",
           "sentence": "The geography lesson used a map to show where the river meets the sea.",
           "target": "geography",
-          "ipa": "ðə dʒɪˈɑːɡɹəfi lˈɛsən jˈuːzd ɐ mˈæp tə ʃˈoʊ wˌɛɹ ðə ɹˈɪvɚ mˈiːts ðə sˈiː."
+          "ipa": "/ðə dʒi.ˈɑ.ɡɹə.fi ˈlɛ.sən juzd ə mæp tə ʃoʊ wɛɹ ðə ˈɹɪ.vɚ mits ðə si/",
+          "ipa_original": "ðə dʒɪˈɑːɡɹəfi lˈɛsən jˈuːzd ɐ mˈæp tə ʃˈoʊ wˌɛɹ ðə ɹˈɪvɚ mˈiːts ðə sˈiː.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_04_reading",
           "sentence": "For a project on geography, we followed the stream from the sports field to the bend behind the library. We drew a map and marked the places where the water moved faster. Back in class, the teacher asked us to explain why our maps looked different.",
           "target": "geography",
-          "ipa": "fɚɹə pɹˈɑːdʒɛkt ˌɔn dʒɪˈɑːɡɹəfi, wiː fˈɑːloʊd ðə stɹˈiːm fɹʌmðə spˈɔːɹts fˈiːld tə ðə bˈɛnd bᵻhˌaɪnd ðə lˈaɪbɹɛɹi. wiː dɹˈuː ɐ mˈæp ænd mˈɑːɹkt ðə plˈeɪsᵻz wˌɛɹ ðə wˈɔːɾɚ mˈuːvd fˈæstɚ. bˈæk ɪn klˈæs, ðə tˈiːtʃɚɹ ˈæskt ˌʌs tʊ ɛksplˈeɪn wˌaɪ ˌaʊɚ mˈæps lˈʊkt dˈɪfɹənt."
+          "ipa": "/fɚ ə ˈpɹɑ.dʒɛkt ɑn dʒi.ˈɑ.ɡɹə.fi wi ˈfɑ.loʊd ðə stɹim fɹʌm ðə spɔɹts fild tə ðə bɛnd bɪ.ˈhaɪnd ðə ˈlaɪ.bɹɛ.ˌɹi wi dɹu ə mæp ənd mɑɹkt ðə ˈpleɪ.səz wɛɹ ðə ˈwɔ.tɚ muvd ˈfæ.stɚ bæk ɪn klæs ðə ˈti.tʃɚ æskt ʌs tə ɪk.ˈspleɪn waɪ ˈaʊ.ɚ mæps lʊkt ˈdɪ.fɚ.ənt/",
+          "ipa_original": "fɚɹə pɹˈɑːdʒɛkt ˌɔn dʒɪˈɑːɡɹəfi, wiː fˈɑːloʊd ðə stɹˈiːm fɹʌmðə spˈɔːɹts fˈiːld tə ðə bˈɛnd bᵻhˌaɪnd ðə lˈaɪbɹɛɹi. wiː dɹˈuː ɐ mˈæp ænd mˈɑːɹkt ðə plˈeɪsᵻz wˌɛɹ ðə wˈɔːɾɚ mˈuːvd fˈæstɚ. bˈæk ɪn klˈæs, ðə tˈiːtʃɚɹ ˈæskt ˌʌs tʊ ɛksplˈeɪn wˌaɪ ˌaʊɚ mˈæps lˈʊkt dˈɪfɹənt.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_19_12",
           "sentence": "In geography, we learned how the location of a port influences trade.",
           "target": "geography",
-          "ipa": "ɪn dʒɪˈɑːɡɹəfi, wiː lˈɜːnd hˌaʊ ðə loʊkˈeɪʃən əvə pˈɔːɹt ˈɪnfluːənsᵻz tɹˈeɪd."
+          "ipa": "/ɪn dʒi.ˈɑ.ɡɹə.fi wi lɝnd haʊ ðə loʊ.ˈkeɪ.ʃən əv ə pɔɹt ˈɪn.ˌflu.ən.sɪz tɹeɪd/",
+          "ipa_original": "ɪn dʒɪˈɑːɡɹəfi, wiː lˈɜːnd hˌaʊ ðə loʊkˈeɪʃən əvə pˈɔːɹt ˈɪnfluːənsᵻz tɹˈeɪd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/dʒɪˈɑːɡɹəfi/"
+  "ipa": "/dʒi.ˈɑ.ɡɹə.fi/",
+  "ipa_original": "/dʒɪˈɑːɡɹəfi/",
+  "ipa_accent": "en-US"
 }

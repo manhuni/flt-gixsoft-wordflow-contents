@@ -20,10 +20,14 @@
           "id": "ex_life_13_20",
           "sentence": "Two brand names sell similar products under different labels.",
           "target": "brand names",
-          "ipa": "tˈuː bɹˈænd nˈeɪmz sˈɛl sˈɪmɪlɚ pɹˈɑːdʌkts ˌʌndɚ dˈɪfɹənt lˈeɪbəlz."
+          "ipa": "/tu bɹænd neɪmz sɛl ˈsɪ.mə.lɚ ˈpɹɑ.dəkts ˈʌn.dɚ ˈdɪ.fɚ.ənt ˈleɪ.bəlz/",
+          "ipa_original": "tˈuː bɹˈænd nˈeɪmz sˈɛl sˈɪmɪlɚ pɹˈɑːdʌkts ˌʌndɚ dˈɪfɹənt lˈeɪbəlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bɹˈænd nˈeɪmz/"
+  "ipa": "/bɹænd neɪmz/",
+  "ipa_original": "/bɹˈænd nˈeɪmz/",
+  "ipa_accent": "en-US"
 }

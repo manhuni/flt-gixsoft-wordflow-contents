@@ -21,16 +21,22 @@
           "id": "ex_life_05_21",
           "sentence": "An evening discussion helped settle two family conflicts about chores and noise.",
           "target": "family conflicts",
-          "ipa": "ɐn ˈiːvnɪŋ dɪskˈʌʃən hˈɛlpt sˈɛɾəl tˈuː fˈæmɪli kˈɑːnflɪkts ɐbˌaʊt tʃˈɔːɹz ænd nˈɔɪz."
+          "ipa": "/ən ˈiv.nɪŋ dɪ.ˈskʌ.ʃən hɛlpt ˈsɛ.təl tu ˈfæ.mə.li kən.ˈflɪkts ə.ˈbaʊt tʃɔɹz ənd nɔɪz/",
+          "ipa_original": "ɐn ˈiːvnɪŋ dɪskˈʌʃən hˈɛlpt sˈɛɾəl tˈuː fˈæmɪli kˈɑːnflɪkts ɐbˌaʊt tʃˈɔːɹz ænd nˈɔɪz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_21",
           "sentence": "To handle family conflicts, they chose a quiet time when everyone could talk.",
           "target": "family conflicts",
-          "ipa": "tə hˈændəl fˈæmɪli kˈɑːnflɪkts, ðeɪ tʃˈoʊz ɐ kwˈaɪət tˈaɪm wɛn ˈɛvɹɪwˌʌn kʊd tˈɔːk."
+          "ipa": "/tə ˈhæn.dəl ˈfæ.mə.li kən.ˈflɪkts ðeɪ tʃoʊz ə ˈkwaɪ.ət taɪm wɛn ˈɛv.ɹi.ˌwʌn kʊd tɔk/",
+          "ipa_original": "tə hˈændəl fˈæmɪli kˈɑːnflɪkts, ðeɪ tʃˈoʊz ɐ kwˈaɪət tˈaɪm wɛn ˈɛvɹɪwˌʌn kʊd tˈɔːk.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈæmɪli kˈɑːnflɪkts/"
+  "ipa": "/ˈfæ.mə.li kən.ˈflɪkts/",
+  "ipa_original": "/fˈæmɪli kˈɑːnflɪkts/",
+  "ipa_accent": "en-US"
 }

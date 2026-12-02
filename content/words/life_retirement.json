@@ -20,16 +20,22 @@
           "id": "ex_life_24_23",
           "sentence": "Before retirement, she looked for ways to stay involved in her community.",
           "target": "retirement",
-          "ipa": "bᵻfˌɔːɹ ɹᵻtˈaɪɚmənt, ʃiː lˈʊkt fɔːɹ wˈeɪz tə stˈeɪ ɪnvˈɑːlvd ɪn hɜː kəmjˈuːnᵻɾi."
+          "ipa": "/bɪ.ˈfɔɹ ɹi.ˈtaɪ.ɚ.mənt ʃi lʊkt fɚ weɪz tə steɪ ˌɪn.ˈvɑlvd ɪn hɝ kə.ˈmju.nə.ti/",
+          "ipa_original": "bᵻfˌɔːɹ ɹᵻtˈaɪɚmənt, ʃiː lˈʊkt fɔːɹ wˈeɪz tə stˈeɪ ɪnvˈɑːlvd ɪn hɜː kəmjˈuːnᵻɾi.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_reading",
           "sentence": "After retirement, Noor realized she missed the small exchanges that used to fill her workday. She joined a daytime group at the library and offered to help set up the chairs. Having a regular place to go made the first few months feel less unfamiliar.",
           "target": "retirement",
-          "ipa": "ˈæftɚ ɹᵻtˈaɪɚmənt, nˈɔːɹ ɹˈiːəlaɪzd ʃiː mˈɪst ðə smˈɔːl ɛkstʃˈeɪndʒᵻz ðæt jˈuːzd tə fˈɪl hɜː wˈɜːkdeɪ. ʃiː dʒˈɔɪnd ɐ dˈeɪtaɪm ɡɹˈuːp æt ðə lˈaɪbɹɛɹi ænd ˈɔfɚd tə hˈɛlp sˈɛt ˌʌp ðə tʃˈɛɹz. hˌævɪŋ ɐ ɹˈɛɡjʊlɚ plˈeɪs tə ɡˌoʊ mˌeɪd ðə fˈɜːst fjˈuː mˈʌnθs fˈiːl lˈɛs ʌnfəmˈɪlɪɹ."
+          "ipa": "/ˈæf.tɚ ɹi.ˈtaɪ.ɚ.mənt nʊɹ ˈɹi.ə.ˌlaɪzd ʃi mɪst ðə smɔl ɪks.ˈtʃeɪn.dʒəz ðæt juzd tə fɪl hɝ ˈwɝk.ˌdeɪ ʃi dʒɔɪnd ə ˈdeɪ.ˌtaɪm ɡɹup ət ðə ˈlaɪ.bɹɛ.ˌɹi ənd ˈɔ.fɚd tə hɛlp sɛt ʌp ðə tʃɛɹz ˈhæ.vɪŋ ə ˈɹɛɡ.jə.lɚ pleɪs tə ɡoʊ meɪd ðə fɝst fju mʌnθs fil lɛs ˌʌn.fə.ˈmɪl.jɚ/",
+          "ipa_original": "ˈæftɚ ɹᵻtˈaɪɚmənt, nˈɔːɹ ɹˈiːəlaɪzd ʃiː mˈɪst ðə smˈɔːl ɛkstʃˈeɪndʒᵻz ðæt jˈuːzd tə fˈɪl hɜː wˈɜːkdeɪ. ʃiː dʒˈɔɪnd ɐ dˈeɪtaɪm ɡɹˈuːp æt ðə lˈaɪbɹɛɹi ænd ˈɔfɚd tə hˈɛlp sˈɛt ˌʌp ðə tʃˈɛɹz. hˌævɪŋ ɐ ɹˈɛɡjʊlɚ plˈeɪs tə ɡˌoʊ mˌeɪd ðə fˈɜːst fjˈuː mˈʌnθs fˈiːl lˈɛs ʌnfəmˈɪlɪɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹᵻtˈaɪɚmənt/"
+  "ipa": "/ɹi.ˈtaɪ.ɚ.mənt/",
+  "ipa_original": "/ɹᵻtˈaɪɚmənt/",
+  "ipa_accent": "en-US"
 }

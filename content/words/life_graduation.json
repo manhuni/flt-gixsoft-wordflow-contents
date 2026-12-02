@@ -21,16 +21,22 @@
           "id": "ex_life_06_08",
           "sentence": "He invited both grandparents to his graduation ceremony in June.",
           "target": "graduation",
-          "ipa": "hiː ɪnvˈaɪɾᵻd bˈoʊθ ɡɹˈændpɛɹənts tə hɪz ɡɹˌædʒuːˈeɪʃən sˈɛɹᵻməni ɪn dʒˈuːn."
+          "ipa": "/hi ˌɪn.ˈvaɪ.təd boʊθ ˈɡɹænd.ˌpɛ.ɹənts tə hɪz ˌɡɹæ.dʒu.ˈeɪ.ʃən ˈsɛ.ɹə.ˌmoʊ.ni ɪn dʒun/",
+          "ipa_original": "hiː ɪnvˈaɪɾᵻd bˈoʊθ ɡɹˈændpɛɹənts tə hɪz ɡɹˌædʒuːˈeɪʃən sˈɛɹᵻməni ɪn dʒˈuːn.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_24_04",
           "sentence": "After graduation, we met our teachers again to thank them.",
           "target": "graduation",
-          "ipa": "ˈæftɚ ɡɹˌædʒuːˈeɪʃən, wiː mˈɛt ˌaʊɚ tˈiːtʃɚz ɐɡˈɛn tə θˈæŋk ðˌɛm."
+          "ipa": "/ˈæf.tɚ ˌɡɹæ.dʒu.ˈeɪ.ʃən wi mɛt ˈaʊ.ɚ ˈti.tʃɚz ə.ˈɡɛn tə θæŋk ðɛm/",
+          "ipa_original": "ˈæftɚ ɡɹˌædʒuːˈeɪʃən, wiː mˈɛt ˌaʊɚ tˈiːtʃɚz ɐɡˈɛn tə θˈæŋk ðˌɛm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡɹˌædʒuːˈeɪʃən/"
+  "ipa": "/ˌɡɹæ.dʒu.ˈeɪ.ʃən/",
+  "ipa_original": "/ɡɹˌædʒuːˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

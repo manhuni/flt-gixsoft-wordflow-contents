@@ -20,10 +20,14 @@
           "id": "ex_life_19_10",
           "sentence": "The space exploration exhibit showed how a robot sends images back from another planet.",
           "target": "space exploration",
-          "ipa": "ðə spˈeɪs ɛksplɔːɹˈeɪʃən ɛɡzˈɪbɪt ʃˈoʊd hˌaʊ ɐ ɹˈoʊbɑːt sˈɛndz ˈɪmɪdʒᵻz bˈæk fɹʌm ɐnˈʌðɚ plˈænɪt."
+          "ipa": "/ðə speɪs ˌɛk.splɚ.ˈeɪ.ʃən ɪɡ.ˈzɪ.bɪt ʃoʊd haʊ ə ˈɹoʊ.ˌbɑt sɛndz ˈɪ.mə.dʒəz bæk fɹʌm ə.ˈnʌ.ðɚ ˈplæ.nət/",
+          "ipa_original": "ðə spˈeɪs ɛksplɔːɹˈeɪʃən ɛɡzˈɪbɪt ʃˈoʊd hˌaʊ ɐ ɹˈoʊbɑːt sˈɛndz ˈɪmɪdʒᵻz bˈæk fɹʌm ɐnˈʌðɚ plˈænɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/spˈeɪs ɛksplɔːɹˈeɪʃən/"
+  "ipa": "/speɪs ˌɛk.splɚ.ˈeɪ.ʃən/",
+  "ipa_original": "/spˈeɪs ɛksplɔːɹˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

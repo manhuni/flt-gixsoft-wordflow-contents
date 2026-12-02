@@ -3,7 +3,7 @@
   "text": "refund",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/ˈriːfʌnd/",
+  "ipa": "/ɹɪ.ˈfʌnd/",
   "forms": [
     "refunds",
     "refunded"
@@ -25,16 +25,22 @@
           "sentence": "They gave me a refund when the item was broken.",
           "target": "refund",
           "cefr": "B1",
-          "ipa": "ðeɪ ɡˈeɪv mˌiː ɐ ɹˈiːfʌnd wɛn ðɪ ˈaɪɾəm wʌz bɹˈoʊkən"
+          "ipa": "/ðeɪ ɡeɪv mi ə ɹɪ.ˈfʌnd wɛn ði ˈaɪ.təm wəz ˈbɹoʊ.kən/",
+          "ipa_original": "ðeɪ ɡˈeɪv mˌiː ɐ ɹˈiːfʌnd wɛn ðɪ ˈaɪɾəm wʌz bɹˈoʊkən",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_refund_2",
           "sentence": "I asked for a refund and got the money back.",
           "target": "refund",
           "cefr": "B1",
-          "ipa": "aɪ ˈæskt fɚɹɚ ɹˈiːfʌnd ænd ɡɑːt ðə mˈʌni bˈæk"
+          "ipa": "/aɪ æskt fɚ ə ɹɪ.ˈfʌnd ənd ɡɑt ðə ˈmʌ.ni bæk/",
+          "ipa_original": "aɪ ˈæskt fɚɹɚ ɹˈiːfʌnd ænd ɡɑːt ðə mˈʌni bˈæk",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈriːfʌnd/",
+  "ipa_accent": "en-US"
 }

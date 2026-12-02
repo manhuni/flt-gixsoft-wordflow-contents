@@ -20,10 +20,14 @@
           "id": "ex_life_22_22",
           "sentence": "For running in hot weather, we chose a route with plenty of shade.",
           "target": "running",
-          "ipa": "fɔːɹ ɹˈʌnɪŋ ɪn hˈɑːt wˈɛðɚ, wiː tʃˈoʊz ɐ ɹˈaʊt wɪð plˈɛnti ʌv ʃˈeɪd."
+          "ipa": "/fɚ ˈɹʌ.nɪŋ ɪn hɑt ˈwɛ.ðɚ wi tʃoʊz ə ɹut wɪð ˈplɛn.ti əv ʃeɪd/",
+          "ipa_original": "fɔːɹ ɹˈʌnɪŋ ɪn hˈɑːt wˈɛðɚ, wiː tʃˈoʊz ɐ ɹˈaʊt wɪð plˈɛnti ʌv ʃˈeɪd.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɹˈʌnɪŋ/"
+  "ipa": "/ˈɹʌ.nɪŋ/",
+  "ipa_original": "/ɹˈʌnɪŋ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_20_11",
           "sentence": "The exhibition explained when different pieces of traditional clothing were normally worn.",
           "target": "traditional clothing",
-          "ipa": "ðɪ ɛksɪbˈɪʃən ɛksplˈeɪnd wɛn dˈɪfɹənt pˈiːsᵻz ʌv tɹɐdˈɪʃənəl klˈoʊðɪŋ wɜː nˈɔːɹməli wˈɔːɹn."
+          "ipa": "/ði ˌɛk.sə.ˈbɪ.ʃən ɪk.ˈspleɪnd wɛn ˈdɪ.fɚ.ənt ˈpi.səz əv tɹə.ˈdɪ.ʃə.nəl ˈkloʊ.ðɪŋ wɝ ˈnɔɹ.mə.li wɔɹn/",
+          "ipa_original": "ðɪ ɛksɪbˈɪʃən ɛksplˈeɪnd wɛn dˈɪfɹənt pˈiːsᵻz ʌv tɹɐdˈɪʃənəl klˈoʊðɪŋ wɜː nˈɔːɹməli wˈɔːɹn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹɐdˈɪʃənəl klˈoʊðɪŋ/"
+  "ipa": "/tɹə.ˈdɪ.ʃə.nəl ˈkloʊ.ðɪŋ/",
+  "ipa_original": "/tɹɐdˈɪʃənəl klˈoʊðɪŋ/",
+  "ipa_accent": "en-US"
 }

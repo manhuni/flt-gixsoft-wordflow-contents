@@ -20,10 +20,14 @@
           "id": "ex_life_04_09",
           "sentence": "The editor checked spelling and grammar before the class printed its newsletter.",
           "target": "spelling and grammar",
-          "ipa": "ðɪ ˈɛdɪɾɚ tʃˈɛkt spˈɛlɪŋ ænd ɡɹˈæmɚ bᵻfˌɔːɹ ðə klˈæs pɹˈɪntᵻd ɪts nˈuːzlɛɾɚ."
+          "ipa": "/ði ˈɛ.də.tɚ tʃɛkt ˈspɛ.lɪŋ ənd ˈɡɹæ.mɚ bɪ.ˈfɔɹ ðə klæs ˈpɹɪn.tɪd ɪts ˈnuz.ˌlɛ.tɚ/",
+          "ipa_original": "ðɪ ˈɛdɪɾɚ tʃˈɛkt spˈɛlɪŋ ænd ɡɹˈæmɚ bᵻfˌɔːɹ ðə klˈæs pɹˈɪntᵻd ɪts nˈuːzlɛɾɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/spˈɛlɪŋ ænd ɡɹˈæmɚ/"
+  "ipa": "/ˈspɛ.lɪŋ ənd ˈɡɹæ.mɚ/",
+  "ipa_original": "/spˈɛlɪŋ ænd ɡɹˈæmɚ/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_05_25",
           "sentence": "She wrote about her future dreams in an essay for the school magazine.",
           "target": "future dreams",
-          "ipa": "ʃiː ɹˈoʊt ɐbˌaʊt hɜː fjˈuːtʃɚ dɹˈiːmz ɪn ɐn ˈɛseɪ fɚðə skˈuːl mˌæɡɐzˈiːn."
+          "ipa": "/ʃi ɹoʊt ə.ˈbaʊt hɝ ˈfju.tʃɚ dɹimz ɪn ən ɛ.ˈseɪ fɚ ðə skul ˈmæ.ɡə.ˌzin/",
+          "ipa_original": "ʃiː ɹˈoʊt ɐbˌaʊt hɜː fjˈuːtʃɚ dɹˈiːmz ɪn ɐn ˈɛseɪ fɚðə skˈuːl mˌæɡɐzˈiːn.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fjˈuːtʃɚ dɹˈiːmz/"
+  "ipa": "/ˈfju.tʃɚ dɹimz/",
+  "ipa_original": "/fjˈuːtʃɚ dɹˈiːmz/",
+  "ipa_accent": "en-US"
 }

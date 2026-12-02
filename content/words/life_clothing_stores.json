@@ -20,10 +20,14 @@
           "id": "ex_life_13_05",
           "sentence": "She visited two clothing stores to find a jacket that fit.",
           "target": "clothing stores",
-          "ipa": "ʃiː vˈɪzɪɾᵻd tˈuː klˈoʊðɪŋ stˈɔːɹz tə fˈaɪnd ɐ dʒˈækɪt ðæt fˈɪt."
+          "ipa": "/ʃi ˈvɪ.zɪ.tɪd tu ˈkloʊ.ðɪŋ stɔɹz tə faɪnd ə ˈdʒæ.kət ðæt fɪt/",
+          "ipa_original": "ʃiː vˈɪzɪɾᵻd tˈuː klˈoʊðɪŋ stˈɔːɹz tə fˈaɪnd ɐ dʒˈækɪt ðæt fˈɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/klˈoʊðɪŋ stˈɔːɹz/"
+  "ipa": "/ˈkloʊ.ðɪŋ stɔɹz/",
+  "ipa_original": "/klˈoʊðɪŋ stˈɔːɹz/",
+  "ipa_accent": "en-US"
 }

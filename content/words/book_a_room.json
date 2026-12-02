@@ -3,7 +3,7 @@
   "text": "book a room",
   "type": "PHRASE",
   "frequency": 400,
-  "ipa": "/bʊk ə ruːm/",
+  "ipa": "/bʊk ə ɹum/",
   "forms": [],
   "topic_ids": [
     "topic_travel"
@@ -22,9 +22,13 @@
           "sentence": "We booked a room with a view of the sea.",
           "target": "booked a room",
           "cefr": "A2",
-          "ipa": "wiː bˈʊkt ɐ ɹˈuːm wɪð ɐ vjˈuː ʌvðə sˈiː"
+          "ipa": "/wi bʊkt ə ɹum wɪð ə vju əv ðə si/",
+          "ipa_original": "wiː bˈʊkt ɐ ɹˈuːm wɪð ɐ vjˈuː ʌvðə sˈiː",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/bʊk ə ruːm/",
+  "ipa_accent": "en-US"
 }

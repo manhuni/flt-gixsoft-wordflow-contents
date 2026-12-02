@@ -23,17 +23,23 @@
           "sentence": "Regular breaks help with hydration on long walks.",
           "target": "hydration",
           "cefr": "B2",
-          "ipa": "ɹˈɛɡjʊlɚ bɹˈeɪks hˈɛlp wɪð haɪdɹˈeɪʃən ˌɔn lˈɔŋ wˈɔːks"
+          "ipa": "/ˈɹɛɡ.jə.lɚ bɹeɪks hɛlp wɪð haɪ.ˈdɹeɪ.ʃən ɑn lɔŋ wɔks/",
+          "ipa_original": "ɹˈɛɡjʊlɚ bɹˈeɪks hˈɛlp wɪð haɪdɹˈeɪʃən ˌɔn lˈɔŋ wˈɔːks",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_hydration_1_2",
           "sentence": "Carry water to maintain hydration during exercise.",
           "target": "hydration",
           "cefr": "B2",
-          "ipa": "kˈæɹi wˈɔːɾɚ tə meɪntˈeɪn haɪdɹˈeɪʃən dˈʊɹɹɪŋ ˈɛksɚsˌaɪz"
+          "ipa": "/ˈkæ.ɹi ˈwɔ.tɚ tə meɪn.ˈteɪn haɪ.ˈdɹeɪ.ʃən ˈdʊ.ɹɪŋ ˈɛk.sɚ.ˌsaɪz/",
+          "ipa_original": "kˈæɹi wˈɔːɾɚ tə meɪntˈeɪn haɪdɹˈeɪʃən dˈʊɹɹɪŋ ˈɛksɚsˌaɪz",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/haɪdɹˈeɪʃən/"
+  "ipa": "/haɪ.ˈdɹeɪ.ʃən/",
+  "ipa_original": "/haɪdɹˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

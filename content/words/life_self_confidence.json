@@ -20,16 +20,22 @@
           "id": "ex_life_05_07",
           "sentence": "She gained self-confidence after giving a short talk and answering the audience’s questions.",
           "target": "self-confidence",
-          "ipa": "ʃiː ɡˈeɪnd sˈɛlfkˈɑːnfɪdəns ˈæftɚ ɡˈɪvɪŋ ɐ ʃˈɔːɹt tˈɔːk ænd ˈænsɚɹɪŋ ðɪ ˈɔːdiənsᵻz kwˈɛstʃənz."
+          "ipa": "/ʃi ɡeɪnd sɛlf ˈkɑn.fə.dəns ˈæf.tɚ ˈɡɪ.vɪŋ ə ʃɔɹt tɔk ənd ˈæn.sɚ.ɪŋ ði ˈɑ.di.ən.səz ˈkwɛs.tʃənz/",
+          "ipa_original": "ʃiː ɡˈeɪnd sˈɛlfkˈɑːnfɪdəns ˈæftɚ ɡˈɪvɪŋ ɐ ʃˈɔːɹt tˈɔːk ænd ˈænsɚɹɪŋ ðɪ ˈɔːdiənsᵻz kwˈɛstʃənz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_05_reading",
           "sentence": "Maya thought self-confidence meant being ready with an answer every time. Then she watched a teammate ask for clarification during a difficult rehearsal. The question helped everyone, and Maya began to speak up even when she was unsure.",
           "target": "self-confidence",
-          "ipa": "mˈaɪə θˈɔːt sˈɛlfkˈɑːnfɪdəns mˈɛnt bˌiːɪŋ ɹˈɛdi wɪð ɐn ˈænsɚɹ ˈɛvɹi tˈaɪm. ðˈɛn ʃiː wˈɑːtʃt ɐ tˈiːmeɪt ˈæsk fɔːɹ klˌæɹɪfɪkˈeɪʃən dˈʊɹɹɪŋ ɐ dˈɪfɪkəlt ɹᵻhˈɜːsəl. ðə kwˈɛstʃən hˈɛlpt ˈɛvɹɪwˌʌn, ænd mˈaɪə bɪɡˈæn tə spˈiːk ˌʌp ˈiːvən wɛn ʃiː wʌz ʌnʃˈʊɹ."
+          "ipa": "/ˈmaɪ.ə θɔt sɛlf ˈkɑn.fə.dəns mɛnt ˈbi.ɪŋ ˈɹɛ.di wɪð ən ˈæn.sɚ ˈɛ.vɚ.i taɪm ðɛn ʃi wɑtʃt ə ˈti.ˌmeɪt æsk fɚ ˌklɛ.ɹə.fə.ˈkeɪ.ʃən ˈdʊ.ɹɪŋ ə ˈdɪ.fə.kəlt ɹɪ.ˈhɝ.səl ðə ˈkwɛs.tʃən hɛlpt ˈɛv.ɹi.ˌwʌn ənd ˈmaɪ.ə bɪ.ˈɡæn tə spik ʌp ˈi.vɪn wɛn ʃi wəz ən.ˈʃʊɹ/",
+          "ipa_original": "mˈaɪə θˈɔːt sˈɛlfkˈɑːnfɪdəns mˈɛnt bˌiːɪŋ ɹˈɛdi wɪð ɐn ˈænsɚɹ ˈɛvɹi tˈaɪm. ðˈɛn ʃiː wˈɑːtʃt ɐ tˈiːmeɪt ˈæsk fɔːɹ klˌæɹɪfɪkˈeɪʃən dˈʊɹɹɪŋ ɐ dˈɪfɪkəlt ɹᵻhˈɜːsəl. ðə kwˈɛstʃən hˈɛlpt ˈɛvɹɪwˌʌn, ænd mˈaɪə bɪɡˈæn tə spˈiːk ˌʌp ˈiːvən wɛn ʃiː wʌz ʌnʃˈʊɹ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/sˈɛlfkˈɑːnfɪdəns/"
+  "ipa": "/ˌsɛlf.ˈkɑn.fə.dəns/",
+  "ipa_original": "/sˈɛlfkˈɑːnfɪdəns/",
+  "ipa_accent": "en-US"
 }

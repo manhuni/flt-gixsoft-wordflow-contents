@@ -20,10 +20,14 @@
           "id": "ex_life_06_06",
           "sentence": "She kept a journal while studying abroad to record expressions she heard every day.",
           "target": "studying abroad",
-          "ipa": "ʃiː kˈɛpt ɐ dʒˈɜːnəl wˌaɪl stˈʌdiɪŋ ɐbɹˈɔːd tə ɹᵻkˈɔːɹd ɛkspɹˈɛʃənz ʃiː hˈɜːd ˈɛvɹi dˈeɪ."
+          "ipa": "/ʃi kɛpt ə ˈdʒɝ.nəl waɪl ˈstʌ.di.ɪŋ ə.ˈbɹɔd tə ɹɪ.ˈkɔɹd ɪk.ˈspɹɛ.ʃənz ʃi hɝd ˈɛ.vɚ.i deɪ/",
+          "ipa_original": "ʃiː kˈɛpt ɐ dʒˈɜːnəl wˌaɪl stˈʌdiɪŋ ɐbɹˈɔːd tə ɹᵻkˈɔːɹd ɛkspɹˈɛʃənz ʃiː hˈɜːd ˈɛvɹi dˈeɪ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/stˈʌdiɪŋ ɐbɹˈɔːd/"
+  "ipa": "/ˈstʌ.di.ɪŋ ə.ˈbɹɔd/",
+  "ipa_original": "/stˈʌdiɪŋ ɐbɹˈɔːd/",
+  "ipa_accent": "en-US"
 }

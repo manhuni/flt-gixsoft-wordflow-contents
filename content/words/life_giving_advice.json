@@ -20,10 +20,14 @@
           "id": "ex_life_14_13",
           "sentence": "When giving advice, say what worked for you and ask whether it fits the other person's situation.",
           "target": "giving advice",
-          "ipa": "wˌɛn ɡˈɪvɪŋ ɐdvˈaɪs, sˈeɪ wʌt wˈɜːkt fɔːɹ juː ænd ˈæsk wˈɛðɚɹ ɪt fˈɪts ðɪ ˈʌðɚ pˈɜːsənz sˌɪtʃuːˈeɪʃən."
+          "ipa": "/wɛn ˈɡɪ.vɪŋ æd.ˈvaɪs seɪ wʌt wɝkt fɚ ju ənd æsk ˈwɛ.ðɚ ɪt fɪts ði ˈʌ.ðɚ ˈpɝ.sənz ˌsɪ.tʃu.ˈeɪ.ʃən/",
+          "ipa_original": "wˌɛn ɡˈɪvɪŋ ɐdvˈaɪs, sˈeɪ wʌt wˈɜːkt fɔːɹ juː ænd ˈæsk wˈɛðɚɹ ɪt fˈɪts ðɪ ˈʌðɚ pˈɜːsənz sˌɪtʃuːˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɡˈɪvɪŋ ɐdvˈaɪs/"
+  "ipa": "/ˈɡɪ.vɪŋ æd.ˈvaɪs/",
+  "ipa_original": "/ɡˈɪvɪŋ ɐdvˈaɪs/",
+  "ipa_accent": "en-US"
 }

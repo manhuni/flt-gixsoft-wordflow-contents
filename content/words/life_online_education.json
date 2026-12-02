@@ -20,10 +20,14 @@
           "id": "ex_life_17_26",
           "sentence": "The library offered a quiet space for students taking part in online education.",
           "target": "online education",
-          "ipa": "ðə lˈaɪbɹɛɹi ˈɔfɚd ɐ kwˈaɪət spˈeɪs fɔːɹ stˈuːdənts tˈeɪkɪŋ pˈɑːɹt ɪn ˈɑːnlaɪn ˌɛdʒuːkˈeɪʃən."
+          "ipa": "/ðə ˈlaɪ.bɹɛ.ˌɹi ˈɔ.fɚd ə ˈkwaɪ.ət speɪs fɚ ˈstu.dənts ˈteɪ.kɪŋ pɑɹt ɪn ˈɔn.ˌlaɪn ˌɛ.dʒə.ˈkeɪ.ʃən/",
+          "ipa_original": "ðə lˈaɪbɹɛɹi ˈɔfɚd ɐ kwˈaɪət spˈeɪs fɔːɹ stˈuːdənts tˈeɪkɪŋ pˈɑːɹt ɪn ˈɑːnlaɪn ˌɛdʒuːkˈeɪʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːnlaɪn ˌɛdʒuːkˈeɪʃən/"
+  "ipa": "/ˈɔn.ˌlaɪn ˌɛ.dʒə.ˈkeɪ.ʃən/",
+  "ipa_original": "/ˈɑːnlaɪn ˌɛdʒuːkˈeɪʃən/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_18_23",
           "sentence": "Our waste management plan includes separate collection days for food scraps.",
           "target": "waste management",
-          "ipa": "ˌaʊɚ wˈeɪst mˈænɪdʒmənt plˈæn ɪŋklˈuːdz sˈɛpɹət kəlˈɛkʃən dˈeɪz fɔːɹ fˈuːd skɹˈæps."
+          "ipa": "/ˈaʊ.ɚ weɪst ˈmæ.nədʒ.mənt plæn ˌɪn.ˈkludz ˈsɛ.pɚ.ˌeɪt kə.ˈlɛk.ʃən deɪz fɚ fud skɹæps/",
+          "ipa_original": "ˌaʊɚ wˈeɪst mˈænɪdʒmənt plˈæn ɪŋklˈuːdz sˈɛpɹət kəlˈɛkʃən dˈeɪz fɔːɹ fˈuːd skɹˈæps.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/wˈeɪst mˈænɪdʒmənt/"
+  "ipa": "/weɪst ˈmæ.nədʒ.mənt/",
+  "ipa_original": "/wˈeɪst mˈænɪdʒmənt/",
+  "ipa_accent": "en-US"
 }

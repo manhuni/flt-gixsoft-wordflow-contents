@@ -20,10 +20,14 @@
           "id": "ex_life_04_14",
           "sentence": "On sports day, children wore team shirts instead of school uniforms.",
           "target": "school uniforms",
-          "ipa": "ˌɔn spˈɔːɹts dˈeɪ, tʃˈɪldɹən wˈɔːɹ tˈiːm ʃˈɜːts ɪnstˈɛd ʌv skˈuːl jˈuːnɪfˌɔːɹmz."
+          "ipa": "/ɑn spɔɹts deɪ ˈtʃɪl.dɹən wɔɹ tim ʃɝts ˌɪn.ˈstɛd əv skul ˈju.nə.ˌfɔɹmz/",
+          "ipa_original": "ˌɔn spˈɔːɹts dˈeɪ, tʃˈɪldɹən wˈɔːɹ tˈiːm ʃˈɜːts ɪnstˈɛd ʌv skˈuːl jˈuːnɪfˌɔːɹmz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/skˈuːl jˈuːnɪfˌɔːɹmz/"
+  "ipa": "/skul ˈju.nə.ˌfɔɹmz/",
+  "ipa_original": "/skˈuːl jˈuːnɪfˌɔːɹmz/",
+  "ipa_accent": "en-US"
 }

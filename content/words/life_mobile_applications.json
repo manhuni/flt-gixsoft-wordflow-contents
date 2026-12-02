@@ -20,10 +20,14 @@
           "id": "ex_life_17_06",
           "sentence": "We chose mobile applications that could work during parts of the journey without a signal.",
           "target": "mobile applications",
-          "ipa": "wiː tʃˈoʊz mˈoʊbəl ˌæplɪkˈeɪʃənz ðæt kʊd wˈɜːk dˈʊɹɹɪŋ pˈɑːɹts ʌvðə dʒˈɜːni wɪðˌaʊt ɐ sˈɪɡnəl."
+          "ipa": "/wi tʃoʊz ˈmoʊ.bəl ˌæ.plə.ˈkeɪ.ʃənz ðæt kʊd wɝk ˈdʊ.ɹɪŋ pɑɹts əv ðə ˈdʒɝ.ni wɪ.ˈθaʊt ə ˈsɪɡ.nəl/",
+          "ipa_original": "wiː tʃˈoʊz mˈoʊbəl ˌæplɪkˈeɪʃənz ðæt kʊd wˈɜːk dˈʊɹɹɪŋ pˈɑːɹts ʌvðə dʒˈɜːni wɪðˌaʊt ɐ sˈɪɡnəl.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/mˈoʊbəl ˌæplɪkˈeɪʃənz/"
+  "ipa": "/ˈmoʊ.bəl ˌæ.plə.ˈkeɪ.ʃənz/",
+  "ipa_original": "/mˈoʊbəl ˌæplɪkˈeɪʃənz/",
+  "ipa_accent": "en-US"
 }

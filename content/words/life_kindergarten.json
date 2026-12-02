@@ -20,16 +20,22 @@
           "id": "ex_life_03_01",
           "sentence": "On her first morning at kindergarten, she hung her coat next to a friend’s.",
           "target": "kindergarten",
-          "ipa": "ˌɔn hɜː fˈɜːst mˈɔːɹnɪŋ æt kˈɪndɚɡˌɑːɹʔn̩, ʃiː hˈʌŋ hɜː kˈoʊt nˈɛkst tʊ ɐ fɹˈɛndz."
+          "ipa": "/ɑn hɝ fɝst ˈmɔɹ.nɪŋ ət ˈkɪn.dɚ.ˌɡɑɹ.tən ʃi hʌŋ hɝ koʊt nɛkst tə ə fɹɛndz/",
+          "ipa_original": "ˌɔn hɜː fˈɜːst mˈɔːɹnɪŋ æt kˈɪndɚɡˌɑːɹʔn̩, ʃiː hˈʌŋ hɜː kˈoʊt nˈɛkst tʊ ɐ fɹˈɛndz.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_03_reading",
           "sentence": "At kindergarten, the teacher asked each child to bring an object for a class display. Theo chose a smooth stone from the park and practiced describing it to a partner. By Friday, the shelf held a collection of objects and the stories behind them.",
           "target": "kindergarten",
-          "ipa": "æt kˈɪndɚɡˌɑːɹʔn̩, ðə tˈiːtʃɚɹ ˈæskt ˈiːtʃ tʃˈaɪld tə bɹˈɪŋ ɐn ˈɑːbdʒɛkt fɚɹə klˈæs dɪsplˈeɪ. θˈiːoʊ tʃˈoʊz ɐ smˈuːð stˈoʊn fɹʌmðə pˈɑːɹk ænd pɹˈæktɪst dᵻskɹˈaɪbɪŋ ɪt tʊ ɐ pˈɑːɹtnɚ. baɪ fɹˈaɪdeɪ, ðə ʃˈɛlf hˈɛld ɐ kəlˈɛkʃən ʌv ˈɑːbdʒɛkts ænd ðə stˈɔːɹiz bᵻhˈaɪnd ðˌɛm."
+          "ipa": "/ət ˈkɪn.dɚ.ˌɡɑɹ.tən ðə ˈti.tʃɚ æskt itʃ tʃaɪld tə bɹɪŋ ən ˈɑb.dʒɛkt fɚ ə klæs dɪ.ˈspleɪ ˈθi.oʊ tʃoʊz ə smuð stoʊn fɹʌm ðə pɑɹk ənd ˈpɹæk.təst dɪ.ˈskɹaɪ.bɪŋ ɪt tə ə ˈpɑɹt.nɚ baɪ ˈfɹaɪ.di ðə ʃɛlf hɛld ə kə.ˈlɛk.ʃən əv ˈɑb.dʒɛkts ənd ðə ˈstɔ.ɹiz bɪ.ˈhaɪnd ðɛm/",
+          "ipa_original": "æt kˈɪndɚɡˌɑːɹʔn̩, ðə tˈiːtʃɚɹ ˈæskt ˈiːtʃ tʃˈaɪld tə bɹˈɪŋ ɐn ˈɑːbdʒɛkt fɚɹə klˈæs dɪsplˈeɪ. θˈiːoʊ tʃˈoʊz ɐ smˈuːð stˈoʊn fɹʌmðə pˈɑːɹk ænd pɹˈæktɪst dᵻskɹˈaɪbɪŋ ɪt tʊ ɐ pˈɑːɹtnɚ. baɪ fɹˈaɪdeɪ, ðə ʃˈɛlf hˈɛld ɐ kəlˈɛkʃən ʌv ˈɑːbdʒɛkts ænd ðə stˈɔːɹiz bᵻhˈaɪnd ðˌɛm.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈɪndɚɡˌɑːɹʔn̩/"
+  "ipa": "/ˈkɪn.dɚ.ˌɡɑɹ.tən/",
+  "ipa_original": "/kˈɪndɚɡˌɑːɹʔn̩/",
+  "ipa_accent": "en-US"
 }

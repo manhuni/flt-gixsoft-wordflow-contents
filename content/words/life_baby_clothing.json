@@ -20,10 +20,14 @@
           "id": "ex_life_01_15",
           "sentence": "We sorted the baby clothing by size because some of the tiny shirts no longer fit.",
           "target": "baby clothing",
-          "ipa": "wiː sˈɔːɹɾᵻd ðə bˈeɪbi klˈoʊðɪŋ baɪ sˈaɪz bɪkˈʌz sˌʌm ʌvðə tˈaɪni ʃˈɜːts nˌoʊ lˈɑːŋɡɚ fˈɪt."
+          "ipa": "/wi ˈsɔɹ.tɪd ðə ˈbeɪ.bi ˈkloʊ.ðɪŋ baɪ saɪz bɪ.ˈkɔz sʌm əv ðə ˈtaɪ.ni ʃɝts noʊ ˈlɔŋ.ɡɚ fɪt/",
+          "ipa_original": "wiː sˈɔːɹɾᵻd ðə bˈeɪbi klˈoʊðɪŋ baɪ sˈaɪz bɪkˈʌz sˌʌm ʌvðə tˈaɪni ʃˈɜːts nˌoʊ lˈɑːŋɡɚ fˈɪt.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/bˈeɪbi klˈoʊðɪŋ/"
+  "ipa": "/ˈbeɪ.bi ˈkloʊ.ðɪŋ/",
+  "ipa_original": "/bˈeɪbi klˈoʊðɪŋ/",
+  "ipa_accent": "en-US"
 }

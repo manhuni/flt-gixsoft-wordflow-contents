@@ -20,16 +20,22 @@
           "id": "ex_life_09_30",
           "sentence": "The household cut down on food waste by using leftovers in soup.",
           "target": "food waste",
-          "ipa": "ðə hˈaʊshoʊld kˈʌt dˌaʊn ˌɔn fˈuːd wˈeɪst baɪ jˈuːzɪŋ lˈɛftoʊvɚz ɪn sˈuːp."
+          "ipa": "/ðə ˈhaʊs.ˌhoʊld kʌt daʊn ɑn fud weɪst baɪ ˈju.zɪŋ ˈlɛf.ˌtoʊ.vɚz ɪn sup/",
+          "ipa_original": "ðə hˈaʊshoʊld kˈʌt dˌaʊn ˌɔn fˈuːd wˈeɪst baɪ jˈuːzɪŋ lˈɛftoʊvɚz ɪn sˈuːp.",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_life_09_reading",
           "sentence": "To cut food waste, the cafeteria began serving smaller portions with free second helpings. Staff weighed the leftovers at the end of lunch for two weeks. The results showed that most of the discarded food came from just two dishes.",
           "target": "food waste",
-          "ipa": "tə kˈʌt fˈuːd wˈeɪst, ðə kˌæfɪtˈɪɹiə bɪɡˈæn sˈɜːvɪŋ smˈɔːlɚ pˈɔːɹʃənz wɪð fɹˈiː sˈɛkənd hˈɛlpɪŋz. stˈæf wˈeɪd ðə lˈɛftoʊvɚz æt ðɪ ˈɛnd ʌv lˈʌntʃ fɔːɹ tˈuː wˈiːks. ðə ɹɪzˈʌlts ʃˈoʊd ðæt mˈoʊst əv ðə dɪskˈɑːɹdᵻd fˈuːd kˈeɪm fɹʌm dʒˈʌst tˈuː dˈɪʃᵻz."
+          "ipa": "/tə kʌt fud weɪst ðə ˌkæ.fə.ˈtɪ.ɹi.ə bɪ.ˈɡæn ˈsɝ.vɪŋ ˈsmɔ.lɚ ˈpɔɹ.ʃənz wɪð fɹi ˈsɛ.kənd ˈhɛl.pɪŋz stæf weɪd ðə ˈlɛf.ˌtoʊ.vɚz ət ði ɛnd əv lʌntʃ fɚ tu wiks ðə ɹɪ.ˈzʌlts ʃoʊd ðæt moʊst əv ðə dɪ.ˈskɑɹ.dɪd fud keɪm fɹʌm dʒʌst tu ˈdɪ.ʃəz/",
+          "ipa_original": "tə kˈʌt fˈuːd wˈeɪst, ðə kˌæfɪtˈɪɹiə bɪɡˈæn sˈɜːvɪŋ smˈɔːlɚ pˈɔːɹʃənz wɪð fɹˈiː sˈɛkənd hˈɛlpɪŋz. stˈæf wˈeɪd ðə lˈɛftoʊvɚz æt ðɪ ˈɛnd ʌv lˈʌntʃ fɔːɹ tˈuː wˈiːks. ðə ɹɪzˈʌlts ʃˈoʊd ðæt mˈoʊst əv ðə dɪskˈɑːɹdᵻd fˈuːd kˈeɪm fɹʌm dʒˈʌst tˈuː dˈɪʃᵻz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/fˈuːd wˈeɪst/"
+  "ipa": "/fud weɪst/",
+  "ipa_original": "/fˈuːd wˈeɪst/",
+  "ipa_accent": "en-US"
 }

@@ -20,10 +20,14 @@
           "id": "ex_life_15_19",
           "sentence": "She left extra time for air travel because her flight included a connection.",
           "target": "air travel",
-          "ipa": "ʃiː lˈɛft ˈɛkstɹə tˈaɪm fɔːɹ ˈɛɹ tɹˈævəl bɪkˈʌz hɜː flˈaɪt ɪŋklˈuːdᵻd ɐ kənˈɛkʃən."
+          "ipa": "/ʃi lɛft ˈɛk.stɹə taɪm fɚ ɛɹ ˈtɹæ.vəl bɪ.ˈkɔz hɝ flaɪt ˌɪn.ˈklu.dəd ə kə.ˈnɛk.ʃən/",
+          "ipa_original": "ʃiː lˈɛft ˈɛkstɹə tˈaɪm fɔːɹ ˈɛɹ tɹˈævəl bɪkˈʌz hɜː flˈaɪt ɪŋklˈuːdᵻd ɐ kənˈɛkʃən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɛɹ tɹˈævəl/"
+  "ipa": "/ɛɹ ˈtɹæ.vəl/",
+  "ipa_original": "/ˈɛɹ tɹˈævəl/",
+  "ipa_accent": "en-US"
 }

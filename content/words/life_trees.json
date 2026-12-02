@@ -20,10 +20,14 @@
           "id": "ex_life_18_10",
           "sentence": "The trees along the street help keep the pavement cooler in summer.",
           "target": "trees",
-          "ipa": "ðə tɹˈiːz ɐlˈɔŋ ðə stɹˈiːt hˈɛlp kˈiːp ðə pˈeɪvmənt kˈuːlɚɹ ɪn sˈʌmɚ."
+          "ipa": "/ðə tɹiz ə.ˈlɔŋ ðə stɹit hɛlp kip ðə ˈpeɪv.mənt ˈku.lɚ ɪn ˈsʌ.mɚ/",
+          "ipa_original": "ðə tɹˈiːz ɐlˈɔŋ ðə stɹˈiːt hˈɛlp kˈiːp ðə pˈeɪvmənt kˈuːlɚɹ ɪn sˈʌmɚ.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/tɹˈiːz/"
+  "ipa": "/tɹiz/",
+  "ipa_original": "/tɹˈiːz/",
+  "ipa_accent": "en-US"
 }

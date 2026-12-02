@@ -20,10 +20,14 @@
           "id": "ex_life_24_19",
           "sentence": "The company changed its procedures after several accidents in the same area.",
           "target": "accidents",
-          "ipa": "ðə kˈʌmpəni tʃˈeɪndʒd ɪts pɹəsˈiːdʒɚz ˈæftɚ sˈɛvɹəl ˈæksɪdənts ɪnðə sˈeɪm ˈɛɹiə."
+          "ipa": "/ðə ˈkʌm.pə.ˌni tʃeɪndʒd ɪts pɹə.ˈsi.dʒɚz ˈæf.tɚ ˈsɛv.ɹəl ˈæk.sə.dənts ɪn ðə seɪm ˈɛ.ɹi.ə/",
+          "ipa_original": "ðə kˈʌmpəni tʃˈeɪndʒd ɪts pɹəsˈiːdʒɚz ˈæftɚ sˈɛvɹəl ˈæksɪdənts ɪnðə sˈeɪm ˈɛɹiə.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈæksɪdənts/"
+  "ipa": "/ˈæk.sə.dənts/",
+  "ipa_original": "/ˈæksɪdənts/",
+  "ipa_accent": "en-US"
 }

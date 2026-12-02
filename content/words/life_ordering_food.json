@@ -20,10 +20,14 @@
           "id": "ex_life_09_19",
           "sentence": "When ordering food, he asked whether the noodles came with vegetables.",
           "target": "ordering food",
-          "ipa": "wˌɛn ˈɔːɹdɚɹɪŋ fˈuːd, hiː ˈæskt wˈɛðɚ ðə nˈuːdəlz kˈeɪm wɪð vˈɛdʒɪɾəbəlz."
+          "ipa": "/wɛn ˈɔɹ.dɚ.ɪŋ fud hi æskt ˈwɛ.ðɚ ðə ˈnu.dəlz keɪm wɪð ˈvɛdʒ.tə.bəlz/",
+          "ipa_original": "wˌɛn ˈɔːɹdɚɹɪŋ fˈuːd, hiː ˈæskt wˈɛðɚ ðə nˈuːdəlz kˈeɪm wɪð vˈɛdʒɪɾəbəlz.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɔːɹdɚɹɪŋ fˈuːd/"
+  "ipa": "/ˈɔɹ.dɚ.ɪŋ fud/",
+  "ipa_original": "/ˈɔːɹdɚɹɪŋ fˈuːd/",
+  "ipa_accent": "en-US"
 }

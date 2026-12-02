@@ -20,10 +20,14 @@
           "id": "ex_life_10_25",
           "sentence": "In a class on stress management, she learned words for describing pressure and rest.",
           "target": "stress management",
-          "ipa": "ɪn ɐ klˈæs ˌɔn stɹˈɛs mˈænɪdʒmənt, ʃiː lˈɜːnd wˈɜːdz fɔːɹ dᵻskɹˈaɪbɪŋ pɹˈɛʃɚ ænd ɹˈɛst."
+          "ipa": "/ɪn ə klæs ɑn stɹɛs ˈmæ.nədʒ.mənt ʃi lɝnd wɝdz fɚ dɪ.ˈskɹaɪ.bɪŋ ˈpɹɛ.ʃɚ ənd ɹɛst/",
+          "ipa_original": "ɪn ɐ klˈæs ˌɔn stɹˈɛs mˈænɪdʒmənt, ʃiː lˈɜːnd wˈɜːdz fɔːɹ dᵻskɹˈaɪbɪŋ pɹˈɛʃɚ ænd ɹˈɛst.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/stɹˈɛs mˈænɪdʒmənt/"
+  "ipa": "/stɹɛs ˈmæ.nədʒ.mənt/",
+  "ipa_original": "/stɹˈɛs mˈænɪdʒmənt/",
+  "ipa_accent": "en-US"
 }

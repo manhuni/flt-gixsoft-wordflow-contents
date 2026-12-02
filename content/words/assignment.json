@@ -3,7 +3,7 @@
   "text": "assignment",
   "type": "WORD",
   "frequency": 600,
-  "ipa": "/əˈsaɪnmənt/",
+  "ipa": "/ə.ˈsaɪn.mənt/",
   "forms": [
     "assignments"
   ],
@@ -24,16 +24,22 @@
           "sentence": "The assignment is due on Tuesday morning.",
           "target": "assignment",
           "cefr": "B1",
-          "ipa": "ðɪ ɐsˈaɪnmənt ɪz dˈuː ˌɔn tˈuːzdeɪ mˈɔːɹnɪŋ"
+          "ipa": "/ði ə.ˈsaɪn.mənt ɪz du ɑn ˈtuz.di ˈmɔɹ.nɪŋ/",
+          "ipa_original": "ðɪ ɐsˈaɪnmənt ɪz dˈuː ˌɔn tˈuːzdeɪ mˈɔːɹnɪŋ",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_assignment_2",
           "sentence": "She handed in her assignment before the bell.",
           "target": "assignment",
           "cefr": "B1",
-          "ipa": "ʃiː hˈændᵻd ɪn hɜːɹ ɐsˈaɪnmənt bᵻfˌoːɹ ðə bˈɛl"
+          "ipa": "/ʃi ˈhæn.dəd ɪn hɝ ə.ˈsaɪn.mənt bɪ.ˈfɔɹ ðə bɛl/",
+          "ipa_original": "ʃiː hˈændᵻd ɪn hɜːɹ ɐsˈaɪnmənt bᵻfˌoːɹ ðə bˈɛl",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/əˈsaɪnmənt/",
+  "ipa_accent": "en-US"
 }

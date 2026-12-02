@@ -22,24 +22,32 @@
           "sentence": "The forest canopy kept much of the ground in shade.",
           "target": "canopy",
           "cefr": "B2",
-          "ipa": "ðə fˈɔːɹɪst kˈænəpi kˈɛpt mˈʌtʃ ʌvðə ɡɹˈaʊnd ɪn ʃˈeɪd"
+          "ipa": "/ðə ˈfɔ.ɹəst ˈkæ.nə.pi kɛpt mʌtʃ əv ðə ɡɹaʊnd ɪn ʃeɪd/",
+          "ipa_original": "ðə fˈɔːɹɪst kˈænəpi kˈɛpt mˈʌtʃ ʌvðə ɡɹˈaʊnd ɪn ʃˈeɪd",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_canopy_1_2",
           "sentence": "Birds called from the canopy above us.",
           "target": "canopy",
           "cefr": "B2",
-          "ipa": "bˈɜːdz kˈɔːld fɹʌmðə kˈænəpi əbˈʌv ˌʌs"
+          "ipa": "/bɝdz kɔld fɹʌm ðə ˈkæ.nə.pi ə.ˈbʌv ʌs/",
+          "ipa_original": "bˈɜːdz kˈɔːld fɹʌmðə kˈænəpi əbˈʌv ˌʌs",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_context_19_canopy_29",
           "sentence": "Trail guide: Look up as you enter the forest. The canopy is dense here, so little sunlight reaches the ground and the trail can remain damp after rain.\n\nAt the next clearing, compare the plants in direct sunlight with those growing under the trees. Note the differences in leaf size and ground cover.",
           "target": "canopy",
           "cefr": "B2",
-          "ipa": "tɹˈeɪl ɡˈaɪd lˈʊk ˌʌp æz juː ˈɛntɚ ðə fˈɔːɹɪst ðə kˈænəpi ɪz dˈɛns hˈɪɹ sˌoʊ lˈɪɾəl sˈʌnlaɪt ɹˈiːtʃᵻz ðə ɡɹˈaʊnd ænd ðə tɹˈeɪl kæn ɹᵻmˈeɪn dˈæmp ˈæftɚ ɹˈeɪn\n\næt ðə nˈɛkst klˈɪɹɪŋ kəmpˈɛɹ ðə plˈænts ɪn dᵻɹˈɛkt sˈʌnlaɪt wɪð ðoʊz ɡɹˈoʊɪŋ ˌʌndɚ ðə tɹˈiːz nˈoʊt ðə dˈɪfɹənsᵻz ɪn lˈiːf sˈaɪz ænd ɡɹˈaʊnd kˈʌvɚ"
+          "ipa": "/tɹeɪl ɡaɪd lʊk ʌp æz ju ˈɛn.tɚ ðə ˈfɔ.ɹəst ðə ˈkæ.nə.pi ɪz dɛns hiɹ soʊ ˈlɪ.təl ˈsʌn.ˌlaɪt ˈɹi.tʃəz ðə ɡɹaʊnd ənd ðə tɹeɪl kən ɹɪ.ˈmeɪn dæmp ˈæf.tɚ ɹeɪn ət ðə nɛkst ˈklɪ.ɹɪŋ kəm.ˈpɛɹ ðə plænts ɪn dɚ.ˈɛkt ˈsʌn.ˌlaɪt wɪð ðoʊz ˈɡɹoʊ.ɪŋ ˈʌn.dɚ ðə tɹiz noʊt ðə ˈdɪ.fɚ.ən.sɪz ɪn lif saɪz ənd ɡɹaʊnd ˈkʌ.vɚ/",
+          "ipa_original": "tɹˈeɪl ɡˈaɪd lˈʊk ˌʌp æz juː ˈɛntɚ ðə fˈɔːɹɪst ðə kˈænəpi ɪz dˈɛns hˈɪɹ sˌoʊ lˈɪɾəl sˈʌnlaɪt ɹˈiːtʃᵻz ðə ɡɹˈaʊnd ænd ðə tɹˈeɪl kæn ɹᵻmˈeɪn dˈæmp ˈæftɚ ɹˈeɪn\n\næt ðə nˈɛkst klˈɪɹɪŋ kəmpˈɛɹ ðə plˈænts ɪn dᵻɹˈɛkt sˈʌnlaɪt wɪð ðoʊz ɡɹˈoʊɪŋ ˌʌndɚ ðə tɹˈiːz nˈoʊt ðə dˈɪfɹənsᵻz ɪn lˈiːf sˈaɪz ænd ɡɹˈaʊnd kˈʌvɚ",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/kˈænəpi/"
+  "ipa": "/ˈkæ.nə.pi/",
+  "ipa_original": "/kˈænəpi/",
+  "ipa_accent": "en-US"
 }

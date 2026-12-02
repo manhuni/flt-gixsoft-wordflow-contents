@@ -3,7 +3,7 @@
   "text": "understand",
   "type": "WORD",
   "frequency": 900,
-  "ipa": "/ˌʌndərˈstænd/",
+  "ipa": "/ˌʌn.dɚ.ˈstænd/",
   "forms": [
     "understands",
     "understood",
@@ -26,16 +26,22 @@
           "sentence": "I do not understand this sentence.",
           "target": "understand",
           "cefr": "A2",
-          "ipa": "aɪ duːnˌɑːt ˌʌndɚstˈænd ðɪs sˈɛntəns"
+          "ipa": "/aɪ du nɑt ˌʌn.dɚ.ˈstænd ðɪs ˈsɛn.təns/",
+          "ipa_original": "aɪ duːnˌɑːt ˌʌndɚstˈænd ðɪs sˈɛntəns",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_understand_2",
           "sentence": "Now I understand what you mean.",
           "target": "understand",
           "cefr": "A2",
-          "ipa": "nˈaʊ aɪ ˌʌndɚstˈænd wʌt juː mˈiːn"
+          "ipa": "/naʊ aɪ ˌʌn.dɚ.ˈstænd wʌt ju min/",
+          "ipa_original": "nˈaʊ aɪ ˌʌndɚstˈænd wʌt juː mˈiːn",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˌʌndərˈstænd/",
+  "ipa_accent": "en-US"
 }

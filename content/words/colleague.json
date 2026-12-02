@@ -3,7 +3,7 @@
   "text": "colleague",
   "type": "WORD",
   "frequency": 650,
-  "ipa": "/ˈkɑːliːɡ/",
+  "ipa": "/ˈkɑ.liɡ/",
   "forms": [
     "colleagues"
   ],
@@ -24,16 +24,22 @@
           "sentence": "A colleague helped me finish the report.",
           "target": "colleague",
           "cefr": "B1",
-          "ipa": "ɐ kˈɑːliːɡ hˈɛlpt mˌiː fˈɪnɪʃ ðə ɹᵻpˈoːɹt"
+          "ipa": "/ə ˈkɑ.liɡ hɛlpt mi ˈfɪ.nɪʃ ðə ɹi.ˈpɔɹt/",
+          "ipa_original": "ɐ kˈɑːliːɡ hˈɛlpt mˌiː fˈɪnɪʃ ðə ɹᵻpˈoːɹt",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_colleague_2",
           "sentence": "She is my colleague in the design team.",
           "target": "colleague",
           "cefr": "B1",
-          "ipa": "ʃiː ɪz maɪ kˈɑːliːɡ ɪnðə dɪzˈaɪn tˈiːm"
+          "ipa": "/ʃi ɪz maɪ ˈkɑ.liɡ ɪn ðə dɪ.ˈzaɪn tim/",
+          "ipa_original": "ʃiː ɪz maɪ kˈɑːliːɡ ɪnðə dɪzˈaɪn tˈiːm",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/ˈkɑːliːɡ/",
+  "ipa_accent": "en-US"
 }

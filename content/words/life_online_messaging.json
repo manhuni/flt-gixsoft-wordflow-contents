@@ -20,10 +20,14 @@
           "id": "ex_life_17_12",
           "sentence": "We used online messaging to confirm that everyone had reached the meeting place.",
           "target": "online messaging",
-          "ipa": "wiː jˈuːzd ˈɑːnlaɪn mˈɛsɪdʒɪŋ tə kənfˈɜːm ðæt ˈɛvɹɪwˌʌn hæd ɹˈiːtʃt ðə mˈiːɾɪŋ plˈeɪs."
+          "ipa": "/wi juzd ˈɔn.ˌlaɪn ˈmɛ.sɪ.dʒɪŋ tə kən.ˈfɝm ðæt ˈɛv.ɹi.ˌwʌn hæd ɹitʃt ðə ˈmi.tɪŋ pleɪs/",
+          "ipa_original": "wiː jˈuːzd ˈɑːnlaɪn mˈɛsɪdʒɪŋ tə kənfˈɜːm ðæt ˈɛvɹɪwˌʌn hæd ɹˈiːtʃt ðə mˈiːɾɪŋ plˈeɪs.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ˈɑːnlaɪn mˈɛsɪdʒɪŋ/"
+  "ipa": "/ˈɔn.ˌlaɪn ˈmɛ.sɪ.dʒɪŋ/",
+  "ipa_original": "/ˈɑːnlaɪn mˈɛsɪdʒɪŋ/",
+  "ipa_accent": "en-US"
 }

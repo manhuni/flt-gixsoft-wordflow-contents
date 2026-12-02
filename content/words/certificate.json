@@ -3,7 +3,7 @@
   "text": "certificate",
   "type": "WORD",
   "frequency": 550,
-  "ipa": "/sərˈtɪfɪkət/",
+  "ipa": "/sɚ.ˈtɪ.fɪ.kət/",
   "forms": [
     "certificates"
   ],
@@ -25,16 +25,22 @@
           "sentence": "You get a certificate at the end of the course.",
           "target": "certificate",
           "cefr": "B1",
-          "ipa": "juː ɡɛt ɐ sɚtˈɪfɪkət æt ðɪ ˈɛnd ʌvðə kˈoːɹs"
+          "ipa": "/ju ɡɛt ə sɚ.ˈtɪ.fɪ.kət ət ði ɛnd əv ðə kɔɹs/",
+          "ipa_original": "juː ɡɛt ɐ sɚtˈɪfɪkət æt ðɪ ˈɛnd ʌvðə kˈoːɹs",
+          "ipa_accent": "en-US"
         },
         {
           "id": "ex_certificate_2",
           "sentence": "She framed her language certificate.",
           "target": "certificate",
           "cefr": "B1",
-          "ipa": "ʃiː fɹˈeɪmd hɜː lˈæŋɡwɪdʒ sɚtˈɪfɪkət"
+          "ipa": "/ʃi fɹeɪmd hɝ ˈlæŋ.ɡwədʒ sɚ.ˈtɪ.fɪ.kət/",
+          "ipa_original": "ʃiː fɹˈeɪmd hɜː lˈæŋɡwɪdʒ sɚtˈɪfɪkət",
+          "ipa_accent": "en-US"
         }
       ]
     }
-  ]
+  ],
+  "ipa_original": "/sərˈtɪfɪkət/",
+  "ipa_accent": "en-US"
 }

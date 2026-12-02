@@ -20,10 +20,14 @@
           "id": "ex_life_02_20",
           "sentence": "The class found smooth stones and rough bark while exploring the environment in the garden.",
           "target": "exploring the environment",
-          "ipa": "ðə klˈæs fˈaʊnd smˈuːð stˈoʊnz ænd ɹˈʌf bˈɑːɹk wˌaɪl ɛksplˈɔːɹɪŋ ðɪ ɛnvˈaɪɹənmənt ɪnðə ɡˈɑːɹdən."
+          "ipa": "/ðə klæs faʊnd smuð stoʊnz ənd ɹʌf bɑɹk waɪl ɪk.ˈsplɔ.ɹɪŋ ði ɪn.ˈvaɪ.ɹən.mənt ɪn ðə ˈɡɑɹ.dən/",
+          "ipa_original": "ðə klˈæs fˈaʊnd smˈuːð stˈoʊnz ænd ɹˈʌf bˈɑːɹk wˌaɪl ɛksplˈɔːɹɪŋ ðɪ ɛnvˈaɪɹənmənt ɪnðə ɡˈɑːɹdən.",
+          "ipa_accent": "en-US"
         }
       ]
     }
   ],
-  "ipa": "/ɛksplˈɔːɹɪŋ ðɪ ɛnvˈaɪɹənmənt/"
+  "ipa": "/ɪk.ˈsplɔ.ɹɪŋ ðə ɪn.ˈvaɪ.ɹən.mənt/",
+  "ipa_original": "/ɛksplˈɔːɹɪŋ ðɪ ɛnvˈaɪɹənmənt/",
+  "ipa_accent": "en-US"
 }
