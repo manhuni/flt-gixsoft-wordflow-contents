@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_fortnight",
+  "text": "fortnight",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/ˈfɔɹt.ˌnaɪt/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_dates_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_fortnight",
+      "pos": "noun",
+      "definition": "A period of fourteen days, especially in British English.",
+      "definition_language": "en",
+      "register": "british",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_fortnight",
+          "sentence": "We will return in a fortnight.",
+          "target": "fortnight",
+          "ipa": "/wi wɪl ɹɪ.ˈtɝn ɪn ə ˈfɔɹt.ˌnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

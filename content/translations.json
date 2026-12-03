@@ -23224,5 +23224,2574 @@
     "locale": "de",
     "text": "Um einen Job in einem anderen Land zu haben",
     "rank": 1
+  },
+  {
+    "id": "tr_sn_stem_arithmetic_vi_1",
+    "sense_id": "sn_stem_arithmetic",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số học"
+  },
+  {
+    "id": "tr_sn_stem_arithmetic_es_1",
+    "sense_id": "sn_stem_arithmetic",
+    "locale": "es",
+    "rank": 1,
+    "text": "aritmética"
+  },
+  {
+    "id": "tr_sn_stem_arithmetic_fr_1",
+    "sense_id": "sn_stem_arithmetic",
+    "locale": "fr",
+    "rank": 1,
+    "text": "arithmétique"
+  },
+  {
+    "id": "tr_sn_stem_arithmetic_de_1",
+    "sense_id": "sn_stem_arithmetic",
+    "locale": "de",
+    "rank": 1,
+    "text": "Arithmetik"
+  },
+  {
+    "id": "tr_sn_stem_place_value_vi_1",
+    "sense_id": "sn_stem_place_value",
+    "locale": "vi",
+    "rank": 1,
+    "text": "giá trị theo hàng"
+  },
+  {
+    "id": "tr_sn_stem_place_value_es_1",
+    "sense_id": "sn_stem_place_value",
+    "locale": "es",
+    "rank": 1,
+    "text": "valor posicional"
+  },
+  {
+    "id": "tr_sn_stem_place_value_fr_1",
+    "sense_id": "sn_stem_place_value",
+    "locale": "fr",
+    "rank": 1,
+    "text": "valeur de position"
+  },
+  {
+    "id": "tr_sn_stem_place_value_de_1",
+    "sense_id": "sn_stem_place_value",
+    "locale": "de",
+    "rank": 1,
+    "text": "Stellenwert"
+  },
+  {
+    "id": "tr_sn_stem_whole_number_vi_1",
+    "sense_id": "sn_stem_whole_number",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số tự nhiên không âm"
+  },
+  {
+    "id": "tr_sn_stem_whole_number_es_1",
+    "sense_id": "sn_stem_whole_number",
+    "locale": "es",
+    "rank": 1,
+    "text": "número entero no negativo"
+  },
+  {
+    "id": "tr_sn_stem_whole_number_fr_1",
+    "sense_id": "sn_stem_whole_number",
+    "locale": "fr",
+    "rank": 1,
+    "text": "entier naturel"
+  },
+  {
+    "id": "tr_sn_stem_whole_number_de_1",
+    "sense_id": "sn_stem_whole_number",
+    "locale": "de",
+    "rank": 1,
+    "text": "nichtnegative ganze Zahl"
+  },
+  {
+    "id": "tr_sn_stem_integer_vi_1",
+    "sense_id": "sn_stem_integer",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số nguyên"
+  },
+  {
+    "id": "tr_sn_stem_integer_es_1",
+    "sense_id": "sn_stem_integer",
+    "locale": "es",
+    "rank": 1,
+    "text": "número entero"
+  },
+  {
+    "id": "tr_sn_stem_integer_fr_1",
+    "sense_id": "sn_stem_integer",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre entier"
+  },
+  {
+    "id": "tr_sn_stem_integer_de_1",
+    "sense_id": "sn_stem_integer",
+    "locale": "de",
+    "rank": 1,
+    "text": "ganze Zahl"
+  },
+  {
+    "id": "tr_sn_stem_negative_number_vi_1",
+    "sense_id": "sn_stem_negative_number",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số âm"
+  },
+  {
+    "id": "tr_sn_stem_negative_number_es_1",
+    "sense_id": "sn_stem_negative_number",
+    "locale": "es",
+    "rank": 1,
+    "text": "número negativo"
+  },
+  {
+    "id": "tr_sn_stem_negative_number_fr_1",
+    "sense_id": "sn_stem_negative_number",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre négatif"
+  },
+  {
+    "id": "tr_sn_stem_negative_number_de_1",
+    "sense_id": "sn_stem_negative_number",
+    "locale": "de",
+    "rank": 1,
+    "text": "negative Zahl"
+  },
+  {
+    "id": "tr_sn_stem_even_number_vi_1",
+    "sense_id": "sn_stem_even_number",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số chẵn"
+  },
+  {
+    "id": "tr_sn_stem_even_number_es_1",
+    "sense_id": "sn_stem_even_number",
+    "locale": "es",
+    "rank": 1,
+    "text": "número par"
+  },
+  {
+    "id": "tr_sn_stem_even_number_fr_1",
+    "sense_id": "sn_stem_even_number",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre pair"
+  },
+  {
+    "id": "tr_sn_stem_even_number_de_1",
+    "sense_id": "sn_stem_even_number",
+    "locale": "de",
+    "rank": 1,
+    "text": "gerade Zahl"
+  },
+  {
+    "id": "tr_sn_stem_odd_number_vi_1",
+    "sense_id": "sn_stem_odd_number",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số lẻ"
+  },
+  {
+    "id": "tr_sn_stem_odd_number_es_1",
+    "sense_id": "sn_stem_odd_number",
+    "locale": "es",
+    "rank": 1,
+    "text": "número impar"
+  },
+  {
+    "id": "tr_sn_stem_odd_number_fr_1",
+    "sense_id": "sn_stem_odd_number",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre impair"
+  },
+  {
+    "id": "tr_sn_stem_odd_number_de_1",
+    "sense_id": "sn_stem_odd_number",
+    "locale": "de",
+    "rank": 1,
+    "text": "ungerade Zahl"
+  },
+  {
+    "id": "tr_sn_stem_prime_number_vi_1",
+    "sense_id": "sn_stem_prime_number",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số nguyên tố"
+  },
+  {
+    "id": "tr_sn_stem_prime_number_es_1",
+    "sense_id": "sn_stem_prime_number",
+    "locale": "es",
+    "rank": 1,
+    "text": "número primo"
+  },
+  {
+    "id": "tr_sn_stem_prime_number_fr_1",
+    "sense_id": "sn_stem_prime_number",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre premier"
+  },
+  {
+    "id": "tr_sn_stem_prime_number_de_1",
+    "sense_id": "sn_stem_prime_number",
+    "locale": "de",
+    "rank": 1,
+    "text": "Primzahl"
+  },
+  {
+    "id": "tr_sn_stem_factor_vi_1",
+    "sense_id": "sn_stem_factor",
+    "locale": "vi",
+    "rank": 1,
+    "text": "ước số"
+  },
+  {
+    "id": "tr_sn_stem_factor_es_1",
+    "sense_id": "sn_stem_factor",
+    "locale": "es",
+    "rank": 1,
+    "text": "factor"
+  },
+  {
+    "id": "tr_sn_stem_factor_es_2",
+    "sense_id": "sn_stem_factor",
+    "locale": "es",
+    "rank": 2,
+    "text": "divisor"
+  },
+  {
+    "id": "tr_sn_stem_factor_fr_1",
+    "sense_id": "sn_stem_factor",
+    "locale": "fr",
+    "rank": 1,
+    "text": "facteur"
+  },
+  {
+    "id": "tr_sn_stem_factor_fr_2",
+    "sense_id": "sn_stem_factor",
+    "locale": "fr",
+    "rank": 2,
+    "text": "diviseur"
+  },
+  {
+    "id": "tr_sn_stem_factor_de_1",
+    "sense_id": "sn_stem_factor",
+    "locale": "de",
+    "rank": 1,
+    "text": "Teiler"
+  },
+  {
+    "id": "tr_sn_stem_multiple_vi_1",
+    "sense_id": "sn_stem_multiple",
+    "locale": "vi",
+    "rank": 1,
+    "text": "bội số"
+  },
+  {
+    "id": "tr_sn_stem_multiple_es_1",
+    "sense_id": "sn_stem_multiple",
+    "locale": "es",
+    "rank": 1,
+    "text": "múltiplo"
+  },
+  {
+    "id": "tr_sn_stem_multiple_fr_1",
+    "sense_id": "sn_stem_multiple",
+    "locale": "fr",
+    "rank": 1,
+    "text": "multiple"
+  },
+  {
+    "id": "tr_sn_stem_multiple_de_1",
+    "sense_id": "sn_stem_multiple",
+    "locale": "de",
+    "rank": 1,
+    "text": "Vielfaches"
+  },
+  {
+    "id": "tr_sn_stem_add_vi_1",
+    "sense_id": "sn_stem_add",
+    "locale": "vi",
+    "rank": 1,
+    "text": "cộng"
+  },
+  {
+    "id": "tr_sn_stem_add_es_1",
+    "sense_id": "sn_stem_add",
+    "locale": "es",
+    "rank": 1,
+    "text": "sumar"
+  },
+  {
+    "id": "tr_sn_stem_add_fr_1",
+    "sense_id": "sn_stem_add",
+    "locale": "fr",
+    "rank": 1,
+    "text": "additionner"
+  },
+  {
+    "id": "tr_sn_stem_add_de_1",
+    "sense_id": "sn_stem_add",
+    "locale": "de",
+    "rank": 1,
+    "text": "addieren"
+  },
+  {
+    "id": "tr_sn_stem_subtract_vi_1",
+    "sense_id": "sn_stem_subtract",
+    "locale": "vi",
+    "rank": 1,
+    "text": "trừ"
+  },
+  {
+    "id": "tr_sn_stem_subtract_es_1",
+    "sense_id": "sn_stem_subtract",
+    "locale": "es",
+    "rank": 1,
+    "text": "restar"
+  },
+  {
+    "id": "tr_sn_stem_subtract_fr_1",
+    "sense_id": "sn_stem_subtract",
+    "locale": "fr",
+    "rank": 1,
+    "text": "soustraire"
+  },
+  {
+    "id": "tr_sn_stem_subtract_de_1",
+    "sense_id": "sn_stem_subtract",
+    "locale": "de",
+    "rank": 1,
+    "text": "subtrahieren"
+  },
+  {
+    "id": "tr_sn_stem_multiply_vi_1",
+    "sense_id": "sn_stem_multiply",
+    "locale": "vi",
+    "rank": 1,
+    "text": "nhân"
+  },
+  {
+    "id": "tr_sn_stem_multiply_es_1",
+    "sense_id": "sn_stem_multiply",
+    "locale": "es",
+    "rank": 1,
+    "text": "multiplicar"
+  },
+  {
+    "id": "tr_sn_stem_multiply_fr_1",
+    "sense_id": "sn_stem_multiply",
+    "locale": "fr",
+    "rank": 1,
+    "text": "multiplier"
+  },
+  {
+    "id": "tr_sn_stem_multiply_de_1",
+    "sense_id": "sn_stem_multiply",
+    "locale": "de",
+    "rank": 1,
+    "text": "multiplizieren"
+  },
+  {
+    "id": "tr_sn_stem_divide_vi_1",
+    "sense_id": "sn_stem_divide",
+    "locale": "vi",
+    "rank": 1,
+    "text": "chia"
+  },
+  {
+    "id": "tr_sn_stem_divide_es_1",
+    "sense_id": "sn_stem_divide",
+    "locale": "es",
+    "rank": 1,
+    "text": "dividir"
+  },
+  {
+    "id": "tr_sn_stem_divide_fr_1",
+    "sense_id": "sn_stem_divide",
+    "locale": "fr",
+    "rank": 1,
+    "text": "diviser"
+  },
+  {
+    "id": "tr_sn_stem_divide_de_1",
+    "sense_id": "sn_stem_divide",
+    "locale": "de",
+    "rank": 1,
+    "text": "dividieren"
+  },
+  {
+    "id": "tr_sn_stem_sum_vi_1",
+    "sense_id": "sn_stem_sum",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tổng"
+  },
+  {
+    "id": "tr_sn_stem_sum_es_1",
+    "sense_id": "sn_stem_sum",
+    "locale": "es",
+    "rank": 1,
+    "text": "suma"
+  },
+  {
+    "id": "tr_sn_stem_sum_es_2",
+    "sense_id": "sn_stem_sum",
+    "locale": "es",
+    "rank": 2,
+    "text": "resultado de una suma"
+  },
+  {
+    "id": "tr_sn_stem_sum_fr_1",
+    "sense_id": "sn_stem_sum",
+    "locale": "fr",
+    "rank": 1,
+    "text": "somme"
+  },
+  {
+    "id": "tr_sn_stem_sum_de_1",
+    "sense_id": "sn_stem_sum",
+    "locale": "de",
+    "rank": 1,
+    "text": "Summe"
+  },
+  {
+    "id": "tr_sn_stem_difference_vi_1",
+    "sense_id": "sn_stem_difference",
+    "locale": "vi",
+    "rank": 1,
+    "text": "hiệu"
+  },
+  {
+    "id": "tr_sn_stem_difference_vi_2",
+    "sense_id": "sn_stem_difference",
+    "locale": "vi",
+    "rank": 2,
+    "text": "chênh lệch"
+  },
+  {
+    "id": "tr_sn_stem_difference_es_1",
+    "sense_id": "sn_stem_difference",
+    "locale": "es",
+    "rank": 1,
+    "text": "diferencia"
+  },
+  {
+    "id": "tr_sn_stem_difference_fr_1",
+    "sense_id": "sn_stem_difference",
+    "locale": "fr",
+    "rank": 1,
+    "text": "différence"
+  },
+  {
+    "id": "tr_sn_stem_difference_de_1",
+    "sense_id": "sn_stem_difference",
+    "locale": "de",
+    "rank": 1,
+    "text": "Differenz"
+  },
+  {
+    "id": "tr_sn_stem_product_vi_1",
+    "sense_id": "sn_stem_product",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tích"
+  },
+  {
+    "id": "tr_sn_stem_product_es_1",
+    "sense_id": "sn_stem_product",
+    "locale": "es",
+    "rank": 1,
+    "text": "producto"
+  },
+  {
+    "id": "tr_sn_stem_product_fr_1",
+    "sense_id": "sn_stem_product",
+    "locale": "fr",
+    "rank": 1,
+    "text": "produit"
+  },
+  {
+    "id": "tr_sn_stem_product_de_1",
+    "sense_id": "sn_stem_product",
+    "locale": "de",
+    "rank": 1,
+    "text": "Produkt"
+  },
+  {
+    "id": "tr_sn_stem_quotient_vi_1",
+    "sense_id": "sn_stem_quotient",
+    "locale": "vi",
+    "rank": 1,
+    "text": "thương"
+  },
+  {
+    "id": "tr_sn_stem_quotient_es_1",
+    "sense_id": "sn_stem_quotient",
+    "locale": "es",
+    "rank": 1,
+    "text": "cociente"
+  },
+  {
+    "id": "tr_sn_stem_quotient_fr_1",
+    "sense_id": "sn_stem_quotient",
+    "locale": "fr",
+    "rank": 1,
+    "text": "quotient"
+  },
+  {
+    "id": "tr_sn_stem_quotient_de_1",
+    "sense_id": "sn_stem_quotient",
+    "locale": "de",
+    "rank": 1,
+    "text": "Quotient"
+  },
+  {
+    "id": "tr_sn_stem_remainder_vi_1",
+    "sense_id": "sn_stem_remainder",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số dư"
+  },
+  {
+    "id": "tr_sn_stem_remainder_es_1",
+    "sense_id": "sn_stem_remainder",
+    "locale": "es",
+    "rank": 1,
+    "text": "resto"
+  },
+  {
+    "id": "tr_sn_stem_remainder_es_2",
+    "sense_id": "sn_stem_remainder",
+    "locale": "es",
+    "rank": 2,
+    "text": "residuo"
+  },
+  {
+    "id": "tr_sn_stem_remainder_fr_1",
+    "sense_id": "sn_stem_remainder",
+    "locale": "fr",
+    "rank": 1,
+    "text": "reste"
+  },
+  {
+    "id": "tr_sn_stem_remainder_de_1",
+    "sense_id": "sn_stem_remainder",
+    "locale": "de",
+    "rank": 1,
+    "text": "Rest"
+  },
+  {
+    "id": "tr_sn_stem_fraction_vi_1",
+    "sense_id": "sn_stem_fraction",
+    "locale": "vi",
+    "rank": 1,
+    "text": "phân số"
+  },
+  {
+    "id": "tr_sn_stem_fraction_es_1",
+    "sense_id": "sn_stem_fraction",
+    "locale": "es",
+    "rank": 1,
+    "text": "fracción"
+  },
+  {
+    "id": "tr_sn_stem_fraction_fr_1",
+    "sense_id": "sn_stem_fraction",
+    "locale": "fr",
+    "rank": 1,
+    "text": "fraction"
+  },
+  {
+    "id": "tr_sn_stem_fraction_de_1",
+    "sense_id": "sn_stem_fraction",
+    "locale": "de",
+    "rank": 1,
+    "text": "Bruch"
+  },
+  {
+    "id": "tr_sn_stem_numerator_vi_1",
+    "sense_id": "sn_stem_numerator",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tử số"
+  },
+  {
+    "id": "tr_sn_stem_numerator_es_1",
+    "sense_id": "sn_stem_numerator",
+    "locale": "es",
+    "rank": 1,
+    "text": "numerador"
+  },
+  {
+    "id": "tr_sn_stem_numerator_fr_1",
+    "sense_id": "sn_stem_numerator",
+    "locale": "fr",
+    "rank": 1,
+    "text": "numérateur"
+  },
+  {
+    "id": "tr_sn_stem_numerator_de_1",
+    "sense_id": "sn_stem_numerator",
+    "locale": "de",
+    "rank": 1,
+    "text": "Zähler"
+  },
+  {
+    "id": "tr_sn_stem_denominator_vi_1",
+    "sense_id": "sn_stem_denominator",
+    "locale": "vi",
+    "rank": 1,
+    "text": "mẫu số"
+  },
+  {
+    "id": "tr_sn_stem_denominator_es_1",
+    "sense_id": "sn_stem_denominator",
+    "locale": "es",
+    "rank": 1,
+    "text": "denominador"
+  },
+  {
+    "id": "tr_sn_stem_denominator_fr_1",
+    "sense_id": "sn_stem_denominator",
+    "locale": "fr",
+    "rank": 1,
+    "text": "dénominateur"
+  },
+  {
+    "id": "tr_sn_stem_denominator_de_1",
+    "sense_id": "sn_stem_denominator",
+    "locale": "de",
+    "rank": 1,
+    "text": "Nenner"
+  },
+  {
+    "id": "tr_sn_stem_decimal_point_vi_1",
+    "sense_id": "sn_stem_decimal_point",
+    "locale": "vi",
+    "rank": 1,
+    "text": "dấu chấm thập phân"
+  },
+  {
+    "id": "tr_sn_stem_decimal_point_es_1",
+    "sense_id": "sn_stem_decimal_point",
+    "locale": "es",
+    "rank": 1,
+    "text": "punto decimal"
+  },
+  {
+    "id": "tr_sn_stem_decimal_point_fr_1",
+    "sense_id": "sn_stem_decimal_point",
+    "locale": "fr",
+    "rank": 1,
+    "text": "point décimal"
+  },
+  {
+    "id": "tr_sn_stem_decimal_point_de_1",
+    "sense_id": "sn_stem_decimal_point",
+    "locale": "de",
+    "rank": 1,
+    "text": "Dezimalpunkt"
+  },
+  {
+    "id": "tr_sn_stem_percentage_vi_1",
+    "sense_id": "sn_stem_percentage",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tỷ lệ phần trăm"
+  },
+  {
+    "id": "tr_sn_stem_percentage_es_1",
+    "sense_id": "sn_stem_percentage",
+    "locale": "es",
+    "rank": 1,
+    "text": "porcentaje"
+  },
+  {
+    "id": "tr_sn_stem_percentage_fr_1",
+    "sense_id": "sn_stem_percentage",
+    "locale": "fr",
+    "rank": 1,
+    "text": "pourcentage"
+  },
+  {
+    "id": "tr_sn_stem_percentage_de_1",
+    "sense_id": "sn_stem_percentage",
+    "locale": "de",
+    "rank": 1,
+    "text": "Prozentsatz"
+  },
+  {
+    "id": "tr_sn_stem_ratio_vi_1",
+    "sense_id": "sn_stem_ratio",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tỷ số"
+  },
+  {
+    "id": "tr_sn_stem_ratio_vi_2",
+    "sense_id": "sn_stem_ratio",
+    "locale": "vi",
+    "rank": 2,
+    "text": "tỷ lệ"
+  },
+  {
+    "id": "tr_sn_stem_ratio_es_1",
+    "sense_id": "sn_stem_ratio",
+    "locale": "es",
+    "rank": 1,
+    "text": "razón"
+  },
+  {
+    "id": "tr_sn_stem_ratio_es_2",
+    "sense_id": "sn_stem_ratio",
+    "locale": "es",
+    "rank": 2,
+    "text": "proporción"
+  },
+  {
+    "id": "tr_sn_stem_ratio_fr_1",
+    "sense_id": "sn_stem_ratio",
+    "locale": "fr",
+    "rank": 1,
+    "text": "rapport"
+  },
+  {
+    "id": "tr_sn_stem_ratio_de_1",
+    "sense_id": "sn_stem_ratio",
+    "locale": "de",
+    "rank": 1,
+    "text": "Verhältnis"
+  },
+  {
+    "id": "tr_sn_stem_round_off_vi_1",
+    "sense_id": "sn_stem_round_off",
+    "locale": "vi",
+    "rank": 1,
+    "text": "làm tròn"
+  },
+  {
+    "id": "tr_sn_stem_round_off_es_1",
+    "sense_id": "sn_stem_round_off",
+    "locale": "es",
+    "rank": 1,
+    "text": "redondear"
+  },
+  {
+    "id": "tr_sn_stem_round_off_fr_1",
+    "sense_id": "sn_stem_round_off",
+    "locale": "fr",
+    "rank": 1,
+    "text": "arrondir"
+  },
+  {
+    "id": "tr_sn_stem_round_off_de_1",
+    "sense_id": "sn_stem_round_off",
+    "locale": "de",
+    "rank": 1,
+    "text": "runden"
+  },
+  {
+    "id": "tr_sn_stem_equation_vi_1",
+    "sense_id": "sn_stem_equation",
+    "locale": "vi",
+    "rank": 1,
+    "text": "phương trình"
+  },
+  {
+    "id": "tr_sn_stem_equation_vi_2",
+    "sense_id": "sn_stem_equation",
+    "locale": "vi",
+    "rank": 2,
+    "text": "đẳng thức"
+  },
+  {
+    "id": "tr_sn_stem_equation_es_1",
+    "sense_id": "sn_stem_equation",
+    "locale": "es",
+    "rank": 1,
+    "text": "ecuación"
+  },
+  {
+    "id": "tr_sn_stem_equation_fr_1",
+    "sense_id": "sn_stem_equation",
+    "locale": "fr",
+    "rank": 1,
+    "text": "équation"
+  },
+  {
+    "id": "tr_sn_stem_equation_de_1",
+    "sense_id": "sn_stem_equation",
+    "locale": "de",
+    "rank": 1,
+    "text": "Gleichung"
+  },
+  {
+    "id": "tr_sn_stem_exponent_vi_1",
+    "sense_id": "sn_stem_exponent",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số mũ"
+  },
+  {
+    "id": "tr_sn_stem_exponent_es_1",
+    "sense_id": "sn_stem_exponent",
+    "locale": "es",
+    "rank": 1,
+    "text": "exponente"
+  },
+  {
+    "id": "tr_sn_stem_exponent_fr_1",
+    "sense_id": "sn_stem_exponent",
+    "locale": "fr",
+    "rank": 1,
+    "text": "exposant"
+  },
+  {
+    "id": "tr_sn_stem_exponent_de_1",
+    "sense_id": "sn_stem_exponent",
+    "locale": "de",
+    "rank": 1,
+    "text": "Exponent"
+  },
+  {
+    "id": "tr_sn_stem_square_root_vi_1",
+    "sense_id": "sn_stem_square_root",
+    "locale": "vi",
+    "rank": 1,
+    "text": "căn bậc hai"
+  },
+  {
+    "id": "tr_sn_stem_square_root_es_1",
+    "sense_id": "sn_stem_square_root",
+    "locale": "es",
+    "rank": 1,
+    "text": "raíz cuadrada"
+  },
+  {
+    "id": "tr_sn_stem_square_root_fr_1",
+    "sense_id": "sn_stem_square_root",
+    "locale": "fr",
+    "rank": 1,
+    "text": "racine carrée"
+  },
+  {
+    "id": "tr_sn_stem_square_root_de_1",
+    "sense_id": "sn_stem_square_root",
+    "locale": "de",
+    "rank": 1,
+    "text": "Quadratwurzel"
+  },
+  {
+    "id": "tr_sn_stem_calendar_vi_1",
+    "sense_id": "sn_stem_calendar",
+    "locale": "vi",
+    "rank": 1,
+    "text": "lịch"
+  },
+  {
+    "id": "tr_sn_stem_calendar_es_1",
+    "sense_id": "sn_stem_calendar",
+    "locale": "es",
+    "rank": 1,
+    "text": "calendario"
+  },
+  {
+    "id": "tr_sn_stem_calendar_fr_1",
+    "sense_id": "sn_stem_calendar",
+    "locale": "fr",
+    "rank": 1,
+    "text": "calendrier"
+  },
+  {
+    "id": "tr_sn_stem_calendar_de_1",
+    "sense_id": "sn_stem_calendar",
+    "locale": "de",
+    "rank": 1,
+    "text": "Kalender"
+  },
+  {
+    "id": "tr_sn_stem_calendar_date_vi_1",
+    "sense_id": "sn_stem_calendar_date",
+    "locale": "vi",
+    "rank": 1,
+    "text": "ngày cụ thể trên lịch"
+  },
+  {
+    "id": "tr_sn_stem_calendar_date_es_1",
+    "sense_id": "sn_stem_calendar_date",
+    "locale": "es",
+    "rank": 1,
+    "text": "fecha del calendario"
+  },
+  {
+    "id": "tr_sn_stem_calendar_date_fr_1",
+    "sense_id": "sn_stem_calendar_date",
+    "locale": "fr",
+    "rank": 1,
+    "text": "date du calendrier"
+  },
+  {
+    "id": "tr_sn_stem_calendar_date_de_1",
+    "sense_id": "sn_stem_calendar_date",
+    "locale": "de",
+    "rank": 1,
+    "text": "Kalenderdatum"
+  },
+  {
+    "id": "tr_sn_stem_weekday_vi_1",
+    "sense_id": "sn_stem_weekday",
+    "locale": "vi",
+    "rank": 1,
+    "text": "ngày trong tuần từ thứ Hai đến thứ Sáu"
+  },
+  {
+    "id": "tr_sn_stem_weekday_es_1",
+    "sense_id": "sn_stem_weekday",
+    "locale": "es",
+    "rank": 1,
+    "text": "día laborable de lunes a viernes"
+  },
+  {
+    "id": "tr_sn_stem_weekday_fr_1",
+    "sense_id": "sn_stem_weekday",
+    "locale": "fr",
+    "rank": 1,
+    "text": "jour de semaine du lundi au vendredi"
+  },
+  {
+    "id": "tr_sn_stem_weekday_de_1",
+    "sense_id": "sn_stem_weekday",
+    "locale": "de",
+    "rank": 1,
+    "text": "Wochentag von Montag bis Freitag"
+  },
+  {
+    "id": "tr_sn_stem_fortnight_vi_1",
+    "sense_id": "sn_stem_fortnight",
+    "locale": "vi",
+    "rank": 1,
+    "text": "hai tuần"
+  },
+  {
+    "id": "tr_sn_stem_fortnight_vi_2",
+    "sense_id": "sn_stem_fortnight",
+    "locale": "vi",
+    "rank": 2,
+    "text": "mười bốn ngày"
+  },
+  {
+    "id": "tr_sn_stem_fortnight_es_1",
+    "sense_id": "sn_stem_fortnight",
+    "locale": "es",
+    "rank": 1,
+    "text": "quincena de catorce días"
+  },
+  {
+    "id": "tr_sn_stem_fortnight_es_2",
+    "sense_id": "sn_stem_fortnight",
+    "locale": "es",
+    "rank": 2,
+    "text": "dos semanas"
+  },
+  {
+    "id": "tr_sn_stem_fortnight_fr_1",
+    "sense_id": "sn_stem_fortnight",
+    "locale": "fr",
+    "rank": 1,
+    "text": "quinzaine de deux semaines"
+  },
+  {
+    "id": "tr_sn_stem_fortnight_de_1",
+    "sense_id": "sn_stem_fortnight",
+    "locale": "de",
+    "rank": 1,
+    "text": "Zeitraum von zwei Wochen"
+  },
+  {
+    "id": "tr_sn_stem_quarter_vi_1",
+    "sense_id": "sn_stem_quarter",
+    "locale": "vi",
+    "rank": 1,
+    "text": "quý"
+  },
+  {
+    "id": "tr_sn_stem_quarter_es_1",
+    "sense_id": "sn_stem_quarter",
+    "locale": "es",
+    "rank": 1,
+    "text": "trimestre"
+  },
+  {
+    "id": "tr_sn_stem_quarter_fr_1",
+    "sense_id": "sn_stem_quarter",
+    "locale": "fr",
+    "rank": 1,
+    "text": "trimestre"
+  },
+  {
+    "id": "tr_sn_stem_quarter_de_1",
+    "sense_id": "sn_stem_quarter",
+    "locale": "de",
+    "rank": 1,
+    "text": "Quartal"
+  },
+  {
+    "id": "tr_sn_stem_leap_year_vi_1",
+    "sense_id": "sn_stem_leap_year",
+    "locale": "vi",
+    "rank": 1,
+    "text": "năm nhuận dương lịch"
+  },
+  {
+    "id": "tr_sn_stem_leap_year_es_1",
+    "sense_id": "sn_stem_leap_year",
+    "locale": "es",
+    "rank": 1,
+    "text": "año bisiesto"
+  },
+  {
+    "id": "tr_sn_stem_leap_year_fr_1",
+    "sense_id": "sn_stem_leap_year",
+    "locale": "fr",
+    "rank": 1,
+    "text": "année bissextile"
+  },
+  {
+    "id": "tr_sn_stem_leap_year_de_1",
+    "sense_id": "sn_stem_leap_year",
+    "locale": "de",
+    "rank": 1,
+    "text": "Schaltjahr"
+  },
+  {
+    "id": "tr_sn_stem_leap_day_vi_1",
+    "sense_id": "sn_stem_leap_day",
+    "locale": "vi",
+    "rank": 1,
+    "text": "ngày nhuận 29 tháng Hai"
+  },
+  {
+    "id": "tr_sn_stem_leap_day_es_1",
+    "sense_id": "sn_stem_leap_day",
+    "locale": "es",
+    "rank": 1,
+    "text": "día bisiesto"
+  },
+  {
+    "id": "tr_sn_stem_leap_day_fr_1",
+    "sense_id": "sn_stem_leap_day",
+    "locale": "fr",
+    "rank": 1,
+    "text": "jour intercalaire du 29 février"
+  },
+  {
+    "id": "tr_sn_stem_leap_day_de_1",
+    "sense_id": "sn_stem_leap_day",
+    "locale": "de",
+    "rank": 1,
+    "text": "Schalttag"
+  },
+  {
+    "id": "tr_sn_stem_decade_vi_1",
+    "sense_id": "sn_stem_decade",
+    "locale": "vi",
+    "rank": 1,
+    "text": "thập kỷ"
+  },
+  {
+    "id": "tr_sn_stem_decade_es_1",
+    "sense_id": "sn_stem_decade",
+    "locale": "es",
+    "rank": 1,
+    "text": "década"
+  },
+  {
+    "id": "tr_sn_stem_decade_fr_1",
+    "sense_id": "sn_stem_decade",
+    "locale": "fr",
+    "rank": 1,
+    "text": "décennie"
+  },
+  {
+    "id": "tr_sn_stem_decade_de_1",
+    "sense_id": "sn_stem_decade",
+    "locale": "de",
+    "rank": 1,
+    "text": "Jahrzehnt"
+  },
+  {
+    "id": "tr_sn_stem_century_vi_1",
+    "sense_id": "sn_stem_century",
+    "locale": "vi",
+    "rank": 1,
+    "text": "thế kỷ"
+  },
+  {
+    "id": "tr_sn_stem_century_es_1",
+    "sense_id": "sn_stem_century",
+    "locale": "es",
+    "rank": 1,
+    "text": "siglo"
+  },
+  {
+    "id": "tr_sn_stem_century_fr_1",
+    "sense_id": "sn_stem_century",
+    "locale": "fr",
+    "rank": 1,
+    "text": "siècle"
+  },
+  {
+    "id": "tr_sn_stem_century_de_1",
+    "sense_id": "sn_stem_century",
+    "locale": "de",
+    "rank": 1,
+    "text": "Jahrhundert"
+  },
+  {
+    "id": "tr_sn_stem_millennium_vi_1",
+    "sense_id": "sn_stem_millennium",
+    "locale": "vi",
+    "rank": 1,
+    "text": "thiên niên kỷ"
+  },
+  {
+    "id": "tr_sn_stem_millennium_es_1",
+    "sense_id": "sn_stem_millennium",
+    "locale": "es",
+    "rank": 1,
+    "text": "milenio"
+  },
+  {
+    "id": "tr_sn_stem_millennium_fr_1",
+    "sense_id": "sn_stem_millennium",
+    "locale": "fr",
+    "rank": 1,
+    "text": "millénaire"
+  },
+  {
+    "id": "tr_sn_stem_millennium_de_1",
+    "sense_id": "sn_stem_millennium",
+    "locale": "de",
+    "rank": 1,
+    "text": "Jahrtausend"
+  },
+  {
+    "id": "tr_sn_stem_gregorian_calendar_vi_1",
+    "sense_id": "sn_stem_gregorian_calendar",
+    "locale": "vi",
+    "rank": 1,
+    "text": "lịch Gregory"
+  },
+  {
+    "id": "tr_sn_stem_gregorian_calendar_vi_2",
+    "sense_id": "sn_stem_gregorian_calendar",
+    "locale": "vi",
+    "rank": 2,
+    "text": "dương lịch hiện hành"
+  },
+  {
+    "id": "tr_sn_stem_gregorian_calendar_es_1",
+    "sense_id": "sn_stem_gregorian_calendar",
+    "locale": "es",
+    "rank": 1,
+    "text": "calendario gregoriano"
+  },
+  {
+    "id": "tr_sn_stem_gregorian_calendar_fr_1",
+    "sense_id": "sn_stem_gregorian_calendar",
+    "locale": "fr",
+    "rank": 1,
+    "text": "calendrier grégorien"
+  },
+  {
+    "id": "tr_sn_stem_gregorian_calendar_de_1",
+    "sense_id": "sn_stem_gregorian_calendar",
+    "locale": "de",
+    "rank": 1,
+    "text": "gregorianischer Kalender"
+  },
+  {
+    "id": "tr_sn_stem_lunar_calendar_vi_1",
+    "sense_id": "sn_stem_lunar_calendar",
+    "locale": "vi",
+    "rank": 1,
+    "text": "lịch âm"
+  },
+  {
+    "id": "tr_sn_stem_lunar_calendar_vi_2",
+    "sense_id": "sn_stem_lunar_calendar",
+    "locale": "vi",
+    "rank": 2,
+    "text": "âm lịch"
+  },
+  {
+    "id": "tr_sn_stem_lunar_calendar_es_1",
+    "sense_id": "sn_stem_lunar_calendar",
+    "locale": "es",
+    "rank": 1,
+    "text": "calendario lunar"
+  },
+  {
+    "id": "tr_sn_stem_lunar_calendar_fr_1",
+    "sense_id": "sn_stem_lunar_calendar",
+    "locale": "fr",
+    "rank": 1,
+    "text": "calendrier lunaire"
+  },
+  {
+    "id": "tr_sn_stem_lunar_calendar_de_1",
+    "sense_id": "sn_stem_lunar_calendar",
+    "locale": "de",
+    "rank": 1,
+    "text": "Mondkalender"
+  },
+  {
+    "id": "tr_sn_stem_time_zone_vi_1",
+    "sense_id": "sn_stem_time_zone",
+    "locale": "vi",
+    "rank": 1,
+    "text": "múi giờ"
+  },
+  {
+    "id": "tr_sn_stem_time_zone_es_1",
+    "sense_id": "sn_stem_time_zone",
+    "locale": "es",
+    "rank": 1,
+    "text": "huso horario"
+  },
+  {
+    "id": "tr_sn_stem_time_zone_es_2",
+    "sense_id": "sn_stem_time_zone",
+    "locale": "es",
+    "rank": 2,
+    "text": "zona horaria"
+  },
+  {
+    "id": "tr_sn_stem_time_zone_fr_1",
+    "sense_id": "sn_stem_time_zone",
+    "locale": "fr",
+    "rank": 1,
+    "text": "fuseau horaire"
+  },
+  {
+    "id": "tr_sn_stem_time_zone_de_1",
+    "sense_id": "sn_stem_time_zone",
+    "locale": "de",
+    "rank": 1,
+    "text": "Zeitzone"
+  },
+  {
+    "id": "tr_sn_stem_ordinal_number_vi_1",
+    "sense_id": "sn_stem_ordinal_number",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số thứ tự"
+  },
+  {
+    "id": "tr_sn_stem_ordinal_number_es_1",
+    "sense_id": "sn_stem_ordinal_number",
+    "locale": "es",
+    "rank": 1,
+    "text": "número ordinal"
+  },
+  {
+    "id": "tr_sn_stem_ordinal_number_fr_1",
+    "sense_id": "sn_stem_ordinal_number",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre ordinal"
+  },
+  {
+    "id": "tr_sn_stem_ordinal_number_de_1",
+    "sense_id": "sn_stem_ordinal_number",
+    "locale": "de",
+    "rank": 1,
+    "text": "Ordinalzahl"
+  },
+  {
+    "id": "tr_sn_stem_ordinal_number_de_2",
+    "sense_id": "sn_stem_ordinal_number",
+    "locale": "de",
+    "rank": 2,
+    "text": "Ordnungszahl"
+  },
+  {
+    "id": "tr_sn_stem_date_format_vi_1",
+    "sense_id": "sn_stem_date_format",
+    "locale": "vi",
+    "rank": 1,
+    "text": "định dạng ngày tháng"
+  },
+  {
+    "id": "tr_sn_stem_date_format_es_1",
+    "sense_id": "sn_stem_date_format",
+    "locale": "es",
+    "rank": 1,
+    "text": "formato de fecha"
+  },
+  {
+    "id": "tr_sn_stem_date_format_fr_1",
+    "sense_id": "sn_stem_date_format",
+    "locale": "fr",
+    "rank": 1,
+    "text": "format de date"
+  },
+  {
+    "id": "tr_sn_stem_date_format_de_1",
+    "sense_id": "sn_stem_date_format",
+    "locale": "de",
+    "rank": 1,
+    "text": "Datumsformat"
+  },
+  {
+    "id": "tr_sn_stem_distance_vi_1",
+    "sense_id": "sn_stem_distance",
+    "locale": "vi",
+    "rank": 1,
+    "text": "khoảng cách"
+  },
+  {
+    "id": "tr_sn_stem_distance_es_1",
+    "sense_id": "sn_stem_distance",
+    "locale": "es",
+    "rank": 1,
+    "text": "distancia"
+  },
+  {
+    "id": "tr_sn_stem_distance_fr_1",
+    "sense_id": "sn_stem_distance",
+    "locale": "fr",
+    "rank": 1,
+    "text": "distance"
+  },
+  {
+    "id": "tr_sn_stem_distance_de_1",
+    "sense_id": "sn_stem_distance",
+    "locale": "de",
+    "rank": 1,
+    "text": "Entfernung"
+  },
+  {
+    "id": "tr_sn_stem_distance_de_2",
+    "sense_id": "sn_stem_distance",
+    "locale": "de",
+    "rank": 2,
+    "text": "Abstand"
+  },
+  {
+    "id": "tr_sn_stem_length_vi_1",
+    "sense_id": "sn_stem_length",
+    "locale": "vi",
+    "rank": 1,
+    "text": "chiều dài"
+  },
+  {
+    "id": "tr_sn_stem_length_vi_2",
+    "sense_id": "sn_stem_length",
+    "locale": "vi",
+    "rank": 2,
+    "text": "độ dài"
+  },
+  {
+    "id": "tr_sn_stem_length_es_1",
+    "sense_id": "sn_stem_length",
+    "locale": "es",
+    "rank": 1,
+    "text": "longitud"
+  },
+  {
+    "id": "tr_sn_stem_length_fr_1",
+    "sense_id": "sn_stem_length",
+    "locale": "fr",
+    "rank": 1,
+    "text": "longueur"
+  },
+  {
+    "id": "tr_sn_stem_length_de_1",
+    "sense_id": "sn_stem_length",
+    "locale": "de",
+    "rank": 1,
+    "text": "Länge"
+  },
+  {
+    "id": "tr_sn_stem_width_vi_1",
+    "sense_id": "sn_stem_width",
+    "locale": "vi",
+    "rank": 1,
+    "text": "chiều rộng"
+  },
+  {
+    "id": "tr_sn_stem_width_es_1",
+    "sense_id": "sn_stem_width",
+    "locale": "es",
+    "rank": 1,
+    "text": "anchura"
+  },
+  {
+    "id": "tr_sn_stem_width_es_2",
+    "sense_id": "sn_stem_width",
+    "locale": "es",
+    "rank": 2,
+    "text": "ancho"
+  },
+  {
+    "id": "tr_sn_stem_width_fr_1",
+    "sense_id": "sn_stem_width",
+    "locale": "fr",
+    "rank": 1,
+    "text": "largeur"
+  },
+  {
+    "id": "tr_sn_stem_width_de_1",
+    "sense_id": "sn_stem_width",
+    "locale": "de",
+    "rank": 1,
+    "text": "Breite"
+  },
+  {
+    "id": "tr_sn_stem_height_vi_1",
+    "sense_id": "sn_stem_height",
+    "locale": "vi",
+    "rank": 1,
+    "text": "chiều cao"
+  },
+  {
+    "id": "tr_sn_stem_height_es_1",
+    "sense_id": "sn_stem_height",
+    "locale": "es",
+    "rank": 1,
+    "text": "altura"
+  },
+  {
+    "id": "tr_sn_stem_height_fr_1",
+    "sense_id": "sn_stem_height",
+    "locale": "fr",
+    "rank": 1,
+    "text": "hauteur"
+  },
+  {
+    "id": "tr_sn_stem_height_de_1",
+    "sense_id": "sn_stem_height",
+    "locale": "de",
+    "rank": 1,
+    "text": "Höhe"
+  },
+  {
+    "id": "tr_sn_stem_depth_vi_1",
+    "sense_id": "sn_stem_depth",
+    "locale": "vi",
+    "rank": 1,
+    "text": "độ sâu"
+  },
+  {
+    "id": "tr_sn_stem_depth_vi_2",
+    "sense_id": "sn_stem_depth",
+    "locale": "vi",
+    "rank": 2,
+    "text": "chiều sâu"
+  },
+  {
+    "id": "tr_sn_stem_depth_es_1",
+    "sense_id": "sn_stem_depth",
+    "locale": "es",
+    "rank": 1,
+    "text": "profundidad"
+  },
+  {
+    "id": "tr_sn_stem_depth_fr_1",
+    "sense_id": "sn_stem_depth",
+    "locale": "fr",
+    "rank": 1,
+    "text": "profondeur"
+  },
+  {
+    "id": "tr_sn_stem_depth_de_1",
+    "sense_id": "sn_stem_depth",
+    "locale": "de",
+    "rank": 1,
+    "text": "Tiefe"
+  },
+  {
+    "id": "tr_sn_stem_meter_vi_1",
+    "sense_id": "sn_stem_meter",
+    "locale": "vi",
+    "rank": 1,
+    "text": "mét"
+  },
+  {
+    "id": "tr_sn_stem_meter_es_1",
+    "sense_id": "sn_stem_meter",
+    "locale": "es",
+    "rank": 1,
+    "text": "metro"
+  },
+  {
+    "id": "tr_sn_stem_meter_fr_1",
+    "sense_id": "sn_stem_meter",
+    "locale": "fr",
+    "rank": 1,
+    "text": "mètre"
+  },
+  {
+    "id": "tr_sn_stem_meter_de_1",
+    "sense_id": "sn_stem_meter",
+    "locale": "de",
+    "rank": 1,
+    "text": "Meter"
+  },
+  {
+    "id": "tr_sn_stem_centimeter_vi_1",
+    "sense_id": "sn_stem_centimeter",
+    "locale": "vi",
+    "rank": 1,
+    "text": "xentimét"
+  },
+  {
+    "id": "tr_sn_stem_centimeter_es_1",
+    "sense_id": "sn_stem_centimeter",
+    "locale": "es",
+    "rank": 1,
+    "text": "centímetro"
+  },
+  {
+    "id": "tr_sn_stem_centimeter_fr_1",
+    "sense_id": "sn_stem_centimeter",
+    "locale": "fr",
+    "rank": 1,
+    "text": "centimètre"
+  },
+  {
+    "id": "tr_sn_stem_centimeter_de_1",
+    "sense_id": "sn_stem_centimeter",
+    "locale": "de",
+    "rank": 1,
+    "text": "Zentimeter"
+  },
+  {
+    "id": "tr_sn_stem_millimeter_vi_1",
+    "sense_id": "sn_stem_millimeter",
+    "locale": "vi",
+    "rank": 1,
+    "text": "milimét"
+  },
+  {
+    "id": "tr_sn_stem_millimeter_es_1",
+    "sense_id": "sn_stem_millimeter",
+    "locale": "es",
+    "rank": 1,
+    "text": "milímetro"
+  },
+  {
+    "id": "tr_sn_stem_millimeter_fr_1",
+    "sense_id": "sn_stem_millimeter",
+    "locale": "fr",
+    "rank": 1,
+    "text": "millimètre"
+  },
+  {
+    "id": "tr_sn_stem_millimeter_de_1",
+    "sense_id": "sn_stem_millimeter",
+    "locale": "de",
+    "rank": 1,
+    "text": "Millimeter"
+  },
+  {
+    "id": "tr_sn_stem_kilometer_vi_1",
+    "sense_id": "sn_stem_kilometer",
+    "locale": "vi",
+    "rank": 1,
+    "text": "kilômét"
+  },
+  {
+    "id": "tr_sn_stem_kilometer_es_1",
+    "sense_id": "sn_stem_kilometer",
+    "locale": "es",
+    "rank": 1,
+    "text": "kilómetro"
+  },
+  {
+    "id": "tr_sn_stem_kilometer_fr_1",
+    "sense_id": "sn_stem_kilometer",
+    "locale": "fr",
+    "rank": 1,
+    "text": "kilomètre"
+  },
+  {
+    "id": "tr_sn_stem_kilometer_de_1",
+    "sense_id": "sn_stem_kilometer",
+    "locale": "de",
+    "rank": 1,
+    "text": "Kilometer"
+  },
+  {
+    "id": "tr_sn_stem_mile_vi_1",
+    "sense_id": "sn_stem_mile",
+    "locale": "vi",
+    "rank": 1,
+    "text": "dặm Anh"
+  },
+  {
+    "id": "tr_sn_stem_mile_vi_2",
+    "sense_id": "sn_stem_mile",
+    "locale": "vi",
+    "rank": 2,
+    "text": "khoảng 1,609 km"
+  },
+  {
+    "id": "tr_sn_stem_mile_es_1",
+    "sense_id": "sn_stem_mile",
+    "locale": "es",
+    "rank": 1,
+    "text": "milla terrestre"
+  },
+  {
+    "id": "tr_sn_stem_mile_fr_1",
+    "sense_id": "sn_stem_mile",
+    "locale": "fr",
+    "rank": 1,
+    "text": "mille terrestre"
+  },
+  {
+    "id": "tr_sn_stem_mile_de_1",
+    "sense_id": "sn_stem_mile",
+    "locale": "de",
+    "rank": 1,
+    "text": "Landmeile"
+  },
+  {
+    "id": "tr_sn_stem_inch_vi_1",
+    "sense_id": "sn_stem_inch",
+    "locale": "vi",
+    "rank": 1,
+    "text": "inch"
+  },
+  {
+    "id": "tr_sn_stem_inch_vi_2",
+    "sense_id": "sn_stem_inch",
+    "locale": "vi",
+    "rank": 2,
+    "text": "in-sơ"
+  },
+  {
+    "id": "tr_sn_stem_inch_es_1",
+    "sense_id": "sn_stem_inch",
+    "locale": "es",
+    "rank": 1,
+    "text": "pulgada"
+  },
+  {
+    "id": "tr_sn_stem_inch_fr_1",
+    "sense_id": "sn_stem_inch",
+    "locale": "fr",
+    "rank": 1,
+    "text": "pouce"
+  },
+  {
+    "id": "tr_sn_stem_inch_de_1",
+    "sense_id": "sn_stem_inch",
+    "locale": "de",
+    "rank": 1,
+    "text": "Zoll"
+  },
+  {
+    "id": "tr_sn_stem_perimeter_vi_1",
+    "sense_id": "sn_stem_perimeter",
+    "locale": "vi",
+    "rank": 1,
+    "text": "chu vi"
+  },
+  {
+    "id": "tr_sn_stem_perimeter_es_1",
+    "sense_id": "sn_stem_perimeter",
+    "locale": "es",
+    "rank": 1,
+    "text": "perímetro"
+  },
+  {
+    "id": "tr_sn_stem_perimeter_fr_1",
+    "sense_id": "sn_stem_perimeter",
+    "locale": "fr",
+    "rank": 1,
+    "text": "périmètre"
+  },
+  {
+    "id": "tr_sn_stem_perimeter_de_1",
+    "sense_id": "sn_stem_perimeter",
+    "locale": "de",
+    "rank": 1,
+    "text": "Umfang"
+  },
+  {
+    "id": "tr_sn_stem_area_vi_1",
+    "sense_id": "sn_stem_area",
+    "locale": "vi",
+    "rank": 1,
+    "text": "diện tích"
+  },
+  {
+    "id": "tr_sn_stem_area_es_1",
+    "sense_id": "sn_stem_area",
+    "locale": "es",
+    "rank": 1,
+    "text": "área"
+  },
+  {
+    "id": "tr_sn_stem_area_es_2",
+    "sense_id": "sn_stem_area",
+    "locale": "es",
+    "rank": 2,
+    "text": "superficie"
+  },
+  {
+    "id": "tr_sn_stem_area_fr_1",
+    "sense_id": "sn_stem_area",
+    "locale": "fr",
+    "rank": 1,
+    "text": "aire"
+  },
+  {
+    "id": "tr_sn_stem_area_fr_2",
+    "sense_id": "sn_stem_area",
+    "locale": "fr",
+    "rank": 2,
+    "text": "superficie"
+  },
+  {
+    "id": "tr_sn_stem_area_de_1",
+    "sense_id": "sn_stem_area",
+    "locale": "de",
+    "rank": 1,
+    "text": "Flächeninhalt"
+  },
+  {
+    "id": "tr_sn_stem_volume_vi_1",
+    "sense_id": "sn_stem_volume",
+    "locale": "vi",
+    "rank": 1,
+    "text": "thể tích"
+  },
+  {
+    "id": "tr_sn_stem_volume_vi_2",
+    "sense_id": "sn_stem_volume",
+    "locale": "vi",
+    "rank": 2,
+    "text": "dung tích"
+  },
+  {
+    "id": "tr_sn_stem_volume_es_1",
+    "sense_id": "sn_stem_volume",
+    "locale": "es",
+    "rank": 1,
+    "text": "volumen"
+  },
+  {
+    "id": "tr_sn_stem_volume_fr_1",
+    "sense_id": "sn_stem_volume",
+    "locale": "fr",
+    "rank": 1,
+    "text": "volume"
+  },
+  {
+    "id": "tr_sn_stem_volume_de_1",
+    "sense_id": "sn_stem_volume",
+    "locale": "de",
+    "rank": 1,
+    "text": "Volumen"
+  },
+  {
+    "id": "tr_sn_stem_scale_vi_1",
+    "sense_id": "sn_stem_scale",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tỷ lệ bản đồ hoặc mô hình"
+  },
+  {
+    "id": "tr_sn_stem_scale_es_1",
+    "sense_id": "sn_stem_scale",
+    "locale": "es",
+    "rank": 1,
+    "text": "escala"
+  },
+  {
+    "id": "tr_sn_stem_scale_fr_1",
+    "sense_id": "sn_stem_scale",
+    "locale": "fr",
+    "rank": 1,
+    "text": "échelle"
+  },
+  {
+    "id": "tr_sn_stem_scale_de_1",
+    "sense_id": "sn_stem_scale",
+    "locale": "de",
+    "rank": 1,
+    "text": "Maßstab"
+  },
+  {
+    "id": "tr_sn_stem_speed_vi_1",
+    "sense_id": "sn_stem_speed",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tốc độ"
+  },
+  {
+    "id": "tr_sn_stem_speed_es_1",
+    "sense_id": "sn_stem_speed",
+    "locale": "es",
+    "rank": 1,
+    "text": "velocidad"
+  },
+  {
+    "id": "tr_sn_stem_speed_es_2",
+    "sense_id": "sn_stem_speed",
+    "locale": "es",
+    "rank": 2,
+    "text": "rapidez"
+  },
+  {
+    "id": "tr_sn_stem_speed_fr_1",
+    "sense_id": "sn_stem_speed",
+    "locale": "fr",
+    "rank": 1,
+    "text": "vitesse"
+  },
+  {
+    "id": "tr_sn_stem_speed_de_1",
+    "sense_id": "sn_stem_speed",
+    "locale": "de",
+    "rank": 1,
+    "text": "Geschwindigkeit"
+  },
+  {
+    "id": "tr_sn_stem_displacement_vi_1",
+    "sense_id": "sn_stem_displacement",
+    "locale": "vi",
+    "rank": 1,
+    "text": "độ dịch chuyển"
+  },
+  {
+    "id": "tr_sn_stem_displacement_es_1",
+    "sense_id": "sn_stem_displacement",
+    "locale": "es",
+    "rank": 1,
+    "text": "desplazamiento"
+  },
+  {
+    "id": "tr_sn_stem_displacement_fr_1",
+    "sense_id": "sn_stem_displacement",
+    "locale": "fr",
+    "rank": 1,
+    "text": "déplacement"
+  },
+  {
+    "id": "tr_sn_stem_displacement_de_1",
+    "sense_id": "sn_stem_displacement",
+    "locale": "de",
+    "rank": 1,
+    "text": "Ortsänderung"
+  },
+  {
+    "id": "tr_sn_stem_displacement_de_2",
+    "sense_id": "sn_stem_displacement",
+    "locale": "de",
+    "rank": 2,
+    "text": "Verschiebung"
+  },
+  {
+    "id": "tr_sn_stem_unit_conversion_vi_1",
+    "sense_id": "sn_stem_unit_conversion",
+    "locale": "vi",
+    "rank": 1,
+    "text": "đổi đơn vị"
+  },
+  {
+    "id": "tr_sn_stem_unit_conversion_es_1",
+    "sense_id": "sn_stem_unit_conversion",
+    "locale": "es",
+    "rank": 1,
+    "text": "conversión de unidades"
+  },
+  {
+    "id": "tr_sn_stem_unit_conversion_fr_1",
+    "sense_id": "sn_stem_unit_conversion",
+    "locale": "fr",
+    "rank": 1,
+    "text": "conversion d’unités"
+  },
+  {
+    "id": "tr_sn_stem_unit_conversion_de_1",
+    "sense_id": "sn_stem_unit_conversion",
+    "locale": "de",
+    "rank": 1,
+    "text": "Einheitenumrechnung"
+  },
+  {
+    "id": "tr_sn_stem_light_year_vi_1",
+    "sense_id": "sn_stem_light_year",
+    "locale": "vi",
+    "rank": 1,
+    "text": "năm ánh sáng"
+  },
+  {
+    "id": "tr_sn_stem_light_year_es_1",
+    "sense_id": "sn_stem_light_year",
+    "locale": "es",
+    "rank": 1,
+    "text": "año luz"
+  },
+  {
+    "id": "tr_sn_stem_light_year_fr_1",
+    "sense_id": "sn_stem_light_year",
+    "locale": "fr",
+    "rank": 1,
+    "text": "année-lumière"
+  },
+  {
+    "id": "tr_sn_stem_light_year_de_1",
+    "sense_id": "sn_stem_light_year",
+    "locale": "de",
+    "rank": 1,
+    "text": "Lichtjahr"
+  },
+  {
+    "id": "tr_sn_stem_decimal_vi_1",
+    "sense_id": "sn_stem_decimal",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số thập phân"
+  },
+  {
+    "id": "tr_sn_stem_decimal_es_1",
+    "sense_id": "sn_stem_decimal",
+    "locale": "es",
+    "rank": 1,
+    "text": "número decimal"
+  },
+  {
+    "id": "tr_sn_stem_decimal_fr_1",
+    "sense_id": "sn_stem_decimal",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre décimal"
+  },
+  {
+    "id": "tr_sn_stem_decimal_de_1",
+    "sense_id": "sn_stem_decimal",
+    "locale": "de",
+    "rank": 1,
+    "text": "Dezimalzahl"
+  },
+  {
+    "id": "tr_sn_stem_percent_vi_1",
+    "sense_id": "sn_stem_percent",
+    "locale": "vi",
+    "rank": 1,
+    "text": "phần trăm"
+  },
+  {
+    "id": "tr_sn_stem_percent_es_1",
+    "sense_id": "sn_stem_percent",
+    "locale": "es",
+    "rank": 1,
+    "text": "por ciento"
+  },
+  {
+    "id": "tr_sn_stem_percent_fr_1",
+    "sense_id": "sn_stem_percent",
+    "locale": "fr",
+    "rank": 1,
+    "text": "pour cent"
+  },
+  {
+    "id": "tr_sn_stem_percent_de_1",
+    "sense_id": "sn_stem_percent",
+    "locale": "de",
+    "rank": 1,
+    "text": "Prozent"
+  },
+  {
+    "id": "tr_sn_stem_cardinal_number_vi_1",
+    "sense_id": "sn_stem_cardinal_number",
+    "locale": "vi",
+    "rank": 1,
+    "text": "số đếm"
+  },
+  {
+    "id": "tr_sn_stem_cardinal_number_es_1",
+    "sense_id": "sn_stem_cardinal_number",
+    "locale": "es",
+    "rank": 1,
+    "text": "número cardinal"
+  },
+  {
+    "id": "tr_sn_stem_cardinal_number_fr_1",
+    "sense_id": "sn_stem_cardinal_number",
+    "locale": "fr",
+    "rank": 1,
+    "text": "nombre cardinal"
+  },
+  {
+    "id": "tr_sn_stem_cardinal_number_de_1",
+    "sense_id": "sn_stem_cardinal_number",
+    "locale": "de",
+    "rank": 1,
+    "text": "Kardinalzahl"
+  },
+  {
+    "id": "tr_sn_stem_order_of_operations_vi_1",
+    "sense_id": "sn_stem_order_of_operations",
+    "locale": "vi",
+    "rank": 1,
+    "text": "thứ tự thực hiện phép tính"
+  },
+  {
+    "id": "tr_sn_stem_order_of_operations_es_1",
+    "sense_id": "sn_stem_order_of_operations",
+    "locale": "es",
+    "rank": 1,
+    "text": "jerarquía de operaciones"
+  },
+  {
+    "id": "tr_sn_stem_order_of_operations_fr_1",
+    "sense_id": "sn_stem_order_of_operations",
+    "locale": "fr",
+    "rank": 1,
+    "text": "ordre des opérations"
+  },
+  {
+    "id": "tr_sn_stem_order_of_operations_de_1",
+    "sense_id": "sn_stem_order_of_operations",
+    "locale": "de",
+    "rank": 1,
+    "text": "Reihenfolge der Rechenoperationen"
+  },
+  {
+    "id": "tr_sn_stem_day_vi_1",
+    "sense_id": "sn_stem_day",
+    "locale": "vi",
+    "rank": 1,
+    "text": "ngày"
+  },
+  {
+    "id": "tr_sn_stem_day_es_1",
+    "sense_id": "sn_stem_day",
+    "locale": "es",
+    "rank": 1,
+    "text": "día"
+  },
+  {
+    "id": "tr_sn_stem_day_fr_1",
+    "sense_id": "sn_stem_day",
+    "locale": "fr",
+    "rank": 1,
+    "text": "jour"
+  },
+  {
+    "id": "tr_sn_stem_day_de_1",
+    "sense_id": "sn_stem_day",
+    "locale": "de",
+    "rank": 1,
+    "text": "Tag"
+  },
+  {
+    "id": "tr_sn_stem_week_vi_1",
+    "sense_id": "sn_stem_week",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tuần"
+  },
+  {
+    "id": "tr_sn_stem_week_es_1",
+    "sense_id": "sn_stem_week",
+    "locale": "es",
+    "rank": 1,
+    "text": "semana"
+  },
+  {
+    "id": "tr_sn_stem_week_fr_1",
+    "sense_id": "sn_stem_week",
+    "locale": "fr",
+    "rank": 1,
+    "text": "semaine"
+  },
+  {
+    "id": "tr_sn_stem_week_de_1",
+    "sense_id": "sn_stem_week",
+    "locale": "de",
+    "rank": 1,
+    "text": "Woche"
+  },
+  {
+    "id": "tr_sn_stem_month_vi_1",
+    "sense_id": "sn_stem_month",
+    "locale": "vi",
+    "rank": 1,
+    "text": "tháng"
+  },
+  {
+    "id": "tr_sn_stem_month_es_1",
+    "sense_id": "sn_stem_month",
+    "locale": "es",
+    "rank": 1,
+    "text": "mes"
+  },
+  {
+    "id": "tr_sn_stem_month_fr_1",
+    "sense_id": "sn_stem_month",
+    "locale": "fr",
+    "rank": 1,
+    "text": "mois"
+  },
+  {
+    "id": "tr_sn_stem_month_de_1",
+    "sense_id": "sn_stem_month",
+    "locale": "de",
+    "rank": 1,
+    "text": "Monat"
+  },
+  {
+    "id": "tr_sn_stem_year_vi_1",
+    "sense_id": "sn_stem_year",
+    "locale": "vi",
+    "rank": 1,
+    "text": "năm"
+  },
+  {
+    "id": "tr_sn_stem_year_es_1",
+    "sense_id": "sn_stem_year",
+    "locale": "es",
+    "rank": 1,
+    "text": "año"
+  },
+  {
+    "id": "tr_sn_stem_year_fr_1",
+    "sense_id": "sn_stem_year",
+    "locale": "fr",
+    "rank": 1,
+    "text": "année"
+  },
+  {
+    "id": "tr_sn_stem_year_de_1",
+    "sense_id": "sn_stem_year",
+    "locale": "de",
+    "rank": 1,
+    "text": "Jahr"
+  },
+  {
+    "id": "tr_sn_stem_weekend_vi_1",
+    "sense_id": "sn_stem_weekend",
+    "locale": "vi",
+    "rank": 1,
+    "text": "cuối tuần"
+  },
+  {
+    "id": "tr_sn_stem_weekend_es_1",
+    "sense_id": "sn_stem_weekend",
+    "locale": "es",
+    "rank": 1,
+    "text": "fin de semana"
+  },
+  {
+    "id": "tr_sn_stem_weekend_fr_1",
+    "sense_id": "sn_stem_weekend",
+    "locale": "fr",
+    "rank": 1,
+    "text": "week-end"
+  },
+  {
+    "id": "tr_sn_stem_weekend_de_1",
+    "sense_id": "sn_stem_weekend",
+    "locale": "de",
+    "rank": 1,
+    "text": "Wochenende"
+  },
+  {
+    "id": "tr_sn_stem_anniversary_vi_1",
+    "sense_id": "sn_stem_anniversary",
+    "locale": "vi",
+    "rank": 1,
+    "text": "ngày kỷ niệm"
+  },
+  {
+    "id": "tr_sn_stem_anniversary_es_1",
+    "sense_id": "sn_stem_anniversary",
+    "locale": "es",
+    "rank": 1,
+    "text": "aniversario"
+  },
+  {
+    "id": "tr_sn_stem_anniversary_fr_1",
+    "sense_id": "sn_stem_anniversary",
+    "locale": "fr",
+    "rank": 1,
+    "text": "anniversaire"
+  },
+  {
+    "id": "tr_sn_stem_anniversary_de_1",
+    "sense_id": "sn_stem_anniversary",
+    "locale": "de",
+    "rank": 1,
+    "text": "Jahrestag"
+  },
+  {
+    "id": "tr_sn_stem_duration_vi_1",
+    "sense_id": "sn_stem_duration",
+    "locale": "vi",
+    "rank": 1,
+    "text": "thời lượng"
+  },
+  {
+    "id": "tr_sn_stem_duration_vi_2",
+    "sense_id": "sn_stem_duration",
+    "locale": "vi",
+    "rank": 2,
+    "text": "khoảng thời gian kéo dài"
+  },
+  {
+    "id": "tr_sn_stem_duration_es_1",
+    "sense_id": "sn_stem_duration",
+    "locale": "es",
+    "rank": 1,
+    "text": "duración"
+  },
+  {
+    "id": "tr_sn_stem_duration_fr_1",
+    "sense_id": "sn_stem_duration",
+    "locale": "fr",
+    "rank": 1,
+    "text": "durée"
+  },
+  {
+    "id": "tr_sn_stem_duration_de_1",
+    "sense_id": "sn_stem_duration",
+    "locale": "de",
+    "rank": 1,
+    "text": "Dauer"
+  },
+  {
+    "id": "tr_sn_stem_hour_vi_1",
+    "sense_id": "sn_stem_hour",
+    "locale": "vi",
+    "rank": 1,
+    "text": "giờ"
+  },
+  {
+    "id": "tr_sn_stem_hour_vi_2",
+    "sense_id": "sn_stem_hour",
+    "locale": "vi",
+    "rank": 2,
+    "text": "tiếng"
+  },
+  {
+    "id": "tr_sn_stem_hour_es_1",
+    "sense_id": "sn_stem_hour",
+    "locale": "es",
+    "rank": 1,
+    "text": "hora"
+  },
+  {
+    "id": "tr_sn_stem_hour_fr_1",
+    "sense_id": "sn_stem_hour",
+    "locale": "fr",
+    "rank": 1,
+    "text": "heure"
+  },
+  {
+    "id": "tr_sn_stem_hour_de_1",
+    "sense_id": "sn_stem_hour",
+    "locale": "de",
+    "rank": 1,
+    "text": "Stunde"
+  },
+  {
+    "id": "tr_sn_stem_minute_vi_1",
+    "sense_id": "sn_stem_minute",
+    "locale": "vi",
+    "rank": 1,
+    "text": "phút"
+  },
+  {
+    "id": "tr_sn_stem_minute_es_1",
+    "sense_id": "sn_stem_minute",
+    "locale": "es",
+    "rank": 1,
+    "text": "minuto"
+  },
+  {
+    "id": "tr_sn_stem_minute_fr_1",
+    "sense_id": "sn_stem_minute",
+    "locale": "fr",
+    "rank": 1,
+    "text": "minute"
+  },
+  {
+    "id": "tr_sn_stem_minute_de_1",
+    "sense_id": "sn_stem_minute",
+    "locale": "de",
+    "rank": 1,
+    "text": "Minute"
+  },
+  {
+    "id": "tr_sn_stem_second_vi_1",
+    "sense_id": "sn_stem_second",
+    "locale": "vi",
+    "rank": 1,
+    "text": "giây"
+  },
+  {
+    "id": "tr_sn_stem_second_es_1",
+    "sense_id": "sn_stem_second",
+    "locale": "es",
+    "rank": 1,
+    "text": "segundo"
+  },
+  {
+    "id": "tr_sn_stem_second_fr_1",
+    "sense_id": "sn_stem_second",
+    "locale": "fr",
+    "rank": 1,
+    "text": "seconde"
+  },
+  {
+    "id": "tr_sn_stem_second_de_1",
+    "sense_id": "sn_stem_second",
+    "locale": "de",
+    "rank": 1,
+    "text": "Sekunde"
+  },
+  {
+    "id": "tr_sn_stem_foot_vi_1",
+    "sense_id": "sn_stem_foot",
+    "locale": "vi",
+    "rank": 1,
+    "text": "foot"
+  },
+  {
+    "id": "tr_sn_stem_foot_vi_2",
+    "sense_id": "sn_stem_foot",
+    "locale": "vi",
+    "rank": 2,
+    "text": "đơn vị bằng 12 inch"
+  },
+  {
+    "id": "tr_sn_stem_foot_es_1",
+    "sense_id": "sn_stem_foot",
+    "locale": "es",
+    "rank": 1,
+    "text": "pie"
+  },
+  {
+    "id": "tr_sn_stem_foot_fr_1",
+    "sense_id": "sn_stem_foot",
+    "locale": "fr",
+    "rank": 1,
+    "text": "pied"
+  },
+  {
+    "id": "tr_sn_stem_foot_de_1",
+    "sense_id": "sn_stem_foot",
+    "locale": "de",
+    "rank": 1,
+    "text": "Fuß"
+  },
+  {
+    "id": "tr_sn_stem_yard_vi_1",
+    "sense_id": "sn_stem_yard",
+    "locale": "vi",
+    "rank": 1,
+    "text": "yard"
+  },
+  {
+    "id": "tr_sn_stem_yard_vi_2",
+    "sense_id": "sn_stem_yard",
+    "locale": "vi",
+    "rank": 2,
+    "text": "đơn vị bằng 3 foot"
+  },
+  {
+    "id": "tr_sn_stem_yard_es_1",
+    "sense_id": "sn_stem_yard",
+    "locale": "es",
+    "rank": 1,
+    "text": "yarda"
+  },
+  {
+    "id": "tr_sn_stem_yard_fr_1",
+    "sense_id": "sn_stem_yard",
+    "locale": "fr",
+    "rank": 1,
+    "text": "yard"
+  },
+  {
+    "id": "tr_sn_stem_yard_de_1",
+    "sense_id": "sn_stem_yard",
+    "locale": "de",
+    "rank": 1,
+    "text": "Yard"
+  },
+  {
+    "id": "tr_sn_stem_accuracy_vi_1",
+    "sense_id": "sn_stem_accuracy",
+    "locale": "vi",
+    "rank": 1,
+    "text": "độ chính xác so với giá trị thực"
+  },
+  {
+    "id": "tr_sn_stem_accuracy_es_1",
+    "sense_id": "sn_stem_accuracy",
+    "locale": "es",
+    "rank": 1,
+    "text": "exactitud"
+  },
+  {
+    "id": "tr_sn_stem_accuracy_fr_1",
+    "sense_id": "sn_stem_accuracy",
+    "locale": "fr",
+    "rank": 1,
+    "text": "exactitude"
+  },
+  {
+    "id": "tr_sn_stem_accuracy_de_1",
+    "sense_id": "sn_stem_accuracy",
+    "locale": "de",
+    "rank": 1,
+    "text": "Richtigkeit"
+  },
+  {
+    "id": "tr_sn_stem_accuracy_de_2",
+    "sense_id": "sn_stem_accuracy",
+    "locale": "de",
+    "rank": 2,
+    "text": "Genauigkeit"
+  },
+  {
+    "id": "tr_sn_stem_precision_vi_1",
+    "sense_id": "sn_stem_precision",
+    "locale": "vi",
+    "rank": 1,
+    "text": "độ chụm của phép đo"
+  },
+  {
+    "id": "tr_sn_stem_precision_es_1",
+    "sense_id": "sn_stem_precision",
+    "locale": "es",
+    "rank": 1,
+    "text": "precisión"
+  },
+  {
+    "id": "tr_sn_stem_precision_fr_1",
+    "sense_id": "sn_stem_precision",
+    "locale": "fr",
+    "rank": 1,
+    "text": "fidélité"
+  },
+  {
+    "id": "tr_sn_stem_precision_fr_2",
+    "sense_id": "sn_stem_precision",
+    "locale": "fr",
+    "rank": 2,
+    "text": "précision"
+  },
+  {
+    "id": "tr_sn_stem_precision_de_1",
+    "sense_id": "sn_stem_precision",
+    "locale": "de",
+    "rank": 1,
+    "text": "Präzision"
+  },
+  {
+    "id": "tr_sn_stem_velocity_vi_1",
+    "sense_id": "sn_stem_velocity",
+    "locale": "vi",
+    "rank": 1,
+    "text": "vận tốc"
+  },
+  {
+    "id": "tr_sn_stem_velocity_es_1",
+    "sense_id": "sn_stem_velocity",
+    "locale": "es",
+    "rank": 1,
+    "text": "velocidad vectorial"
+  },
+  {
+    "id": "tr_sn_stem_velocity_fr_1",
+    "sense_id": "sn_stem_velocity",
+    "locale": "fr",
+    "rank": 1,
+    "text": "vitesse vectorielle"
+  },
+  {
+    "id": "tr_sn_stem_velocity_de_1",
+    "sense_id": "sn_stem_velocity",
+    "locale": "de",
+    "rank": 1,
+    "text": "Geschwindigkeit mit Richtung"
+  },
+  {
+    "id": "tr_sn_stem_acceleration_vi_1",
+    "sense_id": "sn_stem_acceleration",
+    "locale": "vi",
+    "rank": 1,
+    "text": "gia tốc"
+  },
+  {
+    "id": "tr_sn_stem_acceleration_es_1",
+    "sense_id": "sn_stem_acceleration",
+    "locale": "es",
+    "rank": 1,
+    "text": "aceleración"
+  },
+  {
+    "id": "tr_sn_stem_acceleration_fr_1",
+    "sense_id": "sn_stem_acceleration",
+    "locale": "fr",
+    "rank": 1,
+    "text": "accélération"
+  },
+  {
+    "id": "tr_sn_stem_acceleration_de_1",
+    "sense_id": "sn_stem_acceleration",
+    "locale": "de",
+    "rank": 1,
+    "text": "Beschleunigung"
+  },
+  {
+    "id": "tr_sn_stem_angle_vi_1",
+    "sense_id": "sn_stem_angle",
+    "locale": "vi",
+    "rank": 1,
+    "text": "góc"
+  },
+  {
+    "id": "tr_sn_stem_angle_es_1",
+    "sense_id": "sn_stem_angle",
+    "locale": "es",
+    "rank": 1,
+    "text": "ángulo"
+  },
+  {
+    "id": "tr_sn_stem_angle_fr_1",
+    "sense_id": "sn_stem_angle",
+    "locale": "fr",
+    "rank": 1,
+    "text": "angle"
+  },
+  {
+    "id": "tr_sn_stem_angle_de_1",
+    "sense_id": "sn_stem_angle",
+    "locale": "de",
+    "rank": 1,
+    "text": "Winkel"
   }
 ]

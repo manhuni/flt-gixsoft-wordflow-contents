@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_gregorian_calendar",
+  "text": "Gregorian calendar",
+  "type": "PHRASE",
+  "frequency": 220,
+  "ipa": "/ɡɹə.ˈɡɔ.ɹi.ən ˈkæ.lən.dɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_dates_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_gregorian_calendar",
+      "pos": "noun",
+      "definition": "The solar calendar most widely used for civil dates today.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_gregorian_calendar",
+          "sentence": "The Gregorian calendar places leap day at the end of February.",
+          "target": "Gregorian calendar",
+          "ipa": "/ðə ɡɹə.ˈɡɔ.ɹi.ən ˈkæ.lən.dɚ ˈpleɪ.səz lip deɪ æt ðə ɛnd əv ˈfɛb.jə.ˌwɛ.ɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

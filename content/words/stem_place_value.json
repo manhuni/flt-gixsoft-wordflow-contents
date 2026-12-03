@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_place_value",
+  "text": "place value",
+  "type": "PHRASE",
+  "frequency": 220,
+  "ipa": "/pleɪs ˈvæl.ju/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_numbers_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_place_value",
+      "pos": "noun",
+      "definition": "The value a digit has because of its position in a number.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_place_value",
+          "sentence": "In the number four hundred twenty, place value tells us that the four means four hundreds.",
+          "target": "place value",
+          "ipa": "/ɪn ðə ˈnʌm.bɚ fɔɹ ˈhʌn.dɹəd ˈtwɛn.ti pleɪs ˈvæl.ju tɛlz ʌs ðæt ðə fɔɹ minz fɔɹ ˈhʌn.dɹədz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

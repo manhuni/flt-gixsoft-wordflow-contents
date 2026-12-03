@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_depth",
+  "text": "depth",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/dɛpθ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_measurement_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_depth",
+      "pos": "noun",
+      "definition": "A measurement from a surface downwards or from the front towards the back.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_depth",
+          "sentence": "The sign shows the depth of the swimming pool.",
+          "target": "depth",
+          "ipa": "/ðə saɪn ʃoʊz ðə dɛpθ əv ðə ˈswɪ.mɪŋ pul/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

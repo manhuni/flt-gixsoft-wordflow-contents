@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_mile",
+  "text": "mile",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/maɪl/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_measurement_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_mile",
+      "pos": "noun",
+      "definition": "A unit of length equal to exactly one thousand six hundred nine point three four four meters in its international definition.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_mile",
+          "sentence": "The sign says the next rest area is a mile away.",
+          "target": "mile",
+          "ipa": "/ðə saɪn sɛz ðə nɛkst ɹɛst ˈɛ.ɹi.ə ɪz ə maɪl ə.ˈweɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

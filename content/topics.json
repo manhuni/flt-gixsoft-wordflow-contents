@@ -138,5 +138,17 @@
   {
     "id": "topic_life_25_aging_later_life",
     "name": "Aging & Later Life"
+  },
+  {
+    "id": "topic_numbers_study",
+    "name": "Numbers and Arithmetic"
+  },
+  {
+    "id": "topic_dates_study",
+    "name": "Dates, Time and Calendars"
+  },
+  {
+    "id": "topic_measurement_study",
+    "name": "Distance and Measurement"
   }
 ]

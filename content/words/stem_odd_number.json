@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_odd_number",
+  "text": "odd number",
+  "type": "PHRASE",
+  "frequency": 220,
+  "ipa": "/ɑd ˈnʌm.bɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_numbers_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_odd_number",
+      "pos": "noun",
+      "definition": "An integer that leaves a remainder of one when divided by two.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_odd_number",
+          "sentence": "We had an odd number of players, so one person sat out each round.",
+          "target": "odd number",
+          "ipa": "/wi hæd æn ɑd ˈnʌm.bɚ əv ˈpleɪ.ɚz soʊ wʌn ˈpɝ.sən sæt aʊt itʃ ɹaʊnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_light_year",
+  "text": "light-year",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/laɪt jɪɹ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_measurement_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_light_year",
+      "pos": "noun",
+      "definition": "A unit of distance equal to the distance light travels in a vacuum in one Julian year.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_light_year",
+          "sentence": "A light-year measures how far light travels, so it is a unit of distance.",
+          "target": "light-year",
+          "ipa": "/ə laɪt jɪɹ ˈmɛ.ʒɚz haʊ fɑɹ laɪt ˈtɹæ.vəlz soʊ ɪt ɪz ə ˈju.nət əv ˈdɪ.stəns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

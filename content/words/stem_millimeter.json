@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_millimeter",
+  "text": "millimeter",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/ˈmɪ.lə.ˌmi.tɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_measurement_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_millimeter",
+      "pos": "noun",
+      "definition": "A unit of length equal to one thousandth of a meter.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_millimeter",
+          "sentence": "The gap is less than a millimeter wide.",
+          "target": "millimeter",
+          "ipa": "/ðə ɡæp ɪz lɛs ðæn ə ˈmɪ.lə.ˌmi.tɚ waɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

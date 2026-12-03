@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_fraction",
+  "text": "fraction",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/ˈfɹæk.ʃən/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_numbers_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_fraction",
+      "pos": "noun",
+      "definition": "A number written as a numerator over a nonzero denominator.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_fraction",
+          "sentence": "The recipe uses a fraction of a cup of oil.",
+          "target": "fraction",
+          "ipa": "/ðə ˈɹɛ.sə.pi ˈju.səz ə ˈfɹæk.ʃən əv ə kʌp əv ɔɪl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_decimal_point",
+  "text": "decimal point",
+  "type": "PHRASE",
+  "frequency": 220,
+  "ipa": "/ˈdɛ.sə.məl pɔɪnt/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_numbers_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_decimal_point",
+      "pos": "noun",
+      "definition": "The dot used in English notation to separate the whole-number and fractional parts of a decimal.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_decimal_point",
+          "sentence": "Read the digits after the decimal point one at a time.",
+          "target": "decimal point",
+          "ipa": "/ɹid ðə ˈdɪ.dʒəts ˈæf.tɚ ðə ˈdɛ.sə.məl pɔɪnt wʌn æt ə taɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

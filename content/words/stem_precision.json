@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_precision",
+  "text": "precision",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/pɹi.ˈsɪ.ʒən/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_measurement_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_precision",
+      "pos": "noun",
+      "definition": "How closely repeated measurements agree with one another under specified conditions.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_precision",
+          "sentence": "Repeated readings were close together, showing good precision.",
+          "target": "precision",
+          "ipa": "/ɹɪ.ˈpi.tɪd ˈɹi.dɪŋz wɝ kloʊs tə.ˈɡɛ.ðɚ ˈʃoʊ.ɪŋ ɡʊd pɹi.ˈsɪ.ʒən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

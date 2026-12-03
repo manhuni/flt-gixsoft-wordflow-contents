@@ -1,0 +1,38 @@
+{
+  "id": "lx_stem_arithmetic",
+  "text": "arithmetic",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/ə.ˈɹɪθ.mə.tɪk/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_numbers_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_arithmetic",
+      "pos": "noun",
+      "definition": "The part of mathematics that deals with calculating with numbers.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_arithmetic",
+          "sentence": "We used arithmetic to check the total on the receipt.",
+          "target": "arithmetic",
+          "ipa": "/wi juzd ə.ˈɹɪθ.mə.tɪk tə tʃɛk ðə ˈtoʊ.təl ɑn ðə ɹɪ.ˈsit/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_stem_arithmetic_reading",
+          "sentence": "A market sells three bags of rice at four dollars per bag. Use arithmetic to multiply three by four, then add two dollars for delivery. The total is fourteen dollars.\n\nIf you pay with twenty dollars, subtract fourteen from twenty to find your change.",
+          "target": "arithmetic",
+          "ipa": "/ə ˈmɑɹ.kət sɛlz θɹi bæɡz əv ɹaɪs æt fɔɹ ˈdɑ.lɚz pɝ bæɡ juz ə.ˈɹɪθ.mə.tɪk tə ˈmʌl.tə.ˌplaɪ θɹi baɪ fɔɹ ðɛn æd tu ˈdɑ.lɚz fɔɹ dɪ.ˈlɪ.vɚ.i ðə ˈtoʊ.təl ɪz ˌfɔɹ.ˈtin ˈdɑ.lɚz ɪf ju peɪ wɪð ˈtwɛn.ti ˈdɑ.lɚz səb.ˈtɹækt ˌfɔɹ.ˈtin fɹʌm ˈtwɛn.ti tə faɪnd jɔɹ tʃeɪndʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

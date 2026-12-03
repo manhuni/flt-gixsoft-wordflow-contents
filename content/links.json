@@ -9553,5 +9553,779 @@
     "provenance": "wordflow-life-topics",
     "confidence": 1.0,
     "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_add",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_add",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Addition is a basic arithmetic operation.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_subtract",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_subtract",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Subtraction is a basic arithmetic operation.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_multiply",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_multiply",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Multiplication is a basic arithmetic operation.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_divide",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_divide",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Division is a basic arithmetic operation.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_add_stem_sum",
+    "source_sense_id": "sn_stem_add",
+    "target_sense_id": "sn_stem_sum",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A sum is the result of adding numbers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_subtract_stem_difference",
+    "source_sense_id": "sn_stem_subtract",
+    "target_sense_id": "sn_stem_difference",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A difference is the result of subtracting numbers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_multiply_stem_product",
+    "source_sense_id": "sn_stem_multiply",
+    "target_sense_id": "sn_stem_product",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A product is the result of multiplying numbers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_divide_stem_quotient",
+    "source_sense_id": "sn_stem_divide",
+    "target_sense_id": "sn_stem_quotient",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "The quotient is the result of division.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_divide_stem_remainder",
+    "source_sense_id": "sn_stem_divide",
+    "target_sense_id": "sn_stem_remainder",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Whole-number division can leave a remainder.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_odd_number_stem_even_number",
+    "source_sense_id": "sn_stem_odd_number",
+    "target_sense_id": "sn_stem_even_number",
+    "type": "ANTONYM",
+    "weight": 0.79,
+    "reason": "Odd and even are complementary categories of integers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_prime_number_stem_factor",
+    "source_sense_id": "sn_stem_prime_number",
+    "target_sense_id": "sn_stem_factor",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A prime number has exactly two positive factors.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_factor_stem_multiple",
+    "source_sense_id": "sn_stem_factor",
+    "target_sense_id": "sn_stem_multiple",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "If a positive integer is a factor of another, the second is a multiple of the first.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_integer_stem_whole_number",
+    "source_sense_id": "sn_stem_integer",
+    "target_sense_id": "sn_stem_whole_number",
+    "type": "HYPONYM",
+    "weight": 0.79,
+    "reason": "In this sense, whole numbers are the nonnegative integers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_integer_stem_negative_number",
+    "source_sense_id": "sn_stem_integer",
+    "target_sense_id": "sn_stem_negative_number",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Some integers are negative, but a negative number need not be an integer.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_fraction_stem_numerator",
+    "source_sense_id": "sn_stem_fraction",
+    "target_sense_id": "sn_stem_numerator",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "The numerator appears above the division line.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_fraction_stem_denominator",
+    "source_sense_id": "sn_stem_fraction",
+    "target_sense_id": "sn_stem_denominator",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "The denominator appears below the division line.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_fraction_stem_decimal",
+    "source_sense_id": "sn_stem_fraction",
+    "target_sense_id": "sn_stem_decimal",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "The same number can often be expressed as a fraction or decimal.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_decimal_stem_decimal_point",
+    "source_sense_id": "sn_stem_decimal",
+    "target_sense_id": "sn_stem_decimal_point",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "The decimal point separates place values on either side.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_percent_stem_percentage",
+    "source_sense_id": "sn_stem_percent",
+    "target_sense_id": "sn_stem_percentage",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A percentage is expressed in percent.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_percentage_stem_ratio",
+    "source_sense_id": "sn_stem_percentage",
+    "target_sense_id": "sn_stem_ratio",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A percentage expresses a ratio per hundred.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_round_off_stem_place_value",
+    "source_sense_id": "sn_stem_round_off",
+    "target_sense_id": "sn_stem_place_value",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Rounding uses a chosen place value.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_equation_stem_order_of_operations",
+    "source_sense_id": "sn_stem_equation",
+    "target_sense_id": "sn_stem_order_of_operations",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Evaluate the expressions on each side of an equation in the prescribed order.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_exponent_stem_square_root",
+    "source_sense_id": "sn_stem_exponent",
+    "target_sense_id": "sn_stem_square_root",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Squaring and taking the principal square root undo one another for nonnegative numbers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_cardinal_number_stem_ordinal_number",
+    "source_sense_id": "sn_stem_cardinal_number",
+    "target_sense_id": "sn_stem_ordinal_number",
+    "type": "COMMON_CONFUSION",
+    "weight": 0.79,
+    "reason": "Cardinals indicate quantity, while ordinals indicate order.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_stem_calendar_date",
+    "source_sense_id": "sn_stem_calendar",
+    "target_sense_id": "sn_stem_calendar_date",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A calendar identifies dates.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_date_stem_date_format",
+    "source_sense_id": "sn_stem_calendar_date",
+    "target_sense_id": "sn_stem_date_format",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A date format gives the order of the date components.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_weekday_stem_weekend",
+    "source_sense_id": "sn_stem_weekday",
+    "target_sense_id": "sn_stem_weekend",
+    "type": "ANTONYM",
+    "weight": 0.79,
+    "reason": "Weekdays are contrasted with the weekend in everyday English.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_stem_gregorian_calendar",
+    "source_sense_id": "sn_stem_calendar",
+    "target_sense_id": "sn_stem_gregorian_calendar",
+    "type": "HYPONYM",
+    "weight": 0.79,
+    "reason": "The Gregorian calendar is one system for organizing dates.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_stem_lunar_calendar",
+    "source_sense_id": "sn_stem_calendar",
+    "target_sense_id": "sn_stem_lunar_calendar",
+    "type": "HYPONYM",
+    "weight": 0.79,
+    "reason": "A lunar calendar is another way to organize dates.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_gregorian_calendar_stem_leap_year",
+    "source_sense_id": "sn_stem_gregorian_calendar",
+    "target_sense_id": "sn_stem_leap_year",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Leap years make the Gregorian calendar track the solar year more closely.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_leap_year_stem_leap_day",
+    "source_sense_id": "sn_stem_leap_year",
+    "target_sense_id": "sn_stem_leap_day",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A leap year has an extra day, called leap day.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_week_stem_fortnight",
+    "source_sense_id": "sn_stem_week",
+    "target_sense_id": "sn_stem_fortnight",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A fortnight is two weeks.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_quarter_stem_month",
+    "source_sense_id": "sn_stem_quarter",
+    "target_sense_id": "sn_stem_month",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A calendar quarter contains three months.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_year_stem_decade",
+    "source_sense_id": "sn_stem_year",
+    "target_sense_id": "sn_stem_decade",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A decade contains ten years.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_decade_stem_century",
+    "source_sense_id": "sn_stem_decade",
+    "target_sense_id": "sn_stem_century",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A century contains ten decades.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_century_stem_millennium",
+    "source_sense_id": "sn_stem_century",
+    "target_sense_id": "sn_stem_millennium",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A millennium contains ten centuries.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_year_stem_anniversary",
+    "source_sense_id": "sn_stem_year",
+    "target_sense_id": "sn_stem_anniversary",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "An anniversary marks a date from an earlier year.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_day_stem_hour",
+    "source_sense_id": "sn_stem_day",
+    "target_sense_id": "sn_stem_hour",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A day as a unit of time is twenty-four hours.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_hour_stem_minute",
+    "source_sense_id": "sn_stem_hour",
+    "target_sense_id": "sn_stem_minute",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "An hour contains sixty minutes.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_minute_stem_second",
+    "source_sense_id": "sn_stem_minute",
+    "target_sense_id": "sn_stem_second",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A minute contains sixty seconds.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_time_zone_stem_calendar_date",
+    "source_sense_id": "sn_stem_time_zone",
+    "target_sense_id": "sn_stem_calendar_date",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Different time zones can have different local dates at the same instant.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_distance_stem_length",
+    "source_sense_id": "sn_stem_distance",
+    "target_sense_id": "sn_stem_length",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Both are measured in units of length.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_distance_stem_displacement",
+    "source_sense_id": "sn_stem_distance",
+    "target_sense_id": "sn_stem_displacement",
+    "type": "COMMON_CONFUSION",
+    "weight": 0.79,
+    "reason": "Distance traveled measures the whole path, while displacement compares the start and end points.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_speed_stem_velocity",
+    "source_sense_id": "sn_stem_speed",
+    "target_sense_id": "sn_stem_velocity",
+    "type": "COMMON_CONFUSION",
+    "weight": 0.79,
+    "reason": "Velocity specifies direction, while speed alone does not.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_velocity_stem_acceleration",
+    "source_sense_id": "sn_stem_velocity",
+    "target_sense_id": "sn_stem_acceleration",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Acceleration measures how velocity changes over time.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_length_stem_width",
+    "source_sense_id": "sn_stem_length",
+    "target_sense_id": "sn_stem_width",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Length and width describe different dimensions.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_height_stem_depth",
+    "source_sense_id": "sn_stem_height",
+    "target_sense_id": "sn_stem_depth",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Height is measured up from a base, while depth can be measured down from a surface.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_distance_stem_speed",
+    "source_sense_id": "sn_stem_distance",
+    "target_sense_id": "sn_stem_speed",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Average speed is distance traveled divided by elapsed time.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_meter_stem_centimeter",
+    "source_sense_id": "sn_stem_meter",
+    "target_sense_id": "sn_stem_centimeter",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "One meter is one hundred centimeters.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_centimeter_stem_millimeter",
+    "source_sense_id": "sn_stem_centimeter",
+    "target_sense_id": "sn_stem_millimeter",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "One centimeter is ten millimeters.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_kilometer_stem_meter",
+    "source_sense_id": "sn_stem_kilometer",
+    "target_sense_id": "sn_stem_meter",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "One kilometer is one thousand meters.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_mile_stem_kilometer",
+    "source_sense_id": "sn_stem_mile",
+    "target_sense_id": "sn_stem_kilometer",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "One international mile is about one point six kilometers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_foot_stem_inch",
+    "source_sense_id": "sn_stem_foot",
+    "target_sense_id": "sn_stem_inch",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "One foot is twelve inches.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_yard_stem_foot",
+    "source_sense_id": "sn_stem_yard",
+    "target_sense_id": "sn_stem_foot",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "One yard equals three feet.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_area_stem_perimeter",
+    "source_sense_id": "sn_stem_area",
+    "target_sense_id": "sn_stem_perimeter",
+    "type": "COMMON_CONFUSION",
+    "weight": 0.79,
+    "reason": "Area measures surface, while perimeter measures the length of its boundary.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_area_stem_volume",
+    "source_sense_id": "sn_stem_area",
+    "target_sense_id": "sn_stem_volume",
+    "type": "COMMON_CONFUSION",
+    "weight": 0.79,
+    "reason": "Area is two-dimensional, while volume is three-dimensional.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_scale_stem_ratio",
+    "source_sense_id": "sn_stem_scale",
+    "target_sense_id": "sn_stem_ratio",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A map scale is a ratio between map and actual distance.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_accuracy_stem_precision",
+    "source_sense_id": "sn_stem_accuracy",
+    "target_sense_id": "sn_stem_precision",
+    "type": "COMMON_CONFUSION",
+    "weight": 0.79,
+    "reason": "Accuracy concerns closeness to the reference value, while precision concerns repeatability.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_light_year_stem_distance",
+    "source_sense_id": "sn_stem_light_year",
+    "target_sense_id": "sn_stem_distance",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A light-year is a unit of distance, despite its name.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_duration_stem_speed",
+    "source_sense_id": "sn_stem_duration",
+    "target_sense_id": "sn_stem_speed",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "To calculate average speed, divide the total distance by the duration.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_scale_stem_unit_conversion",
+    "source_sense_id": "sn_stem_scale",
+    "target_sense_id": "sn_stem_unit_conversion",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Reading a scale can require converting between length units.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_angle_stem_displacement",
+    "source_sense_id": "sn_stem_angle",
+    "target_sense_id": "sn_stem_displacement",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "An angle can specify the direction of a displacement.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_date_stem_ordinal_number",
+    "source_sense_id": "sn_stem_calendar_date",
+    "target_sense_id": "sn_stem_ordinal_number",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "English commonly uses an ordinal when speaking the day of the month.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_integer",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_integer",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Integer arithmetic uses operations on signed whole numbers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_fraction",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_fraction",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Fractions are used in arithmetic where whole numbers are not enough.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_equation",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_equation",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Arithmetic operations can solve many simple equations.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_place_value",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_place_value",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Place value explains how digits represent quantities in written calculations.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_stem_ratio",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_stem_ratio",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Ratios are calculated by comparing quantities through division.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_integer_stem_even_number",
+    "source_sense_id": "sn_stem_integer",
+    "target_sense_id": "sn_stem_even_number",
+    "type": "HYPONYM",
+    "weight": 0.79,
+    "reason": "Even numbers are integers divisible by two.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_integer_stem_prime_number",
+    "source_sense_id": "sn_stem_integer",
+    "target_sense_id": "sn_stem_prime_number",
+    "type": "HYPONYM",
+    "weight": 0.79,
+    "reason": "A prime number is an integer greater than one.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_equation_stem_exponent",
+    "source_sense_id": "sn_stem_equation",
+    "target_sense_id": "sn_stem_exponent",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "An exponent can appear as part of an expression in an equation.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_stem_weekday",
+    "source_sense_id": "sn_stem_calendar",
+    "target_sense_id": "sn_stem_weekday",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A weekly calendar marks weekdays and weekends.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_stem_year",
+    "source_sense_id": "sn_stem_calendar",
+    "target_sense_id": "sn_stem_year",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A calendar year is divided into months.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_week_stem_weekday",
+    "source_sense_id": "sn_stem_week",
+    "target_sense_id": "sn_stem_weekday",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "In an ordinary week, five days are weekdays.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_day_stem_week",
+    "source_sense_id": "sn_stem_day",
+    "target_sense_id": "sn_stem_week",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A week contains seven days.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_day_stem_duration",
+    "source_sense_id": "sn_stem_day",
+    "target_sense_id": "sn_stem_duration",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Days can be used to express the duration of an event.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_stem_quarter",
+    "source_sense_id": "sn_stem_calendar",
+    "target_sense_id": "sn_stem_quarter",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A calendar year is divided into four quarters.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_month_stem_year",
+    "source_sense_id": "sn_stem_month",
+    "target_sense_id": "sn_stem_year",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A Gregorian year contains twelve months.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_length_stem_meter",
+    "source_sense_id": "sn_stem_length",
+    "target_sense_id": "sn_stem_meter",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "The meter is the SI base unit of length.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_length_stem_foot",
+    "source_sense_id": "sn_stem_length",
+    "target_sense_id": "sn_stem_foot",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "The foot is a unit of length.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_length_stem_height",
+    "source_sense_id": "sn_stem_length",
+    "target_sense_id": "sn_stem_height",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "Height is the vertical measurement of an object.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_length_stem_perimeter",
+    "source_sense_id": "sn_stem_length",
+    "target_sense_id": "sn_stem_perimeter",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A perimeter is found by adding lengths around a boundary.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_length_stem_scale",
+    "source_sense_id": "sn_stem_length",
+    "target_sense_id": "sn_stem_scale",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A scale can convert measured lengths on a map to actual distances.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_length_stem_accuracy",
+    "source_sense_id": "sn_stem_length",
+    "target_sense_id": "sn_stem_accuracy",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A length measurement can be checked against a reference length.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_arithmetic_life_numbers_and_counting",
+    "source_sense_id": "sn_stem_arithmetic",
+    "target_sense_id": "sn_life_numbers_and_counting",
+    "type": "TOPIC",
+    "weight": 0.79,
+    "reason": "Counting numbers is a foundation for learning arithmetic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_stem_calendar_date_schedule_1",
+    "source_sense_id": "sn_stem_calendar_date",
+    "target_sense_id": "sn_schedule_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.79,
+    "reason": "A schedule often assigns events to calendar dates.",
+    "tier": "free"
   }
 ]

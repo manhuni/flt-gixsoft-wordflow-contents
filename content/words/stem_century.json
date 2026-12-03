@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_century",
+  "text": "century",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/ˈsɛn.tʃɚ.i/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_dates_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_century",
+      "pos": "noun",
+      "definition": "A period of one hundred years.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_century",
+          "sentence": "The twenty-first century began in two thousand one.",
+          "target": "century",
+          "ipa": "/ðə ˈtwɛn.ti fɝst ˈsɛn.tʃɚ.i bɪ.ˈɡæn ɪn tu ˈθaʊ.zənd wʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

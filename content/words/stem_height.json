@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_height",
+  "text": "height",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/haɪt/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_measurement_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_height",
+      "pos": "noun",
+      "definition": "The distance from the bottom of something to its top.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_height",
+          "sentence": "Check the height of the shelf before placing it under the window.",
+          "target": "height",
+          "ipa": "/tʃɛk ðə haɪt əv ðə ʃɛlf bɪ.ˈfɔɹ ˈpleɪ.sɪŋ ɪt ˈʌn.dɚ ðə ˈwɪn.doʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

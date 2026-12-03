@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_ratio",
+  "text": "ratio",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/ˈɹeɪ.ʃi.ˌoʊ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_numbers_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_ratio",
+      "pos": "noun",
+      "definition": "A comparison between quantities expressed by division or a pair of numbers.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_ratio",
+          "sentence": "The ratio of water to rice is two to one in this recipe.",
+          "target": "ratio",
+          "ipa": "/ðə ˈɹeɪ.ʃi.ˌoʊ əv ˈwɔ.tɚ tə ɹaɪs ɪz tu tə wʌn ɪn ðɪs ˈɹɛ.sə.pi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

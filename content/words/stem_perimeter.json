@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_perimeter",
+  "text": "perimeter",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/pɚ.ˈɪ.mə.tɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_measurement_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_perimeter",
+      "pos": "noun",
+      "definition": "The total distance around the boundary of a flat shape.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_perimeter",
+          "sentence": "We measured the perimeter of the garden to estimate the amount of fencing.",
+          "target": "perimeter",
+          "ipa": "/wi ˈmɛ.ʒɚd ðə pɚ.ˈɪ.mə.tɚ əv ðə ˈɡɑɹ.dən tə ˈɛ.stə.mət ðə ə.ˈmaʊnt əv ˈfɛn.sɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

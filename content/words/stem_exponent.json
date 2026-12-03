@@ -1,0 +1,31 @@
+{
+  "id": "lx_stem_exponent",
+  "text": "exponent",
+  "type": "WORD",
+  "frequency": 220,
+  "ipa": "/ˈɛk.ˌspoʊ.nənt/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_numbers_study"
+  ],
+  "senses": [
+    {
+      "id": "sn_stem_exponent",
+      "pos": "noun",
+      "definition": "A number that indicates the power to which a base is raised.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_stem_exponent",
+          "sentence": "In two cubed, the exponent is three.",
+          "target": "exponent",
+          "ipa": "/ɪn tu kjubd ðə ˈɛk.ˌspoʊ.nənt ɪz θɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}
