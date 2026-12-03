@@ -53,3 +53,15 @@ The optional `ipa` field on an example contains the full English transcription
 in US IPA, without surrounding slashes. Keep paragraph breaks as `\n\n` and
 update the transcription when the example text changes. Existing transcriptions
 were generated with eSpeak NG and can be corrected directly in the word file.
+
+### Example and reading translations
+
+Edit `content/example-translations.json` by `example_id`. Each row has the
+example ID, a lowercase language tag as `locale`, and the full translated
+`text`. Preserve paragraph breaks as `\n\n`. The publisher requires Vietnamese
+(`vi`), Spanish (`es`), French (`fr`), and German (`de`) for every sense and
+every example. If you remove an example, remove its translation rows as well.
+
+The multilingual backfill used [Argos Translate](https://github.com/argosopentech/argos-translate)
+models for initial drafts, with sampled editorial corrections. Keep edits
+tied to the original meaning and check idioms and domain terminology in context.

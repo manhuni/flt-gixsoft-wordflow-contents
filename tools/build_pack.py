@@ -364,6 +364,12 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
             ),
         )
 
+    cursor.executemany(
+        "INSERT INTO example_translation (example_id, locale, text) VALUES (?, ?, ?)",
+        [(row["example_id"], row["locale"], row["text"])
+         for row in corpus.get("example_translations", [])],
+    )
+
     for relation in corpus.get("relations", []):
         cursor.execute(
             "INSERT INTO relation (id, source_sense_id, target_sense_id, type, weight, "

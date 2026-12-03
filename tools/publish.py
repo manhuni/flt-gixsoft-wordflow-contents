@@ -127,6 +127,7 @@ def assemble(version):
         "topics": "topics", "relations": "links", "expressions": "expressions",
         "usage_notes": "usage-notes", "comparisons": "comparisons",
         "translations": "translations",
+        "example_translations": "example-translations",
     }.items():
         corpus[key] = read(CONTENT / f"{filename}.json")
     if not corpus["lexemes"]:
@@ -144,6 +145,22 @@ def assemble(version):
                 or key in seen_translations):
             raise ValueError(f"{translation['id']}: invalid or duplicate translation")
         seen_translations.add(key)
+    example_ids = {example["id"] for example in corpus["examples"]}
+    seen_examples = set()
+    for translation in corpus["example_translations"]:
+        example_id = translation["example_id"]
+        locale = translation["locale"]
+        key = (example_id, locale)
+        if (example_id not in example_ids or not LANGUAGE_TAG.fullmatch(locale)
+                or not translation["text"].strip() or key in seen_examples):
+            raise ValueError(f"{key}: invalid or duplicate example translation")
+        seen_examples.add(key)
+    published_locales = ("vi", "es", "fr", "de")
+    sense_translation_keys = {(sense_id, locale) for sense_id, locale, _ in seen_translations}
+    for ids, keys in ((sense_ids, sense_translation_keys), (example_ids, seen_examples)):
+        missing = sorted({(entry_id, locale) for entry_id in ids for locale in published_locales} - keys)
+        if missing:
+            raise ValueError(f"Missing {len(missing)} translations, starting with {missing[:5]}")
     for edge in corpus["relations"]:
         start, end = edge["source_sense_id"], edge["target_sense_id"]
         if start not in sense_ids or end not in sense_ids or start == end:
