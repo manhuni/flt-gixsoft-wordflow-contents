@@ -16,10 +16,39 @@
       "definition_language": "en",
       "register": "neutral",
       "rank": 1,
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Explore the Rainforest · Smithsonian",
+          "url": "https://nationalzoo.si.edu/education/school-programs/explore-rainforest"
+        },
+        {
+          "kind": "image",
+          "title": "Diagram: Where is the canopy?",
+          "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/canopy/forest-layers.png"
+        },
+        {
+          "kind": "video",
+          "title": "Video: What are the layers of a rainforest? · Smithsonian",
+          "url": "https://www.youtube.com/watch?v=VIqKn-Aa6oo"
+        },
+        {
+          "kind": "pdf",
+          "title": "Rainforest Layers Worksheet · Smithsonian",
+          "url": "https://nationalzoo.si.edu/sites/default/files/documents/great_kapok_tree_-_layers_worksheet.pdf"
+        }
+      ],
       "examples": [
         {
           "id": "ex_canopy_1_1",
           "sentence": "The forest canopy kept much of the ground in shade.",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this sentence · US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/canopy/shade-example.mp3"
+            }
+          ],
           "target": "canopy",
           "cefr": "B2",
           "ipa": "/ðə ˈfɔ.ɹəst ˈkæ.nə.pi kɛpt mʌtʃ əv ðə ɡɹaʊnd ɪn ʃeɪd/",
