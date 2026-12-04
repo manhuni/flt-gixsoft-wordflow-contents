@@ -46,3 +46,10 @@ Các ví dụ và bài đọc nằm trong `examples` của nghĩa tương ứng.
 Sau khi clone repo và tạo nhánh, sửa các file nguồn rồi chạy `python tools/publish.py --check` với Python 3.10+. Lệnh kiểm tra JSON, tham chiếu giữa các record và tính toàn vẹn SQLite, không sửa file phát hành. Commit và push nhánh, sau đó mở pull request.
 
 Nếu publish thất bại, gói đã phát hành trước đó vẫn dùng được. Xem log, sửa nguồn rồi merge lại. Nếu lỗi tạm thời, chạy lại workflow từ Actions. Chi tiết trường dữ liệu ở [SCHEMA.md](SCHEMA.md).
+
+## Thêm link, ảnh, audio, video và PDF
+
+1. Mở `content/words/<word>.json`. Trong `senses[]`, tìm đúng nghĩa. Đặt `resources` trên nghĩa đó để hiện dưới định nghĩa, hoặc trên đúng mục trong `examples[]` để hiện dưới đoạn In Context.
+2. Mỗi tài nguyên có dạng `{"kind":"pdf","title":"Tên tài liệu","url":"https://example.org/handout.pdf"}`. Thay URL minh họa bằng URL HTTPS công khai, ổn định, có quyền sử dụng. Các loại hỗ trợ là `link`, `image`, `audio`, `video`, `pdf`. Ảnh và audio cần URL trực tiếp tới tệp. App mở link, video và PDF bằng ứng dụng phù hợp trên thiết bị.
+3. Chạy `python tools/publish.py --check`, commit/push JSON nguồn rồi merge vào `main`. Workflow tự tạo SQLite và manifest cùng phiên bản. Để sửa hoặc gỡ, cập nhật mảng rồi thực hiện lại các bước trên. Schema hiện tại giữ nguyên.
+4. WordFlow từ 1.0.24 hiển thị tài nguyên khi nhận pack. Bản cũ vẫn đọc định nghĩa, bản dịch và ví dụ. Media bên ngoài cần kết nối mạng khi mở.

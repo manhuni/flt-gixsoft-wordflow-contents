@@ -91,6 +91,16 @@ CREATE TABLE example (
 );
 CREATE INDEX example_sense ON example (sense_id);
 
+CREATE TABLE content_resource (
+  id INTEGER PRIMARY KEY,
+  sense_id TEXT REFERENCES sense(id),
+  example_id TEXT REFERENCES example(id),
+  kind TEXT NOT NULL CHECK (kind IN ('link', 'image', 'audio', 'video', 'pdf')),
+  title TEXT NOT NULL,
+  url TEXT NOT NULL,
+  CHECK ((sense_id IS NULL) != (example_id IS NULL))
+);
+
 CREATE TABLE relation (
   id TEXT PRIMARY KEY,
   source_sense_id TEXT NOT NULL REFERENCES sense(id),
@@ -369,6 +379,13 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
         [(row["example_id"], row["locale"], row["text"])
          for row in corpus.get("example_translations", [])],
     )
+
+    for field, owner in (("senses", "sense_id"), ("examples", "example_id")):
+        cursor.executemany(
+            f"INSERT INTO content_resource ({owner}, kind, title, url) VALUES (?, ?, ?, ?)",
+            [(entry["id"], item["kind"], item["title"], item["url"])
+             for entry in corpus.get(field, []) for item in entry.get("resources", [])],
+        )
 
     for relation in corpus.get("relations", []):
         cursor.execute(

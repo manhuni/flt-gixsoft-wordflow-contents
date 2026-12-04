@@ -8,6 +8,7 @@ import re
 import shutil
 from sqlite3 import Error as SqliteError
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit
 
 from build_pack import build
 from ipa_validator import BLOCKING, load_references, validate
@@ -97,6 +98,24 @@ def validate_pronunciations(corpus):
     corpus["ipa_validation"] = audit
 
 
+def validate_resources(entry):
+    resources = entry.get("resources", [])
+    if not isinstance(resources, list):
+        raise ValueError(f"{entry['id']}: resources must be an array")
+    seen = set()
+    for resource in resources:
+        kind, title, href = (resource[key] for key in ("kind", "title", "url"))
+        if not all(isinstance(item, str) for item in (kind, title, href)):
+            raise ValueError(f"{entry['id']}: resource kind, title and URL must be strings")
+        url = urlsplit(href)
+        if (kind not in {"link", "image", "audio", "video", "pdf"}
+                or not title.strip() or url.scheme != "https" or not url.hostname
+                or url.username is not None or any(char.isspace() for char in href)
+                or (kind, href) in seen):
+            raise ValueError(f"{entry['id']}: invalid or duplicate resource")
+        seen.add((kind, href))
+
+
 def assemble(version):
     corpus = read(CONTENT / "pack.json")
     corpus.update(content_version=version, lexemes=[], senses=[], examples=[])
@@ -108,12 +127,14 @@ def assemble(version):
         if word["type"] not in {"WORD", "PHRASE", "IDIOM"}:
             raise ValueError(f"{word['id']}: unsupported word type")
         for sense in senses:
+            validate_resources(sense)
             if not sense["definition"].strip():
                 raise ValueError(f"{sense['id']}: definition is required")
             language = sense.get("definition_language", "en")
             if not LANGUAGE_TAG.fullmatch(language):
                 raise ValueError(f"{sense['id']}: invalid definition_language")
             for example in sense.pop("examples"):
+                validate_resources(example)
                 ipa = example.get("ipa")
                 if ipa is not None and (not isinstance(ipa, str) or not ipa.strip()):
                     raise ValueError(f"{example['id']}: ipa must contain a transcription")
