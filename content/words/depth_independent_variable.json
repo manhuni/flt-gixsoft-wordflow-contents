@@ -1,0 +1,56 @@
+{
+  "id": "lx_depth_independent_variable",
+  "text": "independent variable",
+  "type": "PHRASE",
+  "frequency": 100,
+  "ipa": "/ˌɪndɪˈpɛndənt ˈvɛɹiəbəl/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_high",
+    "topic_education_depth_experiments"
+  ],
+  "senses": [
+    {
+      "id": "sn_depth_independent_variable",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "A factor deliberately changed in an experiment to test its effect on an outcome.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_depth_independent_variable_1",
+          "sentence": "The independent variable is whether the plants receive fertilizer. The dependent variable is the height after three weeks. The control group gets plain water, and the class mixes the pots on the shelf so daylight does not become a confounding variable.",
+          "target": "independent variable",
+          "cefr": "B2",
+          "ipa": "/ðə ˌɪndɪˈpɛndənt ˈvɛɹiəbəl ɪz ˈwɛðɚ ðə plænts ɹəˈsiv ˈfɝtəˌlaɪzɚ ðə dɪˈpɛndənt ˈvɛɹiəbəl ɪz ðə haɪt ˈæftɚ θɹi wiks ðə kənˈtɹoʊl ɡɹup ɡɛts pleɪn ˈwɔtɚ ənd ðə klæs ˈmɪksəz ðə pɑts ɑn ðə ʃɛlf soʊ ˈdeɪˌlaɪt dʌz nɑt bɪˈkʌm ə kənˈfaʊndɪŋ ˈvɛɹiəbəl/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/experiments-1.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ex_depth_independent_variable_2",
+          "sentence": "For a test of a new reading exercise, the independent variable is the exercise and the dependent variable is the reading score. The control group does the usual exercise. If only the new group receives extra lessons, that extra time may be a confounding variable.",
+          "target": "independent variable",
+          "cefr": "B2",
+          "ipa": "/fɚ ə tɛst əv ə nu ˈɹidɪŋ ˈɛksɚˌsaɪz ðə ˌɪndɪˈpɛndənt ˈvɛɹiəbəl ɪz ðə ˈɛksɚˌsaɪz ənd ðə dɪˈpɛndənt ˈvɛɹiəbəl ɪz ðə ˈɹidɪŋ skɔɹ ðə kənˈtɹoʊl ɡɹup dʌz ðə ˈjuʒəwəl ˈɛksɚˌsaɪz ɪf ˈoʊnli ðə nu ɡɹup ɹəˈsivz ˈɛkstɹə ˈlɛsənz ðæt ˈɛkstɹə taɪm meɪ bi ə kənˈfaʊndɪŋ ˈvɛɹiəbəl/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/experiments-2.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

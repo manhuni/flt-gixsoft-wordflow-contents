@@ -1,0 +1,56 @@
+{
+  "id": "lx_depth_inclusion_criteria",
+  "text": "inclusion criteria",
+  "type": "PHRASE",
+  "frequency": 100,
+  "ipa": "/ɪnˈkluʒən kɹaɪˈtɪɹiə/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_post",
+    "topic_education_depth_evidence"
+  ],
+  "senses": [
+    {
+      "id": "sn_depth_inclusion_criteria",
+      "pos": "noun",
+      "cefr": "C1",
+      "definition": "Rules defining which studies, participants or records qualify for inclusion in an analysis or review.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_depth_inclusion_criteria_1",
+          "sentence": "Before the systematic review starts, the team writes inclusion criteria for studies of school meals. Several studies report comparable results, so the team runs a meta-analysis. It also checks trial registers for missing studies because publication bias could make the pooled result look more favorable.",
+          "target": "inclusion criteria",
+          "cefr": "C1",
+          "ipa": "/bɪˈfɔɹ ðə ˌsɪstəˈmætɪk ɹɪˈvju stɑɹts ðə tim ɹaɪts ɪnˈkluʒən kɹaɪˈtɪɹiə fɚ ˈstʌdiz əv skul milz ˈsɛvɹəl ˈstʌdiz ɹiˈpɔɹt ˈkɑmpɚəbəl ɹɪˈzʌlts soʊ ðə tim ɹʌnz ə ˈmɛtə əˈnæləsəs ɪt ˈɔlsoʊ tʃɛks ˈtɹaɪəl ˈɹɛdʒəstɚz fɚ ˈmɪsɪŋ ˈstʌdiz bɪˈkɔz ˌpʌblɪˈkeɪʃən ˈbaɪəs kʊd meɪk ðə puld ɹɪˈzʌlt lʊk mɔɹ ˈfeɪvɚəbəl/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/evidence-1.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ex_depth_inclusion_criteria_2",
+          "sentence": "A systematic review can summarize evidence without a meta-analysis when the outcomes differ too much. The authors keep the same inclusion criteria and explain their decision. They also consider publication bias if studies with neutral results are harder to find.",
+          "target": "inclusion criteria",
+          "cefr": "C1",
+          "ipa": "/ə ˌsɪstəˈmætɪk ɹɪˈvju kæn ˈsʌmɚˌaɪz ˈɛvədəns wɪˈθaʊt ə ˈmɛtə əˈnæləsəs wɛn ðə ˈaʊtˌkʌmz ˈdɪfɚ tu mʌtʃ ðə ˈɔθɚz kip ðə seɪm ɪnˈkluʒən kɹaɪˈtɪɹiə ənd ɪkspˈleɪn ðɛɹ dɪˈsɪʒən ðeɪ ˈɔlsoʊ kənˈsɪdɚ ˌpʌblɪˈkeɪʃən ˈbaɪəs ɪf ˈstʌdiz wɪð ˈnutɹəl ɹɪˈzʌlts ɚ ˈhɑɹdɚ tə faɪnd/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/evidence-2.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

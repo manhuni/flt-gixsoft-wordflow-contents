@@ -1,0 +1,63 @@
+{
+  "id": "lx_depth_confidence_interval",
+  "text": "confidence interval",
+  "type": "PHRASE",
+  "frequency": 100,
+  "ipa": "/ˈkɑnfədəns ˈɪntɚvəl/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_uni",
+    "topic_education_depth_inference"
+  ],
+  "senses": [
+    {
+      "id": "sn_depth_confidence_interval",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "A range calculated by a method designed to contain the true parameter a specified proportion of the time across repeated samples, under stated assumptions.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_depth_confidence_interval_1",
+          "sentence": "A trial uses random assignment to compare two study apps. Volunteers all come from one advanced class, so sampling bias may limit how widely we can apply the findings. The report gives an effect size for the score difference and a confidence interval to show its precision.",
+          "target": "confidence interval",
+          "cefr": "B2",
+          "ipa": "/ə ˈtɹaɪəl ˈjusəz ˈɹændəm əˈsaɪnmənt tə kəmˈpɛɹ tu ˈstʌdi æps ˌvɑlənˈtɪɹz ɔl kʌm fɹəm wʌn ədˈvænst klæs soʊ ˈsæmplɪŋ ˈbaɪəs meɪ ˈlɪmət haʊ ˈwaɪdli wi kæn əpˈlaɪ ðə ˈfaɪndɪŋz ðə ɹiˈpɔɹt ɡɪvz ən ɪˈfɛkt saɪz fɚ ðə skɔɹ ˈdɪfɚəns ənd ə ˈkɑnfədəns ˈɪntɚvəl tə ʃoʊ ɪts pɹiˈsɪʒən/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/inference-1.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ex_depth_confidence_interval_2",
+          "sentence": "Random assignment can balance groups without fixing sampling bias. In a small pilot study, the team finds a large effect size but a wide confidence interval. A second team must decide whether the estimate is precise enough to guide a larger trial.",
+          "target": "confidence interval",
+          "cefr": "B2",
+          "ipa": "/ˈɹændəm əˈsaɪnmənt kæn ˈbæləns ɡɹups wɪˈθaʊt ˈfɪksɪŋ ˈsæmplɪŋ ˈbaɪəs ɪn ə smɔl ˈpaɪlət ˈstʌdi ðə tim faɪndz ə lɑɹdʒ ɪˈfɛkt saɪz bʌt ə waɪd ˈkɑnfədəns ˈɪntɚvəl ə ˈsɛkənd tim mʌst ˌdɪˈsaɪd ˈwɛðɚ ðə ˈɛstəmət ɪz pɹɪˈsaɪs ɪˈnʌf tə ɡaɪd ə ˈlɑɹdʒɚ ˈtɹaɪəl/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/inference-2.mp3"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Confidence Intervals | OpenStax",
+          "url": "https://openstax.org/books/introductory-statistics/pages/8-introduction"
+        }
+      ]
+    }
+  ]
+}

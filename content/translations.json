@@ -26913,5 +26913,789 @@
     "locale": "de",
     "text": "Professor — Eine Lehrperson mit einer Professur, deren genaue Bezeichnung je nach Einrichtung und Land variiert.",
     "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sort_vi_1",
+    "sense_id": "sn_depth_sort",
+    "locale": "vi",
+    "text": "phân loại — Xếp các đồ vật vào từng nhóm theo đặc điểm chung.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sort_es_1",
+    "sense_id": "sn_depth_sort",
+    "locale": "es",
+    "text": "clasificar — Agrupar cosas que tienen una característica en común.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sort_fr_1",
+    "sense_id": "sn_depth_sort",
+    "locale": "fr",
+    "text": "trier — Regrouper des objets selon une caractéristique commune.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sort_de_1",
+    "sense_id": "sn_depth_sort",
+    "locale": "de",
+    "text": "sortieren — Dinge nach einem gemeinsamen Merkmal in Gruppen einteilen.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_match_vi_1",
+    "sense_id": "sn_depth_match",
+    "locale": "vi",
+    "text": "ghép cho khớp — Tìm hai vật giống nhau ở một điểm hoặc thuộc cùng một cặp.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_match_es_1",
+    "sense_id": "sn_depth_match",
+    "locale": "es",
+    "text": "emparejar — Encontrar dos cosas que coinciden en algo o que van juntas.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_match_fr_1",
+    "sense_id": "sn_depth_match",
+    "locale": "fr",
+    "text": "associer — Mettre ensemble deux objets qui se ressemblent sur un point ou qui vont de pair.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_match_de_1",
+    "sense_id": "sn_depth_match",
+    "locale": "de",
+    "text": "zuordnen — Zwei Dinge finden, die in einem Merkmal übereinstimmen oder zusammengehören.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_pattern_vi_1",
+    "sense_id": "sn_depth_pattern",
+    "locale": "vi",
+    "text": "mẫu lặp — Cách sắp xếp lặp lại giúp em đoán được phần tiếp theo.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_pattern_es_1",
+    "sense_id": "sn_depth_pattern",
+    "locale": "es",
+    "text": "patrón — Disposición que se repite y permite anticipar lo que sigue.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_pattern_fr_1",
+    "sense_id": "sn_depth_pattern",
+    "locale": "fr",
+    "text": "motif répétitif — Disposition qui se répète et permet de deviner ce qui vient ensuite.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_pattern_de_1",
+    "sense_id": "sn_depth_pattern",
+    "locale": "de",
+    "text": "Muster — Eine Anordnung, die sich wiederholt und erkennen lässt, was als Nächstes kommt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sequence_vi_1",
+    "sense_id": "sn_depth_sequence",
+    "locale": "vi",
+    "text": "trình tự — Một loạt đồ vật hoặc việc làm theo thứ tự nhất định.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sequence_es_1",
+    "sense_id": "sn_depth_sequence",
+    "locale": "es",
+    "text": "secuencia — Serie de objetos o acciones en un orden determinado.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sequence_fr_1",
+    "sense_id": "sn_depth_sequence",
+    "locale": "fr",
+    "text": "suite — Ensemble d’objets ou d’actions qui se suivent dans un ordre précis.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sequence_de_1",
+    "sense_id": "sn_depth_sequence",
+    "locale": "de",
+    "text": "Reihenfolge — Eine Folge von Dingen oder Handlungen in einer bestimmten Ordnung.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equal_parts_vi_1",
+    "sense_id": "sn_depth_equal_parts",
+    "locale": "vi",
+    "text": "các phần bằng nhau — Những phần có cùng kích thước hoặc số lượng khi chia một tổng thể.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equal_parts_es_1",
+    "sense_id": "sn_depth_equal_parts",
+    "locale": "es",
+    "text": "partes iguales — Porciones o grupos del mismo tamaño en los que se divide un todo.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equal_parts_fr_1",
+    "sense_id": "sn_depth_equal_parts",
+    "locale": "fr",
+    "text": "parts égales — Morceaux ou groupes de même taille obtenus en partageant un tout.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equal_parts_de_1",
+    "sense_id": "sn_depth_equal_parts",
+    "locale": "de",
+    "text": "gleich große Teile — Stücke oder Gruppen gleicher Größe, in die ein Ganzes geteilt wird.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_unit_fraction_vi_1",
+    "sense_id": "sn_depth_unit_fraction",
+    "locale": "vi",
+    "text": "phân số đơn vị — Phân số có tử số bằng một, biểu thị một trong các phần bằng nhau của một tổng thể.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_unit_fraction_es_1",
+    "sense_id": "sn_depth_unit_fraction",
+    "locale": "es",
+    "text": "fracción unitaria — Fracción con numerador uno, que representa una de las partes iguales de un todo.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_unit_fraction_fr_1",
+    "sense_id": "sn_depth_unit_fraction",
+    "locale": "fr",
+    "text": "fraction unitaire — Fraction dont le numérateur vaut un et qui représente une des parts égales d’un tout.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_unit_fraction_de_1",
+    "sense_id": "sn_depth_unit_fraction",
+    "locale": "de",
+    "text": "Stammbruch — Bruch mit dem Zähler eins, der einen von mehreren gleich großen Teilen eines Ganzen darstellt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equivalent_fraction_vi_1",
+    "sense_id": "sn_depth_equivalent_fraction",
+    "locale": "vi",
+    "text": "phân số bằng nhau — Phân số có cùng giá trị với một phân số khác dù tử số và mẫu số có thể khác.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equivalent_fraction_es_1",
+    "sense_id": "sn_depth_equivalent_fraction",
+    "locale": "es",
+    "text": "fracción equivalente — Fracción que tiene el mismo valor que otra aunque cambien el numerador y el denominador.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equivalent_fraction_fr_1",
+    "sense_id": "sn_depth_equivalent_fraction",
+    "locale": "fr",
+    "text": "fraction équivalente — Fraction ayant la même valeur qu’une autre malgré un numérateur et un dénominateur différents.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_equivalent_fraction_de_1",
+    "sense_id": "sn_depth_equivalent_fraction",
+    "locale": "de",
+    "text": "gleichwertiger Bruch — Bruch, der denselben Wert wie ein anderer Bruch hat, auch wenn Zähler und Nenner verschieden sind.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_number_line_vi_1",
+    "sense_id": "sn_depth_number_line",
+    "locale": "vi",
+    "text": "trục số — Đường thẳng trên đó các số được đặt theo thứ tự tại vị trí tương ứng với giá trị của chúng.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_number_line_es_1",
+    "sense_id": "sn_depth_number_line",
+    "locale": "es",
+    "text": "recta numérica — Recta donde los números se sitúan en orden y en posiciones que corresponden a su valor.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_number_line_fr_1",
+    "sense_id": "sn_depth_number_line",
+    "locale": "fr",
+    "text": "droite graduée — Droite sur laquelle les nombres sont placés dans l’ordre, à des positions correspondant à leur valeur.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_number_line_de_1",
+    "sense_id": "sn_depth_number_line",
+    "locale": "de",
+    "text": "Zahlenstrahl — Linie, auf der Zahlen der Größe nach an den zu ihrem Wert passenden Stellen eingetragen sind.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_producer_vi_1",
+    "sense_id": "sn_depth_producer",
+    "locale": "vi",
+    "text": "sinh vật sản xuất — Sinh vật dùng năng lượng ánh sáng hoặc phản ứng hóa học để tạo chất hữu cơ từ các chất đơn giản.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_producer_es_1",
+    "sense_id": "sn_depth_producer",
+    "locale": "es",
+    "text": "productor — Organismo que fabrica materia orgánica a partir de sustancias simples con energía de la luz o de reacciones químicas.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_producer_fr_1",
+    "sense_id": "sn_depth_producer",
+    "locale": "fr",
+    "text": "producteur — Organisme qui fabrique de la matière organique à partir de substances simples grâce à la lumière ou à des réactions chimiques.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_producer_de_1",
+    "sense_id": "sn_depth_producer",
+    "locale": "de",
+    "text": "Produzent — Organismus, der mithilfe von Lichtenergie oder chemischen Reaktionen aus einfachen Stoffen organische Substanz bildet.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_consumer_vi_1",
+    "sense_id": "sn_depth_consumer",
+    "locale": "vi",
+    "text": "sinh vật tiêu thụ — Sinh vật lấy năng lượng và vật chất bằng cách ăn các sinh vật khác.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_consumer_es_1",
+    "sense_id": "sn_depth_consumer",
+    "locale": "es",
+    "text": "consumidor — Organismo que obtiene energía y materia al alimentarse de otros seres vivos.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_consumer_fr_1",
+    "sense_id": "sn_depth_consumer",
+    "locale": "fr",
+    "text": "consommateur — Organisme qui obtient de l’énergie et de la matière en se nourrissant d’autres êtres vivants.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_consumer_de_1",
+    "sense_id": "sn_depth_consumer",
+    "locale": "de",
+    "text": "Konsument — Organismus, der Energie und Stoffe gewinnt, indem er sich von anderen Organismen ernährt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_decomposer_vi_1",
+    "sense_id": "sn_depth_decomposer",
+    "locale": "vi",
+    "text": "sinh vật phân giải — Sinh vật phân hủy chất hữu cơ đã chết và giải phóng chất dinh dưỡng ra môi trường.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_decomposer_es_1",
+    "sense_id": "sn_depth_decomposer",
+    "locale": "es",
+    "text": "descomponedor — Organismo que degrada materia orgánica muerta y libera nutrientes al entorno.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_decomposer_fr_1",
+    "sense_id": "sn_depth_decomposer",
+    "locale": "fr",
+    "text": "décomposeur — Organisme qui dégrade la matière organique morte et libère des nutriments dans son milieu.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_decomposer_de_1",
+    "sense_id": "sn_depth_decomposer",
+    "locale": "de",
+    "text": "Destruent — Organismus, der tote organische Stoffe abbaut und Nährstoffe an seine Umgebung abgibt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_trophic_level_vi_1",
+    "sense_id": "sn_depth_trophic_level",
+    "locale": "vi",
+    "text": "bậc dinh dưỡng — Vị trí trong chuỗi thức ăn, xác định theo con đường mà sinh vật nhận năng lượng.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_trophic_level_es_1",
+    "sense_id": "sn_depth_trophic_level",
+    "locale": "es",
+    "text": "nivel trófico — Posición en una cadena alimentaria según la ruta por la que el organismo obtiene energía.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_trophic_level_fr_1",
+    "sense_id": "sn_depth_trophic_level",
+    "locale": "fr",
+    "text": "niveau trophique — Position dans une chaîne alimentaire, déterminée par la voie par laquelle l’organisme obtient son énergie.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_trophic_level_de_1",
+    "sense_id": "sn_depth_trophic_level",
+    "locale": "de",
+    "text": "trophische Ebene — Position in einer Nahrungskette, die sich daraus ergibt, auf welchem Weg ein Organismus Energie erhält.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_independent_variable_vi_1",
+    "sense_id": "sn_depth_independent_variable",
+    "locale": "vi",
+    "text": "biến độc lập — Yếu tố được chủ động thay đổi trong thí nghiệm để xem nó ảnh hưởng thế nào đến kết quả.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_independent_variable_es_1",
+    "sense_id": "sn_depth_independent_variable",
+    "locale": "es",
+    "text": "variable independiente — Factor que se modifica deliberadamente en un experimento para comprobar su efecto sobre un resultado.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_independent_variable_fr_1",
+    "sense_id": "sn_depth_independent_variable",
+    "locale": "fr",
+    "text": "variable indépendante — Facteur modifié volontairement dans une expérience pour tester son effet sur un résultat.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_independent_variable_de_1",
+    "sense_id": "sn_depth_independent_variable",
+    "locale": "de",
+    "text": "unabhängige Variable — Faktor, der in einem Experiment gezielt verändert wird, um seine Wirkung auf ein Ergebnis zu prüfen.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_dependent_variable_vi_1",
+    "sense_id": "sn_depth_dependent_variable",
+    "locale": "vi",
+    "text": "biến phụ thuộc — Kết quả được đo để xem nó có thay đổi khi yếu tố thí nghiệm thay đổi hay không.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_dependent_variable_es_1",
+    "sense_id": "sn_depth_dependent_variable",
+    "locale": "es",
+    "text": "variable dependiente — Resultado que se mide para saber si cambia al modificar un factor experimental.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_dependent_variable_fr_1",
+    "sense_id": "sn_depth_dependent_variable",
+    "locale": "fr",
+    "text": "variable dépendante — Résultat mesuré pour déterminer s’il varie lorsqu’un facteur expérimental change.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_dependent_variable_de_1",
+    "sense_id": "sn_depth_dependent_variable",
+    "locale": "de",
+    "text": "abhängige Variable — Messgröße, an der geprüft wird, ob sich ein Ergebnis mit dem experimentellen Faktor ändert.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_control_group_vi_1",
+    "sense_id": "sn_depth_control_group",
+    "locale": "vi",
+    "text": "nhóm đối chứng — Nhóm dùng làm mốc so sánh với nhóm được áp dụng biện pháp đang thử nghiệm.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_control_group_es_1",
+    "sense_id": "sn_depth_control_group",
+    "locale": "es",
+    "text": "grupo de control — Grupo que sirve de referencia para compararlo con el que recibe la intervención evaluada.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_control_group_fr_1",
+    "sense_id": "sn_depth_control_group",
+    "locale": "fr",
+    "text": "groupe témoin — Groupe qui sert de référence pour comparer les résultats avec ceux du groupe recevant l’intervention testée.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_control_group_de_1",
+    "sense_id": "sn_depth_control_group",
+    "locale": "de",
+    "text": "Kontrollgruppe — Gruppe, die als Vergleichsmaßstab für die Gruppe dient, an der die zu prüfende Maßnahme durchgeführt wird.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confounding_variable_vi_1",
+    "sense_id": "sn_depth_confounding_variable",
+    "locale": "vi",
+    "text": "biến gây nhiễu — Yếu tố liên quan cả đến yếu tố đang nghiên cứu lẫn kết quả, có thể làm sai lệch ước lượng về mối liên hệ giữa hai yếu tố đó.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confounding_variable_es_1",
+    "sense_id": "sn_depth_confounding_variable",
+    "locale": "es",
+    "text": "variable de confusión — Factor relacionado con la variable estudiada y con el resultado que puede distorsionar la relación estimada entre ambos.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confounding_variable_fr_1",
+    "sense_id": "sn_depth_confounding_variable",
+    "locale": "fr",
+    "text": "facteur de confusion — Facteur associé à la fois au facteur étudié et au résultat, susceptible de fausser l’estimation de leur relation.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confounding_variable_de_1",
+    "sense_id": "sn_depth_confounding_variable",
+    "locale": "de",
+    "text": "Störvariable — Faktor, der sowohl mit der untersuchten Einflussgröße als auch mit dem Ergebnis zusammenhängt und den geschätzten Zusammenhang verzerren kann.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_random_assignment_vi_1",
+    "sense_id": "sn_depth_random_assignment",
+    "locale": "vi",
+    "text": "phân nhóm ngẫu nhiên — Phân người tham gia vào các nhóm bằng cơ chế ngẫu nhiên để các nhóm có thể so sánh được xét trung bình.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_random_assignment_es_1",
+    "sense_id": "sn_depth_random_assignment",
+    "locale": "es",
+    "text": "asignación aleatoria — Distribución por azar en grupos de estudio para que, en promedio, sean comparables.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_random_assignment_fr_1",
+    "sense_id": "sn_depth_random_assignment",
+    "locale": "fr",
+    "text": "répartition aléatoire — Attribution des groupes d’étude par le hasard afin qu’ils soient comparables en moyenne.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_random_assignment_de_1",
+    "sense_id": "sn_depth_random_assignment",
+    "locale": "de",
+    "text": "zufällige Zuteilung — Einteilung in Studiengruppen per Zufall, damit die Gruppen im Mittel vergleichbar sind.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sampling_bias_vi_1",
+    "sense_id": "sn_depth_sampling_bias",
+    "locale": "vi",
+    "text": "thiên lệch chọn mẫu — Khác biệt có tính hệ thống giữa mẫu và quần thể đích do cách tuyển chọn hoặc đưa người tham gia vào mẫu.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sampling_bias_es_1",
+    "sense_id": "sn_depth_sampling_bias",
+    "locale": "es",
+    "text": "sesgo de muestreo — Diferencia sistemática entre la muestra y la población objetivo originada por la selección o inclusión de participantes.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sampling_bias_fr_1",
+    "sense_id": "sn_depth_sampling_bias",
+    "locale": "fr",
+    "text": "biais d’échantillonnage — Écart systématique entre l’échantillon et la population cible dû à la manière de sélectionner ou d’inclure les participants.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_sampling_bias_de_1",
+    "sense_id": "sn_depth_sampling_bias",
+    "locale": "de",
+    "text": "Stichprobenverzerrung — Systematischer Unterschied zwischen Stichprobe und Zielpopulation, der durch Auswahl oder Aufnahme der Teilnehmenden entsteht.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_effect_size_vi_1",
+    "sense_id": "sn_depth_effect_size",
+    "locale": "vi",
+    "text": "kích thước hiệu ứng — Đại lượng bằng số biểu thị mức độ lớn của một chênh lệch hoặc mối liên hệ.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_effect_size_es_1",
+    "sense_id": "sn_depth_effect_size",
+    "locale": "es",
+    "text": "tamaño del efecto — Medida numérica de la magnitud de una diferencia o asociación.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_effect_size_fr_1",
+    "sense_id": "sn_depth_effect_size",
+    "locale": "fr",
+    "text": "taille d’effet — Mesure numérique de l’ampleur d’une différence ou d’une association.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_effect_size_de_1",
+    "sense_id": "sn_depth_effect_size",
+    "locale": "de",
+    "text": "Effektgröße — Kennzahl dafür, wie groß ein Unterschied oder Zusammenhang ist.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confidence_interval_vi_1",
+    "sense_id": "sn_depth_confidence_interval",
+    "locale": "vi",
+    "text": "khoảng tin cậy — Khoảng được tính bằng phương pháp sao cho, với các giả định đã nêu, một tỷ lệ xác định các khoảng tạo từ những lần lấy mẫu lặp lại sẽ chứa tham số thật.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confidence_interval_es_1",
+    "sense_id": "sn_depth_confidence_interval",
+    "locale": "es",
+    "text": "intervalo de confianza — Rango obtenido por un método que, bajo ciertos supuestos, contiene el parámetro verdadero en una proporción especificada de muestras repetidas.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confidence_interval_fr_1",
+    "sense_id": "sn_depth_confidence_interval",
+    "locale": "fr",
+    "text": "intervalle de confiance — Intervalle calculé par une méthode qui, sous les hypothèses retenues, contient la vraie valeur du paramètre dans une proportion déterminée d’échantillons répétés.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_confidence_interval_de_1",
+    "sense_id": "sn_depth_confidence_interval",
+    "locale": "de",
+    "text": "Konfidenzintervall — Bereich, der mit einem Verfahren berechnet wird, das unter den angegebenen Annahmen in einem festgelegten Anteil wiederholter Stichproben den wahren Parameter einschließt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_systematic_review_vi_1",
+    "sense_id": "sn_depth_systematic_review",
+    "locale": "vi",
+    "text": "tổng quan hệ thống — Tổng quan dùng phương pháp rõ ràng, có thể lặp lại để tìm, chọn, đánh giá và tổng hợp bằng chứng cho một câu hỏi cụ thể.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_systematic_review_es_1",
+    "sense_id": "sn_depth_systematic_review",
+    "locale": "es",
+    "text": "revisión sistemática — Revisión que emplea métodos explícitos y reproducibles para buscar, seleccionar, evaluar y resumir la evidencia sobre una pregunta concreta.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_systematic_review_fr_1",
+    "sense_id": "sn_depth_systematic_review",
+    "locale": "fr",
+    "text": "revue systématique — Revue utilisant des méthodes explicites et reproductibles pour rechercher, sélectionner, évaluer et synthétiser les données relatives à une question précise.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_systematic_review_de_1",
+    "sense_id": "sn_depth_systematic_review",
+    "locale": "de",
+    "text": "systematische Übersichtsarbeit — Überblick, der Evidenz zu einer konkreten Frage mit transparenten und reproduzierbaren Methoden sucht, auswählt, bewertet und zusammenfasst.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_meta_analysis_vi_1",
+    "sense_id": "sn_depth_meta_analysis",
+    "locale": "vi",
+    "text": "phân tích gộp — Phân tích thống kê kết hợp các ước lượng tương thích từ nhiều nghiên cứu để trả lời một câu hỏi chung.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_meta_analysis_es_1",
+    "sense_id": "sn_depth_meta_analysis",
+    "locale": "es",
+    "text": "metaanálisis — Análisis estadístico que combina estimaciones compatibles de varios estudios para responder una pregunta común.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_meta_analysis_fr_1",
+    "sense_id": "sn_depth_meta_analysis",
+    "locale": "fr",
+    "text": "méta-analyse — Analyse statistique qui combine les estimations compatibles de plusieurs études pour répondre à une même question.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_meta_analysis_de_1",
+    "sense_id": "sn_depth_meta_analysis",
+    "locale": "de",
+    "text": "Metaanalyse — Statistische Analyse, die vergleichbare Schätzwerte aus mehreren Studien kombiniert, um eine gemeinsame Frage zu beantworten.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_inclusion_criteria_vi_1",
+    "sense_id": "sn_depth_inclusion_criteria",
+    "locale": "vi",
+    "text": "tiêu chí đưa vào — Quy tắc xác định nghiên cứu, người tham gia hoặc hồ sơ nào đủ điều kiện để đưa vào phân tích hay tổng quan.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_inclusion_criteria_es_1",
+    "sense_id": "sn_depth_inclusion_criteria",
+    "locale": "es",
+    "text": "criterios de inclusión — Reglas que determinan qué estudios, participantes o registros pueden incorporarse a un análisis o revisión.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_inclusion_criteria_fr_1",
+    "sense_id": "sn_depth_inclusion_criteria",
+    "locale": "fr",
+    "text": "critères d’inclusion — Règles qui déterminent quelles études, personnes ou données peuvent être retenues dans une analyse ou une revue.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_inclusion_criteria_de_1",
+    "sense_id": "sn_depth_inclusion_criteria",
+    "locale": "de",
+    "text": "Einschlusskriterien — Regeln, nach denen Studien, Personen oder Datensätze in eine Analyse oder Übersichtsarbeit aufgenommen werden.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_publication_bias_vi_1",
+    "sense_id": "sn_depth_publication_bias",
+    "locale": "vi",
+    "text": "thiên lệch công bố — Sai lệch xảy ra khi khả năng một nghiên cứu được công bố phụ thuộc vào kết quả của nó.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_publication_bias_es_1",
+    "sense_id": "sn_depth_publication_bias",
+    "locale": "es",
+    "text": "sesgo de publicación — Distorsión que se produce cuando la probabilidad de publicar un estudio depende de sus resultados.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_publication_bias_fr_1",
+    "sense_id": "sn_depth_publication_bias",
+    "locale": "fr",
+    "text": "biais de publication — Distorsion qui survient lorsque la probabilité de publication d’une étude dépend de ses résultats.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_publication_bias_de_1",
+    "sense_id": "sn_depth_publication_bias",
+    "locale": "de",
+    "text": "Publikationsverzerrung — Verzerrung, die entsteht, wenn die Wahrscheinlichkeit der Veröffentlichung einer Studie von ihren Ergebnissen abhängt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_manuscript_vi_1",
+    "sense_id": "sn_depth_manuscript",
+    "locale": "vi",
+    "text": "bản thảo — Phiên bản bài báo khoa học được tác giả chuẩn bị để nộp hoặc xuất bản.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_manuscript_es_1",
+    "sense_id": "sn_depth_manuscript",
+    "locale": "es",
+    "text": "manuscrito — Versión de un artículo académico preparada por sus autores para su envío o publicación.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_manuscript_fr_1",
+    "sense_id": "sn_depth_manuscript",
+    "locale": "fr",
+    "text": "manuscrit — Version d’un article scientifique préparée par les auteurs en vue de sa soumission ou de sa publication.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_manuscript_de_1",
+    "sense_id": "sn_depth_manuscript",
+    "locale": "de",
+    "text": "Manuskript — Fassung eines wissenschaftlichen Artikels, die das Autorenteam zur Einreichung oder Veröffentlichung vorbereitet.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_corresponding_author_vi_1",
+    "sense_id": "sn_depth_corresponding_author",
+    "locale": "vi",
+    "text": "tác giả liên hệ — Tác giả phụ trách trao đổi với tạp chí thay mặt nhóm tác giả.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_corresponding_author_es_1",
+    "sense_id": "sn_depth_corresponding_author",
+    "locale": "es",
+    "text": "autor de correspondencia — Autor encargado de comunicarse con la revista en nombre del equipo de autores.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_corresponding_author_fr_1",
+    "sense_id": "sn_depth_corresponding_author",
+    "locale": "fr",
+    "text": "auteur correspondant — Auteur chargé des échanges avec la revue au nom de l’ensemble des auteurs.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_corresponding_author_de_1",
+    "sense_id": "sn_depth_corresponding_author",
+    "locale": "de",
+    "text": "korrespondierender Autor — Mitglied des Autorenteams, das im Namen aller mit der Zeitschrift kommuniziert.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_data_availability_statement_vi_1",
+    "sense_id": "sn_depth_data_availability_statement",
+    "locale": "vi",
+    "text": "tuyên bố về khả năng truy cập dữ liệu — Phần nêu nơi lấy dữ liệu nghiên cứu hoặc lý do quyền truy cập bị hạn chế.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_data_availability_statement_es_1",
+    "sense_id": "sn_depth_data_availability_statement",
+    "locale": "es",
+    "text": "declaración de disponibilidad de datos — Texto que explica dónde obtener los datos de investigación o por qué su acceso es restringido.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_data_availability_statement_fr_1",
+    "sense_id": "sn_depth_data_availability_statement",
+    "locale": "fr",
+    "text": "déclaration de disponibilité des données — Texte qui indique où obtenir les données de recherche ou pourquoi leur accès est limité.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_data_availability_statement_de_1",
+    "sense_id": "sn_depth_data_availability_statement",
+    "locale": "de",
+    "text": "Erklärung zur Datenverfügbarkeit — Angabe dazu, wo Forschungsdaten erhältlich sind oder warum der Zugang eingeschränkt ist.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_open_access_vi_1",
+    "sense_id": "sn_depth_open_access",
+    "locale": "vi",
+    "text": "truy cập mở — Khả năng đọc công trình học thuật trực tuyến mà không cần đăng ký thuê bao hoặc trả tiền.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_open_access_es_1",
+    "sense_id": "sn_depth_open_access",
+    "locale": "es",
+    "text": "acceso abierto — Acceso en línea a trabajos académicos que cualquiera puede leer sin suscripción ni pago.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_open_access_fr_1",
+    "sense_id": "sn_depth_open_access",
+    "locale": "fr",
+    "text": "accès ouvert — Accès en ligne à des travaux scientifiques que chacun peut lire sans abonnement ni paiement.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_depth_open_access_de_1",
+    "sense_id": "sn_depth_open_access",
+    "locale": "de",
+    "text": "offener Zugang — Onlinezugang zu wissenschaftlichen Arbeiten, die alle ohne Abonnement oder Zahlung lesen können.",
+    "rank": 1
   }
 ]

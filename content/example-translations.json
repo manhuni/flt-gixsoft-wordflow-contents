@@ -5354,5 +5354,1125 @@
     "example_id": "ex_edu_professor",
     "locale": "de",
     "text": "Die Professorin stellte vor dem Seminar das Forschungsteam vor. Danach lud sie die Studierenden ein, Fragen zur Arbeit der Gruppe zu stellen."
+  },
+  {
+    "example_id": "ex_depth_sort_1",
+    "locale": "vi",
+    "text": "Chúng em phân loại cúc áo theo màu rồi ghép mỗi chiếc cúc với một tấm thẻ cùng màu. Sau đó, chúng em xếp cúc đỏ và xanh dương thành một mẫu lặp. Nếu chiếc cuối cùng màu xanh dương thì tiếp theo sẽ là cúc màu gì?"
+  },
+  {
+    "example_id": "ex_depth_sort_1",
+    "locale": "es",
+    "text": "Clasificamos los botones por colores y emparejamos cada uno con una tarjeta del mismo color. Luego hacemos un patrón con botones rojos y azules. ¿Qué color sigue en la secuencia si el último botón era azul?"
+  },
+  {
+    "example_id": "ex_depth_sort_1",
+    "locale": "fr",
+    "text": "Nous trions les boutons par couleur et associons chaque bouton à une carte de la même couleur. Puis nous créons un motif avec des boutons rouges et bleus. Quelle couleur vient ensuite dans la suite si le dernier bouton était bleu ?"
+  },
+  {
+    "example_id": "ex_depth_sort_1",
+    "locale": "de",
+    "text": "Wir sortieren die Knöpfe nach Farben und ordnen jedem Knopf eine Karte derselben Farbe zu. Dann legen wir ein Muster aus roten und blauen Knöpfen. Welche Farbe kommt als Nächstes, wenn der letzte Knopf blau war?"
+  },
+  {
+    "example_id": "ex_depth_sort_2",
+    "locale": "vi",
+    "text": "Chúng em phân loại các thẻ tranh và ghép mỗi con vật với con non của nó. Tiếp đó, chúng em vỗ tay, gõ nhẹ, lại vỗ tay rồi gõ nhẹ. Cô giáo hỏi động tác tiếp theo là gì và vì sao mẫu lặp cho ta biết điều đó."
+  },
+  {
+    "example_id": "ex_depth_sort_2",
+    "locale": "es",
+    "text": "Clasificamos las tarjetas ilustradas y emparejamos cada animal con su cría. Después damos una palmada, damos un golpecito, volvemos a aplaudir y damos otro golpecito. La maestra pregunta qué acción sigue en la secuencia y cómo lo sabemos por el patrón."
+  },
+  {
+    "example_id": "ex_depth_sort_2",
+    "locale": "fr",
+    "text": "Nous trions les cartes illustrées et associons chaque animal à son petit. Ensuite, nous frappons dans nos mains, tapotons, frappons à nouveau dans nos mains et tapotons encore. La maîtresse demande quel geste vient ensuite dans la suite et comment le motif nous aide à le trouver."
+  },
+  {
+    "example_id": "ex_depth_sort_2",
+    "locale": "de",
+    "text": "Wir sortieren die Bildkarten und ordnen jedem Tier sein Junges zu. Dann klatschen wir, klopfen, klatschen und klopfen noch einmal. Die Lehrerin fragt, welche Bewegung als Nächstes kommt und woran wir das im Muster erkennen."
+  },
+  {
+    "example_id": "ex_depth_match_1",
+    "locale": "vi",
+    "text": "Chúng em phân loại cúc áo theo màu rồi ghép mỗi chiếc cúc với một tấm thẻ cùng màu. Sau đó, chúng em xếp cúc đỏ và xanh dương thành một mẫu lặp. Nếu chiếc cuối cùng màu xanh dương thì tiếp theo sẽ là cúc màu gì?"
+  },
+  {
+    "example_id": "ex_depth_match_1",
+    "locale": "es",
+    "text": "Clasificamos los botones por colores y emparejamos cada uno con una tarjeta del mismo color. Luego hacemos un patrón con botones rojos y azules. ¿Qué color sigue en la secuencia si el último botón era azul?"
+  },
+  {
+    "example_id": "ex_depth_match_1",
+    "locale": "fr",
+    "text": "Nous trions les boutons par couleur et associons chaque bouton à une carte de la même couleur. Puis nous créons un motif avec des boutons rouges et bleus. Quelle couleur vient ensuite dans la suite si le dernier bouton était bleu ?"
+  },
+  {
+    "example_id": "ex_depth_match_1",
+    "locale": "de",
+    "text": "Wir sortieren die Knöpfe nach Farben und ordnen jedem Knopf eine Karte derselben Farbe zu. Dann legen wir ein Muster aus roten und blauen Knöpfen. Welche Farbe kommt als Nächstes, wenn der letzte Knopf blau war?"
+  },
+  {
+    "example_id": "ex_depth_match_2",
+    "locale": "vi",
+    "text": "Chúng em phân loại các thẻ tranh và ghép mỗi con vật với con non của nó. Tiếp đó, chúng em vỗ tay, gõ nhẹ, lại vỗ tay rồi gõ nhẹ. Cô giáo hỏi động tác tiếp theo là gì và vì sao mẫu lặp cho ta biết điều đó."
+  },
+  {
+    "example_id": "ex_depth_match_2",
+    "locale": "es",
+    "text": "Clasificamos las tarjetas ilustradas y emparejamos cada animal con su cría. Después damos una palmada, damos un golpecito, volvemos a aplaudir y damos otro golpecito. La maestra pregunta qué acción sigue en la secuencia y cómo lo sabemos por el patrón."
+  },
+  {
+    "example_id": "ex_depth_match_2",
+    "locale": "fr",
+    "text": "Nous trions les cartes illustrées et associons chaque animal à son petit. Ensuite, nous frappons dans nos mains, tapotons, frappons à nouveau dans nos mains et tapotons encore. La maîtresse demande quel geste vient ensuite dans la suite et comment le motif nous aide à le trouver."
+  },
+  {
+    "example_id": "ex_depth_match_2",
+    "locale": "de",
+    "text": "Wir sortieren die Bildkarten und ordnen jedem Tier sein Junges zu. Dann klatschen wir, klopfen, klatschen und klopfen noch einmal. Die Lehrerin fragt, welche Bewegung als Nächstes kommt und woran wir das im Muster erkennen."
+  },
+  {
+    "example_id": "ex_depth_pattern_1",
+    "locale": "vi",
+    "text": "Chúng em phân loại cúc áo theo màu rồi ghép mỗi chiếc cúc với một tấm thẻ cùng màu. Sau đó, chúng em xếp cúc đỏ và xanh dương thành một mẫu lặp. Nếu chiếc cuối cùng màu xanh dương thì tiếp theo sẽ là cúc màu gì?"
+  },
+  {
+    "example_id": "ex_depth_pattern_1",
+    "locale": "es",
+    "text": "Clasificamos los botones por colores y emparejamos cada uno con una tarjeta del mismo color. Luego hacemos un patrón con botones rojos y azules. ¿Qué color sigue en la secuencia si el último botón era azul?"
+  },
+  {
+    "example_id": "ex_depth_pattern_1",
+    "locale": "fr",
+    "text": "Nous trions les boutons par couleur et associons chaque bouton à une carte de la même couleur. Puis nous créons un motif avec des boutons rouges et bleus. Quelle couleur vient ensuite dans la suite si le dernier bouton était bleu ?"
+  },
+  {
+    "example_id": "ex_depth_pattern_1",
+    "locale": "de",
+    "text": "Wir sortieren die Knöpfe nach Farben und ordnen jedem Knopf eine Karte derselben Farbe zu. Dann legen wir ein Muster aus roten und blauen Knöpfen. Welche Farbe kommt als Nächstes, wenn der letzte Knopf blau war?"
+  },
+  {
+    "example_id": "ex_depth_pattern_2",
+    "locale": "vi",
+    "text": "Chúng em phân loại các thẻ tranh và ghép mỗi con vật với con non của nó. Tiếp đó, chúng em vỗ tay, gõ nhẹ, lại vỗ tay rồi gõ nhẹ. Cô giáo hỏi động tác tiếp theo là gì và vì sao mẫu lặp cho ta biết điều đó."
+  },
+  {
+    "example_id": "ex_depth_pattern_2",
+    "locale": "es",
+    "text": "Clasificamos las tarjetas ilustradas y emparejamos cada animal con su cría. Después damos una palmada, damos un golpecito, volvemos a aplaudir y damos otro golpecito. La maestra pregunta qué acción sigue en la secuencia y cómo lo sabemos por el patrón."
+  },
+  {
+    "example_id": "ex_depth_pattern_2",
+    "locale": "fr",
+    "text": "Nous trions les cartes illustrées et associons chaque animal à son petit. Ensuite, nous frappons dans nos mains, tapotons, frappons à nouveau dans nos mains et tapotons encore. La maîtresse demande quel geste vient ensuite dans la suite et comment le motif nous aide à le trouver."
+  },
+  {
+    "example_id": "ex_depth_pattern_2",
+    "locale": "de",
+    "text": "Wir sortieren die Bildkarten und ordnen jedem Tier sein Junges zu. Dann klatschen wir, klopfen, klatschen und klopfen noch einmal. Die Lehrerin fragt, welche Bewegung als Nächstes kommt und woran wir das im Muster erkennen."
+  },
+  {
+    "example_id": "ex_depth_sequence_1",
+    "locale": "vi",
+    "text": "Chúng em phân loại cúc áo theo màu rồi ghép mỗi chiếc cúc với một tấm thẻ cùng màu. Sau đó, chúng em xếp cúc đỏ và xanh dương thành một mẫu lặp. Nếu chiếc cuối cùng màu xanh dương thì tiếp theo sẽ là cúc màu gì?"
+  },
+  {
+    "example_id": "ex_depth_sequence_1",
+    "locale": "es",
+    "text": "Clasificamos los botones por colores y emparejamos cada uno con una tarjeta del mismo color. Luego hacemos un patrón con botones rojos y azules. ¿Qué color sigue en la secuencia si el último botón era azul?"
+  },
+  {
+    "example_id": "ex_depth_sequence_1",
+    "locale": "fr",
+    "text": "Nous trions les boutons par couleur et associons chaque bouton à une carte de la même couleur. Puis nous créons un motif avec des boutons rouges et bleus. Quelle couleur vient ensuite dans la suite si le dernier bouton était bleu ?"
+  },
+  {
+    "example_id": "ex_depth_sequence_1",
+    "locale": "de",
+    "text": "Wir sortieren die Knöpfe nach Farben und ordnen jedem Knopf eine Karte derselben Farbe zu. Dann legen wir ein Muster aus roten und blauen Knöpfen. Welche Farbe kommt als Nächstes, wenn der letzte Knopf blau war?"
+  },
+  {
+    "example_id": "ex_depth_sequence_2",
+    "locale": "vi",
+    "text": "Chúng em phân loại các thẻ tranh và ghép mỗi con vật với con non của nó. Tiếp đó, chúng em vỗ tay, gõ nhẹ, lại vỗ tay rồi gõ nhẹ. Cô giáo hỏi động tác tiếp theo là gì và vì sao mẫu lặp cho ta biết điều đó."
+  },
+  {
+    "example_id": "ex_depth_sequence_2",
+    "locale": "es",
+    "text": "Clasificamos las tarjetas ilustradas y emparejamos cada animal con su cría. Después damos una palmada, damos un golpecito, volvemos a aplaudir y damos otro golpecito. La maestra pregunta qué acción sigue en la secuencia y cómo lo sabemos por el patrón."
+  },
+  {
+    "example_id": "ex_depth_sequence_2",
+    "locale": "fr",
+    "text": "Nous trions les cartes illustrées et associons chaque animal à son petit. Ensuite, nous frappons dans nos mains, tapotons, frappons à nouveau dans nos mains et tapotons encore. La maîtresse demande quel geste vient ensuite dans la suite et comment le motif nous aide à le trouver."
+  },
+  {
+    "example_id": "ex_depth_sequence_2",
+    "locale": "de",
+    "text": "Wir sortieren die Bildkarten und ordnen jedem Tier sein Junges zu. Dann klatschen wir, klopfen, klatschen und klopfen noch einmal. Die Lehrerin fragt, welche Bewegung als Nächstes kommt und woran wir das im Muster erkennen."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_1",
+    "locale": "vi",
+    "text": "Chúng em cắt một dải giấy thành bốn phần bằng nhau. Một mảnh biểu thị phân số đơn vị một phần tư. Trên trục số, hai phần tư nằm đúng tại vị trí của một phần hai, nên hai phân số có cùng giá trị."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_1",
+    "locale": "es",
+    "text": "Cortamos una tira en cuatro partes iguales. Un trozo representa una fracción unitaria: un cuarto. En la recta numérica, dos cuartos y un medio quedan en el mismo punto, así que son fracciones equivalentes."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_1",
+    "locale": "fr",
+    "text": "Nous découpons une bande en quatre parts égales. Un morceau représente une fraction unitaire : un quart. Sur la droite graduée, deux quarts et un demi occupent le même point ; ce sont donc des fractions équivalentes."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_1",
+    "locale": "de",
+    "text": "Wir schneiden einen Streifen in vier gleich große Teile. Ein Stück steht für den Stammbruch ein Viertel. Auf dem Zahlenstrahl liegen zwei Viertel und ein Halb am selben Punkt. Die beiden Brüche sind also gleichwertig."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_2",
+    "locale": "vi",
+    "text": "Hãy vẽ hai thanh có cùng chiều dài. Chia thanh đầu thành ba phần bằng nhau và thanh thứ hai thành sáu phần bằng nhau. Tô một phần ba để biểu thị phân số đơn vị, rồi tìm một phân số bằng nó trên thanh thứ hai. Dùng trục số để kiểm tra kết quả."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_2",
+    "locale": "es",
+    "text": "Dibuja dos barras de la misma longitud. Divide la primera en tres partes iguales y la segunda en seis. Colorea un tercio como fracción unitaria y encuentra una fracción equivalente en la segunda barra. Comprueba tu respuesta en una recta numérica."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_2",
+    "locale": "fr",
+    "text": "Trace deux bandes de même longueur. Divise la première en trois parts égales et la seconde en six. Colorie un tiers pour représenter une fraction unitaire et trouve une fraction équivalente sur la seconde bande. Vérifie ta réponse sur une droite graduée."
+  },
+  {
+    "example_id": "ex_depth_equal_parts_2",
+    "locale": "de",
+    "text": "Zeichne zwei gleich lange Streifen. Teile den ersten in drei gleich große Teile und den zweiten in sechs. Male ein Drittel als Stammbruch aus und finde auf dem zweiten Streifen einen gleichwertigen Bruch. Prüfe deine Antwort auf dem Zahlenstrahl."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_1",
+    "locale": "vi",
+    "text": "Chúng em cắt một dải giấy thành bốn phần bằng nhau. Một mảnh biểu thị phân số đơn vị một phần tư. Trên trục số, hai phần tư nằm đúng tại vị trí của một phần hai, nên hai phân số có cùng giá trị."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_1",
+    "locale": "es",
+    "text": "Cortamos una tira en cuatro partes iguales. Un trozo representa una fracción unitaria: un cuarto. En la recta numérica, dos cuartos y un medio quedan en el mismo punto, así que son fracciones equivalentes."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_1",
+    "locale": "fr",
+    "text": "Nous découpons une bande en quatre parts égales. Un morceau représente une fraction unitaire : un quart. Sur la droite graduée, deux quarts et un demi occupent le même point ; ce sont donc des fractions équivalentes."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_1",
+    "locale": "de",
+    "text": "Wir schneiden einen Streifen in vier gleich große Teile. Ein Stück steht für den Stammbruch ein Viertel. Auf dem Zahlenstrahl liegen zwei Viertel und ein Halb am selben Punkt. Die beiden Brüche sind also gleichwertig."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_2",
+    "locale": "vi",
+    "text": "Hãy vẽ hai thanh có cùng chiều dài. Chia thanh đầu thành ba phần bằng nhau và thanh thứ hai thành sáu phần bằng nhau. Tô một phần ba để biểu thị phân số đơn vị, rồi tìm một phân số bằng nó trên thanh thứ hai. Dùng trục số để kiểm tra kết quả."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_2",
+    "locale": "es",
+    "text": "Dibuja dos barras de la misma longitud. Divide la primera en tres partes iguales y la segunda en seis. Colorea un tercio como fracción unitaria y encuentra una fracción equivalente en la segunda barra. Comprueba tu respuesta en una recta numérica."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_2",
+    "locale": "fr",
+    "text": "Trace deux bandes de même longueur. Divise la première en trois parts égales et la seconde en six. Colorie un tiers pour représenter une fraction unitaire et trouve une fraction équivalente sur la seconde bande. Vérifie ta réponse sur une droite graduée."
+  },
+  {
+    "example_id": "ex_depth_unit_fraction_2",
+    "locale": "de",
+    "text": "Zeichne zwei gleich lange Streifen. Teile den ersten in drei gleich große Teile und den zweiten in sechs. Male ein Drittel als Stammbruch aus und finde auf dem zweiten Streifen einen gleichwertigen Bruch. Prüfe deine Antwort auf dem Zahlenstrahl."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_1",
+    "locale": "vi",
+    "text": "Chúng em cắt một dải giấy thành bốn phần bằng nhau. Một mảnh biểu thị phân số đơn vị một phần tư. Trên trục số, hai phần tư nằm đúng tại vị trí của một phần hai, nên hai phân số có cùng giá trị."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_1",
+    "locale": "es",
+    "text": "Cortamos una tira en cuatro partes iguales. Un trozo representa una fracción unitaria: un cuarto. En la recta numérica, dos cuartos y un medio quedan en el mismo punto, así que son fracciones equivalentes."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_1",
+    "locale": "fr",
+    "text": "Nous découpons une bande en quatre parts égales. Un morceau représente une fraction unitaire : un quart. Sur la droite graduée, deux quarts et un demi occupent le même point ; ce sont donc des fractions équivalentes."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_1",
+    "locale": "de",
+    "text": "Wir schneiden einen Streifen in vier gleich große Teile. Ein Stück steht für den Stammbruch ein Viertel. Auf dem Zahlenstrahl liegen zwei Viertel und ein Halb am selben Punkt. Die beiden Brüche sind also gleichwertig."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_2",
+    "locale": "vi",
+    "text": "Hãy vẽ hai thanh có cùng chiều dài. Chia thanh đầu thành ba phần bằng nhau và thanh thứ hai thành sáu phần bằng nhau. Tô một phần ba để biểu thị phân số đơn vị, rồi tìm một phân số bằng nó trên thanh thứ hai. Dùng trục số để kiểm tra kết quả."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_2",
+    "locale": "es",
+    "text": "Dibuja dos barras de la misma longitud. Divide la primera en tres partes iguales y la segunda en seis. Colorea un tercio como fracción unitaria y encuentra una fracción equivalente en la segunda barra. Comprueba tu respuesta en una recta numérica."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_2",
+    "locale": "fr",
+    "text": "Trace deux bandes de même longueur. Divise la première en trois parts égales et la seconde en six. Colorie un tiers pour représenter une fraction unitaire et trouve une fraction équivalente sur la seconde bande. Vérifie ta réponse sur une droite graduée."
+  },
+  {
+    "example_id": "ex_depth_equivalent_fraction_2",
+    "locale": "de",
+    "text": "Zeichne zwei gleich lange Streifen. Teile den ersten in drei gleich große Teile und den zweiten in sechs. Male ein Drittel als Stammbruch aus und finde auf dem zweiten Streifen einen gleichwertigen Bruch. Prüfe deine Antwort auf dem Zahlenstrahl."
+  },
+  {
+    "example_id": "ex_depth_number_line_1",
+    "locale": "vi",
+    "text": "Chúng em cắt một dải giấy thành bốn phần bằng nhau. Một mảnh biểu thị phân số đơn vị một phần tư. Trên trục số, hai phần tư nằm đúng tại vị trí của một phần hai, nên hai phân số có cùng giá trị."
+  },
+  {
+    "example_id": "ex_depth_number_line_1",
+    "locale": "es",
+    "text": "Cortamos una tira en cuatro partes iguales. Un trozo representa una fracción unitaria: un cuarto. En la recta numérica, dos cuartos y un medio quedan en el mismo punto, así que son fracciones equivalentes."
+  },
+  {
+    "example_id": "ex_depth_number_line_1",
+    "locale": "fr",
+    "text": "Nous découpons une bande en quatre parts égales. Un morceau représente une fraction unitaire : un quart. Sur la droite graduée, deux quarts et un demi occupent le même point ; ce sont donc des fractions équivalentes."
+  },
+  {
+    "example_id": "ex_depth_number_line_1",
+    "locale": "de",
+    "text": "Wir schneiden einen Streifen in vier gleich große Teile. Ein Stück steht für den Stammbruch ein Viertel. Auf dem Zahlenstrahl liegen zwei Viertel und ein Halb am selben Punkt. Die beiden Brüche sind also gleichwertig."
+  },
+  {
+    "example_id": "ex_depth_number_line_2",
+    "locale": "vi",
+    "text": "Hãy vẽ hai thanh có cùng chiều dài. Chia thanh đầu thành ba phần bằng nhau và thanh thứ hai thành sáu phần bằng nhau. Tô một phần ba để biểu thị phân số đơn vị, rồi tìm một phân số bằng nó trên thanh thứ hai. Dùng trục số để kiểm tra kết quả."
+  },
+  {
+    "example_id": "ex_depth_number_line_2",
+    "locale": "es",
+    "text": "Dibuja dos barras de la misma longitud. Divide la primera en tres partes iguales y la segunda en seis. Colorea un tercio como fracción unitaria y encuentra una fracción equivalente en la segunda barra. Comprueba tu respuesta en una recta numérica."
+  },
+  {
+    "example_id": "ex_depth_number_line_2",
+    "locale": "fr",
+    "text": "Trace deux bandes de même longueur. Divise la première en trois parts égales et la seconde en six. Colorie un tiers pour représenter une fraction unitaire et trouve une fraction équivalente sur la seconde bande. Vérifie ta réponse sur une droite graduée."
+  },
+  {
+    "example_id": "ex_depth_number_line_2",
+    "locale": "de",
+    "text": "Zeichne zwei gleich lange Streifen. Teile den ersten in drei gleich große Teile und den zweiten in sechs. Male ein Drittel als Stammbruch aus und finde auf dem zweiten Streifen einen gleichwertigen Bruch. Prüfe deine Antwort auf dem Zahlenstrahl."
+  },
+  {
+    "example_id": "ex_depth_producer_1",
+    "locale": "vi",
+    "text": "Trong mô hình ao của lớp, tảo là sinh vật sản xuất và ốc là sinh vật tiêu thụ. Cá ăn ốc ở bậc dinh dưỡng cao hơn trong chuỗi đó. Nấm có thể đóng vai trò sinh vật phân giải khi phân hủy lá chết."
+  },
+  {
+    "example_id": "ex_depth_producer_1",
+    "locale": "es",
+    "text": "En nuestro modelo de un estanque, las algas son productoras y el caracol es un consumidor. Los peces que comen esos caracoles ocupan un nivel trófico superior en esa cadena. Un hongo puede actuar como descomponedor al degradar hojas muertas."
+  },
+  {
+    "example_id": "ex_depth_producer_1",
+    "locale": "fr",
+    "text": "Dans notre modèle de mare, les algues sont des producteurs et l’escargot est un consommateur. Les poissons qui mangent ces escargots occupent un niveau trophique supérieur dans cette chaîne. Un champignon peut jouer le rôle de décomposeur en dégradant des feuilles mortes."
+  },
+  {
+    "example_id": "ex_depth_producer_1",
+    "locale": "de",
+    "text": "In unserem Teichmodell sind Algen Produzenten und eine Schnecke ist ein Konsument. Fische, die diese Schnecken fressen, stehen in dieser Kette auf einer höheren trophischen Ebene. Ein Pilz kann als Destruent abgestorbene Blätter abbauen."
+  },
+  {
+    "example_id": "ex_depth_producer_2",
+    "locale": "vi",
+    "text": "Trong đồng cỏ này, cỏ là sinh vật sản xuất và thỏ là sinh vật tiêu thụ. Chúng em đánh dấu mỗi bậc dinh dưỡng và vẽ mũi tên chỉ hướng truyền năng lượng. Sinh vật phân giải đưa chất dinh dưỡng trở lại đất, còn một phần năng lượng thoát khỏi hệ dưới dạng nhiệt."
+  },
+  {
+    "example_id": "ex_depth_producer_2",
+    "locale": "es",
+    "text": "En esta pradera, la hierba es productora y el conejo es consumidor. Marcamos cada nivel trófico y usamos flechas para indicar hacia dónde fluye la energía. Un descomponedor devuelve nutrientes al suelo, mientras parte de la energía sale del sistema en forma de calor."
+  },
+  {
+    "example_id": "ex_depth_producer_2",
+    "locale": "fr",
+    "text": "Dans cette prairie, l’herbe est un producteur et le lapin un consommateur. Nous indiquons chaque niveau trophique et ajoutons des flèches pour montrer le sens du transfert d’énergie. Un décomposeur restitue des nutriments au sol, tandis qu’une partie de l’énergie quitte le système sous forme de chaleur."
+  },
+  {
+    "example_id": "ex_depth_producer_2",
+    "locale": "de",
+    "text": "Auf dieser Wiese ist Gras ein Produzent und ein Kaninchen ein Konsument. Wir markieren jede trophische Ebene und zeichnen Pfeile für den Energiefluss ein. Ein Destruent führt dem Boden Nährstoffe zurück, während ein Teil der Energie das System als Wärme verlässt."
+  },
+  {
+    "example_id": "ex_depth_consumer_1",
+    "locale": "vi",
+    "text": "Trong mô hình ao của lớp, tảo là sinh vật sản xuất và ốc là sinh vật tiêu thụ. Cá ăn ốc ở bậc dinh dưỡng cao hơn trong chuỗi đó. Nấm có thể đóng vai trò sinh vật phân giải khi phân hủy lá chết."
+  },
+  {
+    "example_id": "ex_depth_consumer_1",
+    "locale": "es",
+    "text": "En nuestro modelo de un estanque, las algas son productoras y el caracol es un consumidor. Los peces que comen esos caracoles ocupan un nivel trófico superior en esa cadena. Un hongo puede actuar como descomponedor al degradar hojas muertas."
+  },
+  {
+    "example_id": "ex_depth_consumer_1",
+    "locale": "fr",
+    "text": "Dans notre modèle de mare, les algues sont des producteurs et l’escargot est un consommateur. Les poissons qui mangent ces escargots occupent un niveau trophique supérieur dans cette chaîne. Un champignon peut jouer le rôle de décomposeur en dégradant des feuilles mortes."
+  },
+  {
+    "example_id": "ex_depth_consumer_1",
+    "locale": "de",
+    "text": "In unserem Teichmodell sind Algen Produzenten und eine Schnecke ist ein Konsument. Fische, die diese Schnecken fressen, stehen in dieser Kette auf einer höheren trophischen Ebene. Ein Pilz kann als Destruent abgestorbene Blätter abbauen."
+  },
+  {
+    "example_id": "ex_depth_consumer_2",
+    "locale": "vi",
+    "text": "Trong đồng cỏ này, cỏ là sinh vật sản xuất và thỏ là sinh vật tiêu thụ. Chúng em đánh dấu mỗi bậc dinh dưỡng và vẽ mũi tên chỉ hướng truyền năng lượng. Sinh vật phân giải đưa chất dinh dưỡng trở lại đất, còn một phần năng lượng thoát khỏi hệ dưới dạng nhiệt."
+  },
+  {
+    "example_id": "ex_depth_consumer_2",
+    "locale": "es",
+    "text": "En esta pradera, la hierba es productora y el conejo es consumidor. Marcamos cada nivel trófico y usamos flechas para indicar hacia dónde fluye la energía. Un descomponedor devuelve nutrientes al suelo, mientras parte de la energía sale del sistema en forma de calor."
+  },
+  {
+    "example_id": "ex_depth_consumer_2",
+    "locale": "fr",
+    "text": "Dans cette prairie, l’herbe est un producteur et le lapin un consommateur. Nous indiquons chaque niveau trophique et ajoutons des flèches pour montrer le sens du transfert d’énergie. Un décomposeur restitue des nutriments au sol, tandis qu’une partie de l’énergie quitte le système sous forme de chaleur."
+  },
+  {
+    "example_id": "ex_depth_consumer_2",
+    "locale": "de",
+    "text": "Auf dieser Wiese ist Gras ein Produzent und ein Kaninchen ein Konsument. Wir markieren jede trophische Ebene und zeichnen Pfeile für den Energiefluss ein. Ein Destruent führt dem Boden Nährstoffe zurück, während ein Teil der Energie das System als Wärme verlässt."
+  },
+  {
+    "example_id": "ex_depth_decomposer_1",
+    "locale": "vi",
+    "text": "Trong mô hình ao của lớp, tảo là sinh vật sản xuất và ốc là sinh vật tiêu thụ. Cá ăn ốc ở bậc dinh dưỡng cao hơn trong chuỗi đó. Nấm có thể đóng vai trò sinh vật phân giải khi phân hủy lá chết."
+  },
+  {
+    "example_id": "ex_depth_decomposer_1",
+    "locale": "es",
+    "text": "En nuestro modelo de un estanque, las algas son productoras y el caracol es un consumidor. Los peces que comen esos caracoles ocupan un nivel trófico superior en esa cadena. Un hongo puede actuar como descomponedor al degradar hojas muertas."
+  },
+  {
+    "example_id": "ex_depth_decomposer_1",
+    "locale": "fr",
+    "text": "Dans notre modèle de mare, les algues sont des producteurs et l’escargot est un consommateur. Les poissons qui mangent ces escargots occupent un niveau trophique supérieur dans cette chaîne. Un champignon peut jouer le rôle de décomposeur en dégradant des feuilles mortes."
+  },
+  {
+    "example_id": "ex_depth_decomposer_1",
+    "locale": "de",
+    "text": "In unserem Teichmodell sind Algen Produzenten und eine Schnecke ist ein Konsument. Fische, die diese Schnecken fressen, stehen in dieser Kette auf einer höheren trophischen Ebene. Ein Pilz kann als Destruent abgestorbene Blätter abbauen."
+  },
+  {
+    "example_id": "ex_depth_decomposer_2",
+    "locale": "vi",
+    "text": "Trong đồng cỏ này, cỏ là sinh vật sản xuất và thỏ là sinh vật tiêu thụ. Chúng em đánh dấu mỗi bậc dinh dưỡng và vẽ mũi tên chỉ hướng truyền năng lượng. Sinh vật phân giải đưa chất dinh dưỡng trở lại đất, còn một phần năng lượng thoát khỏi hệ dưới dạng nhiệt."
+  },
+  {
+    "example_id": "ex_depth_decomposer_2",
+    "locale": "es",
+    "text": "En esta pradera, la hierba es productora y el conejo es consumidor. Marcamos cada nivel trófico y usamos flechas para indicar hacia dónde fluye la energía. Un descomponedor devuelve nutrientes al suelo, mientras parte de la energía sale del sistema en forma de calor."
+  },
+  {
+    "example_id": "ex_depth_decomposer_2",
+    "locale": "fr",
+    "text": "Dans cette prairie, l’herbe est un producteur et le lapin un consommateur. Nous indiquons chaque niveau trophique et ajoutons des flèches pour montrer le sens du transfert d’énergie. Un décomposeur restitue des nutriments au sol, tandis qu’une partie de l’énergie quitte le système sous forme de chaleur."
+  },
+  {
+    "example_id": "ex_depth_decomposer_2",
+    "locale": "de",
+    "text": "Auf dieser Wiese ist Gras ein Produzent und ein Kaninchen ein Konsument. Wir markieren jede trophische Ebene und zeichnen Pfeile für den Energiefluss ein. Ein Destruent führt dem Boden Nährstoffe zurück, während ein Teil der Energie das System als Wärme verlässt."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_1",
+    "locale": "vi",
+    "text": "Trong mô hình ao của lớp, tảo là sinh vật sản xuất và ốc là sinh vật tiêu thụ. Cá ăn ốc ở bậc dinh dưỡng cao hơn trong chuỗi đó. Nấm có thể đóng vai trò sinh vật phân giải khi phân hủy lá chết."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_1",
+    "locale": "es",
+    "text": "En nuestro modelo de un estanque, las algas son productoras y el caracol es un consumidor. Los peces que comen esos caracoles ocupan un nivel trófico superior en esa cadena. Un hongo puede actuar como descomponedor al degradar hojas muertas."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_1",
+    "locale": "fr",
+    "text": "Dans notre modèle de mare, les algues sont des producteurs et l’escargot est un consommateur. Les poissons qui mangent ces escargots occupent un niveau trophique supérieur dans cette chaîne. Un champignon peut jouer le rôle de décomposeur en dégradant des feuilles mortes."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_1",
+    "locale": "de",
+    "text": "In unserem Teichmodell sind Algen Produzenten und eine Schnecke ist ein Konsument. Fische, die diese Schnecken fressen, stehen in dieser Kette auf einer höheren trophischen Ebene. Ein Pilz kann als Destruent abgestorbene Blätter abbauen."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_2",
+    "locale": "vi",
+    "text": "Trong đồng cỏ này, cỏ là sinh vật sản xuất và thỏ là sinh vật tiêu thụ. Chúng em đánh dấu mỗi bậc dinh dưỡng và vẽ mũi tên chỉ hướng truyền năng lượng. Sinh vật phân giải đưa chất dinh dưỡng trở lại đất, còn một phần năng lượng thoát khỏi hệ dưới dạng nhiệt."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_2",
+    "locale": "es",
+    "text": "En esta pradera, la hierba es productora y el conejo es consumidor. Marcamos cada nivel trófico y usamos flechas para indicar hacia dónde fluye la energía. Un descomponedor devuelve nutrientes al suelo, mientras parte de la energía sale del sistema en forma de calor."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_2",
+    "locale": "fr",
+    "text": "Dans cette prairie, l’herbe est un producteur et le lapin un consommateur. Nous indiquons chaque niveau trophique et ajoutons des flèches pour montrer le sens du transfert d’énergie. Un décomposeur restitue des nutriments au sol, tandis qu’une partie de l’énergie quitte le système sous forme de chaleur."
+  },
+  {
+    "example_id": "ex_depth_trophic_level_2",
+    "locale": "de",
+    "text": "Auf dieser Wiese ist Gras ein Produzent und ein Kaninchen ein Konsument. Wir markieren jede trophische Ebene und zeichnen Pfeile für den Energiefluss ein. Ein Destruent führt dem Boden Nährstoffe zurück, während ein Teil der Energie das System als Wärme verlässt."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_1",
+    "locale": "vi",
+    "text": "Biến độc lập là việc cây có được bón phân hay không. Biến phụ thuộc là chiều cao sau ba tuần. Nhóm đối chứng chỉ được tưới nước, còn cả lớp xếp xen kẽ các chậu trên kệ để ánh sáng ban ngày không trở thành biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_1",
+    "locale": "es",
+    "text": "La variable independiente es si las plantas reciben fertilizante. La variable dependiente es la altura al cabo de tres semanas. El grupo de control solo recibe agua y la clase intercala las macetas en el estante para evitar que la luz natural sea una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_1",
+    "locale": "fr",
+    "text": "La variable indépendante est l’apport ou non d’engrais. La variable dépendante est la hauteur après trois semaines. Le groupe témoin reçoit de l’eau seule, et la classe alterne les pots sur l’étagère pour éviter que la lumière du jour ne devienne un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_1",
+    "locale": "de",
+    "text": "Die unabhängige Variable ist, ob die Pflanzen Dünger erhalten. Die abhängige Variable ist ihre Höhe nach drei Wochen. Die Kontrollgruppe bekommt nur Wasser, und die Klasse stellt die Töpfe gemischt ins Regal, damit das Tageslicht nicht zur Störvariable wird."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_2",
+    "locale": "vi",
+    "text": "Khi thử một bài tập đọc mới, biến độc lập là loại bài tập và biến phụ thuộc là điểm đọc. Nhóm đối chứng làm bài tập như thường lệ. Nếu chỉ nhóm học bài mới được học thêm, thời gian học thêm có thể là biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_2",
+    "locale": "es",
+    "text": "Al probar un nuevo ejercicio de lectura, la variable independiente es el ejercicio y la variable dependiente es la puntuación de lectura. El grupo de control hace el ejercicio habitual. Si solo el grupo nuevo recibe clases adicionales, ese tiempo extra puede ser una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_2",
+    "locale": "fr",
+    "text": "Pour tester un nouvel exercice de lecture, la variable indépendante est l’exercice et la variable dépendante est le score de lecture. Le groupe témoin suit l’exercice habituel. Si seul le nouveau groupe reçoit des cours supplémentaires, ce temps en plus peut constituer un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_independent_variable_2",
+    "locale": "de",
+    "text": "Beim Test einer neuen Leseübung ist die unabhängige Variable die Übung und die abhängige Variable die erzielte Punktzahl. Die Kontrollgruppe macht die übliche Übung. Wenn nur die neue Gruppe zusätzliche Stunden erhält, kann diese zusätzliche Zeit eine Störvariable sein."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_1",
+    "locale": "vi",
+    "text": "Biến độc lập là việc cây có được bón phân hay không. Biến phụ thuộc là chiều cao sau ba tuần. Nhóm đối chứng chỉ được tưới nước, còn cả lớp xếp xen kẽ các chậu trên kệ để ánh sáng ban ngày không trở thành biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_1",
+    "locale": "es",
+    "text": "La variable independiente es si las plantas reciben fertilizante. La variable dependiente es la altura al cabo de tres semanas. El grupo de control solo recibe agua y la clase intercala las macetas en el estante para evitar que la luz natural sea una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_1",
+    "locale": "fr",
+    "text": "La variable indépendante est l’apport ou non d’engrais. La variable dépendante est la hauteur après trois semaines. Le groupe témoin reçoit de l’eau seule, et la classe alterne les pots sur l’étagère pour éviter que la lumière du jour ne devienne un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_1",
+    "locale": "de",
+    "text": "Die unabhängige Variable ist, ob die Pflanzen Dünger erhalten. Die abhängige Variable ist ihre Höhe nach drei Wochen. Die Kontrollgruppe bekommt nur Wasser, und die Klasse stellt die Töpfe gemischt ins Regal, damit das Tageslicht nicht zur Störvariable wird."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_2",
+    "locale": "vi",
+    "text": "Khi thử một bài tập đọc mới, biến độc lập là loại bài tập và biến phụ thuộc là điểm đọc. Nhóm đối chứng làm bài tập như thường lệ. Nếu chỉ nhóm học bài mới được học thêm, thời gian học thêm có thể là biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_2",
+    "locale": "es",
+    "text": "Al probar un nuevo ejercicio de lectura, la variable independiente es el ejercicio y la variable dependiente es la puntuación de lectura. El grupo de control hace el ejercicio habitual. Si solo el grupo nuevo recibe clases adicionales, ese tiempo extra puede ser una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_2",
+    "locale": "fr",
+    "text": "Pour tester un nouvel exercice de lecture, la variable indépendante est l’exercice et la variable dépendante est le score de lecture. Le groupe témoin suit l’exercice habituel. Si seul le nouveau groupe reçoit des cours supplémentaires, ce temps en plus peut constituer un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_dependent_variable_2",
+    "locale": "de",
+    "text": "Beim Test einer neuen Leseübung ist die unabhängige Variable die Übung und die abhängige Variable die erzielte Punktzahl. Die Kontrollgruppe macht die übliche Übung. Wenn nur die neue Gruppe zusätzliche Stunden erhält, kann diese zusätzliche Zeit eine Störvariable sein."
+  },
+  {
+    "example_id": "ex_depth_control_group_1",
+    "locale": "vi",
+    "text": "Biến độc lập là việc cây có được bón phân hay không. Biến phụ thuộc là chiều cao sau ba tuần. Nhóm đối chứng chỉ được tưới nước, còn cả lớp xếp xen kẽ các chậu trên kệ để ánh sáng ban ngày không trở thành biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_control_group_1",
+    "locale": "es",
+    "text": "La variable independiente es si las plantas reciben fertilizante. La variable dependiente es la altura al cabo de tres semanas. El grupo de control solo recibe agua y la clase intercala las macetas en el estante para evitar que la luz natural sea una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_control_group_1",
+    "locale": "fr",
+    "text": "La variable indépendante est l’apport ou non d’engrais. La variable dépendante est la hauteur après trois semaines. Le groupe témoin reçoit de l’eau seule, et la classe alterne les pots sur l’étagère pour éviter que la lumière du jour ne devienne un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_control_group_1",
+    "locale": "de",
+    "text": "Die unabhängige Variable ist, ob die Pflanzen Dünger erhalten. Die abhängige Variable ist ihre Höhe nach drei Wochen. Die Kontrollgruppe bekommt nur Wasser, und die Klasse stellt die Töpfe gemischt ins Regal, damit das Tageslicht nicht zur Störvariable wird."
+  },
+  {
+    "example_id": "ex_depth_control_group_2",
+    "locale": "vi",
+    "text": "Khi thử một bài tập đọc mới, biến độc lập là loại bài tập và biến phụ thuộc là điểm đọc. Nhóm đối chứng làm bài tập như thường lệ. Nếu chỉ nhóm học bài mới được học thêm, thời gian học thêm có thể là biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_control_group_2",
+    "locale": "es",
+    "text": "Al probar un nuevo ejercicio de lectura, la variable independiente es el ejercicio y la variable dependiente es la puntuación de lectura. El grupo de control hace el ejercicio habitual. Si solo el grupo nuevo recibe clases adicionales, ese tiempo extra puede ser una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_control_group_2",
+    "locale": "fr",
+    "text": "Pour tester un nouvel exercice de lecture, la variable indépendante est l’exercice et la variable dépendante est le score de lecture. Le groupe témoin suit l’exercice habituel. Si seul le nouveau groupe reçoit des cours supplémentaires, ce temps en plus peut constituer un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_control_group_2",
+    "locale": "de",
+    "text": "Beim Test einer neuen Leseübung ist die unabhängige Variable die Übung und die abhängige Variable die erzielte Punktzahl. Die Kontrollgruppe macht die übliche Übung. Wenn nur die neue Gruppe zusätzliche Stunden erhält, kann diese zusätzliche Zeit eine Störvariable sein."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_1",
+    "locale": "vi",
+    "text": "Biến độc lập là việc cây có được bón phân hay không. Biến phụ thuộc là chiều cao sau ba tuần. Nhóm đối chứng chỉ được tưới nước, còn cả lớp xếp xen kẽ các chậu trên kệ để ánh sáng ban ngày không trở thành biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_1",
+    "locale": "es",
+    "text": "La variable independiente es si las plantas reciben fertilizante. La variable dependiente es la altura al cabo de tres semanas. El grupo de control solo recibe agua y la clase intercala las macetas en el estante para evitar que la luz natural sea una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_1",
+    "locale": "fr",
+    "text": "La variable indépendante est l’apport ou non d’engrais. La variable dépendante est la hauteur après trois semaines. Le groupe témoin reçoit de l’eau seule, et la classe alterne les pots sur l’étagère pour éviter que la lumière du jour ne devienne un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_1",
+    "locale": "de",
+    "text": "Die unabhängige Variable ist, ob die Pflanzen Dünger erhalten. Die abhängige Variable ist ihre Höhe nach drei Wochen. Die Kontrollgruppe bekommt nur Wasser, und die Klasse stellt die Töpfe gemischt ins Regal, damit das Tageslicht nicht zur Störvariable wird."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_2",
+    "locale": "vi",
+    "text": "Khi thử một bài tập đọc mới, biến độc lập là loại bài tập và biến phụ thuộc là điểm đọc. Nhóm đối chứng làm bài tập như thường lệ. Nếu chỉ nhóm học bài mới được học thêm, thời gian học thêm có thể là biến gây nhiễu."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_2",
+    "locale": "es",
+    "text": "Al probar un nuevo ejercicio de lectura, la variable independiente es el ejercicio y la variable dependiente es la puntuación de lectura. El grupo de control hace el ejercicio habitual. Si solo el grupo nuevo recibe clases adicionales, ese tiempo extra puede ser una variable de confusión."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_2",
+    "locale": "fr",
+    "text": "Pour tester un nouvel exercice de lecture, la variable indépendante est l’exercice et la variable dépendante est le score de lecture. Le groupe témoin suit l’exercice habituel. Si seul le nouveau groupe reçoit des cours supplémentaires, ce temps en plus peut constituer un facteur de confusion."
+  },
+  {
+    "example_id": "ex_depth_confounding_variable_2",
+    "locale": "de",
+    "text": "Beim Test einer neuen Leseübung ist die unabhängige Variable die Übung und die abhängige Variable die erzielte Punktzahl. Die Kontrollgruppe macht die übliche Übung. Wenn nur die neue Gruppe zusätzliche Stunden erhält, kann diese zusätzliche Zeit eine Störvariable sein."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_1",
+    "locale": "vi",
+    "text": "Một thử nghiệm phân nhóm ngẫu nhiên để so sánh hai ứng dụng học tập. Tất cả tình nguyện viên đều học cùng một lớp nâng cao, nên thiên lệch chọn mẫu có thể hạn chế khả năng áp dụng kết quả rộng rãi. Báo cáo nêu kích thước hiệu ứng của chênh lệch điểm và khoảng tin cậy để cho thấy độ chính xác của ước lượng."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_1",
+    "locale": "es",
+    "text": "Un ensayo usa la asignación aleatoria para comparar dos aplicaciones de estudio. Todos los voluntarios vienen de una misma clase avanzada, de modo que el sesgo de muestreo puede limitar el alcance de los resultados. El informe da el tamaño del efecto para la diferencia de puntuación y un intervalo de confianza para mostrar su precisión."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_1",
+    "locale": "fr",
+    "text": "Une étude recourt à la répartition aléatoire pour comparer deux applications de révision. Tous les volontaires viennent d’une seule classe de niveau avancé : le biais d’échantillonnage peut donc limiter la portée des résultats. Le rapport donne une taille d’effet pour l’écart de scores et un intervalle de confiance pour en indiquer la précision."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_1",
+    "locale": "de",
+    "text": "Eine Studie vergleicht zwei Lern-Apps mithilfe zufälliger Zuteilung. Alle Freiwilligen kommen aus demselben Fortgeschrittenenkurs; die Stichprobenverzerrung kann daher die Übertragbarkeit der Ergebnisse einschränken. Der Bericht nennt eine Effektgröße für den Punkteunterschied und ein Konfidenzintervall für die Genauigkeit der Schätzung."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_2",
+    "locale": "vi",
+    "text": "Phân nhóm ngẫu nhiên có thể giúp cân bằng các nhóm nhưng không khắc phục thiên lệch chọn mẫu. Trong một nghiên cứu thí điểm nhỏ, nhóm nghiên cứu thấy kích thước hiệu ứng lớn nhưng khoảng tin cậy rộng. Một nhóm khác phải quyết định liệu ước lượng có đủ chính xác để định hướng một thử nghiệm lớn hơn hay không."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_2",
+    "locale": "es",
+    "text": "La asignación aleatoria puede equilibrar los grupos sin corregir el sesgo de muestreo. En un pequeño estudio piloto, el equipo encuentra un tamaño del efecto grande, pero un intervalo de confianza amplio. Otro equipo debe decidir si la estimación es lo bastante precisa para orientar un ensayo mayor."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_2",
+    "locale": "fr",
+    "text": "La répartition aléatoire peut équilibrer les groupes sans corriger le biais d’échantillonnage. Dans une petite étude pilote, l’équipe trouve une grande taille d’effet, mais un intervalle de confiance large. Une autre équipe doit décider si l’estimation est assez précise pour orienter un essai plus vaste."
+  },
+  {
+    "example_id": "ex_depth_random_assignment_2",
+    "locale": "de",
+    "text": "Zufällige Zuteilung kann Gruppen ausgleichen, ohne die Stichprobenverzerrung zu beheben. In einer kleinen Pilotstudie findet das Team eine große Effektgröße, aber ein breites Konfidenzintervall. Ein zweites Team muss entscheiden, ob die Schätzung genau genug ist, um eine größere Studie zu planen."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_1",
+    "locale": "vi",
+    "text": "Một thử nghiệm phân nhóm ngẫu nhiên để so sánh hai ứng dụng học tập. Tất cả tình nguyện viên đều học cùng một lớp nâng cao, nên thiên lệch chọn mẫu có thể hạn chế khả năng áp dụng kết quả rộng rãi. Báo cáo nêu kích thước hiệu ứng của chênh lệch điểm và khoảng tin cậy để cho thấy độ chính xác của ước lượng."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_1",
+    "locale": "es",
+    "text": "Un ensayo usa la asignación aleatoria para comparar dos aplicaciones de estudio. Todos los voluntarios vienen de una misma clase avanzada, de modo que el sesgo de muestreo puede limitar el alcance de los resultados. El informe da el tamaño del efecto para la diferencia de puntuación y un intervalo de confianza para mostrar su precisión."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_1",
+    "locale": "fr",
+    "text": "Une étude recourt à la répartition aléatoire pour comparer deux applications de révision. Tous les volontaires viennent d’une seule classe de niveau avancé : le biais d’échantillonnage peut donc limiter la portée des résultats. Le rapport donne une taille d’effet pour l’écart de scores et un intervalle de confiance pour en indiquer la précision."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_1",
+    "locale": "de",
+    "text": "Eine Studie vergleicht zwei Lern-Apps mithilfe zufälliger Zuteilung. Alle Freiwilligen kommen aus demselben Fortgeschrittenenkurs; die Stichprobenverzerrung kann daher die Übertragbarkeit der Ergebnisse einschränken. Der Bericht nennt eine Effektgröße für den Punkteunterschied und ein Konfidenzintervall für die Genauigkeit der Schätzung."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_2",
+    "locale": "vi",
+    "text": "Phân nhóm ngẫu nhiên có thể giúp cân bằng các nhóm nhưng không khắc phục thiên lệch chọn mẫu. Trong một nghiên cứu thí điểm nhỏ, nhóm nghiên cứu thấy kích thước hiệu ứng lớn nhưng khoảng tin cậy rộng. Một nhóm khác phải quyết định liệu ước lượng có đủ chính xác để định hướng một thử nghiệm lớn hơn hay không."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_2",
+    "locale": "es",
+    "text": "La asignación aleatoria puede equilibrar los grupos sin corregir el sesgo de muestreo. En un pequeño estudio piloto, el equipo encuentra un tamaño del efecto grande, pero un intervalo de confianza amplio. Otro equipo debe decidir si la estimación es lo bastante precisa para orientar un ensayo mayor."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_2",
+    "locale": "fr",
+    "text": "La répartition aléatoire peut équilibrer les groupes sans corriger le biais d’échantillonnage. Dans une petite étude pilote, l’équipe trouve une grande taille d’effet, mais un intervalle de confiance large. Une autre équipe doit décider si l’estimation est assez précise pour orienter un essai plus vaste."
+  },
+  {
+    "example_id": "ex_depth_sampling_bias_2",
+    "locale": "de",
+    "text": "Zufällige Zuteilung kann Gruppen ausgleichen, ohne die Stichprobenverzerrung zu beheben. In einer kleinen Pilotstudie findet das Team eine große Effektgröße, aber ein breites Konfidenzintervall. Ein zweites Team muss entscheiden, ob die Schätzung genau genug ist, um eine größere Studie zu planen."
+  },
+  {
+    "example_id": "ex_depth_effect_size_1",
+    "locale": "vi",
+    "text": "Một thử nghiệm phân nhóm ngẫu nhiên để so sánh hai ứng dụng học tập. Tất cả tình nguyện viên đều học cùng một lớp nâng cao, nên thiên lệch chọn mẫu có thể hạn chế khả năng áp dụng kết quả rộng rãi. Báo cáo nêu kích thước hiệu ứng của chênh lệch điểm và khoảng tin cậy để cho thấy độ chính xác của ước lượng."
+  },
+  {
+    "example_id": "ex_depth_effect_size_1",
+    "locale": "es",
+    "text": "Un ensayo usa la asignación aleatoria para comparar dos aplicaciones de estudio. Todos los voluntarios vienen de una misma clase avanzada, de modo que el sesgo de muestreo puede limitar el alcance de los resultados. El informe da el tamaño del efecto para la diferencia de puntuación y un intervalo de confianza para mostrar su precisión."
+  },
+  {
+    "example_id": "ex_depth_effect_size_1",
+    "locale": "fr",
+    "text": "Une étude recourt à la répartition aléatoire pour comparer deux applications de révision. Tous les volontaires viennent d’une seule classe de niveau avancé : le biais d’échantillonnage peut donc limiter la portée des résultats. Le rapport donne une taille d’effet pour l’écart de scores et un intervalle de confiance pour en indiquer la précision."
+  },
+  {
+    "example_id": "ex_depth_effect_size_1",
+    "locale": "de",
+    "text": "Eine Studie vergleicht zwei Lern-Apps mithilfe zufälliger Zuteilung. Alle Freiwilligen kommen aus demselben Fortgeschrittenenkurs; die Stichprobenverzerrung kann daher die Übertragbarkeit der Ergebnisse einschränken. Der Bericht nennt eine Effektgröße für den Punkteunterschied und ein Konfidenzintervall für die Genauigkeit der Schätzung."
+  },
+  {
+    "example_id": "ex_depth_effect_size_2",
+    "locale": "vi",
+    "text": "Phân nhóm ngẫu nhiên có thể giúp cân bằng các nhóm nhưng không khắc phục thiên lệch chọn mẫu. Trong một nghiên cứu thí điểm nhỏ, nhóm nghiên cứu thấy kích thước hiệu ứng lớn nhưng khoảng tin cậy rộng. Một nhóm khác phải quyết định liệu ước lượng có đủ chính xác để định hướng một thử nghiệm lớn hơn hay không."
+  },
+  {
+    "example_id": "ex_depth_effect_size_2",
+    "locale": "es",
+    "text": "La asignación aleatoria puede equilibrar los grupos sin corregir el sesgo de muestreo. En un pequeño estudio piloto, el equipo encuentra un tamaño del efecto grande, pero un intervalo de confianza amplio. Otro equipo debe decidir si la estimación es lo bastante precisa para orientar un ensayo mayor."
+  },
+  {
+    "example_id": "ex_depth_effect_size_2",
+    "locale": "fr",
+    "text": "La répartition aléatoire peut équilibrer les groupes sans corriger le biais d’échantillonnage. Dans une petite étude pilote, l’équipe trouve une grande taille d’effet, mais un intervalle de confiance large. Une autre équipe doit décider si l’estimation est assez précise pour orienter un essai plus vaste."
+  },
+  {
+    "example_id": "ex_depth_effect_size_2",
+    "locale": "de",
+    "text": "Zufällige Zuteilung kann Gruppen ausgleichen, ohne die Stichprobenverzerrung zu beheben. In einer kleinen Pilotstudie findet das Team eine große Effektgröße, aber ein breites Konfidenzintervall. Ein zweites Team muss entscheiden, ob die Schätzung genau genug ist, um eine größere Studie zu planen."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_1",
+    "locale": "vi",
+    "text": "Một thử nghiệm phân nhóm ngẫu nhiên để so sánh hai ứng dụng học tập. Tất cả tình nguyện viên đều học cùng một lớp nâng cao, nên thiên lệch chọn mẫu có thể hạn chế khả năng áp dụng kết quả rộng rãi. Báo cáo nêu kích thước hiệu ứng của chênh lệch điểm và khoảng tin cậy để cho thấy độ chính xác của ước lượng."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_1",
+    "locale": "es",
+    "text": "Un ensayo usa la asignación aleatoria para comparar dos aplicaciones de estudio. Todos los voluntarios vienen de una misma clase avanzada, de modo que el sesgo de muestreo puede limitar el alcance de los resultados. El informe da el tamaño del efecto para la diferencia de puntuación y un intervalo de confianza para mostrar su precisión."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_1",
+    "locale": "fr",
+    "text": "Une étude recourt à la répartition aléatoire pour comparer deux applications de révision. Tous les volontaires viennent d’une seule classe de niveau avancé : le biais d’échantillonnage peut donc limiter la portée des résultats. Le rapport donne une taille d’effet pour l’écart de scores et un intervalle de confiance pour en indiquer la précision."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_1",
+    "locale": "de",
+    "text": "Eine Studie vergleicht zwei Lern-Apps mithilfe zufälliger Zuteilung. Alle Freiwilligen kommen aus demselben Fortgeschrittenenkurs; die Stichprobenverzerrung kann daher die Übertragbarkeit der Ergebnisse einschränken. Der Bericht nennt eine Effektgröße für den Punkteunterschied und ein Konfidenzintervall für die Genauigkeit der Schätzung."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_2",
+    "locale": "vi",
+    "text": "Phân nhóm ngẫu nhiên có thể giúp cân bằng các nhóm nhưng không khắc phục thiên lệch chọn mẫu. Trong một nghiên cứu thí điểm nhỏ, nhóm nghiên cứu thấy kích thước hiệu ứng lớn nhưng khoảng tin cậy rộng. Một nhóm khác phải quyết định liệu ước lượng có đủ chính xác để định hướng một thử nghiệm lớn hơn hay không."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_2",
+    "locale": "es",
+    "text": "La asignación aleatoria puede equilibrar los grupos sin corregir el sesgo de muestreo. En un pequeño estudio piloto, el equipo encuentra un tamaño del efecto grande, pero un intervalo de confianza amplio. Otro equipo debe decidir si la estimación es lo bastante precisa para orientar un ensayo mayor."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_2",
+    "locale": "fr",
+    "text": "La répartition aléatoire peut équilibrer les groupes sans corriger le biais d’échantillonnage. Dans une petite étude pilote, l’équipe trouve une grande taille d’effet, mais un intervalle de confiance large. Une autre équipe doit décider si l’estimation est assez précise pour orienter un essai plus vaste."
+  },
+  {
+    "example_id": "ex_depth_confidence_interval_2",
+    "locale": "de",
+    "text": "Zufällige Zuteilung kann Gruppen ausgleichen, ohne die Stichprobenverzerrung zu beheben. In einer kleinen Pilotstudie findet das Team eine große Effektgröße, aber ein breites Konfidenzintervall. Ein zweites Team muss entscheiden, ob die Schätzung genau genug ist, um eine größere Studie zu planen."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_1",
+    "locale": "vi",
+    "text": "Trước khi bắt đầu tổng quan hệ thống, nhóm viết tiêu chí đưa vào cho các nghiên cứu về bữa ăn ở trường. Một số nghiên cứu báo cáo kết quả có thể so sánh, nên nhóm tiến hành phân tích gộp. Nhóm cũng tra sổ đăng ký thử nghiệm để tìm nghiên cứu còn thiếu vì thiên lệch công bố có thể làm kết quả gộp trông có lợi hơn thực tế."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_1",
+    "locale": "es",
+    "text": "Antes de iniciar la revisión sistemática, el equipo define los criterios de inclusión para estudios sobre comidas escolares. Varios estudios presentan resultados comparables, así que el equipo realiza un metaanálisis. También busca estudios ausentes en registros de ensayos porque el sesgo de publicación podría favorecer el resultado combinado."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_1",
+    "locale": "fr",
+    "text": "Avant de lancer la revue systématique, l’équipe fixe les critères d’inclusion des études sur les repas scolaires. Plusieurs études donnent des résultats comparables, ce qui permet une méta-analyse. L’équipe recherche aussi les études manquantes dans les registres d’essais, car un biais de publication pourrait rendre le résultat combiné plus favorable."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_1",
+    "locale": "de",
+    "text": "Vor Beginn der systematischen Übersichtsarbeit legt das Team Einschlusskriterien für Studien zu Schulmahlzeiten fest. Mehrere Studien liefern vergleichbare Ergebnisse, daher führt das Team eine Metaanalyse durch. Es sucht außerdem in Studienregistern nach fehlenden Studien, denn Publikationsverzerrung könnte das Gesamtergebnis günstiger erscheinen lassen."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_2",
+    "locale": "vi",
+    "text": "Tổng quan hệ thống vẫn có thể tổng hợp bằng chứng mà không cần phân tích gộp khi các kết cục quá khác nhau. Các tác giả giữ nguyên tiêu chí đưa vào và giải thích quyết định của mình. Họ cũng xem xét thiên lệch công bố nếu khó tìm các nghiên cứu có kết quả trung tính hơn."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_2",
+    "locale": "es",
+    "text": "Una revisión sistemática puede sintetizar la evidencia sin metaanálisis cuando los desenlaces son demasiado distintos. Los autores mantienen los criterios de inclusión y explican su decisión. También consideran el sesgo de publicación si cuesta más encontrar estudios con resultados neutros."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_2",
+    "locale": "fr",
+    "text": "Une revue systématique peut synthétiser les données sans méta-analyse lorsque les critères de jugement sont trop différents. Les auteurs conservent les mêmes critères d’inclusion et expliquent leur choix. Ils envisagent aussi un biais de publication si les études aux résultats neutres sont plus difficiles à trouver."
+  },
+  {
+    "example_id": "ex_depth_systematic_review_2",
+    "locale": "de",
+    "text": "Eine systematische Übersichtsarbeit kann Evidenz ohne Metaanalyse zusammenfassen, wenn die untersuchten Endpunkte zu verschieden sind. Die Autoren behalten dieselben Einschlusskriterien bei und erläutern ihre Entscheidung. Sie berücksichtigen auch Publikationsverzerrung, falls Studien mit neutralen Ergebnissen schwerer zu finden sind."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_1",
+    "locale": "vi",
+    "text": "Trước khi bắt đầu tổng quan hệ thống, nhóm viết tiêu chí đưa vào cho các nghiên cứu về bữa ăn ở trường. Một số nghiên cứu báo cáo kết quả có thể so sánh, nên nhóm tiến hành phân tích gộp. Nhóm cũng tra sổ đăng ký thử nghiệm để tìm nghiên cứu còn thiếu vì thiên lệch công bố có thể làm kết quả gộp trông có lợi hơn thực tế."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_1",
+    "locale": "es",
+    "text": "Antes de iniciar la revisión sistemática, el equipo define los criterios de inclusión para estudios sobre comidas escolares. Varios estudios presentan resultados comparables, así que el equipo realiza un metaanálisis. También busca estudios ausentes en registros de ensayos porque el sesgo de publicación podría favorecer el resultado combinado."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_1",
+    "locale": "fr",
+    "text": "Avant de lancer la revue systématique, l’équipe fixe les critères d’inclusion des études sur les repas scolaires. Plusieurs études donnent des résultats comparables, ce qui permet une méta-analyse. L’équipe recherche aussi les études manquantes dans les registres d’essais, car un biais de publication pourrait rendre le résultat combiné plus favorable."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_1",
+    "locale": "de",
+    "text": "Vor Beginn der systematischen Übersichtsarbeit legt das Team Einschlusskriterien für Studien zu Schulmahlzeiten fest. Mehrere Studien liefern vergleichbare Ergebnisse, daher führt das Team eine Metaanalyse durch. Es sucht außerdem in Studienregistern nach fehlenden Studien, denn Publikationsverzerrung könnte das Gesamtergebnis günstiger erscheinen lassen."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_2",
+    "locale": "vi",
+    "text": "Tổng quan hệ thống vẫn có thể tổng hợp bằng chứng mà không cần phân tích gộp khi các kết cục quá khác nhau. Các tác giả giữ nguyên tiêu chí đưa vào và giải thích quyết định của mình. Họ cũng xem xét thiên lệch công bố nếu khó tìm các nghiên cứu có kết quả trung tính hơn."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_2",
+    "locale": "es",
+    "text": "Una revisión sistemática puede sintetizar la evidencia sin metaanálisis cuando los desenlaces son demasiado distintos. Los autores mantienen los criterios de inclusión y explican su decisión. También consideran el sesgo de publicación si cuesta más encontrar estudios con resultados neutros."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_2",
+    "locale": "fr",
+    "text": "Une revue systématique peut synthétiser les données sans méta-analyse lorsque les critères de jugement sont trop différents. Les auteurs conservent les mêmes critères d’inclusion et expliquent leur choix. Ils envisagent aussi un biais de publication si les études aux résultats neutres sont plus difficiles à trouver."
+  },
+  {
+    "example_id": "ex_depth_meta_analysis_2",
+    "locale": "de",
+    "text": "Eine systematische Übersichtsarbeit kann Evidenz ohne Metaanalyse zusammenfassen, wenn die untersuchten Endpunkte zu verschieden sind. Die Autoren behalten dieselben Einschlusskriterien bei und erläutern ihre Entscheidung. Sie berücksichtigen auch Publikationsverzerrung, falls Studien mit neutralen Ergebnissen schwerer zu finden sind."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_1",
+    "locale": "vi",
+    "text": "Trước khi bắt đầu tổng quan hệ thống, nhóm viết tiêu chí đưa vào cho các nghiên cứu về bữa ăn ở trường. Một số nghiên cứu báo cáo kết quả có thể so sánh, nên nhóm tiến hành phân tích gộp. Nhóm cũng tra sổ đăng ký thử nghiệm để tìm nghiên cứu còn thiếu vì thiên lệch công bố có thể làm kết quả gộp trông có lợi hơn thực tế."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_1",
+    "locale": "es",
+    "text": "Antes de iniciar la revisión sistemática, el equipo define los criterios de inclusión para estudios sobre comidas escolares. Varios estudios presentan resultados comparables, así que el equipo realiza un metaanálisis. También busca estudios ausentes en registros de ensayos porque el sesgo de publicación podría favorecer el resultado combinado."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_1",
+    "locale": "fr",
+    "text": "Avant de lancer la revue systématique, l’équipe fixe les critères d’inclusion des études sur les repas scolaires. Plusieurs études donnent des résultats comparables, ce qui permet une méta-analyse. L’équipe recherche aussi les études manquantes dans les registres d’essais, car un biais de publication pourrait rendre le résultat combiné plus favorable."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_1",
+    "locale": "de",
+    "text": "Vor Beginn der systematischen Übersichtsarbeit legt das Team Einschlusskriterien für Studien zu Schulmahlzeiten fest. Mehrere Studien liefern vergleichbare Ergebnisse, daher führt das Team eine Metaanalyse durch. Es sucht außerdem in Studienregistern nach fehlenden Studien, denn Publikationsverzerrung könnte das Gesamtergebnis günstiger erscheinen lassen."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_2",
+    "locale": "vi",
+    "text": "Tổng quan hệ thống vẫn có thể tổng hợp bằng chứng mà không cần phân tích gộp khi các kết cục quá khác nhau. Các tác giả giữ nguyên tiêu chí đưa vào và giải thích quyết định của mình. Họ cũng xem xét thiên lệch công bố nếu khó tìm các nghiên cứu có kết quả trung tính hơn."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_2",
+    "locale": "es",
+    "text": "Una revisión sistemática puede sintetizar la evidencia sin metaanálisis cuando los desenlaces son demasiado distintos. Los autores mantienen los criterios de inclusión y explican su decisión. También consideran el sesgo de publicación si cuesta más encontrar estudios con resultados neutros."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_2",
+    "locale": "fr",
+    "text": "Une revue systématique peut synthétiser les données sans méta-analyse lorsque les critères de jugement sont trop différents. Les auteurs conservent les mêmes critères d’inclusion et expliquent leur choix. Ils envisagent aussi un biais de publication si les études aux résultats neutres sont plus difficiles à trouver."
+  },
+  {
+    "example_id": "ex_depth_inclusion_criteria_2",
+    "locale": "de",
+    "text": "Eine systematische Übersichtsarbeit kann Evidenz ohne Metaanalyse zusammenfassen, wenn die untersuchten Endpunkte zu verschieden sind. Die Autoren behalten dieselben Einschlusskriterien bei und erläutern ihre Entscheidung. Sie berücksichtigen auch Publikationsverzerrung, falls Studien mit neutralen Ergebnissen schwerer zu finden sind."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_1",
+    "locale": "vi",
+    "text": "Trước khi bắt đầu tổng quan hệ thống, nhóm viết tiêu chí đưa vào cho các nghiên cứu về bữa ăn ở trường. Một số nghiên cứu báo cáo kết quả có thể so sánh, nên nhóm tiến hành phân tích gộp. Nhóm cũng tra sổ đăng ký thử nghiệm để tìm nghiên cứu còn thiếu vì thiên lệch công bố có thể làm kết quả gộp trông có lợi hơn thực tế."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_1",
+    "locale": "es",
+    "text": "Antes de iniciar la revisión sistemática, el equipo define los criterios de inclusión para estudios sobre comidas escolares. Varios estudios presentan resultados comparables, así que el equipo realiza un metaanálisis. También busca estudios ausentes en registros de ensayos porque el sesgo de publicación podría favorecer el resultado combinado."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_1",
+    "locale": "fr",
+    "text": "Avant de lancer la revue systématique, l’équipe fixe les critères d’inclusion des études sur les repas scolaires. Plusieurs études donnent des résultats comparables, ce qui permet une méta-analyse. L’équipe recherche aussi les études manquantes dans les registres d’essais, car un biais de publication pourrait rendre le résultat combiné plus favorable."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_1",
+    "locale": "de",
+    "text": "Vor Beginn der systematischen Übersichtsarbeit legt das Team Einschlusskriterien für Studien zu Schulmahlzeiten fest. Mehrere Studien liefern vergleichbare Ergebnisse, daher führt das Team eine Metaanalyse durch. Es sucht außerdem in Studienregistern nach fehlenden Studien, denn Publikationsverzerrung könnte das Gesamtergebnis günstiger erscheinen lassen."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_2",
+    "locale": "vi",
+    "text": "Tổng quan hệ thống vẫn có thể tổng hợp bằng chứng mà không cần phân tích gộp khi các kết cục quá khác nhau. Các tác giả giữ nguyên tiêu chí đưa vào và giải thích quyết định của mình. Họ cũng xem xét thiên lệch công bố nếu khó tìm các nghiên cứu có kết quả trung tính hơn."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_2",
+    "locale": "es",
+    "text": "Una revisión sistemática puede sintetizar la evidencia sin metaanálisis cuando los desenlaces son demasiado distintos. Los autores mantienen los criterios de inclusión y explican su decisión. También consideran el sesgo de publicación si cuesta más encontrar estudios con resultados neutros."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_2",
+    "locale": "fr",
+    "text": "Une revue systématique peut synthétiser les données sans méta-analyse lorsque les critères de jugement sont trop différents. Les auteurs conservent les mêmes critères d’inclusion et expliquent leur choix. Ils envisagent aussi un biais de publication si les études aux résultats neutres sont plus difficiles à trouver."
+  },
+  {
+    "example_id": "ex_depth_publication_bias_2",
+    "locale": "de",
+    "text": "Eine systematische Übersichtsarbeit kann Evidenz ohne Metaanalyse zusammenfassen, wenn die untersuchten Endpunkte zu verschieden sind. Die Autoren behalten dieselben Einschlusskriterien bei und erläutern ihre Entscheidung. Sie berücksichtigen auch Publikationsverzerrung, falls Studien mit neutralen Ergebnissen schwerer zu finden sind."
+  },
+  {
+    "example_id": "ex_depth_manuscript_1",
+    "locale": "vi",
+    "text": "Tác giả liên hệ gửi bản thảo đến một tạp chí. Tuyên bố về khả năng truy cập dữ liệu chỉ đến kho lưu trữ công khai chứa mã nguồn và giải thích vì sao hồ sơ phỏng vấn riêng tư vẫn bị hạn chế. Bản thân bài báo sẽ được đọc theo hình thức truy cập mở."
+  },
+  {
+    "example_id": "ex_depth_manuscript_1",
+    "locale": "es",
+    "text": "El autor de correspondencia envía el manuscrito a una revista. La declaración de disponibilidad de datos remite a un archivo público para el código y explica por qué los registros privados de entrevistas siguen restringidos. El artículo se publicará en acceso abierto."
+  },
+  {
+    "example_id": "ex_depth_manuscript_1",
+    "locale": "fr",
+    "text": "L’auteur correspondant envoie le manuscrit à une revue. La déclaration de disponibilité des données renvoie vers un dépôt public pour le code et explique pourquoi les entretiens confidentiels restent protégés. L’article lui-même sera disponible en accès ouvert."
+  },
+  {
+    "example_id": "ex_depth_manuscript_1",
+    "locale": "de",
+    "text": "Der korrespondierende Autor reicht das Manuskript bei einer Zeitschrift ein. Die Erklärung zur Datenverfügbarkeit verweist für den Code auf ein öffentliches Archiv und erläutert, warum vertrauliche Interviewunterlagen geschützt bleiben. Der Artikel selbst wird frei zugänglich sein."
+  },
+  {
+    "example_id": "ex_depth_manuscript_2",
+    "locale": "vi",
+    "text": "Một người phản biện đề nghị tác giả liên hệ làm rõ cách người khác có thể tái sử dụng dữ liệu. Trong bản thảo đã sửa, tuyên bố về khả năng truy cập dữ liệu ghi tên kho lưu trữ và nêu điều kiện truy cập. Tạp chí cho phép truy cập mở, nhưng điều đó không công khai các hồ sơ mật."
+  },
+  {
+    "example_id": "ex_depth_manuscript_2",
+    "locale": "es",
+    "text": "Una persona que revisa el artículo pide al autor de correspondencia que aclare cómo pueden reutilizarse los datos. En el manuscrito revisado, la declaración de disponibilidad de datos identifica el archivo y establece las condiciones de acceso. La revista ofrece acceso abierto, pero eso no hace públicos los registros confidenciales."
+  },
+  {
+    "example_id": "ex_depth_manuscript_2",
+    "locale": "fr",
+    "text": "Une personne chargée de l’évaluation demande à l’auteur correspondant de préciser comment d’autres peuvent réutiliser les données. Dans le manuscrit révisé, la déclaration de disponibilité des données nomme le dépôt et précise les conditions d’accès. La revue propose l’accès ouvert, mais cela ne rend pas publics les dossiers confidentiels."
+  },
+  {
+    "example_id": "ex_depth_manuscript_2",
+    "locale": "de",
+    "text": "Eine Person aus dem Begutachtungsteam bittet den korrespondierenden Autor zu erläutern, wie andere die Daten nachnutzen können. Im überarbeiteten Manuskript nennt die Erklärung zur Datenverfügbarkeit das Archiv und die Zugangsbedingungen. Die Zeitschrift bietet offenen Zugang, doch vertrauliche Unterlagen werden dadurch nicht öffentlich."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_1",
+    "locale": "vi",
+    "text": "Tác giả liên hệ gửi bản thảo đến một tạp chí. Tuyên bố về khả năng truy cập dữ liệu chỉ đến kho lưu trữ công khai chứa mã nguồn và giải thích vì sao hồ sơ phỏng vấn riêng tư vẫn bị hạn chế. Bản thân bài báo sẽ được đọc theo hình thức truy cập mở."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_1",
+    "locale": "es",
+    "text": "El autor de correspondencia envía el manuscrito a una revista. La declaración de disponibilidad de datos remite a un archivo público para el código y explica por qué los registros privados de entrevistas siguen restringidos. El artículo se publicará en acceso abierto."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_1",
+    "locale": "fr",
+    "text": "L’auteur correspondant envoie le manuscrit à une revue. La déclaration de disponibilité des données renvoie vers un dépôt public pour le code et explique pourquoi les entretiens confidentiels restent protégés. L’article lui-même sera disponible en accès ouvert."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_1",
+    "locale": "de",
+    "text": "Der korrespondierende Autor reicht das Manuskript bei einer Zeitschrift ein. Die Erklärung zur Datenverfügbarkeit verweist für den Code auf ein öffentliches Archiv und erläutert, warum vertrauliche Interviewunterlagen geschützt bleiben. Der Artikel selbst wird frei zugänglich sein."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_2",
+    "locale": "vi",
+    "text": "Một người phản biện đề nghị tác giả liên hệ làm rõ cách người khác có thể tái sử dụng dữ liệu. Trong bản thảo đã sửa, tuyên bố về khả năng truy cập dữ liệu ghi tên kho lưu trữ và nêu điều kiện truy cập. Tạp chí cho phép truy cập mở, nhưng điều đó không công khai các hồ sơ mật."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_2",
+    "locale": "es",
+    "text": "Una persona que revisa el artículo pide al autor de correspondencia que aclare cómo pueden reutilizarse los datos. En el manuscrito revisado, la declaración de disponibilidad de datos identifica el archivo y establece las condiciones de acceso. La revista ofrece acceso abierto, pero eso no hace públicos los registros confidenciales."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_2",
+    "locale": "fr",
+    "text": "Une personne chargée de l’évaluation demande à l’auteur correspondant de préciser comment d’autres peuvent réutiliser les données. Dans le manuscrit révisé, la déclaration de disponibilité des données nomme le dépôt et précise les conditions d’accès. La revue propose l’accès ouvert, mais cela ne rend pas publics les dossiers confidentiels."
+  },
+  {
+    "example_id": "ex_depth_corresponding_author_2",
+    "locale": "de",
+    "text": "Eine Person aus dem Begutachtungsteam bittet den korrespondierenden Autor zu erläutern, wie andere die Daten nachnutzen können. Im überarbeiteten Manuskript nennt die Erklärung zur Datenverfügbarkeit das Archiv und die Zugangsbedingungen. Die Zeitschrift bietet offenen Zugang, doch vertrauliche Unterlagen werden dadurch nicht öffentlich."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_1",
+    "locale": "vi",
+    "text": "Tác giả liên hệ gửi bản thảo đến một tạp chí. Tuyên bố về khả năng truy cập dữ liệu chỉ đến kho lưu trữ công khai chứa mã nguồn và giải thích vì sao hồ sơ phỏng vấn riêng tư vẫn bị hạn chế. Bản thân bài báo sẽ được đọc theo hình thức truy cập mở."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_1",
+    "locale": "es",
+    "text": "El autor de correspondencia envía el manuscrito a una revista. La declaración de disponibilidad de datos remite a un archivo público para el código y explica por qué los registros privados de entrevistas siguen restringidos. El artículo se publicará en acceso abierto."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_1",
+    "locale": "fr",
+    "text": "L’auteur correspondant envoie le manuscrit à une revue. La déclaration de disponibilité des données renvoie vers un dépôt public pour le code et explique pourquoi les entretiens confidentiels restent protégés. L’article lui-même sera disponible en accès ouvert."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_1",
+    "locale": "de",
+    "text": "Der korrespondierende Autor reicht das Manuskript bei einer Zeitschrift ein. Die Erklärung zur Datenverfügbarkeit verweist für den Code auf ein öffentliches Archiv und erläutert, warum vertrauliche Interviewunterlagen geschützt bleiben. Der Artikel selbst wird frei zugänglich sein."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_2",
+    "locale": "vi",
+    "text": "Một người phản biện đề nghị tác giả liên hệ làm rõ cách người khác có thể tái sử dụng dữ liệu. Trong bản thảo đã sửa, tuyên bố về khả năng truy cập dữ liệu ghi tên kho lưu trữ và nêu điều kiện truy cập. Tạp chí cho phép truy cập mở, nhưng điều đó không công khai các hồ sơ mật."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_2",
+    "locale": "es",
+    "text": "Una persona que revisa el artículo pide al autor de correspondencia que aclare cómo pueden reutilizarse los datos. En el manuscrito revisado, la declaración de disponibilidad de datos identifica el archivo y establece las condiciones de acceso. La revista ofrece acceso abierto, pero eso no hace públicos los registros confidenciales."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_2",
+    "locale": "fr",
+    "text": "Une personne chargée de l’évaluation demande à l’auteur correspondant de préciser comment d’autres peuvent réutiliser les données. Dans le manuscrit révisé, la déclaration de disponibilité des données nomme le dépôt et précise les conditions d’accès. La revue propose l’accès ouvert, mais cela ne rend pas publics les dossiers confidentiels."
+  },
+  {
+    "example_id": "ex_depth_data_availability_statement_2",
+    "locale": "de",
+    "text": "Eine Person aus dem Begutachtungsteam bittet den korrespondierenden Autor zu erläutern, wie andere die Daten nachnutzen können. Im überarbeiteten Manuskript nennt die Erklärung zur Datenverfügbarkeit das Archiv und die Zugangsbedingungen. Die Zeitschrift bietet offenen Zugang, doch vertrauliche Unterlagen werden dadurch nicht öffentlich."
+  },
+  {
+    "example_id": "ex_depth_open_access_1",
+    "locale": "vi",
+    "text": "Tác giả liên hệ gửi bản thảo đến một tạp chí. Tuyên bố về khả năng truy cập dữ liệu chỉ đến kho lưu trữ công khai chứa mã nguồn và giải thích vì sao hồ sơ phỏng vấn riêng tư vẫn bị hạn chế. Bản thân bài báo sẽ được đọc theo hình thức truy cập mở."
+  },
+  {
+    "example_id": "ex_depth_open_access_1",
+    "locale": "es",
+    "text": "El autor de correspondencia envía el manuscrito a una revista. La declaración de disponibilidad de datos remite a un archivo público para el código y explica por qué los registros privados de entrevistas siguen restringidos. El artículo se publicará en acceso abierto."
+  },
+  {
+    "example_id": "ex_depth_open_access_1",
+    "locale": "fr",
+    "text": "L’auteur correspondant envoie le manuscrit à une revue. La déclaration de disponibilité des données renvoie vers un dépôt public pour le code et explique pourquoi les entretiens confidentiels restent protégés. L’article lui-même sera disponible en accès ouvert."
+  },
+  {
+    "example_id": "ex_depth_open_access_1",
+    "locale": "de",
+    "text": "Der korrespondierende Autor reicht das Manuskript bei einer Zeitschrift ein. Die Erklärung zur Datenverfügbarkeit verweist für den Code auf ein öffentliches Archiv und erläutert, warum vertrauliche Interviewunterlagen geschützt bleiben. Der Artikel selbst wird frei zugänglich sein."
+  },
+  {
+    "example_id": "ex_depth_open_access_2",
+    "locale": "vi",
+    "text": "Một người phản biện đề nghị tác giả liên hệ làm rõ cách người khác có thể tái sử dụng dữ liệu. Trong bản thảo đã sửa, tuyên bố về khả năng truy cập dữ liệu ghi tên kho lưu trữ và nêu điều kiện truy cập. Tạp chí cho phép truy cập mở, nhưng điều đó không công khai các hồ sơ mật."
+  },
+  {
+    "example_id": "ex_depth_open_access_2",
+    "locale": "es",
+    "text": "Una persona que revisa el artículo pide al autor de correspondencia que aclare cómo pueden reutilizarse los datos. En el manuscrito revisado, la declaración de disponibilidad de datos identifica el archivo y establece las condiciones de acceso. La revista ofrece acceso abierto, pero eso no hace públicos los registros confidenciales."
+  },
+  {
+    "example_id": "ex_depth_open_access_2",
+    "locale": "fr",
+    "text": "Une personne chargée de l’évaluation demande à l’auteur correspondant de préciser comment d’autres peuvent réutiliser les données. Dans le manuscrit révisé, la déclaration de disponibilité des données nomme le dépôt et précise les conditions d’accès. La revue propose l’accès ouvert, mais cela ne rend pas publics les dossiers confidentiels."
+  },
+  {
+    "example_id": "ex_depth_open_access_2",
+    "locale": "de",
+    "text": "Eine Person aus dem Begutachtungsteam bittet den korrespondierenden Autor zu erläutern, wie andere die Daten nachnutzen können. Im überarbeiteten Manuskript nennt die Erklärung zur Datenverfügbarkeit das Archiv und die Zugangsbedingungen. Die Zeitschrift bietet offenen Zugang, doch vertrauliche Unterlagen werden dadurch nicht öffentlich."
   }
 ]

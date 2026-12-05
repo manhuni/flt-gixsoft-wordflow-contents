@@ -10696,5 +10696,527 @@
     "weight": 0.72,
     "reason": "Related terms in the education pathway.",
     "tier": "free"
+  },
+  {
+    "id": "rl_depth_b5fc526c3f86e6c3",
+    "source_sense_id": "sn_depth_sort",
+    "target_sense_id": "sn_edu_crayon",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore patterns, sorting and order from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_071ed96a7d8954d7",
+    "source_sense_id": "sn_depth_match",
+    "target_sense_id": "sn_edu_crayon",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore patterns, sorting and order from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_0b299731598efc8b",
+    "source_sense_id": "sn_depth_pattern",
+    "target_sense_id": "sn_edu_crayon",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore patterns, sorting and order from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_68735dc18fcd45bb",
+    "source_sense_id": "sn_depth_sequence",
+    "target_sense_id": "sn_edu_crayon",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore patterns, sorting and order from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_f0d46cec07779868",
+    "source_sense_id": "sn_depth_sort",
+    "target_sense_id": "sn_depth_match",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for patterns, sorting and order.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_c6abfd94cc4b183c",
+    "source_sense_id": "sn_depth_match",
+    "target_sense_id": "sn_depth_pattern",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for patterns, sorting and order.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_95ac26989b70e177",
+    "source_sense_id": "sn_depth_pattern",
+    "target_sense_id": "sn_depth_sequence",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for patterns, sorting and order.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_9ea4d72caa8c6a31",
+    "source_sense_id": "sn_depth_equal_parts",
+    "target_sense_id": "sn_stem_fraction",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore fractions and fair shares from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_2424f98927531337",
+    "source_sense_id": "sn_depth_unit_fraction",
+    "target_sense_id": "sn_stem_fraction",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore fractions and fair shares from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_eedfbca7e7e21add",
+    "source_sense_id": "sn_depth_equivalent_fraction",
+    "target_sense_id": "sn_stem_fraction",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore fractions and fair shares from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_b75226df5736b1f1",
+    "source_sense_id": "sn_depth_number_line",
+    "target_sense_id": "sn_stem_fraction",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore fractions and fair shares from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_a31d805808ab0976",
+    "source_sense_id": "sn_depth_equal_parts",
+    "target_sense_id": "sn_depth_unit_fraction",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for fractions and fair shares.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_9ac9b5dbe1a4e5c8",
+    "source_sense_id": "sn_depth_unit_fraction",
+    "target_sense_id": "sn_depth_equivalent_fraction",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for fractions and fair shares.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_a70a58655aedb5f2",
+    "source_sense_id": "sn_depth_equivalent_fraction",
+    "target_sense_id": "sn_depth_number_line",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for fractions and fair shares.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_807b2ede875d4850",
+    "source_sense_id": "sn_depth_producer",
+    "target_sense_id": "sn_edu_food_web",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore food webs and energy transfer from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_430c9463e1ea689b",
+    "source_sense_id": "sn_depth_consumer",
+    "target_sense_id": "sn_edu_food_web",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore food webs and energy transfer from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_0058e070ea300930",
+    "source_sense_id": "sn_depth_decomposer",
+    "target_sense_id": "sn_edu_food_web",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore food webs and energy transfer from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_2b16efad28a96ef2",
+    "source_sense_id": "sn_depth_trophic_level",
+    "target_sense_id": "sn_edu_food_web",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore food webs and energy transfer from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_8d8e42b554216a61",
+    "source_sense_id": "sn_depth_producer",
+    "target_sense_id": "sn_depth_consumer",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for food webs and energy transfer.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_9c32183d5886c16d",
+    "source_sense_id": "sn_depth_consumer",
+    "target_sense_id": "sn_depth_decomposer",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for food webs and energy transfer.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_d1fb0131e4575a89",
+    "source_sense_id": "sn_depth_decomposer",
+    "target_sense_id": "sn_depth_trophic_level",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for food webs and energy transfer.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_247ed17450c6afb9",
+    "source_sense_id": "sn_depth_independent_variable",
+    "target_sense_id": "sn_hypothesis_1",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore experimental design and fair tests from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_c95c3173c3895337",
+    "source_sense_id": "sn_depth_dependent_variable",
+    "target_sense_id": "sn_hypothesis_1",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore experimental design and fair tests from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_4ede12ec998b44a9",
+    "source_sense_id": "sn_depth_control_group",
+    "target_sense_id": "sn_hypothesis_1",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore experimental design and fair tests from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_0d02b3a4fb0512cb",
+    "source_sense_id": "sn_depth_confounding_variable",
+    "target_sense_id": "sn_hypothesis_1",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore experimental design and fair tests from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_14e35619c8d1f9ee",
+    "source_sense_id": "sn_depth_independent_variable",
+    "target_sense_id": "sn_depth_dependent_variable",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for experimental design and fair tests.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_1b90a0a03f154e63",
+    "source_sense_id": "sn_depth_dependent_variable",
+    "target_sense_id": "sn_depth_control_group",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for experimental design and fair tests.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_e122625e2a00f8c5",
+    "source_sense_id": "sn_depth_control_group",
+    "target_sense_id": "sn_depth_confounding_variable",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for experimental design and fair tests.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_640569c4878e8778",
+    "source_sense_id": "sn_depth_random_assignment",
+    "target_sense_id": "sn_edu_course_credit",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore statistics and interpreting results from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_087fab6ddfb80cd4",
+    "source_sense_id": "sn_depth_sampling_bias",
+    "target_sense_id": "sn_edu_course_credit",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore statistics and interpreting results from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_9b878ea1c72c778f",
+    "source_sense_id": "sn_depth_effect_size",
+    "target_sense_id": "sn_edu_course_credit",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore statistics and interpreting results from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_166d3b8041660a78",
+    "source_sense_id": "sn_depth_confidence_interval",
+    "target_sense_id": "sn_edu_course_credit",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore statistics and interpreting results from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_0e2db080b48ba37b",
+    "source_sense_id": "sn_depth_random_assignment",
+    "target_sense_id": "sn_depth_sampling_bias",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for statistics and interpreting results.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_29dd474250258a38",
+    "source_sense_id": "sn_depth_sampling_bias",
+    "target_sense_id": "sn_depth_effect_size",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for statistics and interpreting results.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_76f89426ba120d60",
+    "source_sense_id": "sn_depth_effect_size",
+    "target_sense_id": "sn_depth_confidence_interval",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for statistics and interpreting results.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_3f0a50aa757dfee3",
+    "source_sense_id": "sn_depth_systematic_review",
+    "target_sense_id": "sn_edu_literature_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore evidence synthesis and bias from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_88b20a7b9e58a2fc",
+    "source_sense_id": "sn_depth_meta_analysis",
+    "target_sense_id": "sn_edu_literature_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore evidence synthesis and bias from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_97b99250364ef93c",
+    "source_sense_id": "sn_depth_inclusion_criteria",
+    "target_sense_id": "sn_edu_literature_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore evidence synthesis and bias from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_8defb5afc8489b18",
+    "source_sense_id": "sn_depth_publication_bias",
+    "target_sense_id": "sn_edu_literature_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore evidence synthesis and bias from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_04dd1ba305addea4",
+    "source_sense_id": "sn_depth_systematic_review",
+    "target_sense_id": "sn_depth_meta_analysis",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for evidence synthesis and bias.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_a75d87ce89bcb882",
+    "source_sense_id": "sn_depth_meta_analysis",
+    "target_sense_id": "sn_depth_inclusion_criteria",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for evidence synthesis and bias.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_d915399b79dd9b3a",
+    "source_sense_id": "sn_depth_inclusion_criteria",
+    "target_sense_id": "sn_depth_publication_bias",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for evidence synthesis and bias.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_581ca4f48900df21",
+    "source_sense_id": "sn_depth_manuscript",
+    "target_sense_id": "sn_edu_peer_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore scholarly publishing and research transparency from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_ac0cc49d898c4577",
+    "source_sense_id": "sn_depth_corresponding_author",
+    "target_sense_id": "sn_edu_peer_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore scholarly publishing and research transparency from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_ed5000e92c61cc01",
+    "source_sense_id": "sn_depth_data_availability_statement",
+    "target_sense_id": "sn_edu_peer_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore scholarly publishing and research transparency from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_561fb08ff208d4bf",
+    "source_sense_id": "sn_depth_open_access",
+    "target_sense_id": "sn_edu_peer_review",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Use this concept to explore scholarly publishing and research transparency from the linked topic.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_b3c047d679bf662c",
+    "source_sense_id": "sn_depth_manuscript",
+    "target_sense_id": "sn_depth_corresponding_author",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for scholarly publishing and research transparency.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_f4e45f4d6e437545",
+    "source_sense_id": "sn_depth_corresponding_author",
+    "target_sense_id": "sn_depth_data_availability_statement",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for scholarly publishing and research transparency.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_a08b96fa24aab536",
+    "source_sense_id": "sn_depth_data_availability_statement",
+    "target_sense_id": "sn_depth_open_access",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "These concepts occur together in the worked examples for scholarly publishing and research transparency.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_f8ce95ee062b00e0",
+    "source_sense_id": "sn_depth_unit_fraction",
+    "target_sense_id": "sn_stem_denominator",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "The denominator gives the number of equal parts in a unit fraction.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_bd41d06967587f1b",
+    "source_sense_id": "sn_depth_unit_fraction",
+    "target_sense_id": "sn_stem_numerator",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "The numerator of a unit fraction is one.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_53d843d3c724c908",
+    "source_sense_id": "sn_depth_producer",
+    "target_sense_id": "sn_edu_photosynthesis",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "Plants and algae use photosynthesis to make organic material as producers.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_853b5a8655c0e88a",
+    "source_sense_id": "sn_depth_random_assignment",
+    "target_sense_id": "sn_depth_control_group",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "Random assignment can allocate participants to a control group.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_e7d70c7e5056af31",
+    "source_sense_id": "sn_depth_confounding_variable",
+    "target_sense_id": "sn_depth_sampling_bias",
+    "type": "COMMON_CONFUSION",
+    "weight": 0.8,
+    "reason": "Confounding distorts the relationship between variables, while sampling bias changes who is represented.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_a329d1bbadc5f08a",
+    "source_sense_id": "sn_depth_confidence_interval",
+    "target_sense_id": "sn_depth_meta_analysis",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "A meta-analysis can report a confidence interval around a pooled estimate.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_9aa02f9a050c6dd3",
+    "source_sense_id": "sn_depth_systematic_review",
+    "target_sense_id": "sn_depth_publication_bias",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "A systematic review can assess how missing studies may distort its conclusions.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_99d2389eb3a9ee3d",
+    "source_sense_id": "sn_depth_manuscript",
+    "target_sense_id": "sn_edu_abstract",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "An abstract summarizes a manuscript.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_depth_dd0cf26c5cb35d30",
+    "source_sense_id": "sn_depth_data_availability_statement",
+    "target_sense_id": "sn_edu_informed_consent",
+    "type": "CONTEXTUAL",
+    "weight": 0.8,
+    "reason": "Consent conditions may limit which data a research team can share.",
+    "tier": "free"
   }
 ]

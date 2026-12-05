@@ -1,0 +1,56 @@
+{
+  "id": "lx_depth_unit_fraction",
+  "text": "unit fraction",
+  "type": "PHRASE",
+  "frequency": 100,
+  "ipa": "/ˈjunət ˈfɹækʃən/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_primary",
+    "topic_education_depth_fractions"
+  ],
+  "senses": [
+    {
+      "id": "sn_depth_unit_fraction",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "A fraction with one as its numerator, representing one of the equal parts of a whole.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_depth_unit_fraction_1",
+          "sentence": "We cut a strip into four equal parts. One piece represents a unit fraction, one fourth. On a number line, two fourths land at the same point as one half, so each is an equivalent fraction of the other.",
+          "target": "unit fraction",
+          "cefr": "A2",
+          "ipa": "/wi kʌt ə stɹɪp ˈɪntu fɔɹ ˈikwəl pɑɹts wʌn pis ˌɹɛpɹɪˈzɛnts ə ˈjunət ˈfɹækʃən wʌn fɔɹθ ɑn ə ˈnʌmbɚ laɪn tu fɔɹθs lænd ət ðə seɪm pɔɪnt æz wʌn hæf soʊ itʃ ɪz ən ɪˈkwɪvələnt ˈfɹækʃən əv ðə ˈʌðɚ/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/fractions-1.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ex_depth_unit_fraction_2",
+          "sentence": "Draw two bars of the same length. Divide the first into three equal parts and the second into six equal parts. Shade one third as a unit fraction and find an equivalent fraction on the second bar. Use a number line to check your answer.",
+          "target": "unit fraction",
+          "cefr": "A2",
+          "ipa": "/dɹɔ tu bɑɹz əv ðə seɪm lɛŋkθ dɪˈvaɪd ðə fɝst ˈɪntu θɹi ˈikwəl pɑɹts ənd ðə ˈsɛkənd ˈɪntu sɪks ˈikwəl pɑɹts ʃeɪd wʌn θɝd æz ə ˈjunət ˈfɹækʃən ənd faɪnd ən ɪˈkwɪvələnt ˈfɹækʃən ɑn ðə ˈsɛkənd bɑɹ jus ə ˈnʌmbɚ laɪn tə tʃɛk jɔɹ ˈænsɚ/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/fractions-2.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

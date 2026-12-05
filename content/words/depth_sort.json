@@ -1,0 +1,56 @@
+{
+  "id": "lx_depth_sort",
+  "text": "sort",
+  "type": "WORD",
+  "frequency": 100,
+  "ipa": "/sɔɹt/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_pre",
+    "topic_education_depth_patterns"
+  ],
+  "senses": [
+    {
+      "id": "sn_depth_sort",
+      "pos": "verb",
+      "cefr": "A1",
+      "definition": "To put things into groups based on something they share.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_depth_sort_1",
+          "sentence": "We sort the buttons by color and match each button to a card of the same color. Then we make a pattern with red and blue buttons. What comes next in the sequence if the last button was blue?",
+          "target": "sort",
+          "cefr": "A1",
+          "ipa": "/wi sɔɹt ðə ˈbʌtənz baɪ ˈkʌlɚ ənd mætʃ itʃ ˈbʌtən tə ə kɑɹd əv ðə seɪm ˈkʌlɚ ðɛn wi meɪk ə ˈpætɚn wɪð ɹɛd ənd blu ˈbʌtənz wʌt kʌmz nɛkst ɪn ðə ˈsikwəns ɪf ðə læst ˈbʌtən wɑz blu/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/patterns-1.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ex_depth_sort_2",
+          "sentence": "We sort the picture cards and match each animal to its young. Next we clap, tap, clap, and tap again. The teacher asks which action comes next in the sequence and how the pattern tells us.",
+          "target": "sort",
+          "cefr": "A1",
+          "ipa": "/wi sɔɹt ðə ˈpɪktʃɚ kɑɹdz ənd mætʃ itʃ ˈænəməl tə ɪts jʌŋ nɛkst wi klæp tæp klæp ənd tæp əˈɡɛn ðə ˈtitʃɚ æsks wɪtʃ ˈækʃən kʌmz nɛkst ɪn ðə ˈsikwəns ənd haʊ ðə ˈpætɚn tɛlz ʌs/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to this passage | US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education-depth/patterns-2.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

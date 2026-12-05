@@ -178,5 +178,33 @@
   {
     "id": "topic_education_faculty",
     "name": "Education: Faculty and Research Careers"
+  },
+  {
+    "id": "topic_education_depth_patterns",
+    "name": "Patterns, Sorting and Order"
+  },
+  {
+    "id": "topic_education_depth_fractions",
+    "name": "Fractions and Fair Shares"
+  },
+  {
+    "id": "topic_education_depth_trophic",
+    "name": "Food Webs and Energy Transfer"
+  },
+  {
+    "id": "topic_education_depth_experiments",
+    "name": "Experimental Design and Fair Tests"
+  },
+  {
+    "id": "topic_education_depth_inference",
+    "name": "Statistics and Interpreting Results"
+  },
+  {
+    "id": "topic_education_depth_evidence",
+    "name": "Evidence Synthesis and Bias"
+  },
+  {
+    "id": "topic_education_depth_publishing",
+    "name": "Scholarly Publishing and Research Transparency"
   }
 ]
