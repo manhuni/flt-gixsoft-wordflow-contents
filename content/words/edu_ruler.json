@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_ruler",
+  "text": "ruler",
+  "type": "WORD",
+  "frequency": 120,
+  "ipa": "/ˈɹulɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_primary"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_ruler",
+      "pos": "noun",
+      "cefr": "A1",
+      "definition": "A straight marked tool used to measure length or draw lines.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_ruler",
+          "sentence": "I used a ruler to measure the leaf. Then I drew a straight line the same length.",
+          "target": "ruler",
+          "cefr": "A1",
+          "ipa": "/aɪ juzd ə ˈɹulɚ tə ˈmɛʒɚ ðə lif ðɛn aɪ dɹu ə stɹeɪt laɪn ðə seɪm lɛŋkθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

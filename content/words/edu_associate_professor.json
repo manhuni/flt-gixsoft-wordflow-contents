@@ -1,0 +1,40 @@
+{
+  "id": "lx_edu_associate_professor",
+  "text": "associate professor",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/əˈsoʊsiət pɹəˈfɛsɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_faculty"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_associate_professor",
+      "pos": "noun",
+      "cefr": "C1",
+      "definition": "An academic rank at many universities, generally above assistant professor and below full professor in the United States.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_associate_professor",
+          "sentence": "The associate professor teaches an undergraduate seminar and supervises graduate research. Academic rank titles vary across university systems.",
+          "target": "associate professor",
+          "cefr": "C1",
+          "ipa": "/ðə əˈsoʊsiət pɹəˈfɛsɚ ˈtitʃəz ən ˌʌndɚɡˈɹædʒəwət ˈsɛməˌnɑɹ ənd ˈsupɚˌvaɪzɪz ˈɡɹædʒəwət ɹiˈsɝtʃ ˌækəˈdɛmɪk ɹæŋk ˈtaɪtəlz ˈvɛɹi əkˈɹɔs ˌjunəˈvɝsəti ˈsɪstəmz/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to the context · US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education/associate-professor.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

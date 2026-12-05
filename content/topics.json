@@ -150,5 +150,33 @@
   {
     "id": "topic_measurement_study",
     "name": "Distance and Measurement"
+  },
+  {
+    "id": "topic_education_pre",
+    "name": "Education: Preschool"
+  },
+  {
+    "id": "topic_education_primary",
+    "name": "Education: Primary School"
+  },
+  {
+    "id": "topic_education_middle",
+    "name": "Education: Middle School"
+  },
+  {
+    "id": "topic_education_high",
+    "name": "Education: High School"
+  },
+  {
+    "id": "topic_education_uni",
+    "name": "Education: Undergraduate"
+  },
+  {
+    "id": "topic_education_post",
+    "name": "Education: Graduate Research"
+  },
+  {
+    "id": "topic_education_faculty",
+    "name": "Education: Faculty and Research Careers"
   }
 ]

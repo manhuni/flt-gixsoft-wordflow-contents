@@ -1,0 +1,40 @@
+{
+  "id": "lx_edu_times_table",
+  "text": "times table",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/taɪmz ˈteɪbəl/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_primary"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_times_table",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "A list showing the products obtained by multiplying a number by successive whole numbers.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_times_table",
+          "sentence": "We practiced the times table for six. Six times four is twenty-four.",
+          "target": "times table",
+          "cefr": "A2",
+          "ipa": "/wi ˈpɹæktəst ðə taɪmz ˈteɪbəl fɚ sɪks sɪks taɪmz fɔɹ ɪz ˈtwɛnti fɔɹ/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to the context · US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education/times-table.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

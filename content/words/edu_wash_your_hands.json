@@ -1,0 +1,57 @@
+{
+  "id": "lx_edu_wash_your_hands",
+  "text": "wash your hands",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/wɑʃ jɔɹ hændz/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_pre"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_wash_your_hands",
+      "pos": "verb",
+      "cefr": "A1",
+      "definition": "Clean your hands with soap and water.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_wash_your_hands",
+          "sentence": "Please wash your hands before snack time. Dry them with a clean towel.",
+          "target": "wash your hands",
+          "cefr": "A1",
+          "ipa": "/pliz wɑʃ jɔɹ hændz bɪˈfɔɹ snæk taɪm dɹaɪ ðɛm wɪð ə klin ˈtaʊəl/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to the context · US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education/wash-your-hands.mp3"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Clean Hands resources · CDC",
+          "url": "https://www.cdc.gov/clean-hands/communication-resources/"
+        },
+        {
+          "kind": "pdf",
+          "title": "Hand hygiene lesson · CDC",
+          "url": "https://www.cdc.gov/museum/pdf/cdcm-pha-stem-hand-hygiene-lesson.pdf"
+        },
+        {
+          "kind": "video",
+          "title": "Hand hygiene demonstration · CDC",
+          "url": "https://www.youtube.com/watch?v=eZw4Ga3ig3E"
+        }
+      ]
+    }
+  ]
+}

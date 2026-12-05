@@ -10327,5 +10327,374 @@
     "weight": 0.79,
     "reason": "A schedule often assigns events to calendar dates.",
     "tier": "free"
+  },
+  {
+    "id": "rl_edu_crayon_0",
+    "source_sense_id": "sn_edu_crayon",
+    "target_sense_id": "sn_edu_picture_book",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_glue_stick_1",
+    "source_sense_id": "sn_edu_glue_stick",
+    "target_sense_id": "sn_edu_scissors",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_picture_book_3",
+    "source_sense_id": "sn_edu_picture_book",
+    "target_sense_id": "sn_edu_teacher",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_wash_your_hands_4",
+    "source_sense_id": "sn_edu_wash_your_hands",
+    "target_sense_id": "sn_edu_school",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_teacher_5",
+    "source_sense_id": "sn_edu_teacher",
+    "target_sense_id": "sn_edu_classroom",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_ruler_6",
+    "source_sense_id": "sn_edu_ruler",
+    "target_sense_id": "sn_edu_coordinate_plane",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_eraser_7",
+    "source_sense_id": "sn_edu_eraser",
+    "target_sense_id": "sn_edu_pencil_case",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_pencil_case_8",
+    "source_sense_id": "sn_edu_pencil_case",
+    "target_sense_id": "sn_edu_school",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_times_table_9",
+    "source_sense_id": "sn_edu_times_table",
+    "target_sense_id": "sn_stem_fraction",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_evaporation_10",
+    "source_sense_id": "sn_edu_evaporation",
+    "target_sense_id": "sn_life_science",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_school_11",
+    "source_sense_id": "sn_edu_school",
+    "target_sense_id": "sn_edu_classroom",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_classroom_12",
+    "source_sense_id": "sn_edu_classroom",
+    "target_sense_id": "sn_edu_student",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_student_13",
+    "source_sense_id": "sn_edu_student",
+    "target_sense_id": "sn_edu_teacher",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_food_web_14",
+    "source_sense_id": "sn_edu_food_web",
+    "target_sense_id": "sn_edu_photosynthesis",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_coordinate_plane_16",
+    "source_sense_id": "sn_edu_coordinate_plane",
+    "target_sense_id": "sn_edu_quadratic_equation",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_primary_source_17",
+    "source_sense_id": "sn_edu_primary_source",
+    "target_sense_id": "sn_edu_citation",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_periodic_table_18",
+    "source_sense_id": "sn_edu_periodic_table",
+    "target_sense_id": "sn_edu_chemical_bond",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_counterargument_21",
+    "source_sense_id": "sn_edu_counterargument",
+    "target_sense_id": "sn_edu_primary_source",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_education_22",
+    "source_sense_id": "sn_edu_education",
+    "target_sense_id": "sn_edu_learning",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_lecture_hall_23",
+    "source_sense_id": "sn_edu_lecture_hall",
+    "target_sense_id": "sn_edu_university",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_office_hours_24",
+    "source_sense_id": "sn_edu_office_hours",
+    "target_sense_id": "sn_edu_professor",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_prerequisite_25",
+    "source_sense_id": "sn_edu_prerequisite",
+    "target_sense_id": "sn_edu_course_credit",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_course_credit_26",
+    "source_sense_id": "sn_edu_course_credit",
+    "target_sense_id": "sn_edu_university",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_citation_27",
+    "source_sense_id": "sn_edu_citation",
+    "target_sense_id": "sn_edu_literature_review",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_university_28",
+    "source_sense_id": "sn_edu_university",
+    "target_sense_id": "sn_edu_education",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_literature_review_29",
+    "source_sense_id": "sn_edu_literature_review",
+    "target_sense_id": "sn_edu_doctoral_dissertation",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_abstract_30",
+    "source_sense_id": "sn_edu_abstract",
+    "target_sense_id": "sn_edu_literature_review",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_peer_review_31",
+    "source_sense_id": "sn_edu_peer_review",
+    "target_sense_id": "sn_edu_abstract",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_doctoral_dissertation_32",
+    "source_sense_id": "sn_edu_doctoral_dissertation",
+    "target_sense_id": "sn_edu_research_grant",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_informed_consent_33",
+    "source_sense_id": "sn_edu_informed_consent",
+    "target_sense_id": "sn_edu_principal_investigator",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_associate_professor_35",
+    "source_sense_id": "sn_edu_associate_professor",
+    "target_sense_id": "sn_edu_professor",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_tenure_36",
+    "source_sense_id": "sn_edu_tenure",
+    "target_sense_id": "sn_edu_associate_professor",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_principal_investigator_37",
+    "source_sense_id": "sn_edu_principal_investigator",
+    "target_sense_id": "sn_edu_research_grant",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_professor_39",
+    "source_sense_id": "sn_edu_professor",
+    "target_sense_id": "sn_edu_university",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_crayon_40",
+    "source_sense_id": "sn_edu_crayon",
+    "target_sense_id": "sn_library_1",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_scissors_41",
+    "source_sense_id": "sn_edu_scissors",
+    "target_sense_id": "sn_edu_crayon",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_food_web_42",
+    "source_sense_id": "sn_edu_food_web",
+    "target_sense_id": "sn_canopy_1",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_coordinate_plane_43",
+    "source_sense_id": "sn_edu_coordinate_plane",
+    "target_sense_id": "sn_stem_perimeter",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_research_grant_44",
+    "source_sense_id": "sn_edu_research_grant",
+    "target_sense_id": "sn_research_1",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_university_45",
+    "source_sense_id": "sn_edu_university",
+    "target_sense_id": "sn_academic_1",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_edu_periodic_table_46",
+    "source_sense_id": "sn_edu_periodic_table",
+    "target_sense_id": "sn_life_science",
+    "type": "TOPIC",
+    "weight": 0.72,
+    "reason": "Related terms in the education pathway.",
+    "tier": "free"
   }
 ]

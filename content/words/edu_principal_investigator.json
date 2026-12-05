@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_principal_investigator",
+  "text": "principal investigator",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/ˈpɹɪnsəpəl ˌɪnˈvɛstəˌɡeɪtɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_faculty"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_principal_investigator",
+      "pos": "noun",
+      "cefr": "C1",
+      "definition": "The person with primary responsibility for directing a research project.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_principal_investigator",
+          "sentence": "The principal investigator explained who would collect and store the data. Each team member received a written description of their responsibilities.",
+          "target": "principal investigator",
+          "cefr": "C1",
+          "ipa": "/ðə ˈpɹɪnsəpəl ˌɪnˈvɛstəˌɡeɪtɚ ɪkspˈleɪnd hu wʊd kəˈlɛkt ənd stɔɹ ðə ˈdeɪtə itʃ tim ˈmɛmbɚ ɹəˈsivd ə ˈɹɪtən dɪskˈɹɪpʃən əv ðɛɹ ɹisˌpɑnsəˈbɪlətiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

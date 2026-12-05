@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_learning",
+  "text": "learning",
+  "type": "WORD",
+  "frequency": 120,
+  "ipa": "/ˈlɝnɪŋ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_post"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_learning",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "The process of gaining knowledge or skills through study, practice or experience.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_learning",
+          "sentence": "Regular feedback supports learning. After each practice session, we use one suggestion to improve the next attempt.",
+          "target": "learning",
+          "cefr": "A2",
+          "ipa": "/ˈɹɛɡjəlɚ ˈfidˌbæk səˈpɔɹts ˈlɝnɪŋ ˈæftɚ itʃ ˈpɹæktəs ˈsɛʃən wi jus wʌn səˈdʒɛstʃən tə ˌɪmpˈɹuv ðə nɛkst əˈtɛmpt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

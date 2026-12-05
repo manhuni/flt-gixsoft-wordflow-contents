@@ -1,0 +1,57 @@
+{
+  "id": "lx_edu_primary_source",
+  "text": "primary source",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/ˈpɹaɪˌmɛɹi sɔɹs/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_middle"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_primary_source",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "Material that provides firsthand evidence for the question or period being studied.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_primary_source",
+          "sentence": "A letter written during the strike is a primary source. Compare it with a newspaper article published years later.",
+          "target": "primary source",
+          "cefr": "B2",
+          "ipa": "/ə ˈlɛtɚ ˈɹɪtən ˈdʊɹɪŋ ðə stɹaɪk ɪz ə ˈpɹaɪˌmɛɹi sɔɹs kəmˈpɛɹ ɪt wɪð ə ˈnuzˌpeɪpɚ ˈɑɹtəkəl ˈpʌblɪʃt jɪɹz ˈleɪtɚ/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to the context · US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education/primary-source.mp3"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Primary source training modules · Library of Congress",
+          "url": "https://blogs.loc.gov/teachers/2023/11/library-of-congress-self-paced-professional-development-modules-now-online/"
+        },
+        {
+          "kind": "pdf",
+          "title": "Analyzing primary sources · Library of Congress",
+          "url": "https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Primary_Sources.pdf"
+        },
+        {
+          "kind": "video",
+          "title": "Analyzing a primary source · Library of Congress",
+          "url": "https://www.youtube.com/watch?v=8vDN5NtL9Yo"
+        }
+      ]
+    }
+  ]
+}

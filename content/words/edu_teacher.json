@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_teacher",
+  "text": "teacher",
+  "type": "WORD",
+  "frequency": 120,
+  "ipa": "/ˈtitʃɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_pre"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_teacher",
+      "pos": "noun",
+      "cefr": "A1",
+      "definition": "A person whose job is to help others learn.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_teacher",
+          "sentence": "Our teacher showed us how to mix the colors. We tried it on our own paper.",
+          "target": "teacher",
+          "cefr": "A1",
+          "ipa": "/ˈaʊɚ ˈtitʃɚ ʃoʊd ʌs haʊ tə mɪks ðə ˈkʌlɚz wi tɹaɪd ɪt ɑn ˈaʊɚ oʊn ˈpeɪpɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

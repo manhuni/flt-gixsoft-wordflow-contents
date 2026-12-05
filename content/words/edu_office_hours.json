@@ -1,0 +1,40 @@
+{
+  "id": "lx_edu_office_hours",
+  "text": "office hours",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/ˈɔfɪs ˈaʊɚz/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_uni"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_office_hours",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "Scheduled times when an instructor is available to meet students.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_office_hours",
+          "sentence": "I went to office hours to ask about my essay. The lecturer helped me narrow the topic.",
+          "target": "office hours",
+          "cefr": "B1",
+          "ipa": "/aɪ wɛnt tə ˈɔfɪs ˈaʊɚz tə æsk əˈbaʊt maɪ ɛˈseɪ ðə ˈlɛktʃɚɚ hɛlpt mi ˈnɛɹoʊ ðə ˈtɑpɪk/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to the context · US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education/office-hours.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

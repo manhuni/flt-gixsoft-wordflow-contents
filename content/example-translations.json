@@ -4554,5 +4554,805 @@
   {"example_id": "ex_stem_angle", "locale": "vi", "text": "Dùng thước đo góc để đo góc giữa hai đường."},
   {"example_id": "ex_stem_angle", "locale": "es", "text": "Usa un transportador para medir el ángulo entre las dos líneas."},
   {"example_id": "ex_stem_angle", "locale": "fr", "text": "Utilisez un rapporteur pour mesurer l’angle entre les deux droites."},
-  {"example_id": "ex_stem_angle", "locale": "de", "text": "Verwenden Sie einen Winkelmesser, um den Winkel zwischen den beiden Linien zu messen."}
+  {"example_id": "ex_stem_angle", "locale": "de", "text": "Verwenden Sie einen Winkelmesser, um den Winkel zwischen den beiden Linien zu messen."},
+  {
+    "example_id": "ex_edu_crayon",
+    "locale": "vi",
+    "text": "Em dùng bút sáp vàng vẽ mặt trời. Bạn em tô bầu trời màu xanh."
+  },
+  {
+    "example_id": "ex_edu_crayon",
+    "locale": "es",
+    "text": "Dibujé el sol con un lápiz de cera amarillo. Mi amiga coloreó el cielo de azul."
+  },
+  {
+    "example_id": "ex_edu_crayon",
+    "locale": "fr",
+    "text": "J’ai dessiné le soleil avec un crayon de cire jaune. Mon amie a colorié le ciel en bleu."
+  },
+  {
+    "example_id": "ex_edu_crayon",
+    "locale": "de",
+    "text": "Ich habe die Sonne mit einem gelben Wachsmalstift gemalt. Meine Freundin hat den Himmel blau ausgemalt."
+  },
+  {
+    "example_id": "ex_edu_glue_stick",
+    "locale": "vi",
+    "text": "Dùng keo thỏi để dán hai tai bằng giấy. Ấn nhẹ từng tai xuống."
+  },
+  {
+    "example_id": "ex_edu_glue_stick",
+    "locale": "es",
+    "text": "Usa una barra de pegamento para pegar las orejas de papel. Presiona cada oreja con suavidad."
+  },
+  {
+    "example_id": "ex_edu_glue_stick",
+    "locale": "fr",
+    "text": "Utilise un bâton de colle pour fixer les oreilles en papier. Appuie doucement sur chacune."
+  },
+  {
+    "example_id": "ex_edu_glue_stick",
+    "locale": "de",
+    "text": "Klebe die Papierohren mit einem Klebestift auf. Drücke jedes Ohr vorsichtig an."
+  },
+  {
+    "example_id": "ex_edu_scissors",
+    "locale": "vi",
+    "text": "Dùng kéo cắt theo đường chấm. Đừng để ngón tay chạm vào lưỡi kéo."
+  },
+  {
+    "example_id": "ex_edu_scissors",
+    "locale": "es",
+    "text": "Usa las tijeras para cortar por la línea de puntos. Mantén los dedos alejados de las hojas."
+  },
+  {
+    "example_id": "ex_edu_scissors",
+    "locale": "fr",
+    "text": "Utilise les ciseaux pour découper le long des pointillés. Garde les doigts loin des lames."
+  },
+  {
+    "example_id": "ex_edu_scissors",
+    "locale": "de",
+    "text": "Schneide mit der Schere an der gepunkteten Linie entlang. Halte deine Finger von den Klingen fern."
+  },
+  {
+    "example_id": "ex_edu_picture_book",
+    "locale": "vi",
+    "text": "Chúng em mở một cuốn sách tranh về chú gấu nhỏ. Nhờ hình vẽ, chúng em đoán được chú gấu sắp làm gì."
+  },
+  {
+    "example_id": "ex_edu_picture_book",
+    "locale": "es",
+    "text": "Abrimos un álbum ilustrado sobre un osito. Los dibujos nos ayudaron a adivinar qué haría después."
+  },
+  {
+    "example_id": "ex_edu_picture_book",
+    "locale": "fr",
+    "text": "Nous avons ouvert un album illustré qui racontait l’histoire d’un ourson. Les images nous ont aidés à deviner ce qu’il allait faire."
+  },
+  {
+    "example_id": "ex_edu_picture_book",
+    "locale": "de",
+    "text": "Wir schlugen ein Bilderbuch über einen kleinen Bären auf. Die Bilder halfen uns zu erraten, was der Bär als Nächstes tun würde."
+  },
+  {
+    "example_id": "ex_edu_wash_your_hands",
+    "locale": "vi",
+    "text": "Hãy rửa tay trước giờ ăn nhẹ. Sau đó lau tay bằng khăn sạch."
+  },
+  {
+    "example_id": "ex_edu_wash_your_hands",
+    "locale": "es",
+    "text": "Lávate las manos antes de la merienda. Sécatelas con una toalla limpia."
+  },
+  {
+    "example_id": "ex_edu_wash_your_hands",
+    "locale": "fr",
+    "text": "Lave-toi les mains avant le goûter. Sèche-les avec une serviette propre."
+  },
+  {
+    "example_id": "ex_edu_wash_your_hands",
+    "locale": "de",
+    "text": "Wasch dir vor dem Imbiss die Hände. Trockne sie mit einem sauberen Handtuch ab."
+  },
+  {
+    "example_id": "ex_edu_ruler",
+    "locale": "vi",
+    "text": "Em dùng thước kẻ đo chiếc lá. Sau đó em vẽ một đoạn thẳng dài bằng chiếc lá."
+  },
+  {
+    "example_id": "ex_edu_ruler",
+    "locale": "es",
+    "text": "Usé una regla para medir la hoja. Luego tracé una línea recta de la misma longitud."
+  },
+  {
+    "example_id": "ex_edu_ruler",
+    "locale": "fr",
+    "text": "J’ai mesuré la feuille avec une règle. Puis j’ai tracé un trait droit de la même longueur."
+  },
+  {
+    "example_id": "ex_edu_ruler",
+    "locale": "de",
+    "text": "Ich habe das Blatt mit einem Lineal gemessen. Dann habe ich eine gleich lange gerade Linie gezeichnet."
+  },
+  {
+    "example_id": "ex_edu_eraser",
+    "locale": "vi",
+    "text": "Em dùng cục tẩy xóa đáp án sai. Đáp án đúng vừa với chỗ đó."
+  },
+  {
+    "example_id": "ex_edu_eraser",
+    "locale": "es",
+    "text": "Usé una goma de borrar para quitar la respuesta incorrecta. La respuesta correcta cabía en el mismo espacio."
+  },
+  {
+    "example_id": "ex_edu_eraser",
+    "locale": "fr",
+    "text": "J’ai effacé la mauvaise réponse avec une gomme. La bonne réponse tenait au même endroit."
+  },
+  {
+    "example_id": "ex_edu_eraser",
+    "locale": "de",
+    "text": "Ich habe die falsche Antwort mit einem Radiergummi wegradiert. Die richtige Antwort passte an dieselbe Stelle."
+  },
+  {
+    "example_id": "ex_edu_pencil_case",
+    "locale": "vi",
+    "text": "Em cất bút chì vào hộp bút. Cái gọt bút chì để trong ngăn nhỏ."
+  },
+  {
+    "example_id": "ex_edu_pencil_case",
+    "locale": "es",
+    "text": "Guardé los lápices en el estuche. El sacapuntas va en el bolsillo pequeño."
+  },
+  {
+    "example_id": "ex_edu_pencil_case",
+    "locale": "fr",
+    "text": "J’ai rangé mes crayons dans la trousse. Le taille-crayon va dans la petite poche."
+  },
+  {
+    "example_id": "ex_edu_pencil_case",
+    "locale": "de",
+    "text": "Ich habe meine Stifte ins Federmäppchen gelegt. Der Spitzer kommt in das kleine Fach."
+  },
+  {
+    "example_id": "ex_edu_times_table",
+    "locale": "vi",
+    "text": "Chúng em luyện bảng cửu chương sáu. Sáu nhân bốn bằng hai mươi bốn."
+  },
+  {
+    "example_id": "ex_edu_times_table",
+    "locale": "es",
+    "text": "Practicamos la tabla de multiplicar del seis. Seis por cuatro son veinticuatro."
+  },
+  {
+    "example_id": "ex_edu_times_table",
+    "locale": "fr",
+    "text": "Nous avons révisé la table de multiplication de six. Six fois quatre font vingt-quatre."
+  },
+  {
+    "example_id": "ex_edu_times_table",
+    "locale": "de",
+    "text": "Wir haben die Sechserreihe des Einmaleins geübt. Sechs mal vier ist vierundzwanzig."
+  },
+  {
+    "example_id": "ex_edu_evaporation",
+    "locale": "vi",
+    "text": "Sau cơn mưa, vũng nước nhỏ dần do bay hơi. Nước đã đi vào không khí dưới dạng hơi."
+  },
+  {
+    "example_id": "ex_edu_evaporation",
+    "locale": "es",
+    "text": "Después de la lluvia, la evaporación hizo que el charco se redujera. El agua pasó al aire en forma de vapor."
+  },
+  {
+    "example_id": "ex_edu_evaporation",
+    "locale": "fr",
+    "text": "Après la pluie, la flaque a rétréci par évaporation. L’eau est passée dans l’air sous forme de vapeur."
+  },
+  {
+    "example_id": "ex_edu_evaporation",
+    "locale": "de",
+    "text": "Nach dem Regen wurde die Pfütze durch Verdunstung kleiner. Das Wasser ging als Dampf in die Luft über."
+  },
+  {
+    "example_id": "ex_edu_food_web",
+    "locale": "vi",
+    "text": "Chúng em vẽ lưới thức ăn của ao. Sơ đồ cho thấy ếch có thể ăn nhiều loại côn trùng."
+  },
+  {
+    "example_id": "ex_edu_food_web",
+    "locale": "es",
+    "text": "Dibujamos una red trófica del estanque. Mostraba que una rana puede comer varios tipos de insectos."
+  },
+  {
+    "example_id": "ex_edu_food_web",
+    "locale": "fr",
+    "text": "Nous avons dessiné le réseau trophique de l’étang. Il montrait qu’une grenouille peut manger plusieurs types d’insectes."
+  },
+  {
+    "example_id": "ex_edu_food_web",
+    "locale": "de",
+    "text": "Wir zeichneten das Nahrungsnetz des Teichs. Darin war zu sehen, dass ein Frosch verschiedene Insektenarten fressen kann."
+  },
+  {
+    "example_id": "ex_edu_photosynthesis",
+    "locale": "vi",
+    "text": "Lá cây sử dụng ánh sáng để quang hợp. Quá trình này giúp cây tạo đường từ nước và khí cacbonic."
+  },
+  {
+    "example_id": "ex_edu_photosynthesis",
+    "locale": "es",
+    "text": "Una hoja usa la luz para realizar la fotosíntesis. Así, la planta produce azúcares a partir de agua y dióxido de carbono."
+  },
+  {
+    "example_id": "ex_edu_photosynthesis",
+    "locale": "fr",
+    "text": "Une feuille utilise la lumière pour réaliser la photosynthèse. Ce processus permet à la plante de produire des sucres à partir d’eau et de dioxyde de carbone."
+  },
+  {
+    "example_id": "ex_edu_photosynthesis",
+    "locale": "de",
+    "text": "Ein Blatt nutzt Licht für die Photosynthese. Dabei stellt die Pflanze aus Wasser und Kohlendioxid Zucker her."
+  },
+  {
+    "example_id": "ex_edu_coordinate_plane",
+    "locale": "vi",
+    "text": "Hãy đánh dấu điểm trên mặt phẳng tọa độ. Từ gốc tọa độ, đi sang phải hai đơn vị rồi lên trên ba đơn vị."
+  },
+  {
+    "example_id": "ex_edu_coordinate_plane",
+    "locale": "es",
+    "text": "Marca el punto en el plano cartesiano. Desde el origen, avanza dos unidades a la derecha y tres hacia arriba."
+  },
+  {
+    "example_id": "ex_edu_coordinate_plane",
+    "locale": "fr",
+    "text": "Place le point dans le plan repéré. À partir de l’origine, avance de deux unités vers la droite, puis de trois vers le haut."
+  },
+  {
+    "example_id": "ex_edu_coordinate_plane",
+    "locale": "de",
+    "text": "Trage den Punkt in die Koordinatenebene ein. Gehe vom Ursprung aus zwei Einheiten nach rechts und drei nach oben."
+  },
+  {
+    "example_id": "ex_edu_primary_source",
+    "locale": "vi",
+    "text": "Một lá thư viết trong thời gian đình công là nguồn tư liệu sơ cấp. Hãy so sánh nó với một bài báo xuất bản nhiều năm sau."
+  },
+  {
+    "example_id": "ex_edu_primary_source",
+    "locale": "es",
+    "text": "Una carta escrita durante la huelga es una fuente primaria. Compárala con un artículo publicado años después."
+  },
+  {
+    "example_id": "ex_edu_primary_source",
+    "locale": "fr",
+    "text": "Une lettre écrite pendant la grève est une source primaire. Compare-la à un article de presse paru des années plus tard."
+  },
+  {
+    "example_id": "ex_edu_primary_source",
+    "locale": "de",
+    "text": "Ein während des Streiks geschriebener Brief ist eine Primärquelle. Vergleiche ihn mit einem Zeitungsartikel, der Jahre später erschien."
+  },
+  {
+    "example_id": "ex_edu_periodic_table",
+    "locale": "vi",
+    "text": "Hãy tìm natri trong bảng tuần hoàn. Natri nằm cùng cột với kali."
+  },
+  {
+    "example_id": "ex_edu_periodic_table",
+    "locale": "es",
+    "text": "Busca el sodio en la tabla periódica. Está en la misma columna que el potasio."
+  },
+  {
+    "example_id": "ex_edu_periodic_table",
+    "locale": "fr",
+    "text": "Repère le sodium dans le tableau périodique. Il est dans la même colonne que le potassium."
+  },
+  {
+    "example_id": "ex_edu_periodic_table",
+    "locale": "de",
+    "text": "Suche Natrium im Periodensystem. Es steht in derselben Spalte wie Kalium."
+  },
+  {
+    "example_id": "ex_edu_chemical_bond",
+    "locale": "vi",
+    "text": "Liên kết hóa học giữ các nguyên tử trong phân tử nước với nhau. Trong mỗi liên kết, oxy dùng chung electron với hydro."
+  },
+  {
+    "example_id": "ex_edu_chemical_bond",
+    "locale": "es",
+    "text": "Un enlace químico mantiene unidos los átomos de una molécula de agua. En cada enlace, el oxígeno comparte electrones con el hidrógeno."
+  },
+  {
+    "example_id": "ex_edu_chemical_bond",
+    "locale": "fr",
+    "text": "Une liaison chimique relie les atomes d’une molécule d’eau. Dans chaque liaison, l’oxygène partage des électrons avec l’hydrogène."
+  },
+  {
+    "example_id": "ex_edu_chemical_bond",
+    "locale": "de",
+    "text": "Eine chemische Bindung hält die Atome eines Wassermoleküls zusammen. Bei jeder Bindung teilen sich Sauerstoff und Wasserstoff Elektronen."
+  },
+  {
+    "example_id": "ex_edu_quadratic_equation",
+    "locale": "vi",
+    "text": "Chúng em giải phương trình bậc hai bằng cách phân tích thành nhân tử. Sau đó, chúng em thay cả hai nghiệm vào phương trình ban đầu để kiểm tra."
+  },
+  {
+    "example_id": "ex_edu_quadratic_equation",
+    "locale": "es",
+    "text": "Resolvimos una ecuación de segundo grado por factorización. Luego comprobamos las dos soluciones en la ecuación original."
+  },
+  {
+    "example_id": "ex_edu_quadratic_equation",
+    "locale": "fr",
+    "text": "Nous avons résolu une équation du second degré en factorisant le polynôme. Puis nous avons vérifié les deux solutions dans l’équation de départ."
+  },
+  {
+    "example_id": "ex_edu_quadratic_equation",
+    "locale": "de",
+    "text": "Wir lösten eine quadratische Gleichung durch Faktorisieren. Danach prüften wir beide Lösungen in der Ausgangsgleichung."
+  },
+  {
+    "example_id": "ex_edu_counterargument",
+    "locale": "vi",
+    "text": "Bài luận của tôi trình bày một lập luận phản biện về chi phí. Tôi giải thích vì sao lợi ích lâu dài vẫn có thể xứng đáng với khoản chi đó."
+  },
+  {
+    "example_id": "ex_edu_counterargument",
+    "locale": "es",
+    "text": "Mi ensayo presenta un contraargumento sobre el coste. Explico por qué los beneficios a largo plazo aún pueden justificar el gasto."
+  },
+  {
+    "example_id": "ex_edu_counterargument",
+    "locale": "fr",
+    "text": "Ma dissertation présente un contre-argument sur le coût. J’explique pourquoi les avantages à long terme peuvent tout de même justifier la dépense."
+  },
+  {
+    "example_id": "ex_edu_counterargument",
+    "locale": "de",
+    "text": "Mein Aufsatz enthält ein Gegenargument zu den Kosten. Ich erkläre, warum der langfristige Nutzen die Ausgaben trotzdem rechtfertigen kann."
+  },
+  {
+    "example_id": "ex_edu_lecture_hall",
+    "locale": "vi",
+    "text": "Giảng đường đã kín chỗ trước buổi học đầu tiên. Tôi ngồi gần phía trước để nhìn rõ các sơ đồ."
+  },
+  {
+    "example_id": "ex_edu_lecture_hall",
+    "locale": "es",
+    "text": "El aula magna se llenó antes de la primera clase. Me senté cerca de la parte delantera para ver los diagramas."
+  },
+  {
+    "example_id": "ex_edu_lecture_hall",
+    "locale": "fr",
+    "text": "L’amphithéâtre s’est rempli avant le premier cours. Je me suis assis près du premier rang pour bien voir les schémas."
+  },
+  {
+    "example_id": "ex_edu_lecture_hall",
+    "locale": "de",
+    "text": "Der Hörsaal füllte sich vor der ersten Vorlesung. Ich setzte mich nach vorne, damit ich die Schaubilder sehen konnte."
+  },
+  {
+    "example_id": "ex_edu_office_hours",
+    "locale": "vi",
+    "text": "Tôi đến gặp giảng viên trong giờ tiếp sinh viên để hỏi về bài luận. Thầy giúp tôi thu hẹp đề tài."
+  },
+  {
+    "example_id": "ex_edu_office_hours",
+    "locale": "es",
+    "text": "Fui a la tutoría para preguntar por mi ensayo. El profesor me ayudó a acotar el tema."
+  },
+  {
+    "example_id": "ex_edu_office_hours",
+    "locale": "fr",
+    "text": "Je suis allé à la permanence pour poser une question sur ma dissertation. L’enseignant m’a aidé à préciser mon sujet."
+  },
+  {
+    "example_id": "ex_edu_office_hours",
+    "locale": "de",
+    "text": "Ich ging in die Sprechstunde, um eine Frage zu meinem Aufsatz zu stellen. Der Dozent half mir, das Thema einzugrenzen."
+  },
+  {
+    "example_id": "ex_edu_prerequisite",
+    "locale": "vi",
+    "text": "Đại số cơ bản là điều kiện tiên quyết của môn này. Hãy kiểm tra xem bạn đã qua môn đó trước khi đăng ký."
+  },
+  {
+    "example_id": "ex_edu_prerequisite",
+    "locale": "es",
+    "text": "El álgebra básica es un requisito previo para este curso. Comprueba que la hayas aprobado antes de matricularte."
+  },
+  {
+    "example_id": "ex_edu_prerequisite",
+    "locale": "fr",
+    "text": "L’algèbre de base est un prérequis pour ce cours. Vérifie que tu as validé cette matière avant de t’inscrire."
+  },
+  {
+    "example_id": "ex_edu_prerequisite",
+    "locale": "de",
+    "text": "Grundkenntnisse in Algebra sind eine Voraussetzung für diesen Kurs. Prüfe vor der Anmeldung, ob du das Fach bestanden hast."
+  },
+  {
+    "example_id": "ex_edu_course_credit",
+    "locale": "vi",
+    "text": "Buổi học thực hành này được tính một tín chỉ. Hãy hỏi cố vấn học tập xem tín chỉ đó có được tính vào chương trình tốt nghiệp hay không."
+  },
+  {
+    "example_id": "ex_edu_course_credit",
+    "locale": "es",
+    "text": "Esta práctica de laboratorio vale un crédito académico. Pregunta a tu tutor si cuenta para tu titulación."
+  },
+  {
+    "example_id": "ex_edu_course_credit",
+    "locale": "fr",
+    "text": "Ces travaux pratiques donnent droit à un crédit universitaire. Demande à ton conseiller s’il compte pour ton diplôme."
+  },
+  {
+    "example_id": "ex_edu_course_credit",
+    "locale": "de",
+    "text": "Für dieses Laborpraktikum gibt es einen Leistungspunkt. Frag in der Studienberatung nach, ob er für deinen Abschluss zählt."
+  },
+  {
+    "example_id": "ex_edu_citation",
+    "locale": "vi",
+    "text": "Thêm trích dẫn nguồn sau đoạn trích. Người đọc cần có đủ thông tin để tìm tài liệu gốc."
+  },
+  {
+    "example_id": "ex_edu_citation",
+    "locale": "es",
+    "text": "Añade una cita bibliográfica después del fragmento citado. El lector debe poder encontrar la fuente original."
+  },
+  {
+    "example_id": "ex_edu_citation",
+    "locale": "fr",
+    "text": "Ajoute une référence après la citation. Le lecteur doit pouvoir retrouver la source d’origine."
+  },
+  {
+    "example_id": "ex_edu_citation",
+    "locale": "de",
+    "text": "Setze nach dem Zitat eine Quellenangabe. So können Leserinnen und Leser die Originalquelle finden."
+  },
+  {
+    "example_id": "ex_edu_literature_review",
+    "locale": "vi",
+    "text": "Phần tổng quan tài liệu đối chiếu các nghiên cứu có kết quả khác nhau. Phần này cũng giải thích những câu hỏi nào vẫn chưa có lời đáp."
+  },
+  {
+    "example_id": "ex_edu_literature_review",
+    "locale": "es",
+    "text": "La revisión de la literatura compara estudios con resultados distintos. También explica qué preguntas siguen sin respuesta."
+  },
+  {
+    "example_id": "ex_edu_literature_review",
+    "locale": "fr",
+    "text": "La revue de la littérature compare des études aux résultats différents. Elle indique aussi quelles questions restent sans réponse."
+  },
+  {
+    "example_id": "ex_edu_literature_review",
+    "locale": "de",
+    "text": "Die Literaturübersicht vergleicht Studien mit unterschiedlichen Ergebnissen. Sie erläutert auch, welche Fragen noch offen sind."
+  },
+  {
+    "example_id": "ex_edu_abstract",
+    "locale": "vi",
+    "text": "Đọc bản tóm tắt để xem bài báo có giải đáp câu hỏi của bạn không. Sau đó, xem phần phương pháp và kết quả trong toàn văn."
+  },
+  {
+    "example_id": "ex_edu_abstract",
+    "locale": "es",
+    "text": "Lee el resumen para saber si el artículo responde a tu pregunta. Luego consulta los métodos y los resultados en el texto completo."
+  },
+  {
+    "example_id": "ex_edu_abstract",
+    "locale": "fr",
+    "text": "Lis le résumé pour savoir si l’article répond à ta question. Ensuite, consulte les méthodes et les résultats dans le texte intégral."
+  },
+  {
+    "example_id": "ex_edu_abstract",
+    "locale": "de",
+    "text": "Lies die Kurzfassung, um zu prüfen, ob der Artikel deine Frage beantwortet. Sieh dir dann die Methoden und Ergebnisse im Volltext an."
+  },
+  {
+    "example_id": "ex_edu_peer_review",
+    "locale": "vi",
+    "text": "Trong quá trình phản biện đồng cấp, hai chuyên gia đề nghị nhóm tác giả trình bày rõ phương pháp. Nhóm tác giả chỉnh sửa bài trước khi biên tập viên đưa ra quyết định."
+  },
+  {
+    "example_id": "ex_edu_peer_review",
+    "locale": "es",
+    "text": "Durante la revisión por pares, dos especialistas pidieron a los autores que aclararan sus métodos. Los autores revisaron el artículo antes de que el editor tomara una decisión."
+  },
+  {
+    "example_id": "ex_edu_peer_review",
+    "locale": "fr",
+    "text": "Pendant l’évaluation par les pairs, deux spécialistes ont demandé aux auteurs de préciser leurs méthodes. Les auteurs ont révisé l’article avant que la rédaction prenne sa décision."
+  },
+  {
+    "example_id": "ex_edu_peer_review",
+    "locale": "de",
+    "text": "Bei der Begutachtung baten zwei Fachleute das Autorenteam, seine Methoden genauer zu erklären. Das Team überarbeitete den Artikel vor der Entscheidung der Redaktion."
+  },
+  {
+    "example_id": "ex_edu_doctoral_dissertation",
+    "locale": "vi",
+    "text": "Luận án tiến sĩ của cô nghiên cứu cách cảnh báo lũ đến được các thị trấn nhỏ. Cô trình bày các cuộc phỏng vấn và giải thích cách phân tích chúng."
+  },
+  {
+    "example_id": "ex_edu_doctoral_dissertation",
+    "locale": "es",
+    "text": "Su tesis doctoral estudia cómo llegan las alertas de inundación a las localidades pequeñas. Presenta las entrevistas y explica cómo las analizó."
+  },
+  {
+    "example_id": "ex_edu_doctoral_dissertation",
+    "locale": "fr",
+    "text": "Sa thèse de doctorat étudie comment les alertes d’inondation parviennent aux petites villes. Elle présente ses entretiens et explique comment elle les a analysés."
+  },
+  {
+    "example_id": "ex_edu_doctoral_dissertation",
+    "locale": "de",
+    "text": "Ihre Dissertation untersucht, wie Hochwasserwarnungen kleine Städte erreichen. Sie stellt Interviews vor und erklärt, wie sie diese ausgewertet hat."
+  },
+  {
+    "example_id": "ex_edu_informed_consent",
+    "locale": "vi",
+    "text": "Trước khi xin sự đồng thuận, nhà nghiên cứu giải thích về nghiên cứu bằng ngôn ngữ dễ hiểu. Mỗi người tham gia đều có thời gian đặt câu hỏi và tự quyết định."
+  },
+  {
+    "example_id": "ex_edu_informed_consent",
+    "locale": "es",
+    "text": "Antes de pedir el consentimiento informado, la investigadora explicó el estudio con palabras sencillas. Cada participante tuvo tiempo para hacer preguntas y decidir libremente."
+  },
+  {
+    "example_id": "ex_edu_informed_consent",
+    "locale": "fr",
+    "text": "Avant de demander le consentement éclairé, la chercheuse a expliqué l’étude en termes simples. Chaque personne a eu le temps de poser des questions et de décider librement."
+  },
+  {
+    "example_id": "ex_edu_informed_consent",
+    "locale": "de",
+    "text": "Bevor die Forscherin um die informierte Einwilligung bat, erklärte sie die Studie in verständlicher Sprache. Alle Teilnehmenden konnten Fragen stellen und frei entscheiden."
+  },
+  {
+    "example_id": "ex_edu_associate_professor",
+    "locale": "vi",
+    "text": "Vị phó giáo sư phụ trách một lớp chuyên đề bậc đại học và hướng dẫn nghiên cứu sau đại học. Tên gọi các chức danh học thuật khác nhau tùy hệ thống đại học."
+  },
+  {
+    "example_id": "ex_edu_associate_professor",
+    "locale": "es",
+    "text": "El profesor asociado imparte un seminario de grado y dirige investigaciones de posgrado. Los nombres de las categorías docentes varían según el sistema universitario."
+  },
+  {
+    "example_id": "ex_edu_associate_professor",
+    "locale": "fr",
+    "text": "Le professeur associé anime un séminaire de premier cycle et encadre des recherches de deuxième ou troisième cycle. Les intitulés des grades varient selon le système universitaire."
+  },
+  {
+    "example_id": "ex_edu_associate_professor",
+    "locale": "de",
+    "text": "Der Associate Professor hält ein Seminar für Bachelorstudierende und betreut Forschungsarbeiten von Graduierten. Die Amtsbezeichnungen unterscheiden sich je nach Hochschulsystem."
+  },
+  {
+    "example_id": "ex_edu_tenure",
+    "locale": "vi",
+    "text": "Trường đại học trao cho cô chế độ bổ nhiệm dài hạn có bảo đảm việc làm sau một đợt xét duyệt chính thức. Cô tiếp tục giảng dạy và nghiên cứu theo quy định của trường."
+  },
+  {
+    "example_id": "ex_edu_tenure",
+    "locale": "es",
+    "text": "La universidad le concedió un puesto académico estable tras una evaluación formal. Ella sigue enseñando e investigando conforme a las normas de la universidad."
+  },
+  {
+    "example_id": "ex_edu_tenure",
+    "locale": "fr",
+    "text": "L’université lui a accordé un poste permanent après une évaluation officielle. Elle continue d’enseigner et de mener ses recherches conformément au règlement de l’établissement."
+  },
+  {
+    "example_id": "ex_edu_tenure",
+    "locale": "de",
+    "text": "Nach einer förmlichen Begutachtung erhielt sie eine unbefristete Stelle. Sie lehrt und forscht weiterhin nach den Regeln der Universität."
+  },
+  {
+    "example_id": "ex_edu_principal_investigator",
+    "locale": "vi",
+    "text": "Chủ nhiệm đề tài giải thích ai sẽ thu thập và lưu trữ dữ liệu. Mỗi thành viên nhận được văn bản mô tả trách nhiệm của mình."
+  },
+  {
+    "example_id": "ex_edu_principal_investigator",
+    "locale": "es",
+    "text": "La investigadora principal explicó quién recopilaría y almacenaría los datos. Cada integrante recibió por escrito una descripción de sus responsabilidades."
+  },
+  {
+    "example_id": "ex_edu_principal_investigator",
+    "locale": "fr",
+    "text": "La responsable scientifique a précisé qui recueillerait et conserverait les données. Chaque membre de l’équipe a reçu une description écrite de ses responsabilités."
+  },
+  {
+    "example_id": "ex_edu_principal_investigator",
+    "locale": "de",
+    "text": "Die Projektleiterin erklärte, wer die Daten erheben und speichern würde. Alle Teammitglieder erhielten eine schriftliche Beschreibung ihrer Aufgaben."
+  },
+  {
+    "example_id": "ex_edu_research_grant",
+    "locale": "vi",
+    "text": "Khoản tài trợ nghiên cứu chi trả cho công tác thực địa và thiết bị. Nhóm phải nộp báo cáo về cách sử dụng kinh phí."
+  },
+  {
+    "example_id": "ex_edu_research_grant",
+    "locale": "es",
+    "text": "La subvención financia el trabajo de campo y el equipo. El equipo investigador debe presentar un informe sobre el uso de los fondos."
+  },
+  {
+    "example_id": "ex_edu_research_grant",
+    "locale": "fr",
+    "text": "La subvention finance le travail de terrain et le matériel. L’équipe doit rendre compte de l’utilisation des fonds."
+  },
+  {
+    "example_id": "ex_edu_research_grant",
+    "locale": "de",
+    "text": "Die Forschungsförderung deckt die Feldarbeit und die Ausrüstung ab. Das Team muss über die Verwendung der Mittel berichten."
+  },
+  {
+    "example_id": "ex_edu_teacher",
+    "locale": "vi",
+    "text": "Cô giáo chỉ cho chúng em cách pha màu. Chúng em tự thử trên giấy của mình."
+  },
+  {
+    "example_id": "ex_edu_teacher",
+    "locale": "es",
+    "text": "La maestra nos enseñó a mezclar los colores. Lo probamos en nuestras propias hojas."
+  },
+  {
+    "example_id": "ex_edu_teacher",
+    "locale": "fr",
+    "text": "Notre maîtresse nous a montré comment mélanger les couleurs. Nous avons essayé chacun sur notre feuille."
+  },
+  {
+    "example_id": "ex_edu_teacher",
+    "locale": "de",
+    "text": "Unsere Lehrerin zeigte uns, wie man die Farben mischt. Wir probierten es auf unserem eigenen Papier aus."
+  },
+  {
+    "example_id": "ex_edu_school",
+    "locale": "vi",
+    "text": "Em đi học cùng chị. Hai chị em đi bộ cùng nhau và gặp bạn ở cổng trường."
+  },
+  {
+    "example_id": "ex_edu_school",
+    "locale": "es",
+    "text": "Voy a la escuela con mi hermana. Vamos a pie juntas y nos encontramos con nuestras amigas en la entrada."
+  },
+  {
+    "example_id": "ex_edu_school",
+    "locale": "fr",
+    "text": "Je vais à l’école avec ma sœur. Nous y allons à pied ensemble et retrouvons nos amis à l’entrée."
+  },
+  {
+    "example_id": "ex_edu_school",
+    "locale": "de",
+    "text": "Ich gehe mit meiner Schwester zur Schule. Wir gehen zu Fuß und treffen unsere Freunde am Eingang."
+  },
+  {
+    "example_id": "ex_edu_classroom",
+    "locale": "vi",
+    "text": "Chúng em mang sách vào phòng học. Khi mọi người đã ngồi xuống, tiết học bắt đầu."
+  },
+  {
+    "example_id": "ex_edu_classroom",
+    "locale": "es",
+    "text": "Llevamos los libros al aula. La clase empezó cuando todos se sentaron."
+  },
+  {
+    "example_id": "ex_edu_classroom",
+    "locale": "fr",
+    "text": "Nous avons apporté nos livres dans la salle de classe. Le cours a commencé quand tout le monde s’est assis."
+  },
+  {
+    "example_id": "ex_edu_classroom",
+    "locale": "de",
+    "text": "Wir brachten unsere Bücher ins Klassenzimmer. Der Unterricht begann, als alle saßen."
+  },
+  {
+    "example_id": "ex_edu_student",
+    "locale": "vi",
+    "text": "Có một bạn học sinh mới vào lớp em. Em chỉ cho bạn chỗ chúng em để sách."
+  },
+  {
+    "example_id": "ex_edu_student",
+    "locale": "es",
+    "text": "Un estudiante nuevo se incorporó a nuestra clase. Le enseñé dónde guardamos los libros."
+  },
+  {
+    "example_id": "ex_edu_student",
+    "locale": "fr",
+    "text": "Un nouvel élève est arrivé dans notre classe. Je lui ai montré où nous rangeons les livres."
+  },
+  {
+    "example_id": "ex_edu_student",
+    "locale": "de",
+    "text": "Ein neuer Schüler kam in unsere Klasse. Ich zeigte ihm, wo wir die Bücher aufbewahren."
+  },
+  {
+    "example_id": "ex_edu_education",
+    "locale": "vi",
+    "text": "Thị trấn tổ chức các lớp buổi tối cho người lớn. Học viên có thể nâng cao khả năng đọc hoặc rèn kỹ năng làm việc."
+  },
+  {
+    "example_id": "ex_edu_education",
+    "locale": "es",
+    "text": "La localidad ofrece clases nocturnas para adultos. Los alumnos pueden mejorar su comprensión lectora o adquirir habilidades laborales."
+  },
+  {
+    "example_id": "ex_edu_education",
+    "locale": "fr",
+    "text": "La ville propose des cours du soir aux adultes. Ils peuvent améliorer leur lecture ou acquérir des compétences professionnelles."
+  },
+  {
+    "example_id": "ex_edu_education",
+    "locale": "de",
+    "text": "Die Stadt bietet Abendkurse für Erwachsene an. Die Teilnehmenden können ihre Lesefähigkeit verbessern oder berufliche Fähigkeiten erwerben."
+  },
+  {
+    "example_id": "ex_edu_university",
+    "locale": "vi",
+    "text": "Ở trường đại học, cô học ngành kỹ thuật và tham gia một dự án thiết kế. Nhóm cô thử từng mô hình trước buổi thuyết trình cuối kỳ."
+  },
+  {
+    "example_id": "ex_edu_university",
+    "locale": "es",
+    "text": "En la universidad estudia ingeniería y trabaja en un proyecto de diseño. Su equipo prueba cada modelo antes de la presentación final."
+  },
+  {
+    "example_id": "ex_edu_university",
+    "locale": "fr",
+    "text": "À l’université, elle étudie l’ingénierie et travaille sur un projet de conception. Son équipe teste chaque modèle avant la présentation finale."
+  },
+  {
+    "example_id": "ex_edu_university",
+    "locale": "de",
+    "text": "An der Universität studiert sie Ingenieurwissenschaften und arbeitet an einem Entwurfsprojekt. Ihr Team testet jedes Modell vor der Abschlusspräsentation."
+  },
+  {
+    "example_id": "ex_edu_learning",
+    "locale": "vi",
+    "text": "Phản hồi thường xuyên giúp việc học hiệu quả hơn. Sau mỗi buổi luyện tập, chúng tôi áp dụng một góp ý để làm tốt hơn ở lần sau."
+  },
+  {
+    "example_id": "ex_edu_learning",
+    "locale": "es",
+    "text": "Los comentarios frecuentes favorecen el aprendizaje. Después de cada sesión de práctica, aplicamos una sugerencia para mejorar en el siguiente intento."
+  },
+  {
+    "example_id": "ex_edu_learning",
+    "locale": "fr",
+    "text": "Des retours réguliers favorisent l’apprentissage. Après chaque séance d’entraînement, nous appliquons un conseil pour faire mieux à l’essai suivant."
+  },
+  {
+    "example_id": "ex_edu_learning",
+    "locale": "de",
+    "text": "Regelmäßige Rückmeldungen unterstützen das Lernen. Nach jeder Übung setzen wir einen Vorschlag um, damit der nächste Versuch besser gelingt."
+  },
+  {
+    "example_id": "ex_edu_professor",
+    "locale": "vi",
+    "text": "Giáo sư giới thiệu nhóm nghiên cứu trước buổi chuyên đề. Sau đó, bà mời sinh viên đặt câu hỏi về công việc của nhóm."
+  },
+  {
+    "example_id": "ex_edu_professor",
+    "locale": "es",
+    "text": "La profesora presentó al equipo investigador antes del seminario. Después invitó a los estudiantes a preguntar por el trabajo del grupo."
+  },
+  {
+    "example_id": "ex_edu_professor",
+    "locale": "fr",
+    "text": "La professeure a présenté l’équipe de recherche avant le séminaire. Elle a ensuite invité les étudiants à poser des questions sur les travaux de l’équipe."
+  },
+  {
+    "example_id": "ex_edu_professor",
+    "locale": "de",
+    "text": "Die Professorin stellte vor dem Seminar das Forschungsteam vor. Danach lud sie die Studierenden ein, Fragen zur Arbeit der Gruppe zu stellen."
+  }
 ]

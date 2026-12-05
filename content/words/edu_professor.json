@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_professor",
+  "text": "professor",
+  "type": "WORD",
+  "frequency": 120,
+  "ipa": "/pɹəˈfɛsɚ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_faculty"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_professor",
+      "pos": "noun",
+      "cefr": "A2",
+      "definition": "A university teacher holding a professorial appointment, with exact titles varying by institution and country.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_professor",
+          "sentence": "The professor introduced the research team before the seminar. She then invited students to ask about the group's work.",
+          "target": "professor",
+          "cefr": "A2",
+          "ipa": "/ðə pɹəˈfɛsɚ ˌɪntɹəˈdust ðə ɹiˈsɝtʃ tim bɪˈfɔɹ ðə ˈsɛməˌnɑɹ ʃi ðɛn ˌɪnˈvaɪtəd ˈstudənts tə æsk əˈbaʊt ðə ɡɹups wɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

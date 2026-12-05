@@ -1,0 +1,47 @@
+{
+  "id": "lx_edu_periodic_table",
+  "text": "periodic table",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/ˌpɪɹiˈɑdɪk ˈteɪbəl/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_high"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_periodic_table",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "A chart that arranges chemical elements by atomic number and groups elements with similar properties.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_periodic_table",
+          "sentence": "Find sodium on the periodic table. It sits in the same column as potassium.",
+          "target": "periodic table",
+          "cefr": "B2",
+          "ipa": "/faɪnd ˈsoʊdiəm ɑn ðə ˌpɪɹiˈɑdɪk ˈteɪbəl ɪt sɪts ɪn ðə seɪm ˈkɑləm æz pəˈtæsiəm/",
+          "ipa_accent": "en-US",
+          "resources": [
+            {
+              "kind": "audio",
+              "title": "Listen to the context · US English (synthetic)",
+              "url": "https://raw.githubusercontent.com/manhuni/flt-gixsoft-wordflow-contents/main/media/education/periodic-table.mp3"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Periodic table of elements · IUPAC",
+          "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+        }
+      ]
+    }
+  ]
+}

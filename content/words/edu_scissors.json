@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_scissors",
+  "text": "scissors",
+  "type": "WORD",
+  "frequency": 120,
+  "ipa": "/ˈsɪzɚz/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_pre"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_scissors",
+      "pos": "noun",
+      "cefr": "A1",
+      "definition": "A tool with two blades and finger loops, used for cutting.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_scissors",
+          "sentence": "Use the scissors to cut along the dotted line. Keep your fingers away from the blades.",
+          "target": "scissors",
+          "cefr": "A1",
+          "ipa": "/jus ðə ˈsɪzɚz tə kʌt əˈlɔŋ ðə ˈdɑtəd laɪn kip jɔɹ ˈfɪŋɡɚz əˈweɪ fɹəm ðə bleɪdz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

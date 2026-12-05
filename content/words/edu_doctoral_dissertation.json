@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_doctoral_dissertation",
+  "text": "doctoral dissertation",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/ˈdɑktɚəl ˌdɪsɚˈteɪʃən/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_post"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_doctoral_dissertation",
+      "pos": "noun",
+      "cefr": "C1",
+      "definition": "An extended work of original research submitted as part of a doctorate.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_doctoral_dissertation",
+          "sentence": "Her doctoral dissertation examines how flood warnings reach small towns. She presents interviews and explains how she analyzed them.",
+          "target": "doctoral dissertation",
+          "cefr": "C1",
+          "ipa": "/hɝ ˈdɑktɚəl ˌdɪsɚˈteɪʃən ɪɡˈzæmənz haʊ flʌd ˈwɔɹnɪŋz ɹitʃ smɔl taʊnz ʃi ˈpɹɛzənts ˈɪntɚvˌjuz ənd ɪkspˈleɪnz haʊ ʃi ˈænəˌlaɪzd ðɛm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

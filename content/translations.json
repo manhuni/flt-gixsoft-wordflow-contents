@@ -25793,5 +25793,1125 @@
     "locale": "de",
     "rank": 1,
     "text": "Winkel"
+  },
+  {
+    "id": "tr_sn_edu_crayon_vi_1",
+    "sense_id": "sn_edu_crayon",
+    "locale": "vi",
+    "text": "bút sáp màu — Que sáp có màu dùng để vẽ.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_crayon_es_1",
+    "sense_id": "sn_edu_crayon",
+    "locale": "es",
+    "text": "lápiz de cera — Barrita de cera de color que se usa para dibujar.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_crayon_fr_1",
+    "sense_id": "sn_edu_crayon",
+    "locale": "fr",
+    "text": "crayon de cire — Bâtonnet de cire colorée utilisé pour dessiner.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_crayon_de_1",
+    "sense_id": "sn_edu_crayon",
+    "locale": "de",
+    "text": "Wachsmalstift — Ein Stift aus farbigem Wachs zum Zeichnen.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_glue_stick_vi_1",
+    "sense_id": "sn_edu_glue_stick",
+    "locale": "vi",
+    "text": "keo khô dạng thỏi — Ống đựng keo đặc, dùng bằng cách quệt keo lên bề mặt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_glue_stick_es_1",
+    "sense_id": "sn_edu_glue_stick",
+    "locale": "es",
+    "text": "barra de pegamento — Tubo con pegamento sólido que se aplica frotándolo sobre una superficie.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_glue_stick_fr_1",
+    "sense_id": "sn_edu_glue_stick",
+    "locale": "fr",
+    "text": "bâton de colle — Tube contenant de la colle solide que l’on frotte sur une surface.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_glue_stick_de_1",
+    "sense_id": "sn_edu_glue_stick",
+    "locale": "de",
+    "text": "Klebestift — Eine Hülse mit festem Klebstoff, den man auf eine Oberfläche streicht.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_scissors_vi_1",
+    "sense_id": "sn_edu_scissors",
+    "locale": "vi",
+    "text": "cái kéo — Dụng cụ có hai lưỡi và hai vòng xỏ ngón tay, dùng để cắt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_scissors_es_1",
+    "sense_id": "sn_edu_scissors",
+    "locale": "es",
+    "text": "tijeras — Instrumento con dos hojas y anillas para los dedos que sirve para cortar.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_scissors_fr_1",
+    "sense_id": "sn_edu_scissors",
+    "locale": "fr",
+    "text": "ciseaux — Outil à deux lames muni d’anneaux pour les doigts, utilisé pour couper.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_scissors_de_1",
+    "sense_id": "sn_edu_scissors",
+    "locale": "de",
+    "text": "Schere — Ein Schneidwerkzeug mit zwei Klingen und Griffösen für die Finger.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_picture_book_vi_1",
+    "sense_id": "sn_edu_picture_book",
+    "locale": "vi",
+    "text": "sách tranh — Sách có hình minh họa giúp kể chuyện hoặc giải thích ý tưởng.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_picture_book_es_1",
+    "sense_id": "sn_edu_picture_book",
+    "locale": "es",
+    "text": "álbum ilustrado — Libro en el que las ilustraciones ayudan a contar la historia o a explicar las ideas.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_picture_book_fr_1",
+    "sense_id": "sn_edu_picture_book",
+    "locale": "fr",
+    "text": "album illustré — Livre dont les illustrations aident à raconter l’histoire ou à expliquer les idées.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_picture_book_de_1",
+    "sense_id": "sn_edu_picture_book",
+    "locale": "de",
+    "text": "Bilderbuch — Ein Buch, dessen Bilder beim Erzählen der Geschichte oder beim Erklären von Ideen helfen.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_wash_your_hands_vi_1",
+    "sense_id": "sn_edu_wash_your_hands",
+    "locale": "vi",
+    "text": "rửa tay — Làm sạch tay bằng xà phòng và nước.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_wash_your_hands_es_1",
+    "sense_id": "sn_edu_wash_your_hands",
+    "locale": "es",
+    "text": "lavarse las manos — Limpiarse las manos con agua y jabón.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_wash_your_hands_fr_1",
+    "sense_id": "sn_edu_wash_your_hands",
+    "locale": "fr",
+    "text": "se laver les mains — Se nettoyer les mains avec de l’eau et du savon.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_wash_your_hands_de_1",
+    "sense_id": "sn_edu_wash_your_hands",
+    "locale": "de",
+    "text": "sich die Hände waschen — Die Hände mit Wasser und Seife reinigen.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_ruler_vi_1",
+    "sense_id": "sn_edu_ruler",
+    "locale": "vi",
+    "text": "thước kẻ — Dụng cụ thẳng có vạch chia, dùng để đo độ dài hoặc kẻ đường thẳng.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_ruler_es_1",
+    "sense_id": "sn_edu_ruler",
+    "locale": "es",
+    "text": "regla — Instrumento recto y graduado que sirve para medir longitudes o trazar líneas.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_ruler_fr_1",
+    "sense_id": "sn_edu_ruler",
+    "locale": "fr",
+    "text": "règle — Instrument droit et gradué qui sert à mesurer des longueurs ou à tracer des lignes.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_ruler_de_1",
+    "sense_id": "sn_edu_ruler",
+    "locale": "de",
+    "text": "Lineal — Ein gerades Hilfsmittel mit Skala zum Messen von Längen und Ziehen gerader Linien.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_eraser_vi_1",
+    "sense_id": "sn_edu_eraser",
+    "locale": "vi",
+    "text": "cục tẩy — Vật nhỏ dùng để xóa nét bút chì trên giấy.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_eraser_es_1",
+    "sense_id": "sn_edu_eraser",
+    "locale": "es",
+    "text": "goma de borrar — Objeto pequeño que sirve para borrar marcas de lápiz del papel.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_eraser_fr_1",
+    "sense_id": "sn_edu_eraser",
+    "locale": "fr",
+    "text": "gomme — Petit objet qui sert à effacer les traces de crayon sur le papier.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_eraser_de_1",
+    "sense_id": "sn_edu_eraser",
+    "locale": "de",
+    "text": "Radiergummi — Ein kleiner Gegenstand zum Entfernen von Bleistiftspuren auf Papier.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_pencil_case_vi_1",
+    "sense_id": "sn_edu_pencil_case",
+    "locale": "vi",
+    "text": "hộp bút — Túi hoặc hộp nhỏ để đựng bút và đồ dùng học tập khác.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_pencil_case_es_1",
+    "sense_id": "sn_edu_pencil_case",
+    "locale": "es",
+    "text": "estuche — Bolsa o caja pequeña para guardar lápices, bolígrafos y otros útiles.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_pencil_case_fr_1",
+    "sense_id": "sn_edu_pencil_case",
+    "locale": "fr",
+    "text": "trousse — Petite pochette ou boîte pour ranger les crayons, les stylos et d’autres fournitures.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_pencil_case_de_1",
+    "sense_id": "sn_edu_pencil_case",
+    "locale": "de",
+    "text": "Federmäppchen — Eine kleine Tasche oder Schachtel für Stifte und andere Schreibutensilien.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_times_table_vi_1",
+    "sense_id": "sn_edu_times_table",
+    "locale": "vi",
+    "text": "bảng cửu chương — Bảng ghi kết quả khi lấy một số nhân với các số nguyên liên tiếp.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_times_table_es_1",
+    "sense_id": "sn_edu_times_table",
+    "locale": "es",
+    "text": "tabla de multiplicar — Lista de los productos que se obtienen al multiplicar un número por números enteros consecutivos.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_times_table_fr_1",
+    "sense_id": "sn_edu_times_table",
+    "locale": "fr",
+    "text": "table de multiplication — Liste des produits obtenus en multipliant un nombre par des nombres entiers consécutifs.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_times_table_de_1",
+    "sense_id": "sn_edu_times_table",
+    "locale": "de",
+    "text": "Einmaleinsreihe — Eine Liste der Ergebnisse, die entstehen, wenn man eine Zahl mit aufeinanderfolgenden ganzen Zahlen multipliziert.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_evaporation_vi_1",
+    "sense_id": "sn_edu_evaporation",
+    "locale": "vi",
+    "text": "sự bay hơi — Sự chuyển từ thể lỏng sang thể hơi có thể xảy ra ở bề mặt chất lỏng.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_evaporation_es_1",
+    "sense_id": "sn_edu_evaporation",
+    "locale": "es",
+    "text": "evaporación — Paso del estado líquido al vapor que puede producirse en la superficie de un líquido.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_evaporation_fr_1",
+    "sense_id": "sn_edu_evaporation",
+    "locale": "fr",
+    "text": "évaporation — Passage de l’état liquide à l’état de vapeur qui peut se produire à la surface d’un liquide.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_evaporation_de_1",
+    "sense_id": "sn_edu_evaporation",
+    "locale": "de",
+    "text": "Verdunstung — Der Übergang vom flüssigen in den gasförmigen Zustand, der an der Oberfläche einer Flüssigkeit stattfinden kann.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_food_web_vi_1",
+    "sense_id": "sn_edu_food_web",
+    "locale": "vi",
+    "text": "lưới thức ăn — Mạng lưới quan hệ ăn và bị ăn giữa các sinh vật trong một hệ sinh thái.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_food_web_es_1",
+    "sense_id": "sn_edu_food_web",
+    "locale": "es",
+    "text": "red trófica — Conjunto de relaciones alimentarias entre los organismos de un ecosistema.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_food_web_fr_1",
+    "sense_id": "sn_edu_food_web",
+    "locale": "fr",
+    "text": "réseau trophique — Ensemble des relations alimentaires entre les organismes d’un écosystème.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_food_web_de_1",
+    "sense_id": "sn_edu_food_web",
+    "locale": "de",
+    "text": "Nahrungsnetz — Ein Geflecht von Nahrungsbeziehungen zwischen Organismen in einem Ökosystem.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_photosynthesis_vi_1",
+    "sense_id": "sn_edu_photosynthesis",
+    "locale": "vi",
+    "text": "quang hợp — Quá trình sinh vật dùng năng lượng ánh sáng để tạo đường từ nước và khí cacbonic. Ở thực vật, quá trình này giải phóng oxy.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_photosynthesis_es_1",
+    "sense_id": "sn_edu_photosynthesis",
+    "locale": "es",
+    "text": "fotosíntesis — Proceso por el que los organismos usan la energía de la luz para producir azúcares a partir de agua y dióxido de carbono. Las plantas liberan oxígeno durante el proceso.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_photosynthesis_fr_1",
+    "sense_id": "sn_edu_photosynthesis",
+    "locale": "fr",
+    "text": "photosynthèse — Processus par lequel des organismes utilisent l’énergie lumineuse pour produire des sucres à partir d’eau et de dioxyde de carbone. Chez les plantes, ce processus libère de l’oxygène.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_photosynthesis_de_1",
+    "sense_id": "sn_edu_photosynthesis",
+    "locale": "de",
+    "text": "Photosynthese — Ein Vorgang, bei dem Organismen Lichtenergie nutzen, um aus Wasser und Kohlendioxid Zucker herzustellen. Pflanzen geben dabei Sauerstoff ab.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_coordinate_plane_vi_1",
+    "sense_id": "sn_edu_coordinate_plane",
+    "locale": "vi",
+    "text": "mặt phẳng tọa độ — Mặt phẳng có hai trục vuông góc dùng để xác định vị trí của mỗi điểm.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_coordinate_plane_es_1",
+    "sense_id": "sn_edu_coordinate_plane",
+    "locale": "es",
+    "text": "plano cartesiano — Plano con dos ejes perpendiculares que permiten indicar la posición de cada punto.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_coordinate_plane_fr_1",
+    "sense_id": "sn_edu_coordinate_plane",
+    "locale": "fr",
+    "text": "plan repéré — Plan muni de deux axes perpendiculaires qui permettent de repérer chaque point.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_coordinate_plane_de_1",
+    "sense_id": "sn_edu_coordinate_plane",
+    "locale": "de",
+    "text": "Koordinatenebene — Eine Ebene mit zwei senkrecht aufeinanderstehenden Achsen, mit denen sich die Lage jedes Punkts angeben lässt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_primary_source_vi_1",
+    "sense_id": "sn_edu_primary_source",
+    "locale": "vi",
+    "text": "nguồn tư liệu sơ cấp — Tư liệu cung cấp bằng chứng trực tiếp về vấn đề hoặc thời kỳ đang nghiên cứu.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_primary_source_es_1",
+    "sense_id": "sn_edu_primary_source",
+    "locale": "es",
+    "text": "fuente primaria — Material que aporta pruebas de primera mano sobre la cuestión o la época estudiada.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_primary_source_fr_1",
+    "sense_id": "sn_edu_primary_source",
+    "locale": "fr",
+    "text": "source primaire — Document ou objet qui fournit un témoignage direct sur la question ou la période étudiée.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_primary_source_de_1",
+    "sense_id": "sn_edu_primary_source",
+    "locale": "de",
+    "text": "Primärquelle — Material, das unmittelbare Belege für die untersuchte Frage oder Zeit liefert.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_periodic_table_vi_1",
+    "sense_id": "sn_edu_periodic_table",
+    "locale": "vi",
+    "text": "bảng tuần hoàn các nguyên tố — Bảng sắp xếp nguyên tố hóa học theo số hiệu nguyên tử và xếp các nguyên tố có tính chất tương tự thành nhóm.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_periodic_table_es_1",
+    "sense_id": "sn_edu_periodic_table",
+    "locale": "es",
+    "text": "tabla periódica — Tabla que ordena los elementos químicos por número atómico y agrupa los que tienen propiedades similares.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_periodic_table_fr_1",
+    "sense_id": "sn_edu_periodic_table",
+    "locale": "fr",
+    "text": "tableau périodique — Tableau qui classe les éléments chimiques par numéro atomique et regroupe ceux dont les propriétés sont semblables.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_periodic_table_de_1",
+    "sense_id": "sn_edu_periodic_table",
+    "locale": "de",
+    "text": "Periodensystem — Eine Tabelle, die chemische Elemente nach der Ordnungszahl anordnet und Elemente mit ähnlichen Eigenschaften gruppiert.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_chemical_bond_vi_1",
+    "sense_id": "sn_edu_chemical_bond",
+    "locale": "vi",
+    "text": "liên kết hóa học — Lực hút giữ các nguyên tử hoặc ion với nhau trong một chất.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_chemical_bond_es_1",
+    "sense_id": "sn_edu_chemical_bond",
+    "locale": "es",
+    "text": "enlace químico — Atracción que mantiene unidos los átomos o iones de una sustancia.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_chemical_bond_fr_1",
+    "sense_id": "sn_edu_chemical_bond",
+    "locale": "fr",
+    "text": "liaison chimique — Attraction qui maintient ensemble les atomes ou les ions d’une substance.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_chemical_bond_de_1",
+    "sense_id": "sn_edu_chemical_bond",
+    "locale": "de",
+    "text": "chemische Bindung — Eine Anziehung, die Atome oder Ionen in einem Stoff zusammenhält.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_quadratic_equation_vi_1",
+    "sense_id": "sn_edu_quadratic_equation",
+    "locale": "vi",
+    "text": "phương trình bậc hai — Phương trình có thể viết dưới dạng một đa thức bậc hai bằng không.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_quadratic_equation_es_1",
+    "sense_id": "sn_edu_quadratic_equation",
+    "locale": "es",
+    "text": "ecuación de segundo grado — Ecuación que puede escribirse como un polinomio de segundo grado igualado a cero.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_quadratic_equation_fr_1",
+    "sense_id": "sn_edu_quadratic_equation",
+    "locale": "fr",
+    "text": "équation du second degré — Équation qui peut s’écrire en égalant à zéro un polynôme du second degré.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_quadratic_equation_de_1",
+    "sense_id": "sn_edu_quadratic_equation",
+    "locale": "de",
+    "text": "quadratische Gleichung — Eine Gleichung, die sich so schreiben lässt, dass ein Polynom zweiten Grades gleich null ist.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_counterargument_vi_1",
+    "sense_id": "sn_edu_counterargument",
+    "locale": "vi",
+    "text": "lập luận phản biện — Lý lẽ hoặc nhận định được đưa ra để bác bỏ một lập luận.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_counterargument_es_1",
+    "sense_id": "sn_edu_counterargument",
+    "locale": "es",
+    "text": "contraargumento — Razón o afirmación que se presenta para rebatir un argumento.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_counterargument_fr_1",
+    "sense_id": "sn_edu_counterargument",
+    "locale": "fr",
+    "text": "contre-argument — Raison ou affirmation présentée pour réfuter un argument.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_counterargument_de_1",
+    "sense_id": "sn_edu_counterargument",
+    "locale": "de",
+    "text": "Gegenargument — Eine Begründung oder Behauptung, die einem Argument entgegengehalten wird.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_lecture_hall_vi_1",
+    "sense_id": "sn_edu_lecture_hall",
+    "locale": "vi",
+    "text": "giảng đường — Phòng lớn được thiết kế để giảng dạy cho nhiều sinh viên cùng lúc.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_lecture_hall_es_1",
+    "sense_id": "sn_edu_lecture_hall",
+    "locale": "es",
+    "text": "aula magna — Sala grande diseñada para impartir clase a muchos estudiantes a la vez.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_lecture_hall_fr_1",
+    "sense_id": "sn_edu_lecture_hall",
+    "locale": "fr",
+    "text": "amphithéâtre — Grande salle conçue pour enseigner à de nombreux étudiants à la fois.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_lecture_hall_de_1",
+    "sense_id": "sn_edu_lecture_hall",
+    "locale": "de",
+    "text": "Hörsaal — Ein großer Raum, in dem viele Studierende gleichzeitig unterrichtet werden können.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_office_hours_vi_1",
+    "sense_id": "sn_edu_office_hours",
+    "locale": "vi",
+    "text": "giờ giảng viên tiếp sinh viên — Khung giờ giảng viên dành để gặp và trao đổi với sinh viên.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_office_hours_es_1",
+    "sense_id": "sn_edu_office_hours",
+    "locale": "es",
+    "text": "horario de tutorías — Horas fijadas en las que el docente está disponible para atender a estudiantes.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_office_hours_fr_1",
+    "sense_id": "sn_edu_office_hours",
+    "locale": "fr",
+    "text": "permanence de l’enseignant — Créneaux fixés pendant lesquels un enseignant reçoit des étudiants.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_office_hours_de_1",
+    "sense_id": "sn_edu_office_hours",
+    "locale": "de",
+    "text": "Sprechstunde — Festgelegte Zeiten, zu denen eine Lehrkraft für Gespräche mit Studierenden zur Verfügung steht.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_prerequisite_vi_1",
+    "sense_id": "sn_edu_prerequisite",
+    "locale": "vi",
+    "text": "điều kiện tiên quyết — Yêu cầu phải đáp ứng trước khi học một môn hoặc bắt đầu một hoạt động.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_prerequisite_es_1",
+    "sense_id": "sn_edu_prerequisite",
+    "locale": "es",
+    "text": "requisito previo — Condición que debe cumplirse antes de cursar una asignatura o iniciar una actividad.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_prerequisite_fr_1",
+    "sense_id": "sn_edu_prerequisite",
+    "locale": "fr",
+    "text": "prérequis — Condition à remplir avant de suivre un cours ou de commencer une activité.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_prerequisite_de_1",
+    "sense_id": "sn_edu_prerequisite",
+    "locale": "de",
+    "text": "Voraussetzung — Eine Bedingung, die vor der Teilnahme an einem Kurs oder dem Beginn einer Tätigkeit erfüllt sein muss.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_course_credit_vi_1",
+    "sense_id": "sn_edu_course_credit",
+    "locale": "vi",
+    "text": "tín chỉ học phần — Đơn vị dùng để tính khối lượng học tập đã hoàn thành và được công nhận vào một chương trình cấp bằng.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_course_credit_es_1",
+    "sense_id": "sn_edu_course_credit",
+    "locale": "es",
+    "text": "crédito académico — Unidad que utiliza un centro educativo para contabilizar los estudios realizados de cara a obtener una titulación.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_course_credit_fr_1",
+    "sense_id": "sn_edu_course_credit",
+    "locale": "fr",
+    "text": "crédit universitaire — Unité utilisée par un établissement pour comptabiliser les études accomplies en vue d’un diplôme.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_course_credit_de_1",
+    "sense_id": "sn_edu_course_credit",
+    "locale": "de",
+    "text": "Leistungspunkt — Eine Einheit, mit der eine Bildungseinrichtung abgeschlossene Studienleistungen für einen Abschluss anrechnet.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_citation_vi_1",
+    "sense_id": "sn_edu_citation",
+    "locale": "vi",
+    "text": "trích dẫn nguồn — Thông tin chỉ rõ nguồn của một lời trích, dữ kiện hoặc ý tưởng.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_citation_es_1",
+    "sense_id": "sn_edu_citation",
+    "locale": "es",
+    "text": "cita bibliográfica — Referencia que señala de dónde procede una cita textual, un dato o una idea.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_citation_fr_1",
+    "sense_id": "sn_edu_citation",
+    "locale": "fr",
+    "text": "référence bibliographique — Référence qui indique la source d’une citation, d’un fait ou d’une idée.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_citation_de_1",
+    "sense_id": "sn_edu_citation",
+    "locale": "de",
+    "text": "Quellenangabe — Eine Angabe, die die Quelle eines Zitats, einer Tatsache oder einer Idee nennt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_literature_review_vi_1",
+    "sense_id": "sn_edu_literature_review",
+    "locale": "vi",
+    "text": "tổng quan tài liệu — Phần tổng hợp và đánh giá những công trình đã công bố về một câu hỏi nghiên cứu.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_literature_review_es_1",
+    "sense_id": "sn_edu_literature_review",
+    "locale": "es",
+    "text": "revisión de la literatura — Síntesis crítica de las publicaciones existentes sobre una pregunta de investigación.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_literature_review_fr_1",
+    "sense_id": "sn_edu_literature_review",
+    "locale": "fr",
+    "text": "revue de la littérature — Synthèse critique des publications existantes sur une question de recherche.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_literature_review_de_1",
+    "sense_id": "sn_edu_literature_review",
+    "locale": "de",
+    "text": "Literaturübersicht — Eine kritische Zusammenfassung der vorhandenen Veröffentlichungen zu einer Forschungsfrage.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_abstract_vi_1",
+    "sense_id": "sn_edu_abstract",
+    "locale": "vi",
+    "text": "bản tóm tắt nghiên cứu — Bản tóm tắt ngắn của bài báo khoa học, luận văn hoặc bài trình bày.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_abstract_es_1",
+    "sense_id": "sn_edu_abstract",
+    "locale": "es",
+    "text": "resumen académico — Resumen breve de un artículo académico, una tesis o una ponencia.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_abstract_fr_1",
+    "sense_id": "sn_edu_abstract",
+    "locale": "fr",
+    "text": "résumé scientifique — Bref résumé d’un article scientifique, d’un mémoire ou d’une présentation.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_abstract_de_1",
+    "sense_id": "sn_edu_abstract",
+    "locale": "de",
+    "text": "Kurzfassung — Eine kurze Zusammenfassung eines Fachartikels, einer Abschlussarbeit oder eines Vortrags.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_peer_review_vi_1",
+    "sense_id": "sn_edu_peer_review",
+    "locale": "vi",
+    "text": "phản biện đồng cấp — Việc chuyên gia cùng lĩnh vực đánh giá một công trình học thuật.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_peer_review_es_1",
+    "sense_id": "sn_edu_peer_review",
+    "locale": "es",
+    "text": "revisión por pares — Evaluación de un trabajo académico por parte de otros especialistas del mismo campo.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_peer_review_fr_1",
+    "sense_id": "sn_edu_peer_review",
+    "locale": "fr",
+    "text": "évaluation par les pairs — Évaluation d’un travail scientifique par d’autres spécialistes du domaine.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_peer_review_de_1",
+    "sense_id": "sn_edu_peer_review",
+    "locale": "de",
+    "text": "Begutachtung durch Fachkollegen — Die Beurteilung wissenschaftlicher Arbeiten durch andere Fachleute desselben Gebiets.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_doctoral_dissertation_vi_1",
+    "sense_id": "sn_edu_doctoral_dissertation",
+    "locale": "vi",
+    "text": "luận án tiến sĩ — Công trình nghiên cứu nguyên gốc có dung lượng lớn, được nộp trong chương trình tiến sĩ.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_doctoral_dissertation_es_1",
+    "sense_id": "sn_edu_doctoral_dissertation",
+    "locale": "es",
+    "text": "tesis doctoral — Trabajo extenso de investigación original que se presenta como parte de un doctorado.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_doctoral_dissertation_fr_1",
+    "sense_id": "sn_edu_doctoral_dissertation",
+    "locale": "fr",
+    "text": "thèse de doctorat — Travail approfondi de recherche originale présenté dans le cadre d’un doctorat.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_doctoral_dissertation_de_1",
+    "sense_id": "sn_edu_doctoral_dissertation",
+    "locale": "de",
+    "text": "Dissertation — Eine umfangreiche eigenständige Forschungsarbeit, die im Rahmen einer Promotion eingereicht wird.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_informed_consent_vi_1",
+    "sense_id": "sn_edu_informed_consent",
+    "locale": "vi",
+    "text": "đồng thuận sau khi được cung cấp đầy đủ thông tin — Quyết định tự nguyện tham gia sau khi đã nhận và hiểu thông tin cần thiết để quyết định.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_informed_consent_es_1",
+    "sense_id": "sn_edu_informed_consent",
+    "locale": "es",
+    "text": "consentimiento informado — Decisión voluntaria de participar tras recibir y comprender la información pertinente.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_informed_consent_fr_1",
+    "sense_id": "sn_edu_informed_consent",
+    "locale": "fr",
+    "text": "consentement éclairé — Décision libre de participer après avoir reçu et compris les informations utiles à ce choix.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_informed_consent_de_1",
+    "sense_id": "sn_edu_informed_consent",
+    "locale": "de",
+    "text": "informierte Einwilligung — Die freiwillige Entscheidung zur Teilnahme, nachdem die Person die dafür wichtigen Informationen erhalten und verstanden hat.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_associate_professor_vi_1",
+    "sense_id": "sn_edu_associate_professor",
+    "locale": "vi",
+    "text": "phó giáo sư — Chức danh học thuật ở nhiều trường đại học. Tại Mỹ, chức danh này thường cao hơn trợ lý giáo sư và thấp hơn giáo sư chính thức.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_associate_professor_es_1",
+    "sense_id": "sn_edu_associate_professor",
+    "locale": "es",
+    "text": "profesor asociado en el sistema estadounidense — Categoría académica que, en Estados Unidos, suele situarse entre assistant professor y full professor.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_associate_professor_fr_1",
+    "sense_id": "sn_edu_associate_professor",
+    "locale": "fr",
+    "text": "professeur associé dans le système américain — Grade universitaire qui, aux États-Unis, se situe généralement entre assistant professor et full professor.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_associate_professor_de_1",
+    "sense_id": "sn_edu_associate_professor",
+    "locale": "de",
+    "text": "Associate Professor im US-Hochschulsystem — Ein akademischer Rang, der in den USA meist zwischen Assistant Professor und Full Professor liegt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_tenure_vi_1",
+    "sense_id": "sn_edu_tenure",
+    "locale": "vi",
+    "text": "chế độ bổ nhiệm học thuật dài hạn có bảo đảm việc làm — Chế độ bổ nhiệm học thuật lâu dài, thường tăng mức bảo vệ trước việc sa thải và chịu sự điều chỉnh của quy định nhà trường.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_tenure_es_1",
+    "sense_id": "sn_edu_tenure",
+    "locale": "es",
+    "text": "nombramiento académico con estabilidad laboral — Nombramiento académico de carácter estable que normalmente ofrece mayor protección frente al despido, conforme a las normas de la institución.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_tenure_fr_1",
+    "sense_id": "sn_edu_tenure",
+    "locale": "fr",
+    "text": "nomination universitaire avec garantie de stabilité — Nomination universitaire durable offrant généralement une protection accrue contre le licenciement, selon les règles de l’établissement.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_tenure_de_1",
+    "sense_id": "sn_edu_tenure",
+    "locale": "de",
+    "text": "unbefristete akademische Anstellung mit besonderem Kündigungsschutz — Eine dauerhafte akademische Anstellung, die nach den Regeln der Einrichtung in der Regel einen stärkeren Kündigungsschutz bietet.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_principal_investigator_vi_1",
+    "sense_id": "sn_edu_principal_investigator",
+    "locale": "vi",
+    "text": "chủ nhiệm đề tài nghiên cứu — Người chịu trách nhiệm chính về việc điều hành một đề tài nghiên cứu.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_principal_investigator_es_1",
+    "sense_id": "sn_edu_principal_investigator",
+    "locale": "es",
+    "text": "investigador principal — Persona con la responsabilidad principal de dirigir un proyecto de investigación.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_principal_investigator_fr_1",
+    "sense_id": "sn_edu_principal_investigator",
+    "locale": "fr",
+    "text": "responsable scientifique du projet — Personne qui assume la responsabilité principale de la conduite d’un projet de recherche.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_principal_investigator_de_1",
+    "sense_id": "sn_edu_principal_investigator",
+    "locale": "de",
+    "text": "wissenschaftliche Projektleitung — Die Person, die die Hauptverantwortung für die Leitung eines Forschungsprojekts trägt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_research_grant_vi_1",
+    "sense_id": "sn_edu_research_grant",
+    "locale": "vi",
+    "text": "khoản tài trợ nghiên cứu — Kinh phí do một tổ chức cấp để hỗ trợ một đề tài nghiên cứu cụ thể.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_research_grant_es_1",
+    "sense_id": "sn_edu_research_grant",
+    "locale": "es",
+    "text": "subvención para la investigación — Dinero que una entidad concede para apoyar un proyecto de investigación determinado.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_research_grant_fr_1",
+    "sense_id": "sn_edu_research_grant",
+    "locale": "fr",
+    "text": "subvention de recherche — Somme accordée par un organisme pour soutenir un projet de recherche précis.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_research_grant_de_1",
+    "sense_id": "sn_edu_research_grant",
+    "locale": "de",
+    "text": "Forschungsförderung — Mittel, die eine Organisation zur Förderung eines bestimmten Forschungsprojekts bewilligt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_teacher_vi_1",
+    "sense_id": "sn_edu_teacher",
+    "locale": "vi",
+    "text": "giáo viên — Người có công việc hướng dẫn người khác học.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_teacher_es_1",
+    "sense_id": "sn_edu_teacher",
+    "locale": "es",
+    "text": "docente — Persona cuyo trabajo consiste en ayudar a otros a aprender.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_teacher_fr_1",
+    "sense_id": "sn_edu_teacher",
+    "locale": "fr",
+    "text": "enseignant — Personne dont le métier consiste à aider les autres à apprendre.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_teacher_de_1",
+    "sense_id": "sn_edu_teacher",
+    "locale": "de",
+    "text": "Lehrkraft — Eine Person, deren Beruf es ist, anderen beim Lernen zu helfen.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_school_vi_1",
+    "sense_id": "sn_edu_school",
+    "locale": "vi",
+    "text": "trường học — Nơi trẻ em hoặc những người học khác được giảng dạy theo chương trình có tổ chức.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_school_es_1",
+    "sense_id": "sn_edu_school",
+    "locale": "es",
+    "text": "escuela — Lugar en el que los niños u otros estudiantes reciben enseñanza organizada.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_school_fr_1",
+    "sense_id": "sn_edu_school",
+    "locale": "fr",
+    "text": "école — Lieu où des enfants ou d’autres apprenants reçoivent un enseignement organisé.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_school_de_1",
+    "sense_id": "sn_edu_school",
+    "locale": "de",
+    "text": "Schule — Ein Ort, an dem Kinder oder andere Lernende planmäßig unterrichtet werden.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_classroom_vi_1",
+    "sense_id": "sn_edu_classroom",
+    "locale": "vi",
+    "text": "phòng học — Phòng dùng để dạy một nhóm học sinh hoặc sinh viên.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_classroom_es_1",
+    "sense_id": "sn_edu_classroom",
+    "locale": "es",
+    "text": "aula — Sala en la que se imparte clase a un grupo de estudiantes.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_classroom_fr_1",
+    "sense_id": "sn_edu_classroom",
+    "locale": "fr",
+    "text": "salle de classe — Salle dans laquelle on donne cours à un groupe d’élèves ou d’étudiants.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_classroom_de_1",
+    "sense_id": "sn_edu_classroom",
+    "locale": "de",
+    "text": "Klassenzimmer — Ein Raum, in dem eine Gruppe von Lernenden unterrichtet wird.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_student_vi_1",
+    "sense_id": "sn_edu_student",
+    "locale": "vi",
+    "text": "học sinh, sinh viên — Người đang học tại trường phổ thông, cao đẳng hoặc đại học.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_student_es_1",
+    "sense_id": "sn_edu_student",
+    "locale": "es",
+    "text": "estudiante — Persona que estudia en una escuela, un centro de enseñanza superior o una universidad.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_student_fr_1",
+    "sense_id": "sn_edu_student",
+    "locale": "fr",
+    "text": "élève, étudiant — Personne qui étudie dans une école, un établissement d’enseignement supérieur ou une université.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_student_de_1",
+    "sense_id": "sn_edu_student",
+    "locale": "de",
+    "text": "Schüler, Studierender — Eine Person, die eine Schule, Hochschule oder Universität besucht.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_education_vi_1",
+    "sense_id": "sn_edu_education",
+    "locale": "vi",
+    "text": "giáo dục — Quá trình dạy và học, hoặc hệ thống tổ chức việc dạy và học.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_education_es_1",
+    "sense_id": "sn_edu_education",
+    "locale": "es",
+    "text": "educación — Proceso de enseñanza y aprendizaje, o el sistema que lo organiza.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_education_fr_1",
+    "sense_id": "sn_edu_education",
+    "locale": "fr",
+    "text": "éducation, formation — Processus d’enseignement et d’apprentissage, ou système qui l’organise.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_education_de_1",
+    "sense_id": "sn_edu_education",
+    "locale": "de",
+    "text": "Bildung — Der Prozess des Lehrens und Lernens oder das System, das ihn organisiert.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_university_vi_1",
+    "sense_id": "sn_edu_university",
+    "locale": "vi",
+    "text": "trường đại học — Cơ sở đào tạo bậc cao, cấp bằng và thường thực hiện nghiên cứu.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_university_es_1",
+    "sense_id": "sn_edu_university",
+    "locale": "es",
+    "text": "universidad — Institución que ofrece estudios superiores, otorga títulos y suele realizar investigaciones.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_university_fr_1",
+    "sense_id": "sn_edu_university",
+    "locale": "fr",
+    "text": "université — Établissement qui propose des études supérieures, délivre des diplômes et mène souvent des recherches.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_university_de_1",
+    "sense_id": "sn_edu_university",
+    "locale": "de",
+    "text": "Universität — Eine Einrichtung, die ein weiterführendes Studium anbietet, Abschlüsse verleiht und häufig Forschung betreibt.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_learning_vi_1",
+    "sense_id": "sn_edu_learning",
+    "locale": "vi",
+    "text": "việc học — Quá trình tiếp thu kiến thức hoặc rèn kỹ năng qua học tập, thực hành hay trải nghiệm.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_learning_es_1",
+    "sense_id": "sn_edu_learning",
+    "locale": "es",
+    "text": "aprendizaje — Proceso de adquirir conocimientos o habilidades mediante el estudio, la práctica o la experiencia.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_learning_fr_1",
+    "sense_id": "sn_edu_learning",
+    "locale": "fr",
+    "text": "apprentissage — Processus d’acquisition de connaissances ou de compétences par l’étude, la pratique ou l’expérience.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_learning_de_1",
+    "sense_id": "sn_edu_learning",
+    "locale": "de",
+    "text": "Lernen — Der Erwerb von Wissen oder Fähigkeiten durch Studium, Übung oder Erfahrung.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_professor_vi_1",
+    "sense_id": "sn_edu_professor",
+    "locale": "vi",
+    "text": "giáo sư — Giảng viên đại học giữ chức danh giáo sư hoặc chức danh tương đương, tùy trường và quốc gia.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_professor_es_1",
+    "sense_id": "sn_edu_professor",
+    "locale": "es",
+    "text": "profesor universitario — Docente universitario con un nombramiento de profesor cuyo título exacto varía según el centro y el país.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_professor_fr_1",
+    "sense_id": "sn_edu_professor",
+    "locale": "fr",
+    "text": "professeur d’université — Enseignant d’université nommé à un poste professoral, dont le titre exact varie selon l’établissement et le pays.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_edu_professor_de_1",
+    "sense_id": "sn_edu_professor",
+    "locale": "de",
+    "text": "Professor — Eine Lehrperson mit einer Professur, deren genaue Bezeichnung je nach Einrichtung und Land variiert.",
+    "rank": 1
   }
 ]

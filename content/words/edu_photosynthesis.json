@@ -1,0 +1,40 @@
+{
+  "id": "lx_edu_photosynthesis",
+  "text": "photosynthesis",
+  "type": "WORD",
+  "frequency": 120,
+  "ipa": "/ˌfoʊtoʊˈsɪnθəsɪs/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_middle"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_photosynthesis",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "The process by which organisms use light energy to make sugars from carbon dioxide and water. In plants, this process releases oxygen.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_photosynthesis",
+          "sentence": "A leaf uses light for photosynthesis. This process lets the plant make sugars from water and carbon dioxide.",
+          "target": "photosynthesis",
+          "cefr": "B2",
+          "ipa": "/ə lif ˈjusəz laɪt fɚ ˌfoʊtoʊˈsɪnθəsɪs ðɪs ˈpɹɑˌsɛs lɛts ðə plænt meɪk ˈʃʊɡɚz fɹəm ˈwɔtɚ ənd ˈkɑɹbən daɪˈɑkˌsaɪd/",
+          "ipa_accent": "en-US"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Light-dependent reactions · OpenStax",
+          "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+        }
+      ]
+    }
+  ]
+}

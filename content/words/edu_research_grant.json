@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_research_grant",
+  "text": "research grant",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/ɹiˈsɝtʃ ɡɹænt/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_faculty"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_research_grant",
+      "pos": "noun",
+      "cefr": "C1",
+      "definition": "Money awarded by an organization to support a specific research project.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_research_grant",
+          "sentence": "The research grant pays for fieldwork and equipment. The team must provide a report on how it spent the funds.",
+          "target": "research grant",
+          "cefr": "C1",
+          "ipa": "/ðə ɹiˈsɝtʃ ɡɹænt peɪz fɚ ˈfildˌwɝk ənd ɪkˈwɪpmənt ðə tim mʌst pɹəˈvaɪd ə ɹiˈpɔɹt ɑn haʊ ɪt spɛnt ðə fʌndz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}

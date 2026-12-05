@@ -1,0 +1,40 @@
+{
+  "id": "lx_edu_coordinate_plane",
+  "text": "coordinate plane",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/koʊˈɔɹdənət pleɪn/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_middle"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_coordinate_plane",
+      "pos": "noun",
+      "cefr": "B2",
+      "definition": "A flat grid in which two perpendicular axes give the position of each point.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_coordinate_plane",
+          "sentence": "Mark the point on the coordinate plane. Move two units right and three units up from the origin.",
+          "target": "coordinate plane",
+          "cefr": "B2",
+          "ipa": "/mɑɹk ðə pɔɪnt ɑn ðə koʊˈɔɹdənət pleɪn muv tu ˈjunəts ɹaɪt ənd θɹi ˈjunəts ʌp fɹəm ðə ˈɔɹədʒən/",
+          "ipa_accent": "en-US"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Rectangular coordinate system · OpenStax",
+          "url": "https://openstax.org/books/elementary-algebra/pages/4-1-use-the-rectangular-coordinate-system"
+        }
+      ]
+    }
+  ]
+}

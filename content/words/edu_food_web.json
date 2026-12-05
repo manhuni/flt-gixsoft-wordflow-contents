@@ -1,0 +1,40 @@
+{
+  "id": "lx_edu_food_web",
+  "text": "food web",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/fud wɛb/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_middle"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_food_web",
+      "pos": "noun",
+      "cefr": "B1",
+      "definition": "A network of feeding relationships among organisms in an ecosystem.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_food_web",
+          "sentence": "We drew a food web for the pond. It showed that a frog can eat several kinds of insects.",
+          "target": "food web",
+          "cefr": "B1",
+          "ipa": "/wi dɹu ə fud wɛb fɚ ðə pɑnd ɪt ʃoʊd ðæt ə fɹɑɡ kæn it ˈsɛvɹəl kaɪndz əv ˈɪnˌsɛkts/",
+          "ipa_accent": "en-US"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Energy flow through ecosystems · OpenStax",
+          "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+        }
+      ]
+    }
+  ]
+}

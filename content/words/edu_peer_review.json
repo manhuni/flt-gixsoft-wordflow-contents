@@ -1,0 +1,33 @@
+{
+  "id": "lx_edu_peer_review",
+  "text": "peer review",
+  "type": "PHRASE",
+  "frequency": 120,
+  "ipa": "/pɪɹ ɹɪˈvju/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_education_post"
+  ],
+  "senses": [
+    {
+      "id": "sn_edu_peer_review",
+      "pos": "noun",
+      "cefr": "C1",
+      "definition": "Evaluation of academic work by other people with expertise in the field.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_edu_peer_review",
+          "sentence": "During peer review, two specialists asked the authors to clarify their methods. The authors revised the paper before the editor made a decision.",
+          "target": "peer review",
+          "cefr": "C1",
+          "ipa": "/ˈdʊɹɪŋ pɪɹ ɹɪˈvju tu ˈspɛʃələsts æskt ðə ˈɔθɚz tə ˈklɛɹəˌfaɪ ðɛɹ ˈmɛθədz ðə ˈɔθɚz ɹɪˈvaɪzd ðə ˈpeɪpɚ bɪˈfɔɹ ðə ˈɛdətɚ meɪd ə dɪˈsɪʒən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ]
+}
