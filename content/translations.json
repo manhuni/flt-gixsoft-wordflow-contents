@@ -27697,5 +27697,537 @@
     "locale": "de",
     "text": "offener Zugang — Onlinezugang zu wissenschaftlichen Arbeiten, die alle ohne Abonnement oder Zahlung lesen können.",
     "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_a_1_vi",
+    "sense_id": "sn_cc0_a_1",
+    "locale": "vi",
+    "text": "được dùng trước một danh từ đếm được số ít để nói về một người hoặc một vật mà không chỉ rõ là người/vật nào, đặc biệt là lần đầu tiên đề cập đến người/vật đó",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_a_1_es",
+    "sense_id": "sn_cc0_a_1",
+    "locale": "es",
+    "text": "Se usa antes de un sustantivo contable singular para hablar de una persona o cosa sin decir cuál, especialmente la primera vez que se menciona.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_a_1_fr",
+    "sense_id": "sn_cc0_a_1",
+    "locale": "fr",
+    "text": "utilisé avant un nom dénombrable au singulier pour parler d'une personne ou d'une chose sans préciser laquelle, en particulier la première fois qu'elle est mentionnée",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_a_1_de",
+    "sense_id": "sn_cc0_a_1",
+    "locale": "de",
+    "text": "wird vor einem zählbaren Substantiv im Singular verwendet, um über eine Person oder Sache zu sprechen, ohne anzugeben, um welche es sich handelt, insbesondere wenn sie zum ersten Mal erwähnt wird",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandon_1_vi",
+    "sense_id": "sn_cc0_abandon_1",
+    "locale": "vi",
+    "text": "rời bỏ ai đó hoặc cái gì đó và không quay lại, đặc biệt là người mà bạn nên chăm sóc hoặc nơi không còn an toàn nữa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandon_1_es",
+    "sense_id": "sn_cc0_abandon_1",
+    "locale": "es",
+    "text": "Dejar a alguien o algo y no volver, especialmente a alguien de quien se debería cuidar o a un lugar que ya no es seguro.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandon_1_fr",
+    "sense_id": "sn_cc0_abandon_1",
+    "locale": "fr",
+    "text": "Quitter quelqu'un ou quelque chose et ne pas revenir, en particulier une personne dont vous devriez prendre soin ou un endroit qui n'est plus sûr.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandon_1_de",
+    "sense_id": "sn_cc0_abandon_1",
+    "locale": "de",
+    "text": "Jemanden oder etwas verlassen und nicht zurückkehren, insbesondere jemanden, um den man sich kümmern sollte, oder einen Ort, der nicht mehr sicher ist",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandoned_1_vi",
+    "sense_id": "sn_cc0_abandoned_1",
+    "locale": "vi",
+    "text": "được những người sở hữu hoặc sử dụng bỏ lại, và không còn được sử dụng hoặc chăm sóc nữa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandoned_1_es",
+    "sense_id": "sn_cc0_abandoned_1",
+    "locale": "es",
+    "text": "Abandonado por las personas que lo poseían o lo usaban, y que ya no lo usan ni cuidan.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandoned_1_fr",
+    "sense_id": "sn_cc0_abandoned_1",
+    "locale": "fr",
+    "text": "abandonné par les personnes qui en étaient propriétaires ou qui l'utilisaient, et qui n'est plus utilisé ni entretenu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abandoned_1_de",
+    "sense_id": "sn_cc0_abandoned_1",
+    "locale": "de",
+    "text": "von den Personen, die es besaßen oder benutzten, zurückgelassen und nicht mehr benutzt oder gepflegt wird",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_ability_1_vi",
+    "sense_id": "sn_cc0_ability_1",
+    "locale": "vi",
+    "text": "sức mạnh hoặc kỹ năng cần thiết để làm điều gì đó",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_ability_1_es",
+    "sense_id": "sn_cc0_ability_1",
+    "locale": "es",
+    "text": "La capacidad o habilidad necesaria para hacer algo.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_ability_1_fr",
+    "sense_id": "sn_cc0_ability_1",
+    "locale": "fr",
+    "text": "le pouvoir ou la compétence nécessaire pour faire quelque chose",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_ability_1_de",
+    "sense_id": "sn_cc0_ability_1",
+    "locale": "de",
+    "text": "Die Fähigkeit oder Fertigkeit, die man braucht, um etwas zu tun",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_able_1_vi",
+    "sense_id": "sn_cc0_able_1",
+    "locale": "vi",
+    "text": "có quyền hạn, kỹ năng, thời gian hoặc cơ hội để làm điều gì đó",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_able_1_es",
+    "sense_id": "sn_cc0_able_1",
+    "locale": "es",
+    "text": "Tener el poder, la capacidad, el tiempo o la oportunidad de hacer algo.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_able_1_fr",
+    "sense_id": "sn_cc0_able_1",
+    "locale": "fr",
+    "text": "avoir le pouvoir, les compétences, le temps ou l'occasion de faire quelque chose",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_able_1_de",
+    "sense_id": "sn_cc0_able_1",
+    "locale": "de",
+    "text": "Die Möglichkeit, die Fähigkeit, die Zeit oder die Gelegenheit haben, etwas zu tun",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_about_1_vi",
+    "sense_id": "sn_cc0_about_1",
+    "locale": "vi",
+    "text": "sắp làm điều gì đó hoặc sắp xảy ra điều gì đó rất sớm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_about_1_es",
+    "sense_id": "sn_cc0_about_1",
+    "locale": "es",
+    "text": "Algo que se va a hacer o que va a suceder muy pronto",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_about_1_fr",
+    "sense_id": "sn_cc0_about_1",
+    "locale": "fr",
+    "text": "va faire quelque chose ou va se passer très bientôt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_about_1_de",
+    "sense_id": "sn_cc0_about_1",
+    "locale": "de",
+    "text": "etwas tun oder es wird sehr bald passieren",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_above_1_vi",
+    "sense_id": "sn_cc0_above_1",
+    "locale": "vi",
+    "text": "ở vị trí cao hơn hoặc cao hơn một cái gì đó",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_above_1_es",
+    "sense_id": "sn_cc0_above_1",
+    "locale": "es",
+    "text": "en una posición más alta que algo o por encima de ella",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_above_1_fr",
+    "sense_id": "sn_cc0_above_1",
+    "locale": "fr",
+    "text": "à un niveau égal ou supérieur à quelque chose",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_above_1_de",
+    "sense_id": "sn_cc0_above_1",
+    "locale": "de",
+    "text": "an oder in einer höheren Position als etwas",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abroad_1_vi",
+    "sense_id": "sn_cc0_abroad_1",
+    "locale": "vi",
+    "text": "tại hoặc đến một quốc gia nước ngoài",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abroad_1_es",
+    "sense_id": "sn_cc0_abroad_1",
+    "locale": "es",
+    "text": "en un país extranjero o hacia él",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abroad_1_fr",
+    "sense_id": "sn_cc0_abroad_1",
+    "locale": "fr",
+    "text": "dans un pays étranger ou à destination d'un pays étranger",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_abroad_1_de",
+    "sense_id": "sn_cc0_abroad_1",
+    "locale": "de",
+    "text": "in einem oder in ein anderes Land",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absence_1_vi",
+    "sense_id": "sn_cc0_absence_1",
+    "locale": "vi",
+    "text": "việc vắng mặt ở một nơi mà lẽ ra bạn phải có mặt, chẳng hạn như trường học hoặc nơi làm việc, hoặc thời gian bạn vắng mặt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absence_1_es",
+    "sense_id": "sn_cc0_absence_1",
+    "locale": "es",
+    "text": "El hecho de estar ausente de un lugar donde se espera que estés, como la escuela o el trabajo, o el tiempo que estás ausente.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absence_1_fr",
+    "sense_id": "sn_cc0_absence_1",
+    "locale": "fr",
+    "text": "Le fait d'être absent d'un endroit où l'on est censé se trouver, comme l'école ou le travail, ou le moment où l'on est absent.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absence_1_de",
+    "sense_id": "sn_cc0_absence_1",
+    "locale": "de",
+    "text": "Die Tatsache, dass man sich nicht an einem Ort befindet, an dem man erwartet wird, wie z. B. in der Schule oder am Arbeitsplatz, oder die Zeit, in der man abwesend ist",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absent_1_vi",
+    "sense_id": "sn_cc0_absent_1",
+    "locale": "vi",
+    "text": "không ở nơi mà bạn được cho là phải có mặt, chẳng hạn như trường học hoặc nơi làm việc",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absent_1_es",
+    "sense_id": "sn_cc0_absent_1",
+    "locale": "es",
+    "text": "No estar en un lugar donde se espera que estés, como la escuela o el trabajo.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absent_1_fr",
+    "sense_id": "sn_cc0_absent_1",
+    "locale": "fr",
+    "text": "ne pas être à un endroit où l'on s'attend à ce que vous soyez, comme l'école ou le travail",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absent_1_de",
+    "sense_id": "sn_cc0_absent_1",
+    "locale": "de",
+    "text": "nicht an einem Ort, an dem Sie erwartet werden, wie z. B. in der Schule oder am Arbeitsplatz",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolute_1_vi",
+    "sense_id": "sn_cc0_absolute_1",
+    "locale": "vi",
+    "text": "hoàn chỉnh và đầy đủ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolute_1_es",
+    "sense_id": "sn_cc0_absolute_1",
+    "locale": "es",
+    "text": "completo y total",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolute_1_fr",
+    "sense_id": "sn_cc0_absolute_1",
+    "locale": "fr",
+    "text": "complet et total",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolute_1_de",
+    "sense_id": "sn_cc0_absolute_1",
+    "locale": "de",
+    "text": "vollständig und umfassend",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolutely_1_vi",
+    "sense_id": "sn_cc0_absolutely_1",
+    "locale": "vi",
+    "text": "hoàn toàn và theo mọi cách",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolutely_1_es",
+    "sense_id": "sn_cc0_absolutely_1",
+    "locale": "es",
+    "text": "completamente y en todos los sentidos",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolutely_1_fr",
+    "sense_id": "sn_cc0_absolutely_1",
+    "locale": "fr",
+    "text": "complètement et de toutes les manières",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absolutely_1_de",
+    "sense_id": "sn_cc0_absolutely_1",
+    "locale": "de",
+    "text": "vollständig und in jeder Hinsicht",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absorb_1_vi",
+    "sense_id": "sn_cc0_absorb_1",
+    "locale": "vi",
+    "text": "hấp thụ dần dần một chất lỏng hoặc một chất khác",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absorb_1_es",
+    "sense_id": "sn_cc0_absorb_1",
+    "locale": "es",
+    "text": "absorber un líquido u otra sustancia gradualmente",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absorb_1_fr",
+    "sense_id": "sn_cc0_absorb_1",
+    "locale": "fr",
+    "text": "absorber progressivement un liquide ou une autre substance",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_absorb_1_de",
+    "sense_id": "sn_cc0_absorb_1",
+    "locale": "de",
+    "text": "Eine Flüssigkeit oder eine andere Substanz allmählich aufnehmen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_academy_1_vi",
+    "sense_id": "sn_cc0_academy_1",
+    "locale": "vi",
+    "text": "một trường học hoặc trường cao đẳng nơi mọi người được đào tạo một kỹ năng đặc biệt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_academy_1_es",
+    "sense_id": "sn_cc0_academy_1",
+    "locale": "es",
+    "text": "Una escuela o centro de formación donde se enseña una habilidad especial.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_academy_1_fr",
+    "sense_id": "sn_cc0_academy_1",
+    "locale": "fr",
+    "text": "une école ou un établissement d'enseignement supérieur où les personnes sont formées à une compétence particulière",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_academy_1_de",
+    "sense_id": "sn_cc0_academy_1",
+    "locale": "de",
+    "text": "Eine Schule oder Hochschule, an der Menschen in einer bestimmten Fertigkeit ausgebildet werden",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accent_1_vi",
+    "sense_id": "sn_cc0_accent_1",
+    "locale": "vi",
+    "text": "một cách phát âm từ ngữ của một ngôn ngữ cụ thể, cho thấy người đó đến từ đâu hoặc nói ngôn ngữ nào khác",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accent_1_es",
+    "sense_id": "sn_cc0_accent_1",
+    "locale": "es",
+    "text": "Una forma particular de pronunciar las palabras de un idioma que indica de dónde es alguien o qué otro idioma habla.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accent_1_fr",
+    "sense_id": "sn_cc0_accent_1",
+    "locale": "fr",
+    "text": "une façon particulière de prononcer les mots d'une langue qui indique d'où vient une personne ou quelle autre langue elle parle",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accent_1_de",
+    "sense_id": "sn_cc0_accent_1",
+    "locale": "de",
+    "text": "Eine bestimmte Art, die Wörter einer Sprache auszusprechen, die zeigt, woher jemand kommt oder welche andere Sprache er spricht",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accept_1_vi",
+    "sense_id": "sn_cc0_accept_1",
+    "locale": "vi",
+    "text": "đồng ý nhận một thứ gì đó được mời nhận",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accept_1_es",
+    "sense_id": "sn_cc0_accept_1",
+    "locale": "es",
+    "text": "Aceptar algo que se ofrece.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accept_1_fr",
+    "sense_id": "sn_cc0_accept_1",
+    "locale": "fr",
+    "text": "accepter de prendre quelque chose qui est offert",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accept_1_de",
+    "sense_id": "sn_cc0_accept_1",
+    "locale": "de",
+    "text": "zustimmen, etwas anzunehmen, das angeboten wird",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_acceptable_1_vi",
+    "sense_id": "sn_cc0_acceptable_1",
+    "locale": "vi",
+    "text": "khá ổn, nhưng không quá tốt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_acceptable_1_es",
+    "sense_id": "sn_cc0_acceptable_1",
+    "locale": "es",
+    "text": "Suficientemente bueno, pero no muy bueno",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_acceptable_1_fr",
+    "sense_id": "sn_cc0_acceptable_1",
+    "locale": "fr",
+    "text": "assez bien, mais pas très bien",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_acceptable_1_de",
+    "sense_id": "sn_cc0_acceptable_1",
+    "locale": "de",
+    "text": "gut genug, aber nicht sehr gut",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accepted_1_vi",
+    "sense_id": "sn_cc0_accepted_1",
+    "locale": "vi",
+    "text": "thường được hầu hết mọi người đồng ý là đúng, chính xác hoặc bình thường",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accepted_1_es",
+    "sense_id": "sn_cc0_accepted_1",
+    "locale": "es",
+    "text": "generalmente aceptado por la mayoría de las personas como verdadero, correcto o normal",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accepted_1_fr",
+    "sense_id": "sn_cc0_accepted_1",
+    "locale": "fr",
+    "text": "généralement considéré par la plupart des gens comme étant vrai, juste ou normal",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_accepted_1_de",
+    "sense_id": "sn_cc0_accepted_1",
+    "locale": "de",
+    "text": "wird im Allgemeinen von den meisten Menschen als wahr, richtig oder normal angesehen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_access_1_vi",
+    "sense_id": "sn_cc0_access_1",
+    "locale": "vi",
+    "text": "being allowed or able to use something or to meet someone",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_access_1_es",
+    "sense_id": "sn_cc0_access_1",
+    "locale": "es",
+    "text": "being allowed or able to use something or to meet someone",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_access_1_fr",
+    "sense_id": "sn_cc0_access_1",
+    "locale": "fr",
+    "text": "being allowed or able to use something or to meet someone",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_cc0_access_1_de",
+    "sense_id": "sn_cc0_access_1",
+    "locale": "de",
+    "text": "being allowed or able to use something or to meet someone",
+    "rank": 1
   }
 ]

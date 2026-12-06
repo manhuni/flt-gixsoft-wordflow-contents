@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_a",
+  "text": "a",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_a_1",
+      "pos": "noun",
+      "definition": "used before a singular countable noun to talk about a person or thing without saying which one, especially the first time it is mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_a_1",
+          "sentence": "I saw a bird in the garden this morning.",
+          "target": "a",
+          "ipa": "/ˈaɪ ˈsɔ ʌ ˈbɝd ɪn ðʌ ˈɡɑɹdʌn ˈðɪs ˈmɔɹnɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_a_2",
+          "sentence": "Would you like a cup of tea?",
+          "target": "a",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ʌ ˈkʌp ˈʌv ˈti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US"
+}

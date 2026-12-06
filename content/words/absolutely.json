@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_absolutely",
+  "text": "absolutely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_absolutely_1",
+      "pos": "noun",
+      "definition": "completely and in every way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_absolutely_1",
+          "sentence": "You're absolutely right.",
+          "target": "absolutely",
+          "ipa": "/ˈjʊɹ ˈæbsʌlutli ˈɹaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_absolutely_2",
+          "sentence": "The food was absolutely delicious.",
+          "target": "absolutely",
+          "ipa": "/ðʌ ˈfud ˈwɑz ˈæbsʌlutli ˈdɪlɪʃʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌæb.səˈlut.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_academy",
+  "text": "academy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_academy_1",
+      "pos": "noun",
+      "definition": "a school or college where people are trained in a special skill",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_academy_1",
+          "sentence": "She studied the piano at a music academy.",
+          "target": "academy",
+          "ipa": "/ˈʃi ˈstʌdid ðʌ ˈpiænoʊ ˈæt ʌ ˈmjuzɪk ˈʌkædʌmi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_academy_2",
+          "sentence": "He joined the police academy after college.",
+          "target": "academy",
+          "ipa": "/ˈhi ˈdʒɔɪnd ðʌ ˈpʌlis ˈʌkædʌmi ˈæftɝ ˈkɑlɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈkæd.ə.mi/",
+  "ipa_accent": "en-US"
+}

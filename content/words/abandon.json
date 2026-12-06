@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_abandon",
+  "text": "abandon",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_abandon_1",
+      "pos": "noun",
+      "definition": "leave someone or something and not return, especially someone you should take care of or a place that is no longer safe",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_abandon_1",
+          "sentence": "Someone had abandoned the puppy by the side of the road.",
+          "target": "abandon",
+          "ipa": "/ˈsʌmwʌn ˈhæd ˈʌbændʌnd ðʌ ˈpʌpi ˈbaɪ ðʌ ˈsaɪd ˈʌv ðʌ ˈɹoʊd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_abandon_2",
+          "sentence": "The crew abandoned the ship as it began to sink.",
+          "target": "abandon",
+          "ipa": "/ðʌ ˈkɹu ˈʌbændʌnd ðʌ ˈʃɪp ˈæz ˈɪt ˈbɪɡæn ˈtu ˈsɪŋk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈbæn.dən/",
+  "ipa_accent": "en-US"
+}

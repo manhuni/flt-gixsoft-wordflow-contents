@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_above",
+  "text": "above",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_above_1",
+      "pos": "noun",
+      "definition": "at or to a higher position than something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_above_1",
+          "sentence": "A lamp hung above the table.",
+          "target": "above",
+          "ipa": "/ʌ ˈlæmp ˈhʌŋ ˈʌbʌv ðʌ ˈteɪbʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_above_2",
+          "sentence": "Their apartment is on the floor above ours.",
+          "target": "above",
+          "ipa": "/ˈðɛɹ ˈʌpɑɹtmʌnt ˈɪz ˈɑn ðʌ ˈflɔɹ ˈʌbʌv ˈaʊɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈbʌv/",
+  "ipa_accent": "en-US"
+}

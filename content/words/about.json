@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_about",
+  "text": "about",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_about_1",
+      "pos": "noun",
+      "definition": "going to do something or going to happen very soon",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_about_1",
+          "sentence": "Hurry up, the movie is about to start.",
+          "target": "about",
+          "ipa": "/ˈhɝi ˈʌp ðʌ ˈmuvi ˈɪz ˈʌbaʊt ˈtu ˈstɑɹt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_about_2",
+          "sentence": "I was just about to call you when you knocked on the door.",
+          "target": "about",
+          "ipa": "/ˈaɪ ˈwɑz ˈdʒʌst ˈʌbaʊt ˈtu ˈkɔl ˈju ˈwɛn ˈju ˈnɑkt ˈɑn ðʌ ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈbaʊt/",
+  "ipa_accent": "en-US"
+}

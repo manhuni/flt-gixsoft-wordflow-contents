@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_abandoned",
+  "text": "abandoned",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_abandoned_1",
+      "pos": "noun",
+      "definition": "left by the people who owned or used it, and no longer used or looked after",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_abandoned_1",
+          "sentence": "The children explored an abandoned house at the edge of the village.",
+          "target": "abandoned",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈɪksplɔɹd ˈæn ˈʌbændʌnd ˈhaʊs ˈæt ðʌ ˈɛdʒ ˈʌv ðʌ ˈvɪlʌdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_abandoned_2",
+          "sentence": "The police found the abandoned car near the river.",
+          "target": "abandoned",
+          "ipa": "/ðʌ ˈpʌlis ˈfaʊnd ðʌ ˈʌbændʌnd ˈkɑɹ ˈnɪɹ ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈbæn.dənd/",
+  "ipa_accent": "en-US"
+}

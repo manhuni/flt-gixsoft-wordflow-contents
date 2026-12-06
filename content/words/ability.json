@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_ability",
+  "text": "ability",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_ability_1",
+      "pos": "noun",
+      "definition": "the power or skill needed to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_ability_1",
+          "sentence": "She has the ability to solve problems quickly.",
+          "target": "ability",
+          "ipa": "/ˈʃi ˈhæz ðʌ ˈʌbɪlʌti ˈtu ˈsɑlv ˈpɹɑblʌmz ˈkwɪkli/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_ability_2",
+          "sentence": "Reading ability varies widely among young children.",
+          "target": "ability",
+          "ipa": "/ˈɹɛdɪŋ ˈʌbɪlʌti ˈvɛɹiz ˈwaɪdli ˈʌmʌŋ ˈjʌŋ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈbɪl.ə.ti/",
+  "ipa_accent": "en-US"
+}

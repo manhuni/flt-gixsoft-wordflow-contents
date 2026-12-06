@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_accent",
+  "text": "accent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_accent_1",
+      "pos": "noun",
+      "definition": "a particular way of pronouncing the words of a language that shows where someone is from or what other language they speak",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_accent_1",
+          "sentence": "She has a strong Southern accent.",
+          "target": "accent",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈstɹɔŋ ˈsʌðɝn ˈæksɛnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_accent_2",
+          "sentence": "He speaks English with a slight accent.",
+          "target": "accent",
+          "ipa": "/ˈhi ˈspiks ˈɪŋɡlɪʃ ˈwɪð ʌ ˈslaɪt ˈæksɛnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæk.sɛnt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_accepted",
+  "text": "accepted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_accepted_1",
+      "pos": "noun",
+      "definition": "generally agreed by most people to be true, right, or normal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_accepted_1",
+          "sentence": "It's an accepted fact that children need sleep.",
+          "target": "accepted",
+          "ipa": "/ˈɪts ˈæn ˈæksɛptɪd ˈfækt ˈðæt ˈtʃɪldɹʌn ˈnid ˈslip/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_accepted_2",
+          "sentence": "Shaking hands is the accepted way to greet people here.",
+          "target": "accepted",
+          "ipa": "/ˈʃeɪkɪŋ ˈhændz ˈɪz ðʌ ˈæksɛptɪd ˈweɪ ˈtu ˈɡɹit ˈpipʌl ˈhiɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ækˈsɛp.tɪd/",
+  "ipa_accent": "en-US"
+}

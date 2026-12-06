@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_absent",
+  "text": "absent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_absent_1",
+      "pos": "noun",
+      "definition": "not in a place where you are expected to be, such as school or work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_absent_1",
+          "sentence": "Three students were absent today.",
+          "target": "absent",
+          "ipa": "/ˈθɹi ˈstudʌnts wɝ ˈæbsʌnt ˈtʌdeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_absent_2",
+          "sentence": "He has been absent from work for a week because of illness.",
+          "target": "absent",
+          "ipa": "/ˈhi ˈhæz ˈbɪn ˈæbsʌnt ˈfɹʌm ˈwɝk ˈfɔɹ ʌ ˈwik ˈbɪkɔz ˈʌv ˈɪlnʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæb.sənt/",
+  "ipa_accent": "en-US"
+}

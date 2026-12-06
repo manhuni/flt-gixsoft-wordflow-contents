@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_abroad",
+  "text": "abroad",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_abroad_1",
+      "pos": "noun",
+      "definition": "in or to a foreign country",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_abroad_1",
+          "sentence": "She lives abroad now.",
+          "target": "abroad",
+          "ipa": "/ˈʃi ˈlɪvz ˈʌbɹɔd ˈnaʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_abroad_2",
+          "sentence": "Have you ever been abroad?",
+          "target": "abroad",
+          "ipa": "/ˈhæv ˈju ˈɛvɝ ˈbɪn ˈʌbɹɔd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈbɹɔd/",
+  "ipa_accent": "en-US"
+}

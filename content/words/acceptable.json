@@ -1,0 +1,38 @@
+{
+  "id": "lx_cc0_acceptable",
+  "text": "acceptable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_cc0_acceptable_1",
+      "pos": "noun",
+      "definition": "good enough, but not very good",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_cc0_acceptable_1",
+          "sentence": "The food was acceptable, but nothing special.",
+          "target": "acceptable",
+          "ipa": "/ðʌ ˈfud ˈwɑz ˈæksɛptʌbʌl ˈbʌt ˈnʌθɪŋ ˈspɛʃʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_cc0_acceptable_2",
+          "sentence": "Your work is acceptable, but I know you can do better.",
+          "target": "acceptable",
+          "ipa": "/ˈjɔɹ ˈwɝk ˈɪz ˈæksɛptʌbʌl ˈbʌt ˈaɪ ˈnoʊ ˈju ˈkæn ˈdu ˈbɛtɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əkˈsɛp.tə.bəl/",
+  "ipa_accent": "en-US"
+}
