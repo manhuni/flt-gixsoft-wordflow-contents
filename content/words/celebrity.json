@@ -1,0 +1,39 @@
+{
+  "id": "lx_celebrity",
+  "text": "celebrity",
+  "type": "WORD",
+  "frequency": 120,
+  "forms": ["celebrities"],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment",
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_celebrity_1",
+      "pos": "noun",
+      "definition": "A famous person, especially someone known through entertainment, sport, or the media",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_celebrity_1",
+          "sentence": "The celebrity thanked fans after the concert.",
+          "target": "celebrity",
+          "ipa": "/ðə səˈlɛbɹəti θæŋkt fænz ˈæftɚ ðə ˈkɑnsɚt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_celebrity_2",
+          "sentence": "The interview examined how a celebrity manages public attention, advertising contracts, privacy, and the pressure to present a carefully controlled image online.",
+          "target": "celebrity",
+          "ipa": "/ði ˈɪntɚˌvju ɪɡˈzæmənd haʊ ə səˈlɛbɹəti ˈmænədʒɪz ˈpʌblɪk əˈtɛnʃən ˈædvɚˌtaɪzɪŋ ˈkɑnˌtɹækts ˈpɹaɪvəsi ænd ðə ˈpɹɛʃɚ tə pɹɪˈzɛnt ə ˈkɛɹfəli kənˈtɹoʊld ˈɪmɪdʒ ˈɑnˌlaɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/səˈlɛbɹəti/",
+  "ipa_accent": "en-US"
+}

@@ -11246,4 +11246,14 @@
     "reason": "Food allergies connect food safety with urgent health response.",
     "tier": "free"
   }
+,
+  {
+    "id": "rl_celebrity_famous_people",
+    "source_sense_id": "sn_celebrity_1",
+    "target_sense_id": "sn_life_famous_people",
+    "type": "SYNONYM",
+    "weight": 0.9,
+    "reason": "A celebrity is a famous person, especially one known through public media.",
+    "tier": "free"
+  }
 ]

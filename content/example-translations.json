@@ -6627,4 +6627,13 @@
   {"example_id": "ex_cc0_access_2","locale": "es","text": "Many villages still have no access to clean water."},
   {"example_id": "ex_cc0_access_2","locale": "fr","text": "Many villages still have no access to clean water."},
   {"example_id": "ex_cc0_access_2","locale": "de","text": "Many villages still have no access to clean water."}
+  ,
+  {"example_id": "ex_celebrity_1", "locale": "vi", "text": "Người nổi tiếng cảm ơn người hâm mộ sau buổi hòa nhạc."},
+  {"example_id": "ex_celebrity_1", "locale": "es", "text": "La celebridad agradeció a sus fans después del concierto."},
+  {"example_id": "ex_celebrity_1", "locale": "fr", "text": "La célébrité a remercié ses fans après le concert."},
+  {"example_id": "ex_celebrity_1", "locale": "de", "text": "Die prominente Person dankte den Fans nach dem Konzert."},
+  {"example_id": "ex_celebrity_2", "locale": "vi", "text": "Cuộc phỏng vấn xem xét cách một người nổi tiếng quản lý sự chú ý của công chúng, hợp đồng quảng cáo, quyền riêng tư và áp lực phải thể hiện một hình ảnh được kiểm soát cẩn thận trên mạng."},
+  {"example_id": "ex_celebrity_2", "locale": "es", "text": "La entrevista examinó cómo una celebridad gestiona la atención pública, los contratos publicitarios, la privacidad y la presión de presentar una imagen cuidadosamente controlada en Internet."},
+  {"example_id": "ex_celebrity_2", "locale": "fr", "text": "L’entretien a examiné comment une célébrité gère l’attention du public, les contrats publicitaires, la vie privée et la pression de présenter une image soigneusement contrôlée en ligne."},
+  {"example_id": "ex_celebrity_2", "locale": "de", "text": "Das Interview untersuchte, wie eine prominente Person öffentliche Aufmerksamkeit, Werbeverträge und Privatsphäre bewältigt und mit dem Druck umgeht, online ein sorgfältig kontrolliertes Bild zu zeigen."}
 ]

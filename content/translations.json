@@ -28230,4 +28230,33 @@
     "text": "being allowed or able to use something or to meet someone",
     "rank": 1
   }
+,
+  {
+    "id": "tr_sn_celebrity_1_vi",
+    "sense_id": "sn_celebrity_1",
+    "locale": "vi",
+    "text": "người nổi tiếng",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_celebrity_1_es",
+    "sense_id": "sn_celebrity_1",
+    "locale": "es",
+    "text": "celebridad",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_celebrity_1_fr",
+    "sense_id": "sn_celebrity_1",
+    "locale": "fr",
+    "text": "célébrité",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_celebrity_1_de",
+    "sense_id": "sn_celebrity_1",
+    "locale": "de",
+    "text": "Prominente Person",
+    "rank": 1
+  }
 ]
