@@ -206,5 +206,165 @@
   {
     "id": "topic_education_depth_publishing",
     "name": "Scholarly Publishing and Research Transparency"
+  },
+  {
+    "id": "topic_field_01_family_relatives",
+    "name": "Family and Relatives"
+  },
+  {
+    "id": "topic_field_02_home_appliances",
+    "name": "Housing and Household Appliances"
+  },
+  {
+    "id": "topic_field_03_housework_repairs",
+    "name": "Housework and Repairs"
+  },
+  {
+    "id": "topic_field_04_shopping_services",
+    "name": "Shopping and Services"
+  },
+  {
+    "id": "topic_field_05_clothing_personal_care",
+    "name": "Clothing and Personal Care"
+  },
+  {
+    "id": "topic_field_06_cuisine_cooking",
+    "name": "Cuisine and Cooking"
+  },
+  {
+    "id": "topic_field_07_nutrition_food_safety",
+    "name": "Nutrition and Food Safety"
+  },
+  {
+    "id": "topic_field_08_body_symptoms",
+    "name": "Body and Symptoms"
+  },
+  {
+    "id": "topic_field_09_medical_first_aid",
+    "name": "Medical Care and First Aid"
+  },
+  {
+    "id": "topic_field_10_mental_health_sleep",
+    "name": "Mental Health and Sleep"
+  },
+  {
+    "id": "topic_field_11_education",
+    "name": "Education from Preschool to University"
+  },
+  {
+    "id": "topic_field_12_academic_research",
+    "name": "Academic Research and Publishing"
+  },
+  {
+    "id": "topic_field_13_arithmetic_statistics_probability",
+    "name": "Arithmetic, Statistics and Probability"
+  },
+  {
+    "id": "topic_field_14_measurement_units_distance",
+    "name": "Measurement, Units and Distance"
+  },
+  {
+    "id": "topic_field_15_physics_chemistry_biology",
+    "name": "Physics, Chemistry and Biology"
+  },
+  {
+    "id": "topic_field_16_dates_time_calendars",
+    "name": "Dates, Time, Calendars and Eras"
+  },
+  {
+    "id": "topic_field_17_maps_directions",
+    "name": "Maps and Directions"
+  },
+  {
+    "id": "topic_field_18_transport_driving",
+    "name": "Transport and Driving"
+  },
+  {
+    "id": "topic_field_19_airports_international_travel",
+    "name": "Airports and International Travel"
+  },
+  {
+    "id": "topic_field_20_lodging_local_travel",
+    "name": "Lodging and Local Travel"
+  },
+  {
+    "id": "topic_field_21_recruitment_careers",
+    "name": "Recruitment and Careers"
+  },
+  {
+    "id": "topic_field_22_office_project_management",
+    "name": "Office Work and Project Management"
+  },
+  {
+    "id": "topic_field_23_personal_finance_banking",
+    "name": "Personal Finance and Banking"
+  },
+  {
+    "id": "topic_field_24_tax_insurance_investment",
+    "name": "Tax, Insurance and Investment"
+  },
+  {
+    "id": "topic_field_25_business_sales_supply_chain",
+    "name": "Business, Sales and Supply Chains"
+  },
+  {
+    "id": "topic_field_26_devices_troubleshooting",
+    "name": "Devices and Troubleshooting"
+  },
+  {
+    "id": "topic_field_27_internet_privacy_digital_safety",
+    "name": "Internet, Privacy and Digital Safety"
+  },
+  {
+    "id": "topic_field_28_software_data_ai",
+    "name": "Software, Data and AI"
+  },
+  {
+    "id": "topic_field_29_electricity_mechanics_manufacturing",
+    "name": "Electricity, Mechanics and Manufacturing"
+  },
+  {
+    "id": "topic_field_30_construction_infrastructure",
+    "name": "Construction and Infrastructure"
+  },
+  {
+    "id": "topic_field_31_celebrities_entertainment",
+    "name": "Celebrities and Entertainment"
+  },
+  {
+    "id": "topic_field_32_journalism_social_media",
+    "name": "Journalism and Social Media"
+  },
+  {
+    "id": "topic_field_33_arts_literature_music",
+    "name": "Arts, Literature and Music"
+  },
+  {
+    "id": "topic_field_34_law_civic_administration",
+    "name": "Law, Administration and Civic Rights"
+  },
+  {
+    "id": "topic_field_35_social_relations_communication",
+    "name": "Social Relations and Communication"
+  },
+  {
+    "id": "topic_field_36_weather_climate_disasters",
+    "name": "Weather, Climate and Natural Disasters"
+  },
+  {
+    "id": "topic_field_37_animals_plants_ecosystems",
+    "name": "Animals, Plants and Ecosystems"
+  },
+  {
+    "id": "topic_field_38_agriculture_resources",
+    "name": "Agriculture and Resources"
+  },
+  {
+    "id": "topic_field_39_sports_outdoors",
+    "name": "Sports and Outdoor Activities"
+  },
+  {
+    "id": "topic_field_40_geography_world_cultures",
+    "name": "Geography, Countries and World Cultures"
   }
 ]

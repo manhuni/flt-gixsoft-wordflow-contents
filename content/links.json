@@ -11218,5 +11218,32 @@
     "weight": 0.8,
     "reason": "Consent conditions may limit which data a research team can share.",
     "tier": "free"
+  },
+  {
+    "id": "rl_advertising_brand_entertainment_finance",
+    "source_sense_id": "sn_life_advertising",
+    "target_sense_id": "sn_life_brand_names",
+    "type": "TOPIC",
+    "weight": 0.8,
+    "reason": "Brand advertising connects entertainment attention with consumer finance.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_interest_statistics_finance_math",
+    "source_sense_id": "sn_life_loans_and_interest",
+    "target_sense_id": "sn_life_statistics",
+    "type": "CONTEXTUAL",
+    "weight": 0.7,
+    "reason": "Interest calculations use rates, numerical reasoning, and statistical comparisons.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_food_allergies_health_safety",
+    "source_sense_id": "sn_life_food_allergies",
+    "target_sense_id": "sn_life_first_aid",
+    "type": "CONTEXTUAL",
+    "weight": 0.9,
+    "reason": "Food allergies connect food safety with urgent health response.",
+    "tier": "free"
   }
 ]
