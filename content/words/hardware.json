@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hardware",
+  "text": "hardware",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hardware_1",
+      "pos": "n",
+      "definition": "the machines and the physical parts of a computer system, not the programs that run on them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hardware_1",
+          "sentence": "The software is fine, but there's a problem with the hardware.",
+          "target": "hardware",
+          "ipa": "/ˈhɑɹd.wɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hardware_2",
+          "sentence": "We need to buy new computer hardware for the office.",
+          "target": "hardware",
+          "ipa": "/ˈhɑɹd.wɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɑɹd.wɛɹ/",
+  "ipa_accent": "en-US"
+}

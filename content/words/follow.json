@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_follow",
+  "text": "follow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_follow_1",
+      "pos": "v",
+      "definition": "go or come after someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_follow_1",
+          "sentence": "Follow me, and I'll show you the way.",
+          "target": "Follow",
+          "ipa": "/ˈfɑ.loʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_follow_2",
+          "sentence": "The dog followed her home.",
+          "target": "follow",
+          "ipa": "/ˈfɑ.loʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɑ.loʊ/",
+  "ipa_accent": "en-US"
+}

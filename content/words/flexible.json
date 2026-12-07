@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flexible",
+  "text": "flexible",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flexible_1",
+      "pos": "adj",
+      "definition": "able to bend easily without breaking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flexible_1",
+          "sentence": "The pipe is made of flexible plastic.",
+          "target": "flexible",
+          "ipa": "/ˈflɛk.sə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flexible_2",
+          "sentence": "Dancers need strong, flexible bodies.",
+          "target": "flexible",
+          "ipa": "/ˈflɛk.sə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈflɛk.sə.bəl/",
+  "ipa_accent": "en-US"
+}

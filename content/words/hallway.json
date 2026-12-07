@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hallway",
+  "text": "hallway",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hallway_1",
+      "pos": "n",
+      "definition": "a long narrow space inside a building, with doors that lead into rooms",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hallway_1",
+          "sentence": "Her office is at the end of the hallway.",
+          "target": "hallway",
+          "ipa": "/ˈhɔl.wɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hallway_2",
+          "sentence": "We walked down a long, dark hallway.",
+          "target": "hallway",
+          "ipa": "/ˈhɔl.wɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɔl.wɛɪ/",
+  "ipa_accent": "en-US"
+}

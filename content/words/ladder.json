@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ladder",
+  "text": "ladder",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ladder_1",
+      "pos": "n",
+      "definition": "a piece of equipment for climbing up or down, made of two long pieces of wood or metal joined by short bars",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ladder_1",
+          "sentence": "He climbed the ladder to fix the roof.",
+          "target": "ladder",
+          "ipa": "/ˈlæd.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ladder_2",
+          "sentence": "Can you hold the ladder while I go up?",
+          "target": "ladder",
+          "ipa": "/ˈlæd.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlæd.ɚ/",
+  "ipa_accent": "en-US"
+}

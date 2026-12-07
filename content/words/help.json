@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_help",
+  "text": "help",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_help_1",
+      "pos": "interj",
+      "definition": "used to shout to people that you are in danger and need someone to come and save you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_help_1",
+          "sentence": "Can you help me with my homework?",
+          "target": "help",
+          "ipa": "/hɛlp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_help_2",
+          "sentence": "Kim helped me carry the boxes upstairs.",
+          "target": "help",
+          "ipa": "/hɛlp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɛlp/",
+  "ipa_accent": "en-US"
+}

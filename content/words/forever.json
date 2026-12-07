@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_forever",
+  "text": "forever",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_forever_1",
+      "pos": "adv",
+      "definition": "for all time in the future, without ending",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_forever_1",
+          "sentence": "I'll remember this day forever.",
+          "target": "forever",
+          "ipa": "/fɚˈɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_forever_2",
+          "sentence": "Nothing lasts forever.",
+          "target": "forever",
+          "ipa": "/fɚˈɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɚˈɛv.ɚ/",
+  "ipa_accent": "en-US"
+}

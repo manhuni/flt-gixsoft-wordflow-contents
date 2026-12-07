@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_group",
+  "text": "group",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_group_1",
+      "pos": "n",
+      "definition": "a number of people or things that are together or connected in some way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_group_1",
+          "sentence": "The teacher grouped the children by age.",
+          "target": "group",
+          "ipa": "/ɡɹup/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_group_2",
+          "sentence": "Group the words according to their meaning.",
+          "target": "Group",
+          "ipa": "/ɡɹup/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹup/",
+  "ipa_accent": "en-US"
+}

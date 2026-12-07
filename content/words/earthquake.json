@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_earthquake",
+  "text": "earthquake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_earthquake_1",
+      "pos": "n",
+      "definition": "a sudden, violent shaking of the ground, caused by movements of rock deep under the surface of the earth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_earthquake_1",
+          "sentence": "We felt a small earthquake during the night.",
+          "target": "earthquake",
+          "ipa": "/ˈɝθ.kwɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_earthquake_2",
+          "sentence": "Many buildings were damaged in the earthquake.",
+          "target": "earthquake",
+          "ipa": "/ˈɝθ.kwɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɝθ.kwɛɪk/",
+  "ipa_accent": "en-US"
+}

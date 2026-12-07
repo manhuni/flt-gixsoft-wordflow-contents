@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ing",
+  "text": "-ing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ing_1",
+      "pos": "suffix",
+      "definition": "added to a verb to make its present participle, used especially in continuous tenses and to describe an action in progress",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ing_1",
+          "sentence": "She is reading a book.",
+          "target": "reading",
+          "ipa": "/ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ing_2",
+          "sentence": "We were waiting for the bus when it started to rain.",
+          "target": "waiting",
+          "ipa": "/ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪŋ/",
+  "ipa_accent": "en-US"
+}

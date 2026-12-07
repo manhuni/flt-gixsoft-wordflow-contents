@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_itself",
+  "text": "itself",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_itself_1",
+      "pos": "pron",
+      "definition": "used as the object of a verb or preposition when the action affects a thing, animal, or idea already mentioned, the same one that is the subject",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_itself_1",
+          "sentence": "The cat cleaned itself in the sun.",
+          "target": "itself",
+          "ipa": "/ɪtˈsɛlf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_itself_2",
+          "sentence": "The machine turns itself off after an hour.",
+          "target": "itself",
+          "ipa": "/ɪtˈsɛlf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪtˈsɛlf/",
+  "ipa_accent": "en-US"
+}

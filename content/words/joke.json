@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_joke",
+  "text": "joke",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_joke_1",
+      "pos": "n",
+      "definition": "something that you say or do to make people laugh, especially a short story with a funny ending",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_joke_1",
+          "sentence": "Don't worry, I was only joking.",
+          "target": "Don't",
+          "ipa": "/dʒoʊk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_joke_2",
+          "sentence": "They joked about the weather all through dinner.",
+          "target": "joke",
+          "ipa": "/dʒoʊk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒoʊk/",
+  "ipa_accent": "en-US"
+}

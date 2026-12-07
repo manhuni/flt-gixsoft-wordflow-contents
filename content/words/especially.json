@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_especially",
+  "text": "especially",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_especially_1",
+      "pos": "adv",
+      "definition": "more than others, or more than in other cases",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_especially_1",
+          "sentence": "I love fruit, especially apples.",
+          "target": "especially",
+          "ipa": "/ɪˈspɛʃ.ə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_especially_2",
+          "sentence": "It gets cold here, especially at night.",
+          "target": "especially",
+          "ipa": "/ɪˈspɛʃ.ə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈspɛʃ.ə.li/",
+  "ipa_accent": "en-US"
+}

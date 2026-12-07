@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_excite",
+  "text": "excite",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_excite_1",
+      "pos": "v",
+      "definition": "make someone feel very happy and eager, or make them lively and less calm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_excite_1",
+          "sentence": "The idea of traveling abroad really excites me.",
+          "target": "excite",
+          "ipa": "/ɪkˈsaɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_excite_2",
+          "sentence": "Nothing seems to excite him anymore.",
+          "target": "excite",
+          "ipa": "/ɪkˈsaɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsaɪt/",
+  "ipa_accent": "en-US"
+}

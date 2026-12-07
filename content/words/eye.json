@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_eye",
+  "text": "eye",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_eye_1",
+      "pos": "n",
+      "definition": "one of the two parts of the face that you see with",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_eye_1",
+          "sentence": "The dog eyed my sandwich.",
+          "target": "eye",
+          "ipa": "/aɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_eye_2",
+          "sentence": "She eyed the stranger with suspicion.",
+          "target": "eye",
+          "ipa": "/aɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/aɪ/",
+  "ipa_accent": "en-US"
+}

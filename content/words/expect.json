@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expect",
+  "text": "expect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expect_1",
+      "pos": "v",
+      "definition": "think or believe that something will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expect_1",
+          "sentence": "We expect rain later today.",
+          "target": "expect",
+          "ipa": "/ɪkˈspɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expect_2",
+          "sentence": "I didn't expect to see you here.",
+          "target": "expect",
+          "ipa": "/ɪkˈspɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɛkt/",
+  "ipa_accent": "en-US"
+}

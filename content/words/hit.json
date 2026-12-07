@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hit",
+  "text": "hit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hit_1",
+      "pos": "n",
+      "definition": "a blow that strikes someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hit_1",
+          "sentence": "He hit the ball over the fence.",
+          "target": "hit",
+          "ipa": "/hɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hit_2",
+          "sentence": "Don't hit your sister!",
+          "target": "hit",
+          "ipa": "/hɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪt/",
+  "ipa_accent": "en-US"
+}

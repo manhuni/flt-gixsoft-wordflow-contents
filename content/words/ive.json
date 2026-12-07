@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ive",
+  "text": "-ive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ive_1",
+      "pos": "suffix",
+      "definition": "added to a verb or a noun to make an adjective meaning tending to do something, having that quality, or connected with it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ive_1",
+          "sentence": "She is very creative.",
+          "target": "creative",
+          "ipa": "/ɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ive_2",
+          "sentence": "That's an attractive offer.",
+          "target": "attractive",
+          "ipa": "/ɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪv/",
+  "ipa_accent": "en-US"
+}

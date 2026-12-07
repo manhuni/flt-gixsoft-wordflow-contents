@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fee",
+  "text": "fee",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fee_1",
+      "pos": "n",
+      "definition": "an amount of money that you pay for a professional service or to be allowed to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fee_1",
+          "sentence": "The lawyer's fee was higher than we expected.",
+          "target": "fee",
+          "ipa": "/fi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fee_2",
+          "sentence": "There is no fee to enter the museum.",
+          "target": "fee",
+          "ipa": "/fi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fi/",
+  "ipa_accent": "en-US"
+}

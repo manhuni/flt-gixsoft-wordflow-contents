@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_govern",
+  "text": "govern",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_govern_1",
+      "pos": "v",
+      "definition": "officially control a country, a state, or a city and its people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_govern_1",
+          "sentence": "The country is governed by an elected parliament.",
+          "target": "govern",
+          "ipa": "/ˈɡʌv.ɚn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_govern_2",
+          "sentence": "The party has governed alone for many years.",
+          "target": "govern",
+          "ipa": "/ˈɡʌv.ɚn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡʌv.ɚn/",
+  "ipa_accent": "en-US"
+}

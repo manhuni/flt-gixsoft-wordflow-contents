@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grave",
+  "text": "grave",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grave_1",
+      "pos": "n",
+      "definition": "the place in the ground where a dead person is buried",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grave_1",
+          "sentence": "We put flowers on my grandmother's grave.",
+          "target": "grave",
+          "ipa": "/ɡɹɛɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grave_2",
+          "sentence": "They dug a grave under the old tree.",
+          "target": "grave",
+          "ipa": "/ɡɹɛɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹɛɪv/",
+  "ipa_accent": "en-US"
+}

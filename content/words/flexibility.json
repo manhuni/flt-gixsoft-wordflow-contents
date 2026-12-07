@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flexibility",
+  "text": "flexibility",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flexibility_1",
+      "pos": "n",
+      "definition": "the ability to change or be changed easily to suit a new situation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flexibility_1",
+          "sentence": "The job offers a lot of flexibility, so I can work from home.",
+          "target": "flexibility",
+          "ipa": "/ˌflɛk.səˈbɪl.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flexibility_2",
+          "sentence": "We need more flexibility in the schedule.",
+          "target": "flexibility",
+          "ipa": "/ˌflɛk.səˈbɪl.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌflɛk.səˈbɪl.ə.ti/",
+  "ipa_accent": "en-US"
+}

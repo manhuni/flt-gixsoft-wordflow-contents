@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enjoyment",
+  "text": "enjoyment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enjoyment_1",
+      "pos": "n",
+      "definition": "the pleasure you get from doing or having something you like",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enjoyment_1",
+          "sentence": "The children watched the show with obvious enjoyment.",
+          "target": "enjoyment",
+          "ipa": "/ɪnˈdʒɔɪ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enjoyment_2",
+          "sentence": "People talking on their phones spoiled everyone's enjoyment of the movie.",
+          "target": "enjoyment",
+          "ipa": "/ɪnˈdʒɔɪ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈdʒɔɪ.mənt/",
+  "ipa_accent": "en-US"
+}

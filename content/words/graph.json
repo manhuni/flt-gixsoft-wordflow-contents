@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_graph",
+  "text": "graph",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_graph_1",
+      "pos": "n",
+      "definition": "a drawing that uses lines, bars, or points to show how numbers or amounts change or compare with each other",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_graph_1",
+          "sentence": "The graph shows how prices rose during the year.",
+          "target": "graph",
+          "ipa": "/ɡɹæf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_graph_2",
+          "sentence": "Draw a graph of your results.",
+          "target": "graph",
+          "ipa": "/ɡɹæf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹæf/",
+  "ipa_accent": "en-US"
+}

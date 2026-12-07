@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_identical",
+  "text": "identical",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_identical_1",
+      "pos": "adj",
+      "definition": "exactly the same, or very much alike",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_identical_1",
+          "sentence": "The two houses are identical.",
+          "target": "identical",
+          "ipa": "/aɪˈdɛn.tɪ.kəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_identical_2",
+          "sentence": "Her dress is almost identical to mine.",
+          "target": "identical",
+          "ipa": "/aɪˈdɛn.tɪ.kəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/aɪˈdɛn.tɪ.kəl/",
+  "ipa_accent": "en-US"
+}

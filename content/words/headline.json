@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_headline",
+  "text": "headline",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_headline_1",
+      "pos": "n",
+      "definition": "the title of a news story, printed in large letters above it in a newspaper or shown above it on a website",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_headline_1",
+          "sentence": "The headline on the front page said the factory was closing.",
+          "target": "headline",
+          "ipa": "/ˈhɛd.laɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_headline_2",
+          "sentence": "I only had time to read the headlines this morning.",
+          "target": "headline",
+          "ipa": "/ˈhɛd.laɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛd.laɪn/",
+  "ipa_accent": "en-US"
+}

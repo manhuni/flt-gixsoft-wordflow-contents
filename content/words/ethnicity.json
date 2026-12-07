@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ethnicity",
+  "text": "ethnicity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ethnicity_1",
+      "pos": "n",
+      "definition": "the fact of belonging to a group of people who share a history, a language, and customs, or one of these groups",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ethnicity_1",
+          "sentence": "The form asks for your age, sex, and ethnicity.",
+          "target": "ethnicity",
+          "ipa": "/ɛθˈnɪs.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ethnicity_2",
+          "sentence": "People of every ethnicity live in the neighborhood.",
+          "target": "ethnicity",
+          "ipa": "/ɛθˈnɪs.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛθˈnɪs.ə.ti/",
+  "ipa_accent": "en-US"
+}

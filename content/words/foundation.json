@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_foundation",
+  "text": "foundation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_foundation_1",
+      "pos": "n",
+      "definition": "the solid layer of stone or other hard material under a building that holds it up",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_foundation_1",
+          "sentence": "The workers dug the foundations for the new house.",
+          "target": "foundation",
+          "ipa": "/faʊnˈdɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_foundation_2",
+          "sentence": "Cracks in the foundation let water into the basement.",
+          "target": "foundation",
+          "ipa": "/faʊnˈdɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/faʊnˈdɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hers",
+  "text": "hers",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hers_1",
+      "pos": "pron",
+      "definition": "the thing or things belonging to or connected with a woman, girl, or female animal already mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hers_1",
+          "sentence": "This coat is hers, not mine.",
+          "target": "hers",
+          "ipa": "/hɝɹz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hers_2",
+          "sentence": "The red bike is hers.",
+          "target": "hers",
+          "ipa": "/hɝɹz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɝɹz/",
+  "ipa_accent": "en-US"
+}

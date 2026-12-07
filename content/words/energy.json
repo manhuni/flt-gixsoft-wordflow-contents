@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_energy",
+  "text": "energy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_energy_1",
+      "pos": "n",
+      "definition": "the physical and mental strength that lets you be active and work hard",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_energy_1",
+          "sentence": "I don't have the energy to cook tonight.",
+          "target": "energy",
+          "ipa": "/ˈɛn.ɚ.dʒi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_energy_2",
+          "sentence": "The children are full of energy this morning.",
+          "target": "energy",
+          "ipa": "/ˈɛn.ɚ.dʒi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.ɚ.dʒi/",
+  "ipa_accent": "en-US"
+}

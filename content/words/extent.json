@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_extent",
+  "text": "extent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_extent_1",
+      "pos": "n",
+      "definition": "the size or importance of something, or how serious it is",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_extent_1",
+          "sentence": "We still don't know the full extent of the damage.",
+          "target": "extent",
+          "ipa": "/ɪkˈstɛnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_extent_2",
+          "sentence": "I was surprised by the extent of her knowledge.",
+          "target": "extent",
+          "ipa": "/ɪkˈstɛnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈstɛnt/",
+  "ipa_accent": "en-US"
+}

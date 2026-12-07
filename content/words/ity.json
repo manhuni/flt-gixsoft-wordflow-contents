@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ity",
+  "text": "-ity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ity_1",
+      "pos": "suffix",
+      "definition": "added to an adjective to make a noun naming the quality or state that the adjective describes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ity_1",
+          "sentence": "There is a need for more security at the station.",
+          "target": "security",
+          "ipa": "/ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ity_2",
+          "sentence": "Equality between men and women matters to her.",
+          "target": "Equality",
+          "ipa": "/ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə.ti/",
+  "ipa_accent": "en-US"
+}

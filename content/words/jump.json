@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jump",
+  "text": "jump",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jump_1",
+      "pos": "n",
+      "definition": "a movement in which you push yourself off the ground or off something and into the air",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jump_1",
+          "sentence": "The children were jumping up and down with excitement.",
+          "target": "jump",
+          "ipa": "/dʒʌmp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jump_2",
+          "sentence": "How high can you jump?",
+          "target": "jump",
+          "ipa": "/dʒʌmp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒʌmp/",
+  "ipa_accent": "en-US"
+}

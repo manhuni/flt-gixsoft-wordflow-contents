@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_housing",
+  "text": "housing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_housing_1",
+      "pos": "n",
+      "definition": "houses and apartments for people to live in, thought of as a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_housing_1",
+          "sentence": "There isn't enough cheap housing in the city.",
+          "target": "housing",
+          "ipa": "/ˈhaʊ.zɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_housing_2",
+          "sentence": "The government has promised to build more housing.",
+          "target": "housing",
+          "ipa": "/ˈhaʊ.zɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhaʊ.zɪŋ/",
+  "ipa_accent": "en-US"
+}

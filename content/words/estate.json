@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_estate",
+  "text": "estate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_estate_1",
+      "pos": "n",
+      "definition": "a large area of land in the country, usually with a large house on it, that belongs to one person, family, or organization",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_estate_1",
+          "sentence": "They live in a large house on a country estate.",
+          "target": "estate",
+          "ipa": "/ɪˈstɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_estate_2",
+          "sentence": "The estate has its own lake and several farms.",
+          "target": "estate",
+          "ipa": "/ɪˈstɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈstɛɪt/",
+  "ipa_accent": "en-US"
+}

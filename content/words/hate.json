@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hate",
+  "text": "hate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hate_1",
+      "pos": "n",
+      "definition": "a very strong feeling of not liking someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hate_1",
+          "sentence": "I hate cold weather.",
+          "target": "hate",
+          "ipa": "/hɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hate_2",
+          "sentence": "The two brothers hated each other.",
+          "target": "hate",
+          "ipa": "/hɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɛɪt/",
+  "ipa_accent": "en-US"
+}

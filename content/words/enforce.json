@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enforce",
+  "text": "enforce",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enforce_1",
+      "pos": "v",
+      "definition": "make sure that people obey a law or a rule, for example by punishing people who do not",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enforce_1",
+          "sentence": "The police are there to enforce the law.",
+          "target": "enforce",
+          "ipa": "/ɛnˈfɔɹs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enforce_2",
+          "sentence": "The school strictly enforces its rules about phones.",
+          "target": "enforce",
+          "ipa": "/ɛnˈfɔɹs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛnˈfɔɹs/",
+  "ipa_accent": "en-US"
+}

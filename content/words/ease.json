@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ease",
+  "text": "ease",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ease_1",
+      "pos": "n",
+      "definition": "a lack of difficulty when doing something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ease_1",
+          "sentence": "The medicine eased the pain.",
+          "target": "ease",
+          "ipa": "/iz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ease_2",
+          "sentence": "Talking to a friend can ease your worries.",
+          "target": "ease",
+          "ipa": "/iz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/iz/",
+  "ipa_accent": "en-US"
+}

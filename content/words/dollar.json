@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dollar",
+  "text": "dollar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dollar_1",
+      "pos": "n",
+      "definition": "a unit of money used in the US and in several other countries, divided into 100 smaller units",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dollar_1",
+          "sentence": "The ticket costs twenty dollars.",
+          "target": "dollar",
+          "ipa": "/ˈdɑ.lɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dollar_2",
+          "sentence": "I only have a few dollars left until payday.",
+          "target": "dollar",
+          "ipa": "/ˈdɑ.lɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɑ.lɚ/",
+  "ipa_accent": "en-US"
+}

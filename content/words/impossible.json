@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_impossible",
+  "text": "impossible",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_impossible_1",
+      "pos": "adj",
+      "definition": "not able to happen, exist, or be done",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_impossible_1",
+          "sentence": "It's impossible to finish all this work today.",
+          "target": "impossible",
+          "ipa": "/ɪmˈpɑ.sə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_impossible_2",
+          "sentence": "The snow made it impossible for us to leave.",
+          "target": "impossible",
+          "ipa": "/ɪmˈpɑ.sə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɑ.sə.bəl/",
+  "ipa_accent": "en-US"
+}

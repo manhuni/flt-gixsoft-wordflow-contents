@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_extension",
+  "text": "extension",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_extension_1",
+      "pos": "n",
+      "definition": "a part that is added to something to make it longer or bigger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_extension_1",
+          "sentence": "The city is building an extension to the subway line.",
+          "target": "extension",
+          "ipa": "/ɪkˈstɛn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_extension_2",
+          "sentence": "There are plans for an extension of the main road to the airport.",
+          "target": "extension",
+          "ipa": "/ɪkˈstɛn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈstɛn.ʃən/",
+  "ipa_accent": "en-US"
+}

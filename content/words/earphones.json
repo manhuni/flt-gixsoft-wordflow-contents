@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_earphones",
+  "text": "earphones",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_earphones_1",
+      "pos": "n",
+      "definition": "a pair of small pieces of equipment that you put in your ears to listen to music or sound without other people hearing it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_earphones_1",
+          "sentence": "She was listening to music on her earphones on the train.",
+          "target": "earphones",
+          "ipa": "/ˈɪɹ.foʊnz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_earphones_2",
+          "sentence": "I forgot my earphones, so I couldn't watch the video.",
+          "target": "earphones",
+          "ipa": "/ˈɪɹ.foʊnz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪɹ.foʊnz/",
+  "ipa_accent": "en-US"
+}

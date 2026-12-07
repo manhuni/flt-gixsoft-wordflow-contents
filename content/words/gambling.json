@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gambling",
+  "text": "gambling",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gambling_1",
+      "pos": "n",
+      "definition": "the activity of risking money on the result of a game, a race, or another event in the hope of winning more",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gambling_1",
+          "sentence": "Gambling is not allowed in this country.",
+          "target": "Gambling",
+          "ipa": "/ˈɡæm.blɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gambling_2",
+          "sentence": "He lost his house because of his gambling.",
+          "target": "gambling",
+          "ipa": "/ˈɡæm.blɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡæm.blɪŋ/",
+  "ipa_accent": "en-US"
+}

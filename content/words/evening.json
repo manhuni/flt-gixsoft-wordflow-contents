@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_evening",
+  "text": "evening",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_evening_1",
+      "pos": "n",
+      "definition": "the part of the day between the end of the afternoon and the time you go to bed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_evening_1",
+          "sentence": "We usually eat dinner at seven in the evening.",
+          "target": "evening",
+          "ipa": "/ˈiv.nɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_evening_2",
+          "sentence": "What are you doing this evening?",
+          "target": "evening",
+          "ipa": "/ˈiv.nɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈiv.nɪŋ/",
+  "ipa_accent": "en-US"
+}

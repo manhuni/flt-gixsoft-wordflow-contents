@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_label",
+  "text": "label",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_label_1",
+      "pos": "n",
+      "definition": "a piece of paper, cloth, or plastic fixed to something, giving information about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_label_1",
+          "sentence": "Label each jar with the date.",
+          "target": "Label",
+          "ipa": "/ˈlɛɪ.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_label_2",
+          "sentence": "The box was clearly labeled \"Glass\".",
+          "target": "label",
+          "ipa": "/ˈlɛɪ.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛɪ.bəl/",
+  "ipa_accent": "en-US"
+}

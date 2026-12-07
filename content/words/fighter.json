@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fighter",
+  "text": "fighter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fighter_1",
+      "pos": "n",
+      "definition": "someone who fights as a sport, for example in boxing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fighter_1",
+          "sentence": "He was a professional fighter before he became a coach.",
+          "target": "fighter",
+          "ipa": "/ˈfaɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fighter_2",
+          "sentence": "The two fighters touched gloves before the match began.",
+          "target": "fighter",
+          "ipa": "/ˈfaɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.tɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_last",
+  "text": "last",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_last_1",
+      "pos": "adj",
+      "definition": "coming after all the others in time or order",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_last_1",
+          "sentence": "The meeting lasted two hours.",
+          "target": "last",
+          "ipa": "/læst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_last_2",
+          "sentence": "How long does the flight last?",
+          "target": "last",
+          "ipa": "/læst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/læst/",
+  "ipa_accent": "en-US"
+}

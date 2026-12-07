@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gone",
+  "text": "gone",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gone_1",
+      "pos": "adj",
+      "definition": "no longer here or there, because the person or thing has left or disappeared",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gone_1",
+          "sentence": "When I got back to the table, my bag was gone.",
+          "target": "gone",
+          "ipa": "/ɡɔn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gone_2",
+          "sentence": "Is Sam gone already?",
+          "target": "gone",
+          "ipa": "/ɡɔn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɔn/",
+  "ipa_accent": "en-US"
+}

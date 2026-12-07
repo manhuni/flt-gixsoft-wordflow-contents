@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_genius",
+  "text": "genius",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_genius_1",
+      "pos": "n",
+      "definition": "a person who is much cleverer or more skillful than other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_genius_1",
+          "sentence": "Everyone at school said she was a genius.",
+          "target": "genius",
+          "ipa": "/ˈdʒin.jəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_genius_2",
+          "sentence": "You fixed it in five minutes? You're a genius!",
+          "target": "genius",
+          "ipa": "/ˈdʒin.jəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒin.jəs/",
+  "ipa_accent": "en-US"
+}

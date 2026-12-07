@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fighting",
+  "text": "fighting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fighting_1",
+      "pos": "n",
+      "definition": "violent action in which people or groups attack each other, in a war or in the street",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fighting_1",
+          "sentence": "Heavy fighting broke out near the border.",
+          "target": "fighting",
+          "ipa": "/ˈfaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fighting_2",
+          "sentence": "There was fighting in the streets after the game.",
+          "target": "fighting",
+          "ipa": "/ˈfaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.tɪŋ/",
+  "ipa_accent": "en-US"
+}

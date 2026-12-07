@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_glue",
+  "text": "glue",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_glue_1",
+      "pos": "n",
+      "definition": "a substance that you use for sticking things together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_glue_1",
+          "sentence": "Glue the two pieces of wood together.",
+          "target": "Glue",
+          "ipa": "/ɡlu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_glue_2",
+          "sentence": "She glued the photo into her notebook.",
+          "target": "glue",
+          "ipa": "/ɡlu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡlu/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_judge",
+  "text": "judge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_judge_1",
+      "pos": "n",
+      "definition": "a person whose job is to decide questions of law in a court, for example how a criminal should be punished",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_judge_1",
+          "sentence": "It's too early to judge whether the plan has worked.",
+          "target": "judge",
+          "ipa": "/dʒʌdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_judge_2",
+          "sentence": "She judged that it was safe to cross the river.",
+          "target": "judge",
+          "ipa": "/dʒʌdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒʌdʒ/",
+  "ipa_accent": "en-US"
+}

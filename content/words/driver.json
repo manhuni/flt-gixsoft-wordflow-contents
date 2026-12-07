@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_driver",
+  "text": "driver",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_driver_1",
+      "pos": "n",
+      "definition": "a person who controls a car, a bus, a train, or another vehicle and makes it go",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_driver_1",
+          "sentence": "The driver stopped to let us cross the road.",
+          "target": "driver",
+          "ipa": "/ˈdɹaɪ.vɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_driver_2",
+          "sentence": "She's a very careful driver.",
+          "target": "driver",
+          "ipa": "/ˈdɹaɪ.vɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɹaɪ.vɚ/",
+  "ipa_accent": "en-US"
+}

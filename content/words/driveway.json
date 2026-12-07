@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_driveway",
+  "text": "driveway",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_driveway_1",
+      "pos": "n",
+      "definition": "a private road from a street to a house or garage, where people often park a car",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_driveway_1",
+          "sentence": "She pulled into the driveway and turned off the engine.",
+          "target": "driveway",
+          "ipa": "/ˈdɹaɪv.wɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_driveway_2",
+          "sentence": "There were two cars parked in the driveway.",
+          "target": "driveway",
+          "ipa": "/ˈdɹaɪv.wɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɹaɪv.wɛɪ/",
+  "ipa_accent": "en-US"
+}

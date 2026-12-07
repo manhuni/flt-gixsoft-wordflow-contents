@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_examination",
+  "text": "examination",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_examination_1",
+      "pos": "n",
+      "definition": "the act of looking at something carefully to learn about it or to find out if something is wrong with it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_examination_1",
+          "sentence": "A closer examination of the papers showed several mistakes.",
+          "target": "examination",
+          "ipa": "/ɪɡˌzæm.əˈnɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_examination_2",
+          "sentence": "The car will need a full examination before you can sell it.",
+          "target": "examination",
+          "ipa": "/ɪɡˌzæm.əˈnɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˌzæm.əˈnɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

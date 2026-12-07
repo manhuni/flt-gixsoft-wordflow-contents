@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_handwriting",
+  "text": "handwriting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_handwriting_1",
+      "pos": "n",
+      "definition": "the way a person forms letters and words when they write with a pen or pencil",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_handwriting_1",
+          "sentence": "Your handwriting is very neat.",
+          "target": "handwriting",
+          "ipa": "/ˈhændˌɹaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_handwriting_2",
+          "sentence": "I can't read the doctor's handwriting.",
+          "target": "handwriting",
+          "ipa": "/ˈhændˌɹaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhændˌɹaɪ.tɪŋ/",
+  "ipa_accent": "en-US"
+}

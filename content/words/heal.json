@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_heal",
+  "text": "heal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_heal_1",
+      "pos": "v",
+      "definition": "become whole and healthy again after being hurt, or make a hurt part of the body do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_heal_1",
+          "sentence": "The cut on my hand healed quickly.",
+          "target": "heal",
+          "ipa": "/hil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_heal_2",
+          "sentence": "It took six weeks for the broken bone to heal.",
+          "target": "heal",
+          "ipa": "/hil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hil/",
+  "ipa_accent": "en-US"
+}

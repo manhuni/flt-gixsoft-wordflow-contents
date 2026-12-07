@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exhausted",
+  "text": "exhausted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exhausted_1",
+      "pos": "adj",
+      "definition": "extremely tired, with no energy left",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exhausted_1",
+          "sentence": "I was exhausted after the long drive.",
+          "target": "exhausted",
+          "ipa": "/ɪɡˈzɑ.stɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exhausted_2",
+          "sentence": "The exhausted runners lay down on the grass.",
+          "target": "exhausted",
+          "ipa": "/ɪɡˈzɑ.stɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɑ.stɪd/",
+  "ipa_accent": "en-US"
+}

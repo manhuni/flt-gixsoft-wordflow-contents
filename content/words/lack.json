@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lack",
+  "text": "lack",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lack_1",
+      "pos": "n",
+      "definition": "the state of not having something, or not having enough of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lack_1",
+          "sentence": "He lacks confidence.",
+          "target": "lack",
+          "ipa": "/læk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lack_2",
+          "sentence": "The room lacked light and fresh air.",
+          "target": "lack",
+          "ipa": "/læk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/læk/",
+  "ipa_accent": "en-US"
+}

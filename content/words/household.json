@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_household",
+  "text": "household",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_household_1",
+      "pos": "n",
+      "definition": "all the people who live together in one house or apartment, thought of as a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_household_1",
+          "sentence": "In our household, everyone helps with the cooking.",
+          "target": "household",
+          "ipa": "/ˈhaʊsˌhoʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_household_2",
+          "sentence": "Most households in the town have two cars.",
+          "target": "household",
+          "ipa": "/ˈhaʊsˌhoʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhaʊsˌhoʊld/",
+  "ipa_accent": "en-US"
+}

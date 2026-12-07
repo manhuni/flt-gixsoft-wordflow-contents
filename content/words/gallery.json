@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gallery",
+  "text": "gallery",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gallery_1",
+      "pos": "n",
+      "definition": "a room or building where paintings and other works of art are shown to the public",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gallery_1",
+          "sentence": "We spent the afternoon at the art gallery.",
+          "target": "gallery",
+          "ipa": "/ˈɡæl.ə.ɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gallery_2",
+          "sentence": "Her photographs are on show in a small gallery downtown.",
+          "target": "gallery",
+          "ipa": "/ˈɡæl.ə.ɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡæl.ə.ɹi/",
+  "ipa_accent": "en-US"
+}

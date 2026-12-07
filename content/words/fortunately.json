@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fortunately",
+  "text": "fortunately",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fortunately_1",
+      "pos": "adv",
+      "definition": "used to say that something good or lucky has happened, or that something bad did not happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fortunately_1",
+          "sentence": "Fortunately, nobody was hurt.",
+          "target": "Fortunately",
+          "ipa": "/ˈfɔɹ.tʃə.nət.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fortunately_2",
+          "sentence": "I forgot my umbrella, but fortunately it didn't rain.",
+          "target": "fortunately",
+          "ipa": "/ˈfɔɹ.tʃə.nət.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.tʃə.nət.li/",
+  "ipa_accent": "en-US"
+}

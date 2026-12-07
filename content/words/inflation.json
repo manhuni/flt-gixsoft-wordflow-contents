@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_inflation",
+  "text": "inflation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_inflation_1",
+      "pos": "n",
+      "definition": "a general rise in prices over time, which means that the same money buys less",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_inflation_1",
+          "sentence": "Inflation has made food much more expensive this year.",
+          "target": "Inflation",
+          "ipa": "/ɪnˈflɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_inflation_2",
+          "sentence": "The government is trying to bring inflation down.",
+          "target": "inflation",
+          "ipa": "/ɪnˈflɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈflɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

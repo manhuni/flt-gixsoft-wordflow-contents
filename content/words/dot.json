@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dot",
+  "text": "dot",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dot_1",
+      "pos": "n",
+      "definition": "a small round mark or spot",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dot_1",
+          "sentence": "Draw a dot in the middle of the page.",
+          "target": "dot",
+          "ipa": "/dɑt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dot_2",
+          "sentence": "Her dress is white with red dots.",
+          "target": "dot",
+          "ipa": "/dɑt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɑt/",
+  "ipa_accent": "en-US"
+}

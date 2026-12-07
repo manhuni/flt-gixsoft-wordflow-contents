@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_elephant",
+  "text": "elephant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_elephant_1",
+      "pos": "n",
+      "definition": "a very large gray animal from Africa or Asia, with a long nose called a trunk, big ears, and often two long, curved teeth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_elephant_1",
+          "sentence": "We watched a group of elephants drink at the river.",
+          "target": "elephant",
+          "ipa": "/ˈɛl.ə.fənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_elephant_2",
+          "sentence": "The elephant picked up the fruit with its trunk.",
+          "target": "elephant",
+          "ipa": "/ˈɛl.ə.fənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛl.ə.fənt/",
+  "ipa_accent": "en-US"
+}

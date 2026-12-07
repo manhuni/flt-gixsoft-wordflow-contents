@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_farmer",
+  "text": "farmer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_farmer_1",
+      "pos": "n",
+      "definition": "a person who owns or runs a farm, or whose work is growing crops or keeping animals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_farmer_1",
+          "sentence": "My uncle is a farmer.",
+          "target": "farmer",
+          "ipa": "/ˈfɑɹ.mɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_farmer_2",
+          "sentence": "Farmers need rain at this time of year.",
+          "target": "Farmers",
+          "ipa": "/ˈfɑɹ.mɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɑɹ.mɚ/",
+  "ipa_accent": "en-US"
+}

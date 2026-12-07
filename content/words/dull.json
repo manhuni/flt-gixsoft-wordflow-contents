@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dull",
+  "text": "dull",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dull_1",
+      "pos": "adj",
+      "definition": "not interesting or exciting",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dull_1",
+          "sentence": "The pills dulled the pain for a few hours.",
+          "target": "dull",
+          "ipa": "/dʌl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dull_2",
+          "sentence": "Time had dulled her anger.",
+          "target": "dull",
+          "ipa": "/dʌl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʌl/",
+  "ipa_accent": "en-US"
+}

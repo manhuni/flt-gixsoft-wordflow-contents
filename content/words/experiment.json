@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_experiment",
+  "text": "experiment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_experiment_1",
+      "pos": "n",
+      "definition": "a scientific test done to find out something or to show that an idea is true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_experiment_1",
+          "sentence": "The students did an experiment with magnets.",
+          "target": "experiment",
+          "ipa": "/ɪkˈspɛɹ.ə.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_experiment_2",
+          "sentence": "In our experiment, the plants with more water grew faster.",
+          "target": "experiment",
+          "ipa": "/ɪkˈspɛɹ.ə.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɛɹ.ə.mənt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_elbow",
+  "text": "elbow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_elbow_1",
+      "pos": "n",
+      "definition": "the joint in the middle of the arm, where it bends",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_elbow_1",
+          "sentence": "She fell off her bike and hurt her elbow.",
+          "target": "elbow",
+          "ipa": "/ˈɛl.boʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_elbow_2",
+          "sentence": "Please don't put your elbows on the table while we're eating.",
+          "target": "elbow",
+          "ipa": "/ˈɛl.boʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛl.boʊ/",
+  "ipa_accent": "en-US"
+}

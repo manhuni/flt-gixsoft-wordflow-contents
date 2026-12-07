@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hint",
+  "text": "hint",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hint_1",
+      "pos": "n",
+      "definition": "something that you say or do to show what you mean or want, without saying it directly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hint_1",
+          "sentence": "She dropped a few hints about what she wanted for her birthday.",
+          "target": "hint",
+          "ipa": "/hɪnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hint_2",
+          "sentence": "He didn't take the hint and stayed until midnight.",
+          "target": "hint",
+          "ipa": "/hɪnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪnt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_free",
+  "text": "free",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_free_1",
+      "pos": "adj",
+      "definition": "costing nothing; not needing to be paid for",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_free_1",
+          "sentence": "The prisoners were freed after ten years.",
+          "target": "free",
+          "ipa": "/fɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_free_2",
+          "sentence": "They freed the birds from the cage.",
+          "target": "free",
+          "ipa": "/fɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹi/",
+  "ipa_accent": "en-US"
+}

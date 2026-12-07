@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_implication",
+  "text": "implication",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_implication_1",
+      "pos": "n",
+      "definition": "an effect that an action or decision may have later",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_implication_1",
+          "sentence": "The new law will have serious implications for small businesses.",
+          "target": "implication",
+          "ipa": "/ˌɪm.pləˈkɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_implication_2",
+          "sentence": "We need to think about the implications of this decision.",
+          "target": "implication",
+          "ipa": "/ˌɪm.pləˈkɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪm.pləˈkɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

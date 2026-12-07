@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_engage",
+  "text": "engage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_engage_1",
+      "pos": "v",
+      "definition": "take part in an activity, or make someone take part in it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_engage_1",
+          "sentence": "Young people engage in a lot of sports at this school.",
+          "target": "engage",
+          "ipa": "/ɪnˈɡɛɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_engage_2",
+          "sentence": "He refused to engage in the argument.",
+          "target": "engage",
+          "ipa": "/ɪnˈɡɛɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈɡɛɪdʒ/",
+  "ipa_accent": "en-US"
+}

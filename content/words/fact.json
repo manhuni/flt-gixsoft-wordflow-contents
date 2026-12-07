@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fact",
+  "text": "fact",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fact_1",
+      "pos": "n",
+      "definition": "something that is known to be true or to have happened",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fact_1",
+          "sentence": "I can't remember all the facts.",
+          "target": "fact",
+          "ipa": "/fækt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fact_2",
+          "sentence": "Let's look at the facts before we decide.",
+          "target": "fact",
+          "ipa": "/fækt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fækt/",
+  "ipa_accent": "en-US"
+}

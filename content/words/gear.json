@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gear",
+  "text": "gear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gear_1",
+      "pos": "n",
+      "definition": "one of the settings in a car, on a bicycle, or in another machine that change how fast it moves and how much force it has",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gear_1",
+          "sentence": "Put the car in first gear and slowly let go of the brake.",
+          "target": "gear",
+          "ipa": "/ɡɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gear_2",
+          "sentence": "She changed gear and drove up the hill.",
+          "target": "gear",
+          "ipa": "/ɡɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɪɹ/",
+  "ipa_accent": "en-US"
+}

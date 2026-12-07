@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fake",
+  "text": "fake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fake_1",
+      "pos": "adj",
+      "definition": "made to look like something real in order to trick people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fake_1",
+          "sentence": "The painting turned out to be a fake.",
+          "target": "fake",
+          "ipa": "/fɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fake_2",
+          "sentence": "That watch is a cheap fake.",
+          "target": "fake",
+          "ipa": "/fɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɪk/",
+  "ipa_accent": "en-US"
+}

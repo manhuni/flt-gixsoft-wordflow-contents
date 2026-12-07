@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enough",
+  "text": "enough",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enough_1",
+      "pos": "adv",
+      "definition": "as much as is needed, or to the degree that is needed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enough_1",
+          "sentence": "Is there enough for everyone?",
+          "target": "enough",
+          "ipa": "/əˈnʌf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enough_2",
+          "sentence": "I've had enough of this noise.",
+          "target": "enough",
+          "ipa": "/əˈnʌf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈnʌf/",
+  "ipa_accent": "en-US"
+}

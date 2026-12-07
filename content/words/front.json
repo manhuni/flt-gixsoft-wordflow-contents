@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_front",
+  "text": "front",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_front_1",
+      "pos": "adj",
+      "definition": "in the part of something that faces forward or that people usually see first",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_front_1",
+          "sentence": "The front of the house is painted white.",
+          "target": "front",
+          "ipa": "/fɹʌnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_front_2",
+          "sentence": "Write your name on the front of the envelope.",
+          "target": "front",
+          "ipa": "/fɹʌnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹʌnt/",
+  "ipa_accent": "en-US"
+}

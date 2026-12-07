@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_however",
+  "text": "however",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_however_1",
+      "pos": "adv",
+      "definition": "used to add a statement that goes against or limits what has just been said",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_however_1",
+          "sentence": "The car is old. However, it still runs well.",
+          "target": "However",
+          "ipa": "/haʊˈɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_however_2",
+          "sentence": "Sam wanted to come; however, he had to work.",
+          "target": "however",
+          "ipa": "/haʊˈɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/haʊˈɛv.ɚ/",
+  "ipa_accent": "en-US"
+}

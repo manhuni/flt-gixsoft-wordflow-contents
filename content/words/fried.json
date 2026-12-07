@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fried",
+  "text": "fried",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fried_1",
+      "pos": "adj",
+      "definition": "cooked in hot oil or fat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fried_1",
+          "sentence": "I had a fried egg on toast.",
+          "target": "fried",
+          "ipa": "/fɹaɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fried_2",
+          "sentence": "We ordered fried chicken and salad.",
+          "target": "fried",
+          "ipa": "/fɹaɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹaɪd/",
+  "ipa_accent": "en-US"
+}

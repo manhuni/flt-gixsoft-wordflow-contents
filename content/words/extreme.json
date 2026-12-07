@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_extreme",
+  "text": "extreme",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_extreme_1",
+      "pos": "adj",
+      "definition": "very great in degree; much more than usual",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_extreme_1",
+          "sentence": "Many people live in extreme poverty.",
+          "target": "extreme",
+          "ipa": "/ɪkˈstɹim/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_extreme_2",
+          "sentence": "Take extreme care when you use this knife.",
+          "target": "extreme",
+          "ipa": "/ɪkˈstɹim/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈstɹim/",
+  "ipa_accent": "en-US"
+}

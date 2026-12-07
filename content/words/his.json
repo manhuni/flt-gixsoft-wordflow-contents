@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_his",
+  "text": "his",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_his_1",
+      "pos": "det",
+      "definition": "belonging to or connected with a man, boy, or male animal already mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_his_1",
+          "sentence": "This bag is his, not mine.",
+          "target": "his",
+          "ipa": "/hɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_his_2",
+          "sentence": "Is this jacket yours or his?",
+          "target": "his",
+          "ipa": "/hɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪz/",
+  "ipa_accent": "en-US"
+}

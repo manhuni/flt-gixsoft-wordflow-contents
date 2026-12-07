@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_except",
+  "text": "except",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_except_1",
+      "pos": "prep",
+      "definition": "not including someone or something; other than",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_except_1",
+          "sentence": "The store is open every day except Sunday.",
+          "target": "except",
+          "ipa": "/ɪkˈsɛpt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_except_2",
+          "sentence": "Everyone came to the party except Tom.",
+          "target": "except",
+          "ipa": "/ɪkˈsɛpt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsɛpt/",
+  "ipa_accent": "en-US"
+}

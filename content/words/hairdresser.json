@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hairdresser",
+  "text": "hairdresser",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hairdresser_1",
+      "pos": "n",
+      "definition": "a person whose job is to cut, wash, and shape people's hair",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hairdresser_1",
+          "sentence": "My sister is a hairdresser.",
+          "target": "hairdresser",
+          "ipa": "/ˈhɛɹˌdɹɛs.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hairdresser_2",
+          "sentence": "I asked the hairdresser to cut it a little shorter.",
+          "target": "hairdresser",
+          "ipa": "/ˈhɛɹˌdɹɛs.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛɹˌdɹɛs.ɚ/",
+  "ipa_accent": "en-US"
+}

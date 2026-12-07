@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drum",
+  "text": "drum",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drum_1",
+      "pos": "n",
+      "definition": "a musical instrument made of a round frame with skin or plastic stretched tightly over it, which you hit with sticks or with your hands",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drum_1",
+          "sentence": "He drummed his fingers on the table while he waited.",
+          "target": "drum",
+          "ipa": "/dɹʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drum_2",
+          "sentence": "The children were drumming on the pots with spoons.",
+          "target": "drum",
+          "ipa": "/dɹʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹʌm/",
+  "ipa_accent": "en-US"
+}

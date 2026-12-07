@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flaw",
+  "text": "flaw",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flaw_1",
+      "pos": "n",
+      "definition": "a fault in a plan, an argument, or a system that makes it fail or work less well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flaw_1",
+          "sentence": "There is a serious flaw in your argument.",
+          "target": "flaw",
+          "ipa": "/flɔ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flaw_2",
+          "sentence": "Engineers found a flaw in the design of the bridge.",
+          "target": "flaw",
+          "ipa": "/flɔ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flɔ/",
+  "ipa_accent": "en-US"
+}

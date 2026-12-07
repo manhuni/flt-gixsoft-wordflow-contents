@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_guidance",
+  "text": "guidance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_guidance_1",
+      "pos": "n",
+      "definition": "help and advice about what to do or how to do something, from someone who knows more than you or from an official organization",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_guidance_1",
+          "sentence": "Her teacher gave her guidance on choosing a university.",
+          "target": "guidance",
+          "ipa": "/ˈɡaɪ.dəns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_guidance_2",
+          "sentence": "New workers need a lot of guidance in their first few weeks.",
+          "target": "guidance",
+          "ipa": "/ˈɡaɪ.dəns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡaɪ.dəns/",
+  "ipa_accent": "en-US"
+}

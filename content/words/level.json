@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_level",
+  "text": "level",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_level_1",
+      "pos": "adj",
+      "definition": "flat, with no part higher than another part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_level_1",
+          "sentence": "They leveled the ground before building the house.",
+          "target": "level",
+          "ipa": "/ˈlɛv.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_level_2",
+          "sentence": "Level the sand with a board.",
+          "target": "Level",
+          "ipa": "/ˈlɛv.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛv.əl/",
+  "ipa_accent": "en-US"
+}

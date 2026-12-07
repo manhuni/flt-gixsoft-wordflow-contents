@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_film",
+  "text": "film",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_film_1",
+      "pos": "n",
+      "definition": "a story or an event recorded as moving pictures and shown at a theater or on television",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_film_1",
+          "sentence": "He filmed the whole wedding on his phone.",
+          "target": "film",
+          "ipa": "/fɪlm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_film_2",
+          "sentence": "Please don't film me!",
+          "target": "film",
+          "ipa": "/fɪlm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪlm/",
+  "ipa_accent": "en-US"
+}

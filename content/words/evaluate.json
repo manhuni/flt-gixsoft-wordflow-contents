@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_evaluate",
+  "text": "evaluate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_evaluate_1",
+      "pos": "v",
+      "definition": "judge how good, useful, or successful something is after thinking about it carefully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_evaluate_1",
+          "sentence": "Teachers evaluate each student's progress at the end of the year.",
+          "target": "evaluate",
+          "ipa": "/ɪˈvæl.ju.ɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_evaluate_2",
+          "sentence": "The study will evaluate how well the new treatment works.",
+          "target": "evaluate",
+          "ipa": "/ɪˈvæl.ju.ɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈvæl.ju.ɛɪt/",
+  "ipa_accent": "en-US"
+}

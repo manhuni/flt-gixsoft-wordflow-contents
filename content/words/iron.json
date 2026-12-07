@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_iron",
+  "text": "iron",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_iron_1",
+      "pos": "n",
+      "definition": "a hard, strong, gray metal used to make steel and many other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_iron_1",
+          "sentence": "The gate is made of iron.",
+          "target": "iron",
+          "ipa": "/ˈaɪ.ɚn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_iron_2",
+          "sentence": "The old pans were made of heavy iron.",
+          "target": "iron",
+          "ipa": "/ˈaɪ.ɚn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈaɪ.ɚn/",
+  "ipa_accent": "en-US"
+}

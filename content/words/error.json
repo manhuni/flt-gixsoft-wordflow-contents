@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_error",
+  "text": "error",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_error_1",
+      "pos": "n",
+      "definition": "a mistake, especially one that causes problems or makes a result wrong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_error_1",
+          "sentence": "There are several spelling errors in this letter.",
+          "target": "error",
+          "ipa": "/ˈɛɹ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_error_2",
+          "sentence": "I made an error in my calculations.",
+          "target": "error",
+          "ipa": "/ˈɛɹ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛɹ.ɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fund",
+  "text": "fund",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fund_1",
+      "pos": "n",
+      "definition": "an amount of money that is saved or collected for a particular purpose",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fund_1",
+          "sentence": "The new library was funded by the city.",
+          "target": "fund",
+          "ipa": "/fʌnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fund_2",
+          "sentence": "A local business has agreed to fund the trip.",
+          "target": "fund",
+          "ipa": "/fʌnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fʌnd/",
+  "ipa_accent": "en-US"
+}

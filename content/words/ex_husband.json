@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ex_husband",
+  "text": "ex-husband",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ex_husband_1",
+      "pos": "n",
+      "definition": "a man who was married to someone in the past but is now divorced from them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ex_husband_1",
+          "sentence": "Her ex-husband still lives in the same town.",
+          "target": "ex-husband",
+          "ipa": "/ˌɛksˈhʌz.bənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ex_husband_2",
+          "sentence": "She shares the care of the children with her ex-husband.",
+          "target": "ex-husband",
+          "ipa": "/ˌɛksˈhʌz.bənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛksˈhʌz.bənd/",
+  "ipa_accent": "en-US"
+}

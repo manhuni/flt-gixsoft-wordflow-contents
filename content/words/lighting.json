@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lighting",
+  "text": "lighting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lighting_1",
+      "pos": "n",
+      "definition": "the lights in a place, or the kind of light that they give",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lighting_1",
+          "sentence": "The lighting in the kitchen is too dim for cooking.",
+          "target": "lighting",
+          "ipa": "/ˈlaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lighting_2",
+          "sentence": "Soft lighting makes the restaurant feel warm.",
+          "target": "lighting",
+          "ipa": "/ˈlaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlaɪ.tɪŋ/",
+  "ipa_accent": "en-US"
+}

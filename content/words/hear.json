@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hear",
+  "text": "hear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hear_1",
+      "pos": "v",
+      "definition": "notice a sound with your ears",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hear_1",
+          "sentence": "Can you hear me at the back?",
+          "target": "hear",
+          "ipa": "/hɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hear_2",
+          "sentence": "I heard a strange noise downstairs.",
+          "target": "hear",
+          "ipa": "/hɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪɹ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drug",
+  "text": "drug",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drug_1",
+      "pos": "n",
+      "definition": "a substance used as a medicine to treat an illness or to stop pain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drug_1",
+          "sentence": "The kidnappers had drugged him and tied him up.",
+          "target": "drug",
+          "ipa": "/dɹʌɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drug_2",
+          "sentence": "The vet drugged the bear before moving it.",
+          "target": "drug",
+          "ipa": "/dɹʌɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹʌɡ/",
+  "ipa_accent": "en-US"
+}

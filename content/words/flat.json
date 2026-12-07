@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flat",
+  "text": "flat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flat_1",
+      "pos": "adj",
+      "definition": "level and smooth, without high or low parts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flat_1",
+          "sentence": "They rent a small flat near the station.",
+          "target": "flat",
+          "ipa": "/flæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flat_2",
+          "sentence": "She shares a flat with two friends from college.",
+          "target": "flat",
+          "ipa": "/flæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flæt/",
+  "ipa_accent": "en-US"
+}

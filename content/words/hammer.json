@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hammer",
+  "text": "hammer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hammer_1",
+      "pos": "n",
+      "definition": "a tool with a heavy metal head on a handle, used for hitting nails into wood or for breaking things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hammer_1",
+          "sentence": "He hammered a nail into the wall to hang the picture.",
+          "target": "hammer",
+          "ipa": "/ˈhæm.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hammer_2",
+          "sentence": "Can you hammer that board down? It's loose.",
+          "target": "hammer",
+          "ipa": "/ˈhæm.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhæm.ɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_horror",
+  "text": "horror",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_horror_1",
+      "pos": "n",
+      "definition": "a strong feeling of fear and shock at something very unpleasant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_horror_1",
+          "sentence": "She watched in horror as the car hit the wall.",
+          "target": "horror",
+          "ipa": "/ˈhɔɹ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_horror_2",
+          "sentence": "He screamed in horror when he saw the snake.",
+          "target": "horror",
+          "ipa": "/ˈhɔɹ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɔɹ.ɚ/",
+  "ipa_accent": "en-US"
+}

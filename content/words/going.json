@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_going",
+  "text": "going",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_going_1",
+      "pos": "n",
+      "definition": "how easy or difficult it is to make progress, travel, or do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_going_1",
+          "sentence": "The going was slow because of the deep snow.",
+          "target": "going",
+          "ipa": "/ˈɡoʊ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_going_2",
+          "sentence": "The first part of the climb was easy going.",
+          "target": "going",
+          "ipa": "/ˈɡoʊ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡoʊ.ɪŋ/",
+  "ipa_accent": "en-US"
+}

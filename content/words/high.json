@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_high",
+  "text": "high",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_high_1",
+      "pos": "adj",
+      "definition": "having a large distance from the bottom to the top, or measuring a particular distance from bottom to top",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_high_1",
+          "sentence": "Prices reached a new high last month.",
+          "target": "high",
+          "ipa": "/haɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_high_2",
+          "sentence": "The number of visitors is at an all-time high.",
+          "target": "high",
+          "ipa": "/haɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/haɪ/",
+  "ipa_accent": "en-US"
+}

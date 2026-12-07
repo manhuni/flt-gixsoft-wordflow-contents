@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hmm",
+  "text": "hmm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hmm_1",
+      "pos": "interj",
+      "definition": "used when you are thinking about something or deciding what to say",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hmm_1",
+          "sentence": "Hmm, let me think about that.",
+          "target": "Hmm",
+          "ipa": "/əm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hmm_2",
+          "sentence": "\"Where should we eat?\" \"Hmm, how about the place on the corner?\"",
+          "target": "Hmm",
+          "ipa": "/əm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əm/",
+  "ipa_accent": "en-US"
+}

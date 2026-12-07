@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_guarantee",
+  "text": "guarantee",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_guarantee_1",
+      "pos": "n",
+      "definition": "a firm promise that something will happen or that something is true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_guarantee_1",
+          "sentence": "I guarantee that you'll love it.",
+          "target": "guarantee",
+          "ipa": "/ˌɡɛɹ.ənˈti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_guarantee_2",
+          "sentence": "We guarantee delivery within three days.",
+          "target": "guarantee",
+          "ipa": "/ˌɡɛɹ.ənˈti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɡɛɹ.ənˈti/",
+  "ipa_accent": "en-US"
+}

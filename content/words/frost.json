@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_frost",
+  "text": "frost",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_frost_1",
+      "pos": "n",
+      "definition": "a thin white layer of ice that forms on things outside when the air is very cold, especially at night",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_frost_1",
+          "sentence": "There was frost on the car windows this morning.",
+          "target": "frost",
+          "ipa": "/fɹɔst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_frost_2",
+          "sentence": "The grass was white with frost.",
+          "target": "frost",
+          "ipa": "/fɹɔst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹɔst/",
+  "ipa_accent": "en-US"
+}

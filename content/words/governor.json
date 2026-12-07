@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_governor",
+  "text": "governor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_governor_1",
+      "pos": "n",
+      "definition": "the elected leader of a state in the US, or of a similar part of some other countries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_governor_1",
+          "sentence": "The governor visited the town after the flood.",
+          "target": "governor",
+          "ipa": "/ˈɡʌv.ɚ.nɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_governor_2",
+          "sentence": "She plans to run for governor next year.",
+          "target": "governor",
+          "ipa": "/ˈɡʌv.ɚ.nɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡʌv.ɚ.nɚ/",
+  "ipa_accent": "en-US"
+}

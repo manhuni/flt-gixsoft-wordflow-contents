@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jewel",
+  "text": "jewel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jewel_1",
+      "pos": "n",
+      "definition": "a valuable stone, such as a diamond, that has been cut and polished, or a piece of jewelry that has such stones in it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jewel_1",
+          "sentence": "The crown was covered in jewels.",
+          "target": "jewel",
+          "ipa": "/ˈdʒu.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jewel_2",
+          "sentence": "She wore a ring with a single green jewel.",
+          "target": "jewel",
+          "ipa": "/ˈdʒu.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒu.əl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_industrial",
+  "text": "industrial",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_industrial_1",
+      "pos": "adj",
+      "definition": "connected with industry, or used in industry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_industrial_1",
+          "sentence": "The river was full of industrial waste.",
+          "target": "industrial",
+          "ipa": "/ɪnˈdʌs.tɹi.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_industrial_2",
+          "sentence": "The company makes industrial machines.",
+          "target": "industrial",
+          "ipa": "/ɪnˈdʌs.tɹi.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈdʌs.tɹi.əl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_email",
+  "text": "email",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_email_1",
+      "pos": "n",
+      "definition": "a way of sending written messages from one computer or phone to another through the internet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_email_1",
+          "sentence": "I'll email you the details tonight.",
+          "target": "email",
+          "ipa": "/ˈi.mɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_email_2",
+          "sentence": "Can you email me when you get home?",
+          "target": "email",
+          "ipa": "/ˈi.mɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.mɛɪl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_equality",
+  "text": "equality",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_equality_1",
+      "pos": "n",
+      "definition": "a situation in which people have the same rights, chances, and treatment, whatever their sex, race, religion, and so on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_equality_1",
+          "sentence": "They fought for equality between women and men.",
+          "target": "equality",
+          "ipa": "/iˈkwɑl.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_equality_2",
+          "sentence": "The new law promotes equality in the workplace.",
+          "target": "equality",
+          "ipa": "/iˈkwɑl.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/iˈkwɑl.ə.ti/",
+  "ipa_accent": "en-US"
+}

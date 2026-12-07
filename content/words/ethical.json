@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ethical",
+  "text": "ethical",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ethical_1",
+      "pos": "adj",
+      "definition": "connected with ideas about what is right and wrong in how people behave",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ethical_1",
+          "sentence": "Doctors often face difficult ethical questions.",
+          "target": "ethical",
+          "ipa": "/ˈɛθ.ɪ.kəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ethical_2",
+          "sentence": "The new technology raises serious ethical problems.",
+          "target": "ethical",
+          "ipa": "/ˈɛθ.ɪ.kəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛθ.ɪ.kəl/",
+  "ipa_accent": "en-US"
+}

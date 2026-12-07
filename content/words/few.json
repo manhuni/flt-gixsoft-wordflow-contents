@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_few",
+  "text": "few",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_few_1",
+      "pos": "det",
+      "definition": "used before a plural noun to mean not many, fewer than expected or wanted",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_few_1",
+          "sentence": "Many applied, but few were chosen.",
+          "target": "few",
+          "ipa": "/fju/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_few_2",
+          "sentence": "Few of the guests stayed until the end.",
+          "target": "Few",
+          "ipa": "/fju/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fju/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_largely",
+  "text": "largely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_largely_1",
+      "pos": "adv",
+      "definition": "mostly, but not completely",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_largely_1",
+          "sentence": "The house was largely empty when we moved in.",
+          "target": "largely",
+          "ipa": "/ˈlɑɹdʒ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_largely_2",
+          "sentence": "Her success was largely due to hard work.",
+          "target": "largely",
+          "ipa": "/ˈlɑɹdʒ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɑɹdʒ.li/",
+  "ipa_accent": "en-US"
+}

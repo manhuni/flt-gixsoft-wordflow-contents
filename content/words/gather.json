@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gather",
+  "text": "gather",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gather_1",
+      "pos": "v",
+      "definition": "come together in one place as a group, or bring people together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gather_1",
+          "sentence": "A crowd gathered outside the station.",
+          "target": "gather",
+          "ipa": "/ˈɡæð.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gather_2",
+          "sentence": "We gathered around the fire to keep warm.",
+          "target": "gather",
+          "ipa": "/ˈɡæð.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡæð.ɚ/",
+  "ipa_accent": "en-US"
+}

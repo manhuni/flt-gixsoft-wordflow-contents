@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_growth",
+  "text": "growth",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_growth_1",
+      "pos": "n",
+      "definition": "the process of a person, animal, or plant becoming bigger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_growth_1",
+          "sentence": "Good food is important for a child's growth.",
+          "target": "growth",
+          "ipa": "/ɡɹoʊθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_growth_2",
+          "sentence": "Plants need light and water for growth.",
+          "target": "growth",
+          "ipa": "/ɡɹoʊθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹoʊθ/",
+  "ipa_accent": "en-US"
+}

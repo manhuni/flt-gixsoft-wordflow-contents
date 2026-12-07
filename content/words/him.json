@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_him",
+  "text": "him",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_him_1",
+      "pos": "pron",
+      "definition": "used as the object of a verb or preposition to refer to a man, boy, or male animal already mentioned or clear from context",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_him_1",
+          "sentence": "I saw him at the store yesterday.",
+          "target": "him",
+          "ipa": "/hɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_him_2",
+          "sentence": "Can you give him this message?",
+          "target": "him",
+          "ipa": "/hɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪm/",
+  "ipa_accent": "en-US"
+}

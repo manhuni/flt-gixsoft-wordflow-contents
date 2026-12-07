@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_explosion",
+  "text": "explosion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_explosion_1",
+      "pos": "n",
+      "definition": "a sudden, violent burst of energy, for example from a bomb, that makes a loud noise and causes damage",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_explosion_1",
+          "sentence": "The explosion broke windows all along the street.",
+          "target": "explosion",
+          "ipa": "/ɪkˈsploʊ.ʒən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_explosion_2",
+          "sentence": "Several people were hurt in a gas explosion at the factory.",
+          "target": "explosion",
+          "ipa": "/ɪkˈsploʊ.ʒən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsploʊ.ʒən/",
+  "ipa_accent": "en-US"
+}

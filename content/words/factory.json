@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_factory",
+  "text": "factory",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_factory_1",
+      "pos": "n",
+      "definition": "a building or group of buildings where goods are made in large numbers, mainly by machines",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_factory_1",
+          "sentence": "She works in a car factory.",
+          "target": "factory",
+          "ipa": "/ˈfæk.tɚ.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_factory_2",
+          "sentence": "The factory closed, and hundreds of people lost their jobs.",
+          "target": "factory",
+          "ipa": "/ˈfæk.tɚ.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfæk.tɚ.i/",
+  "ipa_accent": "en-US"
+}

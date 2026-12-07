@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_generally",
+  "text": "generally",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_generally_1",
+      "pos": "adv",
+      "definition": "usually, or in most cases",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_generally_1",
+          "sentence": "I generally get up at seven.",
+          "target": "generally",
+          "ipa": "/ˈdʒɛn.əɹ.ə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_generally_2",
+          "sentence": "Children generally like sweet food.",
+          "target": "generally",
+          "ipa": "/ˈdʒɛn.əɹ.ə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɛn.əɹ.ə.li/",
+  "ipa_accent": "en-US"
+}

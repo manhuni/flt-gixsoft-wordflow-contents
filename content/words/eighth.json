@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_eighth",
+  "text": "eighth",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_eighth_1",
+      "pos": "n",
+      "definition": "one of eight equal parts of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_eighth_1",
+          "sentence": "The office is on the eighth floor.",
+          "target": "eighth",
+          "ipa": "/ɛɪtθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_eighth_2",
+          "sentence": "Today is their eighth wedding anniversary.",
+          "target": "eighth",
+          "ipa": "/ɛɪtθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛɪtθ/",
+  "ipa_accent": "en-US"
+}

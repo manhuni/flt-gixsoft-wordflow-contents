@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_else",
+  "text": "else",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_else_1",
+      "pos": "adv",
+      "definition": "used after words such as **someone**, **nothing**, **where**, and **who** to mean *other*, *different*, or *more*",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_else_1",
+          "sentence": "Would you like anything else?",
+          "target": "else",
+          "ipa": "/ɛls/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_else_2",
+          "sentence": "Who else is coming to the party?",
+          "target": "else",
+          "ipa": "/ɛls/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛls/",
+  "ipa_accent": "en-US"
+}

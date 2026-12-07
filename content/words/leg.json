@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_leg",
+  "text": "leg",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_leg_1",
+      "pos": "n",
+      "definition": "one of the long parts of the body that people and animals use for standing and walking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_leg_1",
+          "sentence": "She broke her leg skiing.",
+          "target": "leg",
+          "ipa": "/lɛɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_leg_2",
+          "sentence": "Dogs have four legs.",
+          "target": "leg",
+          "ipa": "/lɛɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɛɡ/",
+  "ipa_accent": "en-US"
+}

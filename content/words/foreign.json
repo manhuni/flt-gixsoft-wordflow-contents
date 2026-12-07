@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_foreign",
+  "text": "foreign",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_foreign_1",
+      "pos": "adj",
+      "definition": "from, in, or belonging to a country that is not your own",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_foreign_1",
+          "sentence": "She speaks three foreign languages.",
+          "target": "foreign",
+          "ipa": "/ˈfɔɹ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_foreign_2",
+          "sentence": "Many foreign students study at the university.",
+          "target": "foreign",
+          "ipa": "/ˈfɔɹ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.ən/",
+  "ipa_accent": "en-US"
+}

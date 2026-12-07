@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dust",
+  "text": "dust",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dust_1",
+      "pos": "n",
+      "definition": "very small, dry pieces of dirt that collect on surfaces inside buildings or float in the air",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dust_1",
+          "sentence": "I dusted the shelves before the guests arrived.",
+          "target": "dust",
+          "ipa": "/dʌst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dust_2",
+          "sentence": "I spent the morning dusting and vacuuming.",
+          "target": "dust",
+          "ipa": "/dʌst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʌst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lamb",
+  "text": "lamb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lamb_1",
+      "pos": "n",
+      "definition": "a young sheep",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lamb_1",
+          "sentence": "The lambs were playing in the field.",
+          "target": "lamb",
+          "ipa": "/læm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lamb_2",
+          "sentence": "The sheep had twin lambs this spring.",
+          "target": "lamb",
+          "ipa": "/læm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/læm/",
+  "ipa_accent": "en-US"
+}

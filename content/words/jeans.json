@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jeans",
+  "text": "jeans",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jeans_1",
+      "pos": "n",
+      "definition": "pants made of strong cotton cloth, usually blue, worn in informal situations",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jeans_1",
+          "sentence": "She was wearing jeans and a T-shirt.",
+          "target": "jeans",
+          "ipa": "/dʒinz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jeans_2",
+          "sentence": "These jeans are too long for me.",
+          "target": "jeans",
+          "ipa": "/dʒinz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒinz/",
+  "ipa_accent": "en-US"
+}

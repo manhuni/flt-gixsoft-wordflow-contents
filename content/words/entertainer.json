@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_entertainer",
+  "text": "entertainer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_entertainer_1",
+      "pos": "n",
+      "definition": "a person whose job is to entertain people, for example by singing, dancing, or telling jokes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_entertainer_1",
+          "sentence": "My uncle worked as an entertainer on ships.",
+          "target": "entertainer",
+          "ipa": "/ˌɛn.tɚˈtɛɪ.nɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_entertainer_2",
+          "sentence": "She's a natural entertainer who loves an audience.",
+          "target": "entertainer",
+          "ipa": "/ˌɛn.tɚˈtɛɪ.nɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛn.tɚˈtɛɪ.nɚ/",
+  "ipa_accent": "en-US"
+}

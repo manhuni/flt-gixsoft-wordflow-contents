@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_domestic",
+  "text": "domestic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_domestic_1",
+      "pos": "adj",
+      "definition": "happening or produced inside one country, not between countries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_domestic_1",
+          "sentence": "Domestic flights leave from the other terminal.",
+          "target": "Domestic",
+          "ipa": "/dəˈmɛs.tɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_domestic_2",
+          "sentence": "The government wants to support domestic industry.",
+          "target": "domestic",
+          "ipa": "/dəˈmɛs.tɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəˈmɛs.tɪk/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_important",
+  "text": "important",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_important_1",
+      "pos": "adj",
+      "definition": "having a big effect, or needing a lot of attention",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_important_1",
+          "sentence": "It's important to drink enough water.",
+          "target": "important",
+          "ipa": "/ɪmˈpɔɹ.tənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_important_2",
+          "sentence": "This is a very important decision.",
+          "target": "important",
+          "ipa": "/ɪmˈpɔɹ.tənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɔɹ.tənt/",
+  "ipa_accent": "en-US"
+}

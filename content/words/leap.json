@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_leap",
+  "text": "leap",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_leap_1",
+      "pos": "v",
+      "definition": "jump high or a long way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_leap_1",
+          "sentence": "The cat leaped onto the table.",
+          "target": "leap",
+          "ipa": "/lip/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_leap_2",
+          "sentence": "He leaped over the stream and kept running.",
+          "target": "leap",
+          "ipa": "/lip/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lip/",
+  "ipa_accent": "en-US"
+}

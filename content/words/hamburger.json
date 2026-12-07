@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hamburger",
+  "text": "hamburger",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hamburger_1",
+      "pos": "n",
+      "definition": "a flat, round piece of cooked meat, usually beef that has been cut up very finely by a machine, served inside a round piece of bread",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hamburger_1",
+          "sentence": "I'll have a hamburger and fries, please.",
+          "target": "hamburger",
+          "ipa": "/ˈhæm.bɝ.ɡɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hamburger_2",
+          "sentence": "We cooked hamburgers in the backyard on Saturday.",
+          "target": "hamburger",
+          "ipa": "/ˈhæm.bɝ.ɡɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhæm.bɝ.ɡɚ/",
+  "ipa_accent": "en-US"
+}

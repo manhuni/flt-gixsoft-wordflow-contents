@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_en",
+  "text": "en-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_en_1",
+      "pos": "prefix",
+      "definition": "added to an adjective or noun to make a verb meaning make someone or something have that quality",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_en_1",
+          "sentence": "Can you enlarge the photo for me?",
+          "target": "Can",
+          "ipa": "/ɛn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_en_2",
+          "sentence": "Reading can enrich your life.",
+          "target": "Reading",
+          "ipa": "/ɛn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛn/",
+  "ipa_accent": "en-US"
+}

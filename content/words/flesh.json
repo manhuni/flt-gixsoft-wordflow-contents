@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flesh",
+  "text": "flesh",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flesh_1",
+      "pos": "n",
+      "definition": "the soft part of the body of a person or an animal, between the skin and the bones",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flesh_1",
+          "sentence": "The thorn went deep into the flesh of his thumb.",
+          "target": "flesh",
+          "ipa": "/flɛʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flesh_2",
+          "sentence": "The cut was not deep; it only went through the skin and into the flesh.",
+          "target": "flesh",
+          "ipa": "/flɛʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flɛʃ/",
+  "ipa_accent": "en-US"
+}

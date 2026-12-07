@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_kill",
+  "text": "kill",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_kill_1",
+      "pos": "v",
+      "definition": "make a person, an animal, or a plant die",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_kill_1",
+          "sentence": "The storm killed several people.",
+          "target": "kill",
+          "ipa": "/kɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_kill_2",
+          "sentence": "Too much water can kill a plant.",
+          "target": "kill",
+          "ipa": "/kɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɪl/",
+  "ipa_accent": "en-US"
+}

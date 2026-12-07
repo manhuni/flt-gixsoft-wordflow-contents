@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_forehead",
+  "text": "forehead",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_forehead_1",
+      "pos": "n",
+      "definition": "the part of the face above the eyes and below the hair",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_forehead_1",
+          "sentence": "She wiped the sweat from her forehead.",
+          "target": "forehead",
+          "ipa": "/ˈfɔɹ.hɛd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_forehead_2",
+          "sentence": "He kissed the baby on the forehead.",
+          "target": "forehead",
+          "ipa": "/ˈfɔɹ.hɛd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.hɛd/",
+  "ipa_accent": "en-US"
+}

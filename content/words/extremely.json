@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_extremely",
+  "text": "extremely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_extremely_1",
+      "pos": "adv",
+      "definition": "to a very high degree",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_extremely_1",
+          "sentence": "The test was extremely difficult.",
+          "target": "extremely",
+          "ipa": "/ɪkˈstɹim.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_extremely_2",
+          "sentence": "I'm extremely sorry about the mistake.",
+          "target": "extremely",
+          "ipa": "/ɪkˈstɹim.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈstɹim.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_laptop",
+  "text": "laptop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_laptop_1",
+      "pos": "n",
+      "definition": "a small computer that you can carry, with a screen that folds down over the keyboard",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_laptop_1",
+          "sentence": "I do most of my work on my laptop.",
+          "target": "laptop",
+          "ipa": "/ˈlæp.tɑp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_laptop_2",
+          "sentence": "Don't forget to charge your laptop before the trip.",
+          "target": "laptop",
+          "ipa": "/ˈlæp.tɑp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlæp.tɑp/",
+  "ipa_accent": "en-US"
+}

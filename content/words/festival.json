@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_festival",
+  "text": "festival",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_festival_1",
+      "pos": "n",
+      "definition": "a set of events such as concerts or films, held in one place over a few days",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_festival_1",
+          "sentence": "We went to a music festival last summer.",
+          "target": "festival",
+          "ipa": "/ˈfɛs.tə.vəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_festival_2",
+          "sentence": "The film festival takes place every spring.",
+          "target": "festival",
+          "ipa": "/ˈfɛs.tə.vəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɛs.tə.vəl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_firework",
+  "text": "firework",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_firework_1",
+      "pos": "n",
+      "definition": "an object that burns or explodes with bright colors, and often a loud noise, when you light it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_firework_1",
+          "sentence": "Children should never play with fireworks.",
+          "target": "firework",
+          "ipa": "/ˈfaɪ.ɚ.wɝk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_firework_2",
+          "sentence": "He lit the firework and stepped back quickly.",
+          "target": "firework",
+          "ipa": "/ˈfaɪ.ɚ.wɝk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.ɚ.wɝk/",
+  "ipa_accent": "en-US"
+}

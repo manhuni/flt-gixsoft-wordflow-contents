@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_into",
+  "text": "into",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_into_1",
+      "pos": "prep",
+      "definition": "moving from outside to the inside of a place, space, or container",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_into_1",
+          "sentence": "She walked into the room.",
+          "target": "into",
+          "ipa": "/ˈɪntu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_into_2",
+          "sentence": "Pour the milk into the bowl.",
+          "target": "into",
+          "ipa": "/ˈɪntu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪntu/",
+  "ipa_accent": "en-US"
+}

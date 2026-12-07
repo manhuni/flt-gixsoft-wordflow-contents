@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lightning",
+  "text": "lightning",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lightning_1",
+      "pos": "n",
+      "definition": "the bright flashes of light that appear in the sky during a storm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lightning_1",
+          "sentence": "The tree was hit by lightning.",
+          "target": "lightning",
+          "ipa": "/ˈlaɪt.nɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lightning_2",
+          "sentence": "Thunder and lightning kept us awake all night.",
+          "target": "lightning",
+          "ipa": "/ˈlaɪt.nɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlaɪt.nɪŋ/",
+  "ipa_accent": "en-US"
+}

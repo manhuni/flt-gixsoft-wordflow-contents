@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expected",
+  "text": "expected",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expected_1",
+      "pos": "adj",
+      "definition": "thought likely to happen or to be true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expected_1",
+          "sentence": "The expected rain did not arrive until the evening.",
+          "target": "expected",
+          "ipa": "/ɪkˈspɛk.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expected_2",
+          "sentence": "Our profits were lower than the expected figure.",
+          "target": "expected",
+          "ipa": "/ɪkˈspɛk.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɛk.tɪd/",
+  "ipa_accent": "en-US"
+}

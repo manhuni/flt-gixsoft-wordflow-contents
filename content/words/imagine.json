@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_imagine",
+  "text": "imagine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_imagine_1",
+      "pos": "v",
+      "definition": "form a picture or idea of something in your mind",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_imagine_1",
+          "sentence": "Imagine a small house by the sea.",
+          "target": "Imagine",
+          "ipa": "/ɪˈmæ.dʒɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_imagine_2",
+          "sentence": "I can't imagine living without music.",
+          "target": "imagine",
+          "ipa": "/ɪˈmæ.dʒɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈmæ.dʒɪn/",
+  "ipa_accent": "en-US"
+}

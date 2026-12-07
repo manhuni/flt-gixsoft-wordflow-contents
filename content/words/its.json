@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_its",
+  "text": "its",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_its_1",
+      "pos": "det",
+      "definition": "belonging to or connected with a thing, animal, or idea already mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_its_1",
+          "sentence": "The company changed its name last year.",
+          "target": "its",
+          "ipa": "/ɪts/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_its_2",
+          "sentence": "The cat cleaned its paws.",
+          "target": "its",
+          "ipa": "/ɪts/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪts/",
+  "ipa_accent": "en-US"
+}

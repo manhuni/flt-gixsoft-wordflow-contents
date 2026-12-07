@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_experience",
+  "text": "experience",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_experience_1",
+      "pos": "n",
+      "definition": "knowledge or skill that you get from doing a job or an activity for a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_experience_1",
+          "sentence": "We experienced a few problems with the new system.",
+          "target": "experience",
+          "ipa": "/ɪkˈspɪɹ.i.əns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_experience_2",
+          "sentence": "The town has experienced a lot of change in recent years.",
+          "target": "experience",
+          "ipa": "/ɪkˈspɪɹ.i.əns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɪɹ.i.əns/",
+  "ipa_accent": "en-US"
+}

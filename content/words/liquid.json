@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_liquid",
+  "text": "liquid",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_liquid_1",
+      "pos": "n",
+      "definition": "a substance such as water or oil that flows and has no fixed shape, and is not a solid or a gas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_liquid_1",
+          "sentence": "Pour the liquid into a large bowl.",
+          "target": "liquid",
+          "ipa": "/ˈlɪk.wɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_liquid_2",
+          "sentence": "The bottle was full of a thick green liquid.",
+          "target": "liquid",
+          "ipa": "/ˈlɪk.wɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɪk.wɪd/",
+  "ipa_accent": "en-US"
+}

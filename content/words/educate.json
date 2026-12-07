@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_educate",
+  "text": "educate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_educate_1",
+      "pos": "v",
+      "definition": "teach someone over a long time, especially at a school or a university",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_educate_1",
+          "sentence": "She was educated at a small school in the country.",
+          "target": "educate",
+          "ipa": "/ˈɛdʒ.əˌkɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_educate_2",
+          "sentence": "It costs a lot of money to educate a child.",
+          "target": "educate",
+          "ipa": "/ˈɛdʒ.əˌkɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛdʒ.əˌkɛɪt/",
+  "ipa_accent": "en-US"
+}

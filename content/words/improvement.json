@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_improvement",
+  "text": "improvement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_improvement_1",
+      "pos": "n",
+      "definition": "a change that makes something better, or the process of becoming better",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_improvement_1",
+          "sentence": "There has been a big improvement in her English.",
+          "target": "improvement",
+          "ipa": "/ɪmˈpɹuv.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_improvement_2",
+          "sentence": "The new system is a great improvement on the old one.",
+          "target": "improvement",
+          "ipa": "/ɪmˈpɹuv.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɹuv.mənt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_even",
+  "text": "even",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_even_1",
+      "pos": "adj",
+      "definition": "flat, level, and smooth, with no parts higher or lower than the rest",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_even_1",
+          "sentence": "Even my grandmother uses a smartphone now.",
+          "target": "Even",
+          "ipa": "/ˈi.vən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_even_2",
+          "sentence": "He didn't even say goodbye.",
+          "target": "even",
+          "ipa": "/ˈi.vən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.vən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_example",
+  "text": "example",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_example_1",
+      "pos": "n",
+      "definition": "something that shows what a group of things is like, or shows how a rule or idea works",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_example_1",
+          "sentence": "This building is a good example of modern design.",
+          "target": "example",
+          "ipa": "/ɪɡˈzæm.pəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_example_2",
+          "sentence": "Can you give me an example of a verb that doesn't take an object?",
+          "target": "example",
+          "ipa": "/ɪɡˈzæm.pəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzæm.pəl/",
+  "ipa_accent": "en-US"
+}

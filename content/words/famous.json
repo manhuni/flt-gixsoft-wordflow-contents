@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_famous",
+  "text": "famous",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_famous_1",
+      "pos": "adj",
+      "definition": "known about by very many people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_famous_1",
+          "sentence": "She wants to be a famous singer one day.",
+          "target": "famous",
+          "ipa": "/ˈfɛɪ.məs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_famous_2",
+          "sentence": "The town is famous for its cheese.",
+          "target": "famous",
+          "ipa": "/ˈfɛɪ.məs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɛɪ.məs/",
+  "ipa_accent": "en-US"
+}

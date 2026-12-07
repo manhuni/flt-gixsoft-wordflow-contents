@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fuel",
+  "text": "fuel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fuel_1",
+      "pos": "n",
+      "definition": "a material such as wood, coal, gas, or oil that is burned to make heat or power",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fuel_1",
+          "sentence": "The car ran out of fuel on the highway.",
+          "target": "fuel",
+          "ipa": "/ˈfju.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fuel_2",
+          "sentence": "Wood was their only fuel in the winter.",
+          "target": "fuel",
+          "ipa": "/ˈfju.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfju.əl/",
+  "ipa_accent": "en-US"
+}

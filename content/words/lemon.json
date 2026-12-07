@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lemon",
+  "text": "lemon",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lemon_1",
+      "pos": "n",
+      "definition": "a yellow fruit with a thick skin and very sour juice",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lemon_1",
+          "sentence": "Squeeze some lemon over the fish.",
+          "target": "lemon",
+          "ipa": "/ˈlɛm.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lemon_2",
+          "sentence": "I'd like my tea with lemon, please.",
+          "target": "lemon",
+          "ipa": "/ˈlɛm.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛm.ən/",
+  "ipa_accent": "en-US"
+}

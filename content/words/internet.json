@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_internet",
+  "text": "internet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_internet_1",
+      "pos": "n",
+      "definition": "the system that connects computers all over the world and lets people share information and communicate",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_internet_1",
+          "sentence": "I found the recipe on the internet.",
+          "target": "internet",
+          "ipa": "/ˈɪn.tɚ.nɛt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_internet_2",
+          "sentence": "She spends hours on the internet every day.",
+          "target": "internet",
+          "ipa": "/ˈɪn.tɚ.nɛt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.tɚ.nɛt/",
+  "ipa_accent": "en-US"
+}

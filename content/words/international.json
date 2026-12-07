@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_international",
+  "text": "international",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_international_1",
+      "pos": "adj",
+      "definition": "involving two or more countries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_international_1",
+          "sentence": "We took an international flight.",
+          "target": "international",
+          "ipa": "/ˌɪn.tɚˈnæʃ.ə.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_international_2",
+          "sentence": "She works for a large international company.",
+          "target": "international",
+          "ipa": "/ˌɪn.tɚˈnæʃ.ə.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪn.tɚˈnæʃ.ə.nəl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_immediate",
+  "text": "immediate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_immediate_1",
+      "pos": "adj",
+      "definition": "happening or done at once, without waiting",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_immediate_1",
+          "sentence": "The new medicine had an immediate effect.",
+          "target": "immediate",
+          "ipa": "/ɪˈmi.di.ət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_immediate_2",
+          "sentence": "We need an immediate answer.",
+          "target": "immediate",
+          "ipa": "/ɪˈmi.di.ət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈmi.di.ət/",
+  "ipa_accent": "en-US"
+}

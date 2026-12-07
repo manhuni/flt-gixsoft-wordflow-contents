@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drugstore",
+  "text": "drugstore",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drugstore_1",
+      "pos": "n",
+      "definition": "a store that sells medicines and also things that people use every day, such as soap, makeup, and snacks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drugstore_1",
+          "sentence": "I picked up some cold medicine at the drugstore.",
+          "target": "drugstore",
+          "ipa": "/ˈdɹʌɡ.stɔɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drugstore_2",
+          "sentence": "Is there a drugstore near the hotel?",
+          "target": "drugstore",
+          "ipa": "/ˈdɹʌɡ.stɔɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɹʌɡ.stɔɹ/",
+  "ipa_accent": "en-US"
+}

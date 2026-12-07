@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_heel",
+  "text": "heel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_heel_1",
+      "pos": "n",
+      "definition": "the round back part of your foot, below the ankle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_heel_1",
+          "sentence": "These new shoes hurt my heels.",
+          "target": "heel",
+          "ipa": "/hil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_heel_2",
+          "sentence": "He stood with his back and heels against the wall.",
+          "target": "heel",
+          "ipa": "/hil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hil/",
+  "ipa_accent": "en-US"
+}

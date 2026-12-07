@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_horizon",
+  "text": "horizon",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_horizon_1",
+      "pos": "n",
+      "definition": "the line far away where the land or the sea seems to meet the sky",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_horizon_1",
+          "sentence": "The sun was sinking below the horizon.",
+          "target": "horizon",
+          "ipa": "/həˈɹaɪ.zən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_horizon_2",
+          "sentence": "We could see a ship on the horizon.",
+          "target": "horizon",
+          "ipa": "/həˈɹaɪ.zən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/həˈɹaɪ.zən/",
+  "ipa_accent": "en-US"
+}

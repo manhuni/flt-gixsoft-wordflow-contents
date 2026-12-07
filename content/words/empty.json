@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_empty",
+  "text": "empty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_empty_1",
+      "pos": "adj",
+      "definition": "with nothing inside",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_empty_1",
+          "sentence": "Could you empty the trash, please?",
+          "target": "empty",
+          "ipa": "/ˈɛmp.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_empty_2",
+          "sentence": "He emptied his pockets and found a few coins.",
+          "target": "He",
+          "ipa": "/ˈɛmp.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛmp.ti/",
+  "ipa_accent": "en-US"
+}

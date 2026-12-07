@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_existence",
+  "text": "existence",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_existence_1",
+      "pos": "n",
+      "definition": "the fact of being real or alive, or of being present in a place or situation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_existence_1",
+          "sentence": "Some people doubt the existence of ghosts.",
+          "target": "existence",
+          "ipa": "/ɪɡˈzɪs.təns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_existence_2",
+          "sentence": "The company has been in existence for fifty years.",
+          "target": "existence",
+          "ipa": "/ɪɡˈzɪs.təns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɪs.təns/",
+  "ipa_accent": "en-US"
+}

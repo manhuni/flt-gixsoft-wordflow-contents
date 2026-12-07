@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fence",
+  "text": "fence",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fence_1",
+      "pos": "n",
+      "definition": "a kind of wall made of wood, wire, or metal, put around an area of land to mark it or to keep people or animals in or out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fence_1",
+          "sentence": "A wooden fence runs around the garden.",
+          "target": "fence",
+          "ipa": "/fɛns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fence_2",
+          "sentence": "The dog jumped over the fence.",
+          "target": "fence",
+          "ipa": "/fɛns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛns/",
+  "ipa_accent": "en-US"
+}

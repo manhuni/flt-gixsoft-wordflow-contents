@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_heap",
+  "text": "heap",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_heap_1",
+      "pos": "n",
+      "definition": "an untidy pile of things lying one on top of another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_heap_1",
+          "sentence": "There was a heap of dirty clothes on the bedroom floor.",
+          "target": "heap",
+          "ipa": "/hip/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_heap_2",
+          "sentence": "The leaves lay in heaps along the path.",
+          "target": "heap",
+          "ipa": "/hip/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hip/",
+  "ipa_accent": "en-US"
+}

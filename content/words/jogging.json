@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jogging",
+  "text": "jogging",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jogging_1",
+      "pos": "n",
+      "definition": "the activity of running slowly for exercise, usually for some time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jogging_1",
+          "sentence": "I go jogging in the park every morning.",
+          "target": "jogging",
+          "ipa": "/ˈdʒɑ.ɡɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jogging_2",
+          "sentence": "Jogging is a good way to stay fit.",
+          "target": "Jogging",
+          "ipa": "/ˈdʒɑ.ɡɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɑ.ɡɪŋ/",
+  "ipa_accent": "en-US"
+}

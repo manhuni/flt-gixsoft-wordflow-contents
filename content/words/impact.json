@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_impact",
+  "text": "impact",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_impact_1",
+      "pos": "n",
+      "definition": "a strong effect that something has on someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_impact_1",
+          "sentence": "The new road had a big impact on the town.",
+          "target": "impact",
+          "ipa": "/ˈɪm.pækt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_impact_2",
+          "sentence": "Her teacher had a lasting impact on her life.",
+          "target": "impact",
+          "ipa": "/ˈɪm.pækt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪm.pækt/",
+  "ipa_accent": "en-US"
+}

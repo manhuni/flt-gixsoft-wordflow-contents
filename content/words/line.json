@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_line",
+  "text": "line",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_line_1",
+      "pos": "n",
+      "definition": "a long, thin mark on a surface",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_line_1",
+          "sentence": "Tall trees line the road.",
+          "target": "line",
+          "ipa": "/laɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_line_2",
+          "sentence": "Crowds lined the streets to watch the parade.",
+          "target": "line",
+          "ipa": "/laɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/laɪn/",
+  "ipa_accent": "en-US"
+}

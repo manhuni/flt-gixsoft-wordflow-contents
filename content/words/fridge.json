@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fridge",
+  "text": "fridge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fridge_1",
+      "pos": "n",
+      "definition": "a machine, usually in a kitchen, that keeps food and drinks cold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fridge_1",
+          "sentence": "Put the milk back in the fridge.",
+          "target": "fridge",
+          "ipa": "/fɹɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fridge_2",
+          "sentence": "There's some cold juice in the fridge.",
+          "target": "fridge",
+          "ipa": "/fɹɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹɪdʒ/",
+  "ipa_accent": "en-US"
+}

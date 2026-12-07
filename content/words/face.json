@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_face",
+  "text": "face",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_face_1",
+      "pos": "n",
+      "definition": "the front part of the head, where the eyes, nose, and mouth are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_face_1",
+          "sentence": "Our bedroom faces the ocean.",
+          "target": "face",
+          "ipa": "/fɛɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_face_2",
+          "sentence": "Turn around and face the wall.",
+          "target": "face",
+          "ipa": "/fɛɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɪs/",
+  "ipa_accent": "en-US"
+}

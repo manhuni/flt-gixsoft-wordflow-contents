@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_highly",
+  "text": "highly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_highly_1",
+      "pos": "adv",
+      "definition": "to a great degree",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_highly_1",
+          "sentence": "It's highly likely that the meeting will be moved.",
+          "target": "highly",
+          "ipa": "/ˈhaɪ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_highly_2",
+          "sentence": "She's a highly successful writer.",
+          "target": "highly",
+          "ipa": "/ˈhaɪ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhaɪ.li/",
+  "ipa_accent": "en-US"
+}

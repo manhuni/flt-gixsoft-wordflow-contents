@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_effective",
+  "text": "effective",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_effective_1",
+      "pos": "adj",
+      "definition": "producing the result that you want",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_effective_1",
+          "sentence": "This medicine is very effective against headaches.",
+          "target": "effective",
+          "ipa": "/ɪˈfɛk.tɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_effective_2",
+          "sentence": "We need a more effective way to deal with the problem.",
+          "target": "effective",
+          "ipa": "/ɪˈfɛk.tɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈfɛk.tɪv/",
+  "ipa_accent": "en-US"
+}

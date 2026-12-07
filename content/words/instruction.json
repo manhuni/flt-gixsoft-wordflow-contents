@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_instruction",
+  "text": "instruction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_instruction_1",
+      "pos": "n",
+      "definition": "written or spoken information that tells you how to do or use something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_instruction_1",
+          "sentence": "Read the instructions before you start.",
+          "target": "instruction",
+          "ipa": "/ɪnˈstɹʌk.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_instruction_2",
+          "sentence": "Follow the instructions on the box.",
+          "target": "instruction",
+          "ipa": "/ɪnˈstɹʌk.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈstɹʌk.ʃən/",
+  "ipa_accent": "en-US"
+}

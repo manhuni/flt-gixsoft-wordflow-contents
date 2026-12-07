@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_goalkeeper",
+  "text": "goalkeeper",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_goalkeeper_1",
+      "pos": "n",
+      "definition": "the player on a team whose job is to stop the ball from going into the goal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_goalkeeper_1",
+          "sentence": "The goalkeeper caught the ball with both hands.",
+          "target": "goalkeeper",
+          "ipa": "/ˈɡoʊl.ki.pɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_goalkeeper_2",
+          "sentence": "Our goalkeeper made three great saves in the first half.",
+          "target": "goalkeeper",
+          "ipa": "/ˈɡoʊl.ki.pɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡoʊl.ki.pɚ/",
+  "ipa_accent": "en-US"
+}

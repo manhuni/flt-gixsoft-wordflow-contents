@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enthusiasm",
+  "text": "enthusiasm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enthusiasm_1",
+      "pos": "n",
+      "definition": "a strong feeling of interest and excitement about something, that makes you want to do it or be part of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enthusiasm_1",
+          "sentence": "The children showed great enthusiasm for the project.",
+          "target": "enthusiasm",
+          "ipa": "/ɪnˈθu.ziˌæz.əm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enthusiasm_2",
+          "sentence": "She talked about her new job with real enthusiasm.",
+          "target": "enthusiasm",
+          "ipa": "/ɪnˈθu.ziˌæz.əm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈθu.ziˌæz.əm/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hide_and_seek",
+  "text": "hide-and-seek",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hide_and_seek_1",
+      "pos": "n",
+      "definition": "a children's game in which one player closes their eyes and counts while the others hide, and then tries to find them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hide_and_seek_1",
+          "sentence": "The kids are playing hide-and-seek in the backyard.",
+          "target": "hide-and-seek",
+          "ipa": "/ˌhaɪd.ənˈsik/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hide_and_seek_2",
+          "sentence": "Let's play hide-and-seek! You count to twenty.",
+          "target": "hide-and-seek",
+          "ipa": "/ˌhaɪd.ənˈsik/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌhaɪd.ənˈsik/",
+  "ipa_accent": "en-US"
+}

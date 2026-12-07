@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_infant",
+  "text": "infant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_infant_1",
+      "pos": "n",
+      "definition": "a baby or a very young child",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_infant_1",
+          "sentence": "Infants need to be fed every few hours.",
+          "target": "Infants",
+          "ipa": "/ˈɪn.fənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_infant_2",
+          "sentence": "The nurse showed us how to hold a newborn infant.",
+          "target": "infant",
+          "ipa": "/ˈɪn.fənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.fənt/",
+  "ipa_accent": "en-US"
+}

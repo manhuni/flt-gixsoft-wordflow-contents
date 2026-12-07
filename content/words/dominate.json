@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dominate",
+  "text": "dominate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dominate_1",
+      "pos": "v",
+      "definition": "have power over someone or something and control them, often in an unfair way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dominate_1",
+          "sentence": "A few big companies dominate the market.",
+          "target": "dominate",
+          "ipa": "/ˈdɑm.ə.nɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dominate_2",
+          "sentence": "He tends to dominate the conversation.",
+          "target": "dominate",
+          "ipa": "/ˈdɑm.ə.nɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɑm.ə.nɛɪt/",
+  "ipa_accent": "en-US"
+}

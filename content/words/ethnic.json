@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ethnic",
+  "text": "ethnic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ethnic_1",
+      "pos": "adj",
+      "definition": "connected with a group of people who share the same language, beliefs, and way of life, often because their families come from the same place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ethnic_1",
+          "sentence": "The city is home to many different ethnic groups.",
+          "target": "ethnic",
+          "ipa": "/ˈɛθ.nɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ethnic_2",
+          "sentence": "People of all ethnic backgrounds are welcome.",
+          "target": "ethnic",
+          "ipa": "/ˈɛθ.nɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛθ.nɪk/",
+  "ipa_accent": "en-US"
+}

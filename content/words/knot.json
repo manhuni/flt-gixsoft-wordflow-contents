@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_knot",
+  "text": "knot",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_knot_1",
+      "pos": "n",
+      "definition": "a place where a piece of string, rope, or cloth has been tied around itself or around another piece so that it holds firmly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_knot_1",
+          "sentence": "Tie a knot in the end of the thread.",
+          "target": "knot",
+          "ipa": "/nɑt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_knot_2",
+          "sentence": "I can't undo this knot in my shoelace.",
+          "target": "knot",
+          "ipa": "/nɑt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nɑt/",
+  "ipa_accent": "en-US"
+}

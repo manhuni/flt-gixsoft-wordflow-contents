@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_identify",
+  "text": "identify",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_identify_1",
+      "pos": "v",
+      "definition": "recognize someone or something and say who or what they are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_identify_1",
+          "sentence": "She was able to identify the man who took her bag.",
+          "target": "identify",
+          "ipa": "/aɪˈdɛn.tə.faɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_identify_2",
+          "sentence": "Can you identify this bird?",
+          "target": "identify",
+          "ipa": "/aɪˈdɛn.tə.faɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/aɪˈdɛn.tə.faɪ/",
+  "ipa_accent": "en-US"
+}

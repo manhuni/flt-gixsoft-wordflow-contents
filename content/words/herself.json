@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_herself",
+  "text": "herself",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_herself_1",
+      "pos": "pron",
+      "definition": "used as the object of a verb or preposition when the action affects a woman, girl, or female animal already mentioned, the same one who is the subject",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_herself_1",
+          "sentence": "She cut herself while gardening.",
+          "target": "herself",
+          "ipa": "/həɹˈsɛlf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_herself_2",
+          "sentence": "She taught herself to swim.",
+          "target": "herself",
+          "ipa": "/həɹˈsɛlf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/həɹˈsɛlf/",
+  "ipa_accent": "en-US"
+}

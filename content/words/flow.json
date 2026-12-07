@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flow",
+  "text": "flow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flow_1",
+      "pos": "n",
+      "definition": "a movement of a liquid, a gas, or electricity in one direction that does not stop",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flow_1",
+          "sentence": "The river flows through the middle of the town.",
+          "target": "flow",
+          "ipa": "/floʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flow_2",
+          "sentence": "Water was flowing under the door.",
+          "target": "flow",
+          "ipa": "/floʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/floʊ/",
+  "ipa_accent": "en-US"
+}

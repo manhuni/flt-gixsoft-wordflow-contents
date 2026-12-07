@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_job",
+  "text": "job",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_job_1",
+      "pos": "n",
+      "definition": "the work that someone does to earn money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_job_1",
+          "sentence": "She has a job at a bank.",
+          "target": "job",
+          "ipa": "/dʒɑb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_job_2",
+          "sentence": "He lost his job when the factory closed.",
+          "target": "job",
+          "ipa": "/dʒɑb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɑb/",
+  "ipa_accent": "en-US"
+}

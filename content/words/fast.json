@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fast",
+  "text": "fast",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fast_1",
+      "pos": "adj",
+      "definition": "moving or able to move at a high speed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fast_1",
+          "sentence": "She runs very fast.",
+          "target": "fast",
+          "ipa": "/fæst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fast_2",
+          "sentence": "Don't drive so fast!",
+          "target": "fast",
+          "ipa": "/fæst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fæst/",
+  "ipa_accent": "en-US"
+}

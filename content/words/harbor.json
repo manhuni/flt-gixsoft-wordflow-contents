@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_harbor",
+  "text": "harbor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_harbor_1",
+      "pos": "n",
+      "definition": "an area of water next to the land where ships and boats can stay safely, protected from rough seas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_harbor_1",
+          "sentence": "The fishing boats came back into the harbor at night.",
+          "target": "harbor",
+          "ipa": "/ˈhɑɹ.bɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_harbor_2",
+          "sentence": "The town has a small, busy harbor.",
+          "target": "harbor",
+          "ipa": "/ˈhɑɹ.bɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɑɹ.bɚ/",
+  "ipa_accent": "en-US"
+}

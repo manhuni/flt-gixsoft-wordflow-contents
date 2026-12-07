@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flu",
+  "text": "flu",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flu_1",
+      "pos": "n",
+      "definition": "a common illness that spreads easily, often with a high temperature, a cough, and pain all over the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flu_1",
+          "sentence": "I've got the flu, so I'm staying in bed.",
+          "target": "flu",
+          "ipa": "/flu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flu_2",
+          "sentence": "Half of the class was out with the flu last week.",
+          "target": "flu",
+          "ipa": "/flu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flu/",
+  "ipa_accent": "en-US"
+}

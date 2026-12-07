@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fourth",
+  "text": "fourth",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fourth_1",
+      "pos": "num",
+      "definition": "coming next after the third in time or order; number 4 in a series",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fourth_1",
+          "sentence": "We live on the fourth floor.",
+          "target": "fourth",
+          "ipa": "/fɔɹθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fourth_2",
+          "sentence": "This is the fourth time she has been late this week.",
+          "target": "fourth",
+          "ipa": "/fɔɹθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔɹθ/",
+  "ipa_accent": "en-US"
+}

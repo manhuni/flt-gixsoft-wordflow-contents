@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_end",
+  "text": "end",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_end_1",
+      "pos": "n",
+      "definition": "the last part of a period of time, an event, an activity, or a story",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_end_1",
+          "sentence": "The meeting ended at six.",
+          "target": "end",
+          "ipa": "/ɛnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_end_2",
+          "sentence": "The movie ends happily.",
+          "target": "end",
+          "ipa": "/ɛnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛnd/",
+  "ipa_accent": "en-US"
+}

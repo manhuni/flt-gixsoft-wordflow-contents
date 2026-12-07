@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_egg",
+  "text": "egg",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_egg_1",
+      "pos": "n",
+      "definition": "an oval thing with a hard outer covering that a female bird lays, and from which a baby bird can come out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_egg_1",
+          "sentence": "The bird laid three eggs in the nest.",
+          "target": "egg",
+          "ipa": "/ɛɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_egg_2",
+          "sentence": "The eggs will hatch in about two weeks.",
+          "target": "egg",
+          "ipa": "/ɛɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛɡ/",
+  "ipa_accent": "en-US"
+}

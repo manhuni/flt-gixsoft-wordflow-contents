@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_invention",
+  "text": "invention",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_invention_1",
+      "pos": "n",
+      "definition": "something new that someone has made or designed, such as a machine or a tool",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_invention_1",
+          "sentence": "The washing machine was a wonderful invention.",
+          "target": "invention",
+          "ipa": "/ɪnˈvɛn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_invention_2",
+          "sentence": "His latest invention is a chair that folds into a bag.",
+          "target": "invention",
+          "ipa": "/ɪnˈvɛn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈvɛn.ʃən/",
+  "ipa_accent": "en-US"
+}

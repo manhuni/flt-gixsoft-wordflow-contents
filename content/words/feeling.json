@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_feeling",
+  "text": "feeling",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_feeling_1",
+      "pos": "n",
+      "definition": "something that you experience in your mind, such as happiness, fear, or anger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_feeling_1",
+          "sentence": "I had a feeling of great joy.",
+          "target": "feeling",
+          "ipa": "/ˈfi.lɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_feeling_2",
+          "sentence": "She doesn't show her feelings.",
+          "target": "feeling",
+          "ipa": "/ˈfi.lɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfi.lɪŋ/",
+  "ipa_accent": "en-US"
+}

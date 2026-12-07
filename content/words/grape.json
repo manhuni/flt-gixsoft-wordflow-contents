@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grape",
+  "text": "grape",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grape_1",
+      "pos": "n",
+      "definition": "a small, round, green or dark purple fruit that grows in bunches on a plant and is used to make wine",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grape_1",
+          "sentence": "She bought a bunch of grapes at the market.",
+          "target": "grape",
+          "ipa": "/ɡɹɛɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grape_2",
+          "sentence": "These grapes have no seeds.",
+          "target": "grape",
+          "ipa": "/ɡɹɛɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹɛɪp/",
+  "ipa_accent": "en-US"
+}

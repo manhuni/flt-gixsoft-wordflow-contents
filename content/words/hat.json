@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hat",
+  "text": "hat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hat_1",
+      "pos": "n",
+      "definition": "a piece of clothing that you wear on your head, especially outside",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hat_1",
+          "sentence": "She put on her hat and coat and went out.",
+          "target": "hat",
+          "ipa": "/hæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hat_2",
+          "sentence": "He always wears a hat in the sun.",
+          "target": "hat",
+          "ipa": "/hæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hæt/",
+  "ipa_accent": "en-US"
+}

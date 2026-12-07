@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_haircut",
+  "text": "haircut",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_haircut_1",
+      "pos": "n",
+      "definition": "a time when someone's hair is cut, usually by a hairdresser",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_haircut_1",
+          "sentence": "I really need a haircut.",
+          "target": "haircut",
+          "ipa": "/ˈhɛɹ.kʌt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_haircut_2",
+          "sentence": "Sam got a haircut yesterday, and now his ears are cold.",
+          "target": "haircut",
+          "ipa": "/ˈhɛɹ.kʌt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛɹ.kʌt/",
+  "ipa_accent": "en-US"
+}

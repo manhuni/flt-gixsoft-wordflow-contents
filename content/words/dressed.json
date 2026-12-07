@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dressed",
+  "text": "dressed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dressed_1",
+      "pos": "adj",
+      "definition": "wearing your clothes for the day, not naked or in clothes for bed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dressed_1",
+          "sentence": "Hurry up and get dressed, or we'll be late.",
+          "target": "dressed",
+          "ipa": "/dɹɛst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dressed_2",
+          "sentence": "I'm not dressed yet. Can you wait five minutes?",
+          "target": "dressed",
+          "ipa": "/dɹɛst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹɛst/",
+  "ipa_accent": "en-US"
+}

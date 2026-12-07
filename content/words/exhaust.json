@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exhaust",
+  "text": "exhaust",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exhaust_1",
+      "pos": "v",
+      "definition": "make someone extremely tired",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exhaust_1",
+          "sentence": "The long walk exhausted the children.",
+          "target": "exhaust",
+          "ipa": "/ɪɡˈzɔst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exhaust_2",
+          "sentence": "Looking after a new baby can exhaust you.",
+          "target": "exhaust",
+          "ipa": "/ɪɡˈzɔst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɔst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_kind",
+  "text": "kind",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_kind_1",
+      "pos": "adj",
+      "definition": "caring about other people and wanting to help them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_kind_1",
+          "sentence": "What kind of music do you like?",
+          "target": "kind",
+          "ipa": "/kaɪnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_kind_2",
+          "sentence": "This kind of tree grows very fast.",
+          "target": "kind",
+          "ipa": "/kaɪnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kaɪnd/",
+  "ipa_accent": "en-US"
+}

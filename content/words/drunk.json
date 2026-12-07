@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drunk",
+  "text": "drunk",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drunk_1",
+      "pos": "adj",
+      "definition": "having had so much alcohol that you cannot think, speak, or move normally",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drunk_1",
+          "sentence": "He was too drunk to drive home.",
+          "target": "drunk",
+          "ipa": "/dɹʌŋk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drunk_2",
+          "sentence": "They got drunk at the wedding.",
+          "target": "drunk",
+          "ipa": "/dɹʌŋk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹʌŋk/",
+  "ipa_accent": "en-US"
+}

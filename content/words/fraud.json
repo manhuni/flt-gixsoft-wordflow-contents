@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fraud",
+  "text": "fraud",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fraud_1",
+      "pos": "n",
+      "definition": "the crime of tricking people in order to get money or goods",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fraud_1",
+          "sentence": "He was sent to prison for fraud.",
+          "target": "fraud",
+          "ipa": "/fɹɔd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fraud_2",
+          "sentence": "The bank lost a lot of money through credit card fraud.",
+          "target": "fraud",
+          "ipa": "/fɹɔd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹɔd/",
+  "ipa_accent": "en-US"
+}

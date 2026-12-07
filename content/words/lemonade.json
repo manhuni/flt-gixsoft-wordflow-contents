@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lemonade",
+  "text": "lemonade",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lemonade_1",
+      "pos": "n",
+      "definition": "a cold drink made from lemon juice, water, and sugar",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lemonade_1",
+          "sentence": "Would you like a glass of lemonade?",
+          "target": "lemonade",
+          "ipa": "/ˌlɛm.əˈnɛɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lemonade_2",
+          "sentence": "On hot days, my grandmother made fresh lemonade.",
+          "target": "lemonade",
+          "ipa": "/ˌlɛm.əˈnɛɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌlɛm.əˈnɛɪd/",
+  "ipa_accent": "en-US"
+}

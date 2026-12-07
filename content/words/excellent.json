@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_excellent",
+  "text": "excellent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_excellent_1",
+      "pos": "adj",
+      "definition": "very good indeed, or of very high quality",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_excellent_1",
+          "sentence": "She speaks excellent English.",
+          "target": "excellent",
+          "ipa": "/ˈɛk.sə.lənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_excellent_2",
+          "sentence": "The food here is excellent.",
+          "target": "excellent",
+          "ipa": "/ˈɛk.sə.lənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛk.sə.lənt/",
+  "ipa_accent": "en-US"
+}

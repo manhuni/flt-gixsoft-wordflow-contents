@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_engineer",
+  "text": "engineer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_engineer_1",
+      "pos": "n",
+      "definition": "a person trained to design or build machines, structures such as roads and bridges, or systems such as computer software or the networks that carry electricity",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_engineer_1",
+          "sentence": "My sister is an engineer at a car company.",
+          "target": "engineer",
+          "ipa": "/ˌɛn.dʒəˈnɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_engineer_2",
+          "sentence": "The engineers say the old bridge is no longer safe.",
+          "target": "engineer",
+          "ipa": "/ˌɛn.dʒəˈnɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛn.dʒəˈnɪɹ/",
+  "ipa_accent": "en-US"
+}

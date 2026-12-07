@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ify",
+  "text": "-ify",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ify_1",
+      "pos": "suffix",
+      "definition": "added to an adjective or a noun to make a verb meaning make something have that quality or become that kind of thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ify_1",
+          "sentence": "Can you simplify the instructions?",
+          "target": "simplify",
+          "ipa": "/ə.faɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ify_2",
+          "sentence": "Let me clarify what I mean.",
+          "target": "clarify",
+          "ipa": "/ə.faɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə.faɪ/",
+  "ipa_accent": "en-US"
+}

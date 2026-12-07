@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ensure",
+  "text": "ensure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ensure_1",
+      "pos": "v",
+      "definition": "make certain that something happens or is true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ensure_1",
+          "sentence": "Please ensure that all windows are closed before you leave.",
+          "target": "ensure",
+          "ipa": "/ɪnˈʃʊɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ensure_2",
+          "sentence": "The new rules ensure fair treatment for everyone.",
+          "target": "ensure",
+          "ipa": "/ɪnˈʃʊɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈʃʊɹ/",
+  "ipa_accent": "en-US"
+}

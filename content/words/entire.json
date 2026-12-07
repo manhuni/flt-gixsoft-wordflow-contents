@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_entire",
+  "text": "entire",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_entire_1",
+      "pos": "adj",
+      "definition": "including every part of something, with nothing left out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_entire_1",
+          "sentence": "I spent the entire day cleaning the house.",
+          "target": "entire",
+          "ipa": "/ɪnˈtaɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_entire_2",
+          "sentence": "The entire class passed the test.",
+          "target": "entire",
+          "ipa": "/ɪnˈtaɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈtaɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

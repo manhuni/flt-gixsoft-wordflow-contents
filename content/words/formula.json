@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_formula",
+  "text": "formula",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_formula_1",
+      "pos": "n",
+      "definition": "a rule or fact in math or science written with letters, numbers, and signs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_formula_1",
+          "sentence": "Use this formula to find the area of a circle.",
+          "target": "formula",
+          "ipa": "/ˈfɔɹ.mjə.lə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_formula_2",
+          "sentence": "Learn the formula and practice using it on these problems.",
+          "target": "formula",
+          "ipa": "/ˈfɔɹ.mjə.lə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.mjə.lə/",
+  "ipa_accent": "en-US"
+}

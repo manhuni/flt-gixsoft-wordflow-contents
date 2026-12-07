@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_doubt",
+  "text": "doubt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_doubt_1",
+      "pos": "n",
+      "definition": "a feeling of not being sure whether something is true, right, or possible",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_doubt_1",
+          "sentence": "I doubt that she'll come tonight.",
+          "target": "doubt",
+          "ipa": "/daʊt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_doubt_2",
+          "sentence": "\"Will it rain?\" \"I doubt it.\"",
+          "target": "doubt",
+          "ipa": "/daʊt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/daʊt/",
+  "ipa_accent": "en-US"
+}

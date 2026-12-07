@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_freezing",
+  "text": "freezing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_freezing_1",
+      "pos": "adj",
+      "definition": "extremely cold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_freezing_1",
+          "sentence": "It's freezing outside. Take a coat.",
+          "target": "freezing",
+          "ipa": "/ˈfɹi.zɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_freezing_2",
+          "sentence": "My hands are freezing!",
+          "target": "freezing",
+          "ipa": "/ˈfɹi.zɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɹi.zɪŋ/",
+  "ipa_accent": "en-US"
+}

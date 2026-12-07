@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_frozen",
+  "text": "frozen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_frozen_1",
+      "pos": "adj",
+      "definition": "turned into ice, or made hard, because of great cold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_frozen_1",
+          "sentence": "The children skated on the frozen lake.",
+          "target": "frozen",
+          "ipa": "/ˈfɹoʊ.zən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_frozen_2",
+          "sentence": "The ground was frozen hard.",
+          "target": "frozen",
+          "ipa": "/ˈfɹoʊ.zən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɹoʊ.zən/",
+  "ipa_accent": "en-US"
+}

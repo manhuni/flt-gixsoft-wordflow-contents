@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_freezer",
+  "text": "freezer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_freezer_1",
+      "pos": "n",
+      "definition": "a machine, or a part of a fridge, that keeps food so cold that it freezes and stays good for a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_freezer_1",
+          "sentence": "Put the ice cream back in the freezer.",
+          "target": "freezer",
+          "ipa": "/ˈfɹi.zɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_freezer_2",
+          "sentence": "We keep extra bread in the freezer.",
+          "target": "freezer",
+          "ipa": "/ˈfɹi.zɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɹi.zɚ/",
+  "ipa_accent": "en-US"
+}

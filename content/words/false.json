@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_false",
+  "text": "false",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_false_1",
+      "pos": "adj",
+      "definition": "not true or not correct",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_false_1",
+          "sentence": "Decide whether each sentence is true or false.",
+          "target": "false",
+          "ipa": "/fɔls/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_false_2",
+          "sentence": "The story in the newspaper turned out to be false.",
+          "target": "false",
+          "ipa": "/fɔls/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔls/",
+  "ipa_accent": "en-US"
+}

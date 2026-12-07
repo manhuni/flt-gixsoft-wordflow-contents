@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lawsuit",
+  "text": "lawsuit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lawsuit_1",
+      "pos": "n",
+      "definition": "a case in a court of law in which one person or group asks for a decision against another, usually to get money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lawsuit_1",
+          "sentence": "She filed a lawsuit against her former employer.",
+          "target": "lawsuit",
+          "ipa": "/ˈlɔ.sut/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lawsuit_2",
+          "sentence": "The company is facing several lawsuits from its customers.",
+          "target": "lawsuit",
+          "ipa": "/ˈlɔ.sut/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɔ.sut/",
+  "ipa_accent": "en-US"
+}

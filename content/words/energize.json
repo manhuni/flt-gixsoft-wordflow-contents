@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_energize",
+  "text": "energize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_energize_1",
+      "pos": "v",
+      "definition": "make someone feel full of energy, or more eager and active",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_energize_1",
+          "sentence": "A short walk in the morning energizes me for the whole day.",
+          "target": "energize",
+          "ipa": "/ˈɛn.ɚˌdʒaɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_energize_2",
+          "sentence": "The coach's speech energized the team.",
+          "target": "energize",
+          "ipa": "/ˈɛn.ɚˌdʒaɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.ɚˌdʒaɪz/",
+  "ipa_accent": "en-US"
+}

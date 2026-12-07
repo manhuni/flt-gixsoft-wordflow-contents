@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enrich",
+  "text": "enrich",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enrich_1",
+      "pos": "v",
+      "definition": "improve the quality of something by adding something to it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enrich_1",
+          "sentence": "Reading can enrich your life.",
+          "target": "enrich",
+          "ipa": "/ɪnˈɹɪtʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enrich_2",
+          "sentence": "Living abroad enriched her understanding of other cultures.",
+          "target": "enrich",
+          "ipa": "/ɪnˈɹɪtʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈɹɪtʃ/",
+  "ipa_accent": "en-US"
+}

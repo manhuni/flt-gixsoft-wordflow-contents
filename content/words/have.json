@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_have",
+  "text": "have",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_have_1",
+      "pos": "aux",
+      "definition": "used with the past participle of another verb to form the perfect tenses",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_have_1",
+          "sentence": "They have a big house near the sea.",
+          "target": "have",
+          "ipa": "/hæv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_have_2",
+          "sentence": "Ana has two brothers and a sister.",
+          "target": "Ana",
+          "ipa": "/hæv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hæv/",
+  "ipa_accent": "en-US"
+}

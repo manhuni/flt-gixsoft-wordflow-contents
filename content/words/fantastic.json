@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fantastic",
+  "text": "fantastic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fantastic_1",
+      "pos": "adj",
+      "definition": "extremely good; very pleasing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fantastic_1",
+          "sentence": "We had a fantastic time at the beach.",
+          "target": "fantastic",
+          "ipa": "/fænˈtæs.tɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fantastic_2",
+          "sentence": "You look fantastic in that dress!",
+          "target": "fantastic",
+          "ipa": "/fænˈtæs.tɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fænˈtæs.tɪk/",
+  "ipa_accent": "en-US"
+}

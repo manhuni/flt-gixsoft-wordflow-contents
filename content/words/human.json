@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_human",
+  "text": "human",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_human_1",
+      "pos": "adj",
+      "definition": "connected with people, rather than with other animals or with machines",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_human_1",
+          "sentence": "The robot can talk like a human.",
+          "target": "human",
+          "ipa": "/ˈhju.mən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_human_2",
+          "sentence": "Was this music written by a human or a computer?",
+          "target": "human",
+          "ipa": "/ˈhju.mən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhju.mən/",
+  "ipa_accent": "en-US"
+}

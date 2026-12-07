@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fame",
+  "text": "fame",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fame_1",
+      "pos": "n",
+      "definition": "the situation of being known and talked about by a very large number of people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fame_1",
+          "sentence": "She found fame as a singer at a young age.",
+          "target": "fame",
+          "ipa": "/fɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fame_2",
+          "sentence": "He never wanted fame or money.",
+          "target": "fame",
+          "ipa": "/fɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɪm/",
+  "ipa_accent": "en-US"
+}

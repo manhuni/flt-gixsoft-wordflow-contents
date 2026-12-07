@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_feature",
+  "text": "feature",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_feature_1",
+      "pos": "n",
+      "definition": "a part or quality of something that you notice, especially one that is typical or important",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_feature_1",
+          "sentence": "The best feature of the apartment is its large kitchen.",
+          "target": "feature",
+          "ipa": "/ˈfi.tʃɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_feature_2",
+          "sentence": "Safety is an important feature of the new car.",
+          "target": "feature",
+          "ipa": "/ˈfi.tʃɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfi.tʃɚ/",
+  "ipa_accent": "en-US"
+}

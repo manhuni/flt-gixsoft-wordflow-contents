@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_husband",
+  "text": "husband",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_husband_1",
+      "pos": "n",
+      "definition": "the man that someone is married to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_husband_1",
+          "sentence": "Her husband works at the hospital.",
+          "target": "husband",
+          "ipa": "/ˈhʌz.bənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_husband_2",
+          "sentence": "This is my husband, Omar.",
+          "target": "husband",
+          "ipa": "/ˈhʌz.bənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhʌz.bənd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_greet",
+  "text": "greet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_greet_1",
+      "pos": "v",
+      "definition": "say hello to someone or welcome them when you meet them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_greet_1",
+          "sentence": "She greeted her guests at the door.",
+          "target": "greet",
+          "ipa": "/ɡɹit/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_greet_2",
+          "sentence": "He greeted me with a big smile.",
+          "target": "greet",
+          "ipa": "/ɡɹit/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹit/",
+  "ipa_accent": "en-US"
+}

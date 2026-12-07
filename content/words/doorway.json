@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_doorway",
+  "text": "doorway",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_doorway_1",
+      "pos": "n",
+      "definition": "the space where a door opens into a room or a building",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_doorway_1",
+          "sentence": "She stood in the doorway, watching us.",
+          "target": "doorway",
+          "ipa": "/ˈdɔɹˌwɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_doorway_2",
+          "sentence": "The doorway was too narrow for the sofa.",
+          "target": "doorway",
+          "ipa": "/ˈdɔɹˌwɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɔɹˌwɛɪ/",
+  "ipa_accent": "en-US"
+}

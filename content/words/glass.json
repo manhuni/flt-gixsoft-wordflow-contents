@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_glass",
+  "text": "glass",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_glass_1",
+      "pos": "n",
+      "definition": "a hard, clear material that breaks easily, used for making windows and bottles",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_glass_1",
+          "sentence": "The bottle is made of glass.",
+          "target": "glass",
+          "ipa": "/ɡlæs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_glass_2",
+          "sentence": "Be careful, there's broken glass on the floor.",
+          "target": "glass",
+          "ipa": "/ɡlæs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡlæs/",
+  "ipa_accent": "en-US"
+}

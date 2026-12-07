@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_life",
+  "text": "life",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_life_1",
+      "pos": "n",
+      "definition": "the state of a person, an animal, or a plant that is alive and not dead",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_life_1",
+          "sentence": "Wearing a seat belt can save your life.",
+          "target": "life",
+          "ipa": "/laɪf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_life_2",
+          "sentence": "No lives were lost in the fire.",
+          "target": "No",
+          "ipa": "/laɪf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/laɪf/",
+  "ipa_accent": "en-US"
+}

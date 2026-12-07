@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_earlier",
+  "text": "earlier",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_earlier_1",
+      "pos": "adj",
+      "definition": "happening or existing before the present one or the one you are talking about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_earlier_1",
+          "sentence": "This is an earlier version of the report; the new one is on your desk.",
+          "target": "earlier",
+          "ipa": "/ˈɝ.li.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_earlier_2",
+          "sentence": "As I said in my earlier email, the meeting has moved to Friday.",
+          "target": "earlier",
+          "ipa": "/ˈɝ.li.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɝ.li.ɚ/",
+  "ipa_accent": "en-US"
+}

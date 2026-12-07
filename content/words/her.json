@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_her",
+  "text": "her",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_her_1",
+      "pos": "det",
+      "definition": "belonging to or connected with a woman, girl, or female animal already mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_her_1",
+          "sentence": "I saw her at the store yesterday.",
+          "target": "her",
+          "ipa": "/hɝɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_her_2",
+          "sentence": "Can you give her this message?",
+          "target": "her",
+          "ipa": "/hɝɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɝɹ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_farm",
+  "text": "farm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_farm_1",
+      "pos": "n",
+      "definition": "an area of land with its buildings, used for growing crops or keeping animals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_farm_1",
+          "sentence": "Her family has farmed here for a long time.",
+          "target": "farm",
+          "ipa": "/fɑɹm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_farm_2",
+          "sentence": "They farm about three hundred acres.",
+          "target": "farm",
+          "ipa": "/fɑɹm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɑɹm/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_golden",
+  "text": "golden",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_golden_1",
+      "pos": "adj",
+      "definition": "having a deep yellow color, like gold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_golden_1",
+          "sentence": "She has long golden hair.",
+          "target": "golden",
+          "ipa": "/ˈɡoʊl.dən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_golden_2",
+          "sentence": "We walked along the golden sand.",
+          "target": "golden",
+          "ipa": "/ˈɡoʊl.dən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡoʊl.dən/",
+  "ipa_accent": "en-US"
+}

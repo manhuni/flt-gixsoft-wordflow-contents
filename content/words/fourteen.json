@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fourteen",
+  "text": "fourteen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fourteen_1",
+      "pos": "num",
+      "definition": "the number 14, one more than thirteen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fourteen_1",
+          "sentence": "She was fourteen when she started high school.",
+          "target": "fourteen",
+          "ipa": "/ˌfɔɹˈtin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fourteen_2",
+          "sentence": "The bus leaves in fourteen minutes.",
+          "target": "fourteen",
+          "ipa": "/ˌfɔɹˈtin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌfɔɹˈtin/",
+  "ipa_accent": "en-US"
+}

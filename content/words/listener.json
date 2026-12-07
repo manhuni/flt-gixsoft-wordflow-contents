@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_listener",
+  "text": "listener",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_listener_1",
+      "pos": "n",
+      "definition": "someone who listens to a person or to what is being said",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_listener_1",
+          "sentence": "Kim is a good listener, so people often tell her their problems.",
+          "target": "listener",
+          "ipa": "/ˈlɪs.ən.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_listener_2",
+          "sentence": "He was a patient listener and never interrupted.",
+          "target": "listener",
+          "ipa": "/ˈlɪs.ən.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɪs.ən.ɚ/",
+  "ipa_accent": "en-US"
+}

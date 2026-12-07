@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_inspire",
+  "text": "inspire",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_inspire_1",
+      "pos": "v",
+      "definition": "make someone want to do something, or give them the feeling that they can do it well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_inspire_1",
+          "sentence": "The coach's speech inspired the whole team.",
+          "target": "inspire",
+          "ipa": "/ɪnˈspaɪəɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_inspire_2",
+          "sentence": "Her music teacher inspired her to become a singer.",
+          "target": "inspire",
+          "ipa": "/ɪnˈspaɪəɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈspaɪəɹ/",
+  "ipa_accent": "en-US"
+}

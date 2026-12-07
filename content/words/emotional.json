@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_emotional",
+  "text": "emotional",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_emotional_1",
+      "pos": "adj",
+      "definition": "relating to people's feelings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_emotional_1",
+          "sentence": "She needed emotional support after her father died.",
+          "target": "emotional",
+          "ipa": "/ɪˈmoʊ.ʃən.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_emotional_2",
+          "sentence": "Children have emotional as well as physical needs.",
+          "target": "emotional",
+          "ipa": "/ɪˈmoʊ.ʃən.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈmoʊ.ʃən.əl/",
+  "ipa_accent": "en-US"
+}

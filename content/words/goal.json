@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_goal",
+  "text": "goal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_goal_1",
+      "pos": "n",
+      "definition": "something that you hope to achieve, especially after a long time or a lot of effort",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_goal_1",
+          "sentence": "My goal is to run a marathon one day.",
+          "target": "goal",
+          "ipa": "/ɡoʊl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_goal_2",
+          "sentence": "We set ourselves clear goals for the year.",
+          "target": "goal",
+          "ipa": "/ɡoʊl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡoʊl/",
+  "ipa_accent": "en-US"
+}

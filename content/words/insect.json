@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_insect",
+  "text": "insect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_insect_1",
+      "pos": "n",
+      "definition": "a very small animal with six legs and a body in three parts, often with wings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_insect_1",
+          "sentence": "Ants, bees, and flies are all insects.",
+          "target": "insect",
+          "ipa": "/ˈɪn.sɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_insect_2",
+          "sentence": "The light from the lamp attracted insects.",
+          "target": "insect",
+          "ipa": "/ˈɪn.sɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.sɛkt/",
+  "ipa_accent": "en-US"
+}

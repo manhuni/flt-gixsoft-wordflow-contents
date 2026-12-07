@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_kneel",
+  "text": "kneel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_kneel_1",
+      "pos": "v",
+      "definition": "be in or move into a position in which your body is resting on one or both knees",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_kneel_1",
+          "sentence": "She knelt to tie her little boy's shoe.",
+          "target": "She",
+          "ipa": "/nil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_kneel_2",
+          "sentence": "He knelt down beside the bed.",
+          "target": "He",
+          "ipa": "/nil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nil/",
+  "ipa_accent": "en-US"
+}

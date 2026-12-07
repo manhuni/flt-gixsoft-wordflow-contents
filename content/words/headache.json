@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_headache",
+  "text": "headache",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_headache_1",
+      "pos": "n",
+      "definition": "a pain in your head",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_headache_1",
+          "sentence": "I have a terrible headache.",
+          "target": "headache",
+          "ipa": "/ˈhɛd.ɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_headache_2",
+          "sentence": "Loud music gives me a headache.",
+          "target": "headache",
+          "ipa": "/ˈhɛd.ɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛd.ɛɪk/",
+  "ipa_accent": "en-US"
+}

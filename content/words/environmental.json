@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_environmental",
+  "text": "environmental",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_environmental_1",
+      "pos": "adj",
+      "definition": "connected with the natural world of land, water, air, plants, and animals, and with protecting it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_environmental_1",
+          "sentence": "Plastic in the ocean is a serious environmental problem.",
+          "target": "environmental",
+          "ipa": "/ɪnˌvaɪ.ɹənˈmɛn.təl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_environmental_2",
+          "sentence": "She works for an environmental group that plants trees.",
+          "target": "environmental",
+          "ipa": "/ɪnˌvaɪ.ɹənˈmɛn.təl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˌvaɪ.ɹənˈmɛn.təl/",
+  "ipa_accent": "en-US"
+}

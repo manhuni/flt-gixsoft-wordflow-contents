@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fit",
+  "text": "fit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fit_1",
+      "pos": "adj",
+      "definition": "healthy and strong, especially because of regular exercise",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fit_1",
+          "sentence": "These shoes don't fit me anymore.",
+          "target": "fit",
+          "ipa": "/fɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fit_2",
+          "sentence": "The dress fits perfectly.",
+          "target": "fit",
+          "ipa": "/fɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪt/",
+  "ipa_accent": "en-US"
+}

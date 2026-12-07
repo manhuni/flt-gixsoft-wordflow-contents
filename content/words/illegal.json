@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_illegal",
+  "text": "illegal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_illegal_1",
+      "pos": "adj",
+      "definition": "not allowed by law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_illegal_1",
+          "sentence": "It's illegal to drive without a license.",
+          "target": "illegal",
+          "ipa": "/ɪˈli.ɡəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_illegal_2",
+          "sentence": "They were arrested for selling illegal drugs.",
+          "target": "illegal",
+          "ipa": "/ɪˈli.ɡəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈli.ɡəl/",
+  "ipa_accent": "en-US"
+}

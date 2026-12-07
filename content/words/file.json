@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_file",
+  "text": "file",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_file_1",
+      "pos": "n",
+      "definition": "a box or a folder for keeping papers together, often in order",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_file_1",
+          "sentence": "I filed the receipts in the top drawer.",
+          "target": "file",
+          "ipa": "/faɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_file_2",
+          "sentence": "Please file these letters under the customer's name.",
+          "target": "file",
+          "ipa": "/faɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/faɪl/",
+  "ipa_accent": "en-US"
+}

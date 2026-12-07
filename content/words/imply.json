@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_imply",
+  "text": "imply",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_imply_1",
+      "pos": "v",
+      "definition": "suggest that something is true without saying it directly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_imply_1",
+          "sentence": "Are you implying that I'm lying?",
+          "target": "imply",
+          "ipa": "/ɪmˈplaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_imply_2",
+          "sentence": "She didn't say no, but her face implied it.",
+          "target": "She",
+          "ipa": "/ɪmˈplaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈplaɪ/",
+  "ipa_accent": "en-US"
+}

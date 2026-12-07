@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ham",
+  "text": "ham",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ham_1",
+      "pos": "n",
+      "definition": "meat from the upper part of a pig's back leg, treated with salt or smoke so that it lasts a long time, and often eaten cold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ham_1",
+          "sentence": "Would you like a slice of ham?",
+          "target": "ham",
+          "ipa": "/hæm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ham_2",
+          "sentence": "I made ham and cheese sandwiches for lunch.",
+          "target": "ham",
+          "ipa": "/hæm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hæm/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_greatly",
+  "text": "greatly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_greatly_1",
+      "pos": "adv",
+      "definition": "very much; to a large degree",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_greatly_1",
+          "sentence": "Your help is greatly appreciated.",
+          "target": "greatly",
+          "ipa": "/ˈɡɹɛɪt.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_greatly_2",
+          "sentence": "Prices vary greatly from store to store.",
+          "target": "greatly",
+          "ipa": "/ˈɡɹɛɪt.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹɛɪt.li/",
+  "ipa_accent": "en-US"
+}

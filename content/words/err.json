@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_err",
+  "text": "err",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_err_1",
+      "pos": "v",
+      "definition": "make a mistake or do something wrong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_err_1",
+          "sentence": "The judge erred in allowing the evidence.",
+          "target": "err",
+          "ipa": "/ɝ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_err_2",
+          "sentence": "If I have erred, I am sorry.",
+          "target": "err",
+          "ipa": "/ɝ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɝ/",
+  "ipa_accent": "en-US"
+}

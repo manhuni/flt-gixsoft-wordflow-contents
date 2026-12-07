@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_evident",
+  "text": "evident",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_evident_1",
+      "pos": "adj",
+      "definition": "easy to see, notice, or understand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_evident_1",
+          "sentence": "It was evident that she had been crying.",
+          "target": "evident",
+          "ipa": "/ˈɛv.ə.dənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_evident_2",
+          "sentence": "His love of music is evident in everything he does.",
+          "target": "evident",
+          "ipa": "/ˈɛv.ə.dənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛv.ə.dənt/",
+  "ipa_accent": "en-US"
+}

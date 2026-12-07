@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lawyer",
+  "text": "lawyer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lawyer_1",
+      "pos": "n",
+      "definition": "a person whose job is to give advice about the law and to speak for people in court",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lawyer_1",
+          "sentence": "You should talk to a lawyer before you sign anything.",
+          "target": "lawyer",
+          "ipa": "/ˈlɔɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lawyer_2",
+          "sentence": "Her lawyer said she was innocent.",
+          "target": "lawyer",
+          "ipa": "/ˈlɔɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɔɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

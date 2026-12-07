@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lap",
+  "text": "lap",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lap_1",
+      "pos": "n",
+      "definition": "the flat area formed by the tops of your legs when you sit down",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lap_1",
+          "sentence": "The cat sat on my lap.",
+          "target": "lap",
+          "ipa": "/læp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lap_2",
+          "sentence": "She held the baby on her lap.",
+          "target": "lap",
+          "ipa": "/læp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/læp/",
+  "ipa_accent": "en-US"
+}

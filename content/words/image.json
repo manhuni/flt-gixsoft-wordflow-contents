@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_image",
+  "text": "image",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_image_1",
+      "pos": "n",
+      "definition": "a picture of someone or something, especially one on a screen, in a photograph, or in a mirror",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_image_1",
+          "sentence": "The camera takes very sharp images.",
+          "target": "image",
+          "ipa": "/ˈɪm.ɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_image_2",
+          "sentence": "She looked at her image in the mirror.",
+          "target": "image",
+          "ipa": "/ˈɪm.ɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪm.ɪdʒ/",
+  "ipa_accent": "en-US"
+}

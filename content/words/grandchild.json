@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grandchild",
+  "text": "grandchild",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grandchild_1",
+      "pos": "n",
+      "definition": "a child of your son or of your daughter",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grandchild_1",
+          "sentence": "She has six grandchildren.",
+          "target": "grandchild",
+          "ipa": "/ˈɡɹænd.tʃaɪld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grandchild_2",
+          "sentence": "Their first grandchild was born last spring.",
+          "target": "grandchild",
+          "ipa": "/ˈɡɹænd.tʃaɪld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹænd.tʃaɪld/",
+  "ipa_accent": "en-US"
+}

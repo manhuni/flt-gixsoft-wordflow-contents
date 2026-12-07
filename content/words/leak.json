@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_leak",
+  "text": "leak",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_leak_1",
+      "pos": "v",
+      "definition": "have a small hole or crack that lets liquid or gas get out or in",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_leak_1",
+          "sentence": "The roof leaks when it rains.",
+          "target": "leak",
+          "ipa": "/lik/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_leak_2",
+          "sentence": "My pen is leaking all over my shirt.",
+          "target": "leak",
+          "ipa": "/lik/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lik/",
+  "ipa_accent": "en-US"
+}

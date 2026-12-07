@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_historic",
+  "text": "historic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_historic_1",
+      "pos": "adj",
+      "definition": "important enough to be remembered as part of history",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_historic_1",
+          "sentence": "This is a historic day for our town.",
+          "target": "historic",
+          "ipa": "/hɪˈstɔɹ.ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_historic_2",
+          "sentence": "The two leaders signed a historic agreement.",
+          "target": "historic",
+          "ipa": "/hɪˈstɔɹ.ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪˈstɔɹ.ɪk/",
+  "ipa_accent": "en-US"
+}

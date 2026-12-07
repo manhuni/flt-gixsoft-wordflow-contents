@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_eventually",
+  "text": "eventually",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_eventually_1",
+      "pos": "adv",
+      "definition": "in the end, after a long time or after a lot of delays or problems",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_eventually_1",
+          "sentence": "We waited for an hour, and eventually the bus came.",
+          "target": "eventually",
+          "ipa": "/ɪˈvɛn.tʃu.ə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_eventually_2",
+          "sentence": "He eventually found a job in another city.",
+          "target": "eventually",
+          "ipa": "/ɪˈvɛn.tʃu.ə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈvɛn.tʃu.ə.li/",
+  "ipa_accent": "en-US"
+}

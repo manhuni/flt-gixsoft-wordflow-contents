@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_entry",
+  "text": "entry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_entry_1",
+      "pos": "n",
+      "definition": "the act of coming or going into a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_entry_1",
+          "sentence": "The thieves gained entry through a back window.",
+          "target": "entry",
+          "ipa": "/ˈɛn.tɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_entry_2",
+          "sentence": "She made a quiet entry into the room.",
+          "target": "entry",
+          "ipa": "/ˈɛn.tɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.tɹi/",
+  "ipa_accent": "en-US"
+}

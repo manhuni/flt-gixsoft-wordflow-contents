@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_evidence",
+  "text": "evidence",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_evidence_1",
+      "pos": "n",
+      "definition": "facts, signs, or objects that show that something is true or that something exists",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_evidence_1",
+          "sentence": "There is no evidence that the medicine works.",
+          "target": "evidence",
+          "ipa": "/ˈɛv.ə.dəns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_evidence_2",
+          "sentence": "The doctors found evidence of an infection.",
+          "target": "evidence",
+          "ipa": "/ˈɛv.ə.dəns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛv.ə.dəns/",
+  "ipa_accent": "en-US"
+}

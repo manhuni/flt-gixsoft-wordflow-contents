@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_element",
+  "text": "element",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_element_1",
+      "pos": "n",
+      "definition": "one of the parts that something is made of, especially an important one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_element_1",
+          "sentence": "Trust is an important element of any friendship.",
+          "target": "element",
+          "ipa": "/ˈɛl.ə.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_element_2",
+          "sentence": "The film has elements of comedy and horror.",
+          "target": "element",
+          "ipa": "/ˈɛl.ə.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛl.ə.mənt/",
+  "ipa_accent": "en-US"
+}

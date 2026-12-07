@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fine",
+  "text": "fine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fine_1",
+      "pos": "adj",
+      "definition": "good enough, or acceptable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fine_1",
+          "sentence": "She got a fine for parking in the wrong place.",
+          "target": "fine",
+          "ipa": "/faɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fine_2",
+          "sentence": "The fine for dropping litter is quite high.",
+          "target": "fine",
+          "ipa": "/faɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/faɪn/",
+  "ipa_accent": "en-US"
+}

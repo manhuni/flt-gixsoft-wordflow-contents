@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hatred",
+  "text": "hatred",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hatred_1",
+      "pos": "n",
+      "definition": "a very strong feeling of not liking someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hatred_1",
+          "sentence": "His eyes were full of hatred.",
+          "target": "hatred",
+          "ipa": "/ˈhɛɪ.tɹɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hatred_2",
+          "sentence": "There is a lot of hatred between the two families.",
+          "target": "hatred",
+          "ipa": "/ˈhɛɪ.tɹɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛɪ.tɹɪd/",
+  "ipa_accent": "en-US"
+}

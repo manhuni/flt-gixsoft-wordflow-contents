@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lawn",
+  "text": "lawn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lawn_1",
+      "pos": "n",
+      "definition": "an area of short grass that is cut regularly, in front of or behind a house or in a park",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lawn_1",
+          "sentence": "My dad mows the lawn every Saturday.",
+          "target": "lawn",
+          "ipa": "/lɔn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lawn_2",
+          "sentence": "The kids were playing on the front lawn.",
+          "target": "lawn",
+          "ipa": "/lɔn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɔn/",
+  "ipa_accent": "en-US"
+}

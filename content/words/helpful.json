@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_helpful",
+  "text": "helpful",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_helpful_1",
+      "pos": "adj",
+      "definition": "useful, because it makes something easier or better",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_helpful_1",
+          "sentence": "Thanks, that's very helpful.",
+          "target": "helpful",
+          "ipa": "/ˈhɛlp.fəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_helpful_2",
+          "sentence": "The guide gives some helpful advice for new students.",
+          "target": "helpful",
+          "ipa": "/ˈhɛlp.fəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛlp.fəl/",
+  "ipa_accent": "en-US"
+}

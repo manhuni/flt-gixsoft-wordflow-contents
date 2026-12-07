@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_later",
+  "text": "later",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_later_1",
+      "pos": "adj",
+      "definition": "coming or happening after another one, or at some time in the future",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_later_1",
+          "sentence": "I'll call you later.",
+          "target": "later",
+          "ipa": "/ˈlɛɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_later_2",
+          "sentence": "Can we talk about this later?",
+          "target": "later",
+          "ipa": "/ˈlɛɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛɪ.tɚ/",
+  "ipa_accent": "en-US"
+}

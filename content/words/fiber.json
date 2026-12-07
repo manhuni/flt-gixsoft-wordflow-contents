@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fiber",
+  "text": "fiber",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fiber_1",
+      "pos": "n",
+      "definition": "a thin, long piece of a natural or man-made material, such as cotton or wool, used to make cloth or rope",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fiber_1",
+          "sentence": "Cotton is a natural fiber that keeps you cool.",
+          "target": "fiber",
+          "ipa": "/ˈfaɪ.bɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fiber_2",
+          "sentence": "The rope is made from strong plastic fibers.",
+          "target": "fiber",
+          "ipa": "/ˈfaɪ.bɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.bɚ/",
+  "ipa_accent": "en-US"
+}

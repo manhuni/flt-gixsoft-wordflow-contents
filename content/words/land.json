@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_land",
+  "text": "land",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_land_1",
+      "pos": "n",
+      "definition": "the surface of the earth that is not covered by water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_land_1",
+          "sentence": "The plane landed safely despite the storm.",
+          "target": "land",
+          "ipa": "/lænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_land_2",
+          "sentence": "We land in about two hours.",
+          "target": "land",
+          "ipa": "/lænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lænd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hell",
+  "text": "hell",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hell_1",
+      "pos": "n",
+      "definition": "in some religions, the place where bad people are believed to go after they die, to be punished forever",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hell_1",
+          "sentence": "They believe that people who do evil will go to hell.",
+          "target": "hell",
+          "ipa": "/hɛl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hell_2",
+          "sentence": "The painting shows heaven above and hell below.",
+          "target": "hell",
+          "ipa": "/hɛl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɛl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hero",
+  "text": "hero",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hero_1",
+      "pos": "n",
+      "definition": "a person who is admired for doing something very brave or good, especially for saving or helping others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hero_1",
+          "sentence": "The firefighters who saved the children are heroes.",
+          "target": "hero",
+          "ipa": "/ˈhɪɹ.oʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hero_2",
+          "sentence": "He came home from the war a hero.",
+          "target": "hero",
+          "ipa": "/ˈhɪɹ.oʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɪɹ.oʊ/",
+  "ipa_accent": "en-US"
+}

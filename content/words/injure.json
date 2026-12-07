@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_injure",
+  "text": "injure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_injure_1",
+      "pos": "v",
+      "definition": "hurt the body of a person or an animal, for example in an accident or a fight",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_injure_1",
+          "sentence": "Three people were injured in the crash.",
+          "target": "injure",
+          "ipa": "/ˈɪn.dʒɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_injure_2",
+          "sentence": "He injured his knee playing soccer.",
+          "target": "injure",
+          "ipa": "/ˈɪn.dʒɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.dʒɚ/",
+  "ipa_accent": "en-US"
+}

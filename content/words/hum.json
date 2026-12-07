@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hum",
+  "text": "hum",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hum_1",
+      "pos": "v",
+      "definition": "sing a tune with your lips closed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hum_1",
+          "sentence": "She hummed a song while she cooked.",
+          "target": "hum",
+          "ipa": "/hʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hum_2",
+          "sentence": "He was humming to himself as he worked.",
+          "target": "hum",
+          "ipa": "/hʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hʌm/",
+  "ipa_accent": "en-US"
+}

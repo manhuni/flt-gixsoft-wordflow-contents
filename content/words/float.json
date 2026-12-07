@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_float",
+  "text": "float",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_float_1",
+      "pos": "v",
+      "definition": "stay on the top of a liquid without sinking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_float_1",
+          "sentence": "Wood floats on water.",
+          "target": "float",
+          "ipa": "/floʊt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_float_2",
+          "sentence": "Dead leaves were floating on the lake.",
+          "target": "float",
+          "ipa": "/floʊt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/floʊt/",
+  "ipa_accent": "en-US"
+}

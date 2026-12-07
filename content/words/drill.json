@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drill",
+  "text": "drill",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drill_1",
+      "pos": "n",
+      "definition": "a tool or a machine for making holes, with a part that turns very fast",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drill_1",
+          "sentence": "He drilled a hole in the wall for the shelf.",
+          "target": "drill",
+          "ipa": "/dɹɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drill_2",
+          "sentence": "The dentist had to drill my tooth.",
+          "target": "drill",
+          "ipa": "/dɹɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹɪl/",
+  "ipa_accent": "en-US"
+}

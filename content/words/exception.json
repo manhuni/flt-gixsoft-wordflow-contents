@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exception",
+  "text": "exception",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exception_1",
+      "pos": "n",
+      "definition": "a case that does not follow the general rule or pattern",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exception_1",
+          "sentence": "There is always an exception to the rule.",
+          "target": "exception",
+          "ipa": "/ɪkˈsɛp.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exception_2",
+          "sentence": "Most stores are closed on Sunday, but this shop is an exception.",
+          "target": "exception",
+          "ipa": "/ɪkˈsɛp.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsɛp.ʃən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_holiday",
+  "text": "holiday",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_holiday_1",
+      "pos": "n",
+      "definition": "a day when most people do not go to work or school, often because of a national or religious celebration",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_holiday_1",
+          "sentence": "The bank is closed today because it's a holiday.",
+          "target": "holiday",
+          "ipa": "/ˈhɑ.lə.dɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_holiday_2",
+          "sentence": "Monday is a public holiday.",
+          "target": "holiday",
+          "ipa": "/ˈhɑ.lə.dɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɑ.lə.dɛɪ/",
+  "ipa_accent": "en-US"
+}

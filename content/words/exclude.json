@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exclude",
+  "text": "exclude",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exclude_1",
+      "pos": "v",
+      "definition": "deliberately not let someone take part in something or come into a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exclude_1",
+          "sentence": "The new rules exclude anyone without a ticket.",
+          "target": "exclude",
+          "ipa": "/ɪkˈsklud/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exclude_2",
+          "sentence": "The older kids excluded him from their games.",
+          "target": "exclude",
+          "ipa": "/ɪkˈsklud/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsklud/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gadget",
+  "text": "gadget",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gadget_1",
+      "pos": "n",
+      "definition": "a small tool or machine that does a particular job, often in a clever or new way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gadget_1",
+          "sentence": "This little gadget peels apples in seconds.",
+          "target": "gadget",
+          "ipa": "/ˈɡædʒ.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gadget_2",
+          "sentence": "He loves buying the latest electronic gadgets.",
+          "target": "gadget",
+          "ipa": "/ˈɡædʒ.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡædʒ.ɪt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dried",
+  "text": "dried",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dried_1",
+      "pos": "adj",
+      "definition": "with the water taken out, so that it can be kept for a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dried_1",
+          "sentence": "I like to add dried fruit to my breakfast.",
+          "target": "dried",
+          "ipa": "/dɹaɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dried_2",
+          "sentence": "There was a vase of dried flowers on the table.",
+          "target": "dried",
+          "ipa": "/dɹaɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹaɪd/",
+  "ipa_accent": "en-US"
+}

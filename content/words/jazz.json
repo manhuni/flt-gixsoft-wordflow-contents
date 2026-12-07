@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jazz",
+  "text": "jazz",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jazz_1",
+      "pos": "n",
+      "definition": "a kind of music with strong rhythms, in which the players often invent parts of the music as they play",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jazz_1",
+          "sentence": "My dad listens to jazz in the evenings.",
+          "target": "jazz",
+          "ipa": "/dʒæz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jazz_2",
+          "sentence": "She plays the piano in a jazz band.",
+          "target": "jazz",
+          "ipa": "/dʒæz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒæz/",
+  "ipa_accent": "en-US"
+}

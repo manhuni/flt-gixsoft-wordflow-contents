@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grind",
+  "text": "grind",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grind_1",
+      "pos": "v",
+      "definition": "break something such as grain or coffee beans into very small pieces or powder",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grind_1",
+          "sentence": "Grind the coffee just before you use it.",
+          "target": "Grind",
+          "ipa": "/ɡɹaɪnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grind_2",
+          "sentence": "The machine grinds the wheat into flour.",
+          "target": "grind",
+          "ipa": "/ɡɹaɪnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹaɪnd/",
+  "ipa_accent": "en-US"
+}

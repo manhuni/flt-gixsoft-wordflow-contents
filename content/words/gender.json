@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gender",
+  "text": "gender",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gender_1",
+      "pos": "n",
+      "definition": "the fact of being a man, a woman, or something else, as part of who a person is and of how society treats them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gender_1",
+          "sentence": "The form asks for your name, age, and gender.",
+          "target": "gender",
+          "ipa": "/ˈdʒɛn.dɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gender_2",
+          "sentence": "Pay should not depend on gender.",
+          "target": "gender",
+          "ipa": "/ˈdʒɛn.dɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɛn.dɚ/",
+  "ipa_accent": "en-US"
+}

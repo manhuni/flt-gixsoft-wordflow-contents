@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hall",
+  "text": "hall",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hall_1",
+      "pos": "n",
+      "definition": "the area just inside the front door of a house or an apartment, from which you reach the other rooms",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hall_1",
+          "sentence": "Leave your shoes in the hall.",
+          "target": "hall",
+          "ipa": "/hɔl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hall_2",
+          "sentence": "The phone is on a table in the hall.",
+          "target": "hall",
+          "ipa": "/hɔl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɔl/",
+  "ipa_accent": "en-US"
+}

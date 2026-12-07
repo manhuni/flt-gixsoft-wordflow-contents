@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_horn",
+  "text": "horn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_horn_1",
+      "pos": "n",
+      "definition": "one of the two hard, pointed parts that grow on the heads of some animals, such as cows and goats",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_horn_1",
+          "sentence": "The goat has two long, curved horns.",
+          "target": "horn",
+          "ipa": "/hɔɹn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_horn_2",
+          "sentence": "The bull lowered its head and showed its horns.",
+          "target": "horn",
+          "ipa": "/hɔɹn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɔɹn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_entrance",
+  "text": "entrance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_entrance_1",
+      "pos": "n",
+      "definition": "a door, gate, or opening that you go through to enter a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_entrance_1",
+          "sentence": "Meet me at the main entrance at six.",
+          "target": "entrance",
+          "ipa": "/ˈɛn.tɹəns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_entrance_2",
+          "sentence": "The entrance to the park is on the other side of the road.",
+          "target": "entrance",
+          "ipa": "/ˈɛn.tɹəns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.tɹəns/",
+  "ipa_accent": "en-US"
+}

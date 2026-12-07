@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gardener",
+  "text": "gardener",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gardener_1",
+      "pos": "n",
+      "definition": "a person whose job is to take care of a garden or a park",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gardener_1",
+          "sentence": "The gardener comes twice a week to cut the grass.",
+          "target": "gardener",
+          "ipa": "/ˈɡɑɹ.dən.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gardener_2",
+          "sentence": "The city hired three new gardeners for the park.",
+          "target": "gardener",
+          "ipa": "/ˈɡɑɹ.dən.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɑɹ.dən.ɚ/",
+  "ipa_accent": "en-US"
+}

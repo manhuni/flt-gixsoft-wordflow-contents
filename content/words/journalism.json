@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_journalism",
+  "text": "journalism",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_journalism_1",
+      "pos": "n",
+      "definition": "the work of finding out news and writing or speaking about it for newspapers, magazines, websites, television, or radio",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_journalism_1",
+          "sentence": "She studied journalism in college.",
+          "target": "journalism",
+          "ipa": "/ˈdʒɝ.nəl.ɪ.zəm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_journalism_2",
+          "sentence": "He wants a career in journalism.",
+          "target": "journalism",
+          "ipa": "/ˈdʒɝ.nəl.ɪ.zəm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɝ.nəl.ɪ.zəm/",
+  "ipa_accent": "en-US"
+}

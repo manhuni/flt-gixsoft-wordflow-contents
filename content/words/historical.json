@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_historical",
+  "text": "historical",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_historical_1",
+      "pos": "adj",
+      "definition": "connected with history or with the past",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_historical_1",
+          "sentence": "The library keeps historical records of the town.",
+          "target": "historical",
+          "ipa": "/hɪˈstɔɹ.ɪ.kəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_historical_2",
+          "sentence": "For historical reasons, the two towns share one school.",
+          "target": "historical",
+          "ipa": "/hɪˈstɔɹ.ɪ.kəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪˈstɔɹ.ɪ.kəl/",
+  "ipa_accent": "en-US"
+}

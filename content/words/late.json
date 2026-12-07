@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_late",
+  "text": "late",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_late_1",
+      "pos": "adj",
+      "definition": "arriving, happening, or done after the expected or usual time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_late_1",
+          "sentence": "The train arrived twenty minutes late.",
+          "target": "late",
+          "ipa": "/lɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_late_2",
+          "sentence": "I got up late and missed breakfast.",
+          "target": "late",
+          "ipa": "/lɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɛɪt/",
+  "ipa_accent": "en-US"
+}

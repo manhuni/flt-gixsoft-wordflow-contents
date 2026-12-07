@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_everyone",
+  "text": "everyone",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_everyone_1",
+      "pos": "pron",
+      "definition": "every person in a group; all the people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_everyone_1",
+          "sentence": "Everyone enjoyed the trip.",
+          "target": "Everyone",
+          "ipa": "/ˈɛv.ɹiˌwʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_everyone_2",
+          "sentence": "Does everyone have a seat?",
+          "target": "everyone",
+          "ipa": "/ˈɛv.ɹiˌwʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛv.ɹiˌwʌn/",
+  "ipa_accent": "en-US"
+}

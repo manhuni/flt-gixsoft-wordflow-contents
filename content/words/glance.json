@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_glance",
+  "text": "glance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_glance_1",
+      "pos": "n",
+      "definition": "a quick look at someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_glance_1",
+          "sentence": "She glanced at her watch.",
+          "target": "glance",
+          "ipa": "/ɡlæns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_glance_2",
+          "sentence": "He glanced around the room.",
+          "target": "glance",
+          "ipa": "/ɡlæns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡlæns/",
+  "ipa_accent": "en-US"
+}

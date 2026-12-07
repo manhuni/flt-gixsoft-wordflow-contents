@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_issue",
+  "text": "issue",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_issue_1",
+      "pos": "n",
+      "definition": "an important subject or problem that people discuss or argue about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_issue_1",
+          "sentence": "The police issued a warning about the storm.",
+          "target": "issue",
+          "ipa": "/ˈɪ.ʃu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_issue_2",
+          "sentence": "The company issued a statement this morning.",
+          "target": "issue",
+          "ipa": "/ˈɪ.ʃu/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪ.ʃu/",
+  "ipa_accent": "en-US"
+}

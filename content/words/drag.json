@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drag",
+  "text": "drag",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drag_1",
+      "pos": "v",
+      "definition": "pull something heavy along the ground or across a surface, often with difficulty",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drag_1",
+          "sentence": "He dragged the heavy box across the floor.",
+          "target": "drag",
+          "ipa": "/dɹæɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drag_2",
+          "sentence": "We dragged the boat up onto the beach.",
+          "target": "drag",
+          "ipa": "/dɹæɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹæɡ/",
+  "ipa_accent": "en-US"
+}

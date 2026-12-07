@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lake",
+  "text": "lake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lake_1",
+      "pos": "n",
+      "definition": "a large area of water with land all around it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lake_1",
+          "sentence": "We went swimming in the lake.",
+          "target": "lake",
+          "ipa": "/lɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lake_2",
+          "sentence": "There's a small lake behind the house.",
+          "target": "lake",
+          "ipa": "/lɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɛɪk/",
+  "ipa_accent": "en-US"
+}

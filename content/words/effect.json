@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_effect",
+  "text": "effect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_effect_1",
+      "pos": "n",
+      "definition": "a change that something causes in a person or thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_effect_1",
+          "sentence": "Lack of sleep has a bad effect on your health.",
+          "target": "effect",
+          "ipa": "/ɪˈfɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_effect_2",
+          "sentence": "The new medicine had no effect.",
+          "target": "effect",
+          "ipa": "/ɪˈfɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈfɛkt/",
+  "ipa_accent": "en-US"
+}

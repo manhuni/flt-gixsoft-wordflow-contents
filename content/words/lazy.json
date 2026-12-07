@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lazy",
+  "text": "lazy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lazy_1",
+      "pos": "adj",
+      "definition": "not wanting to work or to make an effort",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lazy_1",
+          "sentence": "He's too lazy to cook for himself.",
+          "target": "lazy",
+          "ipa": "/ˈlɛɪ.zi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lazy_2",
+          "sentence": "Don't be so lazy; help me clean up.",
+          "target": "lazy",
+          "ipa": "/ˈlɛɪ.zi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛɪ.zi/",
+  "ipa_accent": "en-US"
+}

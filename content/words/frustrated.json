@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_frustrated",
+  "text": "frustrated",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_frustrated_1",
+      "pos": "adj",
+      "definition": "annoyed and impatient because you cannot do or get what you want",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_frustrated_1",
+          "sentence": "I get frustrated when my computer is slow.",
+          "target": "frustrated",
+          "ipa": "/ˈfɹʌs.tɹɛɪ.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_frustrated_2",
+          "sentence": "She was frustrated with the lack of progress.",
+          "target": "frustrated",
+          "ipa": "/ˈfɹʌs.tɹɛɪ.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɹʌs.tɹɛɪ.tɪd/",
+  "ipa_accent": "en-US"
+}

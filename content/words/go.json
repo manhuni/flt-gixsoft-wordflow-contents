@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_go",
+  "text": "go",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_go_1",
+      "pos": "n",
+      "definition": "an attempt to do something, especially something you have not done before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_go_1",
+          "sentence": "Where are you going?",
+          "target": "go",
+          "ipa": "/ɡoʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_go_2",
+          "sentence": "Does this bus go to the station?",
+          "target": "go",
+          "ipa": "/ɡoʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡoʊ/",
+  "ipa_accent": "en-US"
+}

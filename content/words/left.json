@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_left",
+  "text": "left",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_left_1",
+      "pos": "adj",
+      "definition": "on or toward the same side as the hand that most people do not write with",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_left_1",
+          "sentence": "The bank is on the left, next to the post office.",
+          "target": "left",
+          "ipa": "/lɛft/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_left_2",
+          "sentence": "In the photo, Ana is the one on the left.",
+          "target": "left",
+          "ipa": "/lɛft/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɛft/",
+  "ipa_accent": "en-US"
+}

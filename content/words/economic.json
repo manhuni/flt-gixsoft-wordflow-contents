@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_economic",
+  "text": "economic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_economic_1",
+      "pos": "adj",
+      "definition": "relating to trade, industry, and money in a country or area",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_economic_1",
+          "sentence": "The country is going through a period of slow economic growth.",
+          "target": "economic",
+          "ipa": "/ˌɛk.əˈnɑ.mɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_economic_2",
+          "sentence": "The government announced new economic policies.",
+          "target": "economic",
+          "ipa": "/ˌɛk.əˈnɑ.mɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛk.əˈnɑ.mɪk/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_individual",
+  "text": "individual",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_individual_1",
+      "pos": "adj",
+      "definition": "considered separately from the other people or things in a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_individual_1",
+          "sentence": "Each individual has the right to choose.",
+          "target": "individual",
+          "ipa": "/ˌɪn.dəˈvɪdʒ.u.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_individual_2",
+          "sentence": "We work as a team, but we are paid as individuals.",
+          "target": "individual",
+          "ipa": "/ˌɪn.dəˈvɪdʒ.u.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪn.dəˈvɪdʒ.u.əl/",
+  "ipa_accent": "en-US"
+}

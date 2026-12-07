@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_letter",
+  "text": "letter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_letter_1",
+      "pos": "n",
+      "definition": "a written message that you put in an envelope and send to someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_letter_1",
+          "sentence": "I got a letter from my grandmother today.",
+          "target": "letter",
+          "ipa": "/ˈlɛt.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_letter_2",
+          "sentence": "She wrote a letter to the bank about the mistake.",
+          "target": "letter",
+          "ipa": "/ˈlɛt.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛt.ɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dom",
+  "text": "-dom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dom_1",
+      "pos": "suffix",
+      "definition": "added to an adjective or noun to make a noun meaning the state of being something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dom_1",
+          "sentence": "The prisoners finally won their freedom.",
+          "target": "freedom",
+          "ipa": "/dəm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dom_2",
+          "sentence": "She was tired of the boredom of her job.",
+          "target": "boredom",
+          "ipa": "/dəm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəm/",
+  "ipa_accent": "en-US"
+}

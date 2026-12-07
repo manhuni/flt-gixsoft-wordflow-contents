@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_focus",
+  "text": "focus",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_focus_1",
+      "pos": "n",
+      "definition": "the thing or the person that people give most of their attention to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_focus_1",
+          "sentence": "I can't focus with all this noise.",
+          "target": "focus",
+          "ipa": "/ˈfoʊ.kəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_focus_2",
+          "sentence": "She wants to focus on her studies this year.",
+          "target": "focus",
+          "ipa": "/ˈfoʊ.kəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfoʊ.kəs/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_impressive",
+  "text": "impressive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_impressive_1",
+      "pos": "adj",
+      "definition": "so good, large, or skillful that people admire them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_impressive_1",
+          "sentence": "Your English is very impressive.",
+          "target": "impressive",
+          "ipa": "/ɪmˈpɹɛs.ɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_impressive_2",
+          "sentence": "The view from the top was impressive.",
+          "target": "impressive",
+          "ipa": "/ɪmˈpɹɛs.ɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɹɛs.ɪv/",
+  "ipa_accent": "en-US"
+}

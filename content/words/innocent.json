@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_innocent",
+  "text": "innocent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_innocent_1",
+      "pos": "adj",
+      "definition": "not guilty of a crime or of doing something wrong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_innocent_1",
+          "sentence": "He says he is innocent.",
+          "target": "innocent",
+          "ipa": "/ˈɪn.ə.sənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_innocent_2",
+          "sentence": "They sent an innocent man to prison.",
+          "target": "innocent",
+          "ipa": "/ˈɪn.ə.sənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.ə.sənt/",
+  "ipa_accent": "en-US"
+}

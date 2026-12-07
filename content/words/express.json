@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_express",
+  "text": "express",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_express_1",
+      "pos": "v",
+      "definition": "show a feeling, an opinion, or an idea in words or in some other way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_express_1",
+          "sentence": "She expressed surprise at the news.",
+          "target": "express",
+          "ipa": "/ɪkˈspɹɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_express_2",
+          "sentence": "It's hard to express how grateful I am.",
+          "target": "express",
+          "ipa": "/ɪkˈspɹɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɹɛs/",
+  "ipa_accent": "en-US"
+}

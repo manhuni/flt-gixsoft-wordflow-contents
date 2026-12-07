@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_glow",
+  "text": "glow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_glow_1",
+      "pos": "v",
+      "definition": "give out a soft, steady light without flames, often because of heat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_glow_1",
+          "sentence": "The coals glowed red in the fire.",
+          "target": "glow",
+          "ipa": "/ɡloʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_glow_2",
+          "sentence": "The numbers on the clock glow in the dark.",
+          "target": "glow",
+          "ipa": "/ɡloʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡloʊ/",
+  "ipa_accent": "en-US"
+}

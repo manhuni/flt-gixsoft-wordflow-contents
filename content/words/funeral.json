@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_funeral",
+  "text": "funeral",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_funeral_1",
+      "pos": "n",
+      "definition": "a ceremony held after someone dies, usually before the body is buried or burned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_funeral_1",
+          "sentence": "Hundreds of people came to her funeral.",
+          "target": "funeral",
+          "ipa": "/ˈfju.nɚ.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_funeral_2",
+          "sentence": "The funeral will be on Friday morning.",
+          "target": "funeral",
+          "ipa": "/ˈfju.nɚ.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfju.nɚ.əl/",
+  "ipa_accent": "en-US"
+}

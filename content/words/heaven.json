@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_heaven",
+  "text": "heaven",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_heaven_1",
+      "pos": "n",
+      "definition": "in some religions, the place where God or the gods are believed to live, and where good people are believed to go after they die",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_heaven_1",
+          "sentence": "She believes that her grandmother is in heaven.",
+          "target": "heaven",
+          "ipa": "/ˈhɛv.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_heaven_2",
+          "sentence": "Do you think good people go to heaven?",
+          "target": "heaven",
+          "ipa": "/ˈhɛv.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛv.ən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_garbage",
+  "text": "garbage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_garbage_1",
+      "pos": "n",
+      "definition": "things that you throw away, such as old food, paper, and empty containers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_garbage_1",
+          "sentence": "Can you take out the garbage tonight?",
+          "target": "garbage",
+          "ipa": "/ˈɡɑɹ.bɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_garbage_2",
+          "sentence": "Do not leave garbage on the beach.",
+          "target": "garbage",
+          "ipa": "/ˈɡɑɹ.bɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɑɹ.bɪdʒ/",
+  "ipa_accent": "en-US"
+}

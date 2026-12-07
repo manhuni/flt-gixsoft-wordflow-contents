@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drive",
+  "text": "drive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drive_1",
+      "pos": "n",
+      "definition": "a trip in a car",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drive_1",
+          "sentence": "Can you drive?",
+          "target": "drive",
+          "ipa": "/dɹaɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drive_2",
+          "sentence": "She drives a small red car.",
+          "target": "drive",
+          "ipa": "/dɹaɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹaɪv/",
+  "ipa_accent": "en-US"
+}

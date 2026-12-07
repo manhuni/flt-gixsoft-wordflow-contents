@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_estimate",
+  "text": "estimate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_estimate_1",
+      "pos": "n",
+      "definition": "a guess about the size, amount, cost, or value of something, based on the facts that are known",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_estimate_1",
+          "sentence": "I estimate that the trip will take about three hours.",
+          "target": "estimate",
+          "ipa": "/ˈɛs.tə.mət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_estimate_2",
+          "sentence": "Can you estimate how long the job will take?",
+          "target": "estimate",
+          "ipa": "/ˈɛs.tə.mət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛs.tə.mət/",
+  "ipa_accent": "en-US"
+}

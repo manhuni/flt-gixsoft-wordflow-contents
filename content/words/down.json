@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_down",
+  "text": "down",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_down_1",
+      "pos": "adj",
+      "definition": "sad and without much energy or hope",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_down_1",
+          "sentence": "They walked down the hill.",
+          "target": "down",
+          "ipa": "/daʊn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_down_2",
+          "sentence": "Tears ran down her face.",
+          "target": "down",
+          "ipa": "/daʊn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/daʊn/",
+  "ipa_accent": "en-US"
+}

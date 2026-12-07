@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_get",
+  "text": "get",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_get_1",
+      "pos": "v",
+      "definition": "come to have something, for example by receiving it, buying it, finding it, or earning it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_get_1",
+          "sentence": "I got a long email from Ana this morning.",
+          "target": "I",
+          "ipa": "/ɡɛt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_get_2",
+          "sentence": "Where did you get those shoes?",
+          "target": "get",
+          "ipa": "/ɡɛt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɛt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hug",
+  "text": "hug",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hug_1",
+      "pos": "n",
+      "definition": "a movement in which you put your arms around someone and hold them close to you, to show love or friendship",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hug_1",
+          "sentence": "She hugged her son when he came home.",
+          "target": "hug",
+          "ipa": "/hʌɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hug_2",
+          "sentence": "They hugged and said goodbye.",
+          "target": "hug",
+          "ipa": "/hʌɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hʌɡ/",
+  "ipa_accent": "en-US"
+}

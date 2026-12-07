@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_foggy",
+  "text": "foggy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_foggy_1",
+      "pos": "adj",
+      "definition": "with a lot of fog, so that it is hard to see",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_foggy_1",
+          "sentence": "It was a cold, foggy morning.",
+          "target": "foggy",
+          "ipa": "/ˈfɑ.ɡi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_foggy_2",
+          "sentence": "Drive slowly in foggy weather.",
+          "target": "foggy",
+          "ipa": "/ˈfɑ.ɡi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɑ.ɡi/",
+  "ipa_accent": "en-US"
+}

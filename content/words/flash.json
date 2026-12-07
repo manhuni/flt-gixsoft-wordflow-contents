@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flash",
+  "text": "flash",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flash_1",
+      "pos": "n",
+      "definition": "a sudden bright light that lasts a very short time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flash_1",
+          "sentence": "Lightning flashed across the sky.",
+          "target": "flash",
+          "ipa": "/flæʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flash_2",
+          "sentence": "A red light was flashing on the machine.",
+          "target": "flash",
+          "ipa": "/flæʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flæʃ/",
+  "ipa_accent": "en-US"
+}

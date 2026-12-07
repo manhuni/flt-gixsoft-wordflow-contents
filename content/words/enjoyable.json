@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enjoyable",
+  "text": "enjoyable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enjoyable_1",
+      "pos": "adj",
+      "definition": "giving you pleasure",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enjoyable_1",
+          "sentence": "Thank you for a very enjoyable evening.",
+          "target": "enjoyable",
+          "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enjoyable_2",
+          "sentence": "The trip was more enjoyable than we expected.",
+          "target": "enjoyable",
+          "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+  "ipa_accent": "en-US"
+}

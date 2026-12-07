@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_embody",
+  "text": "embody",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_embody_1",
+      "pos": "v",
+      "definition": "show an idea or quality clearly and completely in what you are or what you do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_embody_1",
+          "sentence": "She embodies everything that is good about teaching.",
+          "target": "She",
+          "ipa": "/ɪmˈbɑ.di/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_embody_2",
+          "sentence": "For many people, the old bridge embodies the spirit of the town.",
+          "target": "For",
+          "ipa": "/ɪmˈbɑ.di/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈbɑ.di/",
+  "ipa_accent": "en-US"
+}

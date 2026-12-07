@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_efficiency",
+  "text": "efficiency",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_efficiency_1",
+      "pos": "n",
+      "definition": "the quality of working well and quickly without wasting time, money, or effort",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_efficiency_1",
+          "sentence": "The new system has improved the efficiency of the office.",
+          "target": "efficiency",
+          "ipa": "/ɪˈfɪʃ.ən.si/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_efficiency_2",
+          "sentence": "She runs the hotel with great efficiency.",
+          "target": "efficiency",
+          "ipa": "/ɪˈfɪʃ.ən.si/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈfɪʃ.ən.si/",
+  "ipa_accent": "en-US"
+}

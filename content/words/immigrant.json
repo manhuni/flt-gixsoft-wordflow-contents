@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_immigrant",
+  "text": "immigrant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_immigrant_1",
+      "pos": "n",
+      "definition": "a person who comes to live in a country after leaving their own country",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_immigrant_1",
+          "sentence": "My grandparents were immigrants who arrived with almost nothing.",
+          "target": "immigrant",
+          "ipa": "/ˈɪm.ə.ɡɹənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_immigrant_2",
+          "sentence": "The city has a large immigrant community.",
+          "target": "immigrant",
+          "ipa": "/ˈɪm.ə.ɡɹənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪm.ə.ɡɹənt/",
+  "ipa_accent": "en-US"
+}

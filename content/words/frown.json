@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_frown",
+  "text": "frown",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_frown_1",
+      "pos": "v",
+      "definition": "bring your eyebrows together so that lines appear on your forehead, because you are angry, worried, or thinking hard",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_frown_1",
+          "sentence": "Why are you frowning? Is something wrong?",
+          "target": "frown",
+          "ipa": "/fɹaʊn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_frown_2",
+          "sentence": "She frowned at the noise from next door.",
+          "target": "frown",
+          "ipa": "/fɹaʊn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹaʊn/",
+  "ipa_accent": "en-US"
+}

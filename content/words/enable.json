@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enable",
+  "text": "enable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enable_1",
+      "pos": "v",
+      "definition": "give someone the ability or the chance to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enable_1",
+          "sentence": "The money enabled her to finish her studies.",
+          "target": "enable",
+          "ipa": "/ɪˈnɛɪ.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enable_2",
+          "sentence": "Online banking enables customers to pay bills at any time.",
+          "target": "enable",
+          "ipa": "/ɪˈnɛɪ.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈnɛɪ.bəl/",
+  "ipa_accent": "en-US"
+}

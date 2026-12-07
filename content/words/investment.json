@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_investment",
+  "text": "investment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_investment_1",
+      "pos": "n",
+      "definition": "money that is put into a business, a building, land, or a plan so that more money or some other benefit will come back later",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_investment_1",
+          "sentence": "The town needs more investment in schools and roads.",
+          "target": "investment",
+          "ipa": "/ɪnˈvɛst.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_investment_2",
+          "sentence": "They made a large investment in new machines.",
+          "target": "investment",
+          "ipa": "/ɪnˈvɛst.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈvɛst.mənt/",
+  "ipa_accent": "en-US"
+}

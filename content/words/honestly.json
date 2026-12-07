@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_honestly",
+  "text": "honestly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_honestly_1",
+      "pos": "adv",
+      "definition": "in a way that is truthful and fair",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_honestly_1",
+          "sentence": "Please answer the questions honestly.",
+          "target": "honestly",
+          "ipa": "/ˈɑ.nəst.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_honestly_2",
+          "sentence": "He earned his money honestly.",
+          "target": "honestly",
+          "ipa": "/ˈɑ.nəst.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑ.nəst.li/",
+  "ipa_accent": "en-US"
+}

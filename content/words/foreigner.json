@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_foreigner",
+  "text": "foreigner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_foreigner_1",
+      "pos": "n",
+      "definition": "a person who comes from another country",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_foreigner_1",
+          "sentence": "As a foreigner, she needed a visa to work there.",
+          "target": "foreigner",
+          "ipa": "/ˈfɔɹ.ə.nɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_foreigner_2",
+          "sentence": "Many foreigners come to the city to study.",
+          "target": "foreigner",
+          "ipa": "/ˈfɔɹ.ə.nɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.ə.nɚ/",
+  "ipa_accent": "en-US"
+}

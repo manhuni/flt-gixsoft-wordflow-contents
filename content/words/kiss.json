@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_kiss",
+  "text": "kiss",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_kiss_1",
+      "pos": "n",
+      "definition": "a touch with your lips to show love, or to say hello or goodbye",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_kiss_1",
+          "sentence": "She kissed her son goodnight.",
+          "target": "kiss",
+          "ipa": "/kɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_kiss_2",
+          "sentence": "He kissed her on the cheek.",
+          "target": "kiss",
+          "ipa": "/kɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɪs/",
+  "ipa_accent": "en-US"
+}

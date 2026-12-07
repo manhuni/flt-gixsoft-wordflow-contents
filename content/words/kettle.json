@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_kettle",
+  "text": "kettle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_kettle_1",
+      "pos": "n",
+      "definition": "a container with a lid, a handle, and a short tube for pouring, used for boiling water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_kettle_1",
+          "sentence": "I'll put the kettle on and make some tea.",
+          "target": "kettle",
+          "ipa": "/ˈkɛt.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_kettle_2",
+          "sentence": "The kettle is boiling.",
+          "target": "kettle",
+          "ipa": "/ˈkɛt.əl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛt.əl/",
+  "ipa_accent": "en-US"
+}

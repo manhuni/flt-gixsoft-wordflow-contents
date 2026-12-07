@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_handbag",
+  "text": "handbag",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_handbag_1",
+      "pos": "n",
+      "definition": "a small bag that a woman uses for carrying money, keys, and other small things she needs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_handbag_1",
+          "sentence": "She took her keys out of her handbag.",
+          "target": "handbag",
+          "ipa": "/ˈhænd.bæɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_handbag_2",
+          "sentence": "Someone stole my handbag on the train.",
+          "target": "handbag",
+          "ipa": "/ˈhænd.bæɡ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhænd.bæɡ/",
+  "ipa_accent": "en-US"
+}

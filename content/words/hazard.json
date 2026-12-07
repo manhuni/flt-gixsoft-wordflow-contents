@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hazard",
+  "text": "hazard",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hazard_1",
+      "pos": "n",
+      "definition": "something that could hurt people or cause damage",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hazard_1",
+          "sentence": "Those old wires are a fire hazard.",
+          "target": "hazard",
+          "ipa": "/ˈhæz.ɚd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hazard_2",
+          "sentence": "Loose rugs can be a hazard for older people.",
+          "target": "hazard",
+          "ipa": "/ˈhæz.ɚd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhæz.ɚd/",
+  "ipa_accent": "en-US"
+}

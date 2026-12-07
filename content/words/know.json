@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_know",
+  "text": "know",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_know_1",
+      "pos": "v",
+      "definition": "have information in your mind, or be sure that something is true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_know_1",
+          "sentence": "I don't know his phone number.",
+          "target": "know",
+          "ipa": "/noʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_know_2",
+          "sentence": "Do you know where the station is?",
+          "target": "know",
+          "ipa": "/noʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/noʊ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_finally",
+  "text": "finally",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_finally_1",
+      "pos": "adv",
+      "definition": "after a long time, especially after waiting or after a lot of problems",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_finally_1",
+          "sentence": "The bus finally arrived after forty minutes.",
+          "target": "finally",
+          "ipa": "/ˈfaɪ.nə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_finally_2",
+          "sentence": "I've finally finished my homework!",
+          "target": "finally",
+          "ipa": "/ˈfaɪ.nə.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.nə.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_keyboard",
+  "text": "keyboard",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_keyboard_1",
+      "pos": "n",
+      "definition": "a set of keys that you press to type on a computer or a similar machine",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_keyboard_1",
+          "sentence": "I spilled coffee on my keyboard.",
+          "target": "keyboard",
+          "ipa": "/ˈki.bɔɹd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_keyboard_2",
+          "sentence": "She types fast without looking at the keyboard.",
+          "target": "keyboard",
+          "ipa": "/ˈki.bɔɹd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈki.bɔɹd/",
+  "ipa_accent": "en-US"
+}

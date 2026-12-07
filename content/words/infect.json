@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_infect",
+  "text": "infect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_infect_1",
+      "pos": "v",
+      "definition": "pass a disease to a person, an animal, or a plant, or make a part of the body full of germs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_infect_1",
+          "sentence": "One sick child can infect the whole class.",
+          "target": "infect",
+          "ipa": "/ɪnˈfɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_infect_2",
+          "sentence": "The virus can infect both people and animals.",
+          "target": "infect",
+          "ipa": "/ɪnˈfɛkt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈfɛkt/",
+  "ipa_accent": "en-US"
+}

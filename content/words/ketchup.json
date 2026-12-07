@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ketchup",
+  "text": "ketchup",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ketchup_1",
+      "pos": "n",
+      "definition": "a thick, sweet red sauce that is eaten with foods such as fries and meat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ketchup_1",
+          "sentence": "Can you pass the ketchup, please?",
+          "target": "ketchup",
+          "ipa": "/ˈkɛtʃ.əp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ketchup_2",
+          "sentence": "He puts ketchup on everything.",
+          "target": "ketchup",
+          "ipa": "/ˈkɛtʃ.əp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛtʃ.əp/",
+  "ipa_accent": "en-US"
+}

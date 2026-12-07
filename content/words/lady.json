@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lady",
+  "text": "lady",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lady_1",
+      "pos": "n",
+      "definition": "a woman",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lady_1",
+          "sentence": "There's a lady at the door who wants to see you.",
+          "target": "lady",
+          "ipa": "/ˈlɛɪ.di/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lady_2",
+          "sentence": "An old lady lives in the apartment upstairs.",
+          "target": "lady",
+          "ipa": "/ˈlɛɪ.di/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛɪ.di/",
+  "ipa_accent": "en-US"
+}

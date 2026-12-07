@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_elderly",
+  "text": "elderly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_elderly_1",
+      "pos": "adj",
+      "definition": "fairly old, and past middle age",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_elderly_1",
+          "sentence": "She looks after her elderly parents.",
+          "target": "elderly",
+          "ipa": "/ˈɛl.dɚ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_elderly_2",
+          "sentence": "An elderly man was waiting at the bus stop.",
+          "target": "elderly",
+          "ipa": "/ˈɛl.dɚ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛl.dɚ.li/",
+  "ipa_accent": "en-US"
+}

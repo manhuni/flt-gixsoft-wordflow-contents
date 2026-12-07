@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fond",
+  "text": "fond",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fond_1",
+      "pos": "adj",
+      "definition": "liking someone very much, especially someone you have known for a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fond_1",
+          "sentence": "I'm very fond of my aunt.",
+          "target": "fond",
+          "ipa": "/fɑnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fond_2",
+          "sentence": "The children became fond of their new teacher.",
+          "target": "fond",
+          "ipa": "/fɑnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɑnd/",
+  "ipa_accent": "en-US"
+}

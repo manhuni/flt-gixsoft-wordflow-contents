@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_effectively",
+  "text": "effectively",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_effectively_1",
+      "pos": "adv",
+      "definition": "in a way that produces the result that is wanted",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_effectively_1",
+          "sentence": "This medicine works effectively against pain.",
+          "target": "effectively",
+          "ipa": "/ɪˈfɛk.tɪv.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_effectively_2",
+          "sentence": "We need to use our time more effectively.",
+          "target": "effectively",
+          "ipa": "/ɪˈfɛk.tɪv.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈfɛk.tɪv.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fluid",
+  "text": "fluid",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fluid_1",
+      "pos": "n",
+      "definition": "a liquid, especially one in the body or one used in a machine",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fluid_1",
+          "sentence": "The car was leaking brake fluid.",
+          "target": "fluid",
+          "ipa": "/ˈflu.ɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fluid_2",
+          "sentence": "Use a cleaning fluid to get the marks off the glass.",
+          "target": "fluid",
+          "ipa": "/ˈflu.ɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈflu.ɪd/",
+  "ipa_accent": "en-US"
+}

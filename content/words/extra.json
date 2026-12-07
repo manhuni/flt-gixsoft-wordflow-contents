@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_extra",
+  "text": "extra",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_extra_1",
+      "pos": "adj",
+      "definition": "more than is usual, needed, or expected",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_extra_1",
+          "sentence": "The car comes with extras such as a sunroof and leather seats.",
+          "target": "extra",
+          "ipa": "/ˈɛk.stɹə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_extra_2",
+          "sentence": "Breakfast is included, but drinks from the minibar are extras.",
+          "target": "extra",
+          "ipa": "/ˈɛk.stɹə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛk.stɹə/",
+  "ipa_accent": "en-US"
+}

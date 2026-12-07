@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_feel",
+  "text": "feel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_feel_1",
+      "pos": "n",
+      "definition": "the way that something seems when you touch it or hold it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_feel_1",
+          "sentence": "I feel tired.",
+          "target": "feel",
+          "ipa": "/fil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_feel_2",
+          "sentence": "She felt happy for the first time in months.",
+          "target": "She",
+          "ipa": "/fil/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fil/",
+  "ipa_accent": "en-US"
+}

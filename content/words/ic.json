@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ic",
+  "text": "-ic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ic_1",
+      "pos": "suffix",
+      "definition": "added to a noun to make an adjective meaning connected with that thing, or having its qualities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ic_1",
+          "sentence": "She has always been very artistic.",
+          "target": "artistic",
+          "ipa": "/ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ic_2",
+          "sentence": "It was a heroic thing to do.",
+          "target": "heroic",
+          "ipa": "/ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪk/",
+  "ipa_accent": "en-US"
+}

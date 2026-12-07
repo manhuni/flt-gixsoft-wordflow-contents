@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_impression",
+  "text": "impression",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_impression_1",
+      "pos": "n",
+      "definition": "an idea or feeling about someone or something, often formed quickly and without much information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_impression_1",
+          "sentence": "My first impression of her was that she was shy.",
+          "target": "impression",
+          "ipa": "/ɪmˈpɹɛʃ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_impression_2",
+          "sentence": "I got the impression that he didn't want to talk.",
+          "target": "impression",
+          "ipa": "/ɪmˈpɹɛʃ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɹɛʃ.ən/",
+  "ipa_accent": "en-US"
+}

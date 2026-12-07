@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_harm",
+  "text": "harm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_harm_1",
+      "pos": "n",
+      "definition": "physical or mental damage or injury, or a bad effect on someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_harm_1",
+          "sentence": "He would never harm anyone.",
+          "target": "harm",
+          "ipa": "/hɑɹm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_harm_2",
+          "sentence": "These chemicals can harm the environment.",
+          "target": "harm",
+          "ipa": "/hɑɹm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɑɹm/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_handy",
+  "text": "handy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_handy_1",
+      "pos": "adj",
+      "definition": "useful and easy to use",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_handy_1",
+          "sentence": "This little knife is very handy for camping.",
+          "target": "handy",
+          "ipa": "/ˈhæn.di/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_handy_2",
+          "sentence": "The website has some handy tips for travelers.",
+          "target": "handy",
+          "ipa": "/ˈhæn.di/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhæn.di/",
+  "ipa_accent": "en-US"
+}

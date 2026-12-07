@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_justify",
+  "text": "justify",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_justify_1",
+      "pos": "v",
+      "definition": "show or explain that a decision or action is right or reasonable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_justify_1",
+          "sentence": "How can you justify spending so much money on a car?",
+          "target": "justify",
+          "ipa": "/ˈdʒʌs.təˌfaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_justify_2",
+          "sentence": "She tried to justify her decision to the rest of the team.",
+          "target": "justify",
+          "ipa": "/ˈdʒʌs.təˌfaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒʌs.təˌfaɪ/",
+  "ipa_accent": "en-US"
+}

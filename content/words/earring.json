@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_earring",
+  "text": "earring",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_earring_1",
+      "pos": "n",
+      "definition": "a piece of jewelry worn on the ear, often through a small hole in the soft lower part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_earring_1",
+          "sentence": "She was wearing a pair of gold earrings.",
+          "target": "earring",
+          "ipa": "/ˈɪɹ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_earring_2",
+          "sentence": "I lost one of my earrings at the party.",
+          "target": "earring",
+          "ipa": "/ˈɪɹ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪɹ.ɪŋ/",
+  "ipa_accent": "en-US"
+}

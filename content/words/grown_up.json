@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grown_up",
+  "text": "grown-up",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grown_up_1",
+      "pos": "adj",
+      "definition": "having become an adult",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grown_up_1",
+          "sentence": "Ask a grown-up to help you with the scissors.",
+          "target": "grown-up",
+          "ipa": "/ˈɡɹoʊnˌʌp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grown_up_2",
+          "sentence": "The grown-ups were talking in the kitchen while the children played.",
+          "target": "grown-up",
+          "ipa": "/ˈɡɹoʊnˌʌp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹoʊnˌʌp/",
+  "ipa_accent": "en-US"
+}

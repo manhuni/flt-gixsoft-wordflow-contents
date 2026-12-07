@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_highway",
+  "text": "highway",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_highway_1",
+      "pos": "n",
+      "definition": "a wide main road for traveling fast between cities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_highway_1",
+          "sentence": "Take the highway north for about an hour.",
+          "target": "highway",
+          "ipa": "/ˈhaɪ.wɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_highway_2",
+          "sentence": "There was an accident on the highway this morning.",
+          "target": "highway",
+          "ipa": "/ˈhaɪ.wɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhaɪ.wɛɪ/",
+  "ipa_accent": "en-US"
+}

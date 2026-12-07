@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grab",
+  "text": "grab",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grab_1",
+      "pos": "v",
+      "definition": "take hold of someone or something suddenly and roughly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grab_1",
+          "sentence": "He grabbed my arm.",
+          "target": "grab",
+          "ipa": "/ɡɹæb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grab_2",
+          "sentence": "She grabbed her bag and ran for the bus.",
+          "target": "grab",
+          "ipa": "/ɡɹæb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹæb/",
+  "ipa_accent": "en-US"
+}

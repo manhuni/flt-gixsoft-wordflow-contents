@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dusty",
+  "text": "dusty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dusty_1",
+      "pos": "adj",
+      "definition": "covered with dust or full of dust",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dusty_1",
+          "sentence": "We drove for hours along a dusty road.",
+          "target": "dusty",
+          "ipa": "/ˈdʌs.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dusty_2",
+          "sentence": "The old books on the top shelf were very dusty.",
+          "target": "dusty",
+          "ipa": "/ˈdʌs.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʌs.ti/",
+  "ipa_accent": "en-US"
+}

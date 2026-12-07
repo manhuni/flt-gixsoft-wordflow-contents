@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exhibition",
+  "text": "exhibition",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exhibition_1",
+      "pos": "n",
+      "definition": "a public show of objects such as works of art or new products, which people come to look at",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exhibition_1",
+          "sentence": "We went to an exhibition of modern art.",
+          "target": "exhibition",
+          "ipa": "/ˌɛk.səˈbɪʃ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exhibition_2",
+          "sentence": "The museum is holding an exhibition on the history of photography.",
+          "target": "exhibition",
+          "ipa": "/ˌɛk.səˈbɪʃ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛk.səˈbɪʃ.ən/",
+  "ipa_accent": "en-US"
+}

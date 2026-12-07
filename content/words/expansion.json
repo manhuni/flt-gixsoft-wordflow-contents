@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expansion",
+  "text": "expansion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expansion_1",
+      "pos": "n",
+      "definition": "an increase in size, number, or importance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expansion_1",
+          "sentence": "The company is planning a rapid expansion into new markets.",
+          "target": "expansion",
+          "ipa": "/ɪkˈspæn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expansion_2",
+          "sentence": "The expansion of the city has taken over nearby farmland.",
+          "target": "expansion",
+          "ipa": "/ɪkˈspæn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspæn.ʃən/",
+  "ipa_accent": "en-US"
+}

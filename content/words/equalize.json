@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_equalize",
+  "text": "equalize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_equalize_1",
+      "pos": "v",
+      "definition": "make things the same in amount, size, or level",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_equalize_1",
+          "sentence": "The new law aims to equalize pay for men and women.",
+          "target": "equalize",
+          "ipa": "/ˈi.kwə.laɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_equalize_2",
+          "sentence": "Open the window a little to equalize the pressure.",
+          "target": "equalize",
+          "ipa": "/ˈi.kwə.laɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.kwə.laɪz/",
+  "ipa_accent": "en-US"
+}

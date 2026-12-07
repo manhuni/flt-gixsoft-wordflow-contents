@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_future",
+  "text": "future",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_future_1",
+      "pos": "adj",
+      "definition": "happening or existing at a time after now",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_future_1",
+          "sentence": "Nobody knows what will happen in the future.",
+          "target": "future",
+          "ipa": "/ˈfju.tʃɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_future_2",
+          "sentence": "We hope to visit you in the near future.",
+          "target": "future",
+          "ipa": "/ˈfju.tʃɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfju.tʃɚ/",
+  "ipa_accent": "en-US"
+}

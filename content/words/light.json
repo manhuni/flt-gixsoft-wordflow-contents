@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_light",
+  "text": "light",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_light_1",
+      "pos": "adj",
+      "definition": "not weighing much, and easy to lift or carry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_light_1",
+          "sentence": "He lit a candle and turned off the lamp.",
+          "target": "He",
+          "ipa": "/laɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_light_2",
+          "sentence": "Can you light the fire?",
+          "target": "light",
+          "ipa": "/laɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/laɪt/",
+  "ipa_accent": "en-US"
+}

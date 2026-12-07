@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_home",
+  "text": "home",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_home_1",
+      "pos": "adv",
+      "definition": "to or at the place where you live",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_home_1",
+          "sentence": "I usually leave home at eight.",
+          "target": "home",
+          "ipa": "/hoʊm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_home_2",
+          "sentence": "Welcome to our home.",
+          "target": "home",
+          "ipa": "/hoʊm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hoʊm/",
+  "ipa_accent": "en-US"
+}

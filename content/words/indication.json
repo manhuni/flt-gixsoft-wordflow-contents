@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_indication",
+  "text": "indication",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_indication_1",
+      "pos": "n",
+      "definition": "a sign that something is true, exists, or will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_indication_1",
+          "sentence": "There's no indication that he's coming back.",
+          "target": "indication",
+          "ipa": "/ˌɪn.dəˈkɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_indication_2",
+          "sentence": "She gave no indication of being unhappy.",
+          "target": "indication",
+          "ipa": "/ˌɪn.dəˈkɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪn.dəˈkɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

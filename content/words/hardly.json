@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hardly",
+  "text": "hardly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hardly_1",
+      "pos": "adv",
+      "definition": "almost not, or only a very little",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hardly_1",
+          "sentence": "I could hardly hear what she was saying.",
+          "target": "hardly",
+          "ipa": "/ˈhɑɹd.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hardly_2",
+          "sentence": "We hardly ever go out these days.",
+          "target": "hardly",
+          "ipa": "/ˈhɑɹd.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɑɹd.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_experienced",
+  "text": "experienced",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_experienced_1",
+      "pos": "adj",
+      "definition": "having skill or knowledge because you have done something many times or for a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_experienced_1",
+          "sentence": "We need an experienced driver for this trip.",
+          "target": "experienced",
+          "ipa": "/ɪkˈspɪɹ.i.ənst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_experienced_2",
+          "sentence": "She is very experienced in dealing with angry customers.",
+          "target": "experienced",
+          "ipa": "/ɪkˈspɪɹ.i.ənst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɪɹ.i.ənst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_heart",
+  "text": "heart",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_heart_1",
+      "pos": "n",
+      "definition": "the part inside the chest that pushes blood around the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_heart_1",
+          "sentence": "Her heart was beating fast.",
+          "target": "heart",
+          "ipa": "/hɑɹt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_heart_2",
+          "sentence": "He has a weak heart.",
+          "target": "heart",
+          "ipa": "/hɑɹt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɑɹt/",
+  "ipa_accent": "en-US"
+}

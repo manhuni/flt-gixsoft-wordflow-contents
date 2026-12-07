@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_earn",
+  "text": "earn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_earn_1",
+      "pos": "v",
+      "definition": "get money for the work that you do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_earn_1",
+          "sentence": "How much does she earn?",
+          "target": "earn",
+          "ipa": "/ɝn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_earn_2",
+          "sentence": "He earns a good salary as a nurse.",
+          "target": "earn",
+          "ipa": "/ɝn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɝn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_european",
+  "text": "European",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_european_1",
+      "pos": "adj",
+      "definition": "from, in, or connected with Europe",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_european_1",
+          "sentence": "She met a group of young Europeans on the train.",
+          "target": "European",
+          "ipa": "/ˌjʊɹ.əˈpi.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_european_2",
+          "sentence": "As a European, he found some American customs strange at first.",
+          "target": "European",
+          "ipa": "/ˌjʊɹ.əˈpi.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌjʊɹ.əˈpi.ən/",
+  "ipa_accent": "en-US"
+}

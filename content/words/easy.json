@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_easy",
+  "text": "easy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_easy_1",
+      "pos": "adj",
+      "definition": "needing little effort or skill; not difficult",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_easy_1",
+          "sentence": "The test was easy.",
+          "target": "easy",
+          "ipa": "/ˈi.zi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_easy_2",
+          "sentence": "Is the hotel easy to find?",
+          "target": "easy",
+          "ipa": "/ˈi.zi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.zi/",
+  "ipa_accent": "en-US"
+}

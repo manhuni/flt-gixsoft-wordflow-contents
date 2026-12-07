@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gold",
+  "text": "gold",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gold_1",
+      "pos": "adj",
+      "definition": "made of the valuable yellow metal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gold_1",
+          "sentence": "The ring is made of solid gold.",
+          "target": "gold",
+          "ipa": "/ɡoʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gold_2",
+          "sentence": "Is this real gold?",
+          "target": "gold",
+          "ipa": "/ɡoʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡoʊld/",
+  "ipa_accent": "en-US"
+}

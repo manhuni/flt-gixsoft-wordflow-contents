@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enroll",
+  "text": "enroll",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enroll_1",
+      "pos": "v",
+      "definition": "officially put your name on the list of members of a course, a school, or a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enroll_1",
+          "sentence": "I've enrolled in an evening class.",
+          "target": "enroll",
+          "ipa": "/ɪnˈɹoʊl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enroll_2",
+          "sentence": "She enrolled at the university when she was eighteen.",
+          "target": "enroll",
+          "ipa": "/ɪnˈɹoʊl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈɹoʊl/",
+  "ipa_accent": "en-US"
+}

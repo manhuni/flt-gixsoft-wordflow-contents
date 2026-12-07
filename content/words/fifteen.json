@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fifteen",
+  "text": "fifteen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fifteen_1",
+      "pos": "num",
+      "definition": "the number 15, one more than fourteen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fifteen_1",
+          "sentence": "I'll meet you in fifteen minutes.",
+          "target": "fifteen",
+          "ipa": "/ˌfɪfˈtin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fifteen_2",
+          "sentence": "Their son is fifteen.",
+          "target": "fifteen",
+          "ipa": "/ˌfɪfˈtin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌfɪfˈtin/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_give",
+  "text": "give",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_give_1",
+      "pos": "v",
+      "definition": "pass something to someone so that they can hold it or use it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_give_1",
+          "sentence": "Can you give me that pen, please?",
+          "target": "give",
+          "ipa": "/ɡɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_give_2",
+          "sentence": "She gave the keys to her neighbor before she left.",
+          "target": "She",
+          "ipa": "/ɡɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɪv/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_island",
+  "text": "island",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_island_1",
+      "pos": "n",
+      "definition": "a piece of land with water all around it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_island_1",
+          "sentence": "They spent their vacation on a small island.",
+          "target": "island",
+          "ipa": "/ˈaɪ.lənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_island_2",
+          "sentence": "The island can only be reached by boat.",
+          "target": "island",
+          "ipa": "/ˈaɪ.lənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈaɪ.lənd/",
+  "ipa_accent": "en-US"
+}

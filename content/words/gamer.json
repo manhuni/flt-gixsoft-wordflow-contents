@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gamer",
+  "text": "gamer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gamer_1",
+      "pos": "n",
+      "definition": "someone who plays video games, especially someone who plays them often",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gamer_1",
+          "sentence": "My brother is an avid gamer and plays every night.",
+          "target": "gamer",
+          "ipa": "/ˈɡɛɪ.mɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gamer_2",
+          "sentence": "The new game is popular with gamers of all ages.",
+          "target": "gamer",
+          "ipa": "/ˈɡɛɪ.mɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɛɪ.mɚ/",
+  "ipa_accent": "en-US"
+}

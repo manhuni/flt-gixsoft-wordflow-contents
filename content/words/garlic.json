@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_garlic",
+  "text": "garlic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_garlic_1",
+      "pos": "n",
+      "definition": "a plant with a strong taste and smell, whose small white parts that grow under the ground are used in cooking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_garlic_1",
+          "sentence": "Add two cloves of garlic to the sauce.",
+          "target": "garlic",
+          "ipa": "/ˈɡɑɹ.lɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_garlic_2",
+          "sentence": "His breath smelled of garlic.",
+          "target": "garlic",
+          "ipa": "/ˈɡɑɹ.lɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɑɹ.lɪk/",
+  "ipa_accent": "en-US"
+}

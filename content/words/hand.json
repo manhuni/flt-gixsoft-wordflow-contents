@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hand",
+  "text": "hand",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hand_1",
+      "pos": "n",
+      "definition": "the part of the body at the end of the arm, with four fingers and a thumb, used for holding, touching, and making things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hand_1",
+          "sentence": "Could you hand me that towel?",
+          "target": "hand",
+          "ipa": "/hænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hand_2",
+          "sentence": "She handed the letter to her boss.",
+          "target": "hand",
+          "ipa": "/hænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hænd/",
+  "ipa_accent": "en-US"
+}

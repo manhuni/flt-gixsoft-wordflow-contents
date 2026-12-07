@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exercise",
+  "text": "exercise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exercise_1",
+      "pos": "n",
+      "definition": "physical activity that you do to stay healthy and strong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exercise_1",
+          "sentence": "I try to exercise three times a week.",
+          "target": "exercise",
+          "ipa": "/ˈɛk.sɚ.saɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exercise_2",
+          "sentence": "She exercises every morning before work.",
+          "target": "exercise",
+          "ipa": "/ˈɛk.sɚ.saɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛk.sɚ.saɪz/",
+  "ipa_accent": "en-US"
+}

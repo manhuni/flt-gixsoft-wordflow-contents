@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_emphasize",
+  "text": "emphasize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_emphasize_1",
+      "pos": "v",
+      "definition": "say or show clearly that something is important or needs attention",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_emphasize_1",
+          "sentence": "The teacher emphasized the need to check our answers.",
+          "target": "emphasize",
+          "ipa": "/ˈɛm.fə.saɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_emphasize_2",
+          "sentence": "She emphasized that the meeting was private.",
+          "target": "emphasize",
+          "ipa": "/ˈɛm.fə.saɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛm.fə.saɪz/",
+  "ipa_accent": "en-US"
+}

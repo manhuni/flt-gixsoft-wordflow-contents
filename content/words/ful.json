@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ful",
+  "text": "-ful",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ful_1",
+      "pos": "suffix",
+      "definition": "added to a noun to make an adjective meaning having that quality, or causing that feeling",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ful_1",
+          "sentence": "Be careful with that knife.",
+          "target": "careful",
+          "ipa": "/fəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ful_2",
+          "sentence": "Thanks, that was really helpful.",
+          "target": "helpful",
+          "ipa": "/fəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fəl/",
+  "ipa_accent": "en-US"
+}

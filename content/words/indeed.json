@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_indeed",
+  "text": "indeed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_indeed_1",
+      "pos": "adv",
+      "definition": "used to agree with or confirm what someone has said",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_indeed_1",
+          "sentence": "\"Was it expensive?\" \"It was indeed.\"",
+          "target": "indeed",
+          "ipa": "/ɪnˈdid/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_indeed_2",
+          "sentence": "\"Is this your bag?\" \"Yes, indeed.\"",
+          "target": "indeed",
+          "ipa": "/ɪnˈdid/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈdid/",
+  "ipa_accent": "en-US"
+}

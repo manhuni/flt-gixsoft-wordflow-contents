@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grow",
+  "text": "grow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grow_1",
+      "pos": "v",
+      "definition": "become bigger or taller over time, as living things do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grow_1",
+          "sentence": "Children grow so fast at this age.",
+          "target": "grow",
+          "ipa": "/ɡɹoʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grow_2",
+          "sentence": "The little tree has grown a lot since last spring.",
+          "target": "grow",
+          "ipa": "/ɡɹoʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹoʊ/",
+  "ipa_accent": "en-US"
+}

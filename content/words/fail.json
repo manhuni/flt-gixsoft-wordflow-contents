@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fail",
+  "text": "fail",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fail_1",
+      "pos": "n",
+      "definition": "a result that shows that someone has not passed an exam or a test",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fail_1",
+          "sentence": "The plan failed.",
+          "target": "fail",
+          "ipa": "/fɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fail_2",
+          "sentence": "She tried to call him but failed.",
+          "target": "fail",
+          "ipa": "/fɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɪl/",
+  "ipa_accent": "en-US"
+}

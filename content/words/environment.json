@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_environment",
+  "text": "environment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_environment_1",
+      "pos": "n",
+      "definition": "the natural world of land, water, air, plants, and animals, in which people live",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_environment_1",
+          "sentence": "We need to do more to protect the environment.",
+          "target": "environment",
+          "ipa": "/ɪnˈvaɪ.ɹən.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_environment_2",
+          "sentence": "Plastic bags are bad for the environment.",
+          "target": "environment",
+          "ipa": "/ɪnˈvaɪ.ɹən.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈvaɪ.ɹən.mənt/",
+  "ipa_accent": "en-US"
+}

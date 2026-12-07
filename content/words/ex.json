@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ex",
+  "text": "ex",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ex_1",
+      "pos": "n",
+      "definition": "a person's former husband, wife, girlfriend, or boyfriend",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ex_1",
+          "sentence": "I saw my ex at the supermarket yesterday.",
+          "target": "ex",
+          "ipa": "/ɛks/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ex_2",
+          "sentence": "She still talks to her ex now and then.",
+          "target": "ex",
+          "ipa": "/ɛks/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛks/",
+  "ipa_accent": "en-US"
+}

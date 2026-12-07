@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hoodie",
+  "text": "hoodie",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hoodie_1",
+      "pos": "n",
+      "definition": "a warm, informal top made of thick soft cloth, with long sleeves and a hood",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hoodie_1",
+          "sentence": "He was wearing jeans and a gray hoodie.",
+          "target": "hoodie",
+          "ipa": "/ˈhʊd.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hoodie_2",
+          "sentence": "It's cold outside, so take your hoodie.",
+          "target": "hoodie",
+          "ipa": "/ˈhʊd.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhʊd.i/",
+  "ipa_accent": "en-US"
+}

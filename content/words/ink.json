@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ink",
+  "text": "ink",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ink_1",
+      "pos": "n",
+      "definition": "colored liquid that is used for writing, drawing, or printing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ink_1",
+          "sentence": "My pen has run out of ink.",
+          "target": "ink",
+          "ipa": "/ɪŋk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ink_2",
+          "sentence": "Please fill in the form in black ink.",
+          "target": "ink",
+          "ipa": "/ɪŋk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪŋk/",
+  "ipa_accent": "en-US"
+}

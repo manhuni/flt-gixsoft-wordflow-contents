@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_journal",
+  "text": "journal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_journal_1",
+      "pos": "n",
+      "definition": "a written record of your thoughts or of what happens to you each day",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_journal_1",
+          "sentence": "I kept a journal during my trip.",
+          "target": "journal",
+          "ipa": "/ˈdʒɝ.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_journal_2",
+          "sentence": "Try to write in your journal every evening.",
+          "target": "journal",
+          "ipa": "/ˈdʒɝ.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɝ.nəl/",
+  "ipa_accent": "en-US"
+}

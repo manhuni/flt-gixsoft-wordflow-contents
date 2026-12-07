@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fire",
+  "text": "fire",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fire_1",
+      "pos": "n",
+      "definition": "the flames, light, and heat that come from something that is burning",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fire_1",
+          "sentence": "The soldiers fired at the enemy.",
+          "target": "fire",
+          "ipa": "/ˈfaɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fire_2",
+          "sentence": "He fired three shots into the air.",
+          "target": "fire",
+          "ipa": "/ˈfaɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

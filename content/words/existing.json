@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_existing",
+  "text": "existing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_existing_1",
+      "pos": "adj",
+      "definition": "already there, or being used now",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_existing_1",
+          "sentence": "The new road will connect with the existing one.",
+          "target": "existing",
+          "ipa": "/ɪɡˈzɪs.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_existing_2",
+          "sentence": "We are offering a discount to existing customers.",
+          "target": "existing",
+          "ipa": "/ɪɡˈzɪs.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɪs.tɪŋ/",
+  "ipa_accent": "en-US"
+}

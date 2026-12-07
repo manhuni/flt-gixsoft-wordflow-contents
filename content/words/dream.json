@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dream",
+  "text": "dream",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dream_1",
+      "pos": "n",
+      "definition": "pictures, events, and feelings that you experience in your mind while you are asleep",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dream_1",
+          "sentence": "I dreamed about my old school last night.",
+          "target": "dream",
+          "ipa": "/dɹim/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dream_2",
+          "sentence": "She dreamed that she could fly.",
+          "target": "dream",
+          "ipa": "/dɹim/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹim/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hold",
+  "text": "hold",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hold_1",
+      "pos": "n",
+      "definition": "a way of keeping something firmly in your hand or hands",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hold_1",
+          "sentence": "She was holding a cup of coffee.",
+          "target": "hold",
+          "ipa": "/hoʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hold_2",
+          "sentence": "Can you hold my bag for a minute?",
+          "target": "hold",
+          "ipa": "/hoʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hoʊld/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hopeful",
+  "text": "hopeful",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hopeful_1",
+      "pos": "adj",
+      "definition": "believing that something good will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hopeful_1",
+          "sentence": "I'm hopeful that we'll find a solution.",
+          "target": "hopeful",
+          "ipa": "/ˈhoʊp.fəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hopeful_2",
+          "sentence": "The doctors are hopeful about her recovery.",
+          "target": "hopeful",
+          "ipa": "/ˈhoʊp.fəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhoʊp.fəl/",
+  "ipa_accent": "en-US"
+}

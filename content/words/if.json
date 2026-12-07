@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_if",
+  "text": "if",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_if_1",
+      "pos": "conj",
+      "definition": "in the situation that something happens or is true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_if_1",
+          "sentence": "If it rains tomorrow, we'll stay at home.",
+          "target": "If",
+          "ipa": "/ɪf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_if_2",
+          "sentence": "You can borrow my car if you need it.",
+          "target": "if",
+          "ipa": "/ɪf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪf/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_given",
+  "text": "given",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_given_1",
+      "pos": "adj",
+      "definition": "particular, or already fixed or stated",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_given_1",
+          "sentence": "Given the traffic, we should leave early.",
+          "target": "Given",
+          "ipa": "/ˈɡɪv.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_given_2",
+          "sentence": "Given his experience, he's the right person for the job.",
+          "target": "Given",
+          "ipa": "/ˈɡɪv.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɪv.ən/",
+  "ipa_accent": "en-US"
+}

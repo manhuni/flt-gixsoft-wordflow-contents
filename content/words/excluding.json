@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_excluding",
+  "text": "excluding",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_excluding_1",
+      "pos": "prep",
+      "definition": "not including someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_excluding_1",
+          "sentence": "The room costs eighty dollars a night, excluding breakfast.",
+          "target": "excluding",
+          "ipa": "/ɪkˈsklu.dɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_excluding_2",
+          "sentence": "The shop is open every day, excluding holidays.",
+          "target": "excluding",
+          "ipa": "/ɪkˈsklu.dɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsklu.dɪŋ/",
+  "ipa_accent": "en-US"
+}

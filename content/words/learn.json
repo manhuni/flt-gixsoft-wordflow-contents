@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_learn",
+  "text": "learn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_learn_1",
+      "pos": "v",
+      "definition": "get knowledge or a skill by studying, practicing, or being taught",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_learn_1",
+          "sentence": "My brother is learning to drive.",
+          "target": "learn",
+          "ipa": "/lɝn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_learn_2",
+          "sentence": "She learned how to swim when she was six.",
+          "target": "learn",
+          "ipa": "/lɝn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɝn/",
+  "ipa_accent": "en-US"
+}

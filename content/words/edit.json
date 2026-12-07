@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_edit",
+  "text": "edit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_edit_1",
+      "pos": "v",
+      "definition": "change a piece of writing to correct its mistakes or make it clearer or better",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_edit_1",
+          "sentence": "She spent the weekend editing her report.",
+          "target": "edit",
+          "ipa": "/ˈɛd.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_edit_2",
+          "sentence": "The article was edited to make it shorter.",
+          "target": "edit",
+          "ipa": "/ˈɛd.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛd.ɪt/",
+  "ipa_accent": "en-US"
+}

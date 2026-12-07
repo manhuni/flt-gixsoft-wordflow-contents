@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_infection",
+  "text": "infection",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_infection_1",
+      "pos": "n",
+      "definition": "an illness caused by bacteria, a virus, or other very small living things that get into the body or into one part of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_infection_1",
+          "sentence": "She has an ear infection.",
+          "target": "infection",
+          "ipa": "/ɪnˈfɛk.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_infection_2",
+          "sentence": "He's taking medicine for a chest infection.",
+          "target": "infection",
+          "ipa": "/ɪnˈfɛk.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈfɛk.ʃən/",
+  "ipa_accent": "en-US"
+}

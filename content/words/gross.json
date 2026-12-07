@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gross",
+  "text": "gross",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gross_1",
+      "pos": "adj",
+      "definition": "very unpleasant to look at, smell, taste, or think about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gross_1",
+          "sentence": "Ew, that's gross!",
+          "target": "gross",
+          "ipa": "/ɡɹoʊs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gross_2",
+          "sentence": "There was something gross at the bottom of the bag.",
+          "target": "gross",
+          "ipa": "/ɡɹoʊs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹoʊs/",
+  "ipa_accent": "en-US"
+}

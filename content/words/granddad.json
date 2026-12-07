@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_granddad",
+  "text": "granddad",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_granddad_1",
+      "pos": "n",
+      "definition": "a grandfather",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_granddad_1",
+          "sentence": "My granddad taught me how to fish.",
+          "target": "granddad",
+          "ipa": "/ˈɡɹæn.dæd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_granddad_2",
+          "sentence": "We're visiting Granddad on Sunday.",
+          "target": "Granddad",
+          "ipa": "/ˈɡɹæn.dæd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹæn.dæd/",
+  "ipa_accent": "en-US"
+}

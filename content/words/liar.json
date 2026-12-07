@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_liar",
+  "text": "liar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_liar_1",
+      "pos": "n",
+      "definition": "a person who says things that they know are not true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_liar_1",
+          "sentence": "You're a liar! You never paid me back.",
+          "target": "liar",
+          "ipa": "/ˈlaɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_liar_2",
+          "sentence": "I don't trust him. He's a liar.",
+          "target": "liar",
+          "ipa": "/ˈlaɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlaɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

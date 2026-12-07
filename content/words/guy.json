@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_guy",
+  "text": "guy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_guy_1",
+      "pos": "n",
+      "definition": "a man",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_guy_1",
+          "sentence": "He's a really nice guy.",
+          "target": "guy",
+          "ipa": "/ɡaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_guy_2",
+          "sentence": "There's a guy at the door who wants to talk to you.",
+          "target": "guy",
+          "ipa": "/ɡaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡaɪ/",
+  "ipa_accent": "en-US"
+}

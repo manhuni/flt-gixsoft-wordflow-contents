@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_employer",
+  "text": "employer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_employer_1",
+      "pos": "n",
+      "definition": "a person, company, or other group that gives people jobs and pays them for their work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_employer_1",
+          "sentence": "The hospital is the biggest employer in town.",
+          "target": "employer",
+          "ipa": "/ɪmˈplɔɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_employer_2",
+          "sentence": "My employer gives me four weeks of vacation a year.",
+          "target": "employer",
+          "ipa": "/ɪmˈplɔɪ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈplɔɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

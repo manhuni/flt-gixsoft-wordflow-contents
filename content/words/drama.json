@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drama",
+  "text": "drama",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drama_1",
+      "pos": "n",
+      "definition": "a play for the theater, television, or radio, especially a serious one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drama_1",
+          "sentence": "The new television drama is set in a hospital.",
+          "target": "drama",
+          "ipa": "/ˈdɹɑ.mə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drama_2",
+          "sentence": "She wrote a drama about two families at war.",
+          "target": "drama",
+          "ipa": "/ˈdɹɑ.mə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɹɑ.mə/",
+  "ipa_accent": "en-US"
+}

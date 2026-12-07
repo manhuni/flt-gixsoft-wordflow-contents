@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_far",
+  "text": "far",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_far_1",
+      "pos": "adj",
+      "definition": "being the more distant one of two sides, ends, or parts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_far_1",
+          "sentence": "We didn't walk far.",
+          "target": "far",
+          "ipa": "/fɑɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_far_2",
+          "sentence": "How far is it to the station?",
+          "target": "far",
+          "ipa": "/fɑɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɑɹ/",
+  "ipa_accent": "en-US"
+}

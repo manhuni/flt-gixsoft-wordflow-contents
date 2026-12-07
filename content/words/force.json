@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_force",
+  "text": "force",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_force_1",
+      "pos": "n",
+      "definition": "physical power, especially when it makes something move or happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_force_1",
+          "sentence": "Nobody forced you to come.",
+          "target": "force",
+          "ipa": "/fɔɹs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_force_2",
+          "sentence": "He was forced to leave his job.",
+          "target": "force",
+          "ipa": "/fɔɹs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔɹs/",
+  "ipa_accent": "en-US"
+}

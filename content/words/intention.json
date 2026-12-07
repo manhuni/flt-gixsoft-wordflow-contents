@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_intention",
+  "text": "intention",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_intention_1",
+      "pos": "n",
+      "definition": "something that you plan or want to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_intention_1",
+          "sentence": "I have no intention of leaving.",
+          "target": "intention",
+          "ipa": "/ɪnˈtɛn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_intention_2",
+          "sentence": "It was never my intention to hurt you.",
+          "target": "intention",
+          "ipa": "/ɪnˈtɛn.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈtɛn.ʃən/",
+  "ipa_accent": "en-US"
+}

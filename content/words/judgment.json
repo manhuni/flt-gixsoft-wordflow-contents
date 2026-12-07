@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_judgment",
+  "text": "judgment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_judgment_1",
+      "pos": "n",
+      "definition": "the ability to make good decisions or to form sensible opinions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_judgment_1",
+          "sentence": "I trust your judgment.",
+          "target": "judgment",
+          "ipa": "/ˈdʒʌdʒ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_judgment_2",
+          "sentence": "She showed good judgment in a difficult situation.",
+          "target": "judgment",
+          "ipa": "/ˈdʒʌdʒ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒʌdʒ.mənt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hesitate",
+  "text": "hesitate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hesitate_1",
+      "pos": "v",
+      "definition": "stop for a moment before you do or say something, because you are not sure or you are nervous",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hesitate_1",
+          "sentence": "She hesitated before answering.",
+          "target": "hesitate",
+          "ipa": "/ˈhɛz.ɪ.tɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hesitate_2",
+          "sentence": "He hesitated at the door, then knocked.",
+          "target": "hesitate",
+          "ipa": "/ˈhɛz.ɪ.tɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛz.ɪ.tɛɪt/",
+  "ipa_accent": "en-US"
+}

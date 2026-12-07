@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dress",
+  "text": "dress",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dress_1",
+      "pos": "n",
+      "definition": "a piece of clothing for a woman or a girl that covers the body and hangs down over the legs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dress_1",
+          "sentence": "I got up and dressed quickly.",
+          "target": "dress",
+          "ipa": "/dɹɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dress_2",
+          "sentence": "She dressed the children for school.",
+          "target": "dress",
+          "ipa": "/dɹɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹɛs/",
+  "ipa_accent": "en-US"
+}

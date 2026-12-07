@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_industry",
+  "text": "industry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_industry_1",
+      "pos": "n",
+      "definition": "the work of making goods, especially in factories",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_industry_1",
+          "sentence": "The town grew quickly because of industry.",
+          "target": "industry",
+          "ipa": "/ˈɪn.də.stɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_industry_2",
+          "sentence": "Heavy industry has moved out of the city.",
+          "target": "industry",
+          "ipa": "/ˈɪn.də.stɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.də.stɹi/",
+  "ipa_accent": "en-US"
+}

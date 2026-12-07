@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grandma",
+  "text": "grandma",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grandma_1",
+      "pos": "n",
+      "definition": "a grandmother",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grandma_1",
+          "sentence": "Grandma makes the best apple pie.",
+          "target": "Grandma",
+          "ipa": "/ˈɡɹæn.mɑ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grandma_2",
+          "sentence": "My grandma lives in a small house by the sea.",
+          "target": "grandma",
+          "ipa": "/ˈɡɹæn.mɑ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹæn.mɑ/",
+  "ipa_accent": "en-US"
+}

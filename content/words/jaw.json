@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jaw",
+  "text": "jaw",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jaw_1",
+      "pos": "n",
+      "definition": "one of the two bones in the face that hold the teeth, or the lower part of the face",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jaw_1",
+          "sentence": "He broke his jaw when he fell off his bike.",
+          "target": "jaw",
+          "ipa": "/dʒɔ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jaw_2",
+          "sentence": "She has a strong, square jaw.",
+          "target": "jaw",
+          "ipa": "/dʒɔ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɔ/",
+  "ipa_accent": "en-US"
+}

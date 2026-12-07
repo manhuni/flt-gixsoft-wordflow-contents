@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grandfather",
+  "text": "grandfather",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grandfather_1",
+      "pos": "n",
+      "definition": "the father of your father or of your mother",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grandfather_1",
+          "sentence": "My grandfather lives with us.",
+          "target": "grandfather",
+          "ipa": "/ˈɡɹænd.fɑ.ðɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grandfather_2",
+          "sentence": "Her grandfather taught her how to fish.",
+          "target": "grandfather",
+          "ipa": "/ˈɡɹænd.fɑ.ðɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹænd.fɑ.ðɚ/",
+  "ipa_accent": "en-US"
+}

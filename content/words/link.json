@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_link",
+  "text": "link",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_link_1",
+      "pos": "n",
+      "definition": "a connection between two or more people, things, or ideas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_link_1",
+          "sentence": "A new bridge links the two towns.",
+          "target": "link",
+          "ipa": "/lɪŋk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_link_2",
+          "sentence": "All the computers in the office are linked to one printer.",
+          "target": "link",
+          "ipa": "/lɪŋk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɪŋk/",
+  "ipa_accent": "en-US"
+}

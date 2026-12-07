@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_granny",
+  "text": "granny",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_granny_1",
+      "pos": "n",
+      "definition": "a grandmother",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_granny_1",
+          "sentence": "Granny always has cookies in the kitchen.",
+          "target": "Granny",
+          "ipa": "/ˈɡɹæn.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_granny_2",
+          "sentence": "We're going to stay with my granny for a week.",
+          "target": "granny",
+          "ipa": "/ˈɡɹæn.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹæn.i/",
+  "ipa_accent": "en-US"
+}

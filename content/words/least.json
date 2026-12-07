@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_least",
+  "text": "least",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_least_1",
+      "pos": "adv",
+      "definition": "used before an adjective or an adverb to say that something has a quality to a smaller degree than all the others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_least_1",
+          "sentence": "Of all the children, Sam ate the least.",
+          "target": "least",
+          "ipa": "/list/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_least_2",
+          "sentence": "Who paid the least for their ticket?",
+          "target": "least",
+          "ipa": "/list/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/list/",
+  "ipa_accent": "en-US"
+}

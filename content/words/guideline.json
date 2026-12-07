@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_guideline",
+  "text": "guideline",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_guideline_1",
+      "pos": "n",
+      "definition": "a rule or piece of advice about how to do something, especially one given by an organization or a government",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_guideline_1",
+          "sentence": "The school has strict guidelines on the use of phones in class.",
+          "target": "guideline",
+          "ipa": "/ˈɡaɪd.laɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_guideline_2",
+          "sentence": "Always follow the safety guidelines when you use this machine.",
+          "target": "guideline",
+          "ipa": "/ˈɡaɪd.laɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡaɪd.laɪn/",
+  "ipa_accent": "en-US"
+}

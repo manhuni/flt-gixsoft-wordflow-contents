@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dry",
+  "text": "dry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dry_1",
+      "pos": "adj",
+      "definition": "with no water or other liquid on it or in it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dry_1",
+          "sentence": "Hang the towels outside to dry.",
+          "target": "dry",
+          "ipa": "/dɹaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dry_2",
+          "sentence": "The paint takes about an hour to dry.",
+          "target": "dry",
+          "ipa": "/dɹaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹaɪ/",
+  "ipa_accent": "en-US"
+}

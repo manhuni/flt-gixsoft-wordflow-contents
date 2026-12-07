@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_include",
+  "text": "include",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_include_1",
+      "pos": "v",
+      "definition": "have someone or something in it as one part among others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_include_1",
+          "sentence": "The price includes breakfast.",
+          "target": "include",
+          "ipa": "/ɪnˈklud/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_include_2",
+          "sentence": "Does the rent include electricity?",
+          "target": "include",
+          "ipa": "/ɪnˈklud/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈklud/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hike",
+  "text": "hike",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hike_1",
+      "pos": "n",
+      "definition": "a long walk in the country or in the mountains, done for pleasure or exercise",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hike_1",
+          "sentence": "We hiked to the top of the hill and had lunch there.",
+          "target": "hike",
+          "ipa": "/haɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hike_2",
+          "sentence": "They spent the summer hiking in the mountains.",
+          "target": "They",
+          "ipa": "/haɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/haɪk/",
+  "ipa_accent": "en-US"
+}

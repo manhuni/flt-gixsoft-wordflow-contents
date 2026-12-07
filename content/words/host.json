@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_host",
+  "text": "host",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_host_1",
+      "pos": "n",
+      "definition": "a person who invites guests to a meal, a party, or their home and looks after them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_host_1",
+          "sentence": "Our town is hosting the festival this year.",
+          "target": "host",
+          "ipa": "/hoʊst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_host_2",
+          "sentence": "We hosted a dinner for our neighbors.",
+          "target": "host",
+          "ipa": "/hoʊst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hoʊst/",
+  "ipa_accent": "en-US"
+}

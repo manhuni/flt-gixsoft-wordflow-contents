@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_era",
+  "text": "era",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_era_1",
+      "pos": "n",
+      "definition": "a long period of time, in history or in the life of a group, that has a particular quality or is marked by particular events",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_era_1",
+          "sentence": "The invention of the computer began a new era.",
+          "target": "era",
+          "ipa": "/ˈɪɹ.ə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_era_2",
+          "sentence": "These houses were built in an era when few people owned cars.",
+          "target": "era",
+          "ipa": "/ˈɪɹ.ə/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪɹ.ə/",
+  "ipa_accent": "en-US"
+}

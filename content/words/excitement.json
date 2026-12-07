@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_excitement",
+  "text": "excitement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_excitement_1",
+      "pos": "n",
+      "definition": "a strong feeling of being happy and full of energy because something good or interesting is happening or will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_excitement_1",
+          "sentence": "The children could hardly sleep with excitement.",
+          "target": "excitement",
+          "ipa": "/ɪkˈsaɪt.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_excitement_2",
+          "sentence": "There was great excitement when the band came on stage.",
+          "target": "excitement",
+          "ipa": "/ɪkˈsaɪt.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsaɪt.mənt/",
+  "ipa_accent": "en-US"
+}

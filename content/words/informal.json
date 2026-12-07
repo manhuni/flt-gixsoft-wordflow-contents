@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_informal",
+  "text": "informal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_informal_1",
+      "pos": "adj",
+      "definition": "relaxed and friendly, and not following strict rules about how to behave or dress",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_informal_1",
+          "sentence": "It was just an informal meeting over coffee.",
+          "target": "informal",
+          "ipa": "/ɪnˈfɔɹ.məl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_informal_2",
+          "sentence": "The party is informal, so wear what you like.",
+          "target": "informal",
+          "ipa": "/ɪnˈfɔɹ.məl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈfɔɹ.məl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_helmet",
+  "text": "helmet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_helmet_1",
+      "pos": "n",
+      "definition": "a hard hat that covers and protects your head, worn for riding a bicycle or motorcycle, in some sports, or in dangerous work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_helmet_1",
+          "sentence": "Always wear a helmet when you ride your bike.",
+          "target": "helmet",
+          "ipa": "/ˈhɛl.mət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_helmet_2",
+          "sentence": "The builders on the site all had yellow helmets on.",
+          "target": "helmet",
+          "ipa": "/ˈhɛl.mət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛl.mət/",
+  "ipa_accent": "en-US"
+}

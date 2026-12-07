@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_horse",
+  "text": "horse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_horse_1",
+      "pos": "n",
+      "definition": "a large animal with four legs, a long tail, and long hair on its neck, which people ride or use for pulling things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_horse_1",
+          "sentence": "She learned to ride a horse when she was six.",
+          "target": "horse",
+          "ipa": "/hɔɹs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_horse_2",
+          "sentence": "The horses were eating grass in the field.",
+          "target": "horse",
+          "ipa": "/hɔɹs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɔɹs/",
+  "ipa_accent": "en-US"
+}

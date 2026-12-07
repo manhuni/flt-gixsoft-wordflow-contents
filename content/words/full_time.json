@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_full_time",
+  "text": "full-time",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_full_time_1",
+      "pos": "adj",
+      "definition": "working, or done, for the whole of the usual working day or week",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_full_time_1",
+          "sentence": "She has a full-time job at the hospital.",
+          "target": "full-time",
+          "ipa": "/ˈfʊlˌtaɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_full_time_2",
+          "sentence": "The company has twenty full-time staff.",
+          "target": "full-time",
+          "ipa": "/ˈfʊlˌtaɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfʊlˌtaɪm/",
+  "ipa_accent": "en-US"
+}

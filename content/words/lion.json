@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lion",
+  "text": "lion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lion_1",
+      "pos": "n",
+      "definition": "a large wild animal of the cat family with yellowish-brown fur, which lives in Africa and parts of Asia",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lion_1",
+          "sentence": "We heard a lion roar in the night.",
+          "target": "lion",
+          "ipa": "/ˈlaɪ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lion_2",
+          "sentence": "Lions live and hunt in groups.",
+          "target": "Lions",
+          "ipa": "/ˈlaɪ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlaɪ.ən/",
+  "ipa_accent": "en-US"
+}

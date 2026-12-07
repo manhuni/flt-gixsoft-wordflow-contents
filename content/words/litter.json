@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_litter",
+  "text": "litter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_litter_1",
+      "pos": "n",
+      "definition": "pieces of paper, cans, bottles, and other waste that people leave on the ground in a public place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_litter_1",
+          "sentence": "The park was full of litter after the concert.",
+          "target": "litter",
+          "ipa": "/ˈlɪt.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_litter_2",
+          "sentence": "Please don't drop litter.",
+          "target": "litter",
+          "ipa": "/ˈlɪt.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɪt.ɚ/",
+  "ipa_accent": "en-US"
+}

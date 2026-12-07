@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_king",
+  "text": "king",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_king_1",
+      "pos": "n",
+      "definition": "a man who rules a country because he is from a royal family",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_king_1",
+          "sentence": "The king lived in a huge palace.",
+          "target": "king",
+          "ipa": "/kɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_king_2",
+          "sentence": "She became queen after the old king died.",
+          "target": "king",
+          "ipa": "/kɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɪŋ/",
+  "ipa_accent": "en-US"
+}

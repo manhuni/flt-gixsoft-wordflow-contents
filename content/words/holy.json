@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_holy",
+  "text": "holy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_holy_1",
+      "pos": "adj",
+      "definition": "connected with God or a religion, and treated with great respect",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_holy_1",
+          "sentence": "This is a holy place for many people.",
+          "target": "holy",
+          "ipa": "/ˈhoʊ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_holy_2",
+          "sentence": "They visited the holy city during the festival.",
+          "target": "holy",
+          "ipa": "/ˈhoʊ.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhoʊ.li/",
+  "ipa_accent": "en-US"
+}

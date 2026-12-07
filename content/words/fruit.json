@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fruit",
+  "text": "fruit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fruit_1",
+      "pos": "n",
+      "definition": "the part of a plant that contains its seeds and is often sweet and can be eaten, such as an apple or a banana",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fruit_1",
+          "sentence": "Try to eat more fresh fruit.",
+          "target": "fruit",
+          "ipa": "/fɹut/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fruit_2",
+          "sentence": "Would you like some fruit after dinner?",
+          "target": "fruit",
+          "ipa": "/fɹut/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹut/",
+  "ipa_accent": "en-US"
+}

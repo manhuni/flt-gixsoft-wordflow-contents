@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hopeless",
+  "text": "hopeless",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hopeless_1",
+      "pos": "adj",
+      "definition": "so bad that nothing can succeed or get better",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hopeless_1",
+          "sentence": "The situation seemed hopeless.",
+          "target": "hopeless",
+          "ipa": "/ˈhoʊp.ləs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hopeless_2",
+          "sentence": "It's hopeless: the car won't start.",
+          "target": "hopeless",
+          "ipa": "/ˈhoʊp.ləs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhoʊp.ləs/",
+  "ipa_accent": "en-US"
+}

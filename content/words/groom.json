@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_groom",
+  "text": "groom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_groom_1",
+      "pos": "n",
+      "definition": "a man who is getting married, or who has just married",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_groom_1",
+          "sentence": "The bride and groom cut the cake together.",
+          "target": "groom",
+          "ipa": "/ɡɹum/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_groom_2",
+          "sentence": "The groom looked nervous before the wedding.",
+          "target": "groom",
+          "ipa": "/ɡɹum/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹum/",
+  "ipa_accent": "en-US"
+}

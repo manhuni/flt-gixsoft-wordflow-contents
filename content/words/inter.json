@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_inter",
+  "text": "inter-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_inter_1",
+      "pos": "prefix",
+      "definition": "added to a word to mean between or among people, groups, places, or things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_inter_1",
+          "sentence": "She works for an international company.",
+          "target": "She",
+          "ipa": "/ˈɪn.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_inter_2",
+          "sentence": "Children learn by interacting with each other.",
+          "target": "Children",
+          "ipa": "/ˈɪn.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.tɚ/",
+  "ipa_accent": "en-US"
+}

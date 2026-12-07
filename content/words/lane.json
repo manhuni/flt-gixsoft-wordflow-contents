@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lane",
+  "text": "lane",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lane_1",
+      "pos": "n",
+      "definition": "a narrow road, especially one in the country",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lane_1",
+          "sentence": "We walked down a quiet country lane.",
+          "target": "lane",
+          "ipa": "/lɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lane_2",
+          "sentence": "The lane was too narrow for two cars to pass.",
+          "target": "lane",
+          "ipa": "/lɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɛɪn/",
+  "ipa_accent": "en-US"
+}

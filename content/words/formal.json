@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_formal",
+  "text": "formal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_formal_1",
+      "pos": "adj",
+      "definition": "serious and following accepted rules of behavior or language, as in important or official situations",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_formal_1",
+          "sentence": "It was a formal dinner, so everyone was very polite.",
+          "target": "formal",
+          "ipa": "/ˈfɔɹ.məl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_formal_2",
+          "sentence": "Use formal language when you write to your manager.",
+          "target": "formal",
+          "ipa": "/ˈfɔɹ.məl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.məl/",
+  "ipa_accent": "en-US"
+}

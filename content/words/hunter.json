@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hunter",
+  "text": "hunter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hunter_1",
+      "pos": "n",
+      "definition": "a person who chases and kills wild animals, for food or as a sport",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hunter_1",
+          "sentence": "The hunters returned with two ducks.",
+          "target": "hunter",
+          "ipa": "/ˈhʌn.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hunter_2",
+          "sentence": "Hunters are not allowed in the park.",
+          "target": "Hunters",
+          "ipa": "/ˈhʌn.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhʌn.tɚ/",
+  "ipa_accent": "en-US"
+}

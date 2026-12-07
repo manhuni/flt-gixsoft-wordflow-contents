@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_huge",
+  "text": "huge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_huge_1",
+      "pos": "adj",
+      "definition": "very large in size or amount",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_huge_1",
+          "sentence": "They live in a huge house by the sea.",
+          "target": "huge",
+          "ipa": "/hjudʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_huge_2",
+          "sentence": "A huge crowd was waiting outside.",
+          "target": "huge",
+          "ipa": "/hjudʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hjudʒ/",
+  "ipa_accent": "en-US"
+}

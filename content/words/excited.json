@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_excited",
+  "text": "excited",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_excited_1",
+      "pos": "adj",
+      "definition": "feeling very happy and interested, especially because something good is going to happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_excited_1",
+          "sentence": "The children were excited about the trip.",
+          "target": "excited",
+          "ipa": "/ɪkˈsaɪ.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_excited_2",
+          "sentence": "I'm so excited to see you!",
+          "target": "excited",
+          "ipa": "/ɪkˈsaɪ.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsaɪ.tɪd/",
+  "ipa_accent": "en-US"
+}

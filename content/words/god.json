@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_god",
+  "text": "god",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_god_1",
+      "pos": "n",
+      "definition": "the spirit that, in religions such as Christianity, Islam, and Judaism, is believed to have made the world and to have power over it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_god_1",
+          "sentence": "Do you believe in God?",
+          "target": "God",
+          "ipa": "/ɡɑd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_god_2",
+          "sentence": "She prays to God every night.",
+          "target": "God",
+          "ipa": "/ɡɑd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɑd/",
+  "ipa_accent": "en-US"
+}

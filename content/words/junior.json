@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_junior",
+  "text": "junior",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_junior_1",
+      "pos": "n",
+      "definition": "a student in the third year of a four-year course at a high school or a college",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_junior_1",
+          "sentence": "My sister is a junior in high school.",
+          "target": "junior",
+          "ipa": "/ˈdʒun.jɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_junior_2",
+          "sentence": "Juniors can choose more of their own classes.",
+          "target": "Juniors",
+          "ipa": "/ˈdʒun.jɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒun.jɚ/",
+  "ipa_accent": "en-US"
+}

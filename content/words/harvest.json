@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_harvest",
+  "text": "harvest",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_harvest_1",
+      "pos": "n",
+      "definition": "the work of gathering crops from the fields, or the time of year when this is done",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_harvest_1",
+          "sentence": "Farmers are busy during the harvest.",
+          "target": "harvest",
+          "ipa": "/ˈhɑɹ.vɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_harvest_2",
+          "sentence": "The whole village helps with the grape harvest.",
+          "target": "harvest",
+          "ipa": "/ˈhɑɹ.vɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɑɹ.vɪst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_establishment",
+  "text": "establishment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_establishment_1",
+      "pos": "n",
+      "definition": "the act of starting or creating something such as an organization, a system, or a relationship",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_establishment_1",
+          "sentence": "The town has grown fast since the establishment of the new factory.",
+          "target": "establishment",
+          "ipa": "/ɪˈstæb.lɪʃ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_establishment_2",
+          "sentence": "They worked for the establishment of a free health service.",
+          "target": "establishment",
+          "ipa": "/ɪˈstæb.lɪʃ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈstæb.lɪʃ.mənt/",
+  "ipa_accent": "en-US"
+}

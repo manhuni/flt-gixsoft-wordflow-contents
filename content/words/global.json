@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_global",
+  "text": "global",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_global_1",
+      "pos": "adj",
+      "definition": "affecting or including the whole world",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_global_1",
+          "sentence": "Climate change is a global problem.",
+          "target": "global",
+          "ipa": "/ˈɡloʊ.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_global_2",
+          "sentence": "The company has grown into a global business.",
+          "target": "global",
+          "ipa": "/ˈɡloʊ.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡloʊ.bəl/",
+  "ipa_accent": "en-US"
+}

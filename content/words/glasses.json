@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_glasses",
+  "text": "glasses",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_glasses_1",
+      "pos": "n",
+      "definition": "two pieces of special glass or plastic in a frame that you wear in front of your eyes to help you see better",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_glasses_1",
+          "sentence": "I need my glasses to read this.",
+          "target": "glasses",
+          "ipa": "/ˈɡlæs.ɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_glasses_2",
+          "sentence": "She only wears glasses for driving.",
+          "target": "glasses",
+          "ipa": "/ˈɡlæs.ɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡlæs.ɪz/",
+  "ipa_accent": "en-US"
+}

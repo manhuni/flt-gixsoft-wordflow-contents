@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_headphones",
+  "text": "headphones",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_headphones_1",
+      "pos": "n",
+      "definition": "a piece of equipment with two small speakers that you wear over your ears, so that you can listen to music or sound without other people hearing it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_headphones_1",
+          "sentence": "He was wearing headphones, so he didn't hear the doorbell.",
+          "target": "headphones",
+          "ipa": "/ˈhɛd.foʊnz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_headphones_2",
+          "sentence": "Can I borrow your headphones on the train?",
+          "target": "headphones",
+          "ipa": "/ˈhɛd.foʊnz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛd.foʊnz/",
+  "ipa_accent": "en-US"
+}

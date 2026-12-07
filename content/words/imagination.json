@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_imagination",
+  "text": "imagination",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_imagination_1",
+      "pos": "n",
+      "definition": "the ability to form pictures or ideas in your mind of things that are not real or not present",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_imagination_1",
+          "sentence": "Children often have wonderful imaginations.",
+          "target": "imagination",
+          "ipa": "/ɪˌmæ.dʒəˈnɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_imagination_2",
+          "sentence": "I can't show you a photo of it, so you'll have to use your imagination.",
+          "target": "imagination",
+          "ipa": "/ɪˌmæ.dʒəˈnɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˌmæ.dʒəˈnɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

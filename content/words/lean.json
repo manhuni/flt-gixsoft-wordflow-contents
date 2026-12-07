@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lean",
+  "text": "lean",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lean_1",
+      "pos": "v",
+      "definition": "bend the top part of your body in one direction, often to rest against something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lean_1",
+          "sentence": "She leaned against the wall to rest.",
+          "target": "lean",
+          "ipa": "/lin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lean_2",
+          "sentence": "He leaned forward to hear better.",
+          "target": "lean",
+          "ipa": "/lin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lin/",
+  "ipa_accent": "en-US"
+}

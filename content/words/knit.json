@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_knit",
+  "text": "knit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_knit_1",
+      "pos": "v",
+      "definition": "make clothes or other things from wool or a similar thread, using two long thin sticks or a machine",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_knit_1",
+          "sentence": "My grandmother taught me to knit.",
+          "target": "knit",
+          "ipa": "/nɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_knit_2",
+          "sentence": "She is knitting a sweater for her son.",
+          "target": "knit",
+          "ipa": "/nɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nɪt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hunt",
+  "text": "hunt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hunt_1",
+      "pos": "n",
+      "definition": "a time when people chase wild animals to catch or kill them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hunt_1",
+          "sentence": "Wolves usually hunt in groups.",
+          "target": "hunt",
+          "ipa": "/hʌnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hunt_2",
+          "sentence": "In the past, people hunted deer for food.",
+          "target": "hunt",
+          "ipa": "/hʌnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hʌnt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fabric",
+  "text": "fabric",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fabric_1",
+      "pos": "n",
+      "definition": "material made from threads, used for making clothes, curtains, and other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fabric_1",
+          "sentence": "This fabric is soft and easy to wash.",
+          "target": "fabric",
+          "ipa": "/ˈfæb.ɹɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fabric_2",
+          "sentence": "She bought three yards of fabric to make a dress.",
+          "target": "fabric",
+          "ipa": "/ˈfæb.ɹɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfæb.ɹɪk/",
+  "ipa_accent": "en-US"
+}

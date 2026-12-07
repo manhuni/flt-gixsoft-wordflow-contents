@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_educated",
+  "text": "educated",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_educated_1",
+      "pos": "adj",
+      "definition": "having studied for many years at school or college, so that you know a lot and can think well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_educated_1",
+          "sentence": "She is a highly educated woman who speaks four languages.",
+          "target": "educated",
+          "ipa": "/ˈɛdʒ.əˌkɛɪ.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_educated_2",
+          "sentence": "Most of the people in the town are well educated.",
+          "target": "educated",
+          "ipa": "/ˈɛdʒ.əˌkɛɪ.tɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛdʒ.əˌkɛɪ.tɪd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_impress",
+  "text": "impress",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_impress_1",
+      "pos": "v",
+      "definition": "make someone admire or respect a person or thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_impress_1",
+          "sentence": "Her English really impressed me.",
+          "target": "impress",
+          "ipa": "/ɪmˈpɹɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_impress_2",
+          "sentence": "He cooked dinner to impress his new girlfriend.",
+          "target": "impress",
+          "ipa": "/ɪmˈpɹɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɹɛs/",
+  "ipa_accent": "en-US"
+}

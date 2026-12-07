@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_inspiration",
+  "text": "inspiration",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_inspiration_1",
+      "pos": "n",
+      "definition": "new ideas that come to you, or something that gives you new ideas, especially for a story, a song, a piece of art, or a plan",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_inspiration_1",
+          "sentence": "Where do you get your inspiration from?",
+          "target": "inspiration",
+          "ipa": "/ˌɪn.spəˈɹɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_inspiration_2",
+          "sentence": "The trip to the mountains gave him the inspiration for his first novel.",
+          "target": "inspiration",
+          "ipa": "/ˌɪn.spəˈɹɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪn.spəˈɹɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

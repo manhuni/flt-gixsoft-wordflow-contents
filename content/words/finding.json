@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_finding",
+  "text": "finding",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_finding_1",
+      "pos": "n",
+      "definition": "a fact or a piece of information that someone learns by studying something carefully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_finding_1",
+          "sentence": "The findings of the study surprised the researchers.",
+          "target": "finding",
+          "ipa": "/ˈfaɪn.dɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_finding_2",
+          "sentence": "The report's main finding is that the old bridge needs repairs.",
+          "target": "finding",
+          "ipa": "/ˈfaɪn.dɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪn.dɪŋ/",
+  "ipa_accent": "en-US"
+}

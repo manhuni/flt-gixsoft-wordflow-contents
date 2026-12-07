@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_embarrass",
+  "text": "embarrass",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_embarrass_1",
+      "pos": "v",
+      "definition": "make someone feel nervous, uncomfortable, or ashamed in front of other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_embarrass_1",
+          "sentence": "Please don't embarrass me in front of my friends.",
+          "target": "embarrass",
+          "ipa": "/ɪmˈbɛɹ.əs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_embarrass_2",
+          "sentence": "His personal questions embarrassed her.",
+          "target": "embarrass",
+          "ipa": "/ɪmˈbɛɹ.əs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈbɛɹ.əs/",
+  "ipa_accent": "en-US"
+}

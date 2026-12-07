@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grandpa",
+  "text": "grandpa",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grandpa_1",
+      "pos": "n",
+      "definition": "a grandfather",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grandpa_1",
+          "sentence": "Grandpa fell asleep in his chair after lunch.",
+          "target": "Grandpa",
+          "ipa": "/ˈɡɹæn.pɑ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grandpa_2",
+          "sentence": "My grandpa used to tell us stories about the farm.",
+          "target": "grandpa",
+          "ipa": "/ˈɡɹæn.pɑ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹæn.pɑ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exactly",
+  "text": "exactly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exactly_1",
+      "pos": "adv",
+      "definition": "no more and no less, or correct in every detail",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exactly_1",
+          "sentence": "It's exactly three o'clock.",
+          "target": "exactly",
+          "ipa": "/ɪɡˈzækt.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exactly_2",
+          "sentence": "The two bags weigh exactly the same.",
+          "target": "exactly",
+          "ipa": "/ɪɡˈzækt.li/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzækt.li/",
+  "ipa_accent": "en-US"
+}

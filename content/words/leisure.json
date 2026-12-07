@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_leisure",
+  "text": "leisure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_leisure_1",
+      "pos": "n",
+      "definition": "time when you are not working and can do things that you enjoy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_leisure_1",
+          "sentence": "She doesn't have much leisure these days.",
+          "target": "leisure",
+          "ipa": "/ˈli.ʒɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_leisure_2",
+          "sentence": "What do you do in your leisure time?",
+          "target": "leisure",
+          "ipa": "/ˈli.ʒɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈli.ʒɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_emphasis",
+  "text": "emphasis",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_emphasis_1",
+      "pos": "n",
+      "definition": "special importance or attention given to something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_emphasis_1",
+          "sentence": "The school puts a lot of emphasis on reading.",
+          "target": "emphasis",
+          "ipa": "/ˈɛm.fə.sɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_emphasis_2",
+          "sentence": "In the new job, the emphasis is on working as a team.",
+          "target": "emphasis",
+          "ipa": "/ˈɛm.fə.sɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛm.fə.sɪs/",
+  "ipa_accent": "en-US"
+}

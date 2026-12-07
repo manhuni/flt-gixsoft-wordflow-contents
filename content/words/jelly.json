@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jelly",
+  "text": "jelly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jelly_1",
+      "pos": "n",
+      "definition": "a sweet, smooth food made by boiling fruit juice with sugar, which you spread on bread",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jelly_1",
+          "sentence": "She spread some jelly on her toast.",
+          "target": "jelly",
+          "ipa": "/ˈdʒɛl.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jelly_2",
+          "sentence": "The kids love peanut butter and jelly sandwiches.",
+          "target": "jelly",
+          "ipa": "/ˈdʒɛl.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɛl.i/",
+  "ipa_accent": "en-US"
+}

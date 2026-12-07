@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_insight",
+  "text": "insight",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_insight_1",
+      "pos": "n",
+      "definition": "a clear understanding of something, especially one that you get suddenly or from experience",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_insight_1",
+          "sentence": "The book gives us an insight into the lives of farmers.",
+          "target": "insight",
+          "ipa": "/ˈɪn.saɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_insight_2",
+          "sentence": "Her research offers new insights into how children learn.",
+          "target": "insight",
+          "ipa": "/ˈɪn.saɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.saɪt/",
+  "ipa_accent": "en-US"
+}

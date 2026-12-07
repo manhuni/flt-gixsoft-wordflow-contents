@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hill",
+  "text": "hill",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hill_1",
+      "pos": "n",
+      "definition": "an area of land that is higher than the land around it but not as high as a mountain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hill_1",
+          "sentence": "We climbed to the top of the hill.",
+          "target": "hill",
+          "ipa": "/hɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hill_2",
+          "sentence": "Their house is on a hill above the village.",
+          "target": "hill",
+          "ipa": "/hɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪl/",
+  "ipa_accent": "en-US"
+}

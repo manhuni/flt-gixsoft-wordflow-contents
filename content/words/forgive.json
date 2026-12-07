@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_forgive",
+  "text": "forgive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_forgive_1",
+      "pos": "v",
+      "definition": "stop being angry with someone who has done something wrong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_forgive_1",
+          "sentence": "Please forgive me.",
+          "target": "forgive",
+          "ipa": "/fɚˈɡɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_forgive_2",
+          "sentence": "She never forgave him for lying to her.",
+          "target": "for",
+          "ipa": "/fɚˈɡɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɚˈɡɪv/",
+  "ipa_accent": "en-US"
+}

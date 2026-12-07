@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flood",
+  "text": "flood",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flood_1",
+      "pos": "n",
+      "definition": "a large amount of water that covers an area that is usually dry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flood_1",
+          "sentence": "Heavy rain flooded the streets.",
+          "target": "flood",
+          "ipa": "/flʌd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flood_2",
+          "sentence": "The kitchen flooded when a pipe burst.",
+          "target": "flood",
+          "ipa": "/flʌd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flʌd/",
+  "ipa_accent": "en-US"
+}

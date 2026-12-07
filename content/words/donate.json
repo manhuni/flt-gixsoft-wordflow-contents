@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_donate",
+  "text": "donate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_donate_1",
+      "pos": "v",
+      "definition": "give money, goods, or time to help a person or an organization",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_donate_1",
+          "sentence": "She donated her old clothes to a charity.",
+          "target": "donate",
+          "ipa": "/ˈdoʊ.nɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_donate_2",
+          "sentence": "We donated fifty dollars to the school library.",
+          "target": "donate",
+          "ipa": "/ˈdoʊ.nɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdoʊ.nɛɪt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_impatient",
+  "text": "impatient",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_impatient_1",
+      "pos": "adj",
+      "definition": "easily annoyed when something takes a long time or when people are slow or make mistakes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_impatient_1",
+          "sentence": "Don't be so impatient; the bus will come soon.",
+          "target": "impatient",
+          "ipa": "/ɪmˈpɛɪ.ʃənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_impatient_2",
+          "sentence": "She gets impatient with the children when they are slow to get ready.",
+          "target": "impatient",
+          "ipa": "/ɪmˈpɛɪ.ʃənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɛɪ.ʃənt/",
+  "ipa_accent": "en-US"
+}

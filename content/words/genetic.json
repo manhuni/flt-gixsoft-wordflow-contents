@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_genetic",
+  "text": "genetic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_genetic_1",
+      "pos": "adj",
+      "definition": "relating to genes, the parts of a cell that pass qualities from parents to children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_genetic_1",
+          "sentence": "Is the illness genetic?",
+          "target": "genetic",
+          "ipa": "/dʒəˈnɛt.ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_genetic_2",
+          "sentence": "Doctors can test for some genetic diseases.",
+          "target": "genetic",
+          "ipa": "/dʒəˈnɛt.ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒəˈnɛt.ɪk/",
+  "ipa_accent": "en-US"
+}

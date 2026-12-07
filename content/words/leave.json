@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_leave",
+  "text": "leave",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_leave_1",
+      "pos": "v",
+      "definition": "go away from a place or a person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_leave_1",
+          "sentence": "What time did you leave the party?",
+          "target": "leave",
+          "ipa": "/liv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_leave_2",
+          "sentence": "We left the house at eight.",
+          "target": "We",
+          "ipa": "/liv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/liv/",
+  "ipa_accent": "en-US"
+}

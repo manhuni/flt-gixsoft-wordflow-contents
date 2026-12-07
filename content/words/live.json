@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_live",
+  "text": "live",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_live_1",
+      "pos": "v",
+      "definition": "have your home in a particular place or with particular people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_live_1",
+          "sentence": "Where do you live?",
+          "target": "live",
+          "ipa": "/lɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_live_2",
+          "sentence": "They live in a small apartment near the park.",
+          "target": "live",
+          "ipa": "/lɪv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɪv/",
+  "ipa_accent": "en-US"
+}

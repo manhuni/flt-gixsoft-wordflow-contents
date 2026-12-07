@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_less",
+  "text": "less",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_less_1",
+      "pos": "adv",
+      "definition": "used before an adjective or an adverb to say that something has a quality to a smaller degree",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_less_1",
+          "sentence": "I eat less than I used to.",
+          "target": "less",
+          "ipa": "/lɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_less_2",
+          "sentence": "Could I have a little less, please?",
+          "target": "less",
+          "ipa": "/lɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɛs/",
+  "ipa_accent": "en-US"
+}

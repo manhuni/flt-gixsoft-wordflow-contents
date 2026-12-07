@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_key",
+  "text": "key",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_key_1",
+      "pos": "n",
+      "definition": "a small piece of metal with a special shape that you put into a lock to open or close it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_key_1",
+          "sentence": "I can't find my car keys.",
+          "target": "key",
+          "ipa": "/ki/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_key_2",
+          "sentence": "She turned the key and opened the door.",
+          "target": "key",
+          "ipa": "/ki/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ki/",
+  "ipa_accent": "en-US"
+}

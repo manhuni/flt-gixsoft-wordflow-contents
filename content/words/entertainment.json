@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_entertainment",
+  "text": "entertainment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_entertainment_1",
+      "pos": "n",
+      "definition": "shows, movies, music, games, and other things that people enjoy watching, listening to, or doing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_entertainment_1",
+          "sentence": "The hotel has live entertainment every evening.",
+          "target": "entertainment",
+          "ipa": "/ˌɛn.tɚˈtɛɪn.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_entertainment_2",
+          "sentence": "For many families, television is the main form of entertainment.",
+          "target": "entertainment",
+          "ipa": "/ˌɛn.tɚˈtɛɪn.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛn.tɚˈtɛɪn.mənt/",
+  "ipa_accent": "en-US"
+}

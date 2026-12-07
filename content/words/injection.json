@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_injection",
+  "text": "injection",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_injection_1",
+      "pos": "n",
+      "definition": "the act of putting a drug or another liquid into the body with a needle, or a drug put in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_injection_1",
+          "sentence": "The nurse gave me an injection in my arm.",
+          "target": "injection",
+          "ipa": "/ɪnˈdʒɛk.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_injection_2",
+          "sentence": "The medicine is given by injection.",
+          "target": "injection",
+          "ipa": "/ɪnˈdʒɛk.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈdʒɛk.ʃən/",
+  "ipa_accent": "en-US"
+}

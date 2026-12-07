@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_done",
+  "text": "done",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_done_1",
+      "pos": "adj",
+      "definition": "finished, or having finished doing or using something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_done_1",
+          "sentence": "Are you done with the computer?",
+          "target": "done",
+          "ipa": "/dʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_done_2",
+          "sentence": "I'm almost done. Give me five more minutes.",
+          "target": "done",
+          "ipa": "/dʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʌn/",
+  "ipa_accent": "en-US"
+}

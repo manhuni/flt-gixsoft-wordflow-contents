@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_genuine",
+  "text": "genuine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_genuine_1",
+      "pos": "adj",
+      "definition": "really what it seems to be, and not false or a copy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_genuine_1",
+          "sentence": "Is this bag made of genuine leather?",
+          "target": "genuine",
+          "ipa": "/ˈdʒɛn.ju.ɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_genuine_2",
+          "sentence": "The painting turned out to be genuine.",
+          "target": "genuine",
+          "ipa": "/ˈdʒɛn.ju.ɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɛn.ju.ɪn/",
+  "ipa_accent": "en-US"
+}

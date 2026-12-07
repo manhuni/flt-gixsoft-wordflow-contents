@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ex_wife",
+  "text": "ex-wife",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ex_wife_1",
+      "pos": "n",
+      "definition": "a woman who was married to someone in the past but is now divorced from them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ex_wife_1",
+          "sentence": "He still sees his ex-wife when they pick up the children.",
+          "target": "ex-wife",
+          "ipa": "/ˌɛksˈwaɪf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ex_wife_2",
+          "sentence": "My ex-wife and I are good friends now.",
+          "target": "ex-wife",
+          "ipa": "/ˌɛksˈwaɪf/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛksˈwaɪf/",
+  "ipa_accent": "en-US"
+}

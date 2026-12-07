@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_list",
+  "text": "list",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_list_1",
+      "pos": "n",
+      "definition": "a set of names, words, or numbers that are written one below the other",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_list_1",
+          "sentence": "List all the things you need for the trip.",
+          "target": "List",
+          "ipa": "/lɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_list_2",
+          "sentence": "The guide lists the best places to eat in the city.",
+          "target": "list",
+          "ipa": "/lɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɪst/",
+  "ipa_accent": "en-US"
+}

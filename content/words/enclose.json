@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enclose",
+  "text": "enclose",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enclose_1",
+      "pos": "v",
+      "definition": "surround an area with a wall, a fence, or something similar",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enclose_1",
+          "sentence": "The garden is enclosed by a high wall.",
+          "target": "enclose",
+          "ipa": "/ɪnˈkloʊz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enclose_2",
+          "sentence": "A wooden fence encloses the field.",
+          "target": "enclose",
+          "ipa": "/ɪnˈkloʊz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈkloʊz/",
+  "ipa_accent": "en-US"
+}

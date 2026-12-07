@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_horizontal",
+  "text": "horizontal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_horizontal_1",
+      "pos": "adj",
+      "definition": "flat and level with the ground, going from side to side and not up or down",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_horizontal_1",
+          "sentence": "Draw a horizontal line across the page.",
+          "target": "horizontal",
+          "ipa": "/ˌhɔɹ.əˈzɑn.təl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_horizontal_2",
+          "sentence": "The flag has three horizontal stripes.",
+          "target": "horizontal",
+          "ipa": "/ˌhɔɹ.əˈzɑn.təl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌhɔɹ.əˈzɑn.təl/",
+  "ipa_accent": "en-US"
+}

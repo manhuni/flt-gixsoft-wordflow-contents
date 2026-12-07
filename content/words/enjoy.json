@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enjoy",
+  "text": "enjoy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enjoy_1",
+      "pos": "v",
+      "definition": "get pleasure from something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enjoy_1",
+          "sentence": "Did you enjoy the movie?",
+          "target": "enjoy",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enjoy_2",
+          "sentence": "I really enjoy cooking for friends.",
+          "target": "enjoy",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈdʒɔɪ/",
+  "ipa_accent": "en-US"
+}

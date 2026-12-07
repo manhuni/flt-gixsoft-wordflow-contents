@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_forced",
+  "text": "forced",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_forced_1",
+      "pos": "adj",
+      "definition": "done because someone or something makes you do it, not because you want to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_forced_1",
+          "sentence": "The plane had to make a forced landing in a field.",
+          "target": "forced",
+          "ipa": "/fɔɹst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_forced_2",
+          "sentence": "The new road meant a forced move for many families.",
+          "target": "forced",
+          "ipa": "/fɔɹst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔɹst/",
+  "ipa_accent": "en-US"
+}

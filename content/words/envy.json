@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_envy",
+  "text": "envy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_envy_1",
+      "pos": "v",
+      "definition": "wish that you had something that another person has, such as their things, their qualities, or their success",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_envy_1",
+          "sentence": "She envied her sister's confidence.",
+          "target": "She",
+          "ipa": "/ˈɛn.vi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_envy_2",
+          "sentence": "I envy you your free time.",
+          "target": "envy",
+          "ipa": "/ˈɛn.vi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.vi/",
+  "ipa_accent": "en-US"
+}

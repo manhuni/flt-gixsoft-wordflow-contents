@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_like",
+  "text": "like",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_like_1",
+      "pos": "conj",
+      "definition": "in the same way as",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_like_1",
+          "sentence": "I like chocolate.",
+          "target": "like",
+          "ipa": "/laɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_like_2",
+          "sentence": "Do you like swimming?",
+          "target": "like",
+          "ipa": "/laɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/laɪk/",
+  "ipa_accent": "en-US"
+}

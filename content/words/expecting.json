@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expecting",
+  "text": "expecting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expecting_1",
+      "pos": "adj",
+      "definition": "going to have a baby",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expecting_1",
+          "sentence": "My sister is expecting again.",
+          "target": "expecting",
+          "ipa": "/ɪkˈspɛk.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expecting_2",
+          "sentence": "I heard that Ana is expecting.",
+          "target": "expecting",
+          "ipa": "/ɪkˈspɛk.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɛk.tɪŋ/",
+  "ipa_accent": "en-US"
+}

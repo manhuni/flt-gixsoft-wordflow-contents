@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_joint",
+  "text": "joint",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_joint_1",
+      "pos": "n",
+      "definition": "a place in your body where two bones meet, such as your knee",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_joint_1",
+          "sentence": "My joints hurt when it's cold.",
+          "target": "joint",
+          "ipa": "/dʒɔɪnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_joint_2",
+          "sentence": "She has pain in her knee joint.",
+          "target": "joint",
+          "ipa": "/dʒɔɪnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɔɪnt/",
+  "ipa_accent": "en-US"
+}

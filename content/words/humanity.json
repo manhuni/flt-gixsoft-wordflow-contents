@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_humanity",
+  "text": "humanity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_humanity_1",
+      "pos": "n",
+      "definition": "all the people in the world, thought of as one group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_humanity_1",
+          "sentence": "Climate change is one of the biggest problems facing humanity.",
+          "target": "humanity",
+          "ipa": "/hjuˈmæn.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_humanity_2",
+          "sentence": "The discovery could help all of humanity.",
+          "target": "humanity",
+          "ipa": "/hjuˈmæn.ə.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hjuˈmæn.ə.ti/",
+  "ipa_accent": "en-US"
+}

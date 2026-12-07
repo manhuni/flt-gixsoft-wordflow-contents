@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_landscape",
+  "text": "landscape",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_landscape_1",
+      "pos": "n",
+      "definition": "everything that you can see when you look across a large area of land",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_landscape_1",
+          "sentence": "The landscape here is flat and green.",
+          "target": "landscape",
+          "ipa": "/ˈlænd.skɛɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_landscape_2",
+          "sentence": "We drove through a beautiful mountain landscape.",
+          "target": "landscape",
+          "ipa": "/ˈlænd.skɛɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlænd.skɛɪp/",
+  "ipa_accent": "en-US"
+}

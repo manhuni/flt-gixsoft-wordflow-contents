@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hip",
+  "text": "hip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hip_1",
+      "pos": "n",
+      "definition": "one of the two parts at the sides of your body, below your waist and above the top of your legs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hip_1",
+          "sentence": "She stood with her hands on her hips.",
+          "target": "hip",
+          "ipa": "/hɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hip_2",
+          "sentence": "The skirt is tight around the hips.",
+          "target": "hip",
+          "ipa": "/hɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪp/",
+  "ipa_accent": "en-US"
+}

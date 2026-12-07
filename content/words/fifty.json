@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fifty",
+  "text": "fifty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fifty_1",
+      "pos": "num",
+      "definition": "the number 50, five times ten",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fifty_1",
+          "sentence": "My father turns fifty next week.",
+          "target": "fifty",
+          "ipa": "/ˈfɪf.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fifty_2",
+          "sentence": "The hotel has fifty rooms.",
+          "target": "fifty",
+          "ipa": "/ˈfɪf.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɪf.ti/",
+  "ipa_accent": "en-US"
+}

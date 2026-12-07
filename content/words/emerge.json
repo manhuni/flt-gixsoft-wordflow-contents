@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_emerge",
+  "text": "emerge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_emerge_1",
+      "pos": "v",
+      "definition": "come out of a place, or from behind or under something, so that you can be seen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_emerge_1",
+          "sentence": "A cat emerged from under the car.",
+          "target": "emerge",
+          "ipa": "/ɪˈmɝdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_emerge_2",
+          "sentence": "She emerged from the water shaking with cold.",
+          "target": "emerge",
+          "ipa": "/ɪˈmɝdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈmɝdʒ/",
+  "ipa_accent": "en-US"
+}

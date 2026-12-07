@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_find",
+  "text": "find",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_find_1",
+      "pos": "v",
+      "definition": "discover where someone or something is, after looking for them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_find_1",
+          "sentence": "I can't find my keys.",
+          "target": "find",
+          "ipa": "/faɪnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_find_2",
+          "sentence": "Did you find what you were looking for?",
+          "target": "find",
+          "ipa": "/faɪnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/faɪnd/",
+  "ipa_accent": "en-US"
+}

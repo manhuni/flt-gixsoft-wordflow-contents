@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ethics",
+  "text": "ethics",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ethics_1",
+      "pos": "n",
+      "definition": "the ideas about what is right and wrong that control how a person or group behaves, especially in their work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ethics_1",
+          "sentence": "Doctors must follow a strict code of ethics.",
+          "target": "ethics",
+          "ipa": "/ˈɛθ.ɪks/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ethics_2",
+          "sentence": "Journalists have to think about professional ethics every day.",
+          "target": "ethics",
+          "ipa": "/ˈɛθ.ɪks/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛθ.ɪks/",
+  "ipa_accent": "en-US"
+}

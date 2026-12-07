@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_it",
+  "text": "it",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_it_1",
+      "pos": "pron",
+      "definition": "used for a thing, an animal, or an idea that has already been mentioned or is already known",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_it_1",
+          "sentence": "Where is my phone? I left it on the table.",
+          "target": "it",
+          "ipa": "/ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_it_2",
+          "sentence": "The soup is cold. Can you heat it up?",
+          "target": "it",
+          "ipa": "/ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪt/",
+  "ipa_accent": "en-US"
+}

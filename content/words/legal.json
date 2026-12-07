@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_legal",
+  "text": "legal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_legal_1",
+      "pos": "adj",
+      "definition": "allowed by the law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_legal_1",
+          "sentence": "Is it legal to park here at night?",
+          "target": "legal",
+          "ipa": "/ˈli.ɡəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_legal_2",
+          "sentence": "It's perfectly legal to record the meeting if everyone agrees.",
+          "target": "legal",
+          "ipa": "/ˈli.ɡəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈli.ɡəl/",
+  "ipa_accent": "en-US"
+}

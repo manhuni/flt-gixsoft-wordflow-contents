@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_invite",
+  "text": "invite",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_invite_1",
+      "pos": "v",
+      "definition": "ask someone to come to a party, a meal, a meeting, or your home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_invite_1",
+          "sentence": "We invited about twenty people to the party.",
+          "target": "invite",
+          "ipa": "/ɪnˈvaɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_invite_2",
+          "sentence": "Sam invited me for dinner on Saturday.",
+          "target": "invite",
+          "ipa": "/ɪnˈvaɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈvaɪt/",
+  "ipa_accent": "en-US"
+}

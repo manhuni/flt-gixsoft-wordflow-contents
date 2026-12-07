@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lid",
+  "text": "lid",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lid_1",
+      "pos": "n",
+      "definition": "a cover on a box, a pot, or another container, that you can lift off or open",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lid_1",
+          "sentence": "Put the lid back on the jar.",
+          "target": "lid",
+          "ipa": "/lɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lid_2",
+          "sentence": "She lifted the lid of the box and looked inside.",
+          "target": "lid",
+          "ipa": "/lɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɪd/",
+  "ipa_accent": "en-US"
+}

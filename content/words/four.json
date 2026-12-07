@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_four",
+  "text": "four",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_four_1",
+      "pos": "num",
+      "definition": "the number 4, one more than three",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_four_1",
+          "sentence": "A car has four wheels.",
+          "target": "four",
+          "ipa": "/fɔɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_four_2",
+          "sentence": "We left at four and got home at six.",
+          "target": "four",
+          "ipa": "/fɔɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔɹ/",
+  "ipa_accent": "en-US"
+}

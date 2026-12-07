@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_firefighter",
+  "text": "firefighter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_firefighter_1",
+      "pos": "n",
+      "definition": "a person whose job is to stop fires and to save people from them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_firefighter_1",
+          "sentence": "Firefighters fought the fire for six hours.",
+          "target": "Firefighters",
+          "ipa": "/ˈfaɪ.ɚˌfaɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_firefighter_2",
+          "sentence": "My sister trained as a firefighter after college.",
+          "target": "firefighter",
+          "ipa": "/ˈfaɪ.ɚˌfaɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.ɚˌfaɪ.tɚ/",
+  "ipa_accent": "en-US"
+}

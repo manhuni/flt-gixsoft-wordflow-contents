@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_granddaughter",
+  "text": "granddaughter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_granddaughter_1",
+      "pos": "n",
+      "definition": "a daughter of your son or of your daughter",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_granddaughter_1",
+          "sentence": "Their granddaughter is starting school this year.",
+          "target": "granddaughter",
+          "ipa": "/ˈɡɹæn.dɔ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_granddaughter_2",
+          "sentence": "She has two grandsons and a granddaughter.",
+          "target": "granddaughter",
+          "ipa": "/ˈɡɹæn.dɔ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹæn.dɔ.tɚ/",
+  "ipa_accent": "en-US"
+}

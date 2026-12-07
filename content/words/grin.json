@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grin",
+  "text": "grin",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grin_1",
+      "pos": "n",
+      "definition": "a wide smile that shows your teeth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grin_1",
+          "sentence": "He grinned at me across the room.",
+          "target": "grin",
+          "ipa": "/ɡɹɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grin_2",
+          "sentence": "She was grinning from ear to ear.",
+          "target": "grin",
+          "ipa": "/ɡɹɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹɪn/",
+  "ipa_accent": "en-US"
+}

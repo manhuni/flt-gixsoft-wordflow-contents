@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_friend",
+  "text": "friend",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_friend_1",
+      "pos": "n",
+      "definition": "a person you know well and like, who is not a member of your family",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_friend_1",
+          "sentence": "She's my best friend.",
+          "target": "friend",
+          "ipa": "/fɹɛnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_friend_2",
+          "sentence": "I'm meeting some friends for dinner.",
+          "target": "friend",
+          "ipa": "/fɹɛnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹɛnd/",
+  "ipa_accent": "en-US"
+}

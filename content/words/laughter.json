@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_laughter",
+  "text": "laughter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_laughter_1",
+      "pos": "n",
+      "definition": "the sound that people make when they find something funny, or the act of making this sound",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_laughter_1",
+          "sentence": "We could hear laughter from the next room.",
+          "target": "laughter",
+          "ipa": "/ˈlæf.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_laughter_2",
+          "sentence": "The house was full of music and laughter.",
+          "target": "laughter",
+          "ipa": "/ˈlæf.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlæf.tɚ/",
+  "ipa_accent": "en-US"
+}

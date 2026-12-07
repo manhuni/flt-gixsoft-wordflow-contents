@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_farming",
+  "text": "farming",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_farming_1",
+      "pos": "n",
+      "definition": "the work or business of growing crops or keeping animals for food and other products",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_farming_1",
+          "sentence": "Farming is still the main industry in the area.",
+          "target": "Farming",
+          "ipa": "/ˈfɑɹ.mɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_farming_2",
+          "sentence": "His family has been in farming for generations.",
+          "target": "farming",
+          "ipa": "/ˈfɑɹ.mɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɑɹ.mɪŋ/",
+  "ipa_accent": "en-US"
+}

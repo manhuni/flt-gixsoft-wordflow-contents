@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grain",
+  "text": "grain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grain_1",
+      "pos": "n",
+      "definition": "the seeds of plants such as wheat, rice, and corn, used as food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grain_1",
+          "sentence": "The farmers stored the grain for the winter.",
+          "target": "grain",
+          "ipa": "/ɡɹɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grain_2",
+          "sentence": "Prices of grain rose after the dry summer.",
+          "target": "grain",
+          "ipa": "/ɡɹɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹɛɪn/",
+  "ipa_accent": "en-US"
+}

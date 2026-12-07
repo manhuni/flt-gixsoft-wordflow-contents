@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jar",
+  "text": "jar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jar_1",
+      "pos": "n",
+      "definition": "a container with a wide opening and a lid, usually made of glass, used for keeping food or other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jar_1",
+          "sentence": "Put the cookies back in the jar.",
+          "target": "jar",
+          "ipa": "/dʒɑɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jar_2",
+          "sentence": "She keeps her coins in an old jam jar.",
+          "target": "jar",
+          "ipa": "/dʒɑɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɑɹ/",
+  "ipa_accent": "en-US"
+}

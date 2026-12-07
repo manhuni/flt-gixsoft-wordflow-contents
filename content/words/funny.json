@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_funny",
+  "text": "funny",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_funny_1",
+      "pos": "adj",
+      "definition": "making you laugh or smile",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_funny_1",
+          "sentence": "He told us a funny story about his first day at work.",
+          "target": "funny",
+          "ipa": "/ˈfʌn.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_funny_2",
+          "sentence": "That movie is really funny.",
+          "target": "funny",
+          "ipa": "/ˈfʌn.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfʌn.i/",
+  "ipa_accent": "en-US"
+}

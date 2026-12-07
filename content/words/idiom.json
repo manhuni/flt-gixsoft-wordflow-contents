@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_idiom",
+  "text": "idiom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_idiom_1",
+      "pos": "n",
+      "definition": "a group of words whose meaning is different from the meanings of the separate words",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_idiom_1",
+          "sentence": "\"Under the weather\" is an idiom that means \"a little sick.\"",
+          "target": "idiom",
+          "ipa": "/ˈɪd.i.əm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_idiom_2",
+          "sentence": "Learners often find idioms hard to understand.",
+          "target": "idiom",
+          "ipa": "/ˈɪd.i.əm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪd.i.əm/",
+  "ipa_accent": "en-US"
+}

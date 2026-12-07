@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ever",
+  "text": "ever",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ever_1",
+      "pos": "adv",
+      "definition": "at any time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ever_1",
+          "sentence": "Have you ever been on a plane?",
+          "target": "ever",
+          "ipa": "/ˈɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ever_2",
+          "sentence": "Nothing ever happens in this town.",
+          "target": "ever",
+          "ipa": "/ˈɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛv.ɚ/",
+  "ipa_accent": "en-US"
+}

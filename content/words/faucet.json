@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_faucet",
+  "text": "faucet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_faucet_1",
+      "pos": "n",
+      "definition": "a device that you turn to start or stop the flow of water from a pipe, for example over a sink",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_faucet_1",
+          "sentence": "Turn off the faucet while you brush your teeth.",
+          "target": "faucet",
+          "ipa": "/ˈfɔ.sɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_faucet_2",
+          "sentence": "The kitchen faucet is dripping again.",
+          "target": "faucet",
+          "ipa": "/ˈfɔ.sɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔ.sɪt/",
+  "ipa_accent": "en-US"
+}

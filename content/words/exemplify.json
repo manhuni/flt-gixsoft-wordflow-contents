@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exemplify",
+  "text": "exemplify",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exemplify_1",
+      "pos": "v",
+      "definition": "be a typical case of something; show clearly what a kind of thing is like",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exemplify_1",
+          "sentence": "This old church exemplifies the style of the region.",
+          "target": "This",
+          "ipa": "/ɪɡˈzɛm.plə.faɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exemplify_2",
+          "sentence": "Her quiet courage exemplifies the spirit of the team.",
+          "target": "Her",
+          "ipa": "/ɪɡˈzɛm.plə.faɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɛm.plə.faɪ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_economist",
+  "text": "economist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_economist_1",
+      "pos": "n",
+      "definition": "an expert who studies how money, goods, and services are produced and used in a society",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_economist_1",
+          "sentence": "Economists expect prices to rise next year.",
+          "target": "Economists",
+          "ipa": "/ɪˈkɑ.nə.mɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_economist_2",
+          "sentence": "She works as an economist for a large bank.",
+          "target": "economist",
+          "ipa": "/ɪˈkɑ.nə.mɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈkɑ.nə.mɪst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_generate",
+  "text": "generate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_generate_1",
+      "pos": "v",
+      "definition": "produce energy such as electricity or heat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_generate_1",
+          "sentence": "The wind farm generates electricity for the whole town.",
+          "target": "generate",
+          "ipa": "/ˈdʒɛn.ə.ɹɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_generate_2",
+          "sentence": "The fire generated a lot of heat.",
+          "target": "generate",
+          "ipa": "/ˈdʒɛn.ə.ɹɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɛn.ə.ɹɛɪt/",
+  "ipa_accent": "en-US"
+}

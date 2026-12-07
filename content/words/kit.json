@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_kit",
+  "text": "kit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_kit_1",
+      "pos": "n",
+      "definition": "a set of tools or equipment that you keep together and use for a particular purpose",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_kit_1",
+          "sentence": "Every car should carry a first-aid kit.",
+          "target": "kit",
+          "ipa": "/kɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_kit_2",
+          "sentence": "He took a small tool kit out of his bag.",
+          "target": "kit",
+          "ipa": "/kɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɪt/",
+  "ipa_accent": "en-US"
+}

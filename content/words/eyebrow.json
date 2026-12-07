@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_eyebrow",
+  "text": "eyebrow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_eyebrow_1",
+      "pos": "n",
+      "definition": "the line of short hairs above each of your eyes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_eyebrow_1",
+          "sentence": "He has thick, dark eyebrows.",
+          "target": "eyebrow",
+          "ipa": "/ˈaɪˌbɹaʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_eyebrow_2",
+          "sentence": "She raised her eyebrows in surprise.",
+          "target": "eyebrow",
+          "ipa": "/ˈaɪˌbɹaʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈaɪˌbɹaʊ/",
+  "ipa_accent": "en-US"
+}

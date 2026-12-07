@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_earnings",
+  "text": "earnings",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_earnings_1",
+      "pos": "n",
+      "definition": "the money that a person gets for the work they do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_earnings_1",
+          "sentence": "Her earnings have gone up since she changed jobs.",
+          "target": "earnings",
+          "ipa": "/ˈɝ.nɪŋz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_earnings_2",
+          "sentence": "He saves part of his earnings every month.",
+          "target": "earnings",
+          "ipa": "/ˈɝ.nɪŋz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɝ.nɪŋz/",
+  "ipa_accent": "en-US"
+}

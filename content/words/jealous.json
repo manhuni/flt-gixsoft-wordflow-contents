@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jealous",
+  "text": "jealous",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jealous_1",
+      "pos": "adj",
+      "definition": "unhappy or angry because someone has something that you want",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jealous_1",
+          "sentence": "He was jealous of his brother's success.",
+          "target": "jealous",
+          "ipa": "/ˈdʒɛl.əs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jealous_2",
+          "sentence": "All my friends were jealous when I got the job.",
+          "target": "jealous",
+          "ipa": "/ˈdʒɛl.əs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒɛl.əs/",
+  "ipa_accent": "en-US"
+}

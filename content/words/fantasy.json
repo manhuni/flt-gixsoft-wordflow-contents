@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fantasy",
+  "text": "fantasy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fantasy_1",
+      "pos": "n",
+      "definition": "a situation that you imagine, especially a pleasant one that you would like to happen but that probably will not happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fantasy_1",
+          "sentence": "His fantasy is to quit his job and live on a boat.",
+          "target": "fantasy",
+          "ipa": "/ˈfæn.tə.si/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fantasy_2",
+          "sentence": "As a child, she had fantasies about becoming a famous singer.",
+          "target": "As",
+          "ipa": "/ˈfæn.tə.si/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfæn.tə.si/",
+  "ipa_accent": "en-US"
+}

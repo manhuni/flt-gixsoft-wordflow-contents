@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_engine",
+  "text": "engine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_engine_1",
+      "pos": "n",
+      "definition": "a machine that burns fuel to produce power and make a vehicle or another machine move",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_engine_1",
+          "sentence": "The car's engine wouldn't start this morning.",
+          "target": "engine",
+          "ipa": "/ˈɛn.dʒɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_engine_2",
+          "sentence": "He turned off the engine and got out.",
+          "target": "engine",
+          "ipa": "/ˈɛn.dʒɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.dʒɪn/",
+  "ipa_accent": "en-US"
+}

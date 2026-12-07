@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hang",
+  "text": "hang",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hang_1",
+      "pos": "v",
+      "definition": "fix something at the top so that the lower part is free, or be fixed in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hang_1",
+          "sentence": "Hang your coat on the hook by the door.",
+          "target": "Hang",
+          "ipa": "/hæŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hang_2",
+          "sentence": "A photo of her grandparents hung on the wall.",
+          "target": "A",
+          "ipa": "/hæŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hæŋ/",
+  "ipa_accent": "en-US"
+}

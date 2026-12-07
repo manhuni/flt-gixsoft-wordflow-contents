@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grandson",
+  "text": "grandson",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grandson_1",
+      "pos": "n",
+      "definition": "a son of your son or of your daughter",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grandson_1",
+          "sentence": "My grandson visits me every Sunday.",
+          "target": "grandson",
+          "ipa": "/ˈɡɹænd.sʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grandson_2",
+          "sentence": "Their grandson is studying to be a nurse.",
+          "target": "grandson",
+          "ipa": "/ˈɡɹænd.sʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹænd.sʌn/",
+  "ipa_accent": "en-US"
+}

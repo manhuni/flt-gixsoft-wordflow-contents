@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grand",
+  "text": "grand",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grand_1",
+      "pos": "adj",
+      "definition": "large and impressive in size or appearance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grand_1",
+          "sentence": "They stayed in a grand old hotel by the sea.",
+          "target": "grand",
+          "ipa": "/ɡɹænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grand_2",
+          "sentence": "The house has a grand staircase in the hall.",
+          "target": "grand",
+          "ipa": "/ɡɹænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹænd/",
+  "ipa_accent": "en-US"
+}

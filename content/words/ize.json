@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ize",
+  "text": "-ize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ize_1",
+      "pos": "suffix",
+      "definition": "added to an adjective or a noun to make a verb meaning make someone or something become that",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ize_1",
+          "sentence": "The company plans to modernize its offices.",
+          "target": "modernize",
+          "ipa": "/aɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ize_2",
+          "sentence": "We need to organize a meeting.",
+          "target": "organize",
+          "ipa": "/aɪz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/aɪz/",
+  "ipa_accent": "en-US"
+}

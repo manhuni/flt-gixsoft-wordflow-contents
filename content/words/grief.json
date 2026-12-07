@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grief",
+  "text": "grief",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grief_1",
+      "pos": "n",
+      "definition": "very great sadness, especially because someone you love has died",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grief_1",
+          "sentence": "She was overcome with grief after her mother died.",
+          "target": "grief",
+          "ipa": "/ɡɹif/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grief_2",
+          "sentence": "He found it hard to talk about his grief.",
+          "target": "grief",
+          "ipa": "/ɡɹif/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹif/",
+  "ipa_accent": "en-US"
+}

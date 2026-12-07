@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jacket",
+  "text": "jacket",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jacket_1",
+      "pos": "n",
+      "definition": "a short coat that covers the top part of your body and your arms",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jacket_1",
+          "sentence": "Take a jacket; it might get cold later.",
+          "target": "jacket",
+          "ipa": "/ˈdʒæ.kɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jacket_2",
+          "sentence": "He wore a dark suit jacket.",
+          "target": "jacket",
+          "ipa": "/ˈdʒæ.kɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒæ.kɪt/",
+  "ipa_accent": "en-US"
+}

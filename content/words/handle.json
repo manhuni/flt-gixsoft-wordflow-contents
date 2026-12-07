@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_handle",
+  "text": "handle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_handle_1",
+      "pos": "n",
+      "definition": "the part of an object that you hold when you carry or use it, or that you use to open it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_handle_1",
+          "sentence": "She handled the situation very calmly.",
+          "target": "handle",
+          "ipa": "/ˈhæn.dəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_handle_2",
+          "sentence": "I can't handle all this work on my own.",
+          "target": "handle",
+          "ipa": "/ˈhæn.dəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhæn.dəl/",
+  "ipa_accent": "en-US"
+}

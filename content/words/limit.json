@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_limit",
+  "text": "limit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_limit_1",
+      "pos": "n",
+      "definition": "the greatest amount, number, or level of something that is allowed or possible",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_limit_1",
+          "sentence": "The club limits the number of guests to fifty.",
+          "target": "limit",
+          "ipa": "/ˈlɪm.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_limit_2",
+          "sentence": "Try to limit the time you spend on your phone.",
+          "target": "limit",
+          "ipa": "/ˈlɪm.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɪm.ɪt/",
+  "ipa_accent": "en-US"
+}

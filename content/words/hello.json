@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hello",
+  "text": "hello",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hello_1",
+      "pos": "interj",
+      "definition": "used when you meet someone or start to talk to them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hello_1",
+          "sentence": "Hello, Ana! How are you?",
+          "target": "Hello",
+          "ipa": "/həˈloʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hello_2",
+          "sentence": "Hello, my name is Omar. I'm your new neighbor.",
+          "target": "Hello",
+          "ipa": "/həˈloʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/həˈloʊ/",
+  "ipa_accent": "en-US"
+}

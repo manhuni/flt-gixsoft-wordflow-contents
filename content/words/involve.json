@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_involve",
+  "text": "involve",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_involve_1",
+      "pos": "v",
+      "definition": "have something as a necessary part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_involve_1",
+          "sentence": "The job involves a lot of travel.",
+          "target": "involve",
+          "ipa": "/ɪnˈvɑlv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_involve_2",
+          "sentence": "What exactly does the work involve?",
+          "target": "involve",
+          "ipa": "/ɪnˈvɑlv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈvɑlv/",
+  "ipa_accent": "en-US"
+}

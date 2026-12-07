@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_invest",
+  "text": "invest",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_invest_1",
+      "pos": "v",
+      "definition": "put money into a business, a building, land, or a plan so that you will get more money back later",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_invest_1",
+          "sentence": "She invested her savings in a small bakery.",
+          "target": "invest",
+          "ipa": "/ɪnˈvɛst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_invest_2",
+          "sentence": "It's a good time to invest in property.",
+          "target": "invest",
+          "ipa": "/ɪnˈvɛst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈvɛst/",
+  "ipa_accent": "en-US"
+}

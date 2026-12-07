@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_interrupt",
+  "text": "interrupt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_interrupt_1",
+      "pos": "v",
+      "definition": "say or do something that makes someone stop speaking or stop what they are doing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_interrupt_1",
+          "sentence": "Please don't interrupt me while I'm talking.",
+          "target": "interrupt",
+          "ipa": "/ˌɪn.təˈɹʌpt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_interrupt_2",
+          "sentence": "Sorry to interrupt, but your taxi is here.",
+          "target": "interrupt",
+          "ipa": "/ˌɪn.təˈɹʌpt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪn.təˈɹʌpt/",
+  "ipa_accent": "en-US"
+}

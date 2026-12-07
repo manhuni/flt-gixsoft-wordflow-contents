@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_excess",
+  "text": "excess",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_excess_1",
+      "pos": "n",
+      "definition": "an amount of something that is more than is needed, usual, or good",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_excess_1",
+          "sentence": "There was an excess of food at the party, so we gave some away.",
+          "target": "excess",
+          "ipa": "/ɪkˈsɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_excess_2",
+          "sentence": "The plant does not do well with an excess of water.",
+          "target": "excess",
+          "ipa": "/ɪkˈsɛs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsɛs/",
+  "ipa_accent": "en-US"
+}

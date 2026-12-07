@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_he",
+  "text": "he",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_he_1",
+      "pos": "pron",
+      "definition": "used as the subject of a sentence to refer to a man, boy, or male animal already mentioned or clear from context",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_he_1",
+          "sentence": "Sam said he would be late.",
+          "target": "he",
+          "ipa": "/hi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_he_2",
+          "sentence": "Where is your brother? He is at school.",
+          "target": "he",
+          "ipa": "/hi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hi/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fall",
+  "text": "fall",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fall_1",
+      "pos": "n",
+      "definition": "a movement down to the ground, usually by accident",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fall_1",
+          "sentence": "An apple fell from the tree.",
+          "target": "An",
+          "ipa": "/fɔl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fall_2",
+          "sentence": "The book fell off the shelf.",
+          "target": "The",
+          "ipa": "/fɔl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔl/",
+  "ipa_accent": "en-US"
+}

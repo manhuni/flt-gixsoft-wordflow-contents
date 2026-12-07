@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_happen",
+  "text": "happen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_happen_1",
+      "pos": "v",
+      "definition": "take place, especially without being planned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_happen_1",
+          "sentence": "What happened? Why is everyone so quiet?",
+          "target": "happen",
+          "ipa": "/ˈhæp.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_happen_2",
+          "sentence": "The accident happened on a busy road.",
+          "target": "happen",
+          "ipa": "/ˈhæp.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhæp.ən/",
+  "ipa_accent": "en-US"
+}

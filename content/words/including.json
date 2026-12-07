@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_including",
+  "text": "including",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_including_1",
+      "pos": "prep",
+      "definition": "used to name one or more things or people that are part of a group or total just mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_including_1",
+          "sentence": "Ten people came to the party, including two children.",
+          "target": "including",
+          "ipa": "/ɪnˈklu.dɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_including_2",
+          "sentence": "The kit comes with everything you need, including batteries.",
+          "target": "including",
+          "ipa": "/ɪnˈklu.dɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈklu.dɪŋ/",
+  "ipa_accent": "en-US"
+}

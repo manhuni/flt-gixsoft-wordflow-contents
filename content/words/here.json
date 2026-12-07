@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_here",
+  "text": "here",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_here_1",
+      "pos": "adv",
+      "definition": "in, at, or to this place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_here_1",
+          "sentence": "Come here and look at this.",
+          "target": "here",
+          "ipa": "/hɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_here_2",
+          "sentence": "I've lived here for ten years.",
+          "target": "here",
+          "ipa": "/hɪɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɪɹ/",
+  "ipa_accent": "en-US"
+}

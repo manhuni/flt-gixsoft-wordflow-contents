@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_freeze",
+  "text": "freeze",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_freeze_1",
+      "pos": "v",
+      "definition": "become hard or turn into ice because it is very cold, or make something do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_freeze_1",
+          "sentence": "The lake froze during the night.",
+          "target": "The",
+          "ipa": "/fɹiz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_freeze_2",
+          "sentence": "Our pipes froze last winter.",
+          "target": "Our",
+          "ipa": "/fɹiz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹiz/",
+  "ipa_accent": "en-US"
+}

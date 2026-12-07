@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fitness",
+  "text": "fitness",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fitness_1",
+      "pos": "n",
+      "definition": "the state of being physically healthy and strong, especially as a result of exercise",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fitness_1",
+          "sentence": "Swimming is a great way to improve your fitness.",
+          "target": "fitness",
+          "ipa": "/ˈfɪt.nəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fitness_2",
+          "sentence": "The test measures the players' fitness at the start of the season.",
+          "target": "fitness",
+          "ipa": "/ˈfɪt.nəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɪt.nəs/",
+  "ipa_accent": "en-US"
+}

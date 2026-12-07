@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_information",
+  "text": "information",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_information_1",
+      "pos": "n",
+      "definition": "facts or details about someone or something that tell you what it is like or what is happening",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_information_1",
+          "sentence": "The website has a lot of useful information about the city.",
+          "target": "information",
+          "ipa": "/ˌɪn.fɚˈmɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_information_2",
+          "sentence": "Can you give me some information on the evening classes?",
+          "target": "information",
+          "ipa": "/ˌɪn.fɚˈmɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɪn.fɚˈmɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expectation",
+  "text": "expectation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expectation_1",
+      "pos": "n",
+      "definition": "a belief that something will happen or that you will get something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expectation_1",
+          "sentence": "There is a general expectation that prices will rise.",
+          "target": "expectation",
+          "ipa": "/ˌɛk.spɛkˈtɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expectation_2",
+          "sentence": "She went to the meeting with no expectation of success.",
+          "target": "expectation",
+          "ipa": "/ˌɛk.spɛkˈtɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛk.spɛkˈtɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

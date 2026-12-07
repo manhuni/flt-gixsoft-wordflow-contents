@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_invent",
+  "text": "invent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_invent_1",
+      "pos": "v",
+      "definition": "be the first person to make, design, or think of something, such as a machine, a method, or a game",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_invent_1",
+          "sentence": "My grandfather invented a machine for peeling apples.",
+          "target": "invent",
+          "ipa": "/ɪnˈvɛnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_invent_2",
+          "sentence": "Who invented this game?",
+          "target": "invent",
+          "ipa": "/ɪnˈvɛnt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈvɛnt/",
+  "ipa_accent": "en-US"
+}

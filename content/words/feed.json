@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_feed",
+  "text": "feed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_feed_1",
+      "pos": "v",
+      "definition": "give food to a person or an animal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_feed_1",
+          "sentence": "Can you feed the cat while I am away?",
+          "target": "feed",
+          "ipa": "/fid/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_feed_2",
+          "sentence": "She was feeding the baby with a spoon.",
+          "target": "feed",
+          "ipa": "/fid/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fid/",
+  "ipa_accent": "en-US"
+}

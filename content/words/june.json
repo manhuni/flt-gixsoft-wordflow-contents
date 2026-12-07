@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_june",
+  "text": "June",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_june_1",
+      "pos": "n",
+      "definition": "the sixth month of the year, after May",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_june_1",
+          "sentence": "We're getting married in June.",
+          "target": "June",
+          "ipa": "/dʒun/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_june_2",
+          "sentence": "School finishes at the end of June.",
+          "target": "June",
+          "ipa": "/dʒun/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒun/",
+  "ipa_accent": "en-US"
+}

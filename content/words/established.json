@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_established",
+  "text": "established",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_established_1",
+      "pos": "adj",
+      "definition": "having existed for a long time and accepted by most people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_established_1",
+          "sentence": "It's an established custom to bring a small gift when you visit someone's home.",
+          "target": "established",
+          "ipa": "/ɪˈstæb.lɪʃt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_established_2",
+          "sentence": "Shaking hands is an established way of greeting people in many places.",
+          "target": "established",
+          "ipa": "/ɪˈstæb.lɪʃt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈstæb.lɪʃt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_listen",
+  "text": "listen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_listen_1",
+      "pos": "v",
+      "definition": "give your attention to a sound, to music, or to someone who is speaking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_listen_1",
+          "sentence": "I like listening to music while I cook.",
+          "target": "listen",
+          "ipa": "/ˈlɪs.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_listen_2",
+          "sentence": "Listen carefully to the instructions.",
+          "target": "Listen",
+          "ipa": "/ˈlɪs.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɪs.ən/",
+  "ipa_accent": "en-US"
+}

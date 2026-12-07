@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fuss",
+  "text": "fuss",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fuss_1",
+      "pos": "n",
+      "definition": "worry, excitement, or activity about something that is not important",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fuss_1",
+          "sentence": "What's all the fuss about?",
+          "target": "fuss",
+          "ipa": "/fʌs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fuss_2",
+          "sentence": "I don't understand why people make such a fuss about birthdays.",
+          "target": "fuss",
+          "ipa": "/fʌs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fʌs/",
+  "ipa_accent": "en-US"
+}

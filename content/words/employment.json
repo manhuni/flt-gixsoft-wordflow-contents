@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_employment",
+  "text": "employment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_employment_1",
+      "pos": "n",
+      "definition": "the state of having a paid job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_employment_1",
+          "sentence": "She found employment as a teacher in a small town.",
+          "target": "employment",
+          "ipa": "/ɪmˈplɔɪ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_employment_2",
+          "sentence": "Full-time employment is hard to find in this area.",
+          "target": "employment",
+          "ipa": "/ɪmˈplɔɪ.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈplɔɪ.mənt/",
+  "ipa_accent": "en-US"
+}

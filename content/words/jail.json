@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jail",
+  "text": "jail",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jail_1",
+      "pos": "n",
+      "definition": "a building where people are kept as punishment for a crime, or while they wait to go to court",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jail_1",
+          "sentence": "He spent two years in jail.",
+          "target": "jail",
+          "ipa": "/dʒɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jail_2",
+          "sentence": "She was sent to jail for stealing cars.",
+          "target": "jail",
+          "ipa": "/dʒɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɛɪl/",
+  "ipa_accent": "en-US"
+}

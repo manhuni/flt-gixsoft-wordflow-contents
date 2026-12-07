@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_familiar",
+  "text": "familiar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_familiar_1",
+      "pos": "adj",
+      "definition": "easy to recognize because you have seen it, heard it, or experienced it before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_familiar_1",
+          "sentence": "There were a few familiar faces at the party.",
+          "target": "familiar",
+          "ipa": "/fəˈmɪl.jɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_familiar_2",
+          "sentence": "Your name sounds familiar. Have we met?",
+          "target": "familiar",
+          "ipa": "/fəˈmɪl.jɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fəˈmɪl.jɚ/",
+  "ipa_accent": "en-US"
+}

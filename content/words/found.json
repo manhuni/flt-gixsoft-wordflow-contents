@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_found",
+  "text": "found",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_found_1",
+      "pos": "v",
+      "definition": "start an organization, a company, a school, or a town, especially one that is meant to last a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_found_1",
+          "sentence": "My grandfather founded the company forty years ago.",
+          "target": "found",
+          "ipa": "/faʊnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_found_2",
+          "sentence": "The school was founded by a group of parents.",
+          "target": "found",
+          "ipa": "/faʊnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/faʊnd/",
+  "ipa_accent": "en-US"
+}

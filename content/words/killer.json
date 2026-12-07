@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_killer",
+  "text": "killer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_killer_1",
+      "pos": "n",
+      "definition": "a person, an animal, or a thing that causes death",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_killer_1",
+          "sentence": "The police finally caught the killer.",
+          "target": "killer",
+          "ipa": "/ˈkɪl.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_killer_2",
+          "sentence": "The shark is a fast and powerful killer.",
+          "target": "killer",
+          "ipa": "/ˈkɪl.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɪl.ɚ/",
+  "ipa_accent": "en-US"
+}

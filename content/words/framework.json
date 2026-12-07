@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_framework",
+  "text": "framework",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_framework_1",
+      "pos": "n",
+      "definition": "a set of ideas, rules, or beliefs that is used to plan something or make decisions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_framework_1",
+          "sentence": "The new law provides a framework for protecting the environment.",
+          "target": "framework",
+          "ipa": "/ˈfɹɛɪm.wɝk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_framework_2",
+          "sentence": "We need a clear framework for making decisions.",
+          "target": "framework",
+          "ipa": "/ˈfɹɛɪm.wɝk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɹɛɪm.wɝk/",
+  "ipa_accent": "en-US"
+}

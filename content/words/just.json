@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_just",
+  "text": "just",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_just_1",
+      "pos": "adv",
+      "definition": "a very short time ago",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_just_1",
+          "sentence": "I've just finished my homework.",
+          "target": "just",
+          "ipa": "/dʒʌst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_just_2",
+          "sentence": "She just left. You can still catch her.",
+          "target": "just",
+          "ipa": "/dʒʌst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒʌst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lab",
+  "text": "lab",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lab_1",
+      "pos": "n",
+      "definition": "a room or a building with special equipment where people do scientific tests and research",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lab_1",
+          "sentence": "She works in a research lab at the university.",
+          "target": "lab",
+          "ipa": "/læb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lab_2",
+          "sentence": "The blood samples were sent to the lab.",
+          "target": "lab",
+          "ipa": "/læb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/læb/",
+  "ipa_accent": "en-US"
+}

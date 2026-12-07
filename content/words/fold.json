@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fold",
+  "text": "fold",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fold_1",
+      "pos": "n",
+      "definition": "a line made in paper or cloth when you bend one part of it over another part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fold_1",
+          "sentence": "Fold the letter and put it in the envelope.",
+          "target": "Fold",
+          "ipa": "/foʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fold_2",
+          "sentence": "She folded the towels and put them away.",
+          "target": "fold",
+          "ipa": "/foʊld/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/foʊld/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drain",
+  "text": "drain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drain_1",
+      "pos": "v",
+      "definition": "make liquid flow out of or away from something, so that it becomes empty or dry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drain_1",
+          "sentence": "Drain the pasta and add the sauce.",
+          "target": "Drain",
+          "ipa": "/dɹɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drain_2",
+          "sentence": "They drain the pool every winter.",
+          "target": "drain",
+          "ipa": "/dɹɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹɛɪn/",
+  "ipa_accent": "en-US"
+}

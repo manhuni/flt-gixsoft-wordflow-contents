@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_eighty",
+  "text": "eighty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_eighty_1",
+      "pos": "num",
+      "definition": "the number 80, eight times ten",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_eighty_1",
+          "sentence": "Her grandfather lived to eighty.",
+          "target": "eighty",
+          "ipa": "/ˈɛɪ.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_eighty_2",
+          "sentence": "There were about eighty people at the wedding.",
+          "target": "eighty",
+          "ipa": "/ˈɛɪ.ti/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛɪ.ti/",
+  "ipa_accent": "en-US"
+}

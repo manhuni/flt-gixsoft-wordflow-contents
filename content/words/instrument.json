@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_instrument",
+  "text": "instrument",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_instrument_1",
+      "pos": "n",
+      "definition": "an object such as a piano, a guitar, or a drum, used for making music",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_instrument_1",
+          "sentence": "Do you play an instrument?",
+          "target": "instrument",
+          "ipa": "/ˈɪn.stɹə.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_instrument_2",
+          "sentence": "The violin is a difficult instrument to learn.",
+          "target": "instrument",
+          "ipa": "/ˈɪn.stɹə.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.stɹə.mənt/",
+  "ipa_accent": "en-US"
+}

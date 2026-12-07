@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_electric",
+  "text": "electric",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_electric_1",
+      "pos": "adj",
+      "definition": "working by using electricity",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_electric_1",
+          "sentence": "We bought an electric car last year.",
+          "target": "electric",
+          "ipa": "/ɪˈlɛk.tɹɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_electric_2",
+          "sentence": "Is the stove gas or electric?",
+          "target": "electric",
+          "ipa": "/ɪˈlɛk.tɹɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈlɛk.tɹɪk/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grandmother",
+  "text": "grandmother",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grandmother_1",
+      "pos": "n",
+      "definition": "the mother of your father or of your mother",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grandmother_1",
+          "sentence": "My grandmother makes the best soup.",
+          "target": "grandmother",
+          "ipa": "/ˈɡɹænd.mʌð.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grandmother_2",
+          "sentence": "We stayed with my grandmother for the summer.",
+          "target": "grandmother",
+          "ipa": "/ˈɡɹænd.mʌð.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹænd.mʌð.ɚ/",
+  "ipa_accent": "en-US"
+}

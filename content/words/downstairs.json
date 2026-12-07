@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_downstairs",
+  "text": "downstairs",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_downstairs_1",
+      "pos": "adv",
+      "definition": "to or on a lower floor of a building, especially the ground floor",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_downstairs_1",
+          "sentence": "I'll wait for you downstairs.",
+          "target": "downstairs",
+          "ipa": "/ˌdaʊnˈstɛɹz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_downstairs_2",
+          "sentence": "She ran downstairs to answer the door.",
+          "target": "downstairs",
+          "ipa": "/ˌdaʊnˈstɛɹz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdaʊnˈstɛɹz/",
+  "ipa_accent": "en-US"
+}

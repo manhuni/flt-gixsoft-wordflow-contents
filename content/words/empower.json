@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_empower",
+  "text": "empower",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_empower_1",
+      "pos": "v",
+      "definition": "give someone the confidence, skills, or freedom to control their own life and make their own choices",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_empower_1",
+          "sentence": "Education empowers women to make their own decisions.",
+          "target": "empower",
+          "ipa": "/ɪmˈpaʊ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_empower_2",
+          "sentence": "The program aims to empower young people in poor areas.",
+          "target": "empower",
+          "ipa": "/ɪmˈpaʊ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpaʊ.ɚ/",
+  "ipa_accent": "en-US"
+}

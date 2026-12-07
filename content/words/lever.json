@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lever",
+  "text": "lever",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lever_1",
+      "pos": "n",
+      "definition": "a handle that you push or pull to make a machine work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lever_1",
+          "sentence": "Pull the lever to open the gate.",
+          "target": "lever",
+          "ipa": "/ˈlɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lever_2",
+          "sentence": "The driver pushed the lever forward.",
+          "target": "lever",
+          "ipa": "/ˈlɛv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛv.ɚ/",
+  "ipa_accent": "en-US"
+}

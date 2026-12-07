@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_from",
+  "text": "from",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_from_1",
+      "pos": "prep",
+      "definition": "used to show the place, time, or point where something starts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_from_1",
+          "sentence": "We drove from New York to Boston.",
+          "target": "from",
+          "ipa": "/fɹʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_from_2",
+          "sentence": "The store is open from nine to five.",
+          "target": "from",
+          "ipa": "/fɹʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹʌm/",
+  "ipa_accent": "en-US"
+}

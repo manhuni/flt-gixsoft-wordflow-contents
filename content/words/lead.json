@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lead",
+  "text": "lead",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lead_1",
+      "pos": "n",
+      "definition": "the position of being in front of everyone else in a race or competition",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lead_1",
+          "sentence": "She led us through the forest.",
+          "target": "She",
+          "ipa": "/lid/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lead_2",
+          "sentence": "The waiter led them to a table by the window.",
+          "target": "The",
+          "ipa": "/lid/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lid/",
+  "ipa_accent": "en-US"
+}

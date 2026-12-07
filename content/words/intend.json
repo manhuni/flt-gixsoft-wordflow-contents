@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_intend",
+  "text": "intend",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_intend_1",
+      "pos": "v",
+      "definition": "have something in your mind as a plan or purpose",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_intend_1",
+          "sentence": "I intend to finish the work by Friday.",
+          "target": "intend",
+          "ipa": "/ɪnˈtɛnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_intend_2",
+          "sentence": "What do you intend to do now?",
+          "target": "intend",
+          "ipa": "/ɪnˈtɛnd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈtɛnd/",
+  "ipa_accent": "en-US"
+}

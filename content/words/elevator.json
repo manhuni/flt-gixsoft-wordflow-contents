@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_elevator",
+  "text": "elevator",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_elevator_1",
+      "pos": "n",
+      "definition": "a machine like a small room that carries people or goods up and down between the floors of a building",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_elevator_1",
+          "sentence": "Let's take the elevator to the tenth floor.",
+          "target": "elevator",
+          "ipa": "/ˈɛl.ə.vɛɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_elevator_2",
+          "sentence": "The elevator is out of order, so we'll have to use the stairs.",
+          "target": "elevator",
+          "ipa": "/ˈɛl.ə.vɛɪ.tɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛl.ə.vɛɪ.tɚ/",
+  "ipa_accent": "en-US"
+}

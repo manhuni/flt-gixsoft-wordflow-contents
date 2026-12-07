@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fisherman",
+  "text": "fisherman",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fisherman_1",
+      "pos": "n",
+      "definition": "a person who catches fish, as a job or for fun",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fisherman_1",
+          "sentence": "The fishermen brought their boats in before the storm.",
+          "target": "The",
+          "ipa": "/ˈfɪʃ.ɚ.mən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fisherman_2",
+          "sentence": "An old fisherman was fixing his nets on the beach.",
+          "target": "fisherman",
+          "ipa": "/ˈfɪʃ.ɚ.mən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɪʃ.ɚ.mən/",
+  "ipa_accent": "en-US"
+}

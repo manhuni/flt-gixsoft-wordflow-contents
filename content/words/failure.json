@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_failure",
+  "text": "failure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_failure_1",
+      "pos": "n",
+      "definition": "a lack of success in doing or getting something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_failure_1",
+          "sentence": "The plan ended in failure.",
+          "target": "failure",
+          "ipa": "/ˈfɛɪl.jɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_failure_2",
+          "sentence": "Fear of failure stopped him from trying.",
+          "target": "failure",
+          "ipa": "/ˈfɛɪl.jɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɛɪl.jɚ/",
+  "ipa_accent": "en-US"
+}

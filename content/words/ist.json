@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ist",
+  "text": "-ist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ist_1",
+      "pos": "suffix",
+      "definition": "added to a noun to make a noun for a person who does a particular job or activity, studies a subject, or plays a musical instrument",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ist_1",
+          "sentence": "My sister is a dentist.",
+          "target": "is",
+          "ipa": "/ɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ist_2",
+          "sentence": "He's the band's guitarist.",
+          "target": "guitarist",
+          "ipa": "/ɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪst/",
+  "ipa_accent": "en-US"
+}

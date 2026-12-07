@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_each",
+  "text": "each",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_each_1",
+      "pos": "det",
+      "definition": "used before a singular noun to talk about every person or thing in a group, thought of separately rather than as a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_each_1",
+          "sentence": "Each of the students received a certificate.",
+          "target": "Each",
+          "ipa": "/itʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_each_2",
+          "sentence": "Each of us has a different opinion.",
+          "target": "Each",
+          "ipa": "/itʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/itʃ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_erase",
+  "text": "erase",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_erase_1",
+      "pos": "v",
+      "definition": "remove writing or marks from a surface by rubbing, or clean a surface in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_erase_1",
+          "sentence": "She erased the wrong answer and wrote it again.",
+          "target": "erase",
+          "ipa": "/ɪˈɹɛɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_erase_2",
+          "sentence": "The teacher erased the board at the end of the lesson.",
+          "target": "erase",
+          "ipa": "/ɪˈɹɛɪs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈɹɛɪs/",
+  "ipa_accent": "en-US"
+}

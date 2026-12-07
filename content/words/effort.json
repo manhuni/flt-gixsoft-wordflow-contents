@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_effort",
+  "text": "effort",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_effort_1",
+      "pos": "n",
+      "definition": "the physical or mental energy that you use to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_effort_1",
+          "sentence": "Learning a language takes a lot of time and effort.",
+          "target": "effort",
+          "ipa": "/ˈɛf.ɚt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_effort_2",
+          "sentence": "It was hard work, but it was worth the effort.",
+          "target": "effort",
+          "ipa": "/ˈɛf.ɚt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛf.ɚt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_faith",
+  "text": "faith",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_faith_1",
+      "pos": "n",
+      "definition": "strong trust in someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_faith_1",
+          "sentence": "I have great faith in her ability.",
+          "target": "faith",
+          "ipa": "/fɛɪθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_faith_2",
+          "sentence": "People have lost faith in the old system.",
+          "target": "faith",
+          "ipa": "/fɛɪθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɪθ/",
+  "ipa_accent": "en-US"
+}

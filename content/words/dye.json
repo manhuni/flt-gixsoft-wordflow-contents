@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dye",
+  "text": "dye",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dye_1",
+      "pos": "n",
+      "definition": "a substance that is used to change the color of cloth, hair, or other material",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dye_1",
+          "sentence": "She dyed her hair red.",
+          "target": "dye",
+          "ipa": "/daɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dye_2",
+          "sentence": "We dyed the old curtains dark blue.",
+          "target": "dye",
+          "ipa": "/daɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/daɪ/",
+  "ipa_accent": "en-US"
+}

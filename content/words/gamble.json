@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gamble",
+  "text": "gamble",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gamble_1",
+      "pos": "v",
+      "definition": "risk money on the result of a game, a race, or another event, hoping to win more money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gamble_1",
+          "sentence": "He gambles on horse races every weekend.",
+          "target": "gamble",
+          "ipa": "/ˈɡæm.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gamble_2",
+          "sentence": "She gambled all her savings and lost everything.",
+          "target": "gamble",
+          "ipa": "/ˈɡæm.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡæm.bəl/",
+  "ipa_accent": "en-US"
+}

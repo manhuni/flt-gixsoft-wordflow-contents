@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flake",
+  "text": "flake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flake_1",
+      "pos": "n",
+      "definition": "a small, thin, flat piece of something, especially one that has broken off a surface",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flake_1",
+          "sentence": "Flakes of paint were falling from the ceiling.",
+          "target": "Flakes",
+          "ipa": "/flɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flake_2",
+          "sentence": "There were flakes of dry skin on his collar.",
+          "target": "flake",
+          "ipa": "/flɛɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flɛɪk/",
+  "ipa_accent": "en-US"
+}

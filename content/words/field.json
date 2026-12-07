@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_field",
+  "text": "field",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_field_1",
+      "pos": "n",
+      "definition": "an area of land, usually with a fence or a line of bushes around it, used for growing crops or keeping animals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_field_1",
+          "sentence": "Cows were eating grass in the field.",
+          "target": "field",
+          "ipa": "/fild/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_field_2",
+          "sentence": "The fields were covered in snow.",
+          "target": "field",
+          "ipa": "/fild/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fild/",
+  "ipa_accent": "en-US"
+}

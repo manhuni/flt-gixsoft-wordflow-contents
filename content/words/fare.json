@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fare",
+  "text": "fare",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fare_1",
+      "pos": "n",
+      "definition": "the money that you pay to travel on a bus, a train, or a plane, or in a taxi",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fare_1",
+          "sentence": "How much is the bus fare to the city?",
+          "target": "fare",
+          "ipa": "/fɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fare_2",
+          "sentence": "Train fares are going up again next year.",
+          "target": "fare",
+          "ipa": "/fɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɹ/",
+  "ipa_accent": "en-US"
+}

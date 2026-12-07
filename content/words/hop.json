@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hop",
+  "text": "hop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hop_1",
+      "pos": "v",
+      "definition": "jump on one foot, or move along by doing this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hop_1",
+          "sentence": "He hopped around, holding his hurt foot.",
+          "target": "hop",
+          "ipa": "/hɑp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hop_2",
+          "sentence": "The children hopped across the playground.",
+          "target": "hop",
+          "ipa": "/hɑp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɑp/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lamp",
+  "text": "lamp",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lamp_1",
+      "pos": "n",
+      "definition": "a piece of equipment that gives light, especially one that stands on a table or the floor",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lamp_1",
+          "sentence": "Turn on the lamp; it's getting dark.",
+          "target": "lamp",
+          "ipa": "/læmp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lamp_2",
+          "sentence": "There's a small lamp on my desk.",
+          "target": "lamp",
+          "ipa": "/læmp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/læmp/",
+  "ipa_accent": "en-US"
+}

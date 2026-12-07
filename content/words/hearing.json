@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hearing",
+  "text": "hearing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hearing_1",
+      "pos": "n",
+      "definition": "the ability to hear sounds",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hearing_1",
+          "sentence": "My grandmother's hearing is not very good now.",
+          "target": "hearing",
+          "ipa": "/ˈhɪɹ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hearing_2",
+          "sentence": "Loud music can damage your hearing.",
+          "target": "hearing",
+          "ipa": "/ˈhɪɹ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɪɹ.ɪŋ/",
+  "ipa_accent": "en-US"
+}

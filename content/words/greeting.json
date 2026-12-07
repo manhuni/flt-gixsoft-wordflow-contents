@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_greeting",
+  "text": "greeting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_greeting_1",
+      "pos": "n",
+      "definition": "something friendly that you say or do when you meet someone, such as saying hello or shaking hands",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_greeting_1",
+          "sentence": "She waved to us in greeting.",
+          "target": "greeting",
+          "ipa": "/ˈɡɹi.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_greeting_2",
+          "sentence": "They exchanged greetings and sat down.",
+          "target": "greeting",
+          "ipa": "/ˈɡɹi.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹi.tɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hospital",
+  "text": "hospital",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hospital_1",
+      "pos": "n",
+      "definition": "a large building where people who are sick or hurt are given medical care by doctors and nurses",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hospital_1",
+          "sentence": "She was taken to the hospital after the accident.",
+          "target": "hospital",
+          "ipa": "/ˈhɑ.spɪ.təl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hospital_2",
+          "sentence": "He spent three days in the hospital.",
+          "target": "hospital",
+          "ipa": "/ˈhɑ.spɪ.təl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɑ.spɪ.təl/",
+  "ipa_accent": "en-US"
+}

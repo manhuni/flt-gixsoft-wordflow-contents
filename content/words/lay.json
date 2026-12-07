@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_lay",
+  "text": "lay",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_lay_1",
+      "pos": "v",
+      "definition": "put someone or something down carefully in a flat position",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_lay_1",
+          "sentence": "She laid the baby on the bed.",
+          "target": "She",
+          "ipa": "/lɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_lay_2",
+          "sentence": "He laid his coat over the back of a chair.",
+          "target": "He",
+          "ipa": "/lɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɛɪ/",
+  "ipa_accent": "en-US"
+}

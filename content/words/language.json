@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_language",
+  "text": "language",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_language_1",
+      "pos": "n",
+      "definition": "a system of words and grammar used by the people of a country or a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_language_1",
+          "sentence": "How many languages do you speak?",
+          "target": "language",
+          "ipa": "/ˈlæŋ.ɡwɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_language_2",
+          "sentence": "English is not her first language.",
+          "target": "language",
+          "ipa": "/ˈlæŋ.ɡwɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlæŋ.ɡwɪdʒ/",
+  "ipa_accent": "en-US"
+}

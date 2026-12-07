@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gift",
+  "text": "gift",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gift_1",
+      "pos": "n",
+      "definition": "something that you give to someone, especially for a birthday or another special day, or money given to help a group such as a school or a hospital",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gift_1",
+          "sentence": "Thank you for the lovely gift.",
+          "target": "gift",
+          "ipa": "/ɡɪft/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gift_2",
+          "sentence": "The watch was a gift from my grandfather.",
+          "target": "gift",
+          "ipa": "/ɡɪft/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɪft/",
+  "ipa_accent": "en-US"
+}

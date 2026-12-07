@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_february",
+  "text": "February",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_february_1",
+      "pos": "n",
+      "definition": "the second month of the year",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_february_1",
+          "sentence": "Her birthday is in February.",
+          "target": "February",
+          "ipa": "/ˈfɛb.ɹu.ɛɹ.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_february_2",
+          "sentence": "It snowed a lot last February.",
+          "target": "February",
+          "ipa": "/ˈfɛb.ɹu.ɛɹ.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɛb.ɹu.ɛɹ.i/",
+  "ipa_accent": "en-US"
+}

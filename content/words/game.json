@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_game",
+  "text": "game",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_game_1",
+      "pos": "n",
+      "definition": "an activity or a sport with rules, which people play to win or for fun",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_game_1",
+          "sentence": "Chess is a game for two players.",
+          "target": "game",
+          "ipa": "/ɡɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_game_2",
+          "sentence": "He spends hours playing video games.",
+          "target": "game",
+          "ipa": "/ɡɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɛɪm/",
+  "ipa_accent": "en-US"
+}

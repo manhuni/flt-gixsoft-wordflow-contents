@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exhibit",
+  "text": "exhibit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exhibit_1",
+      "pos": "n",
+      "definition": "an object or a work of art that is shown to the public in a museum or a similar place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exhibit_1",
+          "sentence": "The museum is exhibiting photographs by local artists.",
+          "target": "exhibit",
+          "ipa": "/ɪɡˈzɪb.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exhibit_2",
+          "sentence": "His paintings were exhibited in a small gallery.",
+          "target": "exhibit",
+          "ipa": "/ɪɡˈzɪb.ɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɪb.ɪt/",
+  "ipa_accent": "en-US"
+}

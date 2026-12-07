@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_knowledge",
+  "text": "knowledge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_knowledge_1",
+      "pos": "n",
+      "definition": "the facts, understanding, and skills that a person has from learning or experience",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_knowledge_1",
+          "sentence": "She has a good knowledge of French.",
+          "target": "knowledge",
+          "ipa": "/ˈnɑ.lɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_knowledge_2",
+          "sentence": "His knowledge of history is amazing.",
+          "target": "knowledge",
+          "ipa": "/ˈnɑ.lɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈnɑ.lɪdʒ/",
+  "ipa_accent": "en-US"
+}

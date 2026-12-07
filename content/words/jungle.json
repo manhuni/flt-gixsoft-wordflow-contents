@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_jungle",
+  "text": "jungle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_jungle_1",
+      "pos": "n",
+      "definition": "a thick forest in a hot, wet part of the world, where trees and plants grow very close together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_jungle_1",
+          "sentence": "They walked through the jungle for three days.",
+          "target": "jungle",
+          "ipa": "/ˈdʒʌŋ.ɡəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_jungle_2",
+          "sentence": "Monkeys and parrots live deep in the jungle.",
+          "target": "jungle",
+          "ipa": "/ˈdʒʌŋ.ɡəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdʒʌŋ.ɡəl/",
+  "ipa_accent": "en-US"
+}

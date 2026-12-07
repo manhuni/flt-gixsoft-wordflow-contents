@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expose",
+  "text": "expose",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expose_1",
+      "pos": "v",
+      "definition": "take away what is covering something, so that it can be seen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expose_1",
+          "sentence": "When the water went down, it exposed the rocks below.",
+          "target": "expose",
+          "ipa": "/ɪkˈspoʊz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expose_2",
+          "sentence": "He pulled up his sleeve to expose a long scar.",
+          "target": "expose",
+          "ipa": "/ɪkˈspoʊz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspoʊz/",
+  "ipa_accent": "en-US"
+}

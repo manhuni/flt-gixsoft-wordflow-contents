@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_improve",
+  "text": "improve",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_improve_1",
+      "pos": "v",
+      "definition": "make something better",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_improve_1",
+          "sentence": "You can improve your English by reading every day.",
+          "target": "improve",
+          "ipa": "/ɪmˈpɹuv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_improve_2",
+          "sentence": "The hotel has improved its service.",
+          "target": "improve",
+          "ipa": "/ɪmˈpɹuv/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɹuv/",
+  "ipa_accent": "en-US"
+}

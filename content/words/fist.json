@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fist",
+  "text": "fist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fist_1",
+      "pos": "n",
+      "definition": "a hand with the fingers bent tightly in toward the middle of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fist_1",
+          "sentence": "He made a fist and hit the wall.",
+          "target": "fist",
+          "ipa": "/fɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fist_2",
+          "sentence": "She banged her fist on the table and demanded an answer.",
+          "target": "fist",
+          "ipa": "/fɪst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪst/",
+  "ipa_accent": "en-US"
+}

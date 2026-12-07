@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_generation",
+  "text": "generation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_generation_1",
+      "pos": "n",
+      "definition": "all the people in a society or a family who were born at about the same time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_generation_1",
+          "sentence": "My parents' generation grew up without the internet.",
+          "target": "generation",
+          "ipa": "/ˌdʒɛn.əˈɹɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_generation_2",
+          "sentence": "Three generations of the family live in the same house.",
+          "target": "generation",
+          "ipa": "/ˌdʒɛn.əˈɹɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdʒɛn.əˈɹɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

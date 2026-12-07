@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gene",
+  "text": "gene",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gene_1",
+      "pos": "n",
+      "definition": "a very small part of a cell in a living thing that controls one of its features, such as the color of its eyes, and is passed from parents to their children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gene_1",
+          "sentence": "She got the gene for curly hair from her father.",
+          "target": "gene",
+          "ipa": "/dʒin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gene_2",
+          "sentence": "Scientists are studying the genes that affect how well we sleep.",
+          "target": "gene",
+          "ipa": "/dʒin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒin/",
+  "ipa_accent": "en-US"
+}

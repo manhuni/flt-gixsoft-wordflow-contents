@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hurt",
+  "text": "hurt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hurt_1",
+      "pos": "adj",
+      "definition": "having pain or damage in part of your body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hurt_1",
+          "sentence": "He hurt his back lifting a heavy box.",
+          "target": "hurt",
+          "ipa": "/hɝt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hurt_2",
+          "sentence": "Be careful not to hurt yourself.",
+          "target": "hurt",
+          "ipa": "/hɝt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɝt/",
+  "ipa_accent": "en-US"
+}

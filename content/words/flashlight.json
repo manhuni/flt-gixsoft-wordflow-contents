@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flashlight",
+  "text": "flashlight",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flashlight_1",
+      "pos": "n",
+      "definition": "a small electric light that you hold in your hand and that uses batteries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flashlight_1",
+          "sentence": "I took a flashlight so that I could find my way in the dark.",
+          "target": "flashlight",
+          "ipa": "/ˈflæʃ.laɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flashlight_2",
+          "sentence": "Shine the flashlight over here, please.",
+          "target": "flashlight",
+          "ipa": "/ˈflæʃ.laɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈflæʃ.laɪt/",
+  "ipa_accent": "en-US"
+}

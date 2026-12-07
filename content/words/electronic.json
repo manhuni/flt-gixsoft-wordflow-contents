@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_electronic",
+  "text": "electronic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_electronic_1",
+      "pos": "adj",
+      "definition": "using very small electrical parts, like those in computers and phones, in order to work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_electronic_1",
+          "sentence": "The store sells electronic goods such as phones and laptops.",
+          "target": "electronic",
+          "ipa": "/ɪˌlɛkˈtɹɑ.nɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_electronic_2",
+          "sentence": "Please turn off all electronic devices before the film starts.",
+          "target": "electronic",
+          "ipa": "/ɪˌlɛkˈtɹɑ.nɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˌlɛkˈtɹɑ.nɪk/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_idiot",
+  "text": "idiot",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_idiot_1",
+      "pos": "n",
+      "definition": "a very stupid person, or a person who has done something very stupid",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_idiot_1",
+          "sentence": "Some idiot left the gate open, and the dog got out.",
+          "target": "idiot",
+          "ipa": "/ˈɪd.i.ət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_idiot_2",
+          "sentence": "I felt like such an idiot when I forgot her name.",
+          "target": "idiot",
+          "ipa": "/ˈɪd.i.ət/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪd.i.ət/",
+  "ipa_accent": "en-US"
+}

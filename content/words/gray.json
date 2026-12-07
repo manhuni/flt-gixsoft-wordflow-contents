@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gray",
+  "text": "gray",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gray_1",
+      "pos": "adj",
+      "definition": "having the color of smoke or of rain clouds, between black and white",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gray_1",
+          "sentence": "Gray is a popular color for cars.",
+          "target": "Gray",
+          "ipa": "/ɡɹɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gray_2",
+          "sentence": "The room was painted in soft grays and blues.",
+          "target": "gray",
+          "ipa": "/ɡɹɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹɛɪ/",
+  "ipa_accent": "en-US"
+}

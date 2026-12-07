@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_evil",
+  "text": "evil",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_evil_1",
+      "pos": "adj",
+      "definition": "very bad and cruel, or intended to hurt people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_evil_1",
+          "sentence": "The story is about the fight between good and evil.",
+          "target": "evil",
+          "ipa": "/ˈi.vəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_evil_2",
+          "sentence": "She believed that there was evil in the world.",
+          "target": "evil",
+          "ipa": "/ˈi.vəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.vəl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_liver",
+  "text": "liver",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_liver_1",
+      "pos": "n",
+      "definition": "a large organ in the body that removes harmful things from the blood and helps the body use food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_liver_1",
+          "sentence": "Drinking too much alcohol can damage your liver.",
+          "target": "liver",
+          "ipa": "/ˈlɪv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_liver_2",
+          "sentence": "The doctor said her liver was healthy.",
+          "target": "liver",
+          "ipa": "/ˈlɪv.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɪv.ɚ/",
+  "ipa_accent": "en-US"
+}

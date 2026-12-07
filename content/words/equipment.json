@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_equipment",
+  "text": "equipment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_equipment_1",
+      "pos": "n",
+      "definition": "the tools, machines, clothes, and other things that you need for a particular activity or job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_equipment_1",
+          "sentence": "The gym has all the latest equipment.",
+          "target": "equipment",
+          "ipa": "/ɪˈkwɪp.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_equipment_2",
+          "sentence": "We need to buy some camping equipment before the trip.",
+          "target": "equipment",
+          "ipa": "/ɪˈkwɪp.mənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈkwɪp.mənt/",
+  "ipa_accent": "en-US"
+}

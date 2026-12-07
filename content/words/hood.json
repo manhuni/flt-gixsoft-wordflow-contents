@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hood",
+  "text": "hood",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hood_1",
+      "pos": "n",
+      "definition": "the part of a city where someone lives or grew up, especially a poor part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hood_1",
+          "sentence": "It started to rain, so I put my hood up.",
+          "target": "hood",
+          "ipa": "/hʊd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hood_2",
+          "sentence": "He pulled his hood down over his eyes.",
+          "target": "hood",
+          "ipa": "/hʊd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hʊd/",
+  "ipa_accent": "en-US"
+}

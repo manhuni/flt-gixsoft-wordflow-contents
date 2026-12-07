@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_edition",
+  "text": "edition",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_edition_1",
+      "pos": "n",
+      "definition": "a particular form in which a book or similar text is published, or all the copies of it published at one time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_edition_1",
+          "sentence": "The second edition of the textbook has a new chapter.",
+          "target": "edition",
+          "ipa": "/ɪˈdɪʃ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_edition_2",
+          "sentence": "I bought the paperback edition because it was cheaper.",
+          "target": "edition",
+          "ipa": "/ɪˈdɪʃ.ən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈdɪʃ.ən/",
+  "ipa_accent": "en-US"
+}

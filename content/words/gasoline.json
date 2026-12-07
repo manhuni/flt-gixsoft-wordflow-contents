@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gasoline",
+  "text": "gasoline",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gasoline_1",
+      "pos": "n",
+      "definition": "a liquid fuel made from oil, used in the engines of cars and other vehicles",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gasoline_1",
+          "sentence": "The car ran out of gasoline on the highway.",
+          "target": "gasoline",
+          "ipa": "/ˈɡæs.ə.lin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gasoline_2",
+          "sentence": "The price of gasoline went up again this week.",
+          "target": "gasoline",
+          "ipa": "/ˈɡæs.ə.lin/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡæs.ə.lin/",
+  "ipa_accent": "en-US"
+}

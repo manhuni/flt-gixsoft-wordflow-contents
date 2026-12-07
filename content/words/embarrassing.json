@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_embarrassing",
+  "text": "embarrassing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_embarrassing_1",
+      "pos": "adj",
+      "definition": "making you feel shy, uncomfortable, or ashamed in front of other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_embarrassing_1",
+          "sentence": "It was really embarrassing when my phone rang during the meeting.",
+          "target": "embarrassing",
+          "ipa": "/ɪmˈbɛɹ.ə.sɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_embarrassing_2",
+          "sentence": "She asked me a lot of embarrassing questions.",
+          "target": "embarrassing",
+          "ipa": "/ɪmˈbɛɹ.ə.sɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈbɛɹ.ə.sɪŋ/",
+  "ipa_accent": "en-US"
+}

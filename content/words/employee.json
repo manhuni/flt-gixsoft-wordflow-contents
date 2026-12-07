@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_employee",
+  "text": "employee",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_employee_1",
+      "pos": "n",
+      "definition": "a person who is paid to work for a person or an organization",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_employee_1",
+          "sentence": "The company has about two hundred employees.",
+          "target": "employee",
+          "ipa": "/ɪmˈplɔɪ.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_employee_2",
+          "sentence": "All employees must wear a name badge at work.",
+          "target": "employee",
+          "ipa": "/ɪmˈplɔɪ.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈplɔɪ.i/",
+  "ipa_accent": "en-US"
+}

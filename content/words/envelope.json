@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_envelope",
+  "text": "envelope",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_envelope_1",
+      "pos": "n",
+      "definition": "a flat paper cover that you put a letter or a card in before you send it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_envelope_1",
+          "sentence": "She put the letter in an envelope and wrote the address on the front.",
+          "target": "envelope",
+          "ipa": "/ˈɛn.vəˌloʊp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_envelope_2",
+          "sentence": "He tore open the envelope and read the card inside.",
+          "target": "envelope",
+          "ipa": "/ˈɛn.vəˌloʊp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.vəˌloʊp/",
+  "ipa_accent": "en-US"
+}

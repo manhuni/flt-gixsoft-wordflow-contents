@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grill",
+  "text": "grill",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grill_1",
+      "pos": "n",
+      "definition": "a frame of metal bars that food is put on to cook over heat, or a piece of equipment with this, used especially outdoors",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grill_1",
+          "sentence": "Dad put the burgers on the grill.",
+          "target": "grill",
+          "ipa": "/ɡɹɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grill_2",
+          "sentence": "We bought a new gas grill for the backyard.",
+          "target": "grill",
+          "ipa": "/ɡɹɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɹɪl/",
+  "ipa_accent": "en-US"
+}

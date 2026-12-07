@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gum",
+  "text": "gum",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gum_1",
+      "pos": "n",
+      "definition": "the firm pink flesh inside your mouth that holds the base of your teeth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gum_1",
+          "sentence": "Can I have a piece of gum?",
+          "target": "gum",
+          "ipa": "/ɡʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gum_2",
+          "sentence": "He got in trouble for chewing gum in class.",
+          "target": "gum",
+          "ipa": "/ɡʌm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡʌm/",
+  "ipa_accent": "en-US"
+}

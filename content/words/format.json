@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_format",
+  "text": "format",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_format_1",
+      "pos": "n",
+      "definition": "the general plan or arrangement of something, such as a show, a meeting, or a test",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_format_1",
+          "sentence": "The quiz show has a simple format.",
+          "target": "format",
+          "ipa": "/ˈfɔɹ.mæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_format_2",
+          "sentence": "The format of the exam has changed this year.",
+          "target": "format",
+          "ipa": "/ˈfɔɹ.mæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.mæt/",
+  "ipa_accent": "en-US"
+}

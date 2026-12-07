@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_islam",
+  "text": "Islam",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_islam_1",
+      "pos": "n",
+      "definition": "the religion of people who believe in one God and follow what Muhammad taught, which they believe God gave to him",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_islam_1",
+          "sentence": "He converted to Islam when he was thirty.",
+          "target": "Islam",
+          "ipa": "/ɪsˈlɑm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_islam_2",
+          "sentence": "She is studying Islam and its history at the university.",
+          "target": "Islam",
+          "ipa": "/ɪsˈlɑm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪsˈlɑm/",
+  "ipa_accent": "en-US"
+}

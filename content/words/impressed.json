@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_impressed",
+  "text": "impressed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_impressed_1",
+      "pos": "adj",
+      "definition": "feeling that you admire or respect someone or something because they are very good",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_impressed_1",
+          "sentence": "I was very impressed by her speech.",
+          "target": "impressed",
+          "ipa": "/ɪmˈpɹɛst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_impressed_2",
+          "sentence": "We were impressed with the quality of the food.",
+          "target": "impressed",
+          "ipa": "/ɪmˈpɹɛst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɹɛst/",
+  "ipa_accent": "en-US"
+}

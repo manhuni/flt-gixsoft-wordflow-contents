@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expertise",
+  "text": "expertise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expertise_1",
+      "pos": "n",
+      "definition": "special skill or knowledge in a particular subject or activity, gained through training or experience",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expertise_1",
+          "sentence": "We need someone with expertise in computer security.",
+          "target": "expertise",
+          "ipa": "/ˌɛk.spɚˈtiz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expertise_2",
+          "sentence": "She brought a lot of technical expertise to the project.",
+          "target": "expertise",
+          "ipa": "/ˌɛk.spɚˈtiz/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛk.spɚˈtiz/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_foretell",
+  "text": "foretell",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_foretell_1",
+      "pos": "v",
+      "definition": "say what will happen in the future, especially by using magic or special knowledge",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_foretell_1",
+          "sentence": "The old woman foretold that the king would die.",
+          "target": "The",
+          "ipa": "/fɔɹˈtɛl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_foretell_2",
+          "sentence": "No one can foretell the future.",
+          "target": "foretell",
+          "ipa": "/fɔɹˈtɛl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔɹˈtɛl/",
+  "ipa_accent": "en-US"
+}

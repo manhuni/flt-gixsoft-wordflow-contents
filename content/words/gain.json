@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gain",
+  "text": "gain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gain_1",
+      "pos": "n",
+      "definition": "an increase in amount, size, or value",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gain_1",
+          "sentence": "She gained a lot of experience in her first job.",
+          "target": "gain",
+          "ipa": "/ɡɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gain_2",
+          "sentence": "What do you hope to gain from this?",
+          "target": "gain",
+          "ipa": "/ɡɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɛɪn/",
+  "ipa_accent": "en-US"
+}

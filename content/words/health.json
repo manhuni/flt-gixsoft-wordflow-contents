@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_health",
+  "text": "health",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_health_1",
+      "pos": "n",
+      "definition": "the condition of your body or mind, good or bad",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_health_1",
+          "sentence": "She's in good health for her age.",
+          "target": "health",
+          "ipa": "/hɛlθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_health_2",
+          "sentence": "Smoking is bad for your health.",
+          "target": "health",
+          "ipa": "/hɛlθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɛlθ/",
+  "ipa_accent": "en-US"
+}

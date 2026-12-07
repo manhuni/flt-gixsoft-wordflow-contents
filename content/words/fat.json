@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fat",
+  "text": "fat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fat_1",
+      "pos": "adj",
+      "definition": "having a lot of extra flesh on the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fat_1",
+          "sentence": "He wants to lose some fat around his stomach.",
+          "target": "fat",
+          "ipa": "/fæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fat_2",
+          "sentence": "Exercise helps your body burn fat.",
+          "target": "fat",
+          "ipa": "/fæt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fæt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_influence",
+  "text": "influence",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_influence_1",
+      "pos": "n",
+      "definition": "an effect that someone or something has on the way a person thinks or behaves, or on the way something develops",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_influence_1",
+          "sentence": "Her parents influenced her choice of career.",
+          "target": "influence",
+          "ipa": "/ˈɪn.flu.əns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_influence_2",
+          "sentence": "The weather can influence our mood.",
+          "target": "influence",
+          "ipa": "/ˈɪn.flu.əns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.flu.əns/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fully",
+  "text": "fully",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fully_1",
+      "pos": "adv",
+      "definition": "completely, or as much as possible",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fully_1",
+          "sentence": "The hotel is fully booked.",
+          "target": "fully",
+          "ipa": "/ˈfʊl.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fully_2",
+          "sentence": "I fully understand your problem.",
+          "target": "fully",
+          "ipa": "/ˈfʊl.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfʊl.i/",
+  "ipa_accent": "en-US"
+}

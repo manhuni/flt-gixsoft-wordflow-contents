@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_insert",
+  "text": "insert",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_insert_1",
+      "pos": "v",
+      "definition": "put something into something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_insert_1",
+          "sentence": "Insert the key and turn it to the right.",
+          "target": "Insert",
+          "ipa": "/ɪnˈsɝt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_insert_2",
+          "sentence": "Insert a coin to start the machine.",
+          "target": "Insert",
+          "ipa": "/ɪnˈsɝt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈsɝt/",
+  "ipa_accent": "en-US"
+}

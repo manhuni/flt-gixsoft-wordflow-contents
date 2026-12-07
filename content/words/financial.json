@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_financial",
+  "text": "financial",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_financial_1",
+      "pos": "adj",
+      "definition": "connected with money, or with the way money is managed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_financial_1",
+          "sentence": "The business is having serious financial problems.",
+          "target": "financial",
+          "ipa": "/faɪˈnæn.ʃəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_financial_2",
+          "sentence": "You should get financial advice before you buy a house.",
+          "target": "financial",
+          "ipa": "/faɪˈnæn.ʃəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/faɪˈnæn.ʃəl/",
+  "ipa_accent": "en-US"
+}

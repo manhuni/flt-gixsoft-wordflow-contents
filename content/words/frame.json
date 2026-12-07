@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_frame",
+  "text": "frame",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_frame_1",
+      "pos": "n",
+      "definition": "an edge of wood, metal, or plastic that goes around a picture, mirror, window, or door and holds it in place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_frame_1",
+          "sentence": "I'm going to have this photo framed.",
+          "target": "frame",
+          "ipa": "/fɹɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_frame_2",
+          "sentence": "She framed the letter and hung it on the wall.",
+          "target": "frame",
+          "ipa": "/fɹɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɹɛɪm/",
+  "ipa_accent": "en-US"
+}

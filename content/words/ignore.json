@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ignore",
+  "text": "ignore",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ignore_1",
+      "pos": "v",
+      "definition": "pay no attention to something, or behave as if you have not noticed it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ignore_1",
+          "sentence": "She ignored my advice and bought the car anyway.",
+          "target": "ignore",
+          "ipa": "/ɪɡˈnɔɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ignore_2",
+          "sentence": "Just ignore him. He's trying to make you angry.",
+          "target": "ignore",
+          "ipa": "/ɪɡˈnɔɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈnɔɹ/",
+  "ipa_accent": "en-US"
+}

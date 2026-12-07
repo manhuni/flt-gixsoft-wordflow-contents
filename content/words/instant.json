@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_instant",
+  "text": "instant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_instant_1",
+      "pos": "n",
+      "definition": "a very short period of time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_instant_1",
+          "sentence": "For an instant, I thought I saw my brother in the crowd.",
+          "target": "instant",
+          "ipa": "/ˈɪn.stənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_instant_2",
+          "sentence": "The lights went out for an instant.",
+          "target": "instant",
+          "ipa": "/ˈɪn.stənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.stənt/",
+  "ipa_accent": "en-US"
+}

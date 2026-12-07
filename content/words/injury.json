@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_injury",
+  "text": "injury",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_injury_1",
+      "pos": "n",
+      "definition": "physical harm or damage done to a person's or an animal's body, for example in an accident",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_injury_1",
+          "sentence": "He suffered a serious head injury in the crash.",
+          "target": "injury",
+          "ipa": "/ˈɪn.dʒə.ɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_injury_2",
+          "sentence": "She missed three games with a knee injury.",
+          "target": "injury",
+          "ipa": "/ˈɪn.dʒə.ɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.dʒə.ɹi/",
+  "ipa_accent": "en-US"
+}

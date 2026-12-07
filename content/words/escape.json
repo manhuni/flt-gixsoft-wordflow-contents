@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_escape",
+  "text": "escape",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_escape_1",
+      "pos": "n",
+      "definition": "getting away from a place where you are kept, or from a danger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_escape_1",
+          "sentence": "Two prisoners escaped last night.",
+          "target": "escape",
+          "ipa": "/ɪˈskɛɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_escape_2",
+          "sentence": "The family escaped from the burning house just in time.",
+          "target": "escape",
+          "ipa": "/ɪˈskɛɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈskɛɪp/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_item",
+  "text": "item",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_item_1",
+      "pos": "n",
+      "definition": "one thing in a list, a group, or a set, or one thing that you can buy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_item_1",
+          "sentence": "The first item on the list is milk.",
+          "target": "item",
+          "ipa": "/ˈaɪ.təm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_item_2",
+          "sentence": "Every item in the shop has a price on it.",
+          "target": "item",
+          "ipa": "/ˈaɪ.təm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈaɪ.təm/",
+  "ipa_accent": "en-US"
+}

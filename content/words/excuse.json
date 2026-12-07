@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_excuse",
+  "text": "excuse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_excuse_1",
+      "pos": "n",
+      "definition": "a reason that you give to explain why you did something wrong or did not do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_excuse_1",
+          "sentence": "Please excuse the mess; we're painting the kitchen.",
+          "target": "excuse",
+          "ipa": "/ɪkˈskjus/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_excuse_2",
+          "sentence": "Excuse my bad handwriting.",
+          "target": "Excuse",
+          "ipa": "/ɪkˈskjus/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈskjus/",
+  "ipa_accent": "en-US"
+}

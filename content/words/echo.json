@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_echo",
+  "text": "echo",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_echo_1",
+      "pos": "n",
+      "definition": "a sound that you hear again because it comes back off a wall, a hill, or another hard surface",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_echo_1",
+          "sentence": "We shouted into the cave and listened to the echo.",
+          "target": "echo",
+          "ipa": "/ˈɛk.oʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_echo_2",
+          "sentence": "There is a strong echo in this empty room.",
+          "target": "echo",
+          "ipa": "/ˈɛk.oʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛk.oʊ/",
+  "ipa_accent": "en-US"
+}

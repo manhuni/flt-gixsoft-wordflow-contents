@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_every",
+  "text": "every",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_every_1",
+      "pos": "det",
+      "definition": "used before a singular noun to mean all the members of a group, with no exception, especially when the group is large or general",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_every_1",
+          "sentence": "She calls her mother every day.",
+          "target": "every",
+          "ipa": "/ˈɛv.ɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_every_2",
+          "sentence": "Every seat in the theater was full.",
+          "target": "Every",
+          "ipa": "/ˈɛv.ɹi/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛv.ɹi/",
+  "ipa_accent": "en-US"
+}

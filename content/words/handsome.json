@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_handsome",
+  "text": "handsome",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_handsome_1",
+      "pos": "adj",
+      "definition": "attractive to look at",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_handsome_1",
+          "sentence": "Her brother is tall and handsome.",
+          "target": "handsome",
+          "ipa": "/ˈhæn.səm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_handsome_2",
+          "sentence": "He's a very handsome young man.",
+          "target": "handsome",
+          "ipa": "/ˈhæn.səm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhæn.səm/",
+  "ipa_accent": "en-US"
+}

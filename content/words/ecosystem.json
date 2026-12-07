@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ecosystem",
+  "text": "ecosystem",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ecosystem_1",
+      "pos": "n",
+      "definition": "all the plants, animals, and other living things in an area, together with the land, water, and air around them, seen as a system in which each part depends on the others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ecosystem_1",
+          "sentence": "Pollution from the factory is damaging the river's ecosystem.",
+          "target": "ecosystem",
+          "ipa": "/ˈi.koʊˌsɪs.təm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ecosystem_2",
+          "sentence": "Park rangers are working to protect the forest ecosystem.",
+          "target": "ecosystem",
+          "ipa": "/ˈi.koʊˌsɪs.təm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.koʊˌsɪs.təm/",
+  "ipa_accent": "en-US"
+}

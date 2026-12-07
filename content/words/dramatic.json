@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dramatic",
+  "text": "dramatic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dramatic_1",
+      "pos": "adj",
+      "definition": "happening suddenly or to a large degree, so that people notice it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dramatic_1",
+          "sentence": "There has been a dramatic rise in prices this year.",
+          "target": "dramatic",
+          "ipa": "/dɹəˈmæt.ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dramatic_2",
+          "sentence": "The new manager made some dramatic changes to the team.",
+          "target": "dramatic",
+          "ipa": "/dɹəˈmæt.ɪk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹəˈmæt.ɪk/",
+  "ipa_accent": "en-US"
+}

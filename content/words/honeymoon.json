@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_honeymoon",
+  "text": "honeymoon",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_honeymoon_1",
+      "pos": "n",
+      "definition": "a trip that two people take together just after they get married, usually for rest and pleasure",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_honeymoon_1",
+          "sentence": "They went to the mountains on their honeymoon.",
+          "target": "honeymoon",
+          "ipa": "/ˈhʌn.iˌmun/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_honeymoon_2",
+          "sentence": "We're going on our honeymoon the day after the wedding.",
+          "target": "honeymoon",
+          "ipa": "/ˈhʌn.iˌmun/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhʌn.iˌmun/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_enclosed",
+  "text": "enclosed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_enclosed_1",
+      "pos": "adj",
+      "definition": "surrounded on every side by a wall or fence, with no open way in or out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_enclosed_1",
+          "sentence": "The children played safely in the enclosed yard.",
+          "target": "enclosed",
+          "ipa": "/ɪnˈkloʊzd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_enclosed_2",
+          "sentence": "The market is held in a large enclosed space.",
+          "target": "enclosed",
+          "ipa": "/ɪnˈkloʊzd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈkloʊzd/",
+  "ipa_accent": "en-US"
+}

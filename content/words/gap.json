@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gap",
+  "text": "gap",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gap_1",
+      "pos": "n",
+      "definition": "a space or an opening between two things, or in the middle of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gap_1",
+          "sentence": "The dog got out through a gap in the fence.",
+          "target": "gap",
+          "ipa": "/ɡæp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gap_2",
+          "sentence": "She has a small gap between her front teeth.",
+          "target": "gap",
+          "ipa": "/ɡæp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡæp/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_heavy",
+  "text": "heavy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_heavy_1",
+      "pos": "adj",
+      "definition": "weighing a lot, and difficult to lift or move",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_heavy_1",
+          "sentence": "This box is too heavy for me to carry.",
+          "target": "heavy",
+          "ipa": "/ˈhɛv.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_heavy_2",
+          "sentence": "How heavy is your suitcase?",
+          "target": "heavy",
+          "ipa": "/ˈhɛv.i/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɛv.i/",
+  "ipa_accent": "en-US"
+}

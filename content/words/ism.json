@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_ism",
+  "text": "-ism",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_ism_1",
+      "pos": "suffix",
+      "definition": "added to a noun or an adjective to make a noun for a set of beliefs, a political or social system, or a way of thinking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_ism_1",
+          "sentence": "His optimism kept us going.",
+          "target": "optimism",
+          "ipa": "/ɪ.zəm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_ism_2",
+          "sentence": "There is a lot of realism in her paintings.",
+          "target": "is",
+          "ipa": "/ɪ.zəm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪ.zəm/",
+  "ipa_accent": "en-US"
+}

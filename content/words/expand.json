@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_expand",
+  "text": "expand",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_expand_1",
+      "pos": "v",
+      "definition": "become larger in size, number, or amount, or make something larger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_expand_1",
+          "sentence": "Metal expands when it gets hot.",
+          "target": "expand",
+          "ipa": "/ɪkˈspænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_expand_2",
+          "sentence": "The company plans to expand next year.",
+          "target": "expand",
+          "ipa": "/ɪkˈspænd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspænd/",
+  "ipa_accent": "en-US"
+}

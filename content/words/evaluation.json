@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_evaluation",
+  "text": "evaluation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_evaluation_1",
+      "pos": "n",
+      "definition": "the process of judging how good, useful, or successful something is, usually after looking at it carefully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_evaluation_1",
+          "sentence": "The program will be stopped if the evaluation shows no results.",
+          "target": "evaluation",
+          "ipa": "/ɪˌvæl.juˈɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_evaluation_2",
+          "sentence": "We will make a full evaluation of the new system after six months.",
+          "target": "evaluation",
+          "ipa": "/ɪˌvæl.juˈɛɪ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˌvæl.juˈɛɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

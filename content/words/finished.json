@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_finished",
+  "text": "finished",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_finished_1",
+      "pos": "adj",
+      "definition": "having completed something, or no longer doing or using it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_finished_1",
+          "sentence": "Are you finished with the newspaper?",
+          "target": "finished",
+          "ipa": "/ˈfɪn.ɪʃt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_finished_2",
+          "sentence": "I'll be finished in ten minutes.",
+          "target": "finished",
+          "ipa": "/ˈfɪn.ɪʃt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɪn.ɪʃt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hiking",
+  "text": "hiking",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hiking_1",
+      "pos": "n",
+      "definition": "the activity of going for long walks in the country or in the mountains for pleasure",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hiking_1",
+          "sentence": "We love hiking, so we spend most weekends in the mountains.",
+          "target": "hiking",
+          "ipa": "/ˈhaɪ.kɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hiking_2",
+          "sentence": "The area is popular for hiking and camping.",
+          "target": "hiking",
+          "ipa": "/ˈhaɪ.kɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhaɪ.kɪŋ/",
+  "ipa_accent": "en-US"
+}

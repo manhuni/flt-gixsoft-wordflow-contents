@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gay",
+  "text": "gay",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gay_1",
+      "pos": "adj",
+      "definition": "romantically or physically attracted to people of the same sex",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gay_1",
+          "sentence": "He told his parents that he was gay.",
+          "target": "gay",
+          "ipa": "/ɡɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gay_2",
+          "sentence": "They are a gay couple with two children.",
+          "target": "gay",
+          "ipa": "/ɡɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɛɪ/",
+  "ipa_accent": "en-US"
+}

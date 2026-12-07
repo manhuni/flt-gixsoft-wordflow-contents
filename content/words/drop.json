@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drop",
+  "text": "drop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drop_1",
+      "pos": "n",
+      "definition": "a very small amount of liquid with a round shape",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drop_1",
+          "sentence": "Be careful not to drop the plates.",
+          "target": "drop",
+          "ipa": "/dɹɑp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drop_2",
+          "sentence": "He dropped his keys on the floor.",
+          "target": "drop",
+          "ipa": "/dɹɑp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹɑp/",
+  "ipa_accent": "en-US"
+}

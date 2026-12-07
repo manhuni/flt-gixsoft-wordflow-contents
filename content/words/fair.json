@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fair",
+  "text": "fair",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fair_1",
+      "pos": "adj",
+      "definition": "treating people equally or in the right way, without favoring anyone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fair_1",
+          "sentence": "We took the kids to the fair and went on the rides.",
+          "target": "fair",
+          "ipa": "/fɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fair_2",
+          "sentence": "The fair comes to town every summer.",
+          "target": "fair",
+          "ipa": "/fɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɹ/",
+  "ipa_accent": "en-US"
+}

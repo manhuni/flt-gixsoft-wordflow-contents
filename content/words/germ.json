@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_germ",
+  "text": "germ",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_germ_1",
+      "pos": "n",
+      "definition": "a living thing that is too small to see and can make you sick",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_germ_1",
+          "sentence": "Wash your hands to kill any germs.",
+          "target": "germ",
+          "ipa": "/dʒɝm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_germ_2",
+          "sentence": "Germs spread quickly in crowded places.",
+          "target": "Germs",
+          "ipa": "/dʒɝm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʒɝm/",
+  "ipa_accent": "en-US"
+}

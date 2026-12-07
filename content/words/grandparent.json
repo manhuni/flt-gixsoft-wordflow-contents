@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_grandparent",
+  "text": "grandparent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_grandparent_1",
+      "pos": "n",
+      "definition": "a parent of your father or of your mother",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_grandparent_1",
+          "sentence": "The children spent the summer with their grandparents.",
+          "target": "grandparent",
+          "ipa": "/ˈɡɹænd.pɛɹ.ənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_grandparent_2",
+          "sentence": "All four of my grandparents are still alive.",
+          "target": "grandparent",
+          "ipa": "/ˈɡɹænd.pɛɹ.ənt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹænd.pɛɹ.ənt/",
+  "ipa_accent": "en-US"
+}

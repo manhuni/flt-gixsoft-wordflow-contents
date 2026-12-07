@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_dying",
+  "text": "dying",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_dying_1",
+      "pos": "adj",
+      "definition": "so ill or badly hurt that death will come soon",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_dying_1",
+          "sentence": "The nurse sat with the dying man through the night.",
+          "target": "dying",
+          "ipa": "/ˈdaɪ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_dying_2",
+          "sentence": "She spent weeks caring for her dying mother.",
+          "target": "dying",
+          "ipa": "/ˈdaɪ.ɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdaɪ.ɪŋ/",
+  "ipa_accent": "en-US"
+}

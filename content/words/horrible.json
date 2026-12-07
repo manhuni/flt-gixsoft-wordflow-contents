@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_horrible",
+  "text": "horrible",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_horrible_1",
+      "pos": "adj",
+      "definition": "very unpleasant or bad",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_horrible_1",
+          "sentence": "What horrible weather!",
+          "target": "horrible",
+          "ipa": "/ˈhɔɹ.ə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_horrible_2",
+          "sentence": "The medicine tasted horrible.",
+          "target": "horrible",
+          "ipa": "/ˈhɔɹ.ə.bəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhɔɹ.ə.bəl/",
+  "ipa_accent": "en-US"
+}

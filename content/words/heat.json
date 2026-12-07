@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_heat",
+  "text": "heat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_heat_1",
+      "pos": "n",
+      "definition": "the quality of being hot, or the warmth that something hot gives out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_heat_1",
+          "sentence": "Heat the oil in a large pan.",
+          "target": "Heat",
+          "ipa": "/hit/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_heat_2",
+          "sentence": "She heated some milk for the baby.",
+          "target": "heat",
+          "ipa": "/hit/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hit/",
+  "ipa_accent": "en-US"
+}

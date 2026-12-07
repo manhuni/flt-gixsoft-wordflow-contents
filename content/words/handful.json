@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_handful",
+  "text": "handful",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_handful_1",
+      "pos": "n",
+      "definition": "an amount of something that you can hold in one hand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_handful_1",
+          "sentence": "He took a handful of nuts from the bowl.",
+          "target": "handful",
+          "ipa": "/ˈhænd.fʊl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_handful_2",
+          "sentence": "Add a handful of rice to the soup.",
+          "target": "handful",
+          "ipa": "/ˈhænd.fʊl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhænd.fʊl/",
+  "ipa_accent": "en-US"
+}

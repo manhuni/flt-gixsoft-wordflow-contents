@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gaming",
+  "text": "gaming",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gaming_1",
+      "pos": "n",
+      "definition": "the activity of playing video games, and sometimes other games such as board games, as a hobby",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gaming_1",
+          "sentence": "Online gaming has become very popular.",
+          "target": "gaming",
+          "ipa": "/ˈɡɛɪ.mɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gaming_2",
+          "sentence": "He spends most of his free time on gaming.",
+          "target": "gaming",
+          "ipa": "/ˈɡɛɪ.mɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɛɪ.mɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_eastern",
+  "text": "eastern",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_eastern_1",
+      "pos": "adj",
+      "definition": "in, from, or facing the east of a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_eastern_1",
+          "sentence": "Heavy rain is expected in eastern parts of the country.",
+          "target": "eastern",
+          "ipa": "/ˈi.stɚn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_eastern_2",
+          "sentence": "The town is on the eastern shore of the lake.",
+          "target": "eastern",
+          "ipa": "/ˈi.stɚn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.stɚn/",
+  "ipa_accent": "en-US"
+}

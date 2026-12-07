@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flame",
+  "text": "flame",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flame_1",
+      "pos": "n",
+      "definition": "the hot, bright, moving part of a fire that you see rising into the air",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flame_1",
+          "sentence": "The flames rose high into the night sky.",
+          "target": "flame",
+          "ipa": "/flɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flame_2",
+          "sentence": "She blew out the flame of the candle.",
+          "target": "flame",
+          "ipa": "/flɛɪm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flɛɪm/",
+  "ipa_accent": "en-US"
+}

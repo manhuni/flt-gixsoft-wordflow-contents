@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_educational",
+  "text": "educational",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_educational_1",
+      "pos": "adj",
+      "definition": "connected with teaching and learning, especially in schools, colleges, and universities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_educational_1",
+          "sentence": "The country is trying to improve its educational system.",
+          "target": "educational",
+          "ipa": "/ˌɛdʒ.əˈkɛɪ.ʃə.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_educational_2",
+          "sentence": "Children from poor families often have fewer educational opportunities.",
+          "target": "educational",
+          "ipa": "/ˌɛdʒ.əˈkɛɪ.ʃə.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛdʒ.əˈkɛɪ.ʃə.nəl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fingernail",
+  "text": "fingernail",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fingernail_1",
+      "pos": "n",
+      "definition": "the hard flat part that covers the end of each finger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fingernail_1",
+          "sentence": "She painted her fingernails bright red.",
+          "target": "fingernail",
+          "ipa": "/ˈfɪŋ.ɡɚ.nɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fingernail_2",
+          "sentence": "He has a habit of biting his fingernails.",
+          "target": "fingernail",
+          "ipa": "/ˈfɪŋ.ɡɚ.nɛɪl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɪŋ.ɡɚ.nɛɪl/",
+  "ipa_accent": "en-US"
+}

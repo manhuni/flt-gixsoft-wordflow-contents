@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_exciting",
+  "text": "exciting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_exciting_1",
+      "pos": "adj",
+      "definition": "making you feel very interested and eager, often because something new, important, or fast is happening",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_exciting_1",
+          "sentence": "We have some exciting news!",
+          "target": "exciting",
+          "ipa": "/ɪkˈsaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_exciting_2",
+          "sentence": "The last ten minutes of the game were very exciting.",
+          "target": "exciting",
+          "ipa": "/ɪkˈsaɪ.tɪŋ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsaɪ.tɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_earth",
+  "text": "earth",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_earth_1",
+      "pos": "n",
+      "definition": "the planet that we live on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_earth_1",
+          "sentence": "It's the most beautiful place on earth.",
+          "target": "earth",
+          "ipa": "/ɝθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_earth_2",
+          "sentence": "The astronauts took photos of the earth from space.",
+          "target": "earth",
+          "ipa": "/ɝθ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɝθ/",
+  "ipa_accent": "en-US"
+}

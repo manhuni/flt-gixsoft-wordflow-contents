@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_how",
+  "text": "how",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_how_1",
+      "pos": "adv",
+      "definition": "in what way, or by what means",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_how_1",
+          "sentence": "How do you spell your name?",
+          "target": "How",
+          "ipa": "/haʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_how_2",
+          "sentence": "How did you get here so fast?",
+          "target": "How",
+          "ipa": "/haʊ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/haʊ/",
+  "ipa_accent": "en-US"
+}

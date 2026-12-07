@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_examine",
+  "text": "examine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_examine_1",
+      "pos": "v",
+      "definition": "look at something carefully to learn about it or to find something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_examine_1",
+          "sentence": "She examined the ring carefully.",
+          "target": "examine",
+          "ipa": "/ɪɡˈzæm.ɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_examine_2",
+          "sentence": "Police examined the car for fingerprints.",
+          "target": "examine",
+          "ipa": "/ɪɡˈzæm.ɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzæm.ɪn/",
+  "ipa_accent": "en-US"
+}

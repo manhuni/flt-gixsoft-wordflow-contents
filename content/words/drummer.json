@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_drummer",
+  "text": "drummer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_drummer_1",
+      "pos": "n",
+      "definition": "a person who plays a drum or drums, especially in a band",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_drummer_1",
+          "sentence": "She's the drummer in a rock band.",
+          "target": "drummer",
+          "ipa": "/ˈdɹʌm.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_drummer_2",
+          "sentence": "The drummer kept a steady beat all through the song.",
+          "target": "drummer",
+          "ipa": "/ˈdɹʌm.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɹʌm.ɚ/",
+  "ipa_accent": "en-US"
+}

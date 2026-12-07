@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_final",
+  "text": "final",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_final_1",
+      "pos": "adj",
+      "definition": "coming at the end of a series or a process",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_final_1",
+          "sentence": "Our team reached the final for the first time.",
+          "target": "final",
+          "ipa": "/ˈfaɪ.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_final_2",
+          "sentence": "She won the final in three sets.",
+          "target": "final",
+          "ipa": "/ˈfaɪ.nəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.nəl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_duck",
+  "text": "duck",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_duck_1",
+      "pos": "n",
+      "definition": "a bird with short legs, wide feet, and a wide, flat beak that lives near water and swims",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_duck_1",
+          "sentence": "He ducked as the ball flew toward him.",
+          "target": "duck",
+          "ipa": "/dʌk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_duck_2",
+          "sentence": "We ducked behind a wall so they wouldn't see us.",
+          "target": "duck",
+          "ipa": "/dʌk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʌk/",
+  "ipa_accent": "en-US"
+}

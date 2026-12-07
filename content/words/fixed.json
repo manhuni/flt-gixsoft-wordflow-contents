@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fixed",
+  "text": "fixed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fixed_1",
+      "pos": "adj",
+      "definition": "decided already and not changing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fixed_1",
+          "sentence": "The hotel charges a fixed price for each room.",
+          "target": "fixed",
+          "ipa": "/fɪkst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fixed_2",
+          "sentence": "Meals are served at fixed times.",
+          "target": "fixed",
+          "ipa": "/fɪkst/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪkst/",
+  "ipa_accent": "en-US"
+}

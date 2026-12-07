@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_greenhouse",
+  "text": "greenhouse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_greenhouse_1",
+      "pos": "n",
+      "definition": "a building with glass walls and a glass roof, used for growing plants that need to be kept warm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_greenhouse_1",
+          "sentence": "My grandmother grows tomatoes in her greenhouse.",
+          "target": "greenhouse",
+          "ipa": "/ˈɡɹin.haʊs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_greenhouse_2",
+          "sentence": "The greenhouse stays warm even in winter.",
+          "target": "greenhouse",
+          "ipa": "/ˈɡɹin.haʊs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɹin.haʊs/",
+  "ipa_accent": "en-US"
+}

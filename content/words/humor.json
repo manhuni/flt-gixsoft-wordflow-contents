@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_humor",
+  "text": "humor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_humor_1",
+      "pos": "n",
+      "definition": "the quality in something that makes people laugh or smile",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_humor_1",
+          "sentence": "The movie has a lot of humor.",
+          "target": "humor",
+          "ipa": "/ˈhju.mɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_humor_2",
+          "sentence": "I couldn't see the humor in the situation.",
+          "target": "humor",
+          "ipa": "/ˈhju.mɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈhju.mɚ/",
+  "ipa_accent": "en-US"
+}

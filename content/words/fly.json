@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fly",
+  "text": "fly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fly_1",
+      "pos": "n",
+      "definition": "a small flying insect with two wings, often found near food or dirt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fly_1",
+          "sentence": "The birds flew south for the winter.",
+          "target": "The",
+          "ipa": "/flaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fly_2",
+          "sentence": "A bee flew in through the window.",
+          "target": "A",
+          "ipa": "/flaɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flaɪ/",
+  "ipa_accent": "en-US"
+}

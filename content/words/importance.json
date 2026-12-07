@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_importance",
+  "text": "importance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_importance_1",
+      "pos": "n",
+      "definition": "the quality of mattering a lot",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_importance_1",
+          "sentence": "Never forget the importance of sleep.",
+          "target": "importance",
+          "ipa": "/ɪmˈpɔɹ.təns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_importance_2",
+          "sentence": "She stressed the importance of arriving on time.",
+          "target": "importance",
+          "ipa": "/ɪmˈpɔɹ.təns/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpɔɹ.təns/",
+  "ipa_accent": "en-US"
+}

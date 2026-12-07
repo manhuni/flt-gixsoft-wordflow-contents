@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_entertain",
+  "text": "entertain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_entertain_1",
+      "pos": "v",
+      "definition": "keep people interested and give them pleasure, for example by telling stories or performing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_entertain_1",
+          "sentence": "The clown entertained the children for an hour.",
+          "target": "entertain",
+          "ipa": "/ˌɛn.tɚˈtɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_entertain_2",
+          "sentence": "The band entertained the crowd for two hours.",
+          "target": "entertain",
+          "ipa": "/ˌɛn.tɚˈtɛɪn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛn.tɚˈtɛɪn/",
+  "ipa_accent": "en-US"
+}

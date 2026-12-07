@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_interested",
+  "text": "interested",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_interested_1",
+      "pos": "adj",
+      "definition": "wanting to give your attention to something and to learn more about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_interested_1",
+          "sentence": "I'm very interested in history.",
+          "target": "interested",
+          "ipa": "/ˈɪn.tɹə.stɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_interested_2",
+          "sentence": "Are you interested in coming with us?",
+          "target": "interested",
+          "ipa": "/ˈɪn.tɹə.stɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.tɹə.stɪd/",
+  "ipa_accent": "en-US"
+}

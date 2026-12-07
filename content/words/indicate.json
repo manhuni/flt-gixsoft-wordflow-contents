@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_indicate",
+  "text": "indicate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_indicate_1",
+      "pos": "v",
+      "definition": "show that something is true, likely, or present",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_indicate_1",
+          "sentence": "The results indicate that the plan is working.",
+          "target": "indicate",
+          "ipa": "/ˈɪn.dɪ.kɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_indicate_2",
+          "sentence": "Dark clouds often indicate rain.",
+          "target": "indicate",
+          "ipa": "/ˈɪn.dɪ.kɛɪt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪn.dɪ.kɛɪt/",
+  "ipa_accent": "en-US"
+}

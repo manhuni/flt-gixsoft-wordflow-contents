@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gun",
+  "text": "gun",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gun_1",
+      "pos": "n",
+      "definition": "a weapon that sends bullets out of a metal tube at high speed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gun_1",
+          "sentence": "The police officer pulled out his gun.",
+          "target": "gun",
+          "ipa": "/ɡʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gun_2",
+          "sentence": "He was carrying a gun.",
+          "target": "gun",
+          "ipa": "/ɡʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡʌn/",
+  "ipa_accent": "en-US"
+}

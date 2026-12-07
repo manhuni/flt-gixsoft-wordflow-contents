@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_goodness",
+  "text": "goodness",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_goodness_1",
+      "pos": "n",
+      "definition": "the quality of being kind, honest, and morally right",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_goodness_1",
+          "sentence": "She believed in the goodness of people.",
+          "target": "goodness",
+          "ipa": "/ˈɡʊd.nəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_goodness_2",
+          "sentence": "He helped us out of the goodness of his heart.",
+          "target": "goodness",
+          "ipa": "/ˈɡʊd.nəs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡʊd.nəs/",
+  "ipa_accent": "en-US"
+}

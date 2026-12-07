@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_landlord",
+  "text": "landlord",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_landlord_1",
+      "pos": "n",
+      "definition": "a person or a company that owns a house, an apartment, or a room and rents it to other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_landlord_1",
+          "sentence": "Our landlord raised the rent again.",
+          "target": "landlord",
+          "ipa": "/ˈlænd.lɔɹd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_landlord_2",
+          "sentence": "Call the landlord about the broken heater.",
+          "target": "landlord",
+          "ipa": "/ˈlænd.lɔɹd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlænd.lɔɹd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_guide",
+  "text": "guide",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_guide_1",
+      "pos": "n",
+      "definition": "a person whose job is to show a place to visitors and tell them about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_guide_1",
+          "sentence": "She guided us through the old town.",
+          "target": "guide",
+          "ipa": "/ɡaɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_guide_2",
+          "sentence": "A local man guided the climbers to the top.",
+          "target": "guide",
+          "ipa": "/ɡaɪd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡaɪd/",
+  "ipa_accent": "en-US"
+}

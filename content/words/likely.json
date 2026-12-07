@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_likely",
+  "text": "likely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_likely_1",
+      "pos": "adj",
+      "definition": "probably going to happen or to be true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_likely_1",
+          "sentence": "She's likely to be late again.",
+          "target": "likely",
+          "ipa": "/ˈlaɪ.kli/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_likely_2",
+          "sentence": "It's likely that prices will go up next year.",
+          "target": "likely",
+          "ipa": "/ˈlaɪ.kli/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlaɪ.kli/",
+  "ipa_accent": "en-US"
+}

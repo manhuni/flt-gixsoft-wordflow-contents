@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_frightened",
+  "text": "frightened",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_frightened_1",
+      "pos": "adj",
+      "definition": "feeling afraid, or worried that something bad will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_frightened_1",
+          "sentence": "The children were frightened of the dark.",
+          "target": "frightened",
+          "ipa": "/ˈfɹaɪ.tənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_frightened_2",
+          "sentence": "She was too frightened to move.",
+          "target": "frightened",
+          "ipa": "/ˈfɹaɪ.tənd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɹaɪ.tənd/",
+  "ipa_accent": "en-US"
+}

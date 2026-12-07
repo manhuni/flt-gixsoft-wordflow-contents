@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_emergency",
+  "text": "emergency",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_emergency_1",
+      "pos": "n",
+      "definition": "a sudden, dangerous situation that needs action at once",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_emergency_1",
+          "sentence": "Call this number in an emergency.",
+          "target": "emergency",
+          "ipa": "/ɪˈmɝ.dʒən.si/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_emergency_2",
+          "sentence": "The doctor was called away to deal with an emergency.",
+          "target": "emergency",
+          "ipa": "/ɪˈmɝ.dʒən.si/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈmɝ.dʒən.si/",
+  "ipa_accent": "en-US"
+}

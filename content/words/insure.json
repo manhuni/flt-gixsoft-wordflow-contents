@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_insure",
+  "text": "insure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_insure_1",
+      "pos": "v",
+      "definition": "pay a company regularly so that it will give you money if something is lost, damaged, or stolen, or if someone is hurt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_insure_1",
+          "sentence": "Is your car insured?",
+          "target": "insure",
+          "ipa": "/ɪnˈʃʊɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_insure_2",
+          "sentence": "We insured the house against fire and flood.",
+          "target": "insure",
+          "ipa": "/ɪnˈʃʊɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈʃʊɹ/",
+  "ipa_accent": "en-US"
+}

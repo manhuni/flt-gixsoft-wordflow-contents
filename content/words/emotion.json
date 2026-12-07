@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_emotion",
+  "text": "emotion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_emotion_1",
+      "pos": "n",
+      "definition": "a strong feeling such as love, fear, or anger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_emotion_1",
+          "sentence": "She tried to hide her emotions.",
+          "target": "emotion",
+          "ipa": "/ɪˈmoʊ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_emotion_2",
+          "sentence": "Fear is a powerful emotion.",
+          "target": "emotion",
+          "ipa": "/ɪˈmoʊ.ʃən/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈmoʊ.ʃən/",
+  "ipa_accent": "en-US"
+}

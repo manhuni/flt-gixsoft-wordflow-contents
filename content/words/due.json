@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_due",
+  "text": "due",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_due_1",
+      "pos": "adj",
+      "definition": "expected to happen or arrive at a particular time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_due_1",
+          "sentence": "The train is due at six.",
+          "target": "due",
+          "ipa": "/du/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_due_2",
+          "sentence": "The baby is due in May.",
+          "target": "due",
+          "ipa": "/du/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/du/",
+  "ipa_accent": "en-US"
+}

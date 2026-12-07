@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_equal",
+  "text": "equal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_equal_1",
+      "pos": "adj",
+      "definition": "the same in size, number, amount, or value",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_equal_1",
+          "sentence": "Two plus three equals five.",
+          "target": "equal",
+          "ipa": "/ˈi.kwəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_equal_2",
+          "sentence": "One kilometer equals a thousand meters.",
+          "target": "equal",
+          "ipa": "/ˈi.kwəl/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈi.kwəl/",
+  "ipa_accent": "en-US"
+}

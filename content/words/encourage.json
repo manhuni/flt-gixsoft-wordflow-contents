@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_encourage",
+  "text": "encourage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_encourage_1",
+      "pos": "v",
+      "definition": "give someone support or hope so that they feel able to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_encourage_1",
+          "sentence": "My parents always encouraged me to follow my dreams.",
+          "target": "encourage",
+          "ipa": "/ɪnˈkɝ.ɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_encourage_2",
+          "sentence": "The teacher encouraged the students to ask questions.",
+          "target": "encourage",
+          "ipa": "/ɪnˈkɝ.ɪdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈkɝ.ɪdʒ/",
+  "ipa_accent": "en-US"
+}

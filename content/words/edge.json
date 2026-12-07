@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_edge",
+  "text": "edge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_edge_1",
+      "pos": "n",
+      "definition": "the part of something that is furthest from its center, where it stops",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_edge_1",
+          "sentence": "She edged toward the door.",
+          "target": "edge",
+          "ipa": "/ɛdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_edge_2",
+          "sentence": "He edged his chair closer to the fire.",
+          "target": "edge",
+          "ipa": "/ɛdʒ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛdʒ/",
+  "ipa_accent": "en-US"
+}

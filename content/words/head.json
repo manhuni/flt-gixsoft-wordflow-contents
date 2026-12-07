@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_head",
+  "text": "head",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_head_1",
+      "pos": "adj",
+      "definition": "having the highest position among a group of workers, and in charge of them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_head_1",
+          "sentence": "We're heading home now.",
+          "target": "head",
+          "ipa": "/hɛd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_head_2",
+          "sentence": "Where are you heading?",
+          "target": "head",
+          "ipa": "/hɛd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɛd/",
+  "ipa_accent": "en-US"
+}

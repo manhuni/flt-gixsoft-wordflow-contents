@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_everyday",
+  "text": "everyday",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_everyday_1",
+      "pos": "adj",
+      "definition": "ordinary and usual, or happening or used every day",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_everyday_1",
+          "sentence": "Computers are now part of everyday life.",
+          "target": "everyday",
+          "ipa": "/ˈɛv.ɹiˌdɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_everyday_2",
+          "sentence": "He changed out of his work suit into his everyday clothes.",
+          "target": "everyday",
+          "ipa": "/ˈɛv.ɹiˌdɛɪ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛv.ɹiˌdɛɪ/",
+  "ipa_accent": "en-US"
+}

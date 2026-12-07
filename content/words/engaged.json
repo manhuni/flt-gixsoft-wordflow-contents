@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_engaged",
+  "text": "engaged",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_engaged_1",
+      "pos": "adj",
+      "definition": "having formally agreed to marry someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_engaged_1",
+          "sentence": "Sam and Ana got engaged last summer.",
+          "target": "engaged",
+          "ipa": "/ɪnˈɡɛɪdʒd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_engaged_2",
+          "sentence": "She's engaged to a doctor she met at college.",
+          "target": "engaged",
+          "ipa": "/ɪnˈɡɛɪdʒd/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈɡɛɪdʒd/",
+  "ipa_accent": "en-US"
+}

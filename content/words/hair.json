@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_hair",
+  "text": "hair",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_hair_1",
+      "pos": "n",
+      "definition": "the mass of thin threads that grow on a person's head",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_hair_1",
+          "sentence": "She has long dark hair.",
+          "target": "hair",
+          "ipa": "/hɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_hair_2",
+          "sentence": "I need to wash my hair.",
+          "target": "hair",
+          "ipa": "/hɛɹ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hɛɹ/",
+  "ipa_accent": "en-US"
+}

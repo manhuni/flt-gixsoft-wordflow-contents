@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_flower",
+  "text": "flower",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_flower_1",
+      "pos": "n",
+      "definition": "the part of a plant, often brightly colored, that opens and from which the seeds or fruit grow",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_flower_1",
+          "sentence": "This tree has small white flowers in the spring.",
+          "target": "flower",
+          "ipa": "/ˈflaʊ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_flower_2",
+          "sentence": "The roses are covered in flowers.",
+          "target": "flower",
+          "ipa": "/ˈflaʊ.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈflaʊ.ɚ/",
+  "ipa_accent": "en-US"
+}

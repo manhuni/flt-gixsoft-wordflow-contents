@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_knock",
+  "text": "knock",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_knock_1",
+      "pos": "n",
+      "definition": "the sound of someone hitting a door or a window to get attention",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_knock_1",
+          "sentence": "Someone is knocking. Can you see who it is?",
+          "target": "knock",
+          "ipa": "/nɑk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_knock_2",
+          "sentence": "Please knock before you come in.",
+          "target": "knock",
+          "ipa": "/nɑk/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nɑk/",
+  "ipa_accent": "en-US"
+}

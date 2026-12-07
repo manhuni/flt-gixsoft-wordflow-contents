@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_europe",
+  "text": "Europe",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_europe_1",
+      "pos": "n",
+      "definition": "a large area of land in the north of the world, made up of many countries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_europe_1",
+          "sentence": "She is traveling around Europe by train this summer.",
+          "target": "Europe",
+          "ipa": "/ˈjʊɹ.əp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_europe_2",
+          "sentence": "This is one of the oldest cities in Europe.",
+          "target": "Europe",
+          "ipa": "/ˈjʊɹ.əp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈjʊɹ.əp/",
+  "ipa_accent": "en-US"
+}

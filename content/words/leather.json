@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_leather",
+  "text": "leather",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_leather_1",
+      "pos": "n",
+      "definition": "the skin of an animal that has been treated so that it can be used to make shoes, bags, clothes, and furniture",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_leather_1",
+          "sentence": "These shoes are made of leather.",
+          "target": "leather",
+          "ipa": "/ˈlɛð.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_leather_2",
+          "sentence": "He bought a black leather jacket.",
+          "target": "leather",
+          "ipa": "/ˈlɛð.ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɛð.ɚ/",
+  "ipa_accent": "en-US"
+}

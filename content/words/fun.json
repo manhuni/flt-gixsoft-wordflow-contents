@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fun",
+  "text": "fun",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fun_1",
+      "pos": "adj",
+      "definition": "enjoyable and pleasant to do or be in",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fun_1",
+          "sentence": "We had a lot of fun at the beach.",
+          "target": "fun",
+          "ipa": "/fʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fun_2",
+          "sentence": "Have fun at the party!",
+          "target": "fun",
+          "ipa": "/fʌn/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fʌn/",
+  "ipa_accent": "en-US"
+}

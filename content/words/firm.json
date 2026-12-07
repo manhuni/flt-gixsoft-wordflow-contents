@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_firm",
+  "text": "firm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_firm_1",
+      "pos": "adj",
+      "definition": "fairly hard, and not changing shape much when pressed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_firm_1",
+          "sentence": "She works for a law firm in the city.",
+          "target": "firm",
+          "ipa": "/fɝm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_firm_2",
+          "sentence": "My father started his own building firm.",
+          "target": "firm",
+          "ipa": "/fɝm/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɝm/",
+  "ipa_accent": "en-US"
+}

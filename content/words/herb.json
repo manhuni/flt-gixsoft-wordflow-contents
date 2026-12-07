@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_herb",
+  "text": "herb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_herb_1",
+      "pos": "n",
+      "definition": "a plant whose leaves are used in cooking to give food more flavor",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_herb_1",
+          "sentence": "Add some fresh herbs to the soup just before you serve it.",
+          "target": "herb",
+          "ipa": "/ɝb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_herb_2",
+          "sentence": "She grows herbs in pots on the kitchen windowsill.",
+          "target": "herb",
+          "ipa": "/ɝb/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɝb/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fish",
+  "text": "fish",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fish_1",
+      "pos": "n",
+      "definition": "an animal that lives in water, breathes under water, and swims by moving its tail",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fish_1",
+          "sentence": "My grandfather fishes every weekend.",
+          "target": "fish",
+          "ipa": "/fɪʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fish_2",
+          "sentence": "We went fishing on the lake.",
+          "target": "fish",
+          "ipa": "/fɪʃ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪʃ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gas",
+  "text": "gas",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gas_1",
+      "pos": "n",
+      "definition": "a substance like air that is not solid or liquid and spreads to fill any space it is in",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gas_1",
+          "sentence": "The bottle was full of gas.",
+          "target": "gas",
+          "ipa": "/ɡæs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gas_2",
+          "sentence": "Some gases are dangerous to breathe.",
+          "target": "gas",
+          "ipa": "/ɡæs/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡæs/",
+  "ipa_accent": "en-US"
+}

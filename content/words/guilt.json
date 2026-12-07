@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_guilt",
+  "text": "guilt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_guilt_1",
+      "pos": "n",
+      "definition": "the unhappy feeling you have when you know or think that you have done something wrong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_guilt_1",
+          "sentence": "She felt a lot of guilt about missing her son's game.",
+          "target": "guilt",
+          "ipa": "/ɡɪlt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_guilt_2",
+          "sentence": "He was full of guilt after he shouted at his friend.",
+          "target": "guilt",
+          "ipa": "/ɡɪlt/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɡɪlt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_er",
+  "text": "er",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_er_1",
+      "pos": "interj",
+      "definition": "used when you stop for a moment because you are not sure what to say next",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_er_1",
+          "sentence": "It's, er, about three miles from here.",
+          "target": "er",
+          "ipa": "/ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_er_2",
+          "sentence": "Er, can I ask you something?",
+          "target": "Er",
+          "ipa": "/ɚ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɚ/",
+  "ipa_accent": "en-US"
+}

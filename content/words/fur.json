@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_fur",
+  "text": "fur",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_fur_1",
+      "pos": "n",
+      "definition": "the thick, soft hair that covers the body of some animals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_fur_1",
+          "sentence": "The cat's fur was wet from the rain.",
+          "target": "fur",
+          "ipa": "/fɝ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_fur_2",
+          "sentence": "Rabbits have very soft fur.",
+          "target": "fur",
+          "ipa": "/fɝ/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɝ/",
+  "ipa_accent": "en-US"
+}

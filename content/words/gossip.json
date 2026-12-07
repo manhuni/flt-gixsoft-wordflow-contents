@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos2_gossip",
+  "text": "gossip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos2_gossip_1",
+      "pos": "n",
+      "definition": "talk or stories about other people's private lives, which may be unkind or not true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos2_gossip_1",
+          "sentence": "I don't want to hear any more gossip about my family.",
+          "target": "gossip",
+          "ipa": "/ˈɡɑ.sɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos2_gossip_2",
+          "sentence": "There's a lot of gossip in the office about who will get the job.",
+          "target": "gossip",
+          "ipa": "/ˈɡɑ.sɪp/",
+          "translations": [],
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɡɑ.sɪp/",
+  "ipa_accent": "en-US"
+}
