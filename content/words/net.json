@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_net",
+  "text": "net",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "nets"
+  ],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_net_1",
+      "pos": "noun",
+      "definition": "a piece of material made of strings tied together with small open spaces between them, used for catching, holding, or covering things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_net_1",
+          "sentence": "The fishermen pulled in their nets.",
+          "target": "net",
+          "ipa": "/nɛt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_net_2",
+          "sentence": "She caught a butterfly in a net.",
+          "target": "net",
+          "ipa": "/nɛt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nɛt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

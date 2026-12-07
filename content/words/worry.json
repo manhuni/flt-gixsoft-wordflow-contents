@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_worry",
+  "text": "worry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "worries"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_worry_1",
+      "pos": "noun",
+      "definition": "the feeling of being worried: thinking about problems or about bad things that might happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_worry_1",
+          "sentence": "Worry kept her awake all night.",
+          "target": "Worry",
+          "ipa": "/ˈwɝ.i/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_worry_2",
+          "sentence": "His face was full of worry.",
+          "target": "worry",
+          "ipa": "/ˈwɝ.i/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwɝ.i/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

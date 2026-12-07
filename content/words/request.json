@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_request",
+  "text": "request",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "requests"
+  ],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_request_1",
+      "pos": "noun",
+      "definition": "a polite or formal message in which you ask for something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_request_1",
+          "sentence": "They made a request for more time.",
+          "target": "request",
+          "ipa": "/ɹɪˈkwɛst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_request_2",
+          "sentence": "The manager agreed to my request.",
+          "target": "request",
+          "ipa": "/ɹɪˈkwɛst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈkwɛst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

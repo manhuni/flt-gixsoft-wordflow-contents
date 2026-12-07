@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_box_v_320",
+  "text": "box",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "boxes",
+    "boxed",
+    "boxing"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_box_v_320_1",
+      "pos": "verb",
+      "definition": "fight someone with your hands, wearing large gloves, as a sport",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_box_v_320_1",
+          "sentence": "He boxed for his college team.",
+          "target": "box",
+          "ipa": "/bɑks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_box_v_320_2",
+          "sentence": "She has been boxing since she was twelve.",
+          "target": "box",
+          "ipa": "/bɑks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɑks/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

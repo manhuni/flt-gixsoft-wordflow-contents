@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_washing",
+  "text": "washing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_washing_1",
+      "pos": "noun",
+      "definition": "clothes, sheets, and other things that need to be washed, are being washed, or have just been washed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_washing_1",
+          "sentence": "Can you hang the washing out?",
+          "target": "washing",
+          "ipa": "/ˈwɑ.ʃɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_washing_2",
+          "sentence": "There's a big pile of washing in the bathroom.",
+          "target": "washing",
+          "ipa": "/ˈwɑ.ʃɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwɑ.ʃɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

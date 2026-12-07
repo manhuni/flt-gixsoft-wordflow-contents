@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_back_adv_196",
+  "text": "back",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_back_adv_196_1",
+      "pos": "adverb",
+      "definition": "to the place, the person, or the state where someone or something was before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_back_adv_196_1",
+          "sentence": "I'll be back in ten minutes.",
+          "target": "back",
+          "ipa": "/bæk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_back_adv_196_2",
+          "sentence": "Put the book back on the shelf when you finish.",
+          "target": "back",
+          "ipa": "/bæk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bæk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

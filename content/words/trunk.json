@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_trunk",
+  "text": "trunk",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "trunks"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_trunk_1",
+      "pos": "noun",
+      "definition": "the thick main stem of a tree, from which the branches grow",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_trunk_1",
+          "sentence": "The old oak has a very thick trunk.",
+          "target": "trunk",
+          "ipa": "/tɹʌŋk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_trunk_2",
+          "sentence": "We sat with our backs against a tree trunk.",
+          "target": "trunk",
+          "ipa": "/tɹʌŋk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹʌŋk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

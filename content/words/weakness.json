@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_weakness",
+  "text": "weakness",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "weaknesses"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_weakness_1",
+      "pos": "noun",
+      "definition": "a lack of strength or power in the body, a thing, or a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_weakness_1",
+          "sentence": "After the illness, she still felt some weakness in her legs.",
+          "target": "weakness",
+          "ipa": "/ˈwik.nəs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_weakness_2",
+          "sentence": "The weakness of the economy worries many people.",
+          "target": "weakness",
+          "ipa": "/ˈwik.nəs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwik.nəs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

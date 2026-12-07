@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_flame_n_1189",
+  "text": "flame",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "flames"
+  ],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_flame_n_1189_1",
+      "pos": "noun",
+      "definition": "the hot, bright, moving part of a fire that you see rising into the air",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_flame_n_1189_1",
+          "sentence": "The flames rose high into the night sky.",
+          "target": "flame",
+          "ipa": "/flɛɪm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_flame_n_1189_2",
+          "sentence": "She blew out the flame of the candle.",
+          "target": "flame",
+          "ipa": "/flɛɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/flɛɪm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

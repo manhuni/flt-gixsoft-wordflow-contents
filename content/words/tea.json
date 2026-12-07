@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_tea",
+  "text": "tea",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "teas"
+  ],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_tea_1",
+      "pos": "noun",
+      "definition": "a drink, usually hot, made by pouring boiling water onto the dried leaves of a particular plant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_tea_1",
+          "sentence": "Would you like a cup of tea?",
+          "target": "tea",
+          "ipa": "/ti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_tea_2",
+          "sentence": "I drink my tea with milk and no sugar.",
+          "target": "tea",
+          "ipa": "/ti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ti/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

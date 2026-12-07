@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_uniform",
+  "text": "uniform",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "uniforms"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_uniform_1",
+      "pos": "noun",
+      "definition": "a special set of clothes that all the members of a group wear, for example at work or at school",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_uniform_1",
+          "sentence": "The nurses all wear blue uniforms.",
+          "target": "uniform",
+          "ipa": "/ˈju.nə.fɔɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_uniform_2",
+          "sentence": "Do the children at your school have to wear a uniform?",
+          "target": "uniform",
+          "ipa": "/ˈju.nə.fɔɹm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈju.nə.fɔɹm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_flashlight_n_1192",
+  "text": "flashlight",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "flashlights"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_flashlight_n_1192_1",
+      "pos": "noun",
+      "definition": "a small electric light that you hold in your hand and that uses batteries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_flashlight_n_1192_1",
+          "sentence": "I took a flashlight so that I could find my way in the dark.",
+          "target": "flashlight",
+          "ipa": "/ˈflæʃ.laɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_flashlight_n_1192_2",
+          "sentence": "Shine the flashlight over here, please.",
+          "target": "flashlight",
+          "ipa": "/ˈflæʃ.laɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈflæʃ.laɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_shave",
+  "text": "shave",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "shaves",
+    "shaved",
+    "shaving"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_shave_1",
+      "pos": "verb",
+      "definition": "remove hair from your face or body by cutting it very close to the skin",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + adverb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_shave_1",
+          "sentence": "He shaves every morning before breakfast.",
+          "target": "shave",
+          "ipa": "/ʃɛɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_shave_2",
+          "sentence": "She shaved her legs before going to the beach.",
+          "target": "shave",
+          "ipa": "/ʃɛɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃɛɪv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

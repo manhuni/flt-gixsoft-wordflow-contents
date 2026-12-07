@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_rely",
+  "text": "rely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "relies",
+    "relied",
+    "relying"
+  ],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rely_1",
+      "pos": "verb",
+      "definition": "need someone or something in order to live, work, or succeed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rely_1",
+          "sentence": "Many farmers rely on rain for their crops.",
+          "target": "rely",
+          "ipa": "/ɹɪˈlaɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rely_2",
+          "sentence": "The town relies heavily on visitors in the summer.",
+          "target": "The",
+          "ipa": "/ɹɪˈlaɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈlaɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_support",
+  "text": "support",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "supports"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_support_1",
+      "pos": "noun",
+      "definition": "approval and help that you give to a person, an idea, or a plan because you agree with them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_support_1",
+          "sentence": "The plan has the support of most teachers.",
+          "target": "support",
+          "ipa": "/səˈpɔɹt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_support_2",
+          "sentence": "There is strong public support for the new law.",
+          "target": "support",
+          "ipa": "/səˈpɔɹt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/səˈpɔɹt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

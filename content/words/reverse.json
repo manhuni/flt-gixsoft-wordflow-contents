@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_reverse",
+  "text": "reverse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "reverses",
+    "reversed",
+    "reversing"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reverse_1",
+      "pos": "verb",
+      "definition": "change a decision, a direction, or a situation so that it becomes the opposite of what it was",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reverse_1",
+          "sentence": "The court reversed the earlier decision.",
+          "target": "reverse",
+          "ipa": "/ɹɪˈvɝs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reverse_2",
+          "sentence": "The new owner was able to reverse the company's losses.",
+          "target": "reverse",
+          "ipa": "/ɹɪˈvɝs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈvɝs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

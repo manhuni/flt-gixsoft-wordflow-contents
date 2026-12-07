@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_dis_prefix_707",
+  "text": "dis-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_dis_prefix_707_1",
+      "pos": "prefix",
+      "definition": "added to an adjective, a verb, or a noun to make a word with the opposite meaning, or meaning not",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_dis_prefix_707_1",
+          "sentence": "He was dishonest about where he had been.",
+          "target": "He",
+          "ipa": "/dɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_dis_prefix_707_2",
+          "sentence": "I dislike waiting in long lines.",
+          "target": "I",
+          "ipa": "/dɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

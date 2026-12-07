@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_progress",
+  "text": "progress",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_progress_1",
+      "pos": "noun",
+      "definition": "the process of getting better at something, or of getting closer to finishing or reaching something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_progress_1",
+          "sentence": "The students are making good progress with their English.",
+          "target": "progress",
+          "ipa": "/ˈpɹɑ.ɡɹɛs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_progress_2",
+          "sentence": "We've made very little progress on the project this week.",
+          "target": "progress",
+          "ipa": "/ˈpɹɑ.ɡɹɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɹɑ.ɡɹɛs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

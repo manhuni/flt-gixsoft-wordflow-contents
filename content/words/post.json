@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_post",
+  "text": "post",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "posts"
+  ],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_post_1",
+      "pos": "noun",
+      "definition": "the system of collecting letters and packages and taking them to the people they are sent to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_post_1",
+          "sentence": "I'll send you the documents by post.",
+          "target": "post",
+          "ipa": "/poʊst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_post_2",
+          "sentence": "The tickets got lost in the post.",
+          "target": "post",
+          "ipa": "/poʊst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/poʊst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_evaluate_v_982",
+  "text": "evaluate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "evaluates",
+    "evaluated",
+    "evaluating"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_evaluate_v_982_1",
+      "pos": "verb",
+      "definition": "judge how good, useful, or successful something is after thinking about it carefully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_evaluate_v_982_1",
+          "sentence": "Teachers evaluate each student's progress at the end of the year.",
+          "target": "evaluate",
+          "ipa": "/ɪˈvæl.ju.ɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_evaluate_v_982_2",
+          "sentence": "The study will evaluate how well the new treatment works.",
+          "target": "evaluate",
+          "ipa": "/ɪˈvæl.ju.ɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈvæl.ju.ɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

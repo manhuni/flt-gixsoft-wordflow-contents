@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_emphasis_n_898",
+  "text": "emphasis",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "emphases"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_emphasis_n_898_1",
+      "pos": "noun",
+      "definition": "special importance or attention given to something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_emphasis_n_898_1",
+          "sentence": "The school puts a lot of emphasis on reading.",
+          "target": "emphasis",
+          "ipa": "/ˈɛm.fə.sɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_emphasis_n_898_2",
+          "sentence": "In the new job, the emphasis is on working as a team.",
+          "target": "emphasis",
+          "ipa": "/ˈɛm.fə.sɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛm.fə.sɪs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

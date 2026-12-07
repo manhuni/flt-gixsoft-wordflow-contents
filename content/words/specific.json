@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_specific",
+  "text": "specific",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_specific_1",
+      "pos": "adjective",
+      "definition": "connected with one particular thing, person, or time, and not general",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "attributive only",
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_specific_1",
+          "sentence": "Is there a specific reason why you want to leave?",
+          "target": "specific",
+          "ipa": "/spəˈsɪf.ɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_specific_2",
+          "sentence": "The money can only be used for a specific purpose.",
+          "target": "specific",
+          "ipa": "/spəˈsɪf.ɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/spəˈsɪf.ɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_attack_v_171",
+  "text": "attack",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "attacks",
+    "attacked",
+    "attacking"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_attack_v_171_1",
+      "pos": "verb",
+      "definition": "use violence to try to hurt, damage, or take control of a person, place, or thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_attack_v_171_1",
+          "sentence": "The dog attacked a jogger in the park.",
+          "target": "attack",
+          "ipa": "/əˈtæk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_attack_v_171_2",
+          "sentence": "Enemy forces attacked at dawn.",
+          "target": "attack",
+          "ipa": "/əˈtæk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtæk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

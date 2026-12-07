@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_escape_n_964",
+  "text": "escape",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "escapes"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_escape_n_964_1",
+      "pos": "noun",
+      "definition": "getting away from a place where you are kept, or from a danger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_escape_n_964_1",
+          "sentence": "The prisoners planned their escape for months.",
+          "target": "escape",
+          "ipa": "/ɪˈskɛɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_escape_n_964_2",
+          "sentence": "She had a narrow escape when the tree fell just behind her car.",
+          "target": "escape",
+          "ipa": "/ɪˈskɛɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈskɛɪp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

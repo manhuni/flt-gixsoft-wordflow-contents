@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_suddenly",
+  "text": "suddenly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_suddenly_1",
+      "pos": "adverb",
+      "definition": "quickly and when you do not expect it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_suddenly_1",
+          "sentence": "Suddenly, the lights went out.",
+          "target": "Suddenly",
+          "ipa": "/ˈsʌd.ən.li/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_suddenly_2",
+          "sentence": "The car in front stopped suddenly.",
+          "target": "suddenly",
+          "ipa": "/ˈsʌd.ən.li/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsʌd.ən.li/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

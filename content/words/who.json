@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_who",
+  "text": "who",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_who_1",
+      "pos": "pronoun",
+      "definition": "used to ask the name or identity of a person or people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_who_1",
+          "sentence": "Who is that man over there?",
+          "target": "Who",
+          "ipa": "/hu/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_who_2",
+          "sentence": "Who called while I was out?",
+          "target": "Who",
+          "ipa": "/hu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/hu/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

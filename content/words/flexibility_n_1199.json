@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_flexibility_n_1199",
+  "text": "flexibility",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_flexibility_n_1199_1",
+      "pos": "noun",
+      "definition": "the ability to change or be changed easily to suit a new situation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_flexibility_n_1199_1",
+          "sentence": "The job offers a lot of flexibility, so I can work from home.",
+          "target": "flexibility",
+          "ipa": "/ˌflɛk.səˈbɪl.ə.ti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_flexibility_n_1199_2",
+          "sentence": "We need more flexibility in the schedule.",
+          "target": "flexibility",
+          "ipa": "/ˌflɛk.səˈbɪl.ə.ti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌflɛk.səˈbɪl.ə.ti/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

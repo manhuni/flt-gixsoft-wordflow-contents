@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_coming_adj_483",
+  "text": "coming",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_coming_adj_483_1",
+      "pos": "adjective",
+      "definition": "happening or arriving soon; next",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_coming_adj_483_1",
+          "sentence": "We'll be very busy in the coming weeks.",
+          "target": "coming",
+          "ipa": "/ˈkʌm.ɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_coming_adj_483_2",
+          "sentence": "Prices are expected to rise over the coming months.",
+          "target": "coming",
+          "ipa": "/ˈkʌm.ɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌm.ɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_drum_v_807",
+  "text": "drum",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "drums",
+    "drummed",
+    "drumming"
+  ],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_drum_v_807_1",
+      "pos": "verb",
+      "definition": "hit a musical instrument or a surface again and again with your hands, fingers, or sticks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_drum_v_807_1",
+          "sentence": "He drummed his fingers on the table while he waited.",
+          "target": "drum",
+          "ipa": "/dɹʌm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_drum_v_807_2",
+          "sentence": "The children were drumming on the pots with spoons.",
+          "target": "drum",
+          "ipa": "/dɹʌm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹʌm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

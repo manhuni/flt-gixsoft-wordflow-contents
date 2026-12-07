@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_target",
+  "text": "target",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "targets"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_target_1",
+      "pos": "noun",
+      "definition": "a result, number, or level that you try to reach",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_target_1",
+          "sentence": "The team reached its sales target a month early.",
+          "target": "target",
+          "ipa": "/ˈtɑɹ.ɡɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_target_2",
+          "sentence": "We've set a target of ten new members this year.",
+          "target": "target",
+          "ipa": "/ˈtɑɹ.ɡɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtɑɹ.ɡɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

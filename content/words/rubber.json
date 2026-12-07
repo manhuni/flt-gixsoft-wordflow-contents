@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_rubber",
+  "text": "rubber",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rubbers"
+  ],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rubber_1",
+      "pos": "noun",
+      "definition": "a strong material that stretches and bends and then goes back to its shape, made from the juice of certain trees or from chemicals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rubber_1",
+          "sentence": "Car tires are made of rubber.",
+          "target": "rubber",
+          "ipa": "/ˈɹʌb.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rubber_2",
+          "sentence": "Wear rubber gloves when you clean the bathroom.",
+          "target": "rubber",
+          "ipa": "/ˈɹʌb.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹʌb.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

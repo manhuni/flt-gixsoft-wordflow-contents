@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_rush",
+  "text": "rush",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rushes"
+  ],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rush_1",
+      "pos": "noun",
+      "definition": "a situation in which you have to do something or go somewhere very quickly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "singular only"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rush_1",
+          "sentence": "I'm in a bit of a rush; can I call you back later?",
+          "target": "rush",
+          "ipa": "/ɹʌʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rush_2",
+          "sentence": "There's no rush; take your time.",
+          "target": "rush",
+          "ipa": "/ɹʌʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹʌʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

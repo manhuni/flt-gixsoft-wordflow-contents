@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_used",
+  "text": "used",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_used_1",
+      "pos": "adjective",
+      "definition": "already used, or owned by someone else before, so not new",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_used_1",
+          "sentence": "We bought a used car because new ones cost too much.",
+          "target": "used",
+          "ipa": "/juzd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_used_2",
+          "sentence": "The shop sells used books and clothes.",
+          "target": "used",
+          "ipa": "/juzd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/juzd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

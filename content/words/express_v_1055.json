@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_express_v_1055",
+  "text": "express",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "expresses",
+    "expressed",
+    "expressing"
+  ],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_express_v_1055_1",
+      "pos": "verb",
+      "definition": "show a feeling, an opinion, or an idea in words or in some other way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_express_v_1055_1",
+          "sentence": "She expressed surprise at the news.",
+          "target": "express",
+          "ipa": "/ɪkˈspɹɛs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_express_v_1055_2",
+          "sentence": "It's hard to express how grateful I am.",
+          "target": "express",
+          "ipa": "/ɪkˈspɹɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspɹɛs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

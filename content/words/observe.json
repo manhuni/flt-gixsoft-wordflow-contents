@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_observe",
+  "text": "observe",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "observes",
+    "observed",
+    "observing"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_observe_1",
+      "pos": "verb",
+      "definition": "watch someone or something carefully, especially to learn something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + -ing form",
+          "verb + wh-clause"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_observe_1",
+          "sentence": "The scientists observed the birds for several months.",
+          "target": "observe",
+          "ipa": "/əbˈzɝv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_observe_2",
+          "sentence": "A senior teacher came to observe my class.",
+          "target": "observe",
+          "ipa": "/əbˈzɝv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əbˈzɝv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

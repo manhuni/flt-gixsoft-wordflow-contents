@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_ex_prefix_998",
+  "text": "ex-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_ex_prefix_998_1",
+      "pos": "prefix",
+      "definition": "added to a noun for a person to mean that they were this in the past but are not now",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_ex_prefix_998_1",
+          "sentence": "Her ex-husband still lives in the same town.",
+          "target": "ex-",
+          "ipa": "/ɛks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_ex_prefix_998_2",
+          "sentence": "He is an ex-soldier who now teaches science.",
+          "target": "ex-",
+          "ipa": "/ɛks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛks/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

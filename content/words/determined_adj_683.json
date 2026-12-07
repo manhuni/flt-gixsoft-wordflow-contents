@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_determined_adj_683",
+  "text": "determined",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_determined_adj_683_1",
+      "pos": "adjective",
+      "definition": "having decided firmly to do something or that something will happen, so that nothing will stop you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_determined_adj_683_1",
+          "sentence": "She was determined to finish the race, even with a sore foot.",
+          "target": "determined",
+          "ipa": "/dɪˈtɝ.mɪnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_determined_adj_683_2",
+          "sentence": "I'm determined not to make the same mistake again.",
+          "target": "determined",
+          "ipa": "/dɪˈtɝ.mɪnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈtɝ.mɪnd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

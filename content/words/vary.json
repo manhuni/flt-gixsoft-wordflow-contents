@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_vary",
+  "text": "vary",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "varies",
+    "varied",
+    "varying"
+  ],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_vary_1",
+      "pos": "verb",
+      "definition": "be different from each other in size, amount, kind, or quality",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + adverb or preposition"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_vary_1",
+          "sentence": "Prices vary from store to store.",
+          "target": "vary",
+          "ipa": "/ˈvɛɹ.i/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_vary_2",
+          "sentence": "The rooms vary in size.",
+          "target": "vary",
+          "ipa": "/ˈvɛɹ.i/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈvɛɹ.i/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

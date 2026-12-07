@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_prisoner",
+  "text": "prisoner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "prisoners"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_prisoner_1",
+      "pos": "noun",
+      "definition": "a person who is kept in prison as a punishment for a crime or while waiting for a trial",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_prisoner_1",
+          "sentence": "The prisoners are allowed out of their cells for an hour a day.",
+          "target": "prisoner",
+          "ipa": "/ˈpɹɪz.ən.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_prisoner_2",
+          "sentence": "Two prisoners escaped during the night.",
+          "target": "prisoner",
+          "ipa": "/ˈpɹɪz.ən.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɹɪz.ən.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_un",
+  "text": "un-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_un_1",
+      "pos": "noun",
+      "definition": "added to an adjective or an adverb, or to a form such as **known** or **expected**, to make a word meaning not that",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_un_1",
+          "sentence": "The test was unfair.",
+          "target": "The",
+          "ipa": "/ʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_un_2",
+          "sentence": "She gave an unexpected answer.",
+          "target": "She",
+          "ipa": "/ʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʌn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

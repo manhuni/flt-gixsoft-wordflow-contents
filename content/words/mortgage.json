@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_mortgage",
+  "text": "mortgage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "mortgages"
+  ],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_mortgage_1",
+      "pos": "noun",
+      "definition": "a legal agreement in which a bank lends you money to buy a house or land, and you pay it back over many years; also the money borrowed in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_mortgage_1",
+          "sentence": "They took out a mortgage to buy their first home.",
+          "target": "mortgage",
+          "ipa": "/ˈmɔɹ.ɡɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_mortgage_2",
+          "sentence": "We still have ten years left to pay on our mortgage.",
+          "target": "mortgage",
+          "ipa": "/ˈmɔɹ.ɡɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmɔɹ.ɡɪdʒ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

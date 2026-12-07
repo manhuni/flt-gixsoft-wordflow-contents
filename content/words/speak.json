@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_speak",
+  "text": "speak",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "speaks",
+    "spoke",
+    "spoken",
+    "speaking"
+  ],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_speak_1",
+      "pos": "verb",
+      "definition": "use your voice to say words, or say something to someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_speak_1",
+          "sentence": "The baby is just learning to speak.",
+          "target": "speak",
+          "ipa": "/spik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_speak_2",
+          "sentence": "Could you speak more slowly, please?",
+          "target": "speak",
+          "ipa": "/spik/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/spik/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

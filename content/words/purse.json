@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_purse",
+  "text": "purse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "purses"
+  ],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_purse_1",
+      "pos": "noun",
+      "definition": "a bag with a handle or a strap, usually carried by a woman, for money, keys, and other small things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_purse_1",
+          "sentence": "She took her phone out of her purse.",
+          "target": "purse",
+          "ipa": "/pɝs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_purse_2",
+          "sentence": "Someone stole my purse on the bus.",
+          "target": "purse",
+          "ipa": "/pɝs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɝs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

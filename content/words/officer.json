@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_officer",
+  "text": "officer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "officers"
+  ],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_officer_1",
+      "pos": "noun",
+      "definition": "a person in the army, the navy, or the air force who is in charge of other people and gives them orders",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_officer_1",
+          "sentence": "Her father was an officer in the navy.",
+          "target": "officer",
+          "ipa": "/ˈɔ.fɪ.sɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_officer_2",
+          "sentence": "The officers and their families lived near the base.",
+          "target": "officer",
+          "ipa": "/ˈɔ.fɪ.sɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔ.fɪ.sɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

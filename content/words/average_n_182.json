@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_average_n_182",
+  "text": "average",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "averages"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_average_n_182_1",
+      "pos": "noun",
+      "definition": "the number you get when you add several amounts together and then divide the total by how many amounts there are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_average_n_182_1",
+          "sentence": "The average of 4, 6, and 8 is 6.",
+          "target": "average",
+          "ipa": "/ˈæv.ɚ.ɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_average_n_182_2",
+          "sentence": "Her test scores give her an average of 85.",
+          "target": "average",
+          "ipa": "/ˈæv.ɚ.ɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæv.ɚ.ɪdʒ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_spelling",
+  "text": "spelling",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "spellings"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_spelling_1",
+      "pos": "noun",
+      "definition": "the ability to write words with the correct letters in the correct order",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_spelling_1",
+          "sentence": "My spelling is terrible, so I always use a spell checker.",
+          "target": "spelling",
+          "ipa": "/ˈspɛl.ɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_spelling_2",
+          "sentence": "We had a spelling test every Friday at school.",
+          "target": "spelling",
+          "ipa": "/ˈspɛl.ɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈspɛl.ɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

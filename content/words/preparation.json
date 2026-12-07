@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_preparation",
+  "text": "preparation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "preparations"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_preparation_1",
+      "pos": "noun",
+      "definition": "work or planning done to make someone or something ready",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_preparation_1",
+          "sentence": "Good preparation is the key to passing an exam.",
+          "target": "preparation",
+          "ipa": "/ˌpɹɛp.əˈɹɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_preparation_2",
+          "sentence": "The preparation of the report took two weeks.",
+          "target": "preparation",
+          "ipa": "/ˌpɹɛp.əˈɹɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌpɹɛp.əˈɹɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

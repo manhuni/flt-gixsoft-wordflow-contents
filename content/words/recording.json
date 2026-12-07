@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_recording",
+  "text": "recording",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "recordings"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_recording_1",
+      "pos": "noun",
+      "definition": "a sound or a set of pictures that has been stored so that people can hear or see it again",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_recording_1",
+          "sentence": "We listened to a recording of the concert.",
+          "target": "recording",
+          "ipa": "/ɹɪˈkɔɹ.dɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_recording_2",
+          "sentence": "The police have a video recording of the attack.",
+          "target": "recording",
+          "ipa": "/ɹɪˈkɔɹ.dɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈkɔɹ.dɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_afraid_adj_51",
+  "text": "afraid",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_afraid_adj_51_1",
+      "pos": "adjective",
+      "definition": "feeling fear because of a person, animal, or thing that might harm you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_afraid_adj_51_1",
+          "sentence": "Kim is afraid of dogs.",
+          "target": "afraid",
+          "ipa": "/əˈfɹɛɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_afraid_adj_51_2",
+          "sentence": "Don't be afraid; the doctor is very gentle.",
+          "target": "afraid",
+          "ipa": "/əˈfɹɛɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈfɹɛɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

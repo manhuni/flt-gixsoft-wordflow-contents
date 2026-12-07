@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_qualify",
+  "text": "qualify",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "qualifies",
+    "qualified",
+    "qualifying"
+  ],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_qualify_1",
+      "pos": "verb",
+      "definition": "pass the exams or finish the training that you need to do a particular job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + preposition + object",
+          "verb + adverb or preposition"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_qualify_1",
+          "sentence": "She qualified as a doctor last year.",
+          "target": "She",
+          "ipa": "/ˈkwɑ.lə.faɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_qualify_2",
+          "sentence": "It takes years of study to qualify as an architect.",
+          "target": "qualify",
+          "ipa": "/ˈkwɑ.lə.faɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkwɑ.lə.faɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

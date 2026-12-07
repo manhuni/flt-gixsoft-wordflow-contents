@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_waiter",
+  "text": "waiter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "waiters"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_waiter_1",
+      "pos": "noun",
+      "definition": "a person, usually a man, whose job is to bring food and drinks to people at their tables in a restaurant or a café",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_waiter_1",
+          "sentence": "The waiter brought us the menu.",
+          "target": "waiter",
+          "ipa": "/ˈwɛɪ.tɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_waiter_2",
+          "sentence": "Can you ask the waiter for the check?",
+          "target": "waiter",
+          "ipa": "/ˈwɛɪ.tɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwɛɪ.tɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

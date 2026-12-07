@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_skill",
+  "text": "skill",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "skills"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_skill_1",
+      "pos": "noun",
+      "definition": "the ability to do something well, especially because you have learned and practiced it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_skill_1",
+          "sentence": "It takes a lot of skill to fix a watch.",
+          "target": "skill",
+          "ipa": "/skɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_skill_2",
+          "sentence": "She played the piano with great skill.",
+          "target": "skill",
+          "ipa": "/skɪl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/skɪl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

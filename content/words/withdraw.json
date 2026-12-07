@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_withdraw",
+  "text": "withdraw",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "withdraws",
+    "withdrew",
+    "withdrawn",
+    "withdrawing"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_withdraw_1",
+      "pos": "verb",
+      "definition": "take money out of a bank account",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_withdraw_1",
+          "sentence": "I need to withdraw some cash before we go.",
+          "target": "withdraw",
+          "ipa": "/wɪðˈdɹɔ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_withdraw_2",
+          "sentence": "She withdrew all her savings from the account.",
+          "target": "She",
+          "ipa": "/wɪðˈdɹɔ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɪðˈdɹɔ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

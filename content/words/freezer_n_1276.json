@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_freezer_n_1276",
+  "text": "freezer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "freezers"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_freezer_n_1276_1",
+      "pos": "noun",
+      "definition": "a machine, or a part of a fridge, that keeps food so cold that it freezes and stays good for a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_freezer_n_1276_1",
+          "sentence": "Put the ice cream back in the freezer.",
+          "target": "freezer",
+          "ipa": "/ˈfɹi.zɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_freezer_n_1276_2",
+          "sentence": "We keep extra bread in the freezer.",
+          "target": "freezer",
+          "ipa": "/ˈfɹi.zɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɹi.zɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

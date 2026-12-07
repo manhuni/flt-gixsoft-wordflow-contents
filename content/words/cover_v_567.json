@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_cover_v_567",
+  "text": "cover",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "covers",
+    "covered",
+    "covering"
+  ],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cover_v_567_1",
+      "pos": "verb",
+      "definition": "put something over or on top of something to hide it or keep it safe",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cover_v_567_1",
+          "sentence": "Cover the pot and let the soup cook for ten minutes.",
+          "target": "Cover",
+          "ipa": "/ˈkʌ.vəɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cover_v_567_2",
+          "sentence": "She covered her face with her hands.",
+          "target": "cover",
+          "ipa": "/ˈkʌ.vəɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌ.vəɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

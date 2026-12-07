@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_personally",
+  "text": "personally",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_personally_1",
+      "pos": "adverb",
+      "definition": "used to show that you are giving your own opinion",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "sentence adverb",
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_personally_1",
+          "sentence": "Personally, I think it's too expensive.",
+          "target": "Personally",
+          "ipa": "/ˈpɝ.sə.nə.li/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_personally_2",
+          "sentence": "I personally prefer the old one.",
+          "target": "personally",
+          "ipa": "/ˈpɝ.sə.nə.li/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɝ.sə.nə.li/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

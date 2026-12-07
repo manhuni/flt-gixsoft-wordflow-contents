@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_burn_v_352",
+  "text": "burn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "burns",
+    "burned",
+    "burning"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_burn_v_352_1",
+      "pos": "verb",
+      "definition": "produce flame and heat while being destroyed, or cause something to do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_burn_v_352_1",
+          "sentence": "The wood burned slowly in the fireplace.",
+          "target": "burn",
+          "ipa": "/bɝn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_burn_v_352_2",
+          "sentence": "She burned the letter without reading it.",
+          "target": "burn",
+          "ipa": "/bɝn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɝn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

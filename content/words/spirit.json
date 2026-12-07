@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_spirit",
+  "text": "spirit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "spirits"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_spirit_1",
+      "pos": "noun",
+      "definition": "the part of a person that is not the body and that includes their character and feelings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_spirit_1",
+          "sentence": "Her body was weak, but her spirit was still strong.",
+          "target": "spirit",
+          "ipa": "/ˈspɪɹ.ɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_spirit_2",
+          "sentence": "Many people believe that the spirit lives on after death.",
+          "target": "spirit",
+          "ipa": "/ˈspɪɹ.ɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈspɪɹ.ɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

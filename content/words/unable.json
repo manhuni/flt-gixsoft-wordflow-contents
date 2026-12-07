@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_unable",
+  "text": "unable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_unable_1",
+      "pos": "adjective",
+      "definition": "not able to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "predicative only",
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_unable_1",
+          "sentence": "I was unable to sleep because of the noise.",
+          "target": "unable",
+          "ipa": "/ʌnˈɛɪ.bəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_unable_2",
+          "sentence": "She is unable to walk without help.",
+          "target": "unable",
+          "ipa": "/ʌnˈɛɪ.bəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʌnˈɛɪ.bəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

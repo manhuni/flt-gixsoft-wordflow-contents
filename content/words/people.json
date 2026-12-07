@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_people",
+  "text": "people",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "peoples"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_people_1",
+      "pos": "noun",
+      "definition": "men, women, and children; more than one person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "plural only"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_people_1",
+          "sentence": "How many people are coming to the party?",
+          "target": "people",
+          "ipa": "/ˈpi.pəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_people_2",
+          "sentence": "Most people enjoy a day off.",
+          "target": "people",
+          "ipa": "/ˈpi.pəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpi.pəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

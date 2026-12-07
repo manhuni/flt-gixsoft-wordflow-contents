@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_follower_n_1225",
+  "text": "follower",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "followers"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_follower_n_1225_1",
+      "pos": "noun",
+      "definition": "someone who believes in a person, a religion, or a set of ideas and does what they teach",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_follower_n_1225_1",
+          "sentence": "He was a loyal follower of the old king.",
+          "target": "follower",
+          "ipa": "/ˈfɑ.loʊ.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_follower_n_1225_2",
+          "sentence": "The religion has followers all over the world.",
+          "target": "follower",
+          "ipa": "/ˈfɑ.loʊ.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɑ.loʊ.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

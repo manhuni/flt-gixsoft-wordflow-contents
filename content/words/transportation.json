@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_transportation",
+  "text": "transportation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_transportation_1",
+      "pos": "noun",
+      "definition": "vehicles, or a system of vehicles such as buses and trains, used to carry people or goods from place to place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_transportation_1",
+          "sentence": "The city has good public transportation.",
+          "target": "transportation",
+          "ipa": "/ˌtɹæns.pɚˈtɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_transportation_2",
+          "sentence": "Is transportation included in the price of the trip?",
+          "target": "transportation",
+          "ipa": "/ˌtɹæns.pɚˈtɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌtɹæns.pɚˈtɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

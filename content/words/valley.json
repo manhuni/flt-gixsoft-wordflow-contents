@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_valley",
+  "text": "valley",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "valleys"
+  ],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_valley_1",
+      "pos": "noun",
+      "definition": "an area of low land between hills or mountains, often with a river running through it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_valley_1",
+          "sentence": "The village lies in a green valley.",
+          "target": "valley",
+          "ipa": "/ˈvæ.li/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_valley_2",
+          "sentence": "We walked down into the valley.",
+          "target": "valley",
+          "ipa": "/ˈvæ.li/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈvæ.li/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

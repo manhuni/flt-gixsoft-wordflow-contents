@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_ness",
+  "text": "-ness",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_ness_1",
+      "pos": "noun",
+      "definition": "added to an adjective to make a noun that names the quality or state the adjective describes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_ness_1",
+          "sentence": "Her kindness will not be forgotten.",
+          "target": "kindness",
+          "ipa": "/nəs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_ness_2",
+          "sentence": "The darkness made it hard to see.",
+          "target": "darkness",
+          "ipa": "/nəs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nəs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

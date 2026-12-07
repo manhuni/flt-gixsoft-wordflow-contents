@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_folder_n_1223",
+  "text": "folder",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "folders"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_folder_n_1223_1",
+      "pos": "noun",
+      "definition": "a folded piece of thick paper, card, or plastic used for keeping loose papers together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_folder_n_1223_1",
+          "sentence": "She put the letters in a blue folder.",
+          "target": "folder",
+          "ipa": "/ˈfoʊl.dɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_folder_n_1223_2",
+          "sentence": "Each student got a folder with the course notes.",
+          "target": "folder",
+          "ipa": "/ˈfoʊl.dɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfoʊl.dɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

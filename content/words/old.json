@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos3_old",
+  "text": "old",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "older",
+    "oldest"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_old_1",
+      "pos": "adjective",
+      "definition": "having lived for a long time; not young",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_old_1",
+          "sentence": "My grandmother is very old now, but she still walks every day.",
+          "target": "old",
+          "ipa": "/oʊld/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_old_2",
+          "sentence": "An old man was sitting by the window.",
+          "target": "old",
+          "ipa": "/oʊld/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/oʊld/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

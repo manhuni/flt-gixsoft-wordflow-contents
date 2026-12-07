@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_criticize_v_582",
+  "text": "criticize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "criticizes",
+    "criticized",
+    "criticizing"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_criticize_v_582_1",
+      "pos": "verb",
+      "definition": "say what you think is bad or wrong about someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_criticize_v_582_1",
+          "sentence": "The new law was strongly criticized by teachers.",
+          "target": "criticize",
+          "ipa": "/ˈkɹɪt.ə.saɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_criticize_v_582_2",
+          "sentence": "My boss criticized me for being late again.",
+          "target": "criticize",
+          "ipa": "/ˈkɹɪt.ə.saɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹɪt.ə.saɪz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_dispute_v_727",
+  "text": "dispute",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "disputes",
+    "disputed",
+    "disputing"
+  ],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_dispute_v_727_1",
+      "pos": "verb",
+      "definition": "say that something is not correct or not true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_dispute_v_727_1",
+          "sentence": "Nobody disputes that she is the best player on the team.",
+          "target": "dispute",
+          "ipa": "/dɪˈspjut/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_dispute_v_727_2",
+          "sentence": "He disputed the bill and refused to pay.",
+          "target": "dispute",
+          "ipa": "/dɪˈspjut/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈspjut/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

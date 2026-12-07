@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_restrict",
+  "text": "restrict",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "restricts",
+    "restricted",
+    "restricting"
+  ],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_restrict_1",
+      "pos": "verb",
+      "definition": "keep the size, amount, range, or freedom of something within a limit",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_restrict_1",
+          "sentence": "The club restricts the number of new members each year.",
+          "target": "restrict",
+          "ipa": "/ɹɪˈstɹɪkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_restrict_2",
+          "sentence": "Doctors told him to restrict his diet to fruit and vegetables.",
+          "target": "restrict",
+          "ipa": "/ɹɪˈstɹɪkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈstɹɪkt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

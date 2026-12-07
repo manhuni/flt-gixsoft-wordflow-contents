@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_recognize",
+  "text": "recognize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "recognizes",
+    "recognized",
+    "recognizing"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_recognize_1",
+      "pos": "verb",
+      "definition": "know who someone is or what something is because you have seen, heard, or met them before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "not used in continuous tenses"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_recognize_1",
+          "sentence": "I didn't recognize you with short hair!",
+          "target": "recognize",
+          "ipa": "/ˈɹɛk.əɡ.naɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_recognize_2",
+          "sentence": "She recognized his voice at once.",
+          "target": "recognize",
+          "ipa": "/ˈɹɛk.əɡ.naɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛk.əɡ.naɪz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

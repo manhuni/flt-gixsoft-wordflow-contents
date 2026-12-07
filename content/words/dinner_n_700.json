@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_dinner_n_700",
+  "text": "dinner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "dinners"
+  ],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_dinner_n_700_1",
+      "pos": "noun",
+      "definition": "the main meal of the day, usually eaten in the evening",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_dinner_n_700_1",
+          "sentence": "What's for dinner?",
+          "target": "dinner",
+          "ipa": "/ˈdɪ.nɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_dinner_n_700_2",
+          "sentence": "We usually have dinner at seven.",
+          "target": "dinner",
+          "ipa": "/ˈdɪ.nɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪ.nɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_designer_adj_675",
+  "text": "designer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_designer_adj_675_1",
+      "pos": "adjective",
+      "definition": "made by a famous fashion company, and usually expensive and stylish",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_designer_adj_675_1",
+          "sentence": "She was wearing designer jeans and expensive shoes.",
+          "target": "designer",
+          "ipa": "/dɪˈzaɪ.nɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_designer_adj_675_2",
+          "sentence": "He spends most of his money on designer clothes.",
+          "target": "designer",
+          "ipa": "/dɪˈzaɪ.nɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzaɪ.nɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

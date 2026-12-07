@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_enough_pron_933",
+  "text": "enough",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_enough_pron_933_1",
+      "pos": "pron",
+      "definition": "as much or as many as is needed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_enough_pron_933_1",
+          "sentence": "Is there enough for everyone?",
+          "target": "enough",
+          "ipa": "/əˈnʌf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_enough_pron_933_2",
+          "sentence": "I've had enough of this noise.",
+          "target": "enough",
+          "ipa": "/əˈnʌf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈnʌf/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

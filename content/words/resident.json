@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_resident",
+  "text": "resident",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "residents"
+  ],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_resident_1",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place, such as a house, an area, or a country",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_resident_1",
+          "sentence": "Local residents complained about the noise from the new bar.",
+          "target": "resident",
+          "ipa": "/ˈɹɛz.ə.dənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_resident_2",
+          "sentence": "She has been a resident of this town for twenty years.",
+          "target": "resident",
+          "ipa": "/ˈɹɛz.ə.dənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛz.ə.dənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

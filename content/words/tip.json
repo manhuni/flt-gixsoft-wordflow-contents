@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_tip",
+  "text": "tip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "tips"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_tip_1",
+      "pos": "noun",
+      "definition": "the pointed or thin end of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_tip_1",
+          "sentence": "She touched the paper with the tip of her finger.",
+          "target": "tip",
+          "ipa": "/tɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_tip_2",
+          "sentence": "The tip of the pencil broke.",
+          "target": "tip",
+          "ipa": "/tɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɪp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

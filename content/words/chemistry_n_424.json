@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_chemistry_n_424",
+  "text": "chemistry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_chemistry_n_424_1",
+      "pos": "noun",
+      "definition": "the science of what substances are made of and how they change when they are mixed or joined with other substances",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_chemistry_n_424_1",
+          "sentence": "She has a degree in chemistry.",
+          "target": "chemistry",
+          "ipa": "/ˈkɛ.mə.stɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_chemistry_n_424_2",
+          "sentence": "We have chemistry after lunch on Tuesdays.",
+          "target": "chemistry",
+          "ipa": "/ˈkɛ.mə.stɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛ.mə.stɹi/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

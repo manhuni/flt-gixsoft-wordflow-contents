@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_formation_n_1257",
+  "text": "formation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "formations"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_formation_n_1257_1",
+      "pos": "noun",
+      "definition": "the process in which something begins to exist or is made",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_formation_n_1257_1",
+          "sentence": "The formation of ice on the roads made driving dangerous.",
+          "target": "formation",
+          "ipa": "/fɔɹˈmɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_formation_n_1257_2",
+          "sentence": "She played a key part in the formation of the club.",
+          "target": "formation",
+          "ipa": "/fɔɹˈmɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔɹˈmɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

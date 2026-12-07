@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_pedestrian",
+  "text": "pedestrian",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pedestrians"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pedestrian_1",
+      "pos": "noun",
+      "definition": "a person who is walking along a street or road, not traveling in a car or on a bicycle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pedestrian_1",
+          "sentence": "The car didn't stop for the pedestrians at the corner.",
+          "target": "pedestrian",
+          "ipa": "/pəˈdɛs.tɹi.ən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pedestrian_2",
+          "sentence": "Drivers must watch out for pedestrians in this area.",
+          "target": "pedestrian",
+          "ipa": "/pəˈdɛs.tɹi.ən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pəˈdɛs.tɹi.ən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

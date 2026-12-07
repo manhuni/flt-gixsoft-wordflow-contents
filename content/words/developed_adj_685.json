@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_developed_adj_685",
+  "text": "developed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_developed_adj_685_1",
+      "pos": "adjective",
+      "definition": "having many industries, a lot of wealth, and modern services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_developed_adj_685_1",
+          "sentence": "Most developed countries have good public health care.",
+          "target": "developed",
+          "ipa": "/dɪˈvɛl.əpt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_developed_adj_685_2",
+          "sentence": "She grew up in a developing country and moved to a developed one.",
+          "target": "developed",
+          "ipa": "/dɪˈvɛl.əpt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɛl.əpt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

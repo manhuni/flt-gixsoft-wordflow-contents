@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_broke_adj_338",
+  "text": "broke",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_broke_adj_338_1",
+      "pos": "adjective",
+      "definition": "having no money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_broke_adj_338_1",
+          "sentence": "I can't go out tonight because I'm broke.",
+          "target": "broke",
+          "ipa": "/bɹoʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_broke_adj_338_2",
+          "sentence": "We were always broke when we were students.",
+          "target": "broke",
+          "ipa": "/bɹoʊk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹoʊk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_takeaway",
+  "text": "takeaway",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "takeaways"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_takeaway_1",
+      "pos": "noun",
+      "definition": "a hot meal that you buy already cooked from a restaurant or shop, and eat at home or somewhere else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_takeaway_1",
+          "sentence": "Let's get a takeaway tonight. I'm too tired to cook.",
+          "target": "takeaway",
+          "ipa": "/ˈtɛɪk.ə.wɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_takeaway_2",
+          "sentence": "Shall we go out, or just have a takeaway?",
+          "target": "takeaway",
+          "ipa": "/ˈtɛɪk.ə.wɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtɛɪk.ə.wɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

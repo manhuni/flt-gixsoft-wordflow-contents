@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_unpack",
+  "text": "unpack",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "unpacks",
+    "unpacked",
+    "unpacking"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_unpack_1",
+      "pos": "verb",
+      "definition": "take things out of a bag, a box, or a suitcase, especially after a trip or after moving to a new home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_unpack_1",
+          "sentence": "We arrived late and were too tired to unpack.",
+          "target": "unpack",
+          "ipa": "/ʌnˈpæk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_unpack_2",
+          "sentence": "She unpacked her suitcase and hung up her clothes.",
+          "target": "unpack",
+          "ipa": "/ʌnˈpæk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʌnˈpæk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

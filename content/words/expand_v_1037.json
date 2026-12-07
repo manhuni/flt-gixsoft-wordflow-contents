@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_expand_v_1037",
+  "text": "expand",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "expands",
+    "expanded",
+    "expanding"
+  ],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_expand_v_1037_1",
+      "pos": "verb",
+      "definition": "become larger in size, number, or amount, or make something larger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_expand_v_1037_1",
+          "sentence": "Metal expands when it gets hot.",
+          "target": "expand",
+          "ipa": "/ɪkˈspænd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_expand_v_1037_2",
+          "sentence": "The company plans to expand next year.",
+          "target": "expand",
+          "ipa": "/ɪkˈspænd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈspænd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

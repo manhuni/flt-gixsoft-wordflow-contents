@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fabric_n_1069",
+  "text": "fabric",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fabrics"
+  ],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fabric_n_1069_1",
+      "pos": "noun",
+      "definition": "material made from threads, used for making clothes, curtains, and other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fabric_n_1069_1",
+          "sentence": "This fabric is soft and easy to wash.",
+          "target": "fabric",
+          "ipa": "/ˈfæb.ɹɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fabric_n_1069_2",
+          "sentence": "She bought three yards of fabric to make a dress.",
+          "target": "fabric",
+          "ipa": "/ˈfæb.ɹɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfæb.ɹɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_sample",
+  "text": "sample",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "samples"
+  ],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sample_1",
+      "pos": "noun",
+      "definition": "a small amount or a single example of something that shows what the rest of it is like",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sample_1",
+          "sentence": "Can I see a sample of the cloth before I order the curtains?",
+          "target": "sample",
+          "ipa": "/ˈsæm.pəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sample_2",
+          "sentence": "Please send us a sample of your writing with your application.",
+          "target": "sample",
+          "ipa": "/ˈsæm.pəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsæm.pəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

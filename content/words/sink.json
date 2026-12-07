@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_sink",
+  "text": "sink",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sinks"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sink_1",
+      "pos": "noun",
+      "definition": "a large bowl fixed in a kitchen or bathroom, with a supply of water, used for washing dishes or your hands",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sink_1",
+          "sentence": "Put the dirty plates in the sink.",
+          "target": "sink",
+          "ipa": "/sɪŋk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sink_2",
+          "sentence": "The sink is full of dishes again.",
+          "target": "sink",
+          "ipa": "/sɪŋk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sɪŋk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

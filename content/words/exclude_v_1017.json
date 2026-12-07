@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_exclude_v_1017",
+  "text": "exclude",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "excludes",
+    "excluded",
+    "excluding"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_exclude_v_1017_1",
+      "pos": "verb",
+      "definition": "deliberately not let someone take part in something or come into a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_exclude_v_1017_1",
+          "sentence": "The new rules exclude anyone without a ticket.",
+          "target": "exclude",
+          "ipa": "/ɪkˈsklud/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_exclude_v_1017_2",
+          "sentence": "The older kids excluded him from their games.",
+          "target": "exclude",
+          "ipa": "/ɪkˈsklud/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsklud/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_medication",
+  "text": "medication",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "medications"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_medication_1",
+      "pos": "noun",
+      "definition": "a drug or other substance that you take to treat an illness",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_medication_1",
+          "sentence": "Are you taking any medication at the moment?",
+          "target": "medication",
+          "ipa": "/ˌmɛd.ɪˈkɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_medication_2",
+          "sentence": "The doctor changed her medication.",
+          "target": "medication",
+          "ipa": "/ˌmɛd.ɪˈkɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌmɛd.ɪˈkɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

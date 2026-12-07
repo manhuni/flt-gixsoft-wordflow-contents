@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_alone_adj_78",
+  "text": "alone",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_alone_adj_78_1",
+      "pos": "adjective",
+      "definition": "without any other person with you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_alone_adj_78_1",
+          "sentence": "Are you alone, or is someone with you?",
+          "target": "alone",
+          "ipa": "/əˈloʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_alone_adj_78_2",
+          "sentence": "When the guests had gone, we were finally alone.",
+          "target": "alone",
+          "ipa": "/əˈloʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈloʊn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

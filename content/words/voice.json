@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_voice",
+  "text": "voice",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "voices"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_voice_1",
+      "pos": "noun",
+      "definition": "the sounds that a person makes when they speak or sing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_voice_1",
+          "sentence": "She has a beautiful singing voice.",
+          "target": "voice",
+          "ipa": "/vɔɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_voice_2",
+          "sentence": "Please lower your voice; the baby is asleep.",
+          "target": "voice",
+          "ipa": "/vɔɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/vɔɪs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

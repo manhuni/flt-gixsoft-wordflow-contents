@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_wrist",
+  "text": "wrist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "wrists"
+  ],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_wrist_1",
+      "pos": "noun",
+      "definition": "the joint between your hand and your arm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_wrist_1",
+          "sentence": "She wore a thin silver bracelet on her wrist.",
+          "target": "wrist",
+          "ipa": "/ɹɪst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_wrist_2",
+          "sentence": "He fell off his bike and broke his wrist.",
+          "target": "wrist",
+          "ipa": "/ɹɪst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

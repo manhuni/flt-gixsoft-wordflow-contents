@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_self",
+  "text": "self-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_self_1",
+      "pos": "noun",
+      "definition": "added to a word to show that an action is done to yourself or by yourself, or that something is about yourself",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_self_1",
+          "sentence": "She lacks self-confidence when she speaks in public.",
+          "target": "self-",
+          "ipa": "/sɛlf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_self_2",
+          "sentence": "He is self-employed and works from home.",
+          "target": "self-",
+          "ipa": "/sɛlf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sɛlf/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_violence",
+  "text": "violence",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_violence_1",
+      "pos": "noun",
+      "definition": "behavior that uses physical force to hurt or kill people or to damage things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_violence_1",
+          "sentence": "There was a lot of violence after the game.",
+          "target": "violence",
+          "ipa": "/ˈvaɪ.ə.ləns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_violence_2",
+          "sentence": "The police used violence to break up the crowd.",
+          "target": "violence",
+          "ipa": "/ˈvaɪ.ə.ləns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈvaɪ.ə.ləns/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

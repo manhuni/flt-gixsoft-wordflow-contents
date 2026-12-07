@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_usual",
+  "text": "usual",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_usual_1",
+      "pos": "adjective",
+      "definition": "the same as what happens or is done most of the time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_usual_1",
+          "sentence": "Let's meet at the usual place.",
+          "target": "usual",
+          "ipa": "/ˈju.ʒu.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_usual_2",
+          "sentence": "He got up at his usual time.",
+          "target": "usual",
+          "ipa": "/ˈju.ʒu.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈju.ʒu.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

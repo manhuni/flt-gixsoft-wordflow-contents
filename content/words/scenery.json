@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_scenery",
+  "text": "scenery",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_scenery_1",
+      "pos": "noun",
+      "definition": "the natural features of an area, such as mountains, rivers, and forests, especially when they are beautiful to look at",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_scenery_1",
+          "sentence": "We stopped the car to enjoy the scenery.",
+          "target": "scenery",
+          "ipa": "/ˈsi.nɚ.i/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_scenery_2",
+          "sentence": "The scenery along the coast is beautiful.",
+          "target": "scenery",
+          "ipa": "/ˈsi.nɚ.i/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsi.nɚ.i/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_vowel",
+  "text": "vowel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "vowels"
+  ],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_vowel_1",
+      "pos": "noun",
+      "definition": "a speech sound made with the mouth open, so that the air comes out without being stopped, such as the middle sound of **cat** or **sit**",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_vowel_1",
+          "sentence": "English has more vowel sounds than vowel letters.",
+          "target": "vowel",
+          "ipa": "/ˈvaʊ.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_vowel_2",
+          "sentence": "Every syllable has a vowel in it.",
+          "target": "vowel",
+          "ipa": "/ˈvaʊ.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈvaʊ.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

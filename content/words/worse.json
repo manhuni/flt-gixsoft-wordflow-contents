@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_worse",
+  "text": "worse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_worse_1",
+      "pos": "adjective",
+      "definition": "of a lower standard or quality, or more unpleasant or serious, than someone or something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_worse_1",
+          "sentence": "This phone is worse than my old one.",
+          "target": "worse",
+          "ipa": "/wɝs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_worse_2",
+          "sentence": "The pain is getting worse.",
+          "target": "worse",
+          "ipa": "/wɝs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɝs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

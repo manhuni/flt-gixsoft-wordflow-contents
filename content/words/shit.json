@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_shit",
+  "text": "shit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "shits"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_shit_1",
+      "pos": "noun",
+      "definition": "the solid waste that people and animals pass out of their bodies",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_shit_1",
+          "sentence": "There was dog shit all over the sidewalk.",
+          "target": "shit",
+          "ipa": "/ʃɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_shit_2",
+          "sentence": "The floor of the barn was covered in shit.",
+          "target": "shit",
+          "ipa": "/ʃɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

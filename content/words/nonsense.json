@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_nonsense",
+  "text": "nonsense",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_nonsense_1",
+      "pos": "noun",
+      "definition": "ideas or statements that are not true or are very silly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_nonsense_1",
+          "sentence": "That's nonsense! I never said that.",
+          "target": "nonsense",
+          "ipa": "/ˈnɑn.sɛns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_nonsense_2",
+          "sentence": "Don't talk nonsense; of course you can come.",
+          "target": "nonsense",
+          "ipa": "/ˈnɑn.sɛns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈnɑn.sɛns/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

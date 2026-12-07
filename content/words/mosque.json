@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_mosque",
+  "text": "mosque",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "mosques"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_mosque_1",
+      "pos": "noun",
+      "definition": "a building where Muslims go to pray",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_mosque_1",
+          "sentence": "There is a large mosque near the station.",
+          "target": "mosque",
+          "ipa": "/mɑsk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_mosque_2",
+          "sentence": "He goes to the mosque every Friday.",
+          "target": "mosque",
+          "ipa": "/mɑsk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/mɑsk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

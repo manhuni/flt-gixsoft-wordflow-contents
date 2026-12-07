@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_funding_n_1309",
+  "text": "funding",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_funding_n_1309_1",
+      "pos": "noun",
+      "definition": "money that a government or an organization gives for a particular purpose",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_funding_n_1309_1",
+          "sentence": "The hospital received extra funding from the government.",
+          "target": "funding",
+          "ipa": "/ˈfʌn.dɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_funding_n_1309_2",
+          "sentence": "The research stopped when the funding ran out.",
+          "target": "funding",
+          "ipa": "/ˈfʌn.dɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfʌn.dɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_dream_v_785",
+  "text": "dream",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "dreams",
+    "dreamed",
+    "dreaming"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_dream_v_785_1",
+      "pos": "verb",
+      "definition": "see pictures and events in your mind while you are asleep",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_dream_v_785_1",
+          "sentence": "I dreamed about my old school last night.",
+          "target": "dream",
+          "ipa": "/dɹim/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_dream_v_785_2",
+          "sentence": "She dreamed that she could fly.",
+          "target": "dream",
+          "ipa": "/dɹim/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹim/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

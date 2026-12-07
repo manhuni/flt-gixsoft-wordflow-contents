@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_underwear",
+  "text": "underwear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_underwear_1",
+      "pos": "noun",
+      "definition": "clothes that you wear next to your skin, under your other clothes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_underwear_1",
+          "sentence": "I packed clean underwear for three days.",
+          "target": "underwear",
+          "ipa": "/ˈʌn.dɚ.wɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_underwear_2",
+          "sentence": "She bought some new underwear.",
+          "target": "underwear",
+          "ipa": "/ˈʌn.dɚ.wɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈʌn.dɚ.wɛɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

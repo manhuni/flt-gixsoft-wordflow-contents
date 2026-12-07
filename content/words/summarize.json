@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_summarize",
+  "text": "summarize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "summarizes",
+    "summarized",
+    "summarizing"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_summarize_1",
+      "pos": "verb",
+      "definition": "give the main facts or ideas of something in a short form",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + wh-clause"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_summarize_1",
+          "sentence": "Can you summarize the report in a few sentences?",
+          "target": "summarize",
+          "ipa": "/ˈsʌm.əˌɹaɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_summarize_2",
+          "sentence": "At the end of the lesson, the teacher summarized the main points.",
+          "target": "summarize",
+          "ipa": "/ˈsʌm.əˌɹaɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsʌm.əˌɹaɪz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

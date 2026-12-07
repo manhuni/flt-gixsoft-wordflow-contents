@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_response",
+  "text": "response",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "responses"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_response_1",
+      "pos": "noun",
+      "definition": "something that you say or write as an answer",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_response_1",
+          "sentence": "I sent three emails but got no response.",
+          "target": "response",
+          "ipa": "/ɹɪˈspɑns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_response_2",
+          "sentence": "Her response to the question surprised everyone.",
+          "target": "response",
+          "ipa": "/ɹɪˈspɑns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈspɑns/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_trailer",
+  "text": "trailer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "trailers"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_trailer_1",
+      "pos": "noun",
+      "definition": "a vehicle without an engine that is pulled behind a car or truck and is used for carrying things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_trailer_1",
+          "sentence": "We loaded the furniture onto a trailer.",
+          "target": "trailer",
+          "ipa": "/ˈtɹɛɪ.lɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_trailer_2",
+          "sentence": "He pulled the boat to the lake on a trailer.",
+          "target": "trailer",
+          "ipa": "/ˈtɹɛɪ.lɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtɹɛɪ.lɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

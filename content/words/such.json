@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_such",
+  "text": "such",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_such_1",
+      "pos": "determiner",
+      "definition": "used before a noun, with **a** or **an** before a singular countable noun, to point to the kind or degree just mentioned or clearly understood",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_such_1",
+          "sentence": "I've never seen such a mess.",
+          "target": "such",
+          "ipa": "/sʌtʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_such_2",
+          "sentence": "It was such a beautiful day that we went for a walk.",
+          "target": "such",
+          "ipa": "/sʌtʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sʌtʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

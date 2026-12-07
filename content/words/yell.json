@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_yell",
+  "text": "yell",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "yells",
+    "yelled",
+    "yelling"
+  ],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_yell_1",
+      "pos": "verb",
+      "definition": "shout very loudly, often because you are angry, excited, frightened, or in pain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + adverb or preposition",
+          "verb + direct speech",
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_yell_1",
+          "sentence": "The fans yelled and cheered when she scored.",
+          "target": "yell",
+          "ipa": "/jɛl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_yell_2",
+          "sentence": "\"Look out!\" she yelled.",
+          "target": "yell",
+          "ipa": "/jɛl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/jɛl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos3_strange",
+  "text": "strange",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "stranger",
+    "strangest"
+  ],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_strange_1",
+      "pos": "adjective",
+      "definition": "unusual or surprising, and sometimes hard to understand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_strange_1",
+          "sentence": "I heard a strange noise in the kitchen.",
+          "target": "strange",
+          "ipa": "/stɹɛɪndʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_strange_2",
+          "sentence": "It's strange that she hasn't called.",
+          "target": "strange",
+          "ipa": "/stɹɛɪndʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/stɹɛɪndʒ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

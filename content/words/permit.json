@@ -1,0 +1,60 @@
+{
+  "id": "lx_argos3_permit",
+  "text": "permit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "permits",
+    "permitted",
+    "permitting"
+  ],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_permit_1",
+      "pos": "verb",
+      "definition": "allow someone to do something, or allow something to happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object + to-infinitive",
+          "verb + object",
+          "usually passive",
+          "verb + -ing form"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_permit_1",
+          "sentence": "Smoking is not permitted anywhere in the building.",
+          "target": "permit",
+          "ipa": "/pɚˈmɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_permit_2",
+          "sentence": "The school permits students to use their phones at lunchtime.",
+          "target": "permit",
+          "ipa": "/pɚˈmɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɚˈmɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

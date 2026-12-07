@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_spray",
+  "text": "spray",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sprays"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_spray_1",
+      "pos": "noun",
+      "definition": "a liquid kept under pressure in a container and forced out in very small drops when you press a button",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_spray_1",
+          "sentence": "She bought a can of hair spray.",
+          "target": "spray",
+          "ipa": "/spɹɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_spray_2",
+          "sentence": "Use an insect spray before you go into the woods.",
+          "target": "spray",
+          "ipa": "/spɹɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/spɹɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

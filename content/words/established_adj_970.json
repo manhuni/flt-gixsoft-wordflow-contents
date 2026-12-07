@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_established_adj_970",
+  "text": "established",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_established_adj_970_1",
+      "pos": "adjective",
+      "definition": "having existed for a long time and accepted by most people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_established_adj_970_1",
+          "sentence": "It's an established custom to bring a small gift when you visit someone's home.",
+          "target": "established",
+          "ipa": "/ɪˈstæb.lɪʃt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_established_adj_970_2",
+          "sentence": "Shaking hands is an established way of greeting people in many places.",
+          "target": "established",
+          "ipa": "/ɪˈstæb.lɪʃt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈstæb.lɪʃt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

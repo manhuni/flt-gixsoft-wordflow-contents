@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_bench_v_251",
+  "text": "bench",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "benches",
+    "benched",
+    "benching"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_bench_v_251_1",
+      "pos": "verb",
+      "definition": "keep a player out of a game, so that they sit and watch",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_bench_v_251_1",
+          "sentence": "The coach benched him for missing practice.",
+          "target": "bench",
+          "ipa": "/bɛntʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_bench_v_251_2",
+          "sentence": "She was benched for the second half.",
+          "target": "bench",
+          "ipa": "/bɛntʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛntʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

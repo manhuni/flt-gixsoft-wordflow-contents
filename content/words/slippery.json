@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos3_slippery",
+  "text": "slippery",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "slipperier",
+    "slipperiest"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_slippery_1",
+      "pos": "adjective",
+      "definition": "smooth, wet, or covered with oil, so that it is difficult to stand on or to hold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_slippery_1",
+          "sentence": "Be careful, the floor is slippery.",
+          "target": "slippery",
+          "ipa": "/ˈslɪp.ɚ.i/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_slippery_2",
+          "sentence": "The roads were slippery after the snow.",
+          "target": "slippery",
+          "ipa": "/ˈslɪp.ɚ.i/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈslɪp.ɚ.i/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

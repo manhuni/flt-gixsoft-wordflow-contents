@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_saying",
+  "text": "saying",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sayings"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_saying_1",
+      "pos": "noun",
+      "definition": "a short, well-known sentence that gives advice or says something that many people believe is true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_saying_1",
+          "sentence": "My grandmother had a saying for every situation.",
+          "target": "saying",
+          "ipa": "/ˈsɛɪ.ɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_saying_2",
+          "sentence": "There's an old saying that you can't judge a book by its cover.",
+          "target": "saying",
+          "ipa": "/ˈsɛɪ.ɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛɪ.ɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

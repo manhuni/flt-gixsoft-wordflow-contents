@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos4_clumsy_adj_463",
+  "text": "clumsy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "clumsier",
+    "clumsiest"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_clumsy_adj_463_1",
+      "pos": "adjective",
+      "definition": "moving in an awkward way, so that you often drop things, knock things over, or hurt yourself",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_clumsy_adj_463_1",
+          "sentence": "I'm so clumsy; I've broken another glass.",
+          "target": "clumsy",
+          "ipa": "/ˈklʌm.zi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_clumsy_adj_463_2",
+          "sentence": "The puppy was big and clumsy and kept falling over.",
+          "target": "clumsy",
+          "ipa": "/ˈklʌm.zi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklʌm.zi/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pronunciation",
+  "text": "pronunciation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pronunciations"
+  ],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pronunciation_1",
+      "pos": "noun",
+      "definition": "the way in which a word or a language is said",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pronunciation_1",
+          "sentence": "What's the correct pronunciation of this word?",
+          "target": "pronunciation",
+          "ipa": "/pɹəˌnʌn.siˈɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pronunciation_2",
+          "sentence": "Her English pronunciation is very clear.",
+          "target": "pronunciation",
+          "ipa": "/pɹəˌnʌn.siˈɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹəˌnʌn.siˈɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

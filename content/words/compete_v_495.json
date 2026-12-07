@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_compete_v_495",
+  "text": "compete",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "competes",
+    "competed",
+    "competing"
+  ],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_compete_v_495_1",
+      "pos": "verb",
+      "definition": "try to be more successful than other people or groups, or try to get something that others also want",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_compete_v_495_1",
+          "sentence": "Small shops can't compete with large supermarkets.",
+          "target": "compete",
+          "ipa": "/kəmˈpit/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_compete_v_495_2",
+          "sentence": "Hundreds of people are competing for the same job.",
+          "target": "Hundreds",
+          "ipa": "/kəmˈpit/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpit/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

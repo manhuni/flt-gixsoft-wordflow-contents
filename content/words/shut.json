@@ -1,0 +1,56 @@
+{
+  "id": "lx_argos3_shut",
+  "text": "shut",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "shuts",
+    "shutting"
+  ],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_shut_1",
+      "pos": "verb",
+      "definition": "close something, or become closed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_shut_1",
+          "sentence": "Shut the door, please. It's cold.",
+          "target": "Shut",
+          "ipa": "/ʃʌt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_shut_2",
+          "sentence": "She shut her eyes and tried to sleep.",
+          "target": "shut",
+          "ipa": "/ʃʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃʌt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

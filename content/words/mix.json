@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_mix",
+  "text": "mix",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "mixes"
+  ],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_mix_1",
+      "pos": "noun",
+      "definition": "a combination of different things or people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "usually singular"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_mix_1",
+          "sentence": "The town has an interesting mix of old and new buildings.",
+          "target": "mix",
+          "ipa": "/mɪks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_mix_2",
+          "sentence": "The class is a good mix of beginners and more advanced students.",
+          "target": "mix",
+          "ipa": "/mɪks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/mɪks/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

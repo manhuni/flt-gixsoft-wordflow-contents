@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_panic",
+  "text": "panic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "panics"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_panic_1",
+      "pos": "noun",
+      "definition": "a sudden strong feeling of fear or worry that stops you from thinking clearly or acting sensibly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable",
+        "codes": [
+          "usually singular"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_panic_1",
+          "sentence": "She felt a moment of panic when she couldn't find her son.",
+          "target": "panic",
+          "ipa": "/ˈpæn.ɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_panic_2",
+          "sentence": "People ran out of the building in panic.",
+          "target": "panic",
+          "ipa": "/ˈpæn.ɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpæn.ɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

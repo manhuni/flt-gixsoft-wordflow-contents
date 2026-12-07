@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_spring",
+  "text": "spring",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "springs"
+  ],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_spring_1",
+      "pos": "noun",
+      "definition": "the season of the year between winter and summer, when plants begin to grow",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_spring_1",
+          "sentence": "Spring is my favorite season.",
+          "target": "Spring",
+          "ipa": "/spɹɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_spring_2",
+          "sentence": "The garden looks beautiful in the spring.",
+          "target": "spring",
+          "ipa": "/spɹɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/spɹɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

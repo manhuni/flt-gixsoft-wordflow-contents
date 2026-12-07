@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_prepare",
+  "text": "prepare",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "prepares",
+    "prepared",
+    "preparing"
+  ],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_prepare_1",
+      "pos": "verb",
+      "definition": "make yourself ready for something that will happen soon",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + preposition + object",
+          "verb + to-infinitive",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_prepare_1",
+          "sentence": "We spent the whole week preparing for the exam.",
+          "target": "We",
+          "ipa": "/pɹɪˈpɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_prepare_2",
+          "sentence": "The team is preparing to leave early tomorrow morning.",
+          "target": "The",
+          "ipa": "/pɹɪˈpɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɹɪˈpɛɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

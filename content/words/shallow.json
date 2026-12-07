@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos3_shallow",
+  "text": "shallow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "shallower",
+    "shallowest"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_shallow_1",
+      "pos": "adjective",
+      "definition": "having only a short distance from the top or the surface to the bottom",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_shallow_1",
+          "sentence": "The children played in the shallow end of the pool.",
+          "target": "shallow",
+          "ipa": "/ˈʃæl.oʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_shallow_2",
+          "sentence": "The river is shallow enough to walk across.",
+          "target": "shallow",
+          "ipa": "/ˈʃæl.oʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈʃæl.oʊ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

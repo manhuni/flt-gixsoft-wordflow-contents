@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_series",
+  "text": "series",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_series_1",
+      "pos": "noun",
+      "definition": "a number of events or things of a similar kind that happen or come one after another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "singular or plural verb"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_series_1",
+          "sentence": "There has been a series of accidents on this road.",
+          "target": "series",
+          "ipa": "/ˈsɪɹ.iz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_series_2",
+          "sentence": "The police asked her a series of questions.",
+          "target": "series",
+          "ipa": "/ˈsɪɹ.iz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪɹ.iz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

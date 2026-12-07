@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_firefighter_n_1166",
+  "text": "firefighter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "firefighters"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_firefighter_n_1166_1",
+      "pos": "noun",
+      "definition": "a person whose job is to stop fires and to save people from them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_firefighter_n_1166_1",
+          "sentence": "Firefighters fought the fire for six hours.",
+          "target": "Firefighters",
+          "ipa": "/ˈfaɪ.ɚˌfaɪ.tɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_firefighter_n_1166_2",
+          "sentence": "My sister trained as a firefighter after college.",
+          "target": "firefighter",
+          "ipa": "/ˈfaɪ.ɚˌfaɪ.tɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.ɚˌfaɪ.tɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

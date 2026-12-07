@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_stomach",
+  "text": "stomach",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "stomachs"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stomach_1",
+      "pos": "noun",
+      "definition": "the organ inside your body where food goes after you swallow it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stomach_1",
+          "sentence": "My stomach hurts.",
+          "target": "stomach",
+          "ipa": "/ˈstʌm.ək/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stomach_2",
+          "sentence": "Don't take this medicine on an empty stomach.",
+          "target": "stomach",
+          "ipa": "/ˈstʌm.ək/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈstʌm.ək/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_fantastic_adj_1097",
+  "text": "fantastic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fantastic_adj_1097_1",
+      "pos": "adjective",
+      "definition": "extremely good; very pleasing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fantastic_adj_1097_1",
+          "sentence": "We had a fantastic time at the beach.",
+          "target": "fantastic",
+          "ipa": "/fænˈtæs.tɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fantastic_adj_1097_2",
+          "sentence": "You look fantastic in that dress!",
+          "target": "fantastic",
+          "ipa": "/fænˈtæs.tɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fænˈtæs.tɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

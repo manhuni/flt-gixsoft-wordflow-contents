@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_witness",
+  "text": "witness",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "witnesses"
+  ],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_witness_1",
+      "pos": "noun",
+      "definition": "a person who sees something happen, especially a crime or an accident",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_witness_1",
+          "sentence": "Police are looking for witnesses to the accident.",
+          "target": "witness",
+          "ipa": "/ˈwɪt.nəs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_witness_2",
+          "sentence": "There were no witnesses, so it was his word against hers.",
+          "target": "witness",
+          "ipa": "/ˈwɪt.nəs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwɪt.nəs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

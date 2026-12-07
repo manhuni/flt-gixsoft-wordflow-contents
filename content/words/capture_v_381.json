@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_capture_v_381",
+  "text": "capture",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "captures",
+    "captured",
+    "capturing"
+  ],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_capture_v_381_1",
+      "pos": "verb",
+      "definition": "catch a person or an animal and keep them so that they cannot escape",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_capture_v_381_1",
+          "sentence": "The soldier was captured and kept as a prisoner for two years.",
+          "target": "capture",
+          "ipa": "/ˈkæp.tʃɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_capture_v_381_2",
+          "sentence": "The police captured the man after a long chase.",
+          "target": "capture",
+          "ipa": "/ˈkæp.tʃɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæp.tʃɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

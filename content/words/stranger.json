@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_stranger",
+  "text": "stranger",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "strangers"
+  ],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stranger_1",
+      "pos": "noun",
+      "definition": "a person you do not know",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stranger_1",
+          "sentence": "Children are taught not to talk to strangers.",
+          "target": "stranger",
+          "ipa": "/ˈstɹɛɪn.dʒɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stranger_2",
+          "sentence": "A complete stranger helped me carry my bags.",
+          "target": "stranger",
+          "ipa": "/ˈstɹɛɪn.dʒɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈstɹɛɪn.dʒɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

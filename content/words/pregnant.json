@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pregnant",
+  "text": "pregnant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pregnant_1",
+      "pos": "adjective",
+      "definition": "having a baby growing inside the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pregnant_1",
+          "sentence": "She's pregnant with her second child.",
+          "target": "pregnant",
+          "ipa": "/ˈpɹɛɡ.nənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pregnant_2",
+          "sentence": "My sister is six months pregnant.",
+          "target": "pregnant",
+          "ipa": "/ˈpɹɛɡ.nənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɹɛɡ.nənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

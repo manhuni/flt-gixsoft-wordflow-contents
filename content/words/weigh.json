@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_weigh",
+  "text": "weigh",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "weighs",
+    "weighed",
+    "weighing"
+  ],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_weigh_1",
+      "pos": "verb",
+      "definition": "be a particular weight",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "linking",
+        "patterns": [
+          "verb + noun complement",
+          "not used in continuous tenses"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_weigh_1",
+          "sentence": "The box weighs about five kilos.",
+          "target": "weigh",
+          "ipa": "/wɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_weigh_2",
+          "sentence": "How much do you weigh?",
+          "target": "weigh",
+          "ipa": "/wɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_cross_n_585",
+  "text": "cross",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "crosses"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cross_n_585_1",
+      "pos": "noun",
+      "definition": "a mark made of two short lines that go across each other, like × or +",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cross_n_585_1",
+          "sentence": "Put a cross in the box next to the right answer.",
+          "target": "cross",
+          "ipa": "/kɹɔs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cross_n_585_2",
+          "sentence": "She marked the place on the map with a cross.",
+          "target": "cross",
+          "ipa": "/kɹɔs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹɔs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

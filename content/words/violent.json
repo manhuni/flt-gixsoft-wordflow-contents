@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_violent",
+  "text": "violent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_violent_1",
+      "pos": "adjective",
+      "definition": "using force to hurt or kill people, or likely to do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_violent_1",
+          "sentence": "He became violent when he was angry.",
+          "target": "violent",
+          "ipa": "/ˈvaɪ.ə.lənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_violent_2",
+          "sentence": "The police arrested a man for a violent attack.",
+          "target": "violent",
+          "ipa": "/ˈvaɪ.ə.lənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈvaɪ.ə.lənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

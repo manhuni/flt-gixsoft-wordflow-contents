@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_faucet_n_1114",
+  "text": "faucet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "faucets"
+  ],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_faucet_n_1114_1",
+      "pos": "noun",
+      "definition": "a device that you turn to start or stop the flow of water from a pipe, for example over a sink",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_faucet_n_1114_1",
+          "sentence": "Turn off the faucet while you brush your teeth.",
+          "target": "faucet",
+          "ipa": "/ˈfɔ.sɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_faucet_n_1114_2",
+          "sentence": "The kitchen faucet is dripping again.",
+          "target": "faucet",
+          "ipa": "/ˈfɔ.sɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔ.sɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

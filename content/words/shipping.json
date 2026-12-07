@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_shipping",
+  "text": "shipping",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_shipping_1",
+      "pos": "noun",
+      "definition": "the business or activity of sending goods from one place to another, by road, rail, air, or sea",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_shipping_1",
+          "sentence": "The company handles shipping for many online stores.",
+          "target": "shipping",
+          "ipa": "/ˈʃɪp.ɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_shipping_2",
+          "sentence": "Please allow five days for shipping.",
+          "target": "shipping",
+          "ipa": "/ˈʃɪp.ɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈʃɪp.ɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

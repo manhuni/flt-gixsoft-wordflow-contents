@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reduction",
+  "text": "reduction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "reductions"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reduction_1",
+      "pos": "noun",
+      "definition": "a fall in the size, amount, number, or price of something, or the process of making it smaller",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reduction_1",
+          "sentence": "There has been a big reduction in the number of accidents.",
+          "target": "reduction",
+          "ipa": "/ɹɪˈdʌk.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reduction_2",
+          "sentence": "The new rules led to a reduction in crime.",
+          "target": "reduction",
+          "ipa": "/ɹɪˈdʌk.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈdʌk.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

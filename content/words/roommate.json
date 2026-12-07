@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_roommate",
+  "text": "roommate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "roommates"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_roommate_1",
+      "pos": "noun",
+      "definition": "a person who shares a bedroom with another person, for example at college",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_roommate_1",
+          "sentence": "My roommate and I share a small room in the college dorm.",
+          "target": "roommate",
+          "ipa": "/ˈɹum.mɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_roommate_2",
+          "sentence": "Her first-year roommate became her best friend.",
+          "target": "roommate",
+          "ipa": "/ˈɹum.mɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹum.mɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

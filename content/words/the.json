@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_the",
+  "text": "the",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_the_1",
+      "pos": "adverb",
+      "definition": "used twice, each time before a comparative, to show that two things change together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_the_1",
+          "sentence": "The more you practice, the better you get.",
+          "target": "the",
+          "ipa": "/ðə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_the_2",
+          "sentence": "The sooner we leave, the sooner we'll get there.",
+          "target": "the",
+          "ipa": "/ðə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ðə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

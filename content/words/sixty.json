@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_sixty",
+  "text": "sixty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sixty_1",
+      "pos": "noun",
+      "definition": "the number 60, six times ten",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_sixty_1",
+          "sentence": "There are sixty minutes in an hour.",
+          "target": "sixty",
+          "ipa": "/ˈsɪks.ti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sixty_2",
+          "sentence": "My uncle retired at sixty.",
+          "target": "sixty",
+          "ipa": "/ˈsɪks.ti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪks.ti/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

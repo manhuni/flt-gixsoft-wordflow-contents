@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fat_n_1112",
+  "text": "fat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fats"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fat_n_1112_1",
+      "pos": "noun",
+      "definition": "a soft white or yellow substance under the skin of people and animals, which the body uses to store energy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fat_n_1112_1",
+          "sentence": "He wants to lose some fat around his stomach.",
+          "target": "fat",
+          "ipa": "/fæt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fat_n_1112_2",
+          "sentence": "Exercise helps your body burn fat.",
+          "target": "fat",
+          "ipa": "/fæt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fæt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

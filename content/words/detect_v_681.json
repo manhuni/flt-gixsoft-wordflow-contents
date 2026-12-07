@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_detect_v_681",
+  "text": "detect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "detects",
+    "detected",
+    "detecting"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_detect_v_681_1",
+      "pos": "verb",
+      "definition": "notice something that is not easy to see, hear, smell, or feel",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_detect_v_681_1",
+          "sentence": "I detected a note of anger in her voice.",
+          "target": "detect",
+          "ipa": "/dɪˈtɛkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_detect_v_681_2",
+          "sentence": "The dog detected something under the snow.",
+          "target": "detect",
+          "ipa": "/dɪˈtɛkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈtɛkt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

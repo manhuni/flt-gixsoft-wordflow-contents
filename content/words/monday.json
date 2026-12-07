@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_monday",
+  "text": "Monday",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "Mondays"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_monday_1",
+      "pos": "noun",
+      "definition": "the day of the week after Sunday and before Tuesday, in many countries the first day of the working week",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_monday_1",
+          "sentence": "I start my new job on Monday.",
+          "target": "Monday",
+          "ipa": "/ˈmʌn.dɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_monday_2",
+          "sentence": "The library is closed on Mondays.",
+          "target": "Monday",
+          "ipa": "/ˈmʌn.dɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmʌn.dɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

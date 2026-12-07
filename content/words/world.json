@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_world",
+  "text": "world",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "worlds"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_world_1",
+      "pos": "noun",
+      "definition": "the earth and all the people, countries, and places on it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "singular only",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_world_1",
+          "sentence": "She wants to travel around the world.",
+          "target": "world",
+          "ipa": "/wɝld/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_world_2",
+          "sentence": "It's the tallest building in the world.",
+          "target": "world",
+          "ipa": "/wɝld/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɝld/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

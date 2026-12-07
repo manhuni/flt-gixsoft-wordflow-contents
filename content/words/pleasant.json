@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pleasant",
+  "text": "pleasant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pleasant_1",
+      "pos": "adjective",
+      "definition": "enjoyable, attractive, or making you feel happy and comfortable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pleasant_1",
+          "sentence": "We spent a pleasant evening with friends.",
+          "target": "pleasant",
+          "ipa": "/ˈplɛz.ənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pleasant_2",
+          "sentence": "The weather was warm and pleasant all week.",
+          "target": "pleasant",
+          "ipa": "/ˈplɛz.ənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈplɛz.ənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

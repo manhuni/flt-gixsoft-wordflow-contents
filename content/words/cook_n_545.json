@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_cook_n_545",
+  "text": "cook",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "cooks"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cook_n_545_1",
+      "pos": "noun",
+      "definition": "a person who makes meals, either as a job or at home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cook_n_545_1",
+          "sentence": "She's a very good cook.",
+          "target": "cook",
+          "ipa": "/kʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cook_n_545_2",
+          "sentence": "He works as a cook in a hospital kitchen.",
+          "target": "cook",
+          "ipa": "/kʊk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʊk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

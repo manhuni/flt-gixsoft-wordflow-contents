@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_oppose",
+  "text": "oppose",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "opposes",
+    "opposed",
+    "opposing"
+  ],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_oppose_1",
+      "pos": "verb",
+      "definition": "disagree strongly with a plan, an idea, or an action, and try to stop it or change it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + -ing form"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_oppose_1",
+          "sentence": "Many people in the town oppose the new road.",
+          "target": "oppose",
+          "ipa": "/əˈpoʊz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_oppose_2",
+          "sentence": "She opposed the plan from the start.",
+          "target": "oppose",
+          "ipa": "/əˈpoʊz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpoʊz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

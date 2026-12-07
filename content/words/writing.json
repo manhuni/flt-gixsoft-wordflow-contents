@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_writing",
+  "text": "writing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "writings"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_writing_1",
+      "pos": "noun",
+      "definition": "the activity of putting words on paper or a screen, or the skill of doing this well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_writing_1",
+          "sentence": "She teaches creative writing.",
+          "target": "writing",
+          "ipa": "/ˈɹaɪ.tɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_writing_2",
+          "sentence": "Reading and writing are basic skills.",
+          "target": "writing",
+          "ipa": "/ˈɹaɪ.tɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹaɪ.tɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

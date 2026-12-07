@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_brand_new_adj_323",
+  "text": "brand-new",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_brand_new_adj_323_1",
+      "pos": "adjective",
+      "definition": "completely new, and not used or seen before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_brand_new_adj_323_1",
+          "sentence": "He just bought a brand-new car.",
+          "target": "brand-new",
+          "ipa": "/ˌbɹændˈnu/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_brand_new_adj_323_2",
+          "sentence": "The shoes are still in the box; they're **brand new**.",
+          "target": "brand",
+          "ipa": "/ˌbɹændˈnu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌbɹændˈnu/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

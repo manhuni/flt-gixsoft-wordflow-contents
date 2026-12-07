@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_debate_v_631",
+  "text": "debate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "debates",
+    "debated",
+    "debating"
+  ],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_debate_v_631_1",
+      "pos": "verb",
+      "definition": "discuss a subject in a formal way, with people giving different opinions, often before a decision or a vote",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_debate_v_631_1",
+          "sentence": "The committee debated the plan for three hours.",
+          "target": "debate",
+          "ipa": "/dɪˈbɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_debate_v_631_2",
+          "sentence": "Teachers are still debating whether to change the rules.",
+          "target": "Teachers",
+          "ipa": "/dɪˈbɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈbɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

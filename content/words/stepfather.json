@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_stepfather",
+  "text": "stepfather",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "stepfathers"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stepfather_1",
+      "pos": "noun",
+      "definition": "a man who is married to your mother but who is not your father",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stepfather_1",
+          "sentence": "Yuki was raised by her mother and stepfather.",
+          "target": "stepfather",
+          "ipa": "/ˈstɛp.fɑ.ðɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stepfather_2",
+          "sentence": "My stepfather taught me how to fix cars.",
+          "target": "stepfather",
+          "ipa": "/ˈstɛp.fɑ.ðɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈstɛp.fɑ.ðɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

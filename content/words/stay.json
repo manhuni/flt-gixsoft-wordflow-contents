@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_stay",
+  "text": "stay",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "stays"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stay_1",
+      "pos": "noun",
+      "definition": "a period of time that you spend in a place, especially as a visitor or a guest",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stay_1",
+          "sentence": "Enjoy your stay!",
+          "target": "stay",
+          "ipa": "/stɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stay_2",
+          "sentence": "We had a short stay in the city before flying home.",
+          "target": "stay",
+          "ipa": "/stɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/stɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

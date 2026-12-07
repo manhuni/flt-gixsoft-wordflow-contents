@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_teach",
+  "text": "teach",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "teaches",
+    "taught",
+    "teaching"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_teach_1",
+      "pos": "verb",
+      "definition": "give lessons in a subject at a school, a college, or another place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + two objects",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_teach_1",
+          "sentence": "She teaches math at a high school.",
+          "target": "teach",
+          "ipa": "/titʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_teach_2",
+          "sentence": "He has taught for twenty years.",
+          "target": "He",
+          "ipa": "/titʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/titʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

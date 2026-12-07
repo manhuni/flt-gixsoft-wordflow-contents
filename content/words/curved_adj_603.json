@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_curved_adj_603",
+  "text": "curved",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_curved_adj_603_1",
+      "pos": "adjective",
+      "definition": "bending smoothly, without sharp corners; not straight",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_curved_adj_603_1",
+          "sentence": "The road is curved, so drive slowly.",
+          "target": "curved",
+          "ipa": "/kɝvd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_curved_adj_603_2",
+          "sentence": "He drew a curved line on the paper.",
+          "target": "curved",
+          "ipa": "/kɝvd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɝvd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

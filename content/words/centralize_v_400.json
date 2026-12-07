@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_centralize_v_400",
+  "text": "centralize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "centralizes",
+    "centralized",
+    "centralizing"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_centralize_v_400_1",
+      "pos": "verb",
+      "definition": "put the control of something in one place or under one group, instead of sharing it among many",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_centralize_v_400_1",
+          "sentence": "The company centralized all its buying in one office.",
+          "target": "centralize",
+          "ipa": "/ˈsɛn.tɹəˌlaɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_centralize_v_400_2",
+          "sentence": "The new government wants to centralize power in the capital.",
+          "target": "centralize",
+          "ipa": "/ˈsɛn.tɹəˌlaɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛn.tɹəˌlaɪz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

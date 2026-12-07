@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_purchase",
+  "text": "purchase",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "purchases"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_purchase_1",
+      "pos": "noun",
+      "definition": "the act of buying something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_purchase_1",
+          "sentence": "Keep your receipt as proof of purchase.",
+          "target": "purchase",
+          "ipa": "/ˈpɝ.tʃəs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_purchase_2",
+          "sentence": "The purchase of the land took several months.",
+          "target": "purchase",
+          "ipa": "/ˈpɝ.tʃəs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɝ.tʃəs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

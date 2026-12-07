@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_today",
+  "text": "today",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_today_1",
+      "pos": "adverb",
+      "definition": "on this day",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_today_1",
+          "sentence": "I'm very busy today.",
+          "target": "today",
+          "ipa": "/təˈdɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_today_2",
+          "sentence": "What are you doing today?",
+          "target": "today",
+          "ipa": "/təˈdɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/təˈdɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

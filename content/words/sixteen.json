@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_sixteen",
+  "text": "sixteen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sixteen_1",
+      "pos": "noun",
+      "definition": "the number 16, one more than fifteen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_sixteen_1",
+          "sentence": "She learned to drive when she was sixteen.",
+          "target": "sixteen",
+          "ipa": "/ˌsɪksˈtin/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sixteen_2",
+          "sentence": "The recipe makes sixteen cookies.",
+          "target": "sixteen",
+          "ipa": "/ˌsɪksˈtin/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌsɪksˈtin/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

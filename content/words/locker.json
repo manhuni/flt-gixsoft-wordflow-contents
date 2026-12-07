@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_locker",
+  "text": "locker",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "lockers"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_locker_1",
+      "pos": "noun",
+      "definition": "a small cupboard that can be locked, where you keep your things at school, at work, at a sports center, or at a station",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_locker_1",
+          "sentence": "I left my books in my locker.",
+          "target": "locker",
+          "ipa": "/ˈlɑk.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_locker_2",
+          "sentence": "You can put your bag in one of the lockers by the door.",
+          "target": "locker",
+          "ipa": "/ˈlɑk.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈlɑk.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

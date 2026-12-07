@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_astonishing_adj_165",
+  "text": "astonishing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_astonishing_adj_165_1",
+      "pos": "adjective",
+      "definition": "very surprising, often in a way that impresses you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_astonishing_adj_165_1",
+          "sentence": "She has an astonishing memory for faces.",
+          "target": "astonishing",
+          "ipa": "/əˈstɑn.ɪ.ʃɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_astonishing_adj_165_2",
+          "sentence": "It's astonishing that nobody was hurt in the crash.",
+          "target": "astonishing",
+          "ipa": "/əˈstɑn.ɪ.ʃɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈstɑn.ɪ.ʃɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

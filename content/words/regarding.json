@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_regarding",
+  "text": "regarding",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_regarding_1",
+      "pos": "preposition",
+      "definition": "on the subject of someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_regarding_1",
+          "sentence": "I'm writing regarding your email of last Tuesday.",
+          "target": "regarding",
+          "ipa": "/ɹɪˈɡɑɹ.dɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_regarding_2",
+          "sentence": "We have had several questions regarding the new timetable.",
+          "target": "regarding",
+          "ipa": "/ɹɪˈɡɑɹ.dɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈɡɑɹ.dɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

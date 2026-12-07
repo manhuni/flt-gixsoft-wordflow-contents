@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pocket",
+  "text": "pocket",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pockets"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pocket_1",
+      "pos": "noun",
+      "definition": "a small bag sewn into or onto clothes, used for carrying small things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pocket_1",
+          "sentence": "He put his hands in his pockets.",
+          "target": "pocket",
+          "ipa": "/ˈpɑ.kɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pocket_2",
+          "sentence": "I found some coins in my coat pocket.",
+          "target": "pocket",
+          "ipa": "/ˈpɑ.kɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɑ.kɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

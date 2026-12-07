@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_cook_v_546",
+  "text": "cook",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "cooks",
+    "cooked",
+    "cooking"
+  ],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cook_v_546_1",
+      "pos": "verb",
+      "definition": "make food ready to eat by heating it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cook_v_546_1",
+          "sentence": "Who's cooking tonight?",
+          "target": "cook",
+          "ipa": "/kʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cook_v_546_2",
+          "sentence": "I cooked a big dinner for my parents.",
+          "target": "cook",
+          "ipa": "/kʊk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʊk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

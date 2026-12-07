@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_vision",
+  "text": "vision",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "visions"
+  ],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_vision_1",
+      "pos": "noun",
+      "definition": "the ability to see",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_vision_1",
+          "sentence": "He has poor vision in his left eye.",
+          "target": "vision",
+          "ipa": "/ˈvɪʒ.ən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_vision_2",
+          "sentence": "The disease can cause blurred vision.",
+          "target": "vision",
+          "ipa": "/ˈvɪʒ.ən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈvɪʒ.ən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

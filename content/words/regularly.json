@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_regularly",
+  "text": "regularly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_regularly_1",
+      "pos": "adverb",
+      "definition": "often, or at times that follow a fixed pattern, such as every day or every week",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_regularly_1",
+          "sentence": "She goes to the gym regularly.",
+          "target": "regularly",
+          "ipa": "/ˈɹɛɡ.jə.lɚ.li/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_regularly_2",
+          "sentence": "Take this medicine regularly, three times a day.",
+          "target": "regularly",
+          "ipa": "/ˈɹɛɡ.jə.lɚ.li/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛɡ.jə.lɚ.li/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

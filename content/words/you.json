@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_you",
+  "text": "you",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_you_1",
+      "pos": "pronoun",
+      "definition": "used by a speaker or writer to refer to the person or people being spoken or written to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_you_1",
+          "sentence": "Are you coming to the party tonight?",
+          "target": "you",
+          "ipa": "/ju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_you_2",
+          "sentence": "I saw you at the store yesterday.",
+          "target": "you",
+          "ipa": "/ju/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ju/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

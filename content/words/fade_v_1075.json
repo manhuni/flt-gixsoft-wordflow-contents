@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_fade_v_1075",
+  "text": "fade",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fades",
+    "faded",
+    "fading"
+  ],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fade_v_1075_1",
+      "pos": "verb",
+      "definition": "become paler or less bright in color, or make something do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fade_v_1075_1",
+          "sentence": "The curtains have faded in the sun.",
+          "target": "fade",
+          "ipa": "/fɛɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fade_v_1075_2",
+          "sentence": "My jeans faded after a few washes.",
+          "target": "fade",
+          "ipa": "/fɛɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

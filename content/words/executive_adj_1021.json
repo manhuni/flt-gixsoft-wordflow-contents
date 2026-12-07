@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_executive_adj_1021",
+  "text": "executive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_executive_adj_1021_1",
+      "pos": "adjective",
+      "definition": "connected with managing a business or organization and making its important decisions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_executive_adj_1021_1",
+          "sentence": "She was promoted to an executive position last year.",
+          "target": "executive",
+          "ipa": "/ɪɡˈzɛk.jə.tɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_executive_adj_1021_2",
+          "sentence": "The executive committee meets every Monday.",
+          "target": "executive",
+          "ipa": "/ɪɡˈzɛk.jə.tɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɛk.jə.tɪv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

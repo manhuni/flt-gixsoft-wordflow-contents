@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_title",
+  "text": "title",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "titles"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_title_1",
+      "pos": "noun",
+      "definition": "the name of a book, a film, a song, a painting, or another piece of work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_title_1",
+          "sentence": "What's the title of the book?",
+          "target": "title",
+          "ipa": "/ˈtaɪ.təl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_title_2",
+          "sentence": "The song's title comes from its first line.",
+          "target": "title",
+          "ipa": "/ˈtaɪ.təl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtaɪ.təl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

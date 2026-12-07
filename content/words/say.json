@@ -1,0 +1,61 @@
+{
+  "id": "lx_argos3_say",
+  "text": "say",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "says",
+    "said",
+    "saying"
+  ],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_say_1",
+      "pos": "verb",
+      "definition": "speak words, or express a thought, a feeling, or a piece of information in words",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + direct speech",
+          "verb + that-clause",
+          "verb + object",
+          "verb + object + preposition + object",
+          "verb + to-infinitive"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_say_1",
+          "sentence": "\"I'll be back soon,\" Kim said.",
+          "target": "I'll",
+          "ipa": "/sɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_say_2",
+          "sentence": "She said that she was sorry.",
+          "target": "She",
+          "ipa": "/sɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

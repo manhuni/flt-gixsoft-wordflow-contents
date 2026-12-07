@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_edition_n_857",
+  "text": "edition",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "editions"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_edition_n_857_1",
+      "pos": "noun",
+      "definition": "a particular form in which a book or similar text is published, or all the copies of it published at one time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_edition_n_857_1",
+          "sentence": "The second edition of the textbook has a new chapter.",
+          "target": "edition",
+          "ipa": "/ɪˈdɪʃ.ən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_edition_n_857_2",
+          "sentence": "I bought the paperback edition because it was cheaper.",
+          "target": "edition",
+          "ipa": "/ɪˈdɪʃ.ən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈdɪʃ.ən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

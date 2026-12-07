@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_cycle_v_606",
+  "text": "cycle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "cycles",
+    "cycled",
+    "cycling"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cycle_v_606_1",
+      "pos": "verb",
+      "definition": "ride a bicycle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cycle_v_606_1",
+          "sentence": "I cycle to work when the weather is good.",
+          "target": "cycle",
+          "ipa": "/ˈsaɪ.kəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cycle_v_606_2",
+          "sentence": "We cycled along the river for ten miles.",
+          "target": "cycle",
+          "ipa": "/ˈsaɪ.kəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsaɪ.kəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

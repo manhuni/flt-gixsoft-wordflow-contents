@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_form_v_1254",
+  "text": "form",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "forms",
+    "formed",
+    "forming"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_form_v_1254_1",
+      "pos": "verb",
+      "definition": "start a group, a business, or an organization",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_form_v_1254_1",
+          "sentence": "They formed a band when they were in high school.",
+          "target": "form",
+          "ipa": "/fɔɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_form_v_1254_2",
+          "sentence": "The two companies joined to form a new one.",
+          "target": "form",
+          "ipa": "/fɔɹm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɔɹm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

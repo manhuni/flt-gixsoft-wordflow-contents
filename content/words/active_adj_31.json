@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_active_adj_31",
+  "text": "active",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_active_adj_31_1",
+      "pos": "adjective",
+      "definition": "doing a lot of things, especially physical activities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_active_adj_31_1",
+          "sentence": "She stays active by swimming every day.",
+          "target": "active",
+          "ipa": "/ˈæk.tɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_active_adj_31_2",
+          "sentence": "An active lifestyle helps you stay healthy.",
+          "target": "active",
+          "ipa": "/ˈæk.tɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæk.tɪv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

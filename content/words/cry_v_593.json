@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_cry_v_593",
+  "text": "cry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "cries",
+    "cried",
+    "crying"
+  ],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cry_v_593_1",
+      "pos": "verb",
+      "definition": "produce tears from your eyes, usually because you are sad, hurt, or upset",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cry_v_593_1",
+          "sentence": "The baby cried all night.",
+          "target": "The",
+          "ipa": "/kɹaɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cry_v_593_2",
+          "sentence": "Sara started to cry when she read the letter.",
+          "target": "cry",
+          "ipa": "/kɹaɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹaɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

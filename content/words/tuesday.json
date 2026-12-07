@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_tuesday",
+  "text": "Tuesday",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "Tuesdays"
+  ],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_tuesday_1",
+      "pos": "noun",
+      "definition": "the day of the week after Monday and before Wednesday",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_tuesday_1",
+          "sentence": "The meeting has been moved to Tuesday.",
+          "target": "Tuesday",
+          "ipa": "/ˈtuz.dɛɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_tuesday_2",
+          "sentence": "She has piano lessons on Tuesdays.",
+          "target": "Tuesday",
+          "ipa": "/ˈtuz.dɛɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtuz.dɛɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_persuade",
+  "text": "persuade",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "persuades",
+    "persuaded",
+    "persuading"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_persuade_1",
+      "pos": "verb",
+      "definition": "make someone agree to do something by giving them good reasons",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object + to-infinitive",
+          "verb + object + preposition + object",
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_persuade_1",
+          "sentence": "I persuaded my sister to come with us.",
+          "target": "persuade",
+          "ipa": "/pɚˈswɛɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_persuade_2",
+          "sentence": "He tried to persuade her not to leave.",
+          "target": "persuade",
+          "ipa": "/pɚˈswɛɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɚˈswɛɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

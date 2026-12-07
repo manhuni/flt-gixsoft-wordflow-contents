@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_dominant_adj_750",
+  "text": "dominant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_dominant_adj_750_1",
+      "pos": "adjective",
+      "definition": "more important, strong, or noticeable than others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_dominant_adj_750_1",
+          "sentence": "Tourism is the dominant industry on the island.",
+          "target": "dominant",
+          "ipa": "/ˈdɑm.ə.nənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_dominant_adj_750_2",
+          "sentence": "Green is the dominant color in the painting.",
+          "target": "dominant",
+          "ipa": "/ˈdɑm.ə.nənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɑm.ə.nənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

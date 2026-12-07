@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_trial",
+  "text": "trial",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "trials"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_trial_1",
+      "pos": "noun",
+      "definition": "a formal process in a court of law in which a judge, and often a group of ordinary people, hear the facts and decide a case, especially whether someone is guilty of a crime",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_trial_1",
+          "sentence": "The trial lasted three weeks.",
+          "target": "trial",
+          "ipa": "/ˈtɹaɪ.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_trial_2",
+          "sentence": "He is on trial for robbery.",
+          "target": "trial",
+          "ipa": "/ˈtɹaɪ.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtɹaɪ.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

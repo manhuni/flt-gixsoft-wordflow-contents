@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_duck_v_814",
+  "text": "duck",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "ducks",
+    "ducked",
+    "ducking"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_duck_v_814_1",
+      "pos": "verb",
+      "definition": "move your head or body down quickly, to avoid being hit or seen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_duck_v_814_1",
+          "sentence": "He ducked as the ball flew toward him.",
+          "target": "duck",
+          "ipa": "/dʌk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_duck_v_814_2",
+          "sentence": "We ducked behind a wall so they wouldn't see us.",
+          "target": "duck",
+          "ipa": "/dʌk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dʌk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

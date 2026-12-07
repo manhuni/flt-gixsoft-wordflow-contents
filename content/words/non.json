@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_non",
+  "text": "non-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_non_1",
+      "pos": "noun",
+      "definition": "added to a noun or adjective to mean not, or not being or having the thing named",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_non_1",
+          "sentence": "The restaurant has a separate area for nonsmokers.",
+          "target": "The",
+          "ipa": "/nɑn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_non_2",
+          "sentence": "She mostly reads nonfiction.",
+          "target": "She",
+          "ipa": "/nɑn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nɑn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

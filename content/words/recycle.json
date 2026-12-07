@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_recycle",
+  "text": "recycle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "recycles",
+    "recycled",
+    "recycling"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_recycle_1",
+      "pos": "verb",
+      "definition": "keep used paper, glass, plastic, or metal apart from other waste, or treat it, so that it can be made into something new",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_recycle_1",
+          "sentence": "We recycle all our bottles and cans.",
+          "target": "recycle",
+          "ipa": "/ɹiˈsaɪ.kəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_recycle_2",
+          "sentence": "Does your town recycle plastic?",
+          "target": "recycle",
+          "ipa": "/ɹiˈsaɪ.kəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹiˈsaɪ.kəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

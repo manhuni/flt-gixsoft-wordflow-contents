@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_scooter",
+  "text": "scooter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "scooters"
+  ],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_scooter_1",
+      "pos": "noun",
+      "definition": "a light motorcycle with small wheels, a low seat, and a flat part in front where you rest your feet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_scooter_1",
+          "sentence": "He rides a scooter to work because it's easy to park.",
+          "target": "scooter",
+          "ipa": "/ˈsku.tɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_scooter_2",
+          "sentence": "They rented scooters to explore the island.",
+          "target": "scooter",
+          "ipa": "/ˈsku.tɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsku.tɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

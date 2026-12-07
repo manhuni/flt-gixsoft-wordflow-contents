@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_rainbow",
+  "text": "rainbow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rainbows"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rainbow_1",
+      "pos": "noun",
+      "definition": "a curved band of different colors that you sometimes see in the sky when the sun shines while it is raining",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rainbow_1",
+          "sentence": "Look, there is a rainbow over the hills!",
+          "target": "rainbow",
+          "ipa": "/ˈɹɛɪn.boʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rainbow_2",
+          "sentence": "After the storm, a bright rainbow appeared.",
+          "target": "rainbow",
+          "ipa": "/ˈɹɛɪn.boʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛɪn.boʊ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

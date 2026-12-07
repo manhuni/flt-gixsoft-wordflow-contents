@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_personal",
+  "text": "personal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_personal_1",
+      "pos": "adjective",
+      "definition": "belonging to or connected with one particular person, and not with anyone else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "attributive only",
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_personal_1",
+          "sentence": "Please take all your personal belongings with you.",
+          "target": "personal",
+          "ipa": "/ˈpɝ.sə.nəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_personal_2",
+          "sentence": "In my personal opinion, the plan won't work.",
+          "target": "personal",
+          "ipa": "/ˈpɝ.sə.nəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɝ.sə.nəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

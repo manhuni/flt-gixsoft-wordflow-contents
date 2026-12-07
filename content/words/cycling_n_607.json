@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_cycling_n_607",
+  "text": "cycling",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cycling_n_607_1",
+      "pos": "noun",
+      "definition": "the activity or sport of riding a bicycle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cycling_n_607_1",
+          "sentence": "Cycling is a cheap way to get around town.",
+          "target": "Cycling",
+          "ipa": "/ˈsaɪ.kə.lɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cycling_n_607_2",
+          "sentence": "We went cycling along the river on Sunday.",
+          "target": "cycling",
+          "ipa": "/ˈsaɪ.kə.lɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsaɪ.kə.lɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

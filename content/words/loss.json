@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_loss",
+  "text": "loss",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "losses"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_loss_1",
+      "pos": "noun",
+      "definition": "the fact of no longer having something, or of having less of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_loss_1",
+          "sentence": "Loss of sleep can make you ill.",
+          "target": "Loss",
+          "ipa": "/lɔs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_loss_2",
+          "sentence": "The factory closed with the loss of two hundred jobs.",
+          "target": "loss",
+          "ipa": "/lɔs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/lɔs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_basketball_n_223",
+  "text": "basketball",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "basketballs"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_basketball_n_223_1",
+      "pos": "noun",
+      "definition": "a game played by two teams of five players, who score points by throwing a large ball through a high open net fixed to a ring",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_basketball_n_223_1",
+          "sentence": "Do you want to play basketball after school?",
+          "target": "basketball",
+          "ipa": "/ˈbæ.skət.ˌbɔl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_basketball_n_223_2",
+          "sentence": "He has been on the basketball team for three years.",
+          "target": "basketball",
+          "ipa": "/ˈbæ.skət.ˌbɔl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæ.skət.ˌbɔl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

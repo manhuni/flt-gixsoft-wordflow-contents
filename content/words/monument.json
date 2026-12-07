@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_monument",
+  "text": "monument",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "monuments"
+  ],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_monument_1",
+      "pos": "noun",
+      "definition": "a figure of stone or metal, a large stone, or a building put up to make people remember a person or an event",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_monument_1",
+          "sentence": "The town built a monument to the soldiers who died in the war.",
+          "target": "monument",
+          "ipa": "/ˈmɑn.jə.mənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_monument_2",
+          "sentence": "We met by the monument in the middle of the square.",
+          "target": "monument",
+          "ipa": "/ˈmɑn.jə.mənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmɑn.jə.mənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

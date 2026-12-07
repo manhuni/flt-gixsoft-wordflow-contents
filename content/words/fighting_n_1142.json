@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_fighting_n_1142",
+  "text": "fighting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fighting_n_1142_1",
+      "pos": "noun",
+      "definition": "violent action in which people or groups attack each other, in a war or in the street",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fighting_n_1142_1",
+          "sentence": "Heavy fighting broke out near the border.",
+          "target": "fighting",
+          "ipa": "/ˈfaɪ.tɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fighting_n_1142_2",
+          "sentence": "There was fighting in the streets after the game.",
+          "target": "fighting",
+          "ipa": "/ˈfaɪ.tɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfaɪ.tɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

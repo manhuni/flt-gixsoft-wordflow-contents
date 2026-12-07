@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_bit_n_274",
+  "text": "bit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "bits"
+  ],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_bit_n_274_1",
+      "pos": "noun",
+      "definition": "a small piece of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_bit_n_274_1",
+          "sentence": "There were bits of paper all over the floor.",
+          "target": "bit",
+          "ipa": "/bɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_bit_n_274_2",
+          "sentence": "She cut the bread into small bits.",
+          "target": "bit",
+          "ipa": "/bɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

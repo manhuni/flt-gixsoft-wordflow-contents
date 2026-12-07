@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_discolor_v_716",
+  "text": "discolor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "discolors",
+    "discolored",
+    "discoloring"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_discolor_v_716_1",
+      "pos": "verb",
+      "definition": "change color, or make something change color, in a way that makes it look less clean, bright, or attractive",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_discolor_v_716_1",
+          "sentence": "Smoke from the fire had discolored the walls.",
+          "target": "discolor",
+          "ipa": "/dɪsˈkʌl.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_discolor_v_716_2",
+          "sentence": "The old photos have discolored with age.",
+          "target": "discolor",
+          "ipa": "/dɪsˈkʌl.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈkʌl.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

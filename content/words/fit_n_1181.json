@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fit_n_1181",
+  "text": "fit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fits"
+  ],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fit_n_1181_1",
+      "pos": "noun",
+      "definition": "the way that clothes or other things match the size and shape of someone or something, well or badly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fit_n_1181_1",
+          "sentence": "These jeans are a good fit.",
+          "target": "fit",
+          "ipa": "/fɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fit_n_1181_2",
+          "sentence": "The jacket was a perfect fit.",
+          "target": "fit",
+          "ipa": "/fɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

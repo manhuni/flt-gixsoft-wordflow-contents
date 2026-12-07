@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_earthquake_n_837",
+  "text": "earthquake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "earthquakes"
+  ],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_earthquake_n_837_1",
+      "pos": "noun",
+      "definition": "a sudden, violent shaking of the ground, caused by movements of rock deep under the surface of the earth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_earthquake_n_837_1",
+          "sentence": "We felt a small earthquake during the night.",
+          "target": "earthquake",
+          "ipa": "/ˈɝθ.kwɛɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_earthquake_n_837_2",
+          "sentence": "Many buildings were damaged in the earthquake.",
+          "target": "earthquake",
+          "ipa": "/ˈɝθ.kwɛɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɝθ.kwɛɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

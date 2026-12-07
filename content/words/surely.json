@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_surely",
+  "text": "surely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_surely_1",
+      "pos": "adverb",
+      "definition": "used to show that you think something must be true, or that you are surprised it might not be",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable",
+          "sentence adverb"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_surely_1",
+          "sentence": "Surely you don't believe that story?",
+          "target": "Surely",
+          "ipa": "/ˈʃʊɹ.li/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_surely_2",
+          "sentence": "Surely there's a better way to do this.",
+          "target": "Surely",
+          "ipa": "/ˈʃʊɹ.li/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈʃʊɹ.li/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

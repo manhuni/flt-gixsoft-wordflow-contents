@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos4_blue_adj_291",
+  "text": "blue",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "bluer",
+    "bluest"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_blue_adj_291_1",
+      "pos": "adjective",
+      "definition": "having the color of the sky on a clear day",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_blue_adj_291_1",
+          "sentence": "She has blue eyes.",
+          "target": "blue",
+          "ipa": "/blu/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_blue_adj_291_2",
+          "sentence": "He wore a blue shirt and black pants.",
+          "target": "blue",
+          "ipa": "/blu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blu/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

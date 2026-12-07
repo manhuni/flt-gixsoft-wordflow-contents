@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos4_bite_v_275",
+  "text": "bite",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "bites",
+    "bit",
+    "bitten",
+    "biting"
+  ],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_bite_v_275_1",
+      "pos": "verb",
+      "definition": "use your teeth to cut, hold, or hurt something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_bite_v_275_1",
+          "sentence": "The dog bit the mail carrier on the leg.",
+          "target": "bit",
+          "ipa": "/baɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_bite_v_275_2",
+          "sentence": "She bit a piece off the chocolate bar.",
+          "target": "bit",
+          "ipa": "/baɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/baɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

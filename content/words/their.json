@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_their",
+  "text": "their",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_their_1",
+      "pos": "determiner",
+      "definition": "belonging to or connected with the people, animals, or things already mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_their_1",
+          "sentence": "Our neighbors painted their fence last weekend.",
+          "target": "their",
+          "ipa": "/ðɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_their_2",
+          "sentence": "The students handed in their homework on time.",
+          "target": "their",
+          "ipa": "/ðɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ðɛɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

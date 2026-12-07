@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_noise",
+  "text": "noise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "noises"
+  ],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_noise_1",
+      "pos": "noun",
+      "definition": "sound that is loud or unpleasant, or that you do not want to hear",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_noise_1",
+          "sentence": "I couldn't sleep because of the noise from the street.",
+          "target": "noise",
+          "ipa": "/nɔɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_noise_2",
+          "sentence": "Please don't make so much noise. The baby is asleep.",
+          "target": "noise",
+          "ipa": "/nɔɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/nɔɪz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

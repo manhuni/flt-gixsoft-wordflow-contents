@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_wrongly",
+  "text": "wrongly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_wrongly_1",
+      "pos": "adverb",
+      "definition": "in a way that is not correct, or because of a mistaken belief",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_wrongly_1",
+          "sentence": "My name was spelled wrongly on the list.",
+          "target": "wrongly",
+          "ipa": "/ˈɹɔŋ.li/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_wrongly_2",
+          "sentence": "The letter was wrongly addressed, so it came back.",
+          "target": "wrongly",
+          "ipa": "/ˈɹɔŋ.li/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɔŋ.li/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos4_bright_adj_334",
+  "text": "bright",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "brighter",
+    "brightest"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_bright_adj_334_1",
+      "pos": "adjective",
+      "definition": "giving out or full of a lot of light",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_bright_adj_334_1",
+          "sentence": "The sun was very bright this morning.",
+          "target": "bright",
+          "ipa": "/bɹaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_bright_adj_334_2",
+          "sentence": "The kitchen is bright and warm.",
+          "target": "bright",
+          "ipa": "/bɹaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹaɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

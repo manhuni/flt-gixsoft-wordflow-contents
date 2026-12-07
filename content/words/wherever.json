@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_wherever",
+  "text": "wherever",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_wherever_1",
+      "pos": "conjunction",
+      "definition": "in or to any place where, or in or to every place where",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_wherever_1",
+          "sentence": "Sit wherever you like.",
+          "target": "wherever",
+          "ipa": "/wɛɹˈɛv.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_wherever_2",
+          "sentence": "I'll follow you wherever you go.",
+          "target": "wherever",
+          "ipa": "/wɛɹˈɛv.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɛɹˈɛv.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

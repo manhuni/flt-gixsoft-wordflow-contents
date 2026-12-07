@@ -366,5 +366,9 @@
   {
     "id": "topic_field_40_geography_world_cultures",
     "name": "Geography, Countries and World Cultures"
+  },
+  {
+    "id": "topic_weather",
+    "name": "Weather"
   }
 ]

@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_smash",
+  "text": "smash",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "smashes",
+    "smashed",
+    "smashing"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_smash_1",
+      "pos": "verb",
+      "definition": "break something into many pieces with force and noise, or break in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_smash_1",
+          "sentence": "Someone smashed the window and climbed in.",
+          "target": "smash",
+          "ipa": "/smæʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_smash_2",
+          "sentence": "The plate fell to the floor and smashed.",
+          "target": "smash",
+          "ipa": "/smæʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/smæʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lx_argos3_see",
+  "text": "see",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sees",
+    "saw",
+    "seen",
+    "seeing"
+  ],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_see_1",
+      "pos": "verb",
+      "definition": "notice or become aware of someone or something by using your eyes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + bare infinitive",
+          "verb + object + -ing form",
+          "verb + wh-clause",
+          "not used in continuous tenses"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_see_1",
+          "sentence": "I can't see anything in this fog.",
+          "target": "see",
+          "ipa": "/si/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_see_2",
+          "sentence": "From the top of the hill you can see the whole town.",
+          "target": "see",
+          "ipa": "/si/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/si/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

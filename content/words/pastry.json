@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pastry",
+  "text": "pastry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pastries"
+  ],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pastry_1",
+      "pos": "noun",
+      "definition": "a mixture of flour, fat, and water that is rolled flat and baked, used to cover or hold other foods",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pastry_1",
+          "sentence": "Roll the pastry out on a floured table.",
+          "target": "pastry",
+          "ipa": "/ˈpɛɪ.stɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pastry_2",
+          "sentence": "The pie had thin, crisp pastry on top.",
+          "target": "pastry",
+          "ipa": "/ˈpɛɪ.stɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɛɪ.stɹi/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

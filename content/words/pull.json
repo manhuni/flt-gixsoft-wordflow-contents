@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pull",
+  "text": "pull",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pulls"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pull_1",
+      "pos": "noun",
+      "definition": "a movement in which you hold something and move it toward you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pull_1",
+          "sentence": "Give the door a hard pull; it sometimes sticks.",
+          "target": "pull",
+          "ipa": "/pʊl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pull_2",
+          "sentence": "With one pull, he got the cork out of the bottle.",
+          "target": "pull",
+          "ipa": "/pʊl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pʊl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

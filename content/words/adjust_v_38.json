@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_adjust_v_38",
+  "text": "adjust",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "adjusts",
+    "adjusted",
+    "adjusting"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_adjust_v_38_1",
+      "pos": "verb",
+      "definition": "change something a little so that it works better, fits better, or is more correct",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_adjust_v_38_1",
+          "sentence": "You can adjust the height of the chair.",
+          "target": "adjust",
+          "ipa": "/əˈdʒʌst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_adjust_v_38_2",
+          "sentence": "I adjusted the mirror before I drove off.",
+          "target": "adjust",
+          "ipa": "/əˈdʒʌst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈdʒʌst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

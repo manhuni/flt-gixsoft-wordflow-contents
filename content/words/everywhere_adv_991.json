@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_everywhere_adv_991",
+  "text": "everywhere",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_everywhere_adv_991_1",
+      "pos": "adverb",
+      "definition": "in, at, or to every place, or in a lot of places",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_everywhere_adv_991_1",
+          "sentence": "I've looked everywhere for my keys.",
+          "target": "everywhere",
+          "ipa": "/ˈɛv.ɹi.wɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_everywhere_adv_991_2",
+          "sentence": "There were flowers everywhere.",
+          "target": "everywhere",
+          "ipa": "/ˈɛv.ɹi.wɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛv.ɹi.wɛɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

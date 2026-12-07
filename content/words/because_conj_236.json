@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_because_conj_236",
+  "text": "because",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_because_conj_236_1",
+      "pos": "conj",
+      "definition": "for the reason that",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_because_conj_236_1",
+          "sentence": "We stayed inside because it was raining.",
+          "target": "because",
+          "ipa": "/bɪˈkɔz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_because_conj_236_2",
+          "sentence": "Because the bus was late, Sara missed the start of the movie.",
+          "target": "Because",
+          "ipa": "/bɪˈkɔz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈkɔz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

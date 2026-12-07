@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_busy_v_357",
+  "text": "busy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "busies",
+    "busied",
+    "busying"
+  ],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_busy_v_357_1",
+      "pos": "verb",
+      "definition": "fill your time by doing something, often so that you do not have to think about something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_busy_v_357_1",
+          "sentence": "While she waited for the news, she busied herself in the kitchen.",
+          "target": "While",
+          "ipa": "/ˈbɪz.i/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_busy_v_357_2",
+          "sentence": "He busied himself with the dishes so he wouldn't have to talk.",
+          "target": "He",
+          "ipa": "/ˈbɪz.i/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɪz.i/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

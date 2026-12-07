@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reading",
+  "text": "reading",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "readings"
+  ],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reading_1",
+      "pos": "noun",
+      "definition": "the activity of looking at written words and understanding them, in books, newspapers, websites, and so on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reading_1",
+          "sentence": "I love reading.",
+          "target": "reading",
+          "ipa": "/ˈɹi.dɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reading_2",
+          "sentence": "She does a lot of reading on the train.",
+          "target": "reading",
+          "ipa": "/ˈɹi.dɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹi.dɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

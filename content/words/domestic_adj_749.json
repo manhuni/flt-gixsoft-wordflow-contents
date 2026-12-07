@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_domestic_adj_749",
+  "text": "domestic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_domestic_adj_749_1",
+      "pos": "adjective",
+      "definition": "happening or produced inside one country, not between countries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_domestic_adj_749_1",
+          "sentence": "Domestic flights leave from the other terminal.",
+          "target": "Domestic",
+          "ipa": "/dəˈmɛs.tɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_domestic_adj_749_2",
+          "sentence": "The government wants to support domestic industry.",
+          "target": "domestic",
+          "ipa": "/dəˈmɛs.tɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəˈmɛs.tɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

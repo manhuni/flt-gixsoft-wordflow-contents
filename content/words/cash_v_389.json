@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_cash_v_389",
+  "text": "cash",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "cashes",
+    "cashed",
+    "cashing"
+  ],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cash_v_389_1",
+      "pos": "verb",
+      "definition": "exchange a check or another written order to pay for money in the form of coins and paper money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cash_v_389_1",
+          "sentence": "I need to cash this check at the bank.",
+          "target": "cash",
+          "ipa": "/kæʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cash_v_389_2",
+          "sentence": "Can I cash a check here?",
+          "target": "cash",
+          "ipa": "/kæʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

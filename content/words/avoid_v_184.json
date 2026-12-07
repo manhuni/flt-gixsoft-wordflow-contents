@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_avoid_v_184",
+  "text": "avoid",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "avoids",
+    "avoided",
+    "avoiding"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_avoid_v_184_1",
+      "pos": "verb",
+      "definition": "stop something bad from happening, or manage not to be affected by it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_avoid_v_184_1",
+          "sentence": "Drive slowly to avoid accidents.",
+          "target": "avoid",
+          "ipa": "/əˈvɔɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_avoid_v_184_2",
+          "sentence": "How can we avoid the same problem next time?",
+          "target": "avoid",
+          "ipa": "/əˈvɔɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈvɔɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

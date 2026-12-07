@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_whatever",
+  "text": "whatever",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_whatever_1",
+      "pos": "determiner",
+      "definition": "used before a noun to mean any at all, with no limit or condition on which one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_whatever_1",
+          "sentence": "Wear whatever shoes are most comfortable.",
+          "target": "whatever",
+          "ipa": "/wʌtˈɛv.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_whatever_2",
+          "sentence": "We'll deal with whatever problems come up.",
+          "target": "whatever",
+          "ipa": "/wʌtˈɛv.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wʌtˈɛv.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

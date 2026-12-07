@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_punish",
+  "text": "punish",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "punishes",
+    "punished",
+    "punishing"
+  ],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_punish_1",
+      "pos": "verb",
+      "definition": "make someone suffer because they have done something wrong or broken a law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_punish_1",
+          "sentence": "The children were punished for lying.",
+          "target": "punish",
+          "ipa": "/ˈpʌn.ɪʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_punish_2",
+          "sentence": "People who break the law should be punished.",
+          "target": "punish",
+          "ipa": "/ˈpʌn.ɪʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpʌn.ɪʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

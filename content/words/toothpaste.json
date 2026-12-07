@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_toothpaste",
+  "text": "toothpaste",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_toothpaste_1",
+      "pos": "noun",
+      "definition": "a thick, soft substance that you put on a toothbrush to clean your teeth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_toothpaste_1",
+          "sentence": "We've run out of toothpaste.",
+          "target": "toothpaste",
+          "ipa": "/ˈtuθ.pɛɪst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_toothpaste_2",
+          "sentence": "Squeeze a little toothpaste onto the brush.",
+          "target": "toothpaste",
+          "ipa": "/ˈtuθ.pɛɪst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtuθ.pɛɪst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

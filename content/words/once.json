@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_once",
+  "text": "once",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_once_1",
+      "pos": "adverb",
+      "definition": "a single time, or one time in each day, week, or other period",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_once_1",
+          "sentence": "I've only been there once.",
+          "target": "once",
+          "ipa": "/wʌns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_once_2",
+          "sentence": "She calls her mother once a week.",
+          "target": "once",
+          "ipa": "/wʌns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wʌns/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

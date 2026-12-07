@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_devise_v_688",
+  "text": "devise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "devises",
+    "devised",
+    "devising"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_devise_v_688_1",
+      "pos": "verb",
+      "definition": "plan or invent a new way of doing something, using careful thought",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_devise_v_688_1",
+          "sentence": "We need to devise a new system for paying staff.",
+          "target": "devise",
+          "ipa": "/dɪˈvaɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_devise_v_688_2",
+          "sentence": "She devised a clever plan to raise money for the school.",
+          "target": "devise",
+          "ipa": "/dɪˈvaɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvaɪz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_collaborate_v_472",
+  "text": "collaborate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "collaborates",
+    "collaborated",
+    "collaborating"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_collaborate_v_472_1",
+      "pos": "verb",
+      "definition": "work with another person or group to make or produce something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_collaborate_v_472_1",
+          "sentence": "The two companies collaborated on the new design.",
+          "target": "collaborate",
+          "ipa": "/kəˈlæb.əˌɹɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_collaborate_v_472_2",
+          "sentence": "She has collaborated with several well-known musicians.",
+          "target": "collaborate",
+          "ipa": "/kəˈlæb.əˌɹɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈlæb.əˌɹɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

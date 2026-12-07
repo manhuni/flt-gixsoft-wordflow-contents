@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_s",
+  "text": "-s",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_s_1",
+      "pos": "noun",
+      "definition": "added to a countable noun to make its plural, meaning more than one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_s_1",
+          "sentence": "I bought three apples and two oranges.",
+          "target": "apples",
+          "ipa": "/ˈɛs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_s_2",
+          "sentence": "There are lots of buses in the city.",
+          "target": "lots",
+          "ipa": "/ˈɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

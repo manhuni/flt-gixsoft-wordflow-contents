@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_permission",
+  "text": "permission",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_permission_1",
+      "pos": "noun",
+      "definition": "agreement from someone in authority that allows you to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_permission_1",
+          "sentence": "You need permission to leave early.",
+          "target": "permission",
+          "ipa": "/pɚˈmɪʃ.ən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_permission_2",
+          "sentence": "She asked her parents for permission to go to the concert.",
+          "target": "permission",
+          "ipa": "/pɚˈmɪʃ.ən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɚˈmɪʃ.ən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_wait",
+  "text": "wait",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "waits"
+  ],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_wait_1",
+      "pos": "noun",
+      "definition": "a period of time in which you stay somewhere or do nothing until something happens or someone comes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "usually singular"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_wait_1",
+          "sentence": "We had a long wait at the airport.",
+          "target": "wait",
+          "ipa": "/wɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_wait_2",
+          "sentence": "There's a two-hour wait to see a doctor.",
+          "target": "wait",
+          "ipa": "/wɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

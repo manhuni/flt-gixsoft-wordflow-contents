@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_boundary_n_319",
+  "text": "boundary",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "boundaries"
+  ],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_boundary_n_319_1",
+      "pos": "noun",
+      "definition": "a real or imagined line that marks the edge of an area of land",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_boundary_n_319_1",
+          "sentence": "The river forms the boundary between the two farms.",
+          "target": "boundary",
+          "ipa": "/ˈbaʊn.dɚ.i/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_boundary_n_319_2",
+          "sentence": "The town's boundaries were changed to include the new houses.",
+          "target": "The",
+          "ipa": "/ˈbaʊn.dɚ.i/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbaʊn.dɚ.i/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

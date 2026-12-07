@@ -1,0 +1,56 @@
+{
+  "id": "lx_argos3_read",
+  "text": "read",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "reads",
+    "reading"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_read_1",
+      "pos": "verb",
+      "definition": "look at written or printed words and understand what they mean",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_read_1",
+          "sentence": "She reads the newspaper every morning.",
+          "target": "read",
+          "ipa": "/ɹid/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_read_2",
+          "sentence": "He learned to read when he was four.",
+          "target": "read",
+          "ipa": "/ɹid/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹid/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

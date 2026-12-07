@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_strategy",
+  "text": "strategy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "strategies"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_strategy_1",
+      "pos": "noun",
+      "definition": "a plan for achieving a goal, especially over a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_strategy_1",
+          "sentence": "The company needs a new strategy to win more customers.",
+          "target": "strategy",
+          "ipa": "/ˈstɹæt.ə.dʒi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_strategy_2",
+          "sentence": "What's your strategy for passing the exam?",
+          "target": "strategy",
+          "ipa": "/ˈstɹæt.ə.dʒi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈstɹæt.ə.dʒi/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

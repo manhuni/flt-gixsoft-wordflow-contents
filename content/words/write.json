@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_write",
+  "text": "write",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "writes",
+    "wrote",
+    "written",
+    "writing"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_write_1",
+      "pos": "verb",
+      "definition": "make letters, words, or numbers on paper or another surface, usually with a pen or pencil",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_write_1",
+          "sentence": "My son is learning to read and write.",
+          "target": "write",
+          "ipa": "/ɹaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_write_2",
+          "sentence": "Write your name at the top of the page.",
+          "target": "Write",
+          "ipa": "/ɹaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹaɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

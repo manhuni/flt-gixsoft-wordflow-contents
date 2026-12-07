@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_developing_adj_686",
+  "text": "developing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_developing_adj_686_1",
+      "pos": "adjective",
+      "definition": "poorer and with less industry than richer countries, but growing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_developing_adj_686_1",
+          "sentence": "Many developing countries depend on farming.",
+          "target": "developing",
+          "ipa": "/dɪˈvɛl.ə.pɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_developing_adj_686_2",
+          "sentence": "The program sends teachers to the developing world.",
+          "target": "developing",
+          "ipa": "/dɪˈvɛl.ə.pɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɛl.ə.pɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

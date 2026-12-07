@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_responsibility",
+  "text": "responsibility",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "responsibilities"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_responsibility_1",
+      "pos": "noun",
+      "definition": "the duty to deal with something or take care of someone, and to be blamed if something goes wrong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_responsibility_1",
+          "sentence": "He refused to take responsibility for the accident.",
+          "target": "responsibility",
+          "ipa": "/ɹɪˌspɑn.səˈbɪl.ə.ti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_responsibility_2",
+          "sentence": "The company accepted responsibility for the delay.",
+          "target": "responsibility",
+          "ipa": "/ɹɪˌspɑn.səˈbɪl.ə.ti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˌspɑn.səˈbɪl.ə.ti/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

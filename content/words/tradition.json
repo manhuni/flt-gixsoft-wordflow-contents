@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_tradition",
+  "text": "tradition",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "traditions"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_tradition_1",
+      "pos": "noun",
+      "definition": "a custom or belief that has existed for a long time and that people pass on to their children",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_tradition_1",
+          "sentence": "It's a family tradition to eat together on the first day of the year.",
+          "target": "tradition",
+          "ipa": "/tɹəˈdɪʃ.ən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_tradition_2",
+          "sentence": "The town has a long tradition of music and dance.",
+          "target": "tradition",
+          "ipa": "/tɹəˈdɪʃ.ən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹəˈdɪʃ.ən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

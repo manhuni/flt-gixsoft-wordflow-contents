@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_setting",
+  "text": "setting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "settings"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_setting_1",
+      "pos": "noun",
+      "definition": "the place where something is or happens, and what that place is like",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_setting_1",
+          "sentence": "The hotel is in a quiet setting near the lake.",
+          "target": "setting",
+          "ipa": "/ˈsɛ.tɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_setting_2",
+          "sentence": "Children often learn better in a relaxed setting.",
+          "target": "setting",
+          "ipa": "/ˈsɛ.tɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛ.tɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

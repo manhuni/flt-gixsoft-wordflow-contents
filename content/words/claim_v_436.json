@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_claim_v_436",
+  "text": "claim",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "claims",
+    "claimed",
+    "claiming"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_claim_v_436_1",
+      "pos": "verb",
+      "definition": "say that something is true, although it has not been proved and other people may not believe it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_claim_v_436_1",
+          "sentence": "He claims that he saw the whole thing.",
+          "target": "claim",
+          "ipa": "/klɛɪm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_claim_v_436_2",
+          "sentence": "She claims to be a doctor.",
+          "target": "claim",
+          "ipa": "/klɛɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɛɪm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

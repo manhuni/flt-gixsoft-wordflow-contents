@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_oar",
+  "text": "oar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "oars"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_oar_1",
+      "pos": "noun",
+      "definition": "a long stick with a flat, wide end, used to move a small boat through water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_oar_1",
+          "sentence": "He pulled hard on the oars, and the boat moved away from the shore.",
+          "target": "oar",
+          "ipa": "/ɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_oar_2",
+          "sentence": "One of the oars slipped out of her hand and floated away.",
+          "target": "oar",
+          "ipa": "/ɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɔɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

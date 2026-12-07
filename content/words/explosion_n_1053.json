@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_explosion_n_1053",
+  "text": "explosion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "explosions"
+  ],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_explosion_n_1053_1",
+      "pos": "noun",
+      "definition": "a sudden, violent burst of energy, for example from a bomb, that makes a loud noise and causes damage",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_explosion_n_1053_1",
+          "sentence": "The explosion broke windows all along the street.",
+          "target": "explosion",
+          "ipa": "/ɪkˈsploʊ.ʒən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_explosion_n_1053_2",
+          "sentence": "Several people were hurt in a gas explosion at the factory.",
+          "target": "explosion",
+          "ipa": "/ɪkˈsploʊ.ʒən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪkˈsploʊ.ʒən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

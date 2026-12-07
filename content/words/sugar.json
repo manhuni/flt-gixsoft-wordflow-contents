@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_sugar",
+  "text": "sugar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sugars"
+  ],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sugar_1",
+      "pos": "noun",
+      "definition": "a sweet substance, usually in the form of small white or brown grains, that is added to food and drinks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sugar_1",
+          "sentence": "Do you take sugar in your coffee?",
+          "target": "sugar",
+          "ipa": "/ˈʃʊɡ.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sugar_2",
+          "sentence": "Add two cups of sugar to the mixture.",
+          "target": "sugar",
+          "ipa": "/ˈʃʊɡ.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈʃʊɡ.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

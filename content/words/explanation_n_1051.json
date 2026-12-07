@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_explanation_n_1051",
+  "text": "explanation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "explanations"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_explanation_n_1051_1",
+      "pos": "noun",
+      "definition": "something that you say or write to make something clear or easy to understand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_explanation_n_1051_1",
+          "sentence": "The teacher gave a clear explanation of the rule.",
+          "target": "explanation",
+          "ipa": "/ˌɛk.spləˈnɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_explanation_n_1051_2",
+          "sentence": "Can you give me a simple explanation?",
+          "target": "explanation",
+          "ipa": "/ˌɛk.spləˈnɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛk.spləˈnɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_seize",
+  "text": "seize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "seizes",
+    "seized",
+    "seizing"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_seize_1",
+      "pos": "verb",
+      "definition": "take hold of something suddenly and firmly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_seize_1",
+          "sentence": "He seized my arm and pulled me back from the road.",
+          "target": "seize",
+          "ipa": "/siz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_seize_2",
+          "sentence": "She seized the rope with both hands.",
+          "target": "seize",
+          "ipa": "/siz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/siz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos3_pure",
+  "text": "pure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "purer",
+    "purest"
+  ],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pure_1",
+      "pos": "adjective",
+      "definition": "not mixed with anything else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_pure_1",
+          "sentence": "The ring is made of pure gold.",
+          "target": "pure",
+          "ipa": "/pjʊɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pure_2",
+          "sentence": "This sweater is pure wool.",
+          "target": "pure",
+          "ipa": "/pjʊɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pjʊɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

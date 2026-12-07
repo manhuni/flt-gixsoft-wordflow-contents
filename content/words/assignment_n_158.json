@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_assignment_n_158",
+  "text": "assignment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "assignments"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_assignment_n_158_1",
+      "pos": "noun",
+      "definition": "a piece of work that a teacher gives a student to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_assignment_n_158_1",
+          "sentence": "I have to finish my history assignment by Friday.",
+          "target": "assignment",
+          "ipa": "/ə.ˈsaɪn.mənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_assignment_n_158_2",
+          "sentence": "The teacher gave us a reading assignment for the weekend.",
+          "target": "assignment",
+          "ipa": "/ə.ˈsaɪn.mənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə.ˈsaɪn.mənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

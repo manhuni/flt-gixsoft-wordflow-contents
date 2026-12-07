@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_scholar",
+  "text": "scholar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "scholars"
+  ],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_scholar_1",
+      "pos": "noun",
+      "definition": "a person who studies a subject in great detail and knows a lot about it, especially one who works at a university",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_scholar_1",
+          "sentence": "She is a respected scholar of ancient history.",
+          "target": "scholar",
+          "ipa": "/ˈskɑl.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_scholar_2",
+          "sentence": "Scholars still disagree about what the poem means.",
+          "target": "Scholars",
+          "ipa": "/ˈskɑl.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈskɑl.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

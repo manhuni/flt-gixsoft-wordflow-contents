@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pudding",
+  "text": "pudding",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "puddings"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pudding_1",
+      "pos": "noun",
+      "definition": "a sweet, soft food made with milk, sugar, and eggs, often with rice, bread, or flour added, eaten cold or warm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pudding_1",
+          "sentence": "We had chocolate pudding for dessert.",
+          "target": "pudding",
+          "ipa": "/ˈpʊd.ɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pudding_2",
+          "sentence": "Rice pudding is one of my favorite foods.",
+          "target": "pudding",
+          "ipa": "/ˈpʊd.ɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpʊd.ɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

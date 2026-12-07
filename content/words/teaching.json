@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_teaching",
+  "text": "teaching",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "teachings"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_teaching_1",
+      "pos": "noun",
+      "definition": "the work of helping people learn, especially in a school or college, or the way this is done",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_teaching_1",
+          "sentence": "She went into teaching after college.",
+          "target": "teaching",
+          "ipa": "/ˈti.tʃɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_teaching_2",
+          "sentence": "He has worked in teaching for twenty years.",
+          "target": "teaching",
+          "ipa": "/ˈti.tʃɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈti.tʃɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

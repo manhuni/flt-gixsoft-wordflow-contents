@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_requirement",
+  "text": "requirement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "requirements"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_requirement_1",
+      "pos": "noun",
+      "definition": "something that you must have or do because of a rule or a law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_requirement_1",
+          "sentence": "A driver's license is a requirement for the job.",
+          "target": "requirement",
+          "ipa": "/ɹɪˈkwaɪɹ.mənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_requirement_2",
+          "sentence": "There is no requirement to wear a uniform.",
+          "target": "requirement",
+          "ipa": "/ɹɪˈkwaɪɹ.mənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈkwaɪɹ.mənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

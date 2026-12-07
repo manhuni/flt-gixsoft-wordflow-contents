@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_savings",
+  "text": "savings",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_savings_1",
+      "pos": "noun",
+      "definition": "money that you have kept and not spent, especially money in a bank",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "plural only"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_savings_1",
+          "sentence": "She spent all her savings on a trip around the world.",
+          "target": "savings",
+          "ipa": "/ˈsɛɪ.vɪŋz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_savings_2",
+          "sentence": "They are living on their savings until he finds another job.",
+          "target": "savings",
+          "ipa": "/ˈsɛɪ.vɪŋz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛɪ.vɪŋz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

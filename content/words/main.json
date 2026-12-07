@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_main",
+  "text": "main",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_main_1",
+      "pos": "adjective",
+      "definition": "more important or larger than all the others of the same kind",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "attributive only",
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_main_1",
+          "sentence": "The main road into town is closed for repairs.",
+          "target": "main",
+          "ipa": "/mɛɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_main_2",
+          "sentence": "What was the main reason you left your job?",
+          "target": "main",
+          "ipa": "/mɛɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/mɛɪn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

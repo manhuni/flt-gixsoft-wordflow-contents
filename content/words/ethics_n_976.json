@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_ethics_n_976",
+  "text": "ethics",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_ethics_n_976_1",
+      "pos": "noun",
+      "definition": "the ideas about what is right and wrong that control how a person or group behaves, especially in their work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_ethics_n_976_1",
+          "sentence": "Doctors must follow a strict code of ethics.",
+          "target": "ethics",
+          "ipa": "/ˈɛθ.ɪks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_ethics_n_976_2",
+          "sentence": "Journalists have to think about professional ethics every day.",
+          "target": "ethics",
+          "ipa": "/ˈɛθ.ɪks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛθ.ɪks/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

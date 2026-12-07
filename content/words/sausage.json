@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_sausage",
+  "text": "sausage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sausages"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sausage_1",
+      "pos": "noun",
+      "definition": "chopped meat mixed with spices and pressed into a long, thin tube of skin",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sausage_1",
+          "sentence": "We had sausages and eggs for breakfast.",
+          "target": "sausage",
+          "ipa": "/ˈsɔ.sɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sausage_2",
+          "sentence": "He fried the sausages in a pan until they were brown.",
+          "target": "sausage",
+          "ipa": "/ˈsɔ.sɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɔ.sɪdʒ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

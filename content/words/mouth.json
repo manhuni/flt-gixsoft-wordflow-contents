@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_mouth",
+  "text": "mouth",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "mouths"
+  ],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_mouth_1",
+      "pos": "noun",
+      "definition": "the part of your face that you use for eating and speaking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_mouth_1",
+          "sentence": "Don't talk with your mouth full.",
+          "target": "mouth",
+          "ipa": "/maʊθ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_mouth_2",
+          "sentence": "Open your mouth and say \"ah.\"",
+          "target": "mouth",
+          "ipa": "/maʊθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/maʊθ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

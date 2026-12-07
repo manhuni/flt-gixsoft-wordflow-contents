@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_evaluation_n_983",
+  "text": "evaluation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "evaluations"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_evaluation_n_983_1",
+      "pos": "noun",
+      "definition": "the process of judging how good, useful, or successful something is, usually after looking at it carefully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_evaluation_n_983_1",
+          "sentence": "The program will be stopped if the evaluation shows no results.",
+          "target": "evaluation",
+          "ipa": "/ɪˌvæl.juˈɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_evaluation_n_983_2",
+          "sentence": "We will make a full evaluation of the new system after six months.",
+          "target": "evaluation",
+          "ipa": "/ɪˌvæl.juˈɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˌvæl.juˈɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

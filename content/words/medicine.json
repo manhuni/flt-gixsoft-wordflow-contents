@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_medicine",
+  "text": "medicine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "medicines"
+  ],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_medicine_1",
+      "pos": "noun",
+      "definition": "a substance, often a liquid or pills, that you take to treat an illness or to stop pain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_medicine_1",
+          "sentence": "Take this medicine three times a day.",
+          "target": "medicine",
+          "ipa": "/ˈmɛd.ɪ.sɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_medicine_2",
+          "sentence": "Have you taken your medicine?",
+          "target": "medicine",
+          "ipa": "/ˈmɛd.ɪ.sɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmɛd.ɪ.sɪn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

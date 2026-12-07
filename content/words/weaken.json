@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_weaken",
+  "text": "weaken",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "weakens",
+    "weakened",
+    "weakening"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_weaken_1",
+      "pos": "verb",
+      "definition": "become less strong or less healthy, or make someone or something less strong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_weaken_1",
+          "sentence": "The long illness had weakened her heart.",
+          "target": "weaken",
+          "ipa": "/ˈwi.kən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_weaken_2",
+          "sentence": "The storm weakened as it moved away from the coast.",
+          "target": "weaken",
+          "ipa": "/ˈwi.kən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwi.kən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

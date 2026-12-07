@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_film_n_1148",
+  "text": "film",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "films"
+  ],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_film_n_1148_1",
+      "pos": "noun",
+      "definition": "a story or an event recorded as moving pictures and shown at a theater or on television",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_film_n_1148_1",
+          "sentence": "Have you seen any good films lately?",
+          "target": "film",
+          "ipa": "/fɪlm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_film_n_1148_2",
+          "sentence": "The film is based on a true story.",
+          "target": "film",
+          "ipa": "/fɪlm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪlm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

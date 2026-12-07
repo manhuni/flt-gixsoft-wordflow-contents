@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_open",
+  "text": "open",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_open_1",
+      "pos": "adjective",
+      "definition": "not closed, so that things or people can go in, out, or through",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_open_1",
+          "sentence": "Leave the door open, please.",
+          "target": "open",
+          "ipa": "/ˈoʊ.pən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_open_2",
+          "sentence": "The window was wide open.",
+          "target": "open",
+          "ipa": "/ˈoʊ.pən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈoʊ.pən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

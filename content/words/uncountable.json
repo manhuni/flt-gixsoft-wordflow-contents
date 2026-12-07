@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_uncountable",
+  "text": "uncountable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_uncountable_1",
+      "pos": "adjective",
+      "definition": "having no plural form and not used with **a** or **an**, as **water** and **advice** are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_uncountable_1",
+          "sentence": "\"Information\" is uncountable, so you cannot say \"an information.\"",
+          "target": "uncountable",
+          "ipa": "/ʌnˈkaʊn.tə.bəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_uncountable_2",
+          "sentence": "Uncountable nouns take a singular verb.",
+          "target": "Uncountable",
+          "ipa": "/ʌnˈkaʊn.tə.bəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʌnˈkaʊn.tə.bəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

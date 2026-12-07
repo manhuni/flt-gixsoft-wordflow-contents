@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_trash",
+  "text": "trash",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_trash_1",
+      "pos": "noun",
+      "definition": "things that you throw away because you do not want them or cannot use them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_trash_1",
+          "sentence": "There was trash all over the street after the festival.",
+          "target": "trash",
+          "ipa": "/tɹæʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_trash_2",
+          "sentence": "Can you take out the trash before you go?",
+          "target": "trash",
+          "ipa": "/tɹæʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹæʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

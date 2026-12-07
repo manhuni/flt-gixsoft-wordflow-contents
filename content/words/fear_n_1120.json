@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fear_n_1120",
+  "text": "fear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fears"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fear_n_1120_1",
+      "pos": "noun",
+      "definition": "the bad feeling you have when you are in danger or think that something bad will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fear_n_1120_1",
+          "sentence": "She was shaking with fear.",
+          "target": "fear",
+          "ipa": "/fɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fear_n_1120_2",
+          "sentence": "The children screamed in fear.",
+          "target": "fear",
+          "ipa": "/fɪɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

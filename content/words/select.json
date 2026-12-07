@@ -1,0 +1,60 @@
+{
+  "id": "lx_argos3_select",
+  "text": "select",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "selects",
+    "selected",
+    "selecting"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_select_1",
+      "pos": "verb",
+      "definition": "choose someone or something from a group, usually carefully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object",
+          "verb + object + to-infinitive",
+          "verb + object + as + noun or adjective"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_select_1",
+          "sentence": "Select the size you want from the list.",
+          "target": "Select",
+          "ipa": "/səˈlɛkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_select_2",
+          "sentence": "She was selected to represent the school.",
+          "target": "select",
+          "ipa": "/səˈlɛkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/səˈlɛkt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

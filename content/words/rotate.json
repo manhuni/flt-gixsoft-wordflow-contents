@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_rotate",
+  "text": "rotate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rotates",
+    "rotated",
+    "rotating"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rotate_1",
+      "pos": "verb",
+      "definition": "turn around a central point, or make something do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rotate_1",
+          "sentence": "The wheels rotate at high speed.",
+          "target": "rotate",
+          "ipa": "/ˈɹoʊtɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rotate_2",
+          "sentence": "Rotate the handle to the left to open the door.",
+          "target": "Rotate",
+          "ipa": "/ˈɹoʊtɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹoʊtɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

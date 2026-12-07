@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_someone",
+  "text": "someone",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_someone_1",
+      "pos": "pronoun",
+      "definition": "a person who is not named or not known, or whose identity does not matter",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_someone_1",
+          "sentence": "Someone left a message for you.",
+          "target": "Someone",
+          "ipa": "/ˈsʌmˌwʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_someone_2",
+          "sentence": "I need someone to help me carry this.",
+          "target": "someone",
+          "ipa": "/ˈsʌmˌwʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsʌmˌwʌn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

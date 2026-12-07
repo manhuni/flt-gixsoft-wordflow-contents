@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_smoothie",
+  "text": "smoothie",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "smoothies"
+  ],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_smoothie_1",
+      "pos": "noun",
+      "definition": "a thick cold drink made by mixing fruit, and sometimes milk or ice, in a machine until it is smooth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_smoothie_1",
+          "sentence": "I have a banana smoothie for breakfast most days.",
+          "target": "smoothie",
+          "ipa": "/ˈsmu.ði/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_smoothie_2",
+          "sentence": "Do you want a smoothie?",
+          "target": "smoothie",
+          "ipa": "/ˈsmu.ði/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsmu.ði/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

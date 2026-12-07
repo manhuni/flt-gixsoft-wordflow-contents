@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos4_able_adj_4",
+  "text": "able",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "abler",
+    "ablest"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_able_adj_4_1",
+      "pos": "adjective",
+      "definition": "having the power, skill, time, or opportunity to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_able_adj_4_1",
+          "sentence": "Are you able to come to the meeting?",
+          "target": "able",
+          "ipa": "/ˈɛɪ.bəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_able_adj_4_2",
+          "sentence": "She wasn't able to sleep last night.",
+          "target": "able",
+          "ipa": "/ˈɛɪ.bəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛɪ.bəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

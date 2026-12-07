@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_specialize",
+  "text": "specialize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "specializes",
+    "specialized",
+    "specializing"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_specialize_1",
+      "pos": "verb",
+      "definition": "spend most of your study or work on one subject or kind of job, so that you know a lot about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_specialize_1",
+          "sentence": "She wants to specialize in children's medicine.",
+          "target": "specialize",
+          "ipa": "/ˈspɛʃ.əˌlaɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_specialize_2",
+          "sentence": "After two years of general training, doctors can choose to specialize.",
+          "target": "specialize",
+          "ipa": "/ˈspɛʃ.əˌlaɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈspɛʃ.əˌlaɪz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

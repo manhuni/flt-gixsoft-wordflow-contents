@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_shine",
+  "text": "shine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "shines",
+    "shone",
+    "shining"
+  ],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_shine_1",
+      "pos": "verb",
+      "definition": "give out bright light",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + adverb or preposition"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_shine_1",
+          "sentence": "The sun was shining when we woke up.",
+          "target": "The",
+          "ipa": "/ʃaɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_shine_2",
+          "sentence": "The stars shone brightly in the clear sky.",
+          "target": "The",
+          "ipa": "/ʃaɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃaɪn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

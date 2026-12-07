@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_economy_n_851",
+  "text": "economy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "economies"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_economy_n_851_1",
+      "pos": "noun",
+      "definition": "the system by which a country or an area produces, buys, and sells goods and services, and uses its money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_economy_n_851_1",
+          "sentence": "The economy is growing slowly this year.",
+          "target": "economy",
+          "ipa": "/ɪˈkɑ.nə.mi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_economy_n_851_2",
+          "sentence": "Tourism is important to the local economy.",
+          "target": "economy",
+          "ipa": "/ɪˈkɑ.nə.mi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈkɑ.nə.mi/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

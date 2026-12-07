@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_earring_n_835",
+  "text": "earring",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "earrings"
+  ],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_earring_n_835_1",
+      "pos": "noun",
+      "definition": "a piece of jewelry worn on the ear, often through a small hole in the soft lower part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_earring_n_835_1",
+          "sentence": "She was wearing a pair of gold earrings.",
+          "target": "earring",
+          "ipa": "/ˈɪɹ.ɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_earring_n_835_2",
+          "sentence": "I lost one of my earrings at the party.",
+          "target": "earring",
+          "ipa": "/ˈɪɹ.ɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɪɹ.ɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

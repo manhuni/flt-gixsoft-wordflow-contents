@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_pajamas",
+  "text": "pajamas",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pajamas_1",
+      "pos": "noun",
+      "definition": "a loose shirt or jacket and pants that you wear in bed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "plural only"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pajamas_1",
+          "sentence": "The kids were already in their pajamas when I got home.",
+          "target": "pajamas",
+          "ipa": "/pəˈdʒɑ.məz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pajamas_2",
+          "sentence": "I bought him a new pair of pajamas for his birthday.",
+          "target": "pajamas",
+          "ipa": "/pəˈdʒɑ.məz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pəˈdʒɑ.məz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

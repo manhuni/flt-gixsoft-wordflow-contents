@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_surround",
+  "text": "surround",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "surrounds",
+    "surrounded",
+    "surrounding"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_surround_1",
+      "pos": "verb",
+      "definition": "be positioned all the way around something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_surround_1",
+          "sentence": "Tall trees surround the old house.",
+          "target": "surround",
+          "ipa": "/səˈɹaʊnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_surround_2",
+          "sentence": "The city is surrounded by mountains.",
+          "target": "surround",
+          "ipa": "/səˈɹaʊnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/səˈɹaʊnd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

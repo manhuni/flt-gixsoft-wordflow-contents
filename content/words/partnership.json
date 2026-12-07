@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_partnership",
+  "text": "partnership",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "partnerships"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_partnership_1",
+      "pos": "noun",
+      "definition": "a relationship between people, groups, or organizations who work together to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_partnership_1",
+          "sentence": "The school works in partnership with local businesses.",
+          "target": "partnership",
+          "ipa": "/ˈpɑɹt.nɚ.ʃɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_partnership_2",
+          "sentence": "The two countries have formed a partnership to fight disease.",
+          "target": "partnership",
+          "ipa": "/ˈpɑɹt.nɚ.ʃɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɑɹt.nɚ.ʃɪp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

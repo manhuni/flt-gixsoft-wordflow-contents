@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_texture",
+  "text": "texture",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "textures"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_texture_1",
+      "pos": "noun",
+      "definition": "the way the surface of something feels when you touch it, or the way food feels in your mouth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_texture_1",
+          "sentence": "The cloth has a soft, smooth texture.",
+          "target": "texture",
+          "ipa": "/ˈtɛks.tʃɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_texture_2",
+          "sentence": "I like the texture of old wood.",
+          "target": "texture",
+          "ipa": "/ˈtɛks.tʃɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtɛks.tʃɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

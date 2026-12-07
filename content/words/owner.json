@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_owner",
+  "text": "owner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "owners"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_owner_1",
+      "pos": "noun",
+      "definition": "a person or group that something belongs to, especially by law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_owner_1",
+          "sentence": "Who is the owner of this car?",
+          "target": "owner",
+          "ipa": "/ˈoʊ.nɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_owner_2",
+          "sentence": "The dog's owner said she was sorry.",
+          "target": "owner",
+          "ipa": "/ˈoʊ.nɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈoʊ.nɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

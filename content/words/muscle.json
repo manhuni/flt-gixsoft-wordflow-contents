@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_muscle",
+  "text": "muscle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "muscles"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_muscle_1",
+      "pos": "noun",
+      "definition": "one of the parts inside the body that get tight and then relax to make the body move",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_muscle_1",
+          "sentence": "I pulled a muscle in my leg playing soccer.",
+          "target": "muscle",
+          "ipa": "/ˈmʌs.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_muscle_2",
+          "sentence": "Swimming is good for building muscle.",
+          "target": "muscle",
+          "ipa": "/ˈmʌs.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmʌs.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_enjoyment_n_928",
+  "text": "enjoyment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_enjoyment_n_928_1",
+      "pos": "noun",
+      "definition": "the pleasure you get from doing or having something you like",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_enjoyment_n_928_1",
+          "sentence": "The children watched the show with obvious enjoyment.",
+          "target": "enjoyment",
+          "ipa": "/ɪnˈdʒɔɪ.mənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_enjoyment_n_928_2",
+          "sentence": "People talking on their phones spoiled everyone's enjoyment of the movie.",
+          "target": "enjoyment",
+          "ipa": "/ɪnˈdʒɔɪ.mənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈdʒɔɪ.mənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

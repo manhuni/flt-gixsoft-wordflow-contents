@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_resist",
+  "text": "resist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "resists",
+    "resisted",
+    "resisting"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_resist_1",
+      "pos": "verb",
+      "definition": "try to stop something from happening or someone from doing something, by fighting or by refusing to accept it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + -ing form"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_resist_1",
+          "sentence": "The soldiers resisted the attack for three days.",
+          "target": "resist",
+          "ipa": "/ɹɪˈzɪst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_resist_2",
+          "sentence": "Many workers resisted the changes to their hours.",
+          "target": "resist",
+          "ipa": "/ɹɪˈzɪst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈzɪst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

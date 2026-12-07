@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_sorry",
+  "text": "sorry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sorrier",
+    "sorriest"
+  ],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sorry_1",
+      "pos": "adjective",
+      "definition": "feeling regret because you have done something wrong or caused a problem, and wishing that you had not",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "predicative only"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sorry_1",
+          "sentence": "I'm sorry I shouted at you.",
+          "target": "sorry",
+          "ipa": "/ˈsɑɹ.i/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sorry_2",
+          "sentence": "He said he was sorry for breaking the cup.",
+          "target": "sorry",
+          "ipa": "/ˈsɑɹ.i/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɑɹ.i/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

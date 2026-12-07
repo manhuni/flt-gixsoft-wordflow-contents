@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_academic_adj_15",
+  "text": "academic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_academic_adj_15_1",
+      "pos": "adjective",
+      "definition": "relating to schools, colleges, and universities, and to studying and teaching",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_academic_adj_15_1",
+          "sentence": "Our academic year starts in September.",
+          "target": "academic",
+          "ipa": "/ˌæ.kə.ˈdɛ.mɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_academic_adj_15_2",
+          "sentence": "She has an excellent academic record.",
+          "target": "academic",
+          "ipa": "/ˌæ.kə.ˈdɛ.mɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌæ.kə.ˈdɛ.mɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

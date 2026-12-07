@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reporter",
+  "text": "reporter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "reporters"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reporter_1",
+      "pos": "noun",
+      "definition": "a person whose job is to find out what is happening and tell people about it in a newspaper, on radio or television, or on a website",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reporter_1",
+          "sentence": "A reporter asked the mayor about the new bridge.",
+          "target": "reporter",
+          "ipa": "/ɹɪˈpɔɹ.tɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reporter_2",
+          "sentence": "She works as a sports reporter for a local paper.",
+          "target": "reporter",
+          "ipa": "/ɹɪˈpɔɹ.tɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈpɔɹ.tɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

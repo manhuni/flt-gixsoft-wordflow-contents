@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_brave_v_325",
+  "text": "brave",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "braves",
+    "braved",
+    "braving"
+  ],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_brave_v_325_1",
+      "pos": "verb",
+      "definition": "go out into or deal with something unpleasant or dangerous, such as bad weather, without letting it stop you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_brave_v_325_1",
+          "sentence": "Hundreds of fans braved the rain to watch the game.",
+          "target": "brave",
+          "ipa": "/bɹɛɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_brave_v_325_2",
+          "sentence": "We decided to brave the cold and go for a walk.",
+          "target": "brave",
+          "ipa": "/bɹɛɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹɛɪv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

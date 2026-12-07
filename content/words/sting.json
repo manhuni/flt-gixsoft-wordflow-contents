@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_sting",
+  "text": "sting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "stings",
+    "stung",
+    "stinging"
+  ],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sting_1",
+      "pos": "verb",
+      "definition": "hurt a person or animal by pushing a sharp point into the skin, as some insects and plants do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sting_1",
+          "sentence": "A bee stung me on the arm.",
+          "target": "A",
+          "ipa": "/stɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sting_2",
+          "sentence": "Be careful: those plants sting.",
+          "target": "sting",
+          "ipa": "/stɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/stɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

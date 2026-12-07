@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_restroom",
+  "text": "restroom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "restrooms"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_restroom_1",
+      "pos": "noun",
+      "definition": "a room with a toilet and a sink in a public place such as a restaurant, a store, or an office",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_restroom_1",
+          "sentence": "Excuse me, where's the restroom?",
+          "target": "restroom",
+          "ipa": "/ˈɹɛst.ɹum/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_restroom_2",
+          "sentence": "The restrooms are at the back of the store, next to the exit.",
+          "target": "restroom",
+          "ipa": "/ˈɹɛst.ɹum/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛst.ɹum/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

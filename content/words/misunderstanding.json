@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_misunderstanding",
+  "text": "misunderstanding",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "misunderstandings"
+  ],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_misunderstanding_1",
+      "pos": "noun",
+      "definition": "a failure to understand something correctly, often because it was not explained clearly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_misunderstanding_1",
+          "sentence": "There must be some misunderstanding; I ordered tea, not coffee.",
+          "target": "misunderstanding",
+          "ipa": "/ˌmɪs.ʌn.dɚˈstæn.dɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_misunderstanding_2",
+          "sentence": "The whole problem was caused by a simple misunderstanding.",
+          "target": "misunderstanding",
+          "ipa": "/ˌmɪs.ʌn.dɚˈstæn.dɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌmɪs.ʌn.dɚˈstæn.dɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

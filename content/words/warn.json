@@ -1,0 +1,60 @@
+{
+  "id": "lx_argos3_warn",
+  "text": "warn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "warns",
+    "warned",
+    "warning"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_warn_1",
+      "pos": "verb",
+      "definition": "tell someone that something bad or dangerous may happen, so that they can avoid it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object + preposition + object",
+          "verb + object + that-clause",
+          "verb + that-clause",
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_warn_1",
+          "sentence": "The sign warns drivers about falling rocks.",
+          "target": "warn",
+          "ipa": "/wɔɹn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_warn_2",
+          "sentence": "I warned you that the road would be icy.",
+          "target": "warn",
+          "ipa": "/wɔɹn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɔɹn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_punishment",
+  "text": "punishment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "punishments"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_punishment_1",
+      "pos": "noun",
+      "definition": "something that is done to someone because they have done something wrong or broken a rule or a law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_punishment_1",
+          "sentence": "The punishment for stealing was a large fine.",
+          "target": "punishment",
+          "ipa": "/ˈpʌn.ɪʃ.mənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_punishment_2",
+          "sentence": "As a punishment, he wasn't allowed to watch TV for a week.",
+          "target": "punishment",
+          "ipa": "/ˈpʌn.ɪʃ.mənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpʌn.ɪʃ.mənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

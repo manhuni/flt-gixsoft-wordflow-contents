@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fair_n_1080",
+  "text": "fair",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fairs"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fair_n_1080_1",
+      "pos": "noun",
+      "definition": "an event, often outdoors, with rides, games, and food, and sometimes shows of farm animals, where people go to have fun",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fair_n_1080_1",
+          "sentence": "We took the kids to the fair and went on the rides.",
+          "target": "fair",
+          "ipa": "/fɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fair_n_1080_2",
+          "sentence": "The fair comes to town every summer.",
+          "target": "fair",
+          "ipa": "/fɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɛɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

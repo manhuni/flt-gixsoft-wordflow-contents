@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_sit",
+  "text": "sit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "sits",
+    "sat",
+    "sitting"
+  ],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sit_1",
+      "pos": "verb",
+      "definition": "be in a position with your weight on your bottom, for example on a chair or on the floor",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + adverb or preposition"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sit_1",
+          "sentence": "She was sitting at her desk when I came in.",
+          "target": "sit",
+          "ipa": "/sɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sit_2",
+          "sentence": "Don't sit on the table!",
+          "target": "sit",
+          "ipa": "/sɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

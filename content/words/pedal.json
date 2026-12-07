@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pedal",
+  "text": "pedal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pedals"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pedal_1",
+      "pos": "noun",
+      "definition": "one of the two parts of a bicycle that you push round with your feet to make it go",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pedal_1",
+          "sentence": "She put her feet on the pedals and rode off.",
+          "target": "pedal",
+          "ipa": "/ˈpɛd.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pedal_2",
+          "sentence": "One of the pedals on my bike is broken.",
+          "target": "pedal",
+          "ipa": "/ˈpɛd.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɛd.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

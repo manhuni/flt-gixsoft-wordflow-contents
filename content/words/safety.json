@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_safety",
+  "text": "safety",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "safeties"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_safety_1",
+      "pos": "noun",
+      "definition": "the state of not being in danger and not likely to be hurt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_safety_1",
+          "sentence": "For your own safety, please stay in your seat.",
+          "target": "safety",
+          "ipa": "/ˈsɛɪf.ti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_safety_2",
+          "sentence": "Parents worry about their children's safety.",
+          "target": "safety",
+          "ipa": "/ˈsɛɪf.ti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛɪf.ti/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

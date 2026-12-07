@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_backup_n_199",
+  "text": "backup",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "backups"
+  ],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_backup_n_199_1",
+      "pos": "noun",
+      "definition": "a copy of computer files or other information that you keep in case the first one is lost or damaged",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_backup_n_199_1",
+          "sentence": "Always make a backup of your work before you update the software.",
+          "target": "backup",
+          "ipa": "/ˈbæ.ˌkʌp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_backup_n_199_2",
+          "sentence": "I lost the photos on my phone, but luckily I had a backup.",
+          "target": "backup",
+          "ipa": "/ˈbæ.ˌkʌp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæ.ˌkʌp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

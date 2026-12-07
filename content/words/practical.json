@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_practical",
+  "text": "practical",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_practical_1",
+      "pos": "adjective",
+      "definition": "connected with doing things or with real situations, not with ideas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_practical_1",
+          "sentence": "She has a lot of practical experience.",
+          "target": "practical",
+          "ipa": "/ˈpɹæk.tɪ.kəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_practical_2",
+          "sentence": "The course gives you practical skills for work.",
+          "target": "practical",
+          "ipa": "/ˈpɹæk.tɪ.kəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɹæk.tɪ.kəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

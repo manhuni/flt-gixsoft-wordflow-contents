@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_ready",
+  "text": "ready",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "readier",
+    "readiest"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_ready_1",
+      "pos": "adjective",
+      "definition": "prepared for something, or prepared to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "predicative only"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_ready_1",
+          "sentence": "Are you ready? We have to leave.",
+          "target": "ready",
+          "ipa": "/ˈɹɛ.di/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_ready_2",
+          "sentence": "I'm not ready for the test yet.",
+          "target": "ready",
+          "ipa": "/ˈɹɛ.di/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛ.di/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

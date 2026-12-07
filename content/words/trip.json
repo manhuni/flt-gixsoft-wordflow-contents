@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_trip",
+  "text": "trip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "trips"
+  ],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_trip_1",
+      "pos": "noun",
+      "definition": "a journey to a place, especially a short visit made for pleasure or for a particular purpose",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_trip_1",
+          "sentence": "We took a trip to the mountains last weekend.",
+          "target": "trip",
+          "ipa": "/tɹɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_trip_2",
+          "sentence": "He's away on a business trip until Friday.",
+          "target": "trip",
+          "ipa": "/tɹɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɹɪp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

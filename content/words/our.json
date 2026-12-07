@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_our",
+  "text": "our",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_our_1",
+      "pos": "determiner",
+      "definition": "belonging to or connected with the speaker and at least one other person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_our_1",
+          "sentence": "Our flight leaves at six in the morning.",
+          "target": "Our",
+          "ipa": "/aʊɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_our_2",
+          "sentence": "We invited our neighbors to the party.",
+          "target": "our",
+          "ipa": "/aʊɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/aʊɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

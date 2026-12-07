@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reward",
+  "text": "reward",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rewards"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reward_1",
+      "pos": "noun",
+      "definition": "something good, such as money, a present, or praise, that you get because you have done something good or worked hard",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reward_1",
+          "sentence": "The children got a small present as a reward for helping.",
+          "target": "reward",
+          "ipa": "/ɹɪˈwɔɹd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reward_2",
+          "sentence": "Her new job was a reward for years of hard work.",
+          "target": "reward",
+          "ipa": "/ɹɪˈwɔɹd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈwɔɹd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

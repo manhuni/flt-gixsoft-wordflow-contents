@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_wrap",
+  "text": "wrap",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "wraps",
+    "wrapped",
+    "wrapping"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_wrap_1",
+      "pos": "verb",
+      "definition": "cover something by folding paper, cloth, or plastic around it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_wrap_1",
+          "sentence": "I still need to wrap her present.",
+          "target": "wrap",
+          "ipa": "/ɹæp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_wrap_2",
+          "sentence": "Wrap the fish in foil before you cook it.",
+          "target": "Wrap",
+          "ipa": "/ɹæp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹæp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_doorbell_n_756",
+  "text": "doorbell",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "doorbells"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_doorbell_n_756_1",
+      "pos": "noun",
+      "definition": "a bell beside the door of a house or apartment that visitors ring by pressing a button",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_doorbell_n_756_1",
+          "sentence": "The doorbell rang while we were eating.",
+          "target": "doorbell",
+          "ipa": "/ˈdɔɹˌbɛl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_doorbell_n_756_2",
+          "sentence": "I rang the doorbell, but nobody answered.",
+          "target": "doorbell",
+          "ipa": "/ˈdɔɹˌbɛl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɔɹˌbɛl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

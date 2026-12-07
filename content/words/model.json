@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_model",
+  "text": "model",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "models"
+  ],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_model_1",
+      "pos": "noun",
+      "definition": "a small copy of something such as a building, a vehicle, or a machine",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_model_1",
+          "sentence": "He spends his weekends building model planes.",
+          "target": "model",
+          "ipa": "/ˈmɑ.dəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_model_2",
+          "sentence": "The architect showed us a model of the new school.",
+          "target": "model",
+          "ipa": "/ˈmɑ.dəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmɑ.dəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

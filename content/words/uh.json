@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_uh",
+  "text": "uh",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_uh_1",
+      "pos": "noun",
+      "definition": "used when you stop for a moment because you are thinking about what to say or are not sure",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_uh_1",
+          "sentence": "It's, uh, somewhere near the station.",
+          "target": "uh",
+          "ipa": "/ʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_uh_2",
+          "sentence": "Uh, I'm not sure what you mean.",
+          "target": "Uh",
+          "ipa": "/ʌ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʌ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

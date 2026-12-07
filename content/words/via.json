@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_via",
+  "text": "via",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_via_1",
+      "pos": "preposition",
+      "definition": "through or stopping at a place on the way to somewhere else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_via_1",
+          "sentence": "We drove home via the coast road.",
+          "target": "via",
+          "ipa": "/ˈvaɪ.ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_via_2",
+          "sentence": "The train goes to the city via the airport.",
+          "target": "via",
+          "ipa": "/ˈvaɪ.ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈvaɪ.ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

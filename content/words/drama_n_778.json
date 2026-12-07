@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_drama_n_778",
+  "text": "drama",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "dramas"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_drama_n_778_1",
+      "pos": "noun",
+      "definition": "a play for the theater, television, or radio, especially a serious one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_drama_n_778_1",
+          "sentence": "The new television drama is set in a hospital.",
+          "target": "drama",
+          "ipa": "/ˈdɹɑ.mə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_drama_n_778_2",
+          "sentence": "She wrote a drama about two families at war.",
+          "target": "drama",
+          "ipa": "/ˈdɹɑ.mə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɹɑ.mə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

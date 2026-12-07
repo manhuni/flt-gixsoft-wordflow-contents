@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_racism",
+  "text": "racism",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_racism_1",
+      "pos": "noun",
+      "definition": "unfair treatment of people because they belong to a particular race, or the belief that some races are better than others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_racism_1",
+          "sentence": "The school has a clear policy against racism.",
+          "target": "racism",
+          "ipa": "/ˈɹɛɪ.sɪ.zəm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_racism_2",
+          "sentence": "Many people spoke about their experience of racism at work.",
+          "target": "racism",
+          "ipa": "/ˈɹɛɪ.sɪ.zəm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛɪ.sɪ.zəm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

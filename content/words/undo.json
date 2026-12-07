@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_undo",
+  "text": "undo",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "undoes",
+    "undid",
+    "undone",
+    "undoing"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_undo_1",
+      "pos": "verb",
+      "definition": "open something that is tied or fastened",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_undo_1",
+          "sentence": "Can you undo this knot for me?",
+          "target": "undo",
+          "ipa": "/ʌnˈdu/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_undo_2",
+          "sentence": "He undid his tie and sat down.",
+          "target": "He",
+          "ipa": "/ʌnˈdu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʌnˈdu/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

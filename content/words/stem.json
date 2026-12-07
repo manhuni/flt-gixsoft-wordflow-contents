@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_stem",
+  "text": "stem",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "stems"
+  ],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stem_1",
+      "pos": "noun",
+      "definition": "the long thin main part of a plant that the leaves and flowers grow from, or the thin part that joins a leaf, a flower, or a fruit to the plant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stem_1",
+          "sentence": "Cut the stems of the roses before you put them in water.",
+          "target": "stem",
+          "ipa": "/stɛm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stem_2",
+          "sentence": "The plant has a thick green stem.",
+          "target": "stem",
+          "ipa": "/stɛm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/stɛm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_soup",
+  "text": "soup",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "soups"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_soup_1",
+      "pos": "noun",
+      "definition": "a liquid food made by cooking vegetables, meat, or fish in water, usually eaten hot",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_soup_1",
+          "sentence": "Would you like some soup before your main meal?",
+          "target": "soup",
+          "ipa": "/sup/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_soup_2",
+          "sentence": "She made a big pot of chicken soup.",
+          "target": "soup",
+          "ipa": "/sup/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sup/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

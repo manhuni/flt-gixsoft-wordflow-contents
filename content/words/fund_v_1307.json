@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_fund_v_1307",
+  "text": "fund",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "funds",
+    "funded",
+    "funding"
+  ],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fund_v_1307_1",
+      "pos": "verb",
+      "definition": "give the money that is needed to pay for an activity, an organization, or a piece of work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fund_v_1307_1",
+          "sentence": "The new library was funded by the city.",
+          "target": "fund",
+          "ipa": "/fʌnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fund_v_1307_2",
+          "sentence": "A local business has agreed to fund the trip.",
+          "target": "fund",
+          "ipa": "/fʌnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fʌnd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

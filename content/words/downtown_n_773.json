@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_downtown_n_773",
+  "text": "downtown",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "downtowns"
+  ],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_downtown_n_773_1",
+      "pos": "noun",
+      "definition": "the main part of a city or town, where most of the large stores, businesses, and offices are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_downtown_n_773_1",
+          "sentence": "Downtown is busy during the day but quiet at night.",
+          "target": "Downtown",
+          "ipa": "/ˈdaʊnˌtaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_downtown_n_773_2",
+          "sentence": "The hotel is only ten minutes from downtown.",
+          "target": "downtown",
+          "ipa": "/ˈdaʊnˌtaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdaʊnˌtaʊn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

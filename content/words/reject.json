@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_reject",
+  "text": "reject",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rejects",
+    "rejected",
+    "rejecting"
+  ],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reject_1",
+      "pos": "verb",
+      "definition": "refuse to accept or agree to an offer, an idea, or a request",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reject_1",
+          "sentence": "The committee rejected the proposal.",
+          "target": "reject",
+          "ipa": "/ɹɪˈdʒɛkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reject_2",
+          "sentence": "She rejected his offer of help.",
+          "target": "reject",
+          "ipa": "/ɹɪˈdʒɛkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈdʒɛkt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

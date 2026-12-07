@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_manage",
+  "text": "manage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "manages",
+    "managed",
+    "managing"
+  ],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_manage_1",
+      "pos": "verb",
+      "definition": "be in charge of a business, a team, or a group of people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_manage_1",
+          "sentence": "She manages a small hotel.",
+          "target": "manage",
+          "ipa": "/ˈmæn.ɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_manage_2",
+          "sentence": "He manages a team of ten people.",
+          "target": "manage",
+          "ipa": "/ˈmæn.ɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmæn.ɪdʒ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

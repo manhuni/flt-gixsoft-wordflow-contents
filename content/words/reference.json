@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reference",
+  "text": "reference",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "references"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reference_1",
+      "pos": "noun",
+      "definition": "something that you say or write that mentions someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reference_1",
+          "sentence": "She made no reference to the accident.",
+          "target": "reference",
+          "ipa": "/ˈɹɛf.əɹ.əns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reference_2",
+          "sentence": "The book is full of references to his childhood.",
+          "target": "reference",
+          "ipa": "/ˈɹɛf.əɹ.əns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛf.əɹ.əns/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

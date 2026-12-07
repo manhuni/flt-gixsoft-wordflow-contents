@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_noodle",
+  "text": "noodle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "noodles"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_noodle_1",
+      "pos": "noun",
+      "definition": "a long, thin piece of food made from flour, water, and often egg, cooked in boiling water or soup",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "usually plural"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_noodle_1",
+          "sentence": "We had chicken noodle soup for lunch.",
+          "target": "noodle",
+          "ipa": "/ˈnu.dəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_noodle_2",
+          "sentence": "She cooked a big bowl of noodles with vegetables.",
+          "target": "noodle",
+          "ipa": "/ˈnu.dəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈnu.dəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

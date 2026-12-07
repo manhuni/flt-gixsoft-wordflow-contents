@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_enrich_v_934",
+  "text": "enrich",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "enriches",
+    "enriched",
+    "enriching"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_enrich_v_934_1",
+      "pos": "verb",
+      "definition": "improve the quality of something by adding something to it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_enrich_v_934_1",
+          "sentence": "Reading can enrich your life.",
+          "target": "enrich",
+          "ipa": "/ɪnˈɹɪtʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_enrich_v_934_2",
+          "sentence": "Living abroad enriched her understanding of other cultures.",
+          "target": "enrich",
+          "ipa": "/ɪnˈɹɪtʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪnˈɹɪtʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

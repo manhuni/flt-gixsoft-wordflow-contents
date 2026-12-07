@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fact_n_1072",
+  "text": "fact",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "facts"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fact_n_1072_1",
+      "pos": "noun",
+      "definition": "something that is known to be true or to have happened",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fact_n_1072_1",
+          "sentence": "I can't remember all the facts.",
+          "target": "fact",
+          "ipa": "/fækt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fact_n_1072_2",
+          "sentence": "Let's look at the facts before we decide.",
+          "target": "fact",
+          "ipa": "/fækt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fækt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_sightseeing",
+  "text": "sightseeing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sightseeing_1",
+      "pos": "noun",
+      "definition": "visiting famous or interesting places in a city or area, especially while traveling for pleasure",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sightseeing_1",
+          "sentence": "We went sightseeing in the old part of the city.",
+          "target": "sightseeing",
+          "ipa": "/ˈsaɪtˌsi.ɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sightseeing_2",
+          "sentence": "There wasn't much time for sightseeing.",
+          "target": "sightseeing",
+          "ipa": "/ˈsaɪtˌsi.ɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsaɪtˌsi.ɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

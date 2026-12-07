@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_demonstrate_v_662",
+  "text": "demonstrate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "demonstrates",
+    "demonstrated",
+    "demonstrating"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_demonstrate_v_662_1",
+      "pos": "verb",
+      "definition": "show clearly that something is true by giving facts or evidence",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_demonstrate_v_662_1",
+          "sentence": "The study demonstrates that regular exercise improves sleep.",
+          "target": "demonstrate",
+          "ipa": "/ˈdɛm.ən.stɹɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_demonstrate_v_662_2",
+          "sentence": "These results demonstrate the need for better training.",
+          "target": "demonstrate",
+          "ipa": "/ˈdɛm.ən.stɹɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛm.ən.stɹɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_please",
+  "text": "please",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_please_1",
+      "pos": "noun",
+      "definition": "used to make a request, an order, or a question more polite",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_please_1",
+          "sentence": "Please close the window.",
+          "target": "Please",
+          "ipa": "/pliz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_please_2",
+          "sentence": "Could you pass the salt, please?",
+          "target": "please",
+          "ipa": "/pliz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pliz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

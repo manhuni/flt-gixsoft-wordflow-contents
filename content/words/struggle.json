@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_struggle",
+  "text": "struggle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "struggles"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_struggle_1",
+      "pos": "noun",
+      "definition": "a long, hard effort to get something or to deal with a difficult situation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_struggle_1",
+          "sentence": "Their struggle for equal pay lasted many years.",
+          "target": "struggle",
+          "ipa": "/ˈstɹʌɡ.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_struggle_2",
+          "sentence": "After a long struggle with illness, he went back to work.",
+          "target": "struggle",
+          "ipa": "/ˈstɹʌɡ.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈstɹʌɡ.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

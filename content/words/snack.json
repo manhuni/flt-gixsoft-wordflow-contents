@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_snack",
+  "text": "snack",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "snacks"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_snack_1",
+      "pos": "noun",
+      "definition": "a small amount of food that you eat between meals, or a small, quick meal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_snack_1",
+          "sentence": "I usually have a snack after school.",
+          "target": "snack",
+          "ipa": "/snæk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_snack_2",
+          "sentence": "Fruit makes a healthy snack.",
+          "target": "snack",
+          "ipa": "/snæk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/snæk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

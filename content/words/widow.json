@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_widow",
+  "text": "widow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "widows"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_widow_1",
+      "pos": "noun",
+      "definition": "a woman whose husband has died and who has not married again",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_widow_1",
+          "sentence": "She has been a widow for ten years.",
+          "target": "widow",
+          "ipa": "/ˈwɪd.oʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_widow_2",
+          "sentence": "My grandmother was left a widow when she was forty.",
+          "target": "widow",
+          "ipa": "/ˈwɪd.oʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwɪd.oʊ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

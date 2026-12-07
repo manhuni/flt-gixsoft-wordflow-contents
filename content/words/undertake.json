@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_undertake",
+  "text": "undertake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "undertakes",
+    "undertook",
+    "undertaken",
+    "undertaking"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_undertake_1",
+      "pos": "verb",
+      "definition": "accept a piece of work or a responsibility and start doing it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_undertake_1",
+          "sentence": "The company undertook a study of the problem.",
+          "target": "The",
+          "ipa": "/ˌʌn.dɚˈtɛɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_undertake_2",
+          "sentence": "She undertook the job of organizing the wedding.",
+          "target": "She",
+          "ipa": "/ˌʌn.dɚˈtɛɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌʌn.dɚˈtɛɪk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

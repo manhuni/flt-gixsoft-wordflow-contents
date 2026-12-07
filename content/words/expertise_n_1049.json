@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_expertise_n_1049",
+  "text": "expertise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_expertise_n_1049_1",
+      "pos": "noun",
+      "definition": "special skill or knowledge in a particular subject or activity, gained through training or experience",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_expertise_n_1049_1",
+          "sentence": "We need someone with expertise in computer security.",
+          "target": "expertise",
+          "ipa": "/ˌɛk.spɚˈtiz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_expertise_n_1049_2",
+          "sentence": "She brought a lot of technical expertise to the project.",
+          "target": "expertise",
+          "ipa": "/ˌɛk.spɚˈtiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɛk.spɚˈtiz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

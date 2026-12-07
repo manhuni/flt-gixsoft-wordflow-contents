@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_rub",
+  "text": "rub",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rubs",
+    "rubbed",
+    "rubbing"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rub_1",
+      "pos": "verb",
+      "definition": "press your hand or something else against a surface and move it backward and forward",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + adverb",
+          "verb + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rub_1",
+          "sentence": "She rubbed her eyes and yawned.",
+          "target": "rub",
+          "ipa": "/ɹʌb/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rub_2",
+          "sentence": "He rubbed his hands together to keep warm.",
+          "target": "rub",
+          "ipa": "/ɹʌb/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹʌb/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

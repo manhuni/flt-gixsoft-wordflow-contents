@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_poverty",
+  "text": "poverty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_poverty_1",
+      "pos": "noun",
+      "definition": "the state of having very little money and not enough for basic needs such as food and a home",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_poverty_1",
+          "sentence": "Many families in the city live in poverty.",
+          "target": "poverty",
+          "ipa": "/ˈpɑ.vɚ.ti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_poverty_2",
+          "sentence": "She grew up in poverty, but she worked hard to change her life.",
+          "target": "poverty",
+          "ipa": "/ˈpɑ.vɚ.ti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɑ.vɚ.ti/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

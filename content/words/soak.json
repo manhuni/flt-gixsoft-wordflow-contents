@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_soak",
+  "text": "soak",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "soaks",
+    "soaked",
+    "soaking"
+  ],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_soak_1",
+      "pos": "verb",
+      "definition": "put something in a liquid and leave it there for a time, or stay in a liquid for a time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_soak_1",
+          "sentence": "Soak the beans in water overnight.",
+          "target": "Soak",
+          "ipa": "/soʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_soak_2",
+          "sentence": "Leave the dirty pan to soak.",
+          "target": "soak",
+          "ipa": "/soʊk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/soʊk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

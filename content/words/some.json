@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_some",
+  "text": "some",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_some_1",
+      "pos": "determiner",
+      "definition": "used before a plural or uncountable noun for an amount or number that is not stated or not important",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_some_1",
+          "sentence": "There is some soup left if you are hungry.",
+          "target": "some",
+          "ipa": "/sʌm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_some_2",
+          "sentence": "Some friends of mine live near here.",
+          "target": "Some",
+          "ipa": "/sʌm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sʌm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

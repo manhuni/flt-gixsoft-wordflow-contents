@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_accepted_adj_18",
+  "text": "accepted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_accepted_adj_18_1",
+      "pos": "adjective",
+      "definition": "generally agreed by most people to be true, right, or normal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_accepted_adj_18_1",
+          "sentence": "It's an accepted fact that children need sleep.",
+          "target": "accepted",
+          "ipa": "/ækˈsɛp.tɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_accepted_adj_18_2",
+          "sentence": "Shaking hands is the accepted way to greet people here.",
+          "target": "accepted",
+          "ipa": "/ækˈsɛp.tɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ækˈsɛp.tɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

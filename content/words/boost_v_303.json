@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_boost_v_303",
+  "text": "boost",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "boosts",
+    "boosted",
+    "boosting"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_boost_v_303_1",
+      "pos": "verb",
+      "definition": "make something increase, improve, or become more successful",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_boost_v_303_1",
+          "sentence": "Winning the game boosted the players' confidence.",
+          "target": "boost",
+          "ipa": "/bust/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_boost_v_303_2",
+          "sentence": "The new road should boost trade in the town.",
+          "target": "boost",
+          "ipa": "/bust/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bust/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

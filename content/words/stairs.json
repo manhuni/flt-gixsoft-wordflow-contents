@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_stairs",
+  "text": "stairs",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stairs_1",
+      "pos": "noun",
+      "definition": "a set of steps that lead from one level of a building to another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "plural only"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stairs_1",
+          "sentence": "She ran down the stairs to answer the door.",
+          "target": "stairs",
+          "ipa": "/stɛɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stairs_2",
+          "sentence": "My bedroom is at the top of the stairs.",
+          "target": "stairs",
+          "ipa": "/stɛɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/stɛɹz/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

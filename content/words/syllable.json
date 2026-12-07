@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_syllable",
+  "text": "syllable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "syllables"
+  ],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_syllable_1",
+      "pos": "noun",
+      "definition": "one of the parts of a word that each have a single vowel sound, such as each of the three parts of **banana**",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_syllable_1",
+          "sentence": "The word \"water\" has two syllables.",
+          "target": "syllable",
+          "ipa": "/ˈsɪl.ə.bəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_syllable_2",
+          "sentence": "Put the stress on the second syllable.",
+          "target": "syllable",
+          "ipa": "/ˈsɪl.ə.bəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪl.ə.bəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

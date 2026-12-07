@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_former_adj_1258",
+  "text": "former",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_former_adj_1258_1",
+      "pos": "adjective",
+      "definition": "having had a particular job, position, or role in the past, but not now",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_former_adj_1258_1",
+          "sentence": "The former president gave a speech at the opening.",
+          "target": "former",
+          "ipa": "/ˈfɔɹ.mɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_former_adj_1258_2",
+          "sentence": "I met a former student of mine at the station.",
+          "target": "former",
+          "ipa": "/ˈfɔɹ.mɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɔɹ.mɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

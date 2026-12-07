@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_energy_n_918",
+  "text": "energy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "energies"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_energy_n_918_1",
+      "pos": "noun",
+      "definition": "the physical and mental strength that lets you be active and work hard",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_energy_n_918_1",
+          "sentence": "I don't have the energy to cook tonight.",
+          "target": "energy",
+          "ipa": "/ˈɛn.ɚ.dʒi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_energy_n_918_2",
+          "sentence": "The children are full of energy this morning.",
+          "target": "energy",
+          "ipa": "/ˈɛn.ɚ.dʒi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.ɚ.dʒi/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

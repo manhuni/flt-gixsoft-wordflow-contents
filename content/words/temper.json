@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_temper",
+  "text": "temper",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "tempers"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_temper_1",
+      "pos": "noun",
+      "definition": "a person's nature, especially how quickly or slowly they become angry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "usually singular"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_temper_1",
+          "sentence": "He has a terrible temper.",
+          "target": "temper",
+          "ipa": "/ˈtɛm.pɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_temper_2",
+          "sentence": "Sam needs to learn to control his temper.",
+          "target": "temper",
+          "ipa": "/ˈtɛm.pɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtɛm.pɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

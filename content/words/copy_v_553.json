@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_copy_v_553",
+  "text": "copy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "copies",
+    "copied",
+    "copying"
+  ],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_copy_v_553_1",
+      "pos": "verb",
+      "definition": "make something that is the same as, or very like, something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_copy_v_553_1",
+          "sentence": "Can you copy this page for me?",
+          "target": "copy",
+          "ipa": "/ˈkɑ.pi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_copy_v_553_2",
+          "sentence": "I copied the address into my notebook.",
+          "target": "I",
+          "ipa": "/ˈkɑ.pi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑ.pi/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

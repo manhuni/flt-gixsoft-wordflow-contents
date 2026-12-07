@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_sky",
+  "text": "sky",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "skies"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_sky_1",
+      "pos": "noun",
+      "definition": "the space above the earth that you see when you look up, where clouds, the sun, the moon, and the stars appear",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "usually singular"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_sky_1",
+          "sentence": "The sky was blue and clear.",
+          "target": "sky",
+          "ipa": "/skaɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_sky_2",
+          "sentence": "There wasn't a cloud in the sky.",
+          "target": "sky",
+          "ipa": "/skaɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/skaɪ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

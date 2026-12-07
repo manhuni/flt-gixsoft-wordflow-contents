@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_racing",
+  "text": "racing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_racing_1",
+      "pos": "noun",
+      "definition": "the sport of competing to see which horse, car, boat, bicycle, or person is the fastest",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_racing_1",
+          "sentence": "He has loved auto racing since he was a boy.",
+          "target": "racing",
+          "ipa": "/ˈɹɛɪ.sɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_racing_2",
+          "sentence": "She watches horse racing on television every Saturday.",
+          "target": "racing",
+          "ipa": "/ˈɹɛɪ.sɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛɪ.sɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

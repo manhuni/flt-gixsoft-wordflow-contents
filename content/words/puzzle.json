@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_puzzle",
+  "text": "puzzle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "puzzles"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_puzzle_1",
+      "pos": "noun",
+      "definition": "a game or a toy that you have to think about carefully in order to solve it, or that you put together from pieces",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_puzzle_1",
+          "sentence": "My grandfather does the crossword puzzle every morning.",
+          "target": "puzzle",
+          "ipa": "/ˈpʌz.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_puzzle_2",
+          "sentence": "The children spent the afternoon on a thousand-piece puzzle.",
+          "target": "puzzle",
+          "ipa": "/ˈpʌz.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpʌz.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

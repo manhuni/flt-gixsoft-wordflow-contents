@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_urge",
+  "text": "urge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "urges",
+    "urged",
+    "urging"
+  ],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_urge_1",
+      "pos": "verb",
+      "definition": "try very hard to make someone do something, by telling them strongly that they should",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object + to-infinitive",
+          "verb + direct speech"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_urge_1",
+          "sentence": "I urge you to think about this again.",
+          "target": "urge",
+          "ipa": "/ɝdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_urge_2",
+          "sentence": "Doctors urge people to get more sleep.",
+          "target": "urge",
+          "ipa": "/ɝdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɝdʒ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

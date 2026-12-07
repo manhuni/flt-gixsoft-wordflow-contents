@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_clear_v_445",
+  "text": "clear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "clears",
+    "cleared",
+    "clearing"
+  ],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_clear_v_445_1",
+      "pos": "verb",
+      "definition": "take things away from a place, or take away things that are in the way, so that the place is empty, tidy, or open",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_clear_v_445_1",
+          "sentence": "Can you clear the table, please?",
+          "target": "clear",
+          "ipa": "/klɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_clear_v_445_2",
+          "sentence": "We cleared the snow from the path.",
+          "target": "clear",
+          "ipa": "/klɪɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɪɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

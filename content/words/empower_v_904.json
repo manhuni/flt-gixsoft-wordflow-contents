@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_empower_v_904",
+  "text": "empower",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "empowers",
+    "empowered",
+    "empowering"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_empower_v_904_1",
+      "pos": "verb",
+      "definition": "give someone the confidence, skills, or freedom to control their own life and make their own choices",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_empower_v_904_1",
+          "sentence": "Education empowers women to make their own decisions.",
+          "target": "empower",
+          "ipa": "/ɪmˈpaʊ.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_empower_v_904_2",
+          "sentence": "The program aims to empower young people in poor areas.",
+          "target": "empower",
+          "ipa": "/ɪmˈpaʊ.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪmˈpaʊ.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

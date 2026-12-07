@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_mixture",
+  "text": "mixture",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "mixtures"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_mixture_1",
+      "pos": "noun",
+      "definition": "a mix of two or more different things, qualities, or feelings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "usually singular"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_mixture_1",
+          "sentence": "The trip was a mixture of fun and hard work.",
+          "target": "mixture",
+          "ipa": "/ˈmɪks.tʃɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_mixture_2",
+          "sentence": "She felt a strange mixture of excitement and fear.",
+          "target": "mixture",
+          "ipa": "/ˈmɪks.tʃɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈmɪks.tʃɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

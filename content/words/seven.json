@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_seven",
+  "text": "seven",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_seven_1",
+      "pos": "noun",
+      "definition": "the number 7, one more than six",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_seven_1",
+          "sentence": "I usually get up at seven.",
+          "target": "seven",
+          "ipa": "/ˈsɛv.ən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_seven_2",
+          "sentence": "She has worked here for seven years.",
+          "target": "seven",
+          "ipa": "/ˈsɛv.ən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛv.ən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

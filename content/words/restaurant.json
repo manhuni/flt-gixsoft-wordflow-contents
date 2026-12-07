@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_restaurant",
+  "text": "restaurant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "restaurants"
+  ],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_restaurant_1",
+      "pos": "noun",
+      "definition": "a place where you can buy a meal and eat it, usually sitting at a table",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_restaurant_1",
+          "sentence": "We had dinner at a small restaurant near the river.",
+          "target": "restaurant",
+          "ipa": "/ˈɹɛs.tə.ɹɑnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_restaurant_2",
+          "sentence": "The restaurant is closed on Mondays.",
+          "target": "restaurant",
+          "ipa": "/ˈɹɛs.tə.ɹɑnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛs.tə.ɹɑnt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

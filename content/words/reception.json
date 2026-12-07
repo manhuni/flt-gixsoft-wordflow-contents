@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reception",
+  "text": "reception",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "receptions"
+  ],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reception_1",
+      "pos": "noun",
+      "definition": "the place inside the entrance of a hotel, office, or hospital where visitors go when they arrive",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reception_1",
+          "sentence": "Please leave your key at reception when you go out.",
+          "target": "reception",
+          "ipa": "/ɹɪˈsɛp.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reception_2",
+          "sentence": "Ask at reception if you need a taxi.",
+          "target": "reception",
+          "ipa": "/ɹɪˈsɛp.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈsɛp.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

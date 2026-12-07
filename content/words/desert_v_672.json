@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_desert_v_672",
+  "text": "desert",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "deserts",
+    "deserted",
+    "deserting"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_desert_v_672_1",
+      "pos": "verb",
+      "definition": "leave someone and stop helping or supporting them, especially when they need you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_desert_v_672_1",
+          "sentence": "He deserted his wife and children.",
+          "target": "desert",
+          "ipa": "/dɪˈzɝt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_desert_v_672_2",
+          "sentence": "Her friends deserted her when she lost her job.",
+          "target": "desert",
+          "ipa": "/dɪˈzɝt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzɝt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

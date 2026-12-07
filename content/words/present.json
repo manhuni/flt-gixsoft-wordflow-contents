@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_present",
+  "text": "present",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_present_1",
+      "pos": "adjective",
+      "definition": "in a place or at an event",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "predicative only",
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_present_1",
+          "sentence": "How many people were present at the meeting?",
+          "target": "present",
+          "ipa": "/ˈpɹɛz.ənt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_present_2",
+          "sentence": "Everyone present agreed with the plan.",
+          "target": "present",
+          "ipa": "/ˈpɹɛz.ənt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɹɛz.ənt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

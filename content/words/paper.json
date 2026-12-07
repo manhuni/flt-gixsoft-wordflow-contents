@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_paper",
+  "text": "paper",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "papers"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_paper_1",
+      "pos": "noun",
+      "definition": "thin, flat material made from wood, used for writing on, printing on, or wrapping things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_paper_1",
+          "sentence": "Write your answers on a sheet of paper.",
+          "target": "paper",
+          "ipa": "/ˈpɛɪ.pɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_paper_2",
+          "sentence": "The present was wrapped in brown paper.",
+          "target": "paper",
+          "ipa": "/ˈpɛɪ.pɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɛɪ.pɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

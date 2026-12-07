@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_organ",
+  "text": "organ",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "organs"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_organ_1",
+      "pos": "noun",
+      "definition": "a part of the body of a person, an animal, or a plant, such as the heart or the liver, that has a particular job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_organ_1",
+          "sentence": "The doctors checked all her organs.",
+          "target": "organ",
+          "ipa": "/ˈɔɹ.ɡən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_organ_2",
+          "sentence": "He has been waiting a long time for a new organ.",
+          "target": "organ",
+          "ipa": "/ˈɔɹ.ɡən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔɹ.ɡən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

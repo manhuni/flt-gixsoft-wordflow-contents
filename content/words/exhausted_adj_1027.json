@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_exhausted_adj_1027",
+  "text": "exhausted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_exhausted_adj_1027_1",
+      "pos": "adjective",
+      "definition": "extremely tired, with no energy left",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_exhausted_adj_1027_1",
+          "sentence": "I was exhausted after the long drive.",
+          "target": "exhausted",
+          "ipa": "/ɪɡˈzɑ.stɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_exhausted_adj_1027_2",
+          "sentence": "The exhausted runners lay down on the grass.",
+          "target": "exhausted",
+          "ipa": "/ɪɡˈzɑ.stɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪɡˈzɑ.stɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

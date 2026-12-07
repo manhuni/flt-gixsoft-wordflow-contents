@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_rental",
+  "text": "rental",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rentals"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rental_1",
+      "pos": "noun",
+      "definition": "an arrangement in which people pay money to use something, such as a car or tools, that belongs to someone else for a time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rental_1",
+          "sentence": "Car rental is cheap at the airport.",
+          "target": "rental",
+          "ipa": "/ˈɹɛn.təl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rental_2",
+          "sentence": "The price of the trip includes bike rental.",
+          "target": "rental",
+          "ipa": "/ˈɹɛn.təl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɹɛn.təl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

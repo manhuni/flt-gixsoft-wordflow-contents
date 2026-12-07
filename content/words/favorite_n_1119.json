@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_favorite_n_1119",
+  "text": "favorite",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "favorites"
+  ],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_favorite_n_1119_1",
+      "pos": "noun",
+      "definition": "a person or thing that you like more than the others of the same kind",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_favorite_n_1119_1",
+          "sentence": "This song is my favorite.",
+          "target": "favorite",
+          "ipa": "/ˈfɛɪ.vəɹ.ɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_favorite_n_1119_2",
+          "sentence": "Which of the paintings is your favorite?",
+          "target": "favorite",
+          "ipa": "/ˈfɛɪ.vəɹ.ɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfɛɪ.vəɹ.ɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

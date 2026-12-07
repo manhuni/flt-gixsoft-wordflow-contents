@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_stuff",
+  "text": "stuff",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stuff_1",
+      "pos": "noun",
+      "definition": "things in general, especially when you do not want to or cannot name them exactly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stuff_1",
+          "sentence": "Can I leave my stuff here?",
+          "target": "stuff",
+          "ipa": "/stʌf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stuff_2",
+          "sentence": "There's a lot of stuff in the garage that we never use.",
+          "target": "stuff",
+          "ipa": "/stʌf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/stʌf/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

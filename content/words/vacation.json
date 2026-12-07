@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_vacation",
+  "text": "vacation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "vacations"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_vacation_1",
+      "pos": "noun",
+      "definition": "a period of time when you do not go to work or school and often travel somewhere for pleasure",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_vacation_1",
+          "sentence": "We're going on vacation next week.",
+          "target": "vacation",
+          "ipa": "/vɛɪˈkɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_vacation_2",
+          "sentence": "She's on vacation until Monday.",
+          "target": "vacation",
+          "ipa": "/vɛɪˈkɛɪ.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/vɛɪˈkɛɪ.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lx_argos3_tourism",
+  "text": "tourism",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_tourism_1",
+      "pos": "noun",
+      "definition": "the business of providing hotels, trips, and other services for people who are traveling for pleasure, or the activity of traveling for pleasure",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_tourism_1",
+          "sentence": "Tourism is very important to the island's economy.",
+          "target": "Tourism",
+          "ipa": "/ˈtʊɹ.ɪ.zəm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_tourism_2",
+          "sentence": "The town depends on tourism for jobs.",
+          "target": "tourism",
+          "ipa": "/ˈtʊɹ.ɪ.zəm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʊɹ.ɪ.zəm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

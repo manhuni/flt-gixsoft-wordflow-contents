@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_tomato",
+  "text": "tomato",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "tomatoes"
+  ],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_tomato_1",
+      "pos": "noun",
+      "definition": "a soft, round, red fruit with a lot of juice, eaten raw in salads or cooked as a vegetable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_tomato_1",
+          "sentence": "Slice the tomatoes and add them to the salad.",
+          "target": "tomato",
+          "ipa": "/təˈmɛɪ.toʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_tomato_2",
+          "sentence": "I'd like a cheese and tomato sandwich, please.",
+          "target": "tomato",
+          "ipa": "/təˈmɛɪ.toʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/təˈmɛɪ.toʊ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

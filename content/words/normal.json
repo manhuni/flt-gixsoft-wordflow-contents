@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_normal",
+  "text": "normal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_normal_1",
+      "pos": "adjective",
+      "definition": "usual, ordinary, and what people expect",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_normal_1",
+          "sentence": "It was just a normal day at work.",
+          "target": "normal",
+          "ipa": "/ˈnɔɹ.məl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_normal_2",
+          "sentence": "It's normal to feel tired after a long trip.",
+          "target": "normal",
+          "ipa": "/ˈnɔɹ.məl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈnɔɹ.məl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

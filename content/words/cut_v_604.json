@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos4_cut_v_604",
+  "text": "cut",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "cuts",
+    "cutting"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_cut_v_604_1",
+      "pos": "verb",
+      "definition": "divide something into pieces, or remove a part of it, with a knife, scissors, or another sharp tool",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_cut_v_604_1",
+          "sentence": "Cut the bread into thin slices.",
+          "target": "Cut",
+          "ipa": "/kʌt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_cut_v_604_2",
+          "sentence": "Can you cut me a piece of cake?",
+          "target": "cut",
+          "ipa": "/kʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʌt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

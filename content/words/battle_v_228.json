@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_battle_v_228",
+  "text": "battle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "battles",
+    "battled",
+    "battling"
+  ],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_battle_v_228_1",
+      "pos": "verb",
+      "definition": "try very hard to deal with a difficult situation or to achieve something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_battle_v_228_1",
+          "sentence": "She battled with illness for years.",
+          "target": "battle",
+          "ipa": "/ˈbæt.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_battle_v_228_2",
+          "sentence": "Firefighters battled to save the house.",
+          "target": "battle",
+          "ipa": "/ˈbæt.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæt.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

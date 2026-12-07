@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fold_n_1221",
+  "text": "fold",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "folds"
+  ],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fold_n_1221_1",
+      "pos": "noun",
+      "definition": "a line made in paper or cloth when you bend one part of it over another part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fold_n_1221_1",
+          "sentence": "Cut the paper along the fold.",
+          "target": "fold",
+          "ipa": "/foʊld/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fold_n_1221_2",
+          "sentence": "There was a sharp fold down the middle of the letter.",
+          "target": "fold",
+          "ipa": "/foʊld/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/foʊld/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

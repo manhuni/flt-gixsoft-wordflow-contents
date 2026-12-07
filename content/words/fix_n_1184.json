@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fix_n_1184",
+  "text": "fix",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fixes"
+  ],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fix_n_1184_1",
+      "pos": "noun",
+      "definition": "a way of solving a problem or repairing something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fix_n_1184_1",
+          "sentence": "There's no quick fix for this problem.",
+          "target": "fix",
+          "ipa": "/fɪks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fix_n_1184_2",
+          "sentence": "The company is working on a fix for the software bug.",
+          "target": "fix",
+          "ipa": "/fɪks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fɪks/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

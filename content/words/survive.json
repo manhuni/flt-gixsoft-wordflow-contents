@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_survive",
+  "text": "survive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "survives",
+    "survived",
+    "surviving"
+  ],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_survive_1",
+      "pos": "verb",
+      "definition": "continue to live after something dangerous, such as an accident, an illness, or a war",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_survive_1",
+          "sentence": "Only two people survived the crash.",
+          "target": "survive",
+          "ipa": "/sɚˈvaɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_survive_2",
+          "sentence": "She was badly hurt, but she survived.",
+          "target": "survive",
+          "ipa": "/sɚˈvaɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sɚˈvaɪv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_feed_v_1126",
+  "text": "feed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "feeds",
+    "fed",
+    "feeding"
+  ],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_feed_v_1126_1",
+      "pos": "verb",
+      "definition": "give food to a person or an animal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_feed_v_1126_1",
+          "sentence": "Can you feed the cat while I am away?",
+          "target": "feed",
+          "ipa": "/fid/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_feed_v_1126_2",
+          "sentence": "She was feeding the baby with a spoon.",
+          "target": "feed",
+          "ipa": "/fid/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/fid/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

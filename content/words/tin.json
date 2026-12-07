@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_tin",
+  "text": "tin",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "tins"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_tin_1",
+      "pos": "noun",
+      "definition": "a soft silver-white metal, often used as a thin covering on other metals to protect them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_tin_1",
+          "sentence": "The roof was made of tin.",
+          "target": "tin",
+          "ipa": "/tɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_tin_2",
+          "sentence": "The old tin roof was loud in the rain.",
+          "target": "tin",
+          "ipa": "/tɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tɪn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

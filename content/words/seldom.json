@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_seldom",
+  "text": "seldom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_seldom_1",
+      "pos": "adverb",
+      "definition": "not often",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_seldom_1",
+          "sentence": "We seldom go out to eat these days.",
+          "target": "seldom",
+          "ipa": "/ˈsɛl.dəm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_seldom_2",
+          "sentence": "He is seldom late for work.",
+          "target": "seldom",
+          "ipa": "/ˈsɛl.dəm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛl.dəm/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

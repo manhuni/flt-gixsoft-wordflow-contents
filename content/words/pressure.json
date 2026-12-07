@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_pressure",
+  "text": "pressure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pressures"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pressure_1",
+      "pos": "noun",
+      "definition": "the force produced when something pushes against or on something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pressure_1",
+          "sentence": "The water pressure in this building is very low.",
+          "target": "pressure",
+          "ipa": "/ˈpɹɛʃ.ɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pressure_2",
+          "sentence": "Check the air pressure in your tires before a long trip.",
+          "target": "pressure",
+          "ipa": "/ˈpɹɛʃ.ɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɹɛʃ.ɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

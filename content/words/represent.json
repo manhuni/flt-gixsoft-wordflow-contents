@@ -1,0 +1,57 @@
+{
+  "id": "lx_argos3_represent",
+  "text": "represent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "represents",
+    "represented",
+    "representing"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_represent_1",
+      "pos": "verb",
+      "definition": "speak or act officially for another person or a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_represent_1",
+          "sentence": "She represents the workers in talks with the company.",
+          "target": "represent",
+          "ipa": "/ˌɹɛp.ɹɪˈzɛnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_represent_2",
+          "sentence": "Our lawyer will represent us in court.",
+          "target": "represent",
+          "ipa": "/ˌɹɛp.ɹɪˈzɛnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌɹɛp.ɹɪˈzɛnt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

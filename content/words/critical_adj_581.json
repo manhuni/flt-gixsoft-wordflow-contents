@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_critical_adj_581",
+  "text": "critical",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_critical_adj_581_1",
+      "pos": "adjective",
+      "definition": "saying what you think is bad or wrong about someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_critical_adj_581_1",
+          "sentence": "The report was highly critical of the hospital.",
+          "target": "critical",
+          "ipa": "/ˈkɹɪt.ɪ.kəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_critical_adj_581_2",
+          "sentence": "Why are you always so critical?",
+          "target": "critical",
+          "ipa": "/ˈkɹɪt.ɪ.kəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹɪt.ɪ.kəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

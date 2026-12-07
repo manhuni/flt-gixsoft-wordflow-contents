@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_paste",
+  "text": "paste",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pastes"
+  ],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_paste_1",
+      "pos": "noun",
+      "definition": "a soft, wet mixture, usually made by mixing a powder with a liquid",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_paste_1",
+          "sentence": "Mix the flour and water into a smooth paste.",
+          "target": "paste",
+          "ipa": "/pɛɪst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_paste_2",
+          "sentence": "The dentist put a white paste on my tooth.",
+          "target": "paste",
+          "ipa": "/pɛɪst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pɛɪst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

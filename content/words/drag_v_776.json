@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_drag_v_776",
+  "text": "drag",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "drags",
+    "dragged",
+    "dragging"
+  ],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_drag_v_776_1",
+      "pos": "verb",
+      "definition": "pull something heavy along the ground or across a surface, often with difficulty",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_drag_v_776_1",
+          "sentence": "He dragged the heavy box across the floor.",
+          "target": "drag",
+          "ipa": "/dɹæɡ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_drag_v_776_2",
+          "sentence": "We dragged the boat up onto the beach.",
+          "target": "drag",
+          "ipa": "/dɹæɡ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɹæɡ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

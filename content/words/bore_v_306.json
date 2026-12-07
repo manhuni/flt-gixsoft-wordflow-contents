@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_bore_v_306",
+  "text": "bore",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "bores",
+    "bored",
+    "boring"
+  ],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_bore_v_306_1",
+      "pos": "verb",
+      "definition": "make someone feel tired and not interested, by being dull",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_bore_v_306_1",
+          "sentence": "His long stories always bore me.",
+          "target": "bore",
+          "ipa": "/bɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_bore_v_306_2",
+          "sentence": "I won't bore you with all the details.",
+          "target": "bore",
+          "ipa": "/bɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɔɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

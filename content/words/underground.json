@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_underground",
+  "text": "underground",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_underground_1",
+      "pos": "noun",
+      "definition": "a system of trains that run under the ground in a city",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "singular only"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_underground_1",
+          "sentence": "We took the underground to the museum.",
+          "target": "underground",
+          "ipa": "/ˈʌn.dɚˌɡɹaʊnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_underground_2",
+          "sentence": "It's quicker to go by underground.",
+          "target": "underground",
+          "ipa": "/ˈʌn.dɚˌɡɹaʊnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈʌn.dɚˌɡɹaʊnd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

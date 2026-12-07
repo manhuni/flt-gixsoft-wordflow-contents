@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_centimeter_n_398",
+  "text": "centimeter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "centimeters"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_centimeter_n_398_1",
+      "pos": "noun",
+      "definition": "a small unit for measuring length, one of the 100 equal parts of a meter",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_centimeter_n_398_1",
+          "sentence": "The table is 75 centimeters high.",
+          "target": "centimeter",
+          "ipa": "/ˈsɛn.tə.mi.tɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_centimeter_n_398_2",
+          "sentence": "Cut the paper into strips two centimeters wide.",
+          "target": "centimeter",
+          "ipa": "/ˈsɛn.tə.mi.tɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛn.tə.mi.tɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

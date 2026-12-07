@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_triangle",
+  "text": "triangle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "triangles"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_triangle_1",
+      "pos": "noun",
+      "definition": "a flat shape with three straight sides and three angles",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_triangle_1",
+          "sentence": "Draw a triangle on the board.",
+          "target": "triangle",
+          "ipa": "/ˈtɹaɪ.æŋ.ɡəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_triangle_2",
+          "sentence": "The roof is shaped like a triangle.",
+          "target": "triangle",
+          "ipa": "/ˈtɹaɪ.æŋ.ɡəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtɹaɪ.æŋ.ɡəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

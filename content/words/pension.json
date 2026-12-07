@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_pension",
+  "text": "pension",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "pensions"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_pension_1",
+      "pos": "noun",
+      "definition": "an amount of money paid regularly by the government or a former employer to someone who has stopped working because of their age or poor health",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "often before another noun"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_pension_1",
+          "sentence": "My grandmother lives on her pension.",
+          "target": "pension",
+          "ipa": "/ˈpɛn.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_pension_2",
+          "sentence": "He retired at sixty-five on a full pension.",
+          "target": "pension",
+          "ipa": "/ˈpɛn.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɛn.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

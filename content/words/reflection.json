@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reflection",
+  "text": "reflection",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "reflections"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reflection_1",
+      "pos": "noun",
+      "definition": "an image that you see in a mirror, in water, or on glass",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reflection_1",
+          "sentence": "She looked at her reflection in the store window.",
+          "target": "reflection",
+          "ipa": "/ɹɪˈflɛk.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reflection_2",
+          "sentence": "We could see the reflection of the trees in the lake.",
+          "target": "reflection",
+          "ipa": "/ɹɪˈflɛk.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈflɛk.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

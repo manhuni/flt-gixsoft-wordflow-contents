@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_clip_n_452",
+  "text": "clip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "clips"
+  ],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_clip_n_452_1",
+      "pos": "noun",
+      "definition": "a short part of a film or a television program, or a short video, that is shown on its own",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_clip_n_452_1",
+          "sentence": "They showed a clip from the new movie.",
+          "target": "clip",
+          "ipa": "/klɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_clip_n_452_2",
+          "sentence": "She posted a funny clip of her cat online.",
+          "target": "clip",
+          "ipa": "/klɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɪp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

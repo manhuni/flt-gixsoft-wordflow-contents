@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_emerge_v_894",
+  "text": "emerge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "emerges",
+    "emerged",
+    "emerging"
+  ],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_emerge_v_894_1",
+      "pos": "verb",
+      "definition": "come out of a place, or from behind or under something, so that you can be seen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_emerge_v_894_1",
+          "sentence": "A cat emerged from under the car.",
+          "target": "emerge",
+          "ipa": "/ɪˈmɝdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_emerge_v_894_2",
+          "sentence": "She emerged from the water shaking with cold.",
+          "target": "emerge",
+          "ipa": "/ɪˈmɝdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈmɝdʒ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

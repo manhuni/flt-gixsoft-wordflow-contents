@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_confusing_adj_520",
+  "text": "confusing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_confusing_adj_520_1",
+      "pos": "adjective",
+      "definition": "difficult to understand, or making you unsure about what is happening or what to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_confusing_adj_520_1",
+          "sentence": "The instructions were really confusing.",
+          "target": "confusing",
+          "ipa": "/kənˈfju.zɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_confusing_adj_520_2",
+          "sentence": "It's confusing to have two people with the same name in the class.",
+          "target": "confusing",
+          "ipa": "/kənˈfju.zɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈfju.zɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

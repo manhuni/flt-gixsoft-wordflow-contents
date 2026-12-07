@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_stroke",
+  "text": "stroke",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "strokes"
+  ],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_stroke_1",
+      "pos": "noun",
+      "definition": "a sudden serious illness caused when blood cannot reach part of the brain or when there is bleeding in the brain, which can leave a person unable to move or speak well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_stroke_1",
+          "sentence": "My grandfather had a stroke and spent a month in the hospital.",
+          "target": "stroke",
+          "ipa": "/stɹoʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_stroke_2",
+          "sentence": "She recovered well after a mild stroke.",
+          "target": "stroke",
+          "ipa": "/stɹoʊk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/stɹoʊk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

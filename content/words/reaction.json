@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_reaction",
+  "text": "reaction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "reactions"
+  ],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_reaction_1",
+      "pos": "noun",
+      "definition": "something that you feel, say, or do because of something that has happened",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_reaction_1",
+          "sentence": "What was his reaction when you told him the news?",
+          "target": "reaction",
+          "ipa": "/ɹiˈæk.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_reaction_2",
+          "sentence": "My first reaction was to laugh.",
+          "target": "reaction",
+          "ipa": "/ɹiˈæk.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹiˈæk.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

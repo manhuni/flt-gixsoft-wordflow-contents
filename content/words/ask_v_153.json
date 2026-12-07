@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_ask_v_153",
+  "text": "ask",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "asks",
+    "asked",
+    "asking"
+  ],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_ask_v_153_1",
+      "pos": "verb",
+      "definition": "put a question to someone in order to get information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_ask_v_153_1",
+          "sentence": "Can I ask you something?",
+          "target": "ask",
+          "ipa": "/æsk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_ask_v_153_2",
+          "sentence": "She asked me where I was going.",
+          "target": "ask",
+          "ipa": "/æsk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æsk/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

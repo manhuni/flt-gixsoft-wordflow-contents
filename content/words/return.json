@@ -1,0 +1,55 @@
+{
+  "id": "lx_argos3_return",
+  "text": "return",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "returns"
+  ],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_return_1",
+      "pos": "noun",
+      "definition": "the act of coming or going back to a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable",
+        "codes": [
+          "usually singular"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_return_1",
+          "sentence": "On her return, she found the house empty.",
+          "target": "return",
+          "ipa": "/ɹɪˈtɝn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_return_2",
+          "sentence": "We look forward to your return.",
+          "target": "return",
+          "ipa": "/ɹɪˈtɝn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪˈtɝn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_female_n_1131",
+  "text": "female",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "females"
+  ],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_female_n_1131_1",
+      "pos": "noun",
+      "definition": "an animal that belongs to the sex that can produce eggs or give birth to young",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_female_n_1131_1",
+          "sentence": "The female lays her eggs in the sand.",
+          "target": "female",
+          "ipa": "/ˈfi.mɛɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_female_n_1131_2",
+          "sentence": "In this kind of bird, the females are larger than the males.",
+          "target": "female",
+          "ipa": "/ˈfi.mɛɪl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfi.mɛɪl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

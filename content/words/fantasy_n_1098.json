@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_fantasy_n_1098",
+  "text": "fantasy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "fantasies"
+  ],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fantasy_n_1098_1",
+      "pos": "noun",
+      "definition": "a situation that you imagine, especially a pleasant one that you would like to happen but that probably will not happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fantasy_n_1098_1",
+          "sentence": "His fantasy is to quit his job and live on a boat.",
+          "target": "fantasy",
+          "ipa": "/ˈfæn.tə.si/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fantasy_n_1098_2",
+          "sentence": "As a child, she had fantasies about becoming a famous singer.",
+          "target": "As",
+          "ipa": "/ˈfæn.tə.si/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfæn.tə.si/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

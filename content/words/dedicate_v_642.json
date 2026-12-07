@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_dedicate_v_642",
+  "text": "dedicate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "dedicates",
+    "dedicated",
+    "dedicating"
+  ],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_dedicate_v_642_1",
+      "pos": "verb",
+      "definition": "give all or a lot of your time and effort to something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_dedicate_v_642_1",
+          "sentence": "She dedicated her life to helping children.",
+          "target": "dedicate",
+          "ipa": "/ˈdɛd.ɪ.kɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_dedicate_v_642_2",
+          "sentence": "He has dedicated himself to his music.",
+          "target": "dedicate",
+          "ipa": "/ˈdɛd.ɪ.kɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛd.ɪ.kɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

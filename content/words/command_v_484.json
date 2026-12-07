@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_command_v_484",
+  "text": "command",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "commands",
+    "commanded",
+    "commanding"
+  ],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_command_v_484_1",
+      "pos": "verb",
+      "definition": "officially tell someone to do something, using your authority",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_command_v_484_1",
+          "sentence": "The officer commanded the soldiers to stop.",
+          "target": "command",
+          "ipa": "/kəˈmænd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_command_v_484_2",
+          "sentence": "The judge commanded that the man be released.",
+          "target": "command",
+          "ipa": "/kəˈmænd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmænd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

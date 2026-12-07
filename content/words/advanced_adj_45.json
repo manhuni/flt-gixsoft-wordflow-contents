@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_advanced_adj_45",
+  "text": "advanced",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_advanced_adj_45_1",
+      "pos": "adjective",
+      "definition": "using the newest ideas and methods",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_advanced_adj_45_1",
+          "sentence": "The hospital has the most advanced equipment in the region.",
+          "target": "advanced",
+          "ipa": "/ədˈvænst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_advanced_adj_45_2",
+          "sentence": "This phone is much more advanced than my old one.",
+          "target": "advanced",
+          "ipa": "/ədˈvænst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ədˈvænst/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_shape",
+  "text": "shape",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "shapes"
+  ],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_shape_1",
+      "pos": "noun",
+      "definition": "the form of the outside edges or surface of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_shape_1",
+          "sentence": "The cake was in the shape of a heart.",
+          "target": "shape",
+          "ipa": "/ʃɛɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_shape_2",
+          "sentence": "Leaves come in many different shapes and sizes.",
+          "target": "shape",
+          "ipa": "/ʃɛɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃɛɪp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

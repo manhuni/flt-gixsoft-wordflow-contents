@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_extra_n_1062",
+  "text": "extra",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "extras"
+  ],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_extra_n_1062_1",
+      "pos": "noun",
+      "definition": "something added to what is usual or basic, often something that you must pay more for",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_extra_n_1062_1",
+          "sentence": "The car comes with extras such as a sunroof and leather seats.",
+          "target": "extra",
+          "ipa": "/ˈɛk.stɹə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_extra_n_1062_2",
+          "sentence": "Breakfast is included, but drinks from the minibar are extras.",
+          "target": "extra",
+          "ipa": "/ˈɛk.stɹə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛk.stɹə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

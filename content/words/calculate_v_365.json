@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_calculate_v_365",
+  "text": "calculate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "calculates",
+    "calculated",
+    "calculating"
+  ],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_calculate_v_365_1",
+      "pos": "verb",
+      "definition": "work out an amount or a number using mathematics",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_calculate_v_365_1",
+          "sentence": "Calculate the total cost of the trip.",
+          "target": "Calculate",
+          "ipa": "/ˈkæl.kjə.lɛɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_calculate_v_365_2",
+          "sentence": "She calculated how much paint they would need.",
+          "target": "calculate",
+          "ipa": "/ˈkæl.kjə.lɛɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæl.kjə.lɛɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

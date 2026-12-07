@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_scrape",
+  "text": "scrape",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "scrapes",
+    "scraped",
+    "scraping"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_scrape_1",
+      "pos": "verb",
+      "definition": "remove something from a surface, or clean a surface, by pulling a hard edge across it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object + preposition + object",
+          "verb + object + adverb",
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_scrape_1",
+          "sentence": "Scrape the mud off your boots before you come in.",
+          "target": "Scrape",
+          "ipa": "/skɹɛɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_scrape_2",
+          "sentence": "She scraped the old paint from the door with a knife.",
+          "target": "scrape",
+          "ipa": "/skɹɛɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/skɹɛɪp/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

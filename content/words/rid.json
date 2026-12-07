@@ -1,0 +1,56 @@
+{
+  "id": "lx_argos3_rid",
+  "text": "rid",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "rids",
+    "ridding"
+  ],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rid_1",
+      "pos": "verb",
+      "definition": "remove something or someone harmful or unwanted from a place, a group, or a person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rid_1",
+          "sentence": "The new mayor promised to rid the city of crime.",
+          "target": "rid",
+          "ipa": "/ɹɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rid_2",
+          "sentence": "It took us a whole summer to rid the garden of weeds.",
+          "target": "rid",
+          "ipa": "/ɹɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

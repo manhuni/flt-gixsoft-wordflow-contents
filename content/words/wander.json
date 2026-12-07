@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_wander",
+  "text": "wander",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "wanders",
+    "wandered",
+    "wandering"
+  ],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_wander_1",
+      "pos": "verb",
+      "definition": "walk somewhere in a relaxed way, without a clear purpose or direction",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + adverb or preposition",
+          "verb + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_wander_1",
+          "sentence": "We spent the afternoon wandering around the old town.",
+          "target": "wander",
+          "ipa": "/ˈwɑn.dɚ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_wander_2",
+          "sentence": "He wandered into the kitchen, still half asleep.",
+          "target": "wander",
+          "ipa": "/ˈwɑn.dɚ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwɑn.dɚ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

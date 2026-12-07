@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos4_fine_adj_1157",
+  "text": "fine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "finer",
+    "finest"
+  ],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_fine_adj_1157_1",
+      "pos": "adjective",
+      "definition": "good enough, or acceptable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_fine_adj_1157_1",
+          "sentence": "\"Is Monday OK for the meeting?\" \"Monday's fine.\"",
+          "target": "fine",
+          "ipa": "/faɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_fine_adj_1157_2",
+          "sentence": "Your English is fine. Don't worry about it.",
+          "target": "fine",
+          "ipa": "/faɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/faɪn/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

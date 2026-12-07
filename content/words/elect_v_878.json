@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_elect_v_878",
+  "text": "elect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "elects",
+    "elected",
+    "electing"
+  ],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_elect_v_878_1",
+      "pos": "verb",
+      "definition": "choose someone for an official job or position by voting",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_elect_v_878_1",
+          "sentence": "The town elects a new mayor every four years.",
+          "target": "elect",
+          "ipa": "/ɪˈlɛkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_elect_v_878_2",
+          "sentence": "She was elected president of the club.",
+          "target": "elect",
+          "ipa": "/ɪˈlɛkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈlɛkt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

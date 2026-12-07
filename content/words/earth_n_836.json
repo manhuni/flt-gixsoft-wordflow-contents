@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_earth_n_836",
+  "text": "earth",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "earths"
+  ],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_earth_n_836_1",
+      "pos": "noun",
+      "definition": "the planet that we live on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_earth_n_836_1",
+          "sentence": "It's the most beautiful place on earth.",
+          "target": "earth",
+          "ipa": "/ɝθ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_earth_n_836_2",
+          "sentence": "The astronauts took photos of the earth from space.",
+          "target": "earth",
+          "ipa": "/ɝθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɝθ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

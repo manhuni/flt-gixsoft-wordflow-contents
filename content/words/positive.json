@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_positive",
+  "text": "positive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_positive_1",
+      "pos": "adjective",
+      "definition": "thinking about the good parts of a situation and expecting good things to happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_positive_1",
+          "sentence": "Try to stay positive.",
+          "target": "positive",
+          "ipa": "/ˈpɑ.zə.tɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_positive_2",
+          "sentence": "She has a very positive attitude to life.",
+          "target": "positive",
+          "ipa": "/ˈpɑ.zə.tɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɑ.zə.tɪv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_position",
+  "text": "position",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "positions"
+  ],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_position_1",
+      "pos": "noun",
+      "definition": "the place where someone or something is, especially in relation to other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_position_1",
+          "sentence": "Mark the position of each table on the plan.",
+          "target": "position",
+          "ipa": "/pəˈzɪʃ.ən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_position_2",
+          "sentence": "From this position you can see the whole valley.",
+          "target": "position",
+          "ipa": "/pəˈzɪʃ.ən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/pəˈzɪʃ.ən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

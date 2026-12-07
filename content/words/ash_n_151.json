@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_ash_n_151",
+  "text": "ash",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "ashes"
+  ],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_ash_n_151_1",
+      "pos": "noun",
+      "definition": "the soft gray powder that is left after something has burned, or a similar powder that comes out of a volcano",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_ash_n_151_1",
+          "sentence": "The fire had burned down to a pile of gray ash.",
+          "target": "ash",
+          "ipa": "/æʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_ash_n_151_2",
+          "sentence": "Clean the ash out of the stove before you light it again.",
+          "target": "ash",
+          "ipa": "/æʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

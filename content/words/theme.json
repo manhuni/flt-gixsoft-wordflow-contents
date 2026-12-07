@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_theme",
+  "text": "theme",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "themes"
+  ],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_theme_1",
+      "pos": "noun",
+      "definition": "the main subject or idea in a book, film, talk, or piece of art",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_theme_1",
+          "sentence": "Love and loss are the main themes of the novel.",
+          "target": "theme",
+          "ipa": "/θim/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_theme_2",
+          "sentence": "The theme of this year's meeting is clean energy.",
+          "target": "theme",
+          "ipa": "/θim/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/θim/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

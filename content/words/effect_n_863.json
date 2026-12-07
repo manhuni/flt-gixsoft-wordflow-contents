@@ -1,0 +1,49 @@
+{
+  "id": "lx_argos4_effect_n_863",
+  "text": "effect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "effects"
+  ],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_effect_n_863_1",
+      "pos": "noun",
+      "definition": "a change that something causes in a person or thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_effect_n_863_1",
+          "sentence": "Lack of sleep has a bad effect on your health.",
+          "target": "effect",
+          "ipa": "/ɪˈfɛkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_effect_n_863_2",
+          "sentence": "The new medicine had no effect.",
+          "target": "effect",
+          "ipa": "/ɪˈfɛkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɪˈfɛkt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

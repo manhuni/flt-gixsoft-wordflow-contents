@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_off",
+  "text": "off",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_off_1",
+      "pos": "adverb",
+      "definition": "away from a place, or starting a trip",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "not gradable"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_off_1",
+          "sentence": "She waved and drove off.",
+          "target": "off",
+          "ipa": "/ɔf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_off_2",
+          "sentence": "I'm off now. See you tomorrow!",
+          "target": "off",
+          "ipa": "/ɔf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɔf/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

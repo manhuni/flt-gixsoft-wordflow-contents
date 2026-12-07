@@ -1,0 +1,58 @@
+{
+  "id": "lx_argos3_swell",
+  "text": "swell",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "swells",
+    "swelled",
+    "swollen",
+    "swelling"
+  ],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_swell_1",
+      "pos": "verb",
+      "definition": "become bigger than usual, because of an injury or an illness, or because liquid collects inside",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + adverb or preposition"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_swell_1",
+          "sentence": "My ankle swelled after I fell.",
+          "target": "swell",
+          "ipa": "/swɛl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_swell_2",
+          "sentence": "By the evening, her ankle had swollen to twice its normal size.",
+          "target": "By",
+          "ipa": "/swɛl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/swɛl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

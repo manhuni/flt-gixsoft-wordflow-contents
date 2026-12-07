@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_packaging",
+  "text": "packaging",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_packaging_1",
+      "pos": "noun",
+      "definition": "the boxes, bottles, plastic, paper, and other materials that a product is sold in",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_packaging_1",
+          "sentence": "Too much plastic packaging is thrown away every day.",
+          "target": "packaging",
+          "ipa": "/ˈpæk.ɪ.dʒɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_packaging_2",
+          "sentence": "Remove all packaging before you put the dish in the oven.",
+          "target": "packaging",
+          "ipa": "/ˈpæk.ɪ.dʒɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpæk.ɪ.dʒɪŋ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

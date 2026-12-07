@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_war",
+  "text": "war",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "wars"
+  ],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_war_1",
+      "pos": "noun",
+      "definition": "fighting with weapons between countries or large groups of people, usually over a long period",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable or uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_war_1",
+          "sentence": "Nobody wants another war.",
+          "target": "war",
+          "ipa": "/wɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_war_2",
+          "sentence": "The two countries were at war for six years.",
+          "target": "war",
+          "ipa": "/wɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wɔɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

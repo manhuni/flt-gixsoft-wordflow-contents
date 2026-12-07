@@ -1,0 +1,59 @@
+{
+  "id": "lx_argos3_weave",
+  "text": "weave",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "weaves",
+    "wove",
+    "woven",
+    "weaving"
+  ],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_weave_1",
+      "pos": "verb",
+      "definition": "make cloth, a basket, or a similar thing by passing long, thin pieces of material in turn above and below other pieces that go the other way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_weave_1",
+          "sentence": "She weaves rugs on an old wooden machine.",
+          "target": "weave",
+          "ipa": "/wiv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_weave_2",
+          "sentence": "The baskets are woven from dry grass.",
+          "target": "The",
+          "ipa": "/wiv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/wiv/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

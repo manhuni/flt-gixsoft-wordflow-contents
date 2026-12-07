@@ -1,0 +1,51 @@
+{
+  "id": "lx_argos4_function_v_1305",
+  "text": "function",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "functions",
+    "functioned",
+    "functioning"
+  ],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_function_v_1305_1",
+      "pos": "verb",
+      "definition": "work or operate in the correct or usual way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_function_v_1305_1",
+          "sentence": "The heater isn't functioning properly.",
+          "target": "function",
+          "ipa": "/ˈfʌŋk.ʃən/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_function_v_1305_2",
+          "sentence": "Without enough sleep, I can't function.",
+          "target": "function",
+          "ipa": "/ˈfʌŋk.ʃən/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈfʌŋk.ʃən/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_argos4_affordable_adj_50",
+  "text": "affordable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos4_affordable_adj_50_1",
+      "pos": "adjective",
+      "definition": "not too expensive, so that most people can pay for it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos4_affordable_adj_50_1",
+          "sentence": "We're looking for an affordable apartment near the station.",
+          "target": "affordable",
+          "ipa": "/əˈfɔɹ.də.bəl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos4_affordable_adj_50_2",
+          "sentence": "The city needs more affordable housing for young families.",
+          "target": "affordable",
+          "ipa": "/əˈfɔɹ.də.bəl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈfɔɹ.də.bəl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

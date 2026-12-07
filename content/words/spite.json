@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_spite",
+  "text": "spite",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_spite_1",
+      "pos": "noun",
+      "definition": "a wish to hurt, upset, or annoy someone, usually because you think they have treated you badly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_spite_1",
+          "sentence": "She broke his phone out of spite.",
+          "target": "spite",
+          "ipa": "/spaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_spite_2",
+          "sentence": "He stayed away from the party purely out of spite.",
+          "target": "spite",
+          "ipa": "/spaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/spaɪt/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

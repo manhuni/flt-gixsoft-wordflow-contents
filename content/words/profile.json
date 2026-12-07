@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_profile",
+  "text": "profile",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [
+    "profiles"
+  ],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_profile_1",
+      "pos": "noun",
+      "definition": "a short description of someone or something, such as a person's life and work or a company's business",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "countable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_profile_1",
+          "sentence": "The magazine published a profile of the new director.",
+          "target": "profile",
+          "ipa": "/ˈpɹoʊ.faɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_profile_2",
+          "sentence": "Write a short profile of yourself for the company website.",
+          "target": "profile",
+          "ipa": "/ˈpɹoʊ.faɪl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈpɹoʊ.faɪl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lx_argos3_whether",
+  "text": "whether",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_whether_1",
+      "pos": "conjunction",
+      "definition": "used to ask, or introduce a question about, which of two or more things is true or will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {},
+      "examples": [
+        {
+          "id": "ex_argos3_whether_1",
+          "sentence": "I don't know whether she is coming.",
+          "target": "whether",
+          "ipa": "/ˈwɛðəɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_whether_2",
+          "sentence": "It depends on whether we can find a hotel.",
+          "target": "whether",
+          "ipa": "/ˈwɛðəɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈwɛðəɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

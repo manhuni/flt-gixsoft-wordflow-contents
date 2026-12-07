@@ -1,0 +1,50 @@
+{
+  "id": "lx_argos3_rice",
+  "text": "rice",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_rice_1",
+      "pos": "noun",
+      "definition": "the small white or brown seeds of a plant grown in wet ground in warm places, cooked and eaten as food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_rice_1",
+          "sentence": "We had chicken with rice for dinner.",
+          "target": "rice",
+          "ipa": "/ɹaɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_rice_2",
+          "sentence": "Would you like rice or potatoes?",
+          "target": "rice",
+          "ipa": "/ɹaɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɹaɪs/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

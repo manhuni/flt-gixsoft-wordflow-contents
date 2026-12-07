@@ -1,0 +1,52 @@
+{
+  "id": "lx_argos3_spiritual",
+  "text": "spiritual",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos3_spiritual_1",
+      "pos": "adjective",
+      "definition": "connected with a person’s deepest thoughts, feelings, and beliefs, and not with the body or physical things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "grammar": {
+        "codes": [
+          "comparative with more"
+        ]
+      },
+      "examples": [
+        {
+          "id": "ex_argos3_spiritual_1",
+          "sentence": "Many people go to the mountains for spiritual peace.",
+          "target": "spiritual",
+          "ipa": "/ˈspɪɹ.ɪ.tʃu.əl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos3_spiritual_2",
+          "sentence": "Art and music feed our spiritual needs.",
+          "target": "spiritual",
+          "ipa": "/ˈspɪɹ.ɪ.tʃu.əl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈspɪɹ.ɪ.tʃu.əl/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin of this entry requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử của mục này cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}
