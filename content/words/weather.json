@@ -38,7 +38,10 @@
           "ipa_original": "bˈæd wˈɛðɚ stˈɑːpt ðə flˈaɪt fɔːɹ tˈuː ˈaʊɚz",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     },
     {
       "id": "sn_life_weather",
@@ -56,9 +59,21 @@
           "ipa_original": "ðə wˈɛðɚ tʃˈeɪndʒd kwˈɪkli, sˌoʊ wiː ˈɛndᵻd ðə wˈɔːk bᵻfˌɔːɹ ðə ɹˈeɪn ɚɹˈaɪvd.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     }
   ],
   "ipa_original": "/ˈwɛðər/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -3,7 +3,9 @@
   "text": "chart",
   "type": "WORD",
   "frequency": 50,
-  "forms": [],
+  "forms": [
+    "charts"
+  ],
   "topic_ids": [
     "topic_field_33_arts_literature_music"
   ],
@@ -30,9 +32,21 @@
           "ipa": "/ˈmɑɹi ˈdɹu ʌ ˈtʃɑɹt ˈʌv ðʌ ˈklæsɪz ˈfeɪvɝɪt ˈfudz/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/tʃɑɹt/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -3,7 +3,9 @@
   "text": "sculpture",
   "type": "WORD",
   "frequency": 180,
-  "forms": [],
+  "forms": [
+    "sculptures"
+  ],
   "topic_ids": [
     "topic_life_22_arts_sports_entertainment"
   ],
@@ -24,10 +26,22 @@
           "ipa_original": "ðə skˈʌlptʃɚɹ ɪnðə kˈɔːɹtjɑːɹd wʌz kˈɑːɹvd fɹʌm ɐ sˈɪŋɡəl blˈɑːk ʌv stˈoʊn.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
   ],
   "ipa": "/ˈskʌlp.tʃɚ/",
   "ipa_original": "/skˈʌlptʃɚ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

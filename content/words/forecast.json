@@ -3,7 +3,9 @@
   "text": "forecast",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "forecasts"
+  ],
   "topic_ids": [
     "topic_environment",
     "topic_daily"
@@ -45,10 +47,22 @@
           "ipa_original": "pˈɑːɹk bˈʊlɪtˌɪn ðɪ ˌæftɚnˈuːn fˈɔːɹkæst kˈɔːlz fɔːɹ stɹˈɔŋ wˈɪndz ænd ʃˈaʊɚz aʊtdˈoːɹ ᵻvˈɛnts wɪl ɡˌoʊ ɐhˈɛd ɪnðə mˈɔːɹnɪŋ ænd ðɪ ˈɔːɹɡənˌaɪzɚz wɪl ɹᵻvjˈuː kəndˈɪʃənz æt nˈuːn\n\nɪf ɐ sˈɛʃən mˈuːvz ɪndˈoːɹz tʃˈɛk ðə nˈoʊɾɪs bˈoːɹd fɚðə ɹˈuːm nˈʌmbɚ stˈæf wɪl ˈɔːlsoʊ pˈoʊst ðə nˈuː loʊkˈeɪʃən ɪnðɪ ᵻvˈɛnt skˈɛdʒuːl",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ˈfɔɹ.ˌkæst/",
   "ipa_original": "/fˈɔːɹkæst/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

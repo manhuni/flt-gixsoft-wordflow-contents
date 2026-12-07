@@ -5,7 +5,9 @@
   "frequency": 220,
   "ipa": "/wɪdθ/",
   "ipa_accent": "en-US",
-  "forms": [],
+  "forms": [
+    "widths"
+  ],
   "topic_ids": [
     "topic_measurement_study"
   ],
@@ -25,7 +27,19 @@
           "ipa": "/ðə wɪdθ əv ðə ˈdɔɹ.ˌweɪ ˈlɪ.məts ðə saɪz əv ˈfɝ.nɪ.tʃɚ wi kæn muv ˌɪn.ˈsaɪd/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
-  ]
+  ],
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

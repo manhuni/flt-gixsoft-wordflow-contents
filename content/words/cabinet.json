@@ -3,7 +3,9 @@
   "text": "cabinet",
   "type": "WORD",
   "frequency": 50,
-  "forms": [],
+  "forms": [
+    "cabinets"
+  ],
   "topic_ids": [
     "topic_field_32_journalism_social_media"
   ],
@@ -30,9 +32,21 @@
           "ipa": "/ˈʃi ˈkips hɝ ˈmɛdʌsʌn ɪn ʌ ˈkæbʌnʌt ɪn ðʌ ˈbæθɹum/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ˈkæb.ə.nət/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

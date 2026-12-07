@@ -3,7 +3,9 @@
   "text": "ceremony",
   "type": "WORD",
   "frequency": 50,
-  "forms": [],
+  "forms": [
+    "ceremonies"
+  ],
   "topic_ids": [
     "topic_field_13_arithmetic_statistics_probability"
   ],
@@ -30,9 +32,21 @@
           "ipa": "/ˈpɛɹʌnts ˈfɪld ðʌ ˈhɔl ˈfɔɹ ðʌ ˈɡɹædʒueɪʃʌn ˈsɛɹʌmoʊni/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ˈsɛɹəˌmoʊni/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

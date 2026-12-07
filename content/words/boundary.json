@@ -3,7 +3,9 @@
   "text": "boundary",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "boundaries"
+  ],
   "topic_ids": [
     "topic_people",
     "topic_work",
@@ -37,10 +39,22 @@
           "ipa_original": "ɹᵻspˈɛkt ðə bˈaʊndɚɹi ðeɪ ɛksplˈeɪnd tə juː",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ˈbaʊn.dɚ.i/",
   "ipa_original": "/bˈaʊndɚɹi/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

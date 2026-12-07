@@ -3,7 +3,9 @@
   "text": "receipt",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "receipts"
+  ],
   "topic_ids": [
     "topic_money"
   ],
@@ -44,10 +46,22 @@
           "ipa_original": "stˈoːɹ nˈoʊɾɪs plˈiːz kˈiːp jʊɹ ɹᵻsˈiːt ɪf juː wˈɔnt tʊ ɛkstʃˈeɪndʒ ɐn ˈaɪɾəm fɚɹən ˈɑːnlaɪn ˈɔːɹdɚ juː kæn ʃˈoʊ ðə kɑːnfɚmˈeɪʃən ˈiːmeɪl ˌɔn jʊɹ fˈoʊn\n\nðə sˈɜːvɪs dˈɛsk wɪl tʃˈɛk ðə pˈɜːtʃɪs dˈeɪt ænd ɛksplˈeɪn wˌɪtʃ ˈɑːpʃənz ɐplˈaɪ ɚɹˈɪdʒɪnəl pˈeɪmənt diːtˈeɪlz mˈeɪ biː nˈiːdᵻd fɚɹɚ ɹˈiːfʌnd",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ɹɪ.ˈsit/",
   "ipa_original": "/ɹᵻsˈiːt/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

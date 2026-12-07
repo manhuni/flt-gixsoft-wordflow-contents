@@ -3,7 +3,11 @@
   "text": "commute",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "commutes",
+    "commuted",
+    "commuting"
+  ],
   "topic_ids": [
     "topic_work",
     "topic_travel",
@@ -46,7 +50,14 @@
           "ipa_original": "tɹˈævəl dˈaɪɚɹi aɪ kəmjˈuːt baɪ bˈʌs bɪkˈʌz pˈɑːɹkɪŋ nˌɪɹ ðɪ ˈɑːfɪs ɪz lˈɪmɪɾᵻd ˌɔn dˈeɪz wɛn aɪ stˈɑːɹt ˈɜːli aɪ wˈɔːk tə ðə stˈeɪʃən ænd kˈætʃ ðə fˈɜːst sˈɜːvɪs\n\nðɪs mˈʌnθ aɪɐm tɹˈaɪɪŋ ɐ lˈeɪɾɚ bˈʌs ˌɔn fɹˈaɪdeɪz ɪt ɡˈɪvz mˌiː tˈaɪm tə hæv bɹˈɛkfəst bᵻfˌoːɹ lˈiːvɪŋ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + adverb or preposition",
+          "verb + preposition + object"
+        ]
+      }
     },
     {
       "id": "sn_commute_2",
@@ -84,10 +95,26 @@
           "ipa_original": "stˈæf sˈɜːveɪ hˌaʊ lˈɔŋ ɪz jʊɹ jˈuːʒuːəl kəmjˈuːt fɹʌm hˈoʊm tə jʊɹ mˈeɪn wˈɜːkpleɪs kˈaʊnt ðə tˈaɪm spˈɛnt wˈɔːkɪŋ tʊ ɐ stˈɑːp ænd wˈeɪɾɪŋ fɚɹə kənˈɛkʃən\n\nɪf jʊɹ skˈɛdʒuːl vˈɛɹiz ˈænsɚ fɚðə dʒˈɜːni juː mˌeɪd mˈoʊst ˈɔfən lˈæst mˈʌnθ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + adverb or preposition",
+          "verb + preposition + object"
+        ]
+      }
     }
   ],
   "ipa": "/kə.ˈmjut/",
   "ipa_original": "/kəmjˈuːt/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

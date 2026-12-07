@@ -3,7 +3,9 @@
   "text": "celebrity",
   "type": "WORD",
   "frequency": 120,
-  "forms": ["celebrities"],
+  "forms": [
+    "celebrities"
+  ],
   "topic_ids": [
     "topic_life_22_arts_sports_entertainment",
     "topic_field_31_celebrities_entertainment"
@@ -31,9 +33,21 @@
           "ipa": "/ði ˈɪntɚˌvju ɪɡˈzæmənd haʊ ə səˈlɛbɹəti ˈmænədʒɪz ˈpʌblɪk əˈtɛnʃən ˈædvɚˌtaɪzɪŋ ˈkɑnˌtɹækts ˈpɹaɪvəsi ænd ðə ˈpɹɛʃɚ tə pɹɪˈzɛnt ə ˈkɛɹfəli kənˈtɹoʊld ˈɪmɪdʒ ˈɑnˌlaɪn/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/səˈlɛbɹəti/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "HYPOTHESIS",
+    "origin_language": "Latin or French via Middle English (provisional)",
+    "historical_forms": [],
+    "explanation_en": "This is a provisional morphology-based hypothesis. The ending resembles a learned Romance suffix, but the exact history must be checked against historical dictionaries.",
+    "explanation_vi": "Đây là giả thuyết tạm thời dựa trên hình thái từ. Hậu tố có vẻ giống một hậu tố Romance được vay mượn, nhưng lịch sử chính xác cần được đối chiếu với từ điển lịch sử.",
+    "sources": [],
+    "confidence_note": "Do not treat this hypothesis as established etymology; report stronger evidence."
+  }
 }

@@ -3,7 +3,11 @@
   "text": "clarify",
   "type": "WORD",
   "frequency": 50,
-  "forms": [],
+  "forms": [
+    "clarifies",
+    "clarified",
+    "clarifying"
+  ],
   "topic_ids": [
     "topic_field_29_electricity_mechanics_manufacturing"
   ],
@@ -30,9 +34,26 @@
           "ipa": "/ðʌ ˈtitʃɝ ˈklɛɹʌfaɪd ðʌ ˈɹulz ˈbɪfɔɹ ðʌ ˈɡeɪm ˈbɪɡæn/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + wh-clause",
+          "verb + that-clause"
+        ]
+      }
     }
   ],
   "ipa": "/ˈklɛɹ.ə.faɪ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

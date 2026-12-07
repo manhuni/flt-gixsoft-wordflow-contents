@@ -5,9 +5,9 @@
   "frequency": 650,
   "ipa": "/weɪst/",
   "forms": [
-    "wastes",
+    "wasting",
     "wasted",
-    "wasting"
+    "wastes"
   ],
   "topic_ids": [
     "topic_money",
@@ -40,9 +40,21 @@
           "ipa_original": "wiː wˈeɪstᵻd tˈuː ˈaʊɚz ɔnðə ɹˈɔŋ ɐdɹˈɛs",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
   ],
   "ipa_original": "/weɪst/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

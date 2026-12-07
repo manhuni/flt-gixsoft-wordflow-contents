@@ -3,7 +3,9 @@
   "text": "backup",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "backups"
+  ],
   "topic_ids": [
     "topic_technology"
   ],
@@ -44,10 +46,22 @@
           "ipa_original": "səpˈoːɹt ɡˈaɪd mˌeɪk ɐ bˈækʌp bᵻfˌoːɹ mˈuːvɪŋ jʊɹ fˈaɪlz tʊ ɐ nˈuː dɪvˈaɪs kˈiːp ɐ kˈɑːpi sˈʌmwɛɹ sˈɛpɹət fɹʌmðɪ ˈoʊld dɪvˈaɪs ænd tʃˈɛk ðˌɐɾɪt ˈoʊpənz\n\nˈæftɚ ðə mˈuːv kəmpˈɛɹ ɐ fjˈuː fˈoʊldɚz wɪððɪ ɚɹˈɪdʒɪnəlz wˈeɪt ʌntˈɪl juː hæv tʃˈɛkt ðɪ ɪmpˈoːɹtənt fˈaɪlz bᵻfˌoːɹ ᵻɹˈeɪsɪŋ ˈɛnɪθˌɪŋ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ˈbæ.ˌkʌp/",
   "ipa_original": "/bˈækʌp/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

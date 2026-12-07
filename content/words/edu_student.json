@@ -5,7 +5,9 @@
   "frequency": 120,
   "ipa": "/ˈstudənt/",
   "ipa_accent": "en-US",
-  "forms": [],
+  "forms": [
+    "students"
+  ],
   "topic_ids": [
     "topic_education_primary"
   ],
@@ -27,7 +29,19 @@
           "ipa": "/ə nu ˈstudənt dʒɔɪnd ˈaʊɚ klæs aɪ ʃoʊd hɪm wɛɹ wi kip ðə bʊks/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
-  ]
+  ],
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

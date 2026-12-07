@@ -5,9 +5,9 @@
   "frequency": 850,
   "ipa": "/ʃɑp/",
   "forms": [
-    "shops",
+    "shopping",
     "shopped",
-    "shopping"
+    "shops"
   ],
   "topic_ids": [
     "topic_daily",
@@ -31,7 +31,10 @@
           "ipa_original": "wiː ʃˈɑːp fɔːɹ vˈɛdʒɪɾəbəlz ɔnðə mˈɑːɹkɪt",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     },
     {
       "id": "sn_shop_2",
@@ -50,9 +53,21 @@
           "ipa_original": "ðə ʃˈɑːp ɔnðə kˈɔːɹnɚ sˈɛlz bɹˈɛd",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa_original": "/ʃɑːp/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

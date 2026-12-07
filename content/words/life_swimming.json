@@ -32,10 +32,22 @@
           "ipa_original": "ðə tˈaʊn stˈɑːɹɾᵻd ɐ swˈɪmɪŋ ɡɹˈuːp fɔːɹ ɐdˈʌlts hˌuː wɜː nˈuː tə ðə pˈuːl. ðə fˈɜːst sˈɛʃənz fˈoʊkəst ˌɔn ɡˌɛɾɪŋ kˈʌmftəbəl ɪn ʃˈæloʊ wˈɔːɾɚ ænd fˈaɪndɪŋ ɐ pˈeɪs pˈiːpəl kʊd meɪntˈeɪn. baɪ ðɪ ˈɛnd ʌvðə kˈɔːɹs, pɑːɹtˈɪsɪpənts wɜː kəmpˈɛɹɪŋ wʌt hˈɛlpt ðˌɛm fˈiːl mˈɔːɹ æɾ ˈiːz.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     }
   ],
   "ipa": "/ˈswɪ.mɪŋ/",
   "ipa_original": "/swˈɪmɪŋ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

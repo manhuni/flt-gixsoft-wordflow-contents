@@ -3,7 +3,9 @@
   "text": "balance",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "balances"
+  ],
   "topic_ids": [
     "topic_money",
     "topic_daily",
@@ -38,7 +40,10 @@
           "ipa_original": "ðə bˈæləns fˈɛl ˈæftɚɹ aɪ pˈeɪd ðə bˈɪl",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     },
     {
       "id": "sn_balance_2",
@@ -76,10 +81,22 @@
           "ipa_original": "mˈuːvmənt klˈæs nˈoʊts stˈænd bᵻsˌaɪd ɐ tʃˈɛɹ wˌaɪl juː pɹˈæktɪs kˈiːpɪŋ jʊɹ bˈæləns ʃˈɪft jʊɹ wˈeɪt ˌɑːntʊ wˈʌn fˈʊt ænd kˈiːp ɐ hˈænd nˌɪɹ ðə bˈæk ʌvðə tʃˈɛɹ\n\npˌʊt bˈoʊθ fˈiːt dˌaʊn ɪf juː fˈiːl ʌnstˈɛdi stˈɑːɹt wɪð ɐ fjˈuː ʃˈɔːɹt ɐtˈɛmpts ænd stˈɑːp ɪf ðɪ ˈɛksɚsˌaɪz fˈiːlz ʌŋkˈʌmftəbəl",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     }
   ],
   "ipa": "/ˈbæ.ləns/",
   "ipa_original": "/bˈæləns/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "HYPOTHESIS",
+    "origin_language": "Latin or French via Middle English (provisional)",
+    "historical_forms": [],
+    "explanation_en": "This is a provisional morphology-based hypothesis. The ending resembles a learned Romance suffix, but the exact history must be checked against historical dictionaries.",
+    "explanation_vi": "Đây là giả thuyết tạm thời dựa trên hình thái từ. Hậu tố có vẻ giống một hậu tố Romance được vay mượn, nhưng lịch sử chính xác cần được đối chiếu với từ điển lịch sử.",
+    "sources": [],
+    "confidence_note": "Do not treat this hypothesis as established etymology; report stronger evidence."
+  }
 }

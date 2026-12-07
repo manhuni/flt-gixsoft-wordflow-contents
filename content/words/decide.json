@@ -39,9 +39,28 @@
           "ipa_original": "ɪɾ ɪz hˈɑːɹd tə dᵻsˈaɪd wˌɛɹ tʊ ˈiːt",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + to-infinitive",
+          "verb + that-clause",
+          "verb + wh-clause",
+          "verb + wh-word + to-infinitive",
+          "verb + preposition + object"
+        ]
+      }
     }
   ],
   "ipa_original": "/dɪˈsaɪd/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

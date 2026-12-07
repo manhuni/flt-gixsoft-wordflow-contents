@@ -73,9 +73,21 @@
           "ipa_original": "æt ðə stˈɑːɹt ʌvðə mˈiːɾɪŋ lˈiːnə ˈæskt ˈiːtʃ pˈɜːsən tə nˈeɪm wˈʌn θˈɪŋ ðæt hæd ɡɔn wˈɛl ðɪ ˈænsɚz ɡˈeɪv ðə ɡɹˈuːp ɐ klˈɪɹɚ pˈɪktʃɚɹ ʌv wˌɛɹ ðeɪ kʊd hˈɛlp\n\næt ðɪ ˈɛnd ðə ɡɹˈuːp ɐɡɹˈiːd hˌuː wʊd dˈuː ˈiːtʃ tˈæsk ænd wɛn ðeɪ wʊd tʃˈɛk ɪn ɐɡˈɛn",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa_original": "/ˈmiːtɪŋ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

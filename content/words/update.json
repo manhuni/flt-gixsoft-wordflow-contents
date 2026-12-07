@@ -5,9 +5,9 @@
   "frequency": 750,
   "ipa": "/əp.ˈdeɪt/",
   "forms": [
-    "updates",
+    "updating",
     "updated",
-    "updating"
+    "updates"
   ],
   "topic_ids": [
     "topic_technology"
@@ -30,7 +30,10 @@
           "ipa_original": "ðɪ ˈæp hɐz ɐ nˈuː ˈʌpdeɪt ðɪs mˈɔːɹnɪŋ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     },
     {
       "id": "sn_update_2",
@@ -49,9 +52,21 @@
           "ipa_original": "ˈʌpdeɪt ðə pɹˈoʊɡɹæm bᵻfˌoːɹ juː ˈoʊpən ɪt",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa_original": "/ˈʌpdeɪt/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -5,9 +5,9 @@
   "frequency": 850,
   "ipa": "/plæn/",
   "forms": [
-    "plans",
+    "planning",
     "planned",
-    "planning"
+    "plans"
   ],
   "topic_ids": [
     "topic_people",
@@ -31,7 +31,10 @@
           "ipa_original": "wiː plˈæn tə lˈiːv ˈæftɚ lˈʌntʃ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     },
     {
       "id": "sn_plan_2",
@@ -50,9 +53,21 @@
           "ipa_original": "wˌʌt ɪz jʊɹ plˈæn fɚðə wˈiːkɛnd",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa_original": "/plæn/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -5,7 +5,9 @@
   "frequency": 100,
   "ipa": "/ˈpætɚn/",
   "ipa_accent": "en-US",
-  "forms": [],
+  "forms": [
+    "patterns"
+  ],
   "topic_ids": [
     "topic_education_pre",
     "topic_education_depth_patterns"
@@ -57,7 +59,19 @@
           "title": "Teaching Math to Young Children | IES",
           "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/early_math_pg_111313.pdf"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
-  ]
+  ],
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

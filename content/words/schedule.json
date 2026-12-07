@@ -5,9 +5,9 @@
   "frequency": 800,
   "ipa": "/ˈskɛ.dʒʊl/",
   "forms": [
-    "schedules",
+    "scheduling",
     "scheduled",
-    "scheduling"
+    "schedules"
   ],
   "topic_ids": [
     "topic_work"
@@ -39,7 +39,10 @@
           "ipa_original": "ðə nˈuː skˈɛdʒuːl lˈiːvz tˈaɪm fɔːɹ kwˈɛstʃənz",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     },
     {
       "id": "sn_schedule_2",
@@ -58,9 +61,21 @@
           "ipa_original": "wiː skˈɛdʒuːld ðə kˈɔːl fɔːɹ θˈɜːzdeɪ ˌæftɚnˈuːn",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
   ],
   "ipa_original": "/ˈskedʒuːl/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

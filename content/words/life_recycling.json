@@ -32,10 +32,22 @@
           "ipa_original": "ˌaʊɚ nˈeɪbɚhˌʊd ˌɪntɹədˈuːst ɹᵻsˈaɪklɪŋ ˈæftɚ ɹˈɛzᵻdənts ˈæskt wʌt hˈæpənd tə ðə wˈeɪst ðeɪ sˈɔːɹɾᵻd. ˌɔn ɐ tˈʊɹ ʌvðə fəsˈɪlᵻɾi, wiː sˈɔː hˌaʊ pˈeɪpɚ ænd kˈænz wɜː sˈɛpɚɹˌeɪɾᵻd. ɪt hˈɛlpt ɛksplˈeɪn wˌaɪ wˈʌn dˈɜːɾi kəntˈeɪnɚ kʊd spˈɔɪl mətˈɪɹiəl ðæt wʌz ˈʌðɚwˌaɪz jˈuːzəbəl.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     }
   ],
   "ipa": "/ɹi.ˈsaɪ.kə.lɪŋ/",
   "ipa_original": "/ɹᵻsˈaɪklɪŋ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

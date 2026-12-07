@@ -3,7 +3,9 @@
   "text": "routine",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "routines"
+  ],
   "topic_ids": [
     "topic_daily",
     "topic_health"
@@ -45,10 +47,22 @@
           "ipa_original": "pˈɜːsənəl dʒˈɜːnəl maɪ ˈiːvnɪŋ ɹuːtˈiːn jˈuːzd tə tʃˈeɪndʒ ˈɛvɹi dˈeɪ sˌoʊ aɪ ˈɔfən fɚɡˈɑːt tə pɹɪpˈɛɹ fɚðə nˈɛkst mˈɔːɹnɪŋ nˈaʊ aɪ pˈæk maɪ bˈæɡ ænd pˌʊt maɪ kˈiːz baɪ ðə dˈoːɹ bᵻfˌoːɹ aɪ sˈɪt dˌaʊn tə ɹˈiːd\n\nɪt tˈeɪks ˈoʊnli ɐ fjˈuː mˈɪnɪts ˌɔn bˈɪzi dˈeɪz aɪ dˈuː ðoʊz tˈuː θˈɪŋz ænd lˈiːv ðə ɹˈɛst fɔːɹ lˈeɪɾɚ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
   ],
   "ipa": "/ɹu.ˈtin/",
   "ipa_original": "/ɹuːtˈiːn/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

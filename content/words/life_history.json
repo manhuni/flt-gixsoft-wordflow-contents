@@ -3,7 +3,9 @@
   "text": "history",
   "type": "WORD",
   "frequency": 180,
-  "forms": [],
+  "forms": [
+    "histories"
+  ],
   "topic_ids": [
     "topic_life_04_childhood"
   ],
@@ -24,10 +26,22 @@
           "ipa_original": "ɪn hˈɪstɚɹi, stˈuːdənts kəmpˈɛɹd fˈoʊɾəɡɹˌæfz ʌvðə tˈaʊn tˈeɪkən fˈɪfti jˈɪɹz ɐpˈɑːɹt.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     }
   ],
   "ipa": "/ˈhɪ.stɚ.i/",
   "ipa_original": "/hˈɪstɚɹi/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

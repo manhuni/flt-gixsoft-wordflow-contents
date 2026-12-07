@@ -5,9 +5,9 @@
   "frequency": 750,
   "ipa": "/tʃɑɹdʒ/",
   "forms": [
-    "charges",
+    "charging",
     "charged",
-    "charging"
+    "charges"
   ],
   "topic_ids": [
     "topic_technology"
@@ -39,7 +39,10 @@
           "ipa_original": "dɪvˈaɪs ɡˈaɪd tʃˈɑːɹdʒ ðə tˈæblət bᵻfˌoːɹ ɐ lˈɔŋ tɹˈɪp ænd bɹˈɪŋ ɐ kˈeɪbəl ðæt fˈɪts ðə tʃˈɑːɹdʒɪŋ pˈoːɹt ðə bˈæɾɚɹi ˈɪndᵻkˌeɪɾɚ ʃˈoʊz wɛn ðə tˈæblət ɪz ɹˈɛdi tʊ ʌnplˈʌɡ\n\nɪf ðɪ ˈɪndᵻkˌeɪɾɚ stˈeɪz dˈɑːɹk tɹˈaɪ ɐ dˈɪfɹənt ˈaʊtlɛt tʃˈɛk ðætðə kˈeɪbəl ɪz fˈʊli kənˈɛktᵻd æt bˈoʊθ ˈɛndz",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     },
     {
       "id": "sn_charge_fee",
@@ -68,9 +71,21 @@
           "ipa_original": "sˈɜːvɪs kwˈoʊt ðə kˈɜːɹiɚ tʃˈɑːɹdʒᵻz ɐ fˈɪkst ɐmˈaʊnt fɚðə fˈɜːst pˈɑːɹsəl ænd ɐ smˈɔːlɚɹ ɐmˈaʊnt fɔːɹ ˈiːtʃ ɐdˈɪʃənəl pˈɑːɹsəl ɪnðə sˈeɪm dᵻlˈɪvɚɹi\n\nðə kwˈoʊt lˈɪsts ˈiːtʃ fˈiː sˈɛpɹətli tʃˈɛk ðə tˈoʊɾəl bᵻfˌoːɹ juː kənfˈɜːm ðɪ ˈɔːɹdɚ ɪspˈɛʃəli ɪf juː ɑːɹ sˈɛndɪŋ ˈaɪɾəmz tə dˈɪfɹənt ɐdɹˈɛsᵻz",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
   ],
   "ipa_original": "/tʃɑːrdʒ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

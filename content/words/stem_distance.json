@@ -5,7 +5,9 @@
   "frequency": 220,
   "ipa": "/ˈdɪ.stəns/",
   "ipa_accent": "en-US",
-  "forms": [],
+  "forms": [
+    "distances"
+  ],
   "topic_ids": [
     "topic_measurement_study"
   ],
@@ -32,7 +34,19 @@
           "ipa": "/ɑn ə wɔk wi ɡoʊ θɹi kə.ˈlɑ.mə.tɚz ist ənd ðɛn ɹɪ.ˈtɝn baɪ ðə seɪm pæθ ðə ˈtoʊ.təl ˈdɪ.stəns ɪz sɪks kə.ˈlɑ.mə.tɚz bʌt ˈaʊ.ɚ dɪ.ˈspleɪ.smənt ɪz ˈzɪ.ɹoʊ bɪ.ˈkɔz wi ˈfɪ.nɪʃ wɛɹ wi ˈstɑɹ.tɪd ɪf ðə hoʊl wɔk teɪks tu ˈaʊ.ɚz ˈaʊ.ɚ ˈæ.vɚ.ɪdʒ spid ɪz θɹi kə.ˈlɑ.mə.tɚz pɝ ˈaʊ.ɚ/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
-  ]
+  ],
+  "etymology": {
+    "status": "HYPOTHESIS",
+    "origin_language": "Latin or French via Middle English (provisional)",
+    "historical_forms": [],
+    "explanation_en": "This is a provisional morphology-based hypothesis. The ending resembles a learned Romance suffix, but the exact history must be checked against historical dictionaries.",
+    "explanation_vi": "Đây là giả thuyết tạm thời dựa trên hình thái từ. Hậu tố có vẻ giống một hậu tố Romance được vay mượn, nhưng lịch sử chính xác cần được đối chiếu với từ điển lịch sử.",
+    "sources": [],
+    "confidence_note": "Do not treat this hypothesis as established etymology; report stronger evidence."
+  }
 }

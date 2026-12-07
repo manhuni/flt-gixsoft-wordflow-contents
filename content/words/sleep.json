@@ -5,9 +5,9 @@
   "frequency": 850,
   "ipa": "/slip/",
   "forms": [
-    "sleeps",
+    "sleeping",
     "slept",
-    "sleeping"
+    "sleeps"
   ],
   "topic_ids": [
     "topic_daily",
@@ -31,7 +31,10 @@
           "ipa_original": "aɪ dɪdnˌɑːt slˈiːp wˈɛl lˈæst nˈaɪt",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     },
     {
       "id": "sn_sleep_2",
@@ -50,9 +53,21 @@
           "ipa_original": "ɐ ɡˈʊd nˈaɪt ʌv slˈiːp dˈʌz wˈʌndɚz",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     }
   ],
   "ipa_original": "/sliːp/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

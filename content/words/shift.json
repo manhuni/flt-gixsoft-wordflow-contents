@@ -3,7 +3,9 @@
   "text": "shift",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "shifts"
+  ],
   "topic_ids": [
     "topic_work",
     "topic_daily"
@@ -36,7 +38,10 @@
           "ipa_original": "kæn juː kˈʌvɚ maɪ ʃˈɪft təmˈɑːɹoʊ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     },
     {
       "id": "sn_shift_2",
@@ -65,10 +70,22 @@
           "ipa_original": "wiː nˈiːd tə ʃˈɪft ðə tˈeɪbəl ɐwˈeɪ fɹʌmðə dˈoːɹ",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ʃɪft/",
   "ipa_original": "/ʃˈɪft/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

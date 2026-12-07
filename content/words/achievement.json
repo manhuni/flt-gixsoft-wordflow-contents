@@ -3,7 +3,9 @@
   "text": "achievement",
   "type": "WORD",
   "frequency": 50,
-  "forms": [],
+  "forms": [
+    "achievements"
+  ],
   "topic_ids": [
     "topic_field_09_medical_first_aid"
   ],
@@ -30,9 +32,21 @@
           "ipa": "/ˈwɪnɪŋ ðʌ ˈpɹaɪz ˈwɑz ðʌ ˈɡɹeɪtʌst ˈʌtʃivmʌnt ˈʌv ˈhɪz ˈkɝɪɹ/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/əˈtʃiv.mənt/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "HYPOTHESIS",
+    "origin_language": "Latin or French via Middle English (provisional)",
+    "historical_forms": [],
+    "explanation_en": "This is a provisional morphology-based hypothesis. The ending resembles a learned Romance suffix, but the exact history must be checked against historical dictionaries.",
+    "explanation_vi": "Đây là giả thuyết tạm thời dựa trên hình thái từ. Hậu tố có vẻ giống một hậu tố Romance được vay mượn, nhưng lịch sử chính xác cần được đối chiếu với từ điển lịch sử.",
+    "sources": [],
+    "confidence_note": "Do not treat this hypothesis as established etymology; report stronger evidence."
+  }
 }

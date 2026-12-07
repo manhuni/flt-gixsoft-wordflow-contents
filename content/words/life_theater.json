@@ -3,7 +3,9 @@
   "text": "theater",
   "type": "WORD",
   "frequency": 180,
-  "forms": [],
+  "forms": [
+    "theaters"
+  ],
   "topic_ids": [
     "topic_life_22_arts_sports_entertainment"
   ],
@@ -24,10 +26,22 @@
           "ipa_original": "ðə lˈoʊkəl θˈiəɾɚɹ ˈædᵻd ɐ dˈeɪtaɪm pɚfˈɔːɹməns fɔːɹ skˈuːl ɡɹˈuːps.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ˈθi.ə.tɚ/",
   "ipa_original": "/θˈiəɾɚ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

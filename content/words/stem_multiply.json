@@ -5,7 +5,11 @@
   "frequency": 220,
   "ipa": "/ˈmʌl.tə.ˌplaɪ/",
   "ipa_accent": "en-US",
-  "forms": [],
+  "forms": [
+    "multiplies",
+    "multiplied",
+    "multiplying"
+  ],
   "topic_ids": [
     "topic_numbers_study"
   ],
@@ -25,7 +29,23 @@
           "ipa": "/fɔɹ sɪks bæɡz wɪð fɔɹ ˈæ.pəlz itʃ ˈmʌl.tə.ˌplaɪ sɪks baɪ fɔɹ/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object",
+          "verb + object + preposition + object"
+        ]
+      }
     }
-  ]
+  ],
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -3,7 +3,9 @@
   "text": "kindergarten",
   "type": "WORD",
   "frequency": 180,
-  "forms": [],
+  "forms": [
+    "kindergartens"
+  ],
   "topic_ids": [
     "topic_life_03_preschool"
   ],
@@ -32,10 +34,22 @@
           "ipa_original": "æt kˈɪndɚɡˌɑːɹʔn̩, ðə tˈiːtʃɚɹ ˈæskt ˈiːtʃ tʃˈaɪld tə bɹˈɪŋ ɐn ˈɑːbdʒɛkt fɚɹə klˈæs dɪsplˈeɪ. θˈiːoʊ tʃˈoʊz ɐ smˈuːð stˈoʊn fɹʌmðə pˈɑːɹk ænd pɹˈæktɪst dᵻskɹˈaɪbɪŋ ɪt tʊ ɐ pˈɑːɹtnɚ. baɪ fɹˈaɪdeɪ, ðə ʃˈɛlf hˈɛld ɐ kəlˈɛkʃən ʌv ˈɑːbdʒɛkts ænd ðə stˈɔːɹiz bᵻhˈaɪnd ðˌɛm.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
   ],
   "ipa": "/ˈkɪn.dɚ.ˌɡɑɹ.tən/",
   "ipa_original": "/kˈɪndɚɡˌɑːɹʔn̩/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -5,7 +5,11 @@
   "frequency": 220,
   "ipa": "/dɪ.ˈvaɪd/",
   "ipa_accent": "en-US",
-  "forms": [],
+  "forms": [
+    "divides",
+    "divided",
+    "dividing"
+  ],
   "topic_ids": [
     "topic_numbers_study"
   ],
@@ -25,7 +29,24 @@
           "ipa": "/ɪf wi dɪ.ˈvaɪd twɛlv ˈslaɪ.səz ə.ˈmʌŋ fɔɹ ˈpi.pəl ˈɛv.ɹi.ˌwʌn ɡɛts θɹi/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "transitive or intransitive",
+        "patterns": [
+          "verb + object + preposition + object",
+          "verb + object",
+          "verb + adverb or preposition"
+        ]
+      }
     }
-  ]
+  ],
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -3,7 +3,9 @@
   "text": "birth",
   "type": "WORD",
   "frequency": 180,
-  "forms": [],
+  "forms": [
+    "births"
+  ],
   "topic_ids": [
     "topic_life_24_life_events"
   ],
@@ -24,10 +26,22 @@
           "ipa_original": "ðə pˈɛɹənts ɐnˈaʊnst ðə bˈɜːθ ˈæftɚ ðeɪ hæd bˈoʊθ hæd tˈaɪm tə ɹˈɛst.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable or uncountable"
+      }
     }
   ],
   "ipa": "/bɝθ/",
   "ipa_original": "/bˈɜːθ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

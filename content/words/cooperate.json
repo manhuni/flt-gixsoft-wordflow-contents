@@ -3,7 +3,11 @@
   "text": "cooperate",
   "type": "WORD",
   "frequency": 50,
-  "forms": [],
+  "forms": [
+    "cooperates",
+    "cooperated",
+    "cooperating"
+  ],
   "topic_ids": [
     "topic_field_23_personal_finance_banking"
   ],
@@ -30,9 +34,25 @@
           "ipa": "/ˈwi ˈkoʊɑpɝeɪt ˈkloʊsli ˈwɪð ˈʌðɝ ˈhɑspɪtʌlz ɪn ðʌ ˈɛɹiʌ/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "intransitive",
+        "patterns": [
+          "verb + preposition + object",
+          "verb + to-infinitive"
+        ]
+      }
     }
   ],
   "ipa": "/koʊˈɑ.pəˌɹeɪt/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

@@ -3,7 +3,11 @@
   "text": "consider",
   "type": "WORD",
   "frequency": 50,
-  "forms": [],
+  "forms": [
+    "considers",
+    "considered",
+    "considering"
+  ],
   "topic_ids": [
     "topic_field_34_law_civic_administration"
   ],
@@ -30,9 +34,26 @@
           "ipa": "/ˈwiɹ ˈkʌnsɪdɝɪŋ ˈmuvɪŋ ˈtu ʌ ˈsmɔlɝ ˈhaʊs/",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "verb + object",
+          "verb + -ing form",
+          "verb + wh-clause"
+        ]
+      }
     }
   ],
   "ipa": "/kənˈsɪ.dɚ/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

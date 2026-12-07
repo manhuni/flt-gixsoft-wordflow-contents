@@ -3,7 +3,9 @@
   "text": "outline",
   "type": "WORD",
   "frequency": 100,
-  "forms": [],
+  "forms": [
+    "outlines"
+  ],
   "topic_ids": [
     "topic_study",
     "topic_work"
@@ -45,10 +47,22 @@
           "ipa_original": "ɹˈaɪɾɪŋ ɡˈaɪd mˌeɪk ɐn ˈaʊtlaɪn ˈæftɚ ɹˈiːdɪŋ ðɪ ɐsˈaɪnmənt kwˈɛstʃən pˌʊt jʊɹ mˈeɪn ˈænsɚɹ æt ðə tˈɑːp ðˈɛn ɹˈaɪt ɐ ʃˈɔːɹt hˈɛdɪŋ fɔːɹ ˈiːtʃ pˈɔɪnt juː nˈiːd tʊ ɛksplˈeɪn\n\nˌʌndɚɹ ˈiːtʃ hˈɛdɪŋ ˈæd ɐn ɛɡzˈæmpəl ɔːɹ ɐ sˈoːɹs ɪf tˈuː hˈɛdɪŋz mˌeɪk ðə sˈeɪm pˈɔɪnt kəmbˈaɪn ðˌɛm bᵻfˌoːɹ ɹˈaɪɾɪŋ ɐ dɹˈæft",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
     }
   ],
   "ipa": "/ˈaʊt.ˌlaɪn/",
   "ipa_original": "/ˈaʊtlaɪn/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }

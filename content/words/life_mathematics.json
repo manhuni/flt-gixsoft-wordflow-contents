@@ -33,10 +33,22 @@
           "ipa_original": "wiː jˈuːzd mˌæθɪmˈæɾɪks tʊ ˈɛstᵻmˌeɪt hˌaʊ mˈʌtʃ pˈeɪnt ðə ɹˈuːm wʊd nˈiːd.",
           "ipa_accent": "en-US"
         }
-      ]
+      ],
+      "grammar": {
+        "countability": "uncountable"
+      }
     }
   ],
   "ipa": "/ˌmæ.θə.ˈmæ.tɪks/",
   "ipa_original": "/mˌæθɪmˈæɾɪks/",
-  "ipa_accent": "en-US"
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry. The origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này. Nguồn gốc vẫn cần được nghiên cứu và kiểm chứng.",
+    "sources": [],
+    "confidence_note": "Report an issue if you have stronger historical evidence."
+  }
 }
