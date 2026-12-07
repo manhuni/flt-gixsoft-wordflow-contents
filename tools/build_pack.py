@@ -91,6 +91,11 @@ CREATE TABLE example (
 );
 CREATE INDEX example_sense ON example (sense_id);
 
+CREATE TABLE lexical_detail (
+  owner_id TEXT PRIMARY KEY,
+  payload TEXT NOT NULL
+);
+
 CREATE TABLE content_resource (
   id INTEGER PRIMARY KEY,
   sense_id TEXT REFERENCES sense(id),
@@ -344,6 +349,14 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
             ),
         )
 
+    for entry in [*corpus.get("lexemes", []), *corpus.get("senses", [])]:
+        payload = {key: entry[key] for key in ("grammar", "etymology") if key in entry}
+        if payload:
+            cursor.execute(
+                "INSERT INTO lexical_detail (owner_id, payload) VALUES (?, ?)",
+                (entry["id"], json.dumps(payload, ensure_ascii=False)),
+            )
+
     for translation in corpus.get("translations", []):
         cursor.execute(
             "INSERT INTO translation (id, sense_id, locale, text, rank) "
@@ -422,10 +435,15 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
             ),
         )
         for alias in group.get("aliases", []):
+            normalized = normalize(alias)
+            digest = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+            alias_id = corpus.get("published_intent_alias_ids", {}).get(
+                (group["id"], normalized), f"ia_{group['id']}_{digest}"
+            )
             cursor.execute(
                 "INSERT INTO intent_alias (id, group_id, normalized_en, weight) "
                 "VALUES (?, ?, ?, ?)",
-                (f"ia_{group['id']}_{abs(hash(alias)) % 10 ** 8}", group["id"], normalize(alias), 1.0),
+                (alias_id, group["id"], normalized, 1.0),
             )
         for variant in group.get("variants", []):
             cursor.execute(

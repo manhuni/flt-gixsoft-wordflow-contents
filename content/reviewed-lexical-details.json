@@ -1,0 +1,194 @@
+{
+  "lx_argos2_good": {
+    "grammar": {
+      "inflections": {
+        "comparative": [
+          "better"
+        ],
+        "superlative": [
+          "best"
+        ]
+      }
+    }
+  },
+  "lx_argos2_large": {
+    "grammar": {
+      "inflections": {
+        "comparative": [
+          "larger"
+        ],
+        "superlative": [
+          "largest"
+        ]
+      }
+    }
+  },
+  "lx_argos_child": {
+    "grammar": {
+      "inflections": {
+        "plural": [
+          "children"
+        ],
+        "singular": [
+          "child"
+        ]
+      }
+    }
+  },
+  "lx_buy": {
+    "grammar": {
+      "inflections": {
+        "past_participle": [
+          "bought"
+        ],
+        "past_simple": [
+          "bought"
+        ],
+        "present_participle": [
+          "buying"
+        ],
+        "third_person_singular": [
+          "buys"
+        ]
+      }
+    }
+  },
+  "lx_canopy": {
+    "etymology": {
+      "explanation_en": "The English noun goes back to a Greek term for a bed with a mosquito net, through Latin forms for a bed net and a ceremonial covering. The forest sense applies the idea of an overhead cover to treetops.",
+      "explanation_vi": "Danh từ tiếng Anh này bắt nguồn từ một từ Hy Lạp chỉ giường có màn chống muỗi. Qua tiếng Latinh, từ này được dùng cho màn giường và mái che trong nghi lễ. Nghĩa trong lâm nghiệp dùng hình ảnh mái che để chỉ lớp ngọn cây.",
+      "historical_forms": [
+        "kōnōpeion",
+        "conopeum",
+        "canopeum"
+      ],
+      "origin_language": "Ancient Greek via Latin",
+      "sources": [
+        {
+          "accessed_at": "2026-12-07",
+          "title": "Oxford Advanced Learner’s Dictionary: canopy",
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/canopy"
+        }
+      ],
+      "status": "VERIFIED"
+    },
+    "grammar": {
+      "inflections": {
+        "plural": [
+          "canopies"
+        ],
+        "singular": [
+          "canopy"
+        ]
+      }
+    }
+  },
+  "lx_choose": {
+    "grammar": {
+      "inflections": {
+        "past_participle": [
+          "chosen"
+        ],
+        "past_simple": [
+          "chose"
+        ],
+        "present_participle": [
+          "choosing"
+        ],
+        "third_person_singular": [
+          "chooses"
+        ]
+      }
+    }
+  },
+  "sn_argos2_good_1": {
+    "grammar": {
+      "collocations": [
+        "good quality",
+        "a good standard"
+      ],
+      "patterns": [
+        "be good at something",
+        "be good enough to do something"
+      ]
+    }
+  },
+  "sn_argos2_information_1": {
+    "grammar": {
+      "collocations": [
+        "provide information",
+        "accurate information"
+      ],
+      "countability": "uncountable",
+      "patterns": [
+        "information about something",
+        "a piece of information"
+      ]
+    }
+  },
+  "sn_argos2_large_1": {
+    "grammar": {
+      "collocations": [
+        "a large area",
+        "a large room"
+      ],
+      "patterns": [
+        "larger than something",
+        "large enough for something"
+      ]
+    }
+  },
+  "sn_argos_child_1": {
+    "grammar": {
+      "collocations": [
+        "a young child",
+        "school-age children"
+      ],
+      "countability": "countable",
+      "patterns": [
+        "a child of school age"
+      ]
+    }
+  },
+  "sn_buy_1": {
+    "grammar": {
+      "collocations": [
+        "buy in bulk",
+        "buy a ticket"
+      ],
+      "patterns": [
+        "buy something from someone",
+        "buy someone something"
+      ],
+      "transitivity": "both"
+    }
+  },
+  "sn_canopy_1": {
+    "grammar": {
+      "collocations": [
+        "forest canopy",
+        "closed canopy",
+        "canopy cover"
+      ],
+      "countability": "countable",
+      "patterns": [
+        "the canopy of a forest",
+        "beneath the canopy"
+      ],
+      "register": "neutral"
+    }
+  },
+  "sn_choose_1": {
+    "grammar": {
+      "collocations": [
+        "choose carefully",
+        "choose an option"
+      ],
+      "patterns": [
+        "choose between A and B",
+        "choose to do something"
+      ],
+      "transitivity": "both"
+    }
+  }
+}

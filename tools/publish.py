@@ -1,12 +1,14 @@
 """Validate editable WordFlow content or generate the next live pack."""
 from argparse import ArgumentParser
 from collections import Counter
+from contextlib import closing
 from csv import DictReader
+from datetime import date
 import json
 from pathlib import Path
 import re
 import shutil
-from sqlite3 import Error as SqliteError
+from sqlite3 import Error as SqliteError, connect
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 
@@ -116,8 +118,89 @@ def validate_resources(entry):
         seen.add((kind, href))
 
 
+def validate_lexical_details(entry, base, *, sense=False):
+    def check(condition, message):
+        if not condition:
+            raise ValueError(f"{entry['id']}: {message}")
+
+    def strings(value):
+        return isinstance(value, list) and all(isinstance(item, str) and item.strip() for item in value) \
+            and len({item.casefold() for item in value}) == len(value)
+
+    if "grammar" in entry:
+        grammar = entry["grammar"]
+        check(isinstance(grammar, dict) and bool(grammar), "grammar must be a nonempty object")
+        check(not (grammar.keys() - {"countability", "transitivity", "register", "inflections",
+                                     "patterns", "collocations"}), "unknown grammar key")
+        for field, allowed in {
+            "countability": {"countable", "uncountable", "both", "not_applicable"},
+            "transitivity": {"transitive", "intransitive", "both", "not_applicable"},
+            "register": {"neutral", "formal", "informal", "technical", "archaic", "literary"},
+        }.items():
+            if field in grammar:
+                check(isinstance(grammar[field], str) and grammar[field] in allowed, f"invalid {field}")
+        for field in ("patterns", "collocations"):
+            if field in grammar:
+                check(strings(grammar[field]), f"{field} must contain distinct text values")
+        inflections = grammar.get("inflections", {})
+        check(isinstance(inflections, dict), "inflections must be an object")
+        for field, forms in inflections.items():
+            check(field in {"singular", "plural", "third_person_singular", "past_simple",
+                            "past_participle", "present_participle", "comparative",
+                            "superlative", "irregular"}, f"unknown inflection: {field}")
+            check(strings(forms), f"{field}: invalid or duplicate inflection")
+            if field == "singular":
+                check(not forms or any(form.casefold() == base.casefold() for form in forms),
+                      "singular must include the base form")
+    if "etymology" in entry:
+        origin = entry["etymology"]
+        check(not sense and isinstance(origin, dict), "etymology belongs to a word")
+        check(origin.get("status") in ("VERIFIED", "PROBABLE", "HYPOTHESIS", "UNCERTAIN"),
+              "etymology confidence label is required")
+        for field in ("origin_language", "explanation_en", "explanation_vi", "confidence_note"):
+            if field in origin or field == "explanation_en":
+                check(isinstance(origin.get(field), str) and origin[field].strip(), f"invalid {field}")
+        check(strings(origin.get("historical_forms", [])), "invalid historical forms")
+        sources = origin.get("sources", [])
+        check(isinstance(sources, list), "sources must be an array")
+        check(bool(sources), "etymology claims must have a source, including hypotheses")
+        for source in sources:
+            check(isinstance(source, dict), "source must be an object")
+            check(isinstance(source.get("title"), str) and source["title"].strip(), "source needs a title")
+            url = urlsplit(source.get("url", ""))
+            check(url.scheme == "https" and url.hostname and not url.username and not url.password,
+                  "source needs a public HTTPS URL")
+            accessed_at = source.get("accessed_at", "")
+            check(isinstance(accessed_at, str) and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", accessed_at)),
+                  "source needs accessed_at in YYYY-MM-DD format")
+            date.fromisoformat(accessed_at)
+
+
 def assemble(version):
+    reviewed = read(CONTENT / "reviewed-lexical-details.json")
+    if not isinstance(reviewed, dict):
+        raise ValueError("Reviewed lexical details must be keyed by ID")
+    for owner_id, payload in reviewed.items():
+        if not isinstance(payload, dict) or not payload or payload.keys() - {"grammar", "etymology"}:
+            raise ValueError(f"{owner_id}: invalid reviewed lexical details")
+
+    def apply_reviewed(entry, base, *, sense=False):
+        # Working notes in existing source records are not reviewed dictionary data.
+        for key in ("grammar", "etymology"):
+            entry.pop(key, None)
+        entry.update(reviewed.pop(entry["id"], {}))
+        validate_lexical_details(entry, base, sense=sense)
+
     corpus = read(CONTENT / "pack.json")
+    # Keep existing generated alias IDs stable across publication and OSes.
+    baseline = (ROOT / DATABASE).as_uri() + "?mode=ro"
+    with closing(connect(baseline, uri=True)) as db:
+        corpus["published_intent_alias_ids"] = {
+            (group, alias): alias_id
+            for alias_id, group, alias in db.execute(
+                "SELECT id, group_id, normalized_en FROM intent_alias ORDER BY id DESC"
+            )
+        }
     corpus.update(content_version=version, lexemes=[], senses=[], examples=[])
     for path in sorted((CONTENT / "words").glob("*.json")):
         word = read(path)
@@ -126,7 +209,9 @@ def assemble(version):
             raise ValueError(f"{path.name}: a word needs text and at least one meaning")
         if word["type"] not in {"WORD", "PHRASE", "IDIOM"}:
             raise ValueError(f"{word['id']}: unsupported word type")
+        apply_reviewed(word, word["text"])
         for sense in senses:
+            apply_reviewed(sense, word["text"], sense=True)
             validate_resources(sense)
             if not sense["definition"].strip():
                 raise ValueError(f"{sense['id']}: definition is required")
@@ -151,6 +236,8 @@ def assemble(version):
         "example_translations": "example-translations",
     }.items():
         corpus[key] = read(CONTENT / f"{filename}.json")
+    if reviewed:
+        raise ValueError(f"Unknown reviewed lexical detail IDs: {', '.join(sorted(reviewed))}")
     if not corpus["lexemes"]:
         raise ValueError("Content must have words")
     sense_ids = {sense["id"] for sense in corpus["senses"]}

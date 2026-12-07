@@ -65,3 +65,18 @@ every example. If you remove an example, remove its translation rows as well.
 The multilingual backfill used [Argos Translate](https://github.com/argosopentech/argos-translate)
 models for initial drafts, with sampled editorial corrections. Keep edits
 tied to the original meaning and check idioms and domain terminology in context.
+
+### Ngữ pháp và từ nguyên đã duyệt
+
+Thêm ghi chú vào [reviewed-lexical-details.json](content/reviewed-lexical-details.json),
+dùng ID từ hoặc ID nghĩa hiện có. `grammar.inflections` chứa biến thể theo nhóm.
+Dùng ID nghĩa khi khả năng đếm, tính chuyển tác, cấu trúc hoặc văn phong phụ
+thuộc vào nghĩa. Giữ nguyên `forms` và các ghi chú gốc trong file từ.
+
+`etymology` chỉ thuộc ID từ. Cần có `status`, `explanation_en` và ít nhất một
+nguồn có `title`, URL HTTPS và `accessed_at`. Chỉ đưa giả thuyết có nguồn vào
+gói. Metadata chưa duyệt vẫn nằm trong nguồn gốc nhưng không xuất ra bảng
+`lexical_detail`. App cũ tiếp tục dùng các bảng đã có.
+
+Kiểm tra phần bổ sung bằng `python tools/check_additive.py <published-ref>`
+và `python tools/publish.py --check` trước khi push.
