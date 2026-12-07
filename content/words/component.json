@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_component",
+  "text": "component",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_component_1",
+      "pos": "noun",
+      "definition": "one of the parts that together make a machine or system",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_component_1",
+          "sentence": "The factory makes components for cars.",
+          "target": "component",
+          "ipa": "/ðʌ ˈfæktɝi ˈmeɪks ˈkʌmpoʊnʌnts ˈfɔɹ ˈkɑɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_component_2",
+          "sentence": "Each component is tested before it is used.",
+          "target": "component",
+          "ipa": "/ˈitʃ ˈkʌmpoʊnʌnt ˈɪz ˈtɛstʌd ˈbɪfɔɹ ˈɪt ˈɪz ˈjuzd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpoʊ.nənt/",
+  "ipa_accent": "en-US"
+}

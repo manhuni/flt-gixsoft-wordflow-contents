@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deadly",
+  "text": "deadly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deadly_1",
+      "pos": "noun",
+      "definition": "able to kill or likely to kill",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deadly_1",
+          "sentence": "The snake's bite can be deadly.",
+          "target": "deadly",
+          "ipa": "/ðʌ ˈsneɪks ˈbaɪt ˈkæn ˈbi ˈdɛdli/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deadly_2",
+          "sentence": "Some mushrooms contain a deadly poison.",
+          "target": "deadly",
+          "ipa": "/ˈsʌm ˈmʌʃɹumz ˈkʌnteɪn ʌ ˈdɛdli ˈpɔɪzʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛd.li/",
+  "ipa_accent": "en-US"
+}

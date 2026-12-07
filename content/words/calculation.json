@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_calculation",
+  "text": "calculation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_calculation_1",
+      "pos": "noun",
+      "definition": "the work of finding an amount or a number by using math, or one piece of this work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_calculation_1",
+          "sentence": "By my calculations, we'll need about forty chairs.",
+          "target": "calculation",
+          "ipa": "/ˈbaɪ ˈmaɪ ˈkælkjʌleɪʃʌnz ˈwil ˈnid ˈʌbaʊt ˈfɔɹti ˈtʃɛɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_calculation_2",
+          "sentence": "Can you check my calculations? The total looks wrong.",
+          "target": "calculation",
+          "ipa": "/ˈkæn ˈju ˈtʃɛk ˈmaɪ ˈkælkjʌleɪʃʌnz ðʌ ˈtoʊtʌl ˈlʊks ˈɹɔŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkæl.kjəˈleɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

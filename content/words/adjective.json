@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_adjective",
+  "text": "adjective",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_adjective_1",
+      "pos": "noun",
+      "definition": "a word that describes a noun",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_adjective_1",
+          "sentence": "**Happy**, **tall**, and **blue** are all adjectives.",
+          "target": "adjective",
+          "ipa": "/ˈhæpi ˈtɔl ʌnd ˈblu ˈɑɹ ˈɔl ˈædʒɪktɪvz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_adjective_2",
+          "sentence": "She chose a simple adjective to describe the weather.",
+          "target": "adjective",
+          "ipa": "/ˈʃi ˈtʃoʊz ʌ ˈsɪmpʌl ˈædʒɪktɪv ˈtu ˈdɪskɹaɪb ðʌ ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæ.dʒɪk.tɪv/",
+  "ipa_accent": "en-US"
+}

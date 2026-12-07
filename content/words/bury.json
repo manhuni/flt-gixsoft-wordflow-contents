@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bury",
+  "text": "bury",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bury_1",
+      "pos": "noun",
+      "definition": "put a dead body in the ground, especially in a special ceremony",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bury_1",
+          "sentence": "He was buried next to his parents.",
+          "target": "He",
+          "ipa": "/ˈhi ˈwɑz ˈbɛɹid ˈnɛkst ˈtu ˈhɪz ˈpɛɹʌnts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bury_2",
+          "sentence": "They buried their old dog under the apple tree.",
+          "target": "They",
+          "ipa": "/ˈðeɪ ˈbɛɹid ˈðɛɹ ˈoʊld ˈdɔɡ ˈʌndɝ ðʌ ˈæpʌl ˈtɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɛɹ.i/",
+  "ipa_accent": "en-US"
+}

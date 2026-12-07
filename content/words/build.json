@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_build",
+  "text": "build",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_build_1",
+      "pos": "noun",
+      "definition": "make something by putting parts or materials together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_build_1",
+          "sentence": "They built a new house on the hill.",
+          "target": "They",
+          "ipa": "/ˈðeɪ ˈbɪlt ʌ ˈnu ˈhaʊs ˈɑn ðʌ ˈhɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_build_2",
+          "sentence": "The company builds cars.",
+          "target": "build",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈbɪldz ˈkɑɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪld/",
+  "ipa_accent": "en-US"
+}

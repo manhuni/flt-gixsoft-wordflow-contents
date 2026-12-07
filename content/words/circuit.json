@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_circuit",
+  "text": "circuit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_circuit_1",
+      "pos": "noun",
+      "definition": "the complete path that electricity flows around, starting and ending at the same place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_circuit_1",
+          "sentence": "The lights went out because of a fault in the circuit.",
+          "target": "circuit",
+          "ipa": "/ðʌ ˈlaɪts ˈwɛnt ˈaʊt ˈbɪkɔz ˈʌv ʌ ˈfɔlt ɪn ðʌ ˈsɝkʌt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_circuit_2",
+          "sentence": "A switch opens and closes the circuit.",
+          "target": "circuit",
+          "ipa": "/ʌ ˈswɪtʃ ˈoʊpʌnz ʌnd ˈkloʊzɪz ðʌ ˈsɝkʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɝ.kɪt/",
+  "ipa_accent": "en-US"
+}

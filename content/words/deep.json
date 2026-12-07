@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deep",
+  "text": "deep",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deep_1",
+      "pos": "noun",
+      "definition": "going a long way down from the top or the surface",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deep_1",
+          "sentence": "The lake is very deep in the middle.",
+          "target": "deep",
+          "ipa": "/ðʌ ˈleɪk ˈɪz ˈvɛɹi ˈdip ɪn ðʌ ˈmɪdʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deep_2",
+          "sentence": "Be careful. The water is deep here.",
+          "target": "deep",
+          "ipa": "/ˈbi ˈkɛɹfʌl ðʌ ˈwɔtɝ ˈɪz ˈdip ˈhiɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dip/",
+  "ipa_accent": "en-US"
+}

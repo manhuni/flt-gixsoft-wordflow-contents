@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_awaken",
+  "text": "awaken",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_awaken_1",
+      "pos": "noun",
+      "definition": "stop sleeping, or make someone stop sleeping",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_awaken_1",
+          "sentence": "She awakened to the sound of rain on the roof.",
+          "target": "awaken",
+          "ipa": "/ˈʃi ˈʌweɪkʌnd ˈtu ðʌ ˈsaʊnd ˈʌv ˈɹeɪn ˈɑn ðʌ ˈɹuf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_awaken_2",
+          "sentence": "We were awakened by a loud crash in the night.",
+          "target": "awaken",
+          "ipa": "/ˈwi wɝ ˈʌweɪkʌnd ˈbaɪ ʌ ˈlaʊd ˈkɹæʃ ɪn ðʌ ˈnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈweɪ.kən/",
+  "ipa_accent": "en-US"
+}

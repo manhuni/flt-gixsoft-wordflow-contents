@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_department",
+  "text": "department",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_department_1",
+      "pos": "noun",
+      "definition": "one of the parts of a large organization, such as a company or a university, that does one particular kind of work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_department_1",
+          "sentence": "She works in the sales department.",
+          "target": "department",
+          "ipa": "/ˈʃi ˈwɝks ɪn ðʌ ˈseɪlz ˈdɪpɑɹtmʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_department_2",
+          "sentence": "He's the head of the history department at the university.",
+          "target": "department",
+          "ipa": "/ˈhiz ðʌ ˈhɛd ˈʌv ðʌ ˈhɪstɝi ˈdɪpɑɹtmʌnt ˈæt ðʌ ˈjunʌvɝsʌti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈpɑɹt.mənt/",
+  "ipa_accent": "en-US"
+}

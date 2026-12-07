@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disagree",
+  "text": "disagree",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disagree_1",
+      "pos": "noun",
+      "definition": "have a different opinion from someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disagree_1",
+          "sentence": "I disagree with you about the price.",
+          "target": "disagree",
+          "ipa": "/ˈaɪ ˈdɪsʌɡɹi ˈwɪð ˈju ˈʌbaʊt ðʌ ˈpɹaɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disagree_2",
+          "sentence": "We often disagree on how to spend our money.",
+          "target": "disagree",
+          "ipa": "/ˈwi ˈɔfʌn ˈdɪsʌɡɹi ˈɑn ˈhaʊ ˈtu ˈspɛnd ˈaʊɝ ˈmʌni/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɪs.əˈɡɹi/",
+  "ipa_accent": "en-US"
+}

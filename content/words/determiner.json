@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_determiner",
+  "text": "determiner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_determiner_1",
+      "pos": "noun",
+      "definition": "a word such as **the**, **a**, **this**, **some**, **every**, or **my** that comes before a noun to show which thing is meant or how many",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_determiner_1",
+          "sentence": "In \"my old car,\" the determiner is \"my.\"",
+          "target": "determiner",
+          "ipa": "/ɪn ˈmaɪ ˈoʊld ˈkɑɹ ðʌ ˈdɪtɝmʌnɝ ˈɪz ˈmaɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_determiner_2",
+          "sentence": "A singular countable noun usually needs a determiner: \"a dog,\" not \"dog.\"",
+          "target": "determiner",
+          "ipa": "/ʌ ˈsɪŋɡjʌlɝ ˈkaʊntʌbʌl ˈnaʊn ˈjuʒʌwʌli ˈnidz ʌ ˈdɪtɝmʌnɝ ʌ ˈdɔɡ ˈnɑt ˈdɔɡ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈtɝ.mə.nɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_alive",
+  "text": "alive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_alive_1",
+      "pos": "noun",
+      "definition": "still having life, rather than having died",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_alive_1",
+          "sentence": "Is the plant still alive?",
+          "target": "alive",
+          "ipa": "/ˈɪz ðʌ ˈplænt ˈstɪl ˈʌlaɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_alive_2",
+          "sentence": "They found the survivors alive.",
+          "target": "alive",
+          "ipa": "/ˈðeɪ ˈfaʊnd ðʌ ˈsɝvaɪvɝz ˈʌlaɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈlaɪv/",
+  "ipa_accent": "en-US"
+}

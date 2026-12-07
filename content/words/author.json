@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_author",
+  "text": "author",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_author_1",
+      "pos": "noun",
+      "definition": "someone who writes books, stories, or articles, especially as a job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_author_1",
+          "sentence": "Who is the author of this book?",
+          "target": "author",
+          "ipa": "/ˈhu ˈɪz ðʌ ˈɔθɝ ˈʌv ˈðɪs ˈbʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_author_2",
+          "sentence": "She is the author of three novels for children.",
+          "target": "author",
+          "ipa": "/ˈʃi ˈɪz ðʌ ˈɔθɝ ˈʌv ˈθɹi ˈnɑvʌlz ˈfɔɹ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔ.θɚ/",
+  "ipa_accent": "en-US"
+}

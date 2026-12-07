@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_depressed",
+  "text": "depressed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_depressed_1",
+      "pos": "noun",
+      "definition": "unhappy and without hope, often for some time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_depressed_1",
+          "sentence": "She felt depressed for weeks after she lost her job.",
+          "target": "depressed",
+          "ipa": "/ˈʃi ˈfɛlt ˈdɪpɹɛst ˈfɔɹ ˈwiks ˈæftɝ ˈʃi ˈlɔst hɝ ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_depressed_2",
+          "sentence": "Don't get depressed about one bad test.",
+          "target": "depressed",
+          "ipa": "/ˈdoʊnt ˈɡɛt ˈdɪpɹɛst ˈʌbaʊt ˈwʌn ˈbæd ˈtɛst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈpɹɛst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_convinced",
+  "text": "convinced",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_convinced_1",
+      "pos": "noun",
+      "definition": "believing strongly in a set of ideas or a way of living",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_convinced_1",
+          "sentence": "He's a convinced supporter of the cause.",
+          "target": "convinced",
+          "ipa": "/ˈhiz ʌ ˈkʌnvɪnst ˈsʌpɔɹtɝ ˈʌv ðʌ ˈkɑz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_convinced_2",
+          "sentence": "She became a convinced vegetarian after visiting a farm.",
+          "target": "convinced",
+          "ipa": "/ˈʃi ˈbɪkeɪm ʌ ˈkʌnvɪnst ˈvɛdʒʌtɛɹiʌn ˈæftɝ ˈvɪzʌtɪŋ ʌ ˈfɑɹm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈvɪnst/",
+  "ipa_accent": "en-US"
+}

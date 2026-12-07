@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_candle",
+  "text": "candle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_candle_1",
+      "pos": "noun",
+      "definition": "a stick of wax with a string through the middle that gives light when the string is burned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_candle_1",
+          "sentence": "We lit a few candles on the table.",
+          "target": "candle",
+          "ipa": "/ˈwi ˈlɪt ʌ ˈfju ˈkændʌlz ˈɑn ðʌ ˈteɪbʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_candle_2",
+          "sentence": "The power went out, so we used candles.",
+          "target": "candle",
+          "ipa": "/ðʌ ˈpaʊɝ ˈwɛnt ˈaʊt ˈsoʊ ˈwi ˈjust ˈkændʌlz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæn.dəl/",
+  "ipa_accent": "en-US"
+}

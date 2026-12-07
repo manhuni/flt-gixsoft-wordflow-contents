@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_contest",
+  "text": "contest",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_contest_1",
+      "pos": "noun",
+      "definition": "a competition in which people try to win a prize by being the best at something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_contest_1",
+          "sentence": "She won first prize in a singing contest.",
+          "target": "contest",
+          "ipa": "/ˈʃi ˈwʌn ˈfɝst ˈpɹaɪz ɪn ʌ ˈsɪŋɪŋ ˈkɑntɛst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_contest_2",
+          "sentence": "Thirty people entered the photography contest.",
+          "target": "contest",
+          "ipa": "/ˈθɝdi ˈpipʌl ˈɛntɝd ðʌ ˈfʌtɑɡɹʌfi ˈkɑntɛst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.tɛst/",
+  "ipa_accent": "en-US"
+}

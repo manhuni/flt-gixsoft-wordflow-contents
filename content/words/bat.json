@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bat",
+  "text": "bat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bat_1",
+      "pos": "noun",
+      "definition": "a small animal with fur and wings made of thin skin, that flies at night and hangs with its head down when it rests",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bat_1",
+          "sentence": "Bats came out of the cave as the sun went down.",
+          "target": "Bats",
+          "ipa": "/ˈbæts ˈkeɪm ˈaʊt ˈʌv ðʌ ˈkeɪv ˈæz ðʌ ˈsʌn ˈwɛnt ˈdaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bat_2",
+          "sentence": "We saw a bat flying around the streetlight.",
+          "target": "bat",
+          "ipa": "/ˈwi ˈsɔ ʌ ˈbæt ˈflaɪɪŋ ˈɝaʊnd ðʌ ˈstɹitʌltwaɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bæt/",
+  "ipa_accent": "en-US"
+}

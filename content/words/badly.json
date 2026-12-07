@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_badly",
+  "text": "badly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_badly_1",
+      "pos": "noun",
+      "definition": "in a way that is not good, skillful, or successful",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_badly_1",
+          "sentence": "He sings badly, but he loves it.",
+          "target": "badly",
+          "ipa": "/ˈhi ˈsɪŋz ˈbædli ˈbʌt ˈhi ˈlʌvz ˈɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_badly_2",
+          "sentence": "The meeting went badly.",
+          "target": "badly",
+          "ipa": "/ðʌ ˈmitɪŋ ˈwɛnt ˈbædli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæd.li/",
+  "ipa_accent": "en-US"
+}

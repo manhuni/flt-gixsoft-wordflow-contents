@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bowl",
+  "text": "bowl",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bowl_1",
+      "pos": "noun",
+      "definition": "a deep, round dish used for food or liquid",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bowl_1",
+          "sentence": "She put the salad in a big wooden bowl.",
+          "target": "bowl",
+          "ipa": "/ˈʃi ˈpʊt ðʌ ˈsælʌd ɪn ʌ ˈbɪɡ ˈwʊdʌn ˈboʊl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bowl_2",
+          "sentence": "Mix the eggs and sugar in a bowl.",
+          "target": "bowl",
+          "ipa": "/ˈmɪks ðʌ ˈɛɡz ʌnd ˈʃʊɡɝ ɪn ʌ ˈboʊl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/boʊl/",
+  "ipa_accent": "en-US"
+}

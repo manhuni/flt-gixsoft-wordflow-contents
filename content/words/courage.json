@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_courage",
+  "text": "courage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_courage_1",
+      "pos": "noun",
+      "definition": "the ability to do something dangerous, difficult, or frightening even though you are afraid",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_courage_1",
+          "sentence": "It took a lot of courage to tell the truth.",
+          "target": "courage",
+          "ipa": "/ˈɪt ˈtʊk ʌ ˈlɑt ˈʌv ˈkɝʌdʒ ˈtu ˈtɛl ðʌ ˈtɹuθ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_courage_2",
+          "sentence": "She showed great courage during her long illness.",
+          "target": "courage",
+          "ipa": "/ˈʃi ˈʃoʊd ˈɡɹeɪt ˈkɝʌdʒ ˈdʊɹɪŋ hɝ ˈlɔŋ ˈɪlnʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɝ.ɪdʒ/",
+  "ipa_accent": "en-US"
+}

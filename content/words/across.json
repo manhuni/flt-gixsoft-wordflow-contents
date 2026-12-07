@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_across",
+  "text": "across",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_across_1",
+      "pos": "noun",
+      "definition": "from one side of something to the other",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_across_1",
+          "sentence": "The river is too deep to walk across.",
+          "target": "across",
+          "ipa": "/ðʌ ˈɹɪvɝ ˈɪz ˈtu ˈdip ˈtu ˈwɔk ˈʌkɹɔs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_across_2",
+          "sentence": "Can you swim across?",
+          "target": "across",
+          "ipa": "/ˈkæn ˈju ˈswɪm ˈʌkɹɔs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈkɹɔs/",
+  "ipa_accent": "en-US"
+}

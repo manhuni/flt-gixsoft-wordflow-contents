@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disaster",
+  "text": "disaster",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disaster_1",
+      "pos": "noun",
+      "definition": "a sudden event, such as a flood, a fire, or a plane crash, that causes great damage or kills many people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disaster_1",
+          "sentence": "The earthquake was the worst disaster the region had ever known.",
+          "target": "disaster",
+          "ipa": "/ðʌ ˈɝθkweɪk ˈwɑz ðʌ ˈwɝst ˈdɪzæstɝ ðʌ ˈɹidʒʌn ˈhæd ˈɛvɝ ˈnoʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disaster_2",
+          "sentence": "Thousands of people lost their homes in the disaster.",
+          "target": "disaster",
+          "ipa": "/ˈθaʊzʌndz ˈʌv ˈpipʌl ˈlɔst ˈðɛɹ ˈhoʊmz ɪn ðʌ ˈdɪzæstɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzæs.tɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cute",
+  "text": "cute",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cute_1",
+      "pos": "noun",
+      "definition": "pleasant to look at in a way that makes you feel warm and loving, often because it is small or young",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cute_1",
+          "sentence": "What a cute puppy!",
+          "target": "cute",
+          "ipa": "/ˈwʌt ʌ ˈkjut ˈpʌpi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cute_2",
+          "sentence": "The baby has such cute little hands.",
+          "target": "cute",
+          "ipa": "/ðʌ ˈbeɪbi ˈhæz ˈsʌtʃ ˈkjut ˈlɪtʌl ˈhændz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kjut/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_astonished",
+  "text": "astonished",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_astonished_1",
+      "pos": "noun",
+      "definition": "so surprised that you can hardly believe what has happened",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_astonished_1",
+          "sentence": "I was astonished to see him there.",
+          "target": "astonished",
+          "ipa": "/ˈaɪ ˈwɑz ˈʌstɑnɪʃt ˈtu ˈsi ˈhɪm ˈðɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_astonished_2",
+          "sentence": "She looked astonished when they told her the news.",
+          "target": "astonished",
+          "ipa": "/ˈʃi ˈlʊkt ˈʌstɑnɪʃt ˈwɛn ˈðeɪ ˈtoʊld hɝ ðʌ ˈnuz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈstɑn.ɪʃt/",
+  "ipa_accent": "en-US"
+}

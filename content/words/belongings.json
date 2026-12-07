@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_belongings",
+  "text": "belongings",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_belongings_1",
+      "pos": "noun",
+      "definition": "the things that a person owns, especially things that can be carried or moved",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_belongings_1",
+          "sentence": "Please take all your belongings with you when you leave the train.",
+          "target": "belongings",
+          "ipa": "/ˈpliz ˈteɪk ˈɔl ˈjɔɹ ˈbɪlɔŋɪŋz ˈwɪð ˈju ˈwɛn ˈju ˈliv ðʌ ˈtɹeɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_belongings_2",
+          "sentence": "She packed her belongings into two suitcases.",
+          "target": "belongings",
+          "ipa": "/ˈʃi ˈpækt hɝ ˈbɪlɔŋɪŋz ˈɪntu ˈtu ˈsutkeɪsɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈlɔŋ.ɪŋz/",
+  "ipa_accent": "en-US"
+}

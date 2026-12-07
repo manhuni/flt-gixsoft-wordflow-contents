@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_alarm",
+  "text": "alarm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_alarm_1",
+      "pos": "noun",
+      "definition": "a sudden feeling of fear or worry caused by danger",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_alarm_1",
+          "sentence": "She jumped up in alarm when she heard the crash.",
+          "target": "alarm",
+          "ipa": "/ˈʃi ˈdʒʌmpt ˈʌp ɪn ˈʌlɑɹm ˈwɛn ˈʃi ˈhɝd ðʌ ˈkɹæʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_alarm_2",
+          "sentence": "There's no cause for alarm; the noise was just the wind.",
+          "target": "alarm",
+          "ipa": "/ˈðɛɹz ˈnoʊ ˈkɑz ˈfɔɹ ˈʌlɑɹm ðʌ ˈnɔɪz ˈwɑz ˈdʒʌst ðʌ ˈwaɪnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈlɑɹm/",
+  "ipa_accent": "en-US"
+}

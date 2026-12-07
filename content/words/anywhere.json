@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_anywhere",
+  "text": "anywhere",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_anywhere_1",
+      "pos": "noun",
+      "definition": "in, at, or to any place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_anywhere_1",
+          "sentence": "I can't find my keys anywhere.",
+          "target": "anywhere",
+          "ipa": "/ˈaɪ ˈkænt ˈfaɪnd ˈmaɪ ˈkiz ˈɛniwɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_anywhere_2",
+          "sentence": "Are you going anywhere this weekend?",
+          "target": "anywhere",
+          "ipa": "/ˈɑɹ ˈju ˈɡoʊɪŋ ˈɛniwɛɹ ˈðɪs ˈwikɛnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.i.wɛɹ/",
+  "ipa_accent": "en-US"
+}

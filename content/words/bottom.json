@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bottom",
+  "text": "bottom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bottom_1",
+      "pos": "noun",
+      "definition": "in the lowest position",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bottom_1",
+          "sentence": "The plates are on the bottom shelf.",
+          "target": "bottom",
+          "ipa": "/ðʌ ˈpleɪts ˈɑɹ ˈɑn ðʌ ˈbɑtʌm ˈʃɛlf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bottom_2",
+          "sentence": "Sign your name in the bottom right corner of the page.",
+          "target": "bottom",
+          "ipa": "/ˈsaɪn ˈjɔɹ ˈneɪm ɪn ðʌ ˈbɑtʌm ˈɹaɪt ˈkɔɹnɝ ˈʌv ðʌ ˈpeɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɑ.təm/",
+  "ipa_accent": "en-US"
+}

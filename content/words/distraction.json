@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_distraction",
+  "text": "distraction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_distraction_1",
+      "pos": "noun",
+      "definition": "something that takes your attention away from what you are doing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_distraction_1",
+          "sentence": "A phone on the desk is a constant distraction.",
+          "target": "distraction",
+          "ipa": "/ʌ ˈfoʊn ˈɑn ðʌ ˈdɛsk ˈɪz ʌ ˈkɑnstʌnt ˈdɪstɹækʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_distraction_2",
+          "sentence": "I need to work somewhere without distractions.",
+          "target": "distraction",
+          "ipa": "/ˈaɪ ˈnid ˈtu ˈwɝk ˈsʌmwɛɹ ˈwɪθaʊt ˈdɪstɹækʃʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈstɹæk.ʃən/",
+  "ipa_accent": "en-US"
+}

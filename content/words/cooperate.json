@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cooperate",
+  "text": "cooperate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cooperate_1",
+      "pos": "noun",
+      "definition": "work together with someone else to reach a shared aim",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cooperate_1",
+          "sentence": "The two schools cooperated on a music project.",
+          "target": "cooperate",
+          "ipa": "/ðʌ ˈtu ˈskulz ˈkoʊɑpɝeɪtʌd ˈɑn ʌ ˈmjuzɪk ˈpɹɑdʒɛkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cooperate_2",
+          "sentence": "We cooperate closely with other hospitals in the area.",
+          "target": "cooperate",
+          "ipa": "/ˈwi ˈkoʊɑpɝeɪt ˈkloʊsli ˈwɪð ˈʌðɝ ˈhɑspɪtʌlz ɪn ðʌ ˈɛɹiʌ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊˈɑ.pəˌɹeɪt/",
+  "ipa_accent": "en-US"
+}

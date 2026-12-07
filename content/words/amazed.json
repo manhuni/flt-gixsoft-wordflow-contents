@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_amazed",
+  "text": "amazed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_amazed_1",
+      "pos": "noun",
+      "definition": "very surprised",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_amazed_1",
+          "sentence": "I was amazed at how quickly she learned to swim.",
+          "target": "amazed",
+          "ipa": "/ˈaɪ ˈwɑz ˈʌmeɪzd ˈæt ˈhaʊ ˈkwɪkli ˈʃi ˈlɝnɪd ˈtu ˈswɪm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_amazed_2",
+          "sentence": "We were amazed to see so many people at the party.",
+          "target": "amazed",
+          "ipa": "/ˈwi wɝ ˈʌmeɪzd ˈtu ˈsi ˈsoʊ ˈmɛni ˈpipʌl ˈæt ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈmeɪzd/",
+  "ipa_accent": "en-US"
+}

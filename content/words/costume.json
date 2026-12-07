@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_costume",
+  "text": "costume",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_costume_1",
+      "pos": "noun",
+      "definition": "clothes that you wear to look like a different person, an animal, or a thing, for example in a play or at a party",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_costume_1",
+          "sentence": "The children wore animal costumes to the party.",
+          "target": "costume",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈwɔɹ ˈænʌmʌl ˈkɑstumz ˈtu ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_costume_2",
+          "sentence": "She made all the costumes for the school play.",
+          "target": "costume",
+          "ipa": "/ˈʃi ˈmeɪd ˈɔl ðʌ ˈkɑstumz ˈfɔɹ ðʌ ˈskul ˈpleɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑs.tum/",
+  "ipa_accent": "en-US"
+}

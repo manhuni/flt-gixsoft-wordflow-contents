@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dirty",
+  "text": "dirty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dirty_1",
+      "pos": "noun",
+      "definition": "covered with dirt, or not clean",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dirty_1",
+          "sentence": "Your shoes are dirty. Please take them off.",
+          "target": "dirty",
+          "ipa": "/ˈjɔɹ ˈʃuz ˈɑɹ ˈdɝti ˈpliz ˈteɪk ˈðɛm ˈɔf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dirty_2",
+          "sentence": "Put your dirty clothes in the basket.",
+          "target": "dirty",
+          "ipa": "/ˈpʊt ˈjɔɹ ˈdɝti ˈkloʊðz ɪn ðʌ ˈbæskʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɝ.ti/",
+  "ipa_accent": "en-US"
+}

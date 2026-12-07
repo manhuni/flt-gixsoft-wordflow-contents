@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_complain",
+  "text": "complain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_complain_1",
+      "pos": "noun",
+      "definition": "say that you are unhappy or annoyed about something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_complain_1",
+          "sentence": "He's always complaining about the weather.",
+          "target": "complain",
+          "ipa": "/ˈhiz ˈɔlweɪz ˈkʌmpleɪnɪŋ ˈʌbaʊt ðʌ ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_complain_2",
+          "sentence": "The neighbors complained that the music was too loud.",
+          "target": "complain",
+          "ipa": "/ðʌ ˈneɪbɝz ˈkʌmpleɪnd ˈðæt ðʌ ˈmjuzɪk ˈwɑz ˈtu ˈlaʊd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpleɪn/",
+  "ipa_accent": "en-US"
+}

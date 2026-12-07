@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chapter",
+  "text": "chapter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chapter_1",
+      "pos": "noun",
+      "definition": "one of the main parts of a book, usually with a number or a title",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chapter_1",
+          "sentence": "I've only read the first two chapters.",
+          "target": "chapter",
+          "ipa": "/ˈaɪv ˈoʊnli ˈɹid ðʌ ˈfɝst ˈtu ˈtʃæptɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chapter_2",
+          "sentence": "Chapter 3 explains how the system works.",
+          "target": "Chapter",
+          "ipa": "/ˈtʃæptɝ ˈθɹi ˈɪkspleɪnz ˈhaʊ ðʌ ˈsɪstʌm ˈwɝks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃæp.tɚ/",
+  "ipa_accent": "en-US"
+}

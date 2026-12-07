@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_away",
+  "text": "away",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_away_1",
+      "pos": "noun",
+      "definition": "from a place or a person to somewhere else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_away_1",
+          "sentence": "Go away! I am busy.",
+          "target": "away",
+          "ipa": "/ˈɡoʊ ˈʌweɪ ˈaɪ ˈæm ˈbɪzi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_away_2",
+          "sentence": "She got in the car and drove away.",
+          "target": "away",
+          "ipa": "/ˈʃi ˈɡɑt ɪn ðʌ ˈkɑɹ ʌnd ˈdɹoʊv ˈʌweɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈweɪ/",
+  "ipa_accent": "en-US"
+}

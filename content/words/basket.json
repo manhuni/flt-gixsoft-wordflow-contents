@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_basket",
+  "text": "basket",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_basket_1",
+      "pos": "noun",
+      "definition": "a container made of thin pieces of wood, plastic, or wire that are woven together, often with a handle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_basket_1",
+          "sentence": "She carried a basket of apples.",
+          "target": "basket",
+          "ipa": "/ˈʃi ˈkæɹid ʌ ˈbæskʌt ˈʌv ˈæpʌlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_basket_2",
+          "sentence": "Put the dirty clothes in the laundry basket.",
+          "target": "basket",
+          "ipa": "/ˈpʊt ðʌ ˈdɝti ˈkloʊðz ɪn ðʌ ˈlɔndɹi ˈbæskʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæs.kɪt/",
+  "ipa_accent": "en-US"
+}

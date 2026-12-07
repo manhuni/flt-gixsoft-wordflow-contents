@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_actually",
+  "text": "actually",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_actually_1",
+      "pos": "noun",
+      "definition": "in fact; really, and not just in appearance or in what people believe",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_actually_1",
+          "sentence": "The bag looks small, but it actually holds a lot.",
+          "target": "actually",
+          "ipa": "/ðʌ ˈbæɡ ˈlʊks ˈsmɔl ˈbʌt ˈɪt ˈæktʃʌwʌli ˈhoʊldz ʌ ˈlɑt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_actually_2",
+          "sentence": "Did he actually say that to your face?",
+          "target": "actually",
+          "ipa": "/ˈdɪd ˈhi ˈæktʃʌwʌli ˈseɪ ˈðæt ˈtu ˈjɔɹ ˈfeɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæk.tʃu.ə.li/",
+  "ipa_accent": "en-US"
+}

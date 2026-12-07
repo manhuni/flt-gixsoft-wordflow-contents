@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cross",
+  "text": "cross",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cross_1",
+      "pos": "noun",
+      "definition": "angry or annoyed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cross_1",
+          "sentence": "My mother was cross with me for coming home so late.",
+          "target": "cross",
+          "ipa": "/ˈmaɪ ˈmʌðɝ ˈwɑz ˈkɹɔs ˈwɪð ˈmi ˈfɔɹ ˈkʌmɪŋ ˈhoʊm ˈsoʊ ˈleɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cross_2",
+          "sentence": "Please don't be cross; it was an accident.",
+          "target": "cross",
+          "ipa": "/ˈpliz ˈdoʊnt ˈbi ˈkɹɔs ˈɪt ˈwɑz ˈæn ˈæksʌdʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹɔs/",
+  "ipa_accent": "en-US"
+}

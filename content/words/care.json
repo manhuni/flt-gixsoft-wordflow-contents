@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_care",
+  "text": "care",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_care_1",
+      "pos": "noun",
+      "definition": "the work of looking after someone or something so that they are safe, healthy, and comfortable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_care_1",
+          "sentence": "The children are in their grandmother's care this week.",
+          "target": "care",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈɑɹ ɪn ˈðɛɹ ˈɡɹændmʌðɝz ˈkɛɹ ˈðɪs ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_care_2",
+          "sentence": "Good care can help patients get better faster.",
+          "target": "care",
+          "ipa": "/ˈɡʊd ˈkɛɹ ˈkæn ˈhɛlp ˈpeɪʃʌnts ˈɡɛt ˈbɛtɝ ˈfæstɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɛɹ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bridge",
+  "text": "bridge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bridge_1",
+      "pos": "noun",
+      "definition": "something built over a river, a road, or a valley so that people or vehicles can cross it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bridge_1",
+          "sentence": "We walked across the bridge into the old town.",
+          "target": "bridge",
+          "ipa": "/ˈwi ˈwɔkt ˈʌkɹɔs ðʌ ˈbɹɪdʒ ˈɪntu ðʌ ˈoʊld ˈtaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bridge_2",
+          "sentence": "A new bridge is being built over the river.",
+          "target": "bridge",
+          "ipa": "/ʌ ˈnu ˈbɹɪdʒ ˈɪz ˈbiɪŋ ˈbɪlt ˈoʊvɝ ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹɪdʒ/",
+  "ipa_accent": "en-US"
+}

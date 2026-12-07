@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_analysis",
+  "text": "analysis",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_analysis_1",
+      "pos": "noun",
+      "definition": "the careful study of something by looking at its parts and how they work, in order to understand it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_analysis_1",
+          "sentence": "We need a careful analysis of the results.",
+          "target": "analysis",
+          "ipa": "/ˈwi ˈnid ʌ ˈkɛɹfʌl ˈʌnælʌsʌs ˈʌv ðʌ ˈɹɪzʌlts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_analysis_2",
+          "sentence": "Her analysis of the problem was very clear.",
+          "target": "analysis",
+          "ipa": "/hɝ ˈʌnælʌsʌs ˈʌv ðʌ ˈpɹɑblʌm ˈwɑz ˈvɛɹi ˈklɪɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈnæl.ə.sɪs/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_claim",
+  "text": "claim",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_claim_1",
+      "pos": "noun",
+      "definition": "a statement that something is true, although other people may not believe it and it has not been proved",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_claim_1",
+          "sentence": "He made the claim that he had never seen the money.",
+          "target": "claim",
+          "ipa": "/ˈhi ˈmeɪd ðʌ ˈkleɪm ˈðæt ˈhi ˈhæd ˈnɛvɝ ˈsin ðʌ ˈmʌni/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_claim_2",
+          "sentence": "There is no proof for her claims.",
+          "target": "claim",
+          "ipa": "/ˈðɛɹ ˈɪz ˈnoʊ ˈpɹuf ˈfɔɹ hɝ ˈkleɪmz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kleɪm/",
+  "ipa_accent": "en-US"
+}

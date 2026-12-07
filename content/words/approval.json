@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_approval",
+  "text": "approval",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_approval_1",
+      "pos": "noun",
+      "definition": "the feeling that someone or something is good, right, or acceptable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_approval_1",
+          "sentence": "She looked at her son's drawing with approval.",
+          "target": "approval",
+          "ipa": "/ˈʃi ˈlʊkt ˈæt hɝ ˈsʌnz ˈdɹɔɪŋ ˈwɪð ˈʌpɹuvʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_approval_2",
+          "sentence": "He was always trying to win his father's approval.",
+          "target": "approval",
+          "ipa": "/ˈhi ˈwɑz ˈɔlweɪz ˈtɹaɪɪŋ ˈtu ˈwɪn ˈhɪz ˈfɑðɝz ˈʌpɹuvʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɹu.vəl/",
+  "ipa_accent": "en-US"
+}

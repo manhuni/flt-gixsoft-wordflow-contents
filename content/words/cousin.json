@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cousin",
+  "text": "cousin",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cousin_1",
+      "pos": "noun",
+      "definition": "a child of your aunt or uncle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cousin_1",
+          "sentence": "My cousin Sara is staying with us this week.",
+          "target": "cousin",
+          "ipa": "/ˈmaɪ ˈkʌzʌn ˈsɛɹʌ ˈɪz ˈsteɪɪŋ ˈwɪð ˈʌs ˈðɪs ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cousin_2",
+          "sentence": "I have twelve cousins on my mother's side.",
+          "target": "cousin",
+          "ipa": "/ˈaɪ ˈhæv ˈtwɛlv ˈkʌzʌnz ˈɑn ˈmaɪ ˈmʌðɝz ˈsaɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌz.ən/",
+  "ipa_accent": "en-US"
+}

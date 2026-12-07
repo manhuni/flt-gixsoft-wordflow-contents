@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bear",
+  "text": "bear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bear_1",
+      "pos": "noun",
+      "definition": "a large, heavy wild animal with thick fur, a short tail, and sharp claws",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bear_1",
+          "sentence": "We saw a bear and her two cubs near the river.",
+          "target": "bear",
+          "ipa": "/ˈwi ˈsɔ ʌ ˈbɛɹ ʌnd hɝ ˈtu ˈkʌbz ˈnɪɹ ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bear_2",
+          "sentence": "The bear stood up on its back legs.",
+          "target": "bear",
+          "ipa": "/ðʌ ˈbɛɹ ˈstʊd ˈʌp ˈɑn ˈɪts ˈbæk ˈlɛɡz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛɹ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_committed",
+  "text": "committed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_committed_1",
+      "pos": "noun",
+      "definition": "willing to give a lot of time and effort to something because you believe in it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_committed_1",
+          "sentence": "She's a committed teacher who really cares about her students.",
+          "target": "committed",
+          "ipa": "/ˈʃiz ʌ ˈkʌmɪtʌd ˈtitʃɝ ˈhu ˈɹɪli ˈkɛɹz ˈʌbaʊt hɝ ˈstudʌnts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_committed_2",
+          "sentence": "We're committed to keeping our prices low.",
+          "target": "committed",
+          "ipa": "/ˈwiɹ ˈkʌmɪtʌd ˈtu ˈkipɪŋ ˈaʊɝ ˈpɹaɪsʌz ˈloʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmɪt.ɪd/",
+  "ipa_accent": "en-US"
+}

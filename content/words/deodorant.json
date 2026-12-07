@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deodorant",
+  "text": "deodorant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deodorant_1",
+      "pos": "noun",
+      "definition": "a substance that you put on your skin, especially under your arms, to stop or hide the smell of sweat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deodorant_1",
+          "sentence": "I forgot to put on deodorant this morning.",
+          "target": "deodorant",
+          "ipa": "/ˈaɪ ˈfɝɡɑt ˈtu ˈpʊt ˈɑn ˈdioʊdɝʌnt ˈðɪs ˈmɔɹnɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deodorant_2",
+          "sentence": "She bought a deodorant that has no smell of its own.",
+          "target": "deodorant",
+          "ipa": "/ˈʃi ˈbɑt ʌ ˈdioʊdɝʌnt ˈðæt ˈhæz ˈnoʊ ˈsmɛl ˈʌv ˈɪts ˈoʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/diˈoʊ.dəɹ.ənt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cow",
+  "text": "cow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cow_1",
+      "pos": "noun",
+      "definition": "a large female farm animal kept for its milk or meat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cow_1",
+          "sentence": "The cows were eating grass in the field.",
+          "target": "cow",
+          "ipa": "/ðʌ ˈkaʊz wɝ ˈitɪŋ ˈɡɹæs ɪn ðʌ ˈfild/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cow_2",
+          "sentence": "We milk the cows twice a day.",
+          "target": "cow",
+          "ipa": "/ˈwi ˈmɪlk ðʌ ˈkaʊz ˈtwaɪs ʌ ˈdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kaʊ/",
+  "ipa_accent": "en-US"
+}

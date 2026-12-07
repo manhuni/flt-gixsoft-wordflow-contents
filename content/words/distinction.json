@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_distinction",
+  "text": "distinction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_distinction_1",
+      "pos": "noun",
+      "definition": "a clear difference between two similar things or people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_distinction_1",
+          "sentence": "There is an important distinction between a cold and the flu.",
+          "target": "distinction",
+          "ipa": "/ˈðɛɹ ˈɪz ˈæn ˈɪmpɔɹtʌnt ˈdɪstɪŋkʃʌn ˈbɪtwin ʌ ˈkoʊld ʌnd ðʌ ˈflu/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_distinction_2",
+          "sentence": "Young children often can't make a distinction between dreams and real life.",
+          "target": "distinction",
+          "ipa": "/ˈjʌŋ ˈtʃɪldɹʌn ˈɔfʌn ˈkænt ˈmeɪk ʌ ˈdɪstɪŋkʃʌn ˈbɪtwin ˈdɹimz ʌnd ˈɹil ˈlaɪf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈstɪŋk.ʃən/",
+  "ipa_accent": "en-US"
+}

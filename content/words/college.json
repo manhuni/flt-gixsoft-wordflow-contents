@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_college",
+  "text": "college",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_college_1",
+      "pos": "noun",
+      "definition": "a place where people study for a degree after high school, or the years when they study there",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_college_1",
+          "sentence": "She's in her second year of college.",
+          "target": "college",
+          "ipa": "/ˈʃiz ɪn hɝ ˈsɛkʌnd ˈjɪɹ ˈʌv ˈkɑlɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_college_2",
+          "sentence": "What did you study in college?",
+          "target": "college",
+          "ipa": "/ˈwʌt ˈdɪd ˈju ˈstʌdi ɪn ˈkɑlɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑ.lɪdʒ/",
+  "ipa_accent": "en-US"
+}

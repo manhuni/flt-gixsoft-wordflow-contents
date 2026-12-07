@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blame",
+  "text": "blame",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blame_1",
+      "pos": "noun",
+      "definition": "responsibility for something bad that has happened",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blame_1",
+          "sentence": "The manager took the blame for the mistake.",
+          "target": "blame",
+          "ipa": "/ðʌ ˈmænʌdʒɝ ˈtʊk ðʌ ˈbleɪm ˈfɔɹ ðʌ ˈmɪsteɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blame_2",
+          "sentence": "Don't try to put the blame on me!",
+          "target": "blame",
+          "ipa": "/ˈdoʊnt ˈtɹaɪ ˈtu ˈpʊt ðʌ ˈbleɪm ˈɑn ˈmi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bleɪm/",
+  "ipa_accent": "en-US"
+}

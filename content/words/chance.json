@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chance",
+  "text": "chance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chance_1",
+      "pos": "noun",
+      "definition": "the possibility that something will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chance_1",
+          "sentence": "There's a good chance that it will rain tomorrow.",
+          "target": "chance",
+          "ipa": "/ˈðɛɹz ʌ ˈɡʊd ˈtʃæns ˈðæt ˈɪt ˈwɪl ˈɹeɪn ˈtʌmɑɹoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chance_2",
+          "sentence": "What are the chances of winning?",
+          "target": "chance",
+          "ipa": "/ˈwʌt ˈɑɹ ðʌ ˈtʃænsʌz ˈʌv ˈwɪnɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃæns/",
+  "ipa_accent": "en-US"
+}

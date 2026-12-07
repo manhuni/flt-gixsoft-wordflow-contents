@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bit",
+  "text": "bit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bit_1",
+      "pos": "noun",
+      "definition": "the smallest unit of information that a computer can store or use, which is either 0 or 1",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bit_1",
+          "sentence": "The file is stored as a long string of bits.",
+          "target": "bit",
+          "ipa": "/ðʌ ˈfaɪl ˈɪz ˈstɔɹd ˈæz ʌ ˈlɔŋ ˈstɹɪŋ ˈʌv ˈbɪts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bit_2",
+          "sentence": "Each bit can be either on or off.",
+          "target": "bit",
+          "ipa": "/ˈitʃ ˈbɪt ˈkæn ˈbi ˈiðɝ ˈɑn ˈɔɹ ˈɔf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪt/",
+  "ipa_accent": "en-US"
+}

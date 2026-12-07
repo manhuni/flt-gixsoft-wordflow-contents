@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_data",
+  "text": "data",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_data_1",
+      "pos": "noun",
+      "definition": "facts or numbers that are collected so that they can be studied and used to make decisions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_data_1",
+          "sentence": "We need more data before we can decide.",
+          "target": "data",
+          "ipa": "/ˈwi ˈnid ˈmɔɹ ˈdeɪtʌ ˈbɪfɔɹ ˈwi ˈkæn ˈdɪsaɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_data_2",
+          "sentence": "The data shows that sales are falling.",
+          "target": "data",
+          "ipa": "/ðʌ ˈdeɪtʌ ˈʃoʊz ˈðæt ˈseɪlz ˈɑɹ ˈfɑlɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdeɪ.tə/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_documentary",
+  "text": "documentary",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_documentary_1",
+      "pos": "noun",
+      "definition": "a film or a television or radio program that gives facts and information about a real subject",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_documentary_1",
+          "sentence": "We watched a documentary about life in the ocean.",
+          "target": "documentary",
+          "ipa": "/ˈwi ˈwɑtʃt ʌ ˈdɑkjʌmɛntɝi ˈʌbaʊt ˈlaɪf ɪn ðʌ ˈoʊʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_documentary_2",
+          "sentence": "She is making a documentary on the lives of farm workers.",
+          "target": "documentary",
+          "ipa": "/ˈʃi ˈɪz ˈmeɪkɪŋ ʌ ˈdɑkjʌmɛntɝi ˈɑn ðʌ ˈlɪvz ˈʌv ˈfɑɹm ˈwɝkɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɑk.jəˈmɛn.tə.ɹi/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_desert",
+  "text": "desert",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_desert_1",
+      "pos": "noun",
+      "definition": "a large area of land where there is very little rain and very few plants, often covered with sand or rocks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_desert_1",
+          "sentence": "We drove through the desert all day.",
+          "target": "desert",
+          "ipa": "/ˈwi ˈdɹoʊv ˈθɹu ðʌ ˈdɛzɝt ˈɔl ˈdeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_desert_2",
+          "sentence": "Very little grows in the desert.",
+          "target": "desert",
+          "ipa": "/ˈvɛɹi ˈlɪtʌl ˈɡɹoʊz ɪn ðʌ ˈdɛzɝt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛz.ɚt/",
+  "ipa_accent": "en-US"
+}

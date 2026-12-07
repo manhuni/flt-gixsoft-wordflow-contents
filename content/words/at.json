@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_at",
+  "text": "at",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_at_1",
+      "pos": "noun",
+      "definition": "in, on, or near a particular point or place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_at_1",
+          "sentence": "Turn left at the corner.",
+          "target": "at",
+          "ipa": "/ˈtɝn ˈlɛft ˈæt ðʌ ˈkɔɹnɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_at_2",
+          "sentence": "She's waiting at the bus stop.",
+          "target": "at",
+          "ipa": "/ˈʃiz ˈweɪtɪŋ ˈæt ðʌ ˈbʌs ˈstɑp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æt/",
+  "ipa_accent": "en-US"
+}

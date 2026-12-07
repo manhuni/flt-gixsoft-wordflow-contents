@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_delete",
+  "text": "delete",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_delete_1",
+      "pos": "noun",
+      "definition": "remove something that has been written or stored, especially on a computer or phone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_delete_1",
+          "sentence": "I deleted the email by mistake.",
+          "target": "delete",
+          "ipa": "/ˈaɪ ˈdɪlitʌd ðʌ ˈimeɪl ˈbaɪ ˈmɪsteɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_delete_2",
+          "sentence": "Delete any files you don't need.",
+          "target": "Delete",
+          "ipa": "/ˈdɪlit ˈɛni ˈfaɪlz ˈju ˈdoʊnt ˈnid/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈlit/",
+  "ipa_accent": "en-US"
+}

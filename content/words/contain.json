@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_contain",
+  "text": "contain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_contain_1",
+      "pos": "noun",
+      "definition": "have something inside, or have something as a part",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_contain_1",
+          "sentence": "The box contained old letters and photos.",
+          "target": "contain",
+          "ipa": "/ðʌ ˈbɑks ˈkʌnteɪnd ˈoʊld ˈlɛtɝz ʌnd ˈfoʊtoʊz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_contain_2",
+          "sentence": "This drink contains a lot of sugar.",
+          "target": "contain",
+          "ipa": "/ˈðɪs ˈdɹɪŋk ˈkʌnteɪnz ʌ ˈlɑt ˈʌv ˈʃʊɡɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈteɪn/",
+  "ipa_accent": "en-US"
+}

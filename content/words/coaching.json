@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coaching",
+  "text": "coaching",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coaching_1",
+      "pos": "noun",
+      "definition": "the work of training a person or a team in a sport",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coaching_1",
+          "sentence": "The team has improved a lot under her coaching.",
+          "target": "coaching",
+          "ipa": "/ðʌ ˈtim ˈhæz ˈɪmpɹuvd ʌ ˈlɑt ˈʌndɝ hɝ ˈkoʊtʃɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coaching_2",
+          "sentence": "He wants to go into coaching when he stops playing.",
+          "target": "coaching",
+          "ipa": "/ˈhi ˈwɑnts ˈtu ˈɡoʊ ˈɪntu ˈkoʊtʃɪŋ ˈwɛn ˈhi ˈstɑps ˈpleɪɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkoʊ.tʃɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clothe",
+  "text": "clothe",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clothe_1",
+      "pos": "noun",
+      "definition": "provide clothes for someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clothe_1",
+          "sentence": "They work hard to feed and clothe their children.",
+          "target": "clothe",
+          "ipa": "/ˈðeɪ ˈwɝk ˈhɑɹd ˈtu ˈfid ʌnd ˈkloʊð ˈðɛɹ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clothe_2",
+          "sentence": "The charity clothes and houses families who have lost everything.",
+          "target": "clothe",
+          "ipa": "/ðʌ ˈtʃɛɹɪti ˈkloʊðz ʌnd ˈhaʊsʌz ˈfæmʌliz ˈhu ˈhæv ˈlɔst ˈɛvɹiθɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kloʊð/",
+  "ipa_accent": "en-US"
+}

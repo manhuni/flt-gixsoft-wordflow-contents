@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_apart",
+  "text": "apart",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_apart_1",
+      "pos": "noun",
+      "definition": "separated from each other by a distance in space or time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_apart_1",
+          "sentence": "The two houses are about fifty meters apart.",
+          "target": "apart",
+          "ipa": "/ðʌ ˈtu ˈhaʊsʌz ˈɑɹ ˈʌbaʊt ˈfɪfti ˈmitɝz ˈʌpɑɹt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_apart_2",
+          "sentence": "Our birthdays are only three days apart.",
+          "target": "apart",
+          "ipa": "/ˈaʊɝ ˈbɝθdeɪz ˈɑɹ ˈoʊnli ˈθɹi ˈdeɪz ˈʌpɑɹt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɑɹt/",
+  "ipa_accent": "en-US"
+}

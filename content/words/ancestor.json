@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ancestor",
+  "text": "ancestor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ancestor_1",
+      "pos": "noun",
+      "definition": "a person in your family who lived a long time before you, such as the parent of your grandparent",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ancestor_1",
+          "sentence": "My ancestors came from a small village in the mountains.",
+          "target": "ancestor",
+          "ipa": "/ˈmaɪ ˈænsɛstɝz ˈkeɪm ˈfɹʌm ʌ ˈsmɔl ˈvɪlʌdʒ ɪn ðʌ ˈmaʊntʌnz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ancestor_2",
+          "sentence": "She traced her ancestors back seven generations.",
+          "target": "ancestor",
+          "ipa": "/ˈʃi ˈtɹeɪst hɝ ˈænsɛstɝz ˈbæk ˈsɛvʌn ˈdʒɛnɝeɪʃʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæn.sɛs.tɚ/",
+  "ipa_accent": "en-US"
+}

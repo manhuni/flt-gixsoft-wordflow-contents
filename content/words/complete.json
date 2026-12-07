@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_complete",
+  "text": "complete",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_complete_1",
+      "pos": "noun",
+      "definition": "having every part, with nothing missing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_complete_1",
+          "sentence": "I have a complete set of her books.",
+          "target": "complete",
+          "ipa": "/ˈaɪ ˈhæv ʌ ˈkʌmplit ˈsɛt ˈʌv hɝ ˈbʊks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_complete_2",
+          "sentence": "Please give your complete address.",
+          "target": "complete",
+          "ipa": "/ˈpliz ˈɡɪv ˈjɔɹ ˈkʌmplit ˈædɹɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈplit/",
+  "ipa_accent": "en-US"
+}

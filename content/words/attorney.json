@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attorney",
+  "text": "attorney",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attorney_1",
+      "pos": "noun",
+      "definition": "a lawyer, especially one who speaks for someone in court",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attorney_1",
+          "sentence": "You should talk to an attorney before you sign anything.",
+          "target": "attorney",
+          "ipa": "/ˈju ˈʃʊd ˈtɔk ˈtu ˈæn ˈʌtɝni ˈbɪfɔɹ ˈju ˈsaɪn ˈɛniθɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attorney_2",
+          "sentence": "Her attorney said she would not answer any more questions.",
+          "target": "attorney",
+          "ipa": "/hɝ ˈʌtɝni ˈsɛd ˈʃi ˈwʊd ˈnɑt ˈænsɝ ˈɛni ˈmɔɹ ˈkwɛstʃʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtɝ.ni/",
+  "ipa_accent": "en-US"
+}

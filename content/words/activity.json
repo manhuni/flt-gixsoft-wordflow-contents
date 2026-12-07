@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_activity",
+  "text": "activity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_activity_1",
+      "pos": "noun",
+      "definition": "something that people do for pleasure, exercise, or another particular purpose",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_activity_1",
+          "sentence": "Swimming is her favorite activity.",
+          "target": "activity",
+          "ipa": "/ˈswɪmɪŋ ˈɪz hɝ ˈfeɪvɝɪt ˈæktɪvʌti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_activity_2",
+          "sentence": "The school offers many after-school activities.",
+          "target": "The",
+          "ipa": "/ðʌ ˈskul ˈɔfɝz ˈmɛni ˈæftɝsul ˈæktɪvʌtiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ækˈtɪv.ə.ti/",
+  "ipa_accent": "en-US"
+}

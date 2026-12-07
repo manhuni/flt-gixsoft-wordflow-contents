@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assembly",
+  "text": "assembly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assembly_1",
+      "pos": "noun",
+      "definition": "a group of people who meet to make laws or decisions for a country, a region, or an organization",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assembly_1",
+          "sentence": "The national assembly will vote on the plan next week.",
+          "target": "assembly",
+          "ipa": "/ðʌ ˈnæʃʌnʌl ˈʌsɛmbli ˈwɪl ˈvoʊt ˈɑn ðʌ ˈplæn ˈnɛkst ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assembly_2",
+          "sentence": "She was elected to the assembly at the age of thirty.",
+          "target": "assembly",
+          "ipa": "/ˈʃi ˈwɑz ˈɪlɛktʌd ˈtu ðʌ ˈʌsɛmbli ˈæt ðʌ ˈeɪdʒ ˈʌv ˈθɝdi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsɛm.bli/",
+  "ipa_accent": "en-US"
+}

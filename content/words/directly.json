@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_directly",
+  "text": "directly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_directly_1",
+      "pos": "noun",
+      "definition": "going straight to a place, without stopping or turning",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_directly_1",
+          "sentence": "Go directly home after school.",
+          "target": "directly",
+          "ipa": "/ˈɡoʊ ˈdɝɛktli ˈhoʊm ˈæftɝ ˈskul/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_directly_2",
+          "sentence": "She walked directly to the front door.",
+          "target": "directly",
+          "ipa": "/ˈʃi ˈwɔkt ˈdɝɛktli ˈtu ðʌ ˈfɹʌnt ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəˈɹɛkt.li/",
+  "ipa_accent": "en-US"
+}

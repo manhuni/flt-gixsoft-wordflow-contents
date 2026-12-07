@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_difficult",
+  "text": "difficult",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_difficult_1",
+      "pos": "noun",
+      "definition": "not easy to do, deal with, or understand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_difficult_1",
+          "sentence": "The exam was very difficult.",
+          "target": "difficult",
+          "ipa": "/ðʌ ˈɪɡzæm ˈwɑz ˈvɛɹi ˈdɪfʌkʌlt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_difficult_2",
+          "sentence": "It's difficult to find a parking space in the center.",
+          "target": "difficult",
+          "ipa": "/ˈɪts ˈdɪfʌkʌlt ˈtu ˈfaɪnd ʌ ˈpɑɹkɪŋ ˈspeɪs ɪn ðʌ ˈsɛntɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪf.ə.kəlt/",
+  "ipa_accent": "en-US"
+}

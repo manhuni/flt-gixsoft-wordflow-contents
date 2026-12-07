@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chip",
+  "text": "chip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chip_1",
+      "pos": "noun",
+      "definition": "a very thin, flat slice of potato or a thin piece of another food, fried or baked until it is hard and dry, usually eaten cold from a bag",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chip_1",
+          "sentence": "She opened a bag of chips and passed it around.",
+          "target": "chip",
+          "ipa": "/ˈʃi ˈoʊpʌnd ʌ ˈbæɡ ˈʌv ˈtʃɪps ʌnd ˈpæst ˈɪt ˈɝaʊnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chip_2",
+          "sentence": "Do you want chips with your sandwich?",
+          "target": "chip",
+          "ipa": "/ˈdu ˈju ˈwɑnt ˈtʃɪps ˈwɪð ˈjɔɹ ˈsændwɪtʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃɪp/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dis",
+  "text": "dis-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dis_1",
+      "pos": "noun",
+      "definition": "added to an adjective, a verb, or a noun to make a word with the opposite meaning, or meaning not",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dis_1",
+          "sentence": "He was dishonest about where he had been.",
+          "target": "He",
+          "ipa": "/ˈhi ˈwɑz ˈdɪsɑnʌst ˈʌbaʊt ˈwɛɹ ˈhi ˈhæd ˈbɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dis_2",
+          "sentence": "I dislike waiting in long lines.",
+          "target": "I",
+          "ipa": "/ˈaɪ ˈdɪslaɪk ˈweɪtɪŋ ɪn ˈlɔŋ ˈlaɪnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪs/",
+  "ipa_accent": "en-US"
+}

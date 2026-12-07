@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_commercialize",
+  "text": "commercialize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_commercialize_1",
+      "pos": "noun",
+      "definition": "use something mainly to make money, in a way that makes it less special or less good",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_commercialize_1",
+          "sentence": "Many people feel that the holidays have become too commercialized.",
+          "target": "commercialize",
+          "ipa": "/ˈmɛni ˈpipʌl ˈfil ˈðæt ðʌ ˈhɑlʌdeɪz ˈhæv ˈbɪkʌm ˈtu ˈkʌmɝʃʌlaɪzd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_commercialize_2",
+          "sentence": "Some of the islanders fear that tourism will commercialize their way of life.",
+          "target": "commercialize",
+          "ipa": "/ˈsʌm ˈʌv ðʌ ˈaɪlʌndɝz ˈfɪɹ ˈðæt ˈtʊɹɪzʌm ˈwɪl ˈkʌmɝʃʌlaɪz ˈðɛɹ ˈweɪ ˈʌv ˈlaɪf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmɝ.ʃəˌlaɪz/",
+  "ipa_accent": "en-US"
+}

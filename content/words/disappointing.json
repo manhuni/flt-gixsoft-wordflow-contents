@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disappointing",
+  "text": "disappointing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disappointing_1",
+      "pos": "noun",
+      "definition": "not as good as you hoped or expected",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disappointing_1",
+          "sentence": "The results of the test were very disappointing.",
+          "target": "disappointing",
+          "ipa": "/ðʌ ˈɹɪzʌlts ˈʌv ðʌ ˈtɛst wɝ ˈvɛɹi ˈdɪsʌpɔɪntɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disappointing_2",
+          "sentence": "It's disappointing that so few people came to the party.",
+          "target": "disappointing",
+          "ipa": "/ˈɪts ˈdɪsʌpɔɪntɪŋ ˈðæt ˈsoʊ ˈfju ˈpipʌl ˈkeɪm ˈtu ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɪs.əˈpɔɪn.tɪŋ/",
+  "ipa_accent": "en-US"
+}

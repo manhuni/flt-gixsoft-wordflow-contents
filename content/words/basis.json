@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_basis",
+  "text": "basis",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_basis_1",
+      "pos": "noun",
+      "definition": "the facts, ideas, or reasons that something is based on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_basis_1",
+          "sentence": "There is no basis for these claims.",
+          "target": "basis",
+          "ipa": "/ˈðɛɹ ˈɪz ˈnoʊ ˈbeɪsʌs ˈfɔɹ ˈðiz ˈkleɪmz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_basis_2",
+          "sentence": "On what basis did you choose her for the job?",
+          "target": "basis",
+          "ipa": "/ˈɑn ˈwʌt ˈbeɪsʌs ˈdɪd ˈju ˈtʃuz hɝ ˈfɔɹ ðʌ ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪ.sɪs/",
+  "ipa_accent": "en-US"
+}

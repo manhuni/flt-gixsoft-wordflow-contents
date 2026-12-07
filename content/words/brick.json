@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_brick",
+  "text": "brick",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_brick_1",
+      "pos": "noun",
+      "definition": "a hard block of baked clay, used for building walls and houses",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_brick_1",
+          "sentence": "The workers laid the bricks in neat rows.",
+          "target": "brick",
+          "ipa": "/ðʌ ˈwɝkɝz ˈleɪd ðʌ ˈbɹɪks ɪn ˈnit ˈɹoʊz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_brick_2",
+          "sentence": "Someone threw a brick through the store window.",
+          "target": "brick",
+          "ipa": "/ˈsʌmwʌn ˈθɹu ʌ ˈbɹɪk ˈθɹu ðʌ ˈstɔɹ ˈwɪndoʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹɪk/",
+  "ipa_accent": "en-US"
+}

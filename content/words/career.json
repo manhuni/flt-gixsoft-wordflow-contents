@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_career",
+  "text": "career",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_career_1",
+      "pos": "noun",
+      "definition": "a job or kind of work that you do for a long time, with chances to move to better positions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_career_1",
+          "sentence": "She wants a career in medicine.",
+          "target": "career",
+          "ipa": "/ˈʃi ˈwɑnts ʌ ˈkɝɪɹ ɪn ˈmɛdʌsʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_career_2",
+          "sentence": "He started his career as a teacher.",
+          "target": "career",
+          "ipa": "/ˈhi ˈstɑɹtʌd ˈhɪz ˈkɝɪɹ ˈæz ʌ ˈtitʃɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈɹɪɹ/",
+  "ipa_accent": "en-US"
+}

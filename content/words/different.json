@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_different",
+  "text": "different",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_different_1",
+      "pos": "noun",
+      "definition": "not like another person or thing, or not like before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_different_1",
+          "sentence": "My sister and I are very different.",
+          "target": "different",
+          "ipa": "/ˈmaɪ ˈsɪstɝ ʌnd ˈaɪ ˈɑɹ ˈvɛɹi ˈdɪfɝʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_different_2",
+          "sentence": "This phone is different from the one I had before.",
+          "target": "different",
+          "ipa": "/ˈðɪs ˈfoʊn ˈɪz ˈdɪfɝʌnt ˈfɹʌm ðʌ ˈwʌn ˈaɪ ˈhæd ˈbɪfɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪf.ɚ.ənt/",
+  "ipa_accent": "en-US"
+}

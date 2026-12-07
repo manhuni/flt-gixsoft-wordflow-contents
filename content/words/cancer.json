@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cancer",
+  "text": "cancer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cancer_1",
+      "pos": "noun",
+      "definition": "a serious disease in which cells in the body grow in a way that cannot be controlled",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cancer_1",
+          "sentence": "He was treated for cancer and is now well.",
+          "target": "cancer",
+          "ipa": "/ˈhi ˈwɑz ˈtɹitʌd ˈfɔɹ ˈkænsɝ ʌnd ˈɪz ˈnaʊ ˈwɛl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cancer_2",
+          "sentence": "The doctors found the cancer early.",
+          "target": "cancer",
+          "ipa": "/ðʌ ˈdɑktɝz ˈfaʊnd ðʌ ˈkænsɝ ˈɝli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæn.sɚ/",
+  "ipa_accent": "en-US"
+}

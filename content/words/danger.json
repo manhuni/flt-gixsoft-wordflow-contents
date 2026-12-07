@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_danger",
+  "text": "danger",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_danger_1",
+      "pos": "noun",
+      "definition": "the possibility that someone will be hurt or killed, or that something will be damaged or lost",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_danger_1",
+          "sentence": "The sign said, \"Danger! Keep out.\"",
+          "target": "The",
+          "ipa": "/ðʌ ˈsaɪn ˈsɛd ˈdeɪndʒɝ ˈkip ˈaʊt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_danger_2",
+          "sentence": "The animals could sense danger.",
+          "target": "danger",
+          "ipa": "/ðʌ ˈænʌmʌlz ˈkʊd ˈsɛns ˈdeɪndʒɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdeɪn.dʒɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_affordable",
+  "text": "affordable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_affordable_1",
+      "pos": "noun",
+      "definition": "not too expensive, so that most people can pay for it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_affordable_1",
+          "sentence": "We're looking for an affordable apartment near the station.",
+          "target": "affordable",
+          "ipa": "/ˈwiɹ ˈlʊkɪŋ ˈfɔɹ ˈæn ˈʌfɔɹdʌbʌl ˈʌpɑɹtmʌnt ˈnɪɹ ðʌ ˈsteɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_affordable_2",
+          "sentence": "The city needs more affordable housing for young families.",
+          "target": "affordable",
+          "ipa": "/ðʌ ˈsɪti ˈnidz ˈmɔɹ ˈʌfɔɹdʌbʌl ˈhaʊzɪŋ ˈfɔɹ ˈjʌŋ ˈfæmʌliz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈfɔɹ.də.bəl/",
+  "ipa_accent": "en-US"
+}

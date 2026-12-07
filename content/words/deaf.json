@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deaf",
+  "text": "deaf",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deaf_1",
+      "pos": "noun",
+      "definition": "not able to hear, or not able to hear well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deaf_1",
+          "sentence": "She was born deaf.",
+          "target": "deaf",
+          "ipa": "/ˈʃi ˈwɑz ˈbɔɹn ˈdɛf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deaf_2",
+          "sentence": "He's a little deaf in one ear.",
+          "target": "deaf",
+          "ipa": "/ˈhiz ʌ ˈlɪtʌl ˈdɛf ɪn ˈwʌn ˈiɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɛf/",
+  "ipa_accent": "en-US"
+}

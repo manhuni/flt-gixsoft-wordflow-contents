@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_direct",
+  "text": "direct",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_direct_1",
+      "pos": "noun",
+      "definition": "going straight from one place to another, without changing to another vehicle or going a longer way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_direct_1",
+          "sentence": "Is there a direct train, or do we have to change?",
+          "target": "direct",
+          "ipa": "/ˈɪz ˈðɛɹ ʌ ˈdɝɛkt ˈtɹeɪn ˈɔɹ ˈdu ˈwi ˈhæv ˈtu ˈtʃeɪndʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_direct_2",
+          "sentence": "We took the most direct route home.",
+          "target": "direct",
+          "ipa": "/ˈwi ˈtʊk ðʌ ˈmoʊst ˈdɝɛkt ˈɹut ˈhoʊm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəˈɹɛkt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_divorced",
+  "text": "divorced",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_divorced_1",
+      "pos": "noun",
+      "definition": "no longer married, because the marriage has been ended by law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_divorced_1",
+          "sentence": "My parents are divorced.",
+          "target": "divorced",
+          "ipa": "/ˈmaɪ ˈpɛɹʌnts ˈɑɹ ˈdɪvɔɹst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_divorced_2",
+          "sentence": "She's divorced and has two children.",
+          "target": "divorced",
+          "ipa": "/ˈʃiz ˈdɪvɔɹst ʌnd ˈhæz ˈtu ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɔɹst/",
+  "ipa_accent": "en-US"
+}

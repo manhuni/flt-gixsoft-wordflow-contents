@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_contribution",
+  "text": "contribution",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_contribution_1",
+      "pos": "noun",
+      "definition": "money or help that you give to pay for something or to support something, together with other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_contribution_1",
+          "sentence": "Thank you for your generous contribution to the school library.",
+          "target": "contribution",
+          "ipa": "/ˈθæŋk ˈju ˈfɔɹ ˈjɔɹ ˈdʒɛnɝʌs ˈkɑntɹʌbjuʃʌn ˈtu ðʌ ˈskul ˈlaɪbɹɛɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_contribution_2",
+          "sentence": "Everyone made a small contribution toward her present.",
+          "target": "contribution",
+          "ipa": "/ˈɛvɹiwʌn ˈmeɪd ʌ ˈsmɔl ˈkɑntɹʌbjuʃʌn ˈtʌwɔɹd hɝ ˈpɹɛzʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkɑn.tɹəˈbju.ʃən/",
+  "ipa_accent": "en-US"
+}

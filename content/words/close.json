@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_close",
+  "text": "close",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_close_1",
+      "pos": "noun",
+      "definition": "near in space or time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_close_1",
+          "sentence": "The school is close to my house.",
+          "target": "close",
+          "ipa": "/ðʌ ˈskul ˈɪz ˈkloʊs ˈtu ˈmaɪ ˈhaʊs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_close_2",
+          "sentence": "Is the station close?",
+          "target": "close",
+          "ipa": "/ˈɪz ðʌ ˈsteɪʃʌn ˈkloʊs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kloʊs/",
+  "ipa_accent": "en-US"
+}

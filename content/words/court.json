@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_court",
+  "text": "court",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_court_1",
+      "pos": "noun",
+      "definition": "a place where legal cases are heard and decided by a judge",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_court_1",
+          "sentence": "He has to appear in court next week.",
+          "target": "court",
+          "ipa": "/ˈhi ˈhæz ˈtu ˈʌpɪɹ ɪn ˈkɔɹt ˈnɛkst ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_court_2",
+          "sentence": "The case will go to court in the spring.",
+          "target": "court",
+          "ipa": "/ðʌ ˈkeɪs ˈwɪl ˈɡoʊ ˈtu ˈkɔɹt ɪn ðʌ ˈspɹɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɔɹt/",
+  "ipa_accent": "en-US"
+}

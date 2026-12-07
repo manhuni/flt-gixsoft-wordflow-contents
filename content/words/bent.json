@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bent",
+  "text": "bent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bent_1",
+      "pos": "noun",
+      "definition": "not straight; curved or folded at an angle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bent_1",
+          "sentence": "The old nail was bent, so I threw it away.",
+          "target": "bent",
+          "ipa": "/ðʌ ˈoʊld ˈneɪl ˈwɑz ˈbɛnt ˈsoʊ ˈaɪ ˈθɹu ˈɪt ˈʌweɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bent_2",
+          "sentence": "Keep your knees slightly bent.",
+          "target": "bent",
+          "ipa": "/ˈkip ˈjɔɹ ˈniz ˈslaɪtli ˈbɛnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛnt/",
+  "ipa_accent": "en-US"
+}

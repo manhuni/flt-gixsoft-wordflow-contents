@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_criticism",
+  "text": "criticism",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_criticism_1",
+      "pos": "noun",
+      "definition": "words that say what someone thinks is wrong or bad about someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_criticism_1",
+          "sentence": "The plan has faced strong criticism from parents.",
+          "target": "criticism",
+          "ipa": "/ðʌ ˈplæn ˈhæz ˈfeɪst ˈstɹɔŋ ˈkɹɪtɪsɪzʌm ˈfɹʌm ˈpɛɹʌnts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_criticism_2",
+          "sentence": "She doesn't take criticism very well.",
+          "target": "criticism",
+          "ipa": "/ˈʃi ˈdʌzʌnt ˈteɪk ˈkɹɪtɪsɪzʌm ˈvɛɹi ˈwɛl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹɪt.ə.sɪ.zəm/",
+  "ipa_accent": "en-US"
+}

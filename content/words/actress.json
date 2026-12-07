@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_actress",
+  "text": "actress",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_actress_1",
+      "pos": "noun",
+      "definition": "a woman who performs in plays, movies, or television shows",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_actress_1",
+          "sentence": "She's a talented young actress.",
+          "target": "actress",
+          "ipa": "/ˈʃiz ʌ ˈtælʌntʌd ˈjʌŋ ˈæktɹʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_actress_2",
+          "sentence": "Who's the actress who plays the mother?",
+          "target": "actress",
+          "ipa": "/ˈhuz ðʌ ˈæktɹʌs ˈhu ˈpleɪz ðʌ ˈmʌðɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæk.tɹəs/",
+  "ipa_accent": "en-US"
+}

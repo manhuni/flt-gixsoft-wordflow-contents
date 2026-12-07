@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_august",
+  "text": "August",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_august_1",
+      "pos": "noun",
+      "definition": "the eighth month of the year",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_august_1",
+          "sentence": "Many people take their vacation in August.",
+          "target": "August",
+          "ipa": "/ˈmɛni ˈpipʌl ˈteɪk ˈðɛɹ ˈveɪkeɪʃʌn ɪn ˈɑɡʌst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_august_2",
+          "sentence": "It rained almost every day last August.",
+          "target": "August",
+          "ipa": "/ˈɪt ˈɹeɪnd ˈɔlmoʊst ˈɛvɝi ˈdeɪ ˈlæst ˈɑɡʌst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔ.ɡəst/",
+  "ipa_accent": "en-US"
+}

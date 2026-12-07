@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assistant",
+  "text": "assistant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assistant_1",
+      "pos": "noun",
+      "definition": "a person whose job is to help another person with their work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assistant_1",
+          "sentence": "My assistant will send you the details.",
+          "target": "assistant",
+          "ipa": "/ˈmaɪ ˈʌsɪstʌnt ˈwɪl ˈsɛnd ˈju ðʌ ˈdɪteɪlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assistant_2",
+          "sentence": "She works as an assistant to the director.",
+          "target": "assistant",
+          "ipa": "/ˈʃi ˈwɝks ˈæz ˈæn ˈʌsɪstʌnt ˈtu ðʌ ˈdɝɛktɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsɪs.tənt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chop",
+  "text": "chop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chop_1",
+      "pos": "noun",
+      "definition": "cut something into pieces with a knife or another sharp tool",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chop_1",
+          "sentence": "Chop the onions and cook them in a little oil.",
+          "target": "Chop",
+          "ipa": "/ˈtʃɑp ðʌ ˈʌnjʌnz ʌnd ˈkʊk ˈðɛm ɪn ʌ ˈlɪtʌl ˈɔɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chop_2",
+          "sentence": "He chopped the carrots into small pieces.",
+          "target": "chop",
+          "ipa": "/ˈhi ˈtʃɑpt ðʌ ˈkæɹʌts ˈɪntu ˈsmɔl ˈpisʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃɑp/",
+  "ipa_accent": "en-US"
+}

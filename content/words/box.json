@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_box",
+  "text": "box",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_box_1",
+      "pos": "noun",
+      "definition": "a container with corners and a flat bottom, often closed at the top, for keeping, carrying, or sending things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_box_1",
+          "sentence": "We packed all our books into boxes.",
+          "target": "box",
+          "ipa": "/ˈwi ˈpækt ˈɔl ˈaʊɝ ˈbʊks ˈɪntu ˈbɑksʌz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_box_2",
+          "sentence": "She keeps her letters in an old wooden box.",
+          "target": "box",
+          "ipa": "/ˈʃi ˈkips hɝ ˈlɛtɝz ɪn ˈæn ˈoʊld ˈwʊdʌn ˈbɑks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɑks/",
+  "ipa_accent": "en-US"
+}

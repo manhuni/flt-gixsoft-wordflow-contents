@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clap",
+  "text": "clap",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clap_1",
+      "pos": "noun",
+      "definition": "the sound of hitting your hands together, or a time when a group of people do this to show they enjoyed something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clap_1",
+          "sentence": "There was a single clap from the back of the room, and then everyone joined in.",
+          "target": "clap",
+          "ipa": "/ˈðɛɹ ˈwɑz ʌ ˈsɪŋɡʌl ˈklæp ˈfɹʌm ðʌ ˈbæk ˈʌv ðʌ ˈɹum ʌnd ˈðɛn ˈɛvɹiwʌn ˈdʒɔɪnd ɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clap_2",
+          "sentence": "The teacher gave two loud claps to get our attention.",
+          "target": "clap",
+          "ipa": "/ðʌ ˈtitʃɝ ˈɡeɪv ˈtu ˈlaʊd ˈklæps ˈtu ˈɡɛt ˈaʊɝ ˈʌtɛnʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klæp/",
+  "ipa_accent": "en-US"
+}

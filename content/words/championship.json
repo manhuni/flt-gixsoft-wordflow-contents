@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_championship",
+  "text": "championship",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_championship_1",
+      "pos": "noun",
+      "definition": "a competition to find the best player or team in a sport or game",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_championship_1",
+          "sentence": "Our team won the national championship.",
+          "target": "championship",
+          "ipa": "/ˈaʊɝ ˈtim ˈwʌn ðʌ ˈnæʃʌnʌl ˈtʃæmpiʌnʃɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_championship_2",
+          "sentence": "She is training hard for the swimming championships.",
+          "target": "championship",
+          "ipa": "/ˈʃi ˈɪz ˈtɹeɪnɪŋ ˈhɑɹd ˈfɔɹ ðʌ ˈswɪmɪŋ ˈtʃæmpiʌnʃɪps/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃæmpiənˌʃɪp/",
+  "ipa_accent": "en-US"
+}

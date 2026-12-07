@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_announcement",
+  "text": "announcement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_announcement_1",
+      "pos": "noun",
+      "definition": "a spoken or written statement that tells people officially about something, often something new",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_announcement_1",
+          "sentence": "Did you hear the announcement? Our train is late.",
+          "target": "announcement",
+          "ipa": "/ˈdɪd ˈju ˈhiɹ ðʌ ˈʌnaʊnsmʌnt ˈaʊɝ ˈtɹeɪn ˈɪz ˈleɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_announcement_2",
+          "sentence": "The company made an announcement about the new rules.",
+          "target": "announcement",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈmeɪd ˈæn ˈʌnaʊnsmʌnt ˈʌbaʊt ðʌ ˈnu ˈɹulz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈnaʊns.mənt/",
+  "ipa_accent": "en-US"
+}

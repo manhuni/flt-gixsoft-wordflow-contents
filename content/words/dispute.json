@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dispute",
+  "text": "dispute",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dispute_1",
+      "pos": "noun",
+      "definition": "a serious disagreement, especially one between groups, countries, or workers and employers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dispute_1",
+          "sentence": "The two neighbors have been in a dispute over the fence for years.",
+          "target": "dispute",
+          "ipa": "/ðʌ ˈtu ˈneɪbɝz ˈhæv ˈbɪn ɪn ʌ ˈdɪspjut ˈoʊvɝ ðʌ ˈfɛns ˈfɔɹ ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dispute_2",
+          "sentence": "Workers went on strike after a dispute about pay.",
+          "target": "dispute",
+          "ipa": "/ˈwɝkɝz ˈwɛnt ˈɑn ˈstɹaɪk ˈæftɝ ʌ ˈdɪspjut ˈʌbaʊt ˈpeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈspjut/",
+  "ipa_accent": "en-US"
+}

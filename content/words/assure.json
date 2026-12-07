@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assure",
+  "text": "assure",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assure_1",
+      "pos": "noun",
+      "definition": "tell someone firmly that something is true or will happen, so that they stop worrying",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assure_1",
+          "sentence": "The doctor assured me that it was nothing serious.",
+          "target": "assure",
+          "ipa": "/ðʌ ˈdɑktɝ ˈʌʃʊɹd ˈmi ˈðæt ˈɪt ˈwɑz ˈnʌθɪŋ ˈsɪɹiʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assure_2",
+          "sentence": "He assured us of his support.",
+          "target": "assure",
+          "ipa": "/ˈhi ˈʌʃʊɹd ˈʌs ˈʌv ˈhɪz ˈsʌpɔɹt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈʃʊɹ/",
+  "ipa_accent": "en-US"
+}

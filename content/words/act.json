@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_act",
+  "text": "act",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_act_1",
+      "pos": "noun",
+      "definition": "something that someone does",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_act_1",
+          "sentence": "It was a kind act to carry the old man's bags.",
+          "target": "act",
+          "ipa": "/ˈɪt ˈwɑz ʌ ˈkaɪnd ˈækt ˈtu ˈkæɹi ðʌ ˈoʊld ˈmænz ˈbæɡz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_act_2",
+          "sentence": "Helping a stranger is a simple act of kindness.",
+          "target": "act",
+          "ipa": "/ˈhɛlpɪŋ ʌ ˈstɹeɪndʒɝ ˈɪz ʌ ˈsɪmpʌl ˈækt ˈʌv ˈkaɪndnʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ækt/",
+  "ipa_accent": "en-US"
+}

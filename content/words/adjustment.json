@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_adjustment",
+  "text": "adjustment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_adjustment_1",
+      "pos": "noun",
+      "definition": "a small change that makes something work better, fit better, or be more correct",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_adjustment_1",
+          "sentence": "I made a few adjustments to the seat before I started driving.",
+          "target": "adjustment",
+          "ipa": "/ˈaɪ ˈmeɪd ʌ ˈfju ˈʌdʒʌstmʌnts ˈtu ðʌ ˈsit ˈbɪfɔɹ ˈaɪ ˈstɑɹtʌd ˈdɹaɪvɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_adjustment_2",
+          "sentence": "The plan needs some adjustment before we begin.",
+          "target": "adjustment",
+          "ipa": "/ðʌ ˈplæn ˈnidz ˈsʌm ˈʌdʒʌstmʌnt ˈbɪfɔɹ ˈwi ˈbɪɡɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈdʒʌst.mənt/",
+  "ipa_accent": "en-US"
+}

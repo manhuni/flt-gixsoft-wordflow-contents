@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_competitive",
+  "text": "competitive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_competitive_1",
+      "pos": "noun",
+      "definition": "in which people or groups try to win or to be more successful than others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_competitive_1",
+          "sentence": "Getting a job in this field is very competitive.",
+          "target": "competitive",
+          "ipa": "/ˈɡɛtɪŋ ʌ ˈdʒɑb ɪn ˈðɪs ˈfild ˈɪz ˈvɛɹi ˈkʌmpɛtʌtɪv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_competitive_2",
+          "sentence": "She loves competitive sports like tennis.",
+          "target": "competitive",
+          "ipa": "/ˈʃi ˈlʌvz ˈkʌmpɛtʌtɪv ˈspɔɹts ˈlaɪk ˈtɛnʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpɛt.ə.tɪv/",
+  "ipa_accent": "en-US"
+}

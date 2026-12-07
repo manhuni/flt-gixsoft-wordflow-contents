@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_acquire",
+  "text": "acquire",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_acquire_1",
+      "pos": "noun",
+      "definition": "get something, especially by buying it or being given it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_acquire_1",
+          "sentence": "The museum acquired two new paintings last year.",
+          "target": "acquire",
+          "ipa": "/ðʌ ˈmjuziʌm ˈʌkwaɪɝd ˈtu ˈnu ˈpeɪntɪŋz ˈlæst ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_acquire_2",
+          "sentence": "He acquired the house from his uncle.",
+          "target": "acquire",
+          "ipa": "/ˈhi ˈʌkwaɪɝd ðʌ ˈhaʊs ˈfɹʌm ˈhɪz ˈʌŋkʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈkwaɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

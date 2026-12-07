@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_billion",
+  "text": "billion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_billion_1",
+      "pos": "noun",
+      "definition": "the number 1,000,000,000, a thousand times a million",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_billion_1",
+          "sentence": "The project will cost about two billion dollars.",
+          "target": "billion",
+          "ipa": "/ðʌ ˈpɹɑdʒɛkt ˈwɪl ˈkɑst ˈʌbaʊt ˈtu ˈbɪljʌn ˈdɑlɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_billion_2",
+          "sentence": "The new bridge cost almost a billion dollars.",
+          "target": "billion",
+          "ipa": "/ðʌ ˈnu ˈbɹɪdʒ ˈkɑst ˈɔlmoʊst ʌ ˈbɪljʌn ˈdɑlɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɪl.jən/",
+  "ipa_accent": "en-US"
+}

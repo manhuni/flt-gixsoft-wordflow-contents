@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_development",
+  "text": "development",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_development_1",
+      "pos": "noun",
+      "definition": "the process in which someone or something grows or changes and becomes more advanced",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_development_1",
+          "sentence": "Sleep is important for a baby's development.",
+          "target": "development",
+          "ipa": "/ˈslip ˈɪz ˈɪmpɔɹtʌnt ˈfɔɹ ʌ ˈbeɪbiz ˈdɪvɛlʌpmʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_development_2",
+          "sentence": "Reading helps the development of children's language.",
+          "target": "development",
+          "ipa": "/ˈɹɛdɪŋ ˈhɛlps ðʌ ˈdɪvɛlʌpmʌnt ˈʌv ˈtʃɪldɹʌnz ˈlæŋɡwʌdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɛl.əp.mənt/",
+  "ipa_accent": "en-US"
+}

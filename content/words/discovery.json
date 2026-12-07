@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_discovery",
+  "text": "discovery",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_discovery_1",
+      "pos": "noun",
+      "definition": "the act of finding something, or of learning something that was not known before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_discovery_1",
+          "sentence": "The discovery of gold brought thousands of people to the area.",
+          "target": "discovery",
+          "ipa": "/ðʌ ˈdɪskʌvɝi ˈʌv ˈɡoʊld ˈbɹɔt ˈθaʊzʌndz ˈʌv ˈpipʌl ˈtu ðʌ ˈɛɹiʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_discovery_2",
+          "sentence": "Scientists have made an important discovery.",
+          "target": "discovery",
+          "ipa": "/ˈsaɪʌntɪsts ˈhæv ˈmeɪd ˈæn ˈɪmpɔɹtʌnt ˈdɪskʌvɝi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈskʌv.ɚ.i/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_devoted",
+  "text": "devoted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_devoted_1",
+      "pos": "noun",
+      "definition": "loving someone very much and caring a lot about them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_devoted_1",
+          "sentence": "He is devoted to his grandchildren.",
+          "target": "devoted",
+          "ipa": "/ˈhi ˈɪz ˈdɪvoʊtʌd ˈtu ˈhɪz ˈɡɹæntʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_devoted_2",
+          "sentence": "She was a devoted mother of three.",
+          "target": "devoted",
+          "ipa": "/ˈʃi ˈwɑz ʌ ˈdɪvoʊtʌd ˈmʌðɝ ˈʌv ˈθɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvoʊ.tɪd/",
+  "ipa_accent": "en-US"
+}

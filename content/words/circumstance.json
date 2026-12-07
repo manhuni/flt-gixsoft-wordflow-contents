@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_circumstance",
+  "text": "circumstance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_circumstance_1",
+      "pos": "noun",
+      "definition": "a fact, condition, or event that affects what happens or how someone acts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_circumstance_1",
+          "sentence": "Under the circumstances, I think you made the right choice.",
+          "target": "circumstance",
+          "ipa": "/ˈʌndɝ ðʌ ˈsɝkʌmstænsʌz ˈaɪ ˈθɪŋk ˈju ˈmeɪd ðʌ ˈɹaɪt ˈtʃɔɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_circumstance_2",
+          "sentence": "In normal circumstances, the trip takes about two hours.",
+          "target": "circumstance",
+          "ipa": "/ɪn ˈnɔɹmʌl ˈsɝkʌmstænsʌz ðʌ ˈtɹɪp ˈteɪks ˈʌbaʊt ˈtu ˈaʊɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɝ.kəmˌstæns/",
+  "ipa_accent": "en-US"
+}

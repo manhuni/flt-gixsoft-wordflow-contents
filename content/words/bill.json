@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bill",
+  "text": "bill",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bill_1",
+      "pos": "noun",
+      "definition": "the hard, pointed part of a bird's mouth, especially a long, thin, or flat one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bill_1",
+          "sentence": "The duck pushed its flat bill into the mud.",
+          "target": "bill",
+          "ipa": "/ðʌ ˈdʌk ˈpʊʃt ˈɪts ˈflæt ˈbɪl ˈɪntu ðʌ ˈmʌd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bill_2",
+          "sentence": "The bird has a long, curved bill for catching fish.",
+          "target": "bill",
+          "ipa": "/ðʌ ˈbɝd ˈhæz ʌ ˈlɔŋ ˈkɝvd ˈbɪl ˈfɔɹ ˈkætʃɪŋ ˈfɪʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪl/",
+  "ipa_accent": "en-US"
+}

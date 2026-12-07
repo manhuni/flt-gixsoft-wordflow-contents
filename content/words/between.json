@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_between",
+  "text": "between",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_between_1",
+      "pos": "noun",
+      "definition": "in the space that separates two people, things, or places",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_between_1",
+          "sentence": "The park is between the school and the library.",
+          "target": "between",
+          "ipa": "/ðʌ ˈpɑɹk ˈɪz ˈbɪtwin ðʌ ˈskul ʌnd ðʌ ˈlaɪbɹɛɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_between_2",
+          "sentence": "She sat between her two brothers.",
+          "target": "between",
+          "ipa": "/ˈʃi ˈsæt ˈbɪtwin hɝ ˈtu ˈbɹʌðɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈtwin/",
+  "ipa_accent": "en-US"
+}

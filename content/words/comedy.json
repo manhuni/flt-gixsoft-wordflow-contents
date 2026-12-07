@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_comedy",
+  "text": "comedy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_comedy_1",
+      "pos": "noun",
+      "definition": "entertainment that is meant to make people laugh",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_comedy_1",
+          "sentence": "She has always loved comedy more than serious drama.",
+          "target": "comedy",
+          "ipa": "/ˈʃi ˈhæz ˈɔlweɪz ˈlʌvd ˈkɑmʌdi ˈmɔɹ ˈðæn ˈsɪɹiʌs ˈdɹɑmʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_comedy_2",
+          "sentence": "He started doing stand-up comedy in small clubs.",
+          "target": "comedy",
+          "ipa": "/ˈhi ˈstɑɹtʌd ˈduɪŋ ˈstændʌp ˈkɑmʌdi ɪn ˈsmɔl ˈklʌbz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑ.mə.di/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ad",
+  "text": "ad",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ad_1",
+      "pos": "noun",
+      "definition": "a picture, short film, or piece of writing that tries to make people buy something or use a service",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ad_1",
+          "sentence": "I saw an ad for cheap flights to the coast.",
+          "target": "ad",
+          "ipa": "/ˈaɪ ˈsɔ ˈæn ˈæd ˈfɔɹ ˈtʃip ˈflaɪts ˈtu ðʌ ˈkoʊst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ad_2",
+          "sentence": "The website is full of ads.",
+          "target": "ad",
+          "ipa": "/ðʌ ˈwɛbsaɪt ˈɪz ˈfʊl ˈʌv ˈædz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æd/",
+  "ipa_accent": "en-US"
+}

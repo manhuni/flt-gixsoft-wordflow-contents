@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blouse",
+  "text": "blouse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blouse_1",
+      "pos": "noun",
+      "definition": "a shirt for a woman or a girl, often made of thin material",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blouse_1",
+          "sentence": "She wore a white blouse and a black skirt.",
+          "target": "blouse",
+          "ipa": "/ˈʃi ˈwɔɹ ʌ ˈwaɪt ˈblaʊs ʌnd ʌ ˈblæk ˈskɝt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blouse_2",
+          "sentence": "This silk blouse needs to be washed by hand.",
+          "target": "blouse",
+          "ipa": "/ˈðɪs ˈsɪlk ˈblaʊs ˈnidz ˈtu ˈbi ˈwɑʃt ˈbaɪ ˈhænd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blaʊs/",
+  "ipa_accent": "en-US"
+}

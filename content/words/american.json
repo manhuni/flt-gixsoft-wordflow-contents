@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_american",
+  "text": "American",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_american_1",
+      "pos": "noun",
+      "definition": "from or connected with the US",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_american_1",
+          "sentence": "She speaks English with an American accent.",
+          "target": "American",
+          "ipa": "/ˈʃi ˈspiks ˈɪŋɡlɪʃ ˈwɪð ˈæn ˈʌmɛɹʌkʌn ˈæksɛnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_american_2",
+          "sentence": "Have you ever tried American pancakes?",
+          "target": "American",
+          "ipa": "/ˈhæv ˈju ˈɛvɝ ˈtɹaɪd ˈʌmɛɹʌkʌn ˈpænkeɪks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈmɛɹ.ɪ.kən/",
+  "ipa_accent": "en-US"
+}

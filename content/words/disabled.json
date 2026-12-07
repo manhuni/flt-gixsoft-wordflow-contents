@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disabled",
+  "text": "disabled",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disabled_1",
+      "pos": "noun",
+      "definition": "having an illness, injury, or condition of the body or mind that makes some things difficult to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disabled_1",
+          "sentence": "Her son is disabled and uses a wheelchair.",
+          "target": "disabled",
+          "ipa": "/hɝ ˈsʌn ˈɪz ˈdɪseɪbʌld ʌnd ˈjuzɪz ʌ ˈwiltʃɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disabled_2",
+          "sentence": "The company employs several disabled workers.",
+          "target": "disabled",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈɛmplɔɪz ˈsɛvɹʌl ˈdɪseɪbʌld ˈwɝkɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈseɪ.bəld/",
+  "ipa_accent": "en-US"
+}

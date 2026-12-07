@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_candy",
+  "text": "candy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_candy_1",
+      "pos": "noun",
+      "definition": "sweet food made mostly of sugar or chocolate",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_candy_1",
+          "sentence": "The kids ate too much candy at the party.",
+          "target": "candy",
+          "ipa": "/ðʌ ˈkɪdz ˈeɪt ˈtu ˈmʌtʃ ˈkændi ˈæt ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_candy_2",
+          "sentence": "Would you like a piece of candy?",
+          "target": "candy",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ʌ ˈpis ˈʌv ˈkændi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæn.di/",
+  "ipa_accent": "en-US"
+}

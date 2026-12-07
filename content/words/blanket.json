@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blanket",
+  "text": "blanket",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blanket_1",
+      "pos": "noun",
+      "definition": "a large, thick piece of cloth, often made of wool, that you put on a bed or around your body to keep warm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blanket_1",
+          "sentence": "It's cold tonight, so I'll put another blanket on the bed.",
+          "target": "blanket",
+          "ipa": "/ˈɪts ˈkoʊld ˈtʌnaɪt ˈsoʊ ˈaɪl ˈpʊt ˈʌnʌðɝ ˈblæŋkʌt ˈɑn ðʌ ˈbɛd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blanket_2",
+          "sentence": "She wrapped the baby in a soft blanket.",
+          "target": "blanket",
+          "ipa": "/ˈʃi ˈɹæpt ðʌ ˈbeɪbi ɪn ʌ ˈsɑft ˈblæŋkʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈblæŋ.kɪt/",
+  "ipa_accent": "en-US"
+}

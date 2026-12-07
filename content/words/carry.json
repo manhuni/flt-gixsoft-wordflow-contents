@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_carry",
+  "text": "carry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_carry_1",
+      "pos": "noun",
+      "definition": "hold something or someone and take them from one place to another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_carry_1",
+          "sentence": "She carried the baby up the stairs.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈkæɹid ðʌ ˈbeɪbi ˈʌp ðʌ ˈstɛɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_carry_2",
+          "sentence": "Can you carry this bag for me?",
+          "target": "carry",
+          "ipa": "/ˈkæn ˈju ˈkæɹi ˈðɪs ˈbæɡ ˈfɔɹ ˈmi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛɹ.i/",
+  "ipa_accent": "en-US"
+}

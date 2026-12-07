@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_destroy",
+  "text": "destroy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_destroy_1",
+      "pos": "noun",
+      "definition": "damage something so badly that it no longer exists or cannot be used or repaired",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_destroy_1",
+          "sentence": "The fire destroyed the whole building.",
+          "target": "destroy",
+          "ipa": "/ðʌ ˈfaɪɝ ˈdɪstɹɔɪd ðʌ ˈhoʊl ˈbɪldɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_destroy_2",
+          "sentence": "Their home was destroyed in the flood.",
+          "target": "destroy",
+          "ipa": "/ˈðɛɹ ˈhoʊm ˈwɑz ˈdɪstɹɔɪd ɪn ðʌ ˈflʌd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈstɹɔɪ/",
+  "ipa_accent": "en-US"
+}

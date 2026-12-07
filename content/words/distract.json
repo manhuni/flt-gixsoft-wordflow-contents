@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_distract",
+  "text": "distract",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_distract_1",
+      "pos": "noun",
+      "definition": "take someone's attention away from what they are doing or should be doing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_distract_1",
+          "sentence": "Don't distract me while I'm driving.",
+          "target": "distract",
+          "ipa": "/ˈdoʊnt ˈdɪstɹækt ˈmi ˈwaɪl ˈaɪm ˈdɹaɪvɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_distract_2",
+          "sentence": "The noise outside distracted the students from their work.",
+          "target": "distract",
+          "ipa": "/ðʌ ˈnɔɪz ˈaʊtsaɪd ˈdɪstɹæktʌd ðʌ ˈstudʌnts ˈfɹʌm ˈðɛɹ ˈwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈstɹækt/",
+  "ipa_accent": "en-US"
+}

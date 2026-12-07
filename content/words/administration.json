@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_administration",
+  "text": "administration",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_administration_1",
+      "pos": "noun",
+      "definition": "the work of organizing and running a business, a school, or another organization",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_administration_1",
+          "sentence": "She works in administration at the hospital.",
+          "target": "administration",
+          "ipa": "/ˈʃi ˈwɝks ɪn ˈædmɪnɪstɹeɪʃʌn ˈæt ðʌ ˈhɑspɪtʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_administration_2",
+          "sentence": "Teachers say they spend too much time on administration.",
+          "target": "administration",
+          "ipa": "/ˈtitʃɝz ˈseɪ ˈðeɪ ˈspɛnd ˈtu ˈmʌtʃ ˈtaɪm ˈɑn ˈædmɪnɪstɹeɪʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ədˌmɪn.əˈstɹeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

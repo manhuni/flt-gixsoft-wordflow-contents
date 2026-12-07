@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beyond",
+  "text": "beyond",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beyond_1",
+      "pos": "noun",
+      "definition": "on or to the far side of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beyond_1",
+          "sentence": "The village lies just beyond the hill.",
+          "target": "beyond",
+          "ipa": "/ðʌ ˈvɪlʌdʒ ˈlaɪz ˈdʒʌst ˈbɪɑnd ðʌ ˈhɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beyond_2",
+          "sentence": "There's nothing but desert beyond the last town.",
+          "target": "beyond",
+          "ipa": "/ˈðɛɹz ˈnʌθɪŋ ˈbʌt ˈdɛzɝt ˈbɪɑnd ðʌ ˈlæst ˈtaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/biˈɑnd/",
+  "ipa_accent": "en-US"
+}

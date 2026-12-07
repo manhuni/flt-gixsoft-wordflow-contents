@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_diploma",
+  "text": "diploma",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_diploma_1",
+      "pos": "noun",
+      "definition": "an official paper showing that you have finished a course of study at a school, college, or university, or the qualification that this paper gives you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_diploma_1",
+          "sentence": "She received her high school diploma last June.",
+          "target": "diploma",
+          "ipa": "/ˈʃi ˈɹʌsivd hɝ ˈhaɪ ˈskul ˈdɪploʊmʌ ˈlæst ˈdʒun/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_diploma_2",
+          "sentence": "He has a diploma in nursing from a local college.",
+          "target": "diploma",
+          "ipa": "/ˈhi ˈhæz ʌ ˈdɪploʊmʌ ɪn ˈnɝsɪŋ ˈfɹʌm ʌ ˈloʊkʌl ˈkɑlɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈploʊ.mə/",
+  "ipa_accent": "en-US"
+}

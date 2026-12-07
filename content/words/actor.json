@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_actor",
+  "text": "actor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_actor_1",
+      "pos": "noun",
+      "definition": "a person who performs in plays, films, or television shows",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_actor_1",
+          "sentence": "She's a talented young actor.",
+          "target": "actor",
+          "ipa": "/ˈʃiz ʌ ˈtælʌntʌd ˈjʌŋ ˈæktɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_actor_2",
+          "sentence": "He wants to be an actor when he grows up.",
+          "target": "actor",
+          "ipa": "/ˈhi ˈwɑnts ˈtu ˈbi ˈæn ˈæktɝ ˈwɛn ˈhi ˈɡɹoʊz ˈʌp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæk.tɚ/",
+  "ipa_accent": "en-US"
+}

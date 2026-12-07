@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_carefully",
+  "text": "carefully",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_carefully_1",
+      "pos": "noun",
+      "definition": "in a way that avoids harm, damage, or mistakes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_carefully_1",
+          "sentence": "Drive carefully; the roads are icy.",
+          "target": "carefully",
+          "ipa": "/ˈdɹaɪv ˈkɛɹfʌli ðʌ ˈɹoʊdz ˈɑɹ ˈaɪsi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_carefully_2",
+          "sentence": "She carefully put the baby down in the bed.",
+          "target": "carefully",
+          "ipa": "/ˈʃi ˈkɛɹfʌli ˈpʊt ðʌ ˈbeɪbi ˈdaʊn ɪn ðʌ ˈbɛd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛɹ.fə.li/",
+  "ipa_accent": "en-US"
+}

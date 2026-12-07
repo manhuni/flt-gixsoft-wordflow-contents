@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disappointed",
+  "text": "disappointed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disappointed_1",
+      "pos": "noun",
+      "definition": "unhappy because something you hoped for did not happen, or because someone or something was not as good as you expected",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disappointed_1",
+          "sentence": "I was disappointed when the concert was canceled.",
+          "target": "disappointed",
+          "ipa": "/ˈaɪ ˈwɑz ˈdɪsʌpɔɪntɪd ˈwɛn ðʌ ˈkɑnsɝt ˈwɑz ˈkænsʌld/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disappointed_2",
+          "sentence": "She was disappointed with her exam results.",
+          "target": "disappointed",
+          "ipa": "/ˈʃi ˈwɑz ˈdɪsʌpɔɪntɪd ˈwɪð hɝ ˈɪɡzæm ˈɹɪzʌlts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɪs.əˈpɔɪn.tɪd/",
+  "ipa_accent": "en-US"
+}

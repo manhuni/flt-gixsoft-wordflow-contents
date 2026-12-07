@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_anti",
+  "text": "anti-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_anti_1",
+      "pos": "noun",
+      "definition": "added to a noun or adjective to mean opposed to or against the thing named",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_anti_1",
+          "sentence": "Thousands of people joined the anti-war march.",
+          "target": "anti-",
+          "ipa": "/ˈθaʊzʌndz ˈʌv ˈpipʌl ˈdʒɔɪnd ðʌ ˈæntwɑɹ ˈmɑɹtʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_anti_2",
+          "sentence": "The group is strongly anti-government.",
+          "target": "anti-",
+          "ipa": "/ðʌ ˈɡɹup ˈɪz ˈstɹɔŋli ˈæntivɡɹʌmntɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæn.ti/",
+  "ipa_accent": "en-US"
+}

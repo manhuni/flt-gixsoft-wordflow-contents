@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_detect",
+  "text": "detect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_detect_1",
+      "pos": "noun",
+      "definition": "notice something that is not easy to see, hear, smell, or feel",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_detect_1",
+          "sentence": "I detected a note of anger in her voice.",
+          "target": "detect",
+          "ipa": "/ˈaɪ ˈdɪtɛktʌd ʌ ˈnoʊt ˈʌv ˈæŋɡɝ ɪn hɝ ˈvɔɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_detect_2",
+          "sentence": "The dog detected something under the snow.",
+          "target": "detect",
+          "ipa": "/ðʌ ˈdɔɡ ˈdɪtɛktʌd ˈsʌmθɪŋ ˈʌndɝ ðʌ ˈsnoʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈtɛkt/",
+  "ipa_accent": "en-US"
+}

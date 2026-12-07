@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_comparison",
+  "text": "comparison",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_comparison_1",
+      "pos": "noun",
+      "definition": "the process of looking at two or more things to see how they are the same or different",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_comparison_1",
+          "sentence": "A comparison of the two cars shows that the smaller one uses less gas.",
+          "target": "comparison",
+          "ipa": "/ʌ ˈkʌmpɛɹʌsʌn ˈʌv ðʌ ˈtu ˈkɑɹz ˈʃoʊz ˈðæt ðʌ ˈsmɔlɝ ˈwʌn ˈjuzɪz ˈlɛs ˈɡæs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_comparison_2",
+          "sentence": "We made a comparison between prices in the two stores.",
+          "target": "comparison",
+          "ipa": "/ˈwi ˈmeɪd ʌ ˈkʌmpɛɹʌsʌn ˈbɪtwin ˈpɹaɪsʌz ɪn ðʌ ˈtu ˈstɔɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpɛɹ.ə.sən/",
+  "ipa_accent": "en-US"
+}

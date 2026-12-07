@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_despite",
+  "text": "despite",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_despite_1",
+      "pos": "noun",
+      "definition": "used before a noun, a pronoun, or an -ing form to say that something happens even though this thing might have stopped it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_despite_1",
+          "sentence": "They went for a walk despite the rain.",
+          "target": "despite",
+          "ipa": "/ˈðeɪ ˈwɛnt ˈfɔɹ ʌ ˈwɔk ˈdɪspaɪt ðʌ ˈɹeɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_despite_2",
+          "sentence": "Despite everything, they stayed friends.",
+          "target": "Despite",
+          "ipa": "/ˈdɪspaɪt ˈɛvɹiθɪŋ ˈðeɪ ˈsteɪd ˈfɹɛndz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈspaɪt/",
+  "ipa_accent": "en-US"
+}

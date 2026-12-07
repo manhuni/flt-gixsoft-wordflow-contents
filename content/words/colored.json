@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_colored",
+  "text": "colored",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_colored_1",
+      "pos": "noun",
+      "definition": "red, blue, green, and so on, rather than white, black, or clear",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_colored_1",
+          "sentence": "The children drew pictures with colored pencils.",
+          "target": "colored",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈdɹu ˈpɪktʃɝz ˈwɪð ˈkʌlɝd ˈpɛnsʌlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_colored_2",
+          "sentence": "The garden was full of colored lights for the party.",
+          "target": "colored",
+          "ipa": "/ðʌ ˈɡɑɹdʌn ˈwɑz ˈfʊl ˈʌv ˈkʌlɝd ˈlaɪts ˈfɔɹ ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌl.ɚd/",
+  "ipa_accent": "en-US"
+}

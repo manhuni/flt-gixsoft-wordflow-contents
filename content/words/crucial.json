@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crucial",
+  "text": "crucial",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crucial_1",
+      "pos": "noun",
+      "definition": "extremely important, because it decides what will happen or because something cannot succeed without it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crucial_1",
+          "sentence": "The next few days will be crucial.",
+          "target": "crucial",
+          "ipa": "/ðʌ ˈnɛkst ˈfju ˈdeɪz ˈwɪl ˈbi ˈkɹuʃʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crucial_2",
+          "sentence": "She played a crucial role in the team's success.",
+          "target": "crucial",
+          "ipa": "/ˈʃi ˈpleɪd ʌ ˈkɹuʃʌl ˈɹoʊl ɪn ðʌ ˈtimz ˈsʌksɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹu.ʃəl/",
+  "ipa_accent": "en-US"
+}

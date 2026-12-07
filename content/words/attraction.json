@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attraction",
+  "text": "attraction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attraction_1",
+      "pos": "noun",
+      "definition": "a place or an event that people visit because it is interesting or fun",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attraction_1",
+          "sentence": "The old castle is the town's main attraction.",
+          "target": "attraction",
+          "ipa": "/ðʌ ˈoʊld ˈkæsʌl ˈɪz ðʌ ˈtaʊnz ˈmeɪn ˈʌtɹækʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attraction_2",
+          "sentence": "The park has rides and other attractions for children.",
+          "target": "attraction",
+          "ipa": "/ðʌ ˈpɑɹk ˈhæz ˈɹaɪdz ʌnd ˈʌðɝ ˈʌtɹækʃʌnz ˈfɔɹ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtɹæk.ʃən/",
+  "ipa_accent": "en-US"
+}

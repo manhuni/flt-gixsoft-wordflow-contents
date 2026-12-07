@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_decode",
+  "text": "decode",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_decode_1",
+      "pos": "noun",
+      "definition": "change a message written in a code into ordinary language so that it can be understood",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_decode_1",
+          "sentence": "It took them a week to decode the message.",
+          "target": "decode",
+          "ipa": "/ˈɪt ˈtʊk ˈðɛm ʌ ˈwik ˈtu ˈdɪkoʊd ðʌ ˈmɛsʌdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_decode_2",
+          "sentence": "Only the person with the key can decode the letter.",
+          "target": "decode",
+          "ipa": "/ˈoʊnli ðʌ ˈpɝsʌn ˈwɪð ðʌ ˈki ˈkæn ˈdɪkoʊd ðʌ ˈlɛtɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/diˈkoʊd/",
+  "ipa_accent": "en-US"
+}

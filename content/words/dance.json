@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dance",
+  "text": "dance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dance_1",
+      "pos": "noun",
+      "definition": "a series of movements of the body, usually in time to music",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dance_1",
+          "sentence": "This dance is very popular at weddings.",
+          "target": "dance",
+          "ipa": "/ˈðɪs ˈdæns ˈɪz ˈvɛɹi ˈpɑpjʌlɝ ˈæt ˈwɛdɪŋz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dance_2",
+          "sentence": "She taught us a traditional dance from her village.",
+          "target": "dance",
+          "ipa": "/ˈʃi ˈtɔt ˈʌs ʌ ˈtɹʌdɪʃʌnʌl ˈdæns ˈfɹʌm hɝ ˈvɪlʌdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dæns/",
+  "ipa_accent": "en-US"
+}

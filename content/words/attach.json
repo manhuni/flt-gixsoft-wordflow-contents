@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attach",
+  "text": "attach",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attach_1",
+      "pos": "noun",
+      "definition": "fix or join one thing to another",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attach_1",
+          "sentence": "Attach the label to your suitcase.",
+          "target": "Attach",
+          "ipa": "/ˈʌtætʃ ðʌ ˈleɪbʌl ˈtu ˈjɔɹ ˈsutkeɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attach_2",
+          "sentence": "The shelf is attached to the wall with screws.",
+          "target": "attach",
+          "ipa": "/ðʌ ˈʃɛlf ˈɪz ˈʌtætʃt ˈtu ðʌ ˈwɔl ˈwɪð ˈskɹuz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtætʃ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bookshelf",
+  "text": "bookshelf",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bookshelf_1",
+      "pos": "noun",
+      "definition": "a shelf for books, or a piece of furniture with several shelves for books",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bookshelf_1",
+          "sentence": "The living room has a large bookshelf full of old novels.",
+          "target": "bookshelf",
+          "ipa": "/ðʌ ˈlɪvɪŋ ˈɹum ˈhæz ʌ ˈlɑɹdʒ ˈbʊkʃɛlf ˈfʊl ˈʌv ˈoʊld ˈnɑvʌlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bookshelf_2",
+          "sentence": "She keeps her cookbooks on a bookshelf in the kitchen.",
+          "target": "bookshelf",
+          "ipa": "/ˈʃi ˈkips hɝ ˈkʊkbʊks ˈɑn ʌ ˈbʊkʃɛlf ɪn ðʌ ˈkɪtʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʊk.ʃɛlf/",
+  "ipa_accent": "en-US"
+}

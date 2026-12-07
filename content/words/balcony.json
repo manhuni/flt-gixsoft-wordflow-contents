@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_balcony",
+  "text": "balcony",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_balcony_1",
+      "pos": "noun",
+      "definition": "a platform with a wall or a rail around it on the outside of a building, which you reach from an upstairs room",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_balcony_1",
+          "sentence": "Our hotel room had a balcony with a view of the sea.",
+          "target": "balcony",
+          "ipa": "/ˈaʊɝ ˈhoʊtɛl ˈɹum ˈhæd ʌ ˈbælkʌni ˈwɪð ʌ ˈvju ˈʌv ðʌ ˈsi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_balcony_2",
+          "sentence": "She stood on the balcony and waved to us.",
+          "target": "balcony",
+          "ipa": "/ˈʃi ˈstʊd ˈɑn ðʌ ˈbælkʌni ʌnd ˈweɪvd ˈtu ˈʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæl.kə.ni/",
+  "ipa_accent": "en-US"
+}

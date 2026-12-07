@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dishwasher",
+  "text": "dishwasher",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dishwasher_1",
+      "pos": "noun",
+      "definition": "a machine that washes dishes, cups, knives, forks, and so on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dishwasher_1",
+          "sentence": "Could you load the dishwasher, please?",
+          "target": "dishwasher",
+          "ipa": "/ˈkʊd ˈju ˈloʊd ðʌ ˈdɪʃwɑʃɝ ˈpliz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dishwasher_2",
+          "sentence": "Please empty the dishwasher when it's finished.",
+          "target": "dishwasher",
+          "ipa": "/ˈpliz ˈɛmpti ðʌ ˈdɪʃwɑʃɝ ˈwɛn ˈɪts ˈfɪnɪʃt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪʃˌwɑʃ.ɚ/",
+  "ipa_accent": "en-US"
+}

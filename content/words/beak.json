@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beak",
+  "text": "beak",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beak_1",
+      "pos": "noun",
+      "definition": "the hard, pointed part of a bird's mouth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beak_1",
+          "sentence": "The bird held a worm in its beak.",
+          "target": "beak",
+          "ipa": "/ðʌ ˈbɝd ˈhɛld ʌ ˈwɝm ɪn ˈɪts ˈbik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beak_2",
+          "sentence": "The parrot cracked the seed open with its strong beak.",
+          "target": "beak",
+          "ipa": "/ðʌ ˈpɛɹʌt ˈkɹækt ðʌ ˈsid ˈoʊpʌn ˈwɪð ˈɪts ˈstɹɔŋ ˈbik/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bik/",
+  "ipa_accent": "en-US"
+}

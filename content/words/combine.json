@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_combine",
+  "text": "combine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_combine_1",
+      "pos": "noun",
+      "definition": "join or mix two or more things so that they become one thing, or come together in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_combine_1",
+          "sentence": "Combine the flour and the sugar in a large bowl.",
+          "target": "Combine",
+          "ipa": "/ˈkʌmbaɪn ðʌ ˈflaʊɝ ʌnd ðʌ ˈʃʊɡɝ ɪn ʌ ˈlɑɹdʒ ˈboʊl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_combine_2",
+          "sentence": "Combine the eggs with the milk and beat well.",
+          "target": "Combine",
+          "ipa": "/ˈkʌmbaɪn ðʌ ˈɛɡz ˈwɪð ðʌ ˈmɪlk ʌnd ˈbit ˈwɛl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈbaɪn/",
+  "ipa_accent": "en-US"
+}

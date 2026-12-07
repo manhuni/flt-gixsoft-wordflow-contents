@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cooperation",
+  "text": "cooperation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cooperation_1",
+      "pos": "noun",
+      "definition": "the act of working with other people or groups toward a shared aim",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cooperation_1",
+          "sentence": "The project was a success thanks to close cooperation between the two schools.",
+          "target": "cooperation",
+          "ipa": "/ðʌ ˈpɹɑdʒɛkt ˈwɑz ʌ ˈsʌksɛs ˈθæŋks ˈtu ˈkloʊz ˈkoʊɑpɝeɪʃʌn ˈbɪtwin ðʌ ˈtu ˈskulz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cooperation_2",
+          "sentence": "Close cooperation between the police and local people helped solve the crime.",
+          "target": "cooperation",
+          "ipa": "/ˈkloʊs ˈkoʊɑpɝeɪʃʌn ˈbɪtwin ðʌ ˈpʌlis ʌnd ˈloʊkʌl ˈpipʌl ˈhɛlpt ˈsɑlv ðʌ ˈkɹaɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊˌɑ.pəˈɹeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

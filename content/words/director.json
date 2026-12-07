@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_director",
+  "text": "director",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_director_1",
+      "pos": "noun",
+      "definition": "one of the people at the top of a company who control it and make its most important decisions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_director_1",
+          "sentence": "She's a director of a large software company.",
+          "target": "director",
+          "ipa": "/ˈʃiz ʌ ˈdɝɛktɝ ˈʌv ʌ ˈlɑɹdʒ ˈsɔftwɛɹ ˈkʌmpʌni/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_director_2",
+          "sentence": "The directors met to discuss the plan.",
+          "target": "director",
+          "ipa": "/ðʌ ˈdɝɛktɝz ˈmɛt ˈtu ˈdɪskʌs ðʌ ˈplæn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəˈɹɛk.tɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_characterize",
+  "text": "characterize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_characterize_1",
+      "pos": "noun",
+      "definition": "be the typical feature of something, so that it is different from other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_characterize_1",
+          "sentence": "The region is characterized by long, cold winters.",
+          "target": "characterize",
+          "ipa": "/ðʌ ˈɹidʒʌn ˈɪz ˈkɛɹʌktɝaɪzd ˈbaɪ ˈlɔŋ ˈkoʊld ˈwɪntɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_characterize_2",
+          "sentence": "Bright colors and simple shapes characterize her paintings.",
+          "target": "characterize",
+          "ipa": "/ˈbɹaɪt ˈkʌlɝz ʌnd ˈsɪmpʌl ˈʃeɪps ˈkɛɹʌktɝaɪz hɝ ˈpeɪntɪŋz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛɹ.ək.tə.ɹaɪz/",
+  "ipa_accent": "en-US"
+}

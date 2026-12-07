@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bottle",
+  "text": "bottle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bottle_1",
+      "pos": "noun",
+      "definition": "a glass or plastic container with a narrow neck that holds liquids",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bottle_1",
+          "sentence": "He filled the bottle with water.",
+          "target": "bottle",
+          "ipa": "/ˈhi ˈfɪld ðʌ ˈbɑtʌl ˈwɪð ˈwɔtɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bottle_2",
+          "sentence": "Put the empty bottles in the recycling bin.",
+          "target": "bottle",
+          "ipa": "/ˈpʊt ðʌ ˈɛmpti ˈbɑtʌlz ɪn ðʌ ˈɹisaɪkʌlɪŋ ˈbɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɑt.əl/",
+  "ipa_accent": "en-US"
+}

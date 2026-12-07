@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_diaper",
+  "text": "diaper",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_diaper_1",
+      "pos": "noun",
+      "definition": "a piece of soft cloth or thick paper that is put between a baby's legs and fastened around its body to catch and hold its waste",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_diaper_1",
+          "sentence": "I need to change the baby's diaper.",
+          "target": "diaper",
+          "ipa": "/ˈaɪ ˈnid ˈtu ˈtʃeɪndʒ ðʌ ˈbeɪbiz ˈdaɪpɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_diaper_2",
+          "sentence": "We ran out of diapers in the middle of the night.",
+          "target": "diaper",
+          "ipa": "/ˈwi ˈɹæn ˈaʊt ˈʌv ˈdaɪʌpɝz ɪn ðʌ ˈmɪdʌl ˈʌv ðʌ ˈnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdaɪ.pɚ/",
+  "ipa_accent": "en-US"
+}

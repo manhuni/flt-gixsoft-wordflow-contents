@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_belittle",
+  "text": "belittle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_belittle_1",
+      "pos": "noun",
+      "definition": "make someone or something seem less important or less good than they really are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_belittle_1",
+          "sentence": "He always belittles her ideas in meetings.",
+          "target": "belittle",
+          "ipa": "/ˈhi ˈɔlweɪz ˈbɪlɪtʌlz hɝ ˈaɪdiʌz ɪn ˈmitɪŋz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_belittle_2",
+          "sentence": "Don't belittle yourself; you did a great job.",
+          "target": "belittle",
+          "ipa": "/ˈdoʊnt ˈbɪlɪtʌl ˈjɝsɛlf ˈju ˈdɪd ʌ ˈɡɹeɪt ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈlɪt.əl/",
+  "ipa_accent": "en-US"
+}

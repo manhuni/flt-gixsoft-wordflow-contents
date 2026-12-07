@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_apply",
+  "text": "apply",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_apply_1",
+      "pos": "noun",
+      "definition": "make a formal, usually written, request for something such as a job, a place at a school, or a loan",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_apply_1",
+          "sentence": "She applied for the manager's job.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈʌplaɪd ˈfɔɹ ðʌ ˈmænɪdʒɝz ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_apply_2",
+          "sentence": "He is applying to three universities.",
+          "target": "apply",
+          "ipa": "/ˈhi ˈɪz ˈʌplaɪɪŋ ˈtu ˈθɹi ˈjunʌvɝsʌtiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈplaɪ/",
+  "ipa_accent": "en-US"
+}

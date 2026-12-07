@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_baby",
+  "text": "baby",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_baby_1",
+      "pos": "noun",
+      "definition": "a very young child, especially one that cannot yet walk or talk",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_baby_1",
+          "sentence": "The baby is sleeping upstairs.",
+          "target": "baby",
+          "ipa": "/ðʌ ˈbeɪbi ˈɪz ˈslipɪŋ ˈʌpstɛɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_baby_2",
+          "sentence": "She's going to have a baby in May.",
+          "target": "baby",
+          "ipa": "/ˈʃiz ˈɡoʊɪŋ ˈtu ˈhæv ʌ ˈbeɪbi ɪn ˈmeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪ.bi/",
+  "ipa_accent": "en-US"
+}

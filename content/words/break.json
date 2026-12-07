@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_break",
+  "text": "break",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_break_1",
+      "pos": "noun",
+      "definition": "a short time when you stop working or doing something, to rest or eat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_break_1",
+          "sentence": "Let's take a ten-minute break.",
+          "target": "break",
+          "ipa": "/ˈlɛts ˈteɪk ʌ ˈtɛnmʌnjut ˈbɹeɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_break_2",
+          "sentence": "We have a coffee break at eleven.",
+          "target": "break",
+          "ipa": "/ˈwi ˈhæv ʌ ˈkɑfi ˈbɹeɪk ˈæt ˈɪlɛvʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹeɪk/",
+  "ipa_accent": "en-US"
+}

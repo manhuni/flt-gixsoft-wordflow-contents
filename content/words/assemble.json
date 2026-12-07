@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assemble",
+  "text": "assemble",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assemble_1",
+      "pos": "noun",
+      "definition": "come together in one place as a group, or bring people together as a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assemble_1",
+          "sentence": "A crowd had assembled outside the station.",
+          "target": "assemble",
+          "ipa": "/ʌ ˈkɹaʊd ˈhæd ˈʌsɛmbʌld ˈaʊtsaɪd ðʌ ˈsteɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assemble_2",
+          "sentence": "The students assembled in the hall for the announcement.",
+          "target": "assemble",
+          "ipa": "/ðʌ ˈstudʌnts ˈʌsɛmbʌld ɪn ðʌ ˈhɔl ˈfɔɹ ðʌ ˈʌnaʊnsmʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsɛm.bəl/",
+  "ipa_accent": "en-US"
+}

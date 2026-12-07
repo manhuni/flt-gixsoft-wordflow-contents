@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_adverb",
+  "text": "adverb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_adverb_1",
+      "pos": "noun",
+      "definition": "a word that tells you more about a verb, an adjective, another adverb, or a whole sentence, such as **quickly**, **very**, or **often**",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_adverb_1",
+          "sentence": "Words such as quickly, very, and often are all adverbs.",
+          "target": "adverb",
+          "ipa": "/ˈwɝdz ˈsʌtʃ ˈæz ˈkwɪkli ˈvɛɹi ʌnd ˈɔfʌn ˈɑɹ ˈɔl ˈædvɝbz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_adverb_2",
+          "sentence": "Many adverbs end in -ly, but not all of them.",
+          "target": "adverb",
+          "ipa": "/ˈmɛni ˈædvɝbz ˈɛnd ɪn ˈlaɪ ˈbʌt ˈnɑt ˈɔl ˈʌv ˈðɛm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæd.vɝb/",
+  "ipa_accent": "en-US"
+}

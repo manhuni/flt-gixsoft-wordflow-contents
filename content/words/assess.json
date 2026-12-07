@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assess",
+  "text": "assess",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assess_1",
+      "pos": "noun",
+      "definition": "think carefully about something in order to make a judgment about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assess_1",
+          "sentence": "It's too early to assess the effects of the new law.",
+          "target": "assess",
+          "ipa": "/ˈɪts ˈtu ˈɝli ˈtu ˈʌsɛs ðʌ ˈɪfɛkts ˈʌv ðʌ ˈnu ˈlɔ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assess_2",
+          "sentence": "Doctors are still assessing her condition.",
+          "target": "assess",
+          "ipa": "/ˈdɑktɝz ˈɑɹ ˈstɪl ˈʌsɛsɪŋ hɝ ˈkʌndɪʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsɛs/",
+  "ipa_accent": "en-US"
+}

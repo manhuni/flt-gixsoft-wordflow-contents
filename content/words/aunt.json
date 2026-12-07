@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_aunt",
+  "text": "aunt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_aunt_1",
+      "pos": "noun",
+      "definition": "the sister of your mother or father, or the wife of your uncle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_aunt_1",
+          "sentence": "My aunt lives near the sea.",
+          "target": "aunt",
+          "ipa": "/ˈmaɪ ˈænt ˈlɪvz ˈnɪɹ ðʌ ˈsi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_aunt_2",
+          "sentence": "Aunt Mari is coming to stay for a week.",
+          "target": "Aunt",
+          "ipa": "/ˈænt ˈmɑɹi ˈɪz ˈkʌmɪŋ ˈtu ˈsteɪ ˈfɔɹ ʌ ˈwik/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ænt/",
+  "ipa_accent": "en-US"
+}

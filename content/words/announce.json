@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_announce",
+  "text": "announce",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_announce_1",
+      "pos": "noun",
+      "definition": "tell people something officially or publicly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_announce_1",
+          "sentence": "The school announced that it would close early on Friday.",
+          "target": "announce",
+          "ipa": "/ðʌ ˈskul ˈʌnaʊnst ˈðæt ˈɪt ˈwʊd ˈkloʊz ˈɝli ˈɑn ˈfɹaɪdi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_announce_2",
+          "sentence": "They announced their engagement last week.",
+          "target": "announce",
+          "ipa": "/ˈðeɪ ˈʌnaʊnst ˈðɛɹ ˈɛnɡeɪdʒmʌnt ˈlæst ˈwik/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈnaʊns/",
+  "ipa_accent": "en-US"
+}

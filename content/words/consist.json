@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_consist",
+  "text": "consist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_consist_1",
+      "pos": "noun",
+      "definition": "be formed from two or more parts or things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_consist_1",
+          "sentence": "The team consists of five players and a coach.",
+          "target": "consist",
+          "ipa": "/ðʌ ˈtim ˈkʌnsɪsts ˈʌv ˈfaɪv ˈpleɪɝz ʌnd ʌ ˈkoʊtʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_consist_2",
+          "sentence": "Breakfast consisted of bread, cheese, and tea.",
+          "target": "consist",
+          "ipa": "/ˈbɹɛkfʌst ˈkʌnsɪstʌd ˈʌv ˈbɹɛd ˈtʃiz ʌnd ˈti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈsɪst/",
+  "ipa_accent": "en-US"
+}

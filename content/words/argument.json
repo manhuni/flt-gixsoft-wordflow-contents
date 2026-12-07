@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_argument",
+  "text": "argument",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_argument_1",
+      "pos": "noun",
+      "definition": "a conversation in which people disagree, often angrily",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_argument_1",
+          "sentence": "I had an argument with my brother about money.",
+          "target": "argument",
+          "ipa": "/ˈaɪ ˈhæd ˈæn ˈɑɹɡjʌmʌnt ˈwɪð ˈmaɪ ˈbɹʌðɝ ˈʌbaʊt ˈmʌni/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_argument_2",
+          "sentence": "They got into an argument over who should pay.",
+          "target": "argument",
+          "ipa": "/ˈðeɪ ˈɡɑt ˈɪntu ˈæn ˈɑɹɡjʌmʌnt ˈoʊvɝ ˈhu ˈʃʊd ˈpeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑɹ.ɡjə.mənt/",
+  "ipa_accent": "en-US"
+}

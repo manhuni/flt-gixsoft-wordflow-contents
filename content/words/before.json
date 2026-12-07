@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_before",
+  "text": "before",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_before_1",
+      "pos": "noun",
+      "definition": "at an earlier time, or on an earlier occasion",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_before_1",
+          "sentence": "Have you been here before?",
+          "target": "before",
+          "ipa": "/ˈhæv ˈju ˈbɪn ˈhiɹ ˈbɪfɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_before_2",
+          "sentence": "I've never seen him before.",
+          "target": "before",
+          "ipa": "/ˈaɪv ˈnɛvɝ ˈsin ˈhɪm ˈbɪfɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈfɔɹ/",
+  "ipa_accent": "en-US"
+}

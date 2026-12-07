@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_determined",
+  "text": "determined",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_determined_1",
+      "pos": "noun",
+      "definition": "having decided firmly to do something or that something will happen, so that nothing will stop you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_determined_1",
+          "sentence": "She was determined to finish the race, even with a sore foot.",
+          "target": "determined",
+          "ipa": "/ˈʃi ˈwɑz ˈdɪtɝmʌnd ˈtu ˈfɪnɪʃ ðʌ ˈɹeɪs ˈivɪn ˈwɪð ʌ ˈsɔɹ ˈfʊt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_determined_2",
+          "sentence": "I'm determined not to make the same mistake again.",
+          "target": "determined",
+          "ipa": "/ˈaɪm ˈdɪtɝmʌnd ˈnɑt ˈtu ˈmeɪk ðʌ ˈseɪm ˈmɪsteɪk ˈʌɡɛn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈtɝ.mɪnd/",
+  "ipa_accent": "en-US"
+}

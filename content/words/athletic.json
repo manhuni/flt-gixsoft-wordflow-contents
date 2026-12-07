@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_athletic",
+  "text": "athletic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_athletic_1",
+      "pos": "noun",
+      "definition": "strong, healthy, and good at sports",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_athletic_1",
+          "sentence": "He's tall and athletic.",
+          "target": "athletic",
+          "ipa": "/ˈhiz ˈtɔl ʌnd ˈæθlɛtɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_athletic_2",
+          "sentence": "She has a slim, athletic build.",
+          "target": "athletic",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈslɪm ˈæθlɛtɪk ˈbɪld/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æθˈlɛ.tɪk/",
+  "ipa_accent": "en-US"
+}

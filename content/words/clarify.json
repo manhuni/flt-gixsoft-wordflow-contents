@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clarify",
+  "text": "clarify",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clarify_1",
+      "pos": "noun",
+      "definition": "make something easier to understand by explaining it more or giving more details",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clarify_1",
+          "sentence": "Could you clarify what you mean by that?",
+          "target": "clarify",
+          "ipa": "/ˈkʊd ˈju ˈklɛɹʌfaɪ ˈwʌt ˈju ˈmin ˈbaɪ ˈðæt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clarify_2",
+          "sentence": "The teacher clarified the rules before the game began.",
+          "target": "The",
+          "ipa": "/ðʌ ˈtitʃɝ ˈklɛɹʌfaɪd ðʌ ˈɹulz ˈbɪfɔɹ ðʌ ˈɡeɪm ˈbɪɡæn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklɛɹ.ə.faɪ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bread",
+  "text": "bread",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bread_1",
+      "pos": "noun",
+      "definition": "a common food made by mixing flour and water, often with other things, and baking it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bread_1",
+          "sentence": "Would you like some bread with your soup?",
+          "target": "bread",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ˈsʌm ˈbɹɛd ˈwɪð ˈjɔɹ ˈsup/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bread_2",
+          "sentence": "I bought a loaf of bread on my way home.",
+          "target": "bread",
+          "ipa": "/ˈaɪ ˈbɑt ʌ ˈloʊf ˈʌv ˈbɹɛd ˈɑn ˈmaɪ ˈweɪ ˈhoʊm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹɛd/",
+  "ipa_accent": "en-US"
+}

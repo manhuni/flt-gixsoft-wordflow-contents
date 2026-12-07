@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_combination",
+  "text": "combination",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_combination_1",
+      "pos": "noun",
+      "definition": "two or more different things, qualities, or people that are put or used together, or the act of putting them together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_combination_1",
+          "sentence": "The illness is caused by a combination of factors.",
+          "target": "combination",
+          "ipa": "/ðʌ ˈɪlnʌs ˈɪz ˈkɑzd ˈbaɪ ʌ ˈkɑmbʌneɪʃʌn ˈʌv ˈfæktɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_combination_2",
+          "sentence": "Red and white is a popular color combination.",
+          "target": "combination",
+          "ipa": "/ˈɹɛd ʌnd ˈwaɪt ˈɪz ʌ ˈpɑpjʌlɝ ˈkʌlɝ ˈkɑmbʌneɪʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkɑm.bəˈneɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

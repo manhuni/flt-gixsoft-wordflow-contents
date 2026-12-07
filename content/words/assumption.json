@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assumption",
+  "text": "assumption",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assumption_1",
+      "pos": "noun",
+      "definition": "something that you think is true although you have no proof of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assumption_1",
+          "sentence": "You're making a lot of assumptions about him.",
+          "target": "assumption",
+          "ipa": "/ˈjʊɹ ˈmeɪkɪŋ ʌ ˈlɑt ˈʌv ˈʌsʌmpʃʌnz ˈʌbaʊt ˈhɪm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assumption_2",
+          "sentence": "The plan is based on the assumption that prices will stay the same.",
+          "target": "assumption",
+          "ipa": "/ðʌ ˈplæn ˈɪz ˈbeɪst ˈɑn ðʌ ˈʌsʌmpʃʌn ˈðæt ˈpɹaɪsʌz ˈwɪl ˈsteɪ ðʌ ˈseɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsʌmp.ʃən/",
+  "ipa_accent": "en-US"
+}

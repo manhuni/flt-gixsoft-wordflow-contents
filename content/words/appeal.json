@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_appeal",
+  "text": "appeal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_appeal_1",
+      "pos": "noun",
+      "definition": "a serious public request for help, money, information, or a particular way of behaving",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_appeal_1",
+          "sentence": "The police made an appeal for anyone who saw the accident to call them.",
+          "target": "appeal",
+          "ipa": "/ðʌ ˈpʌlis ˈmeɪd ˈæn ˈʌpil ˈfɔɹ ˈɛniwʌn ˈhu ˈsɔ ðʌ ˈæksʌdʌnt ˈtu ˈkɔl ˈðɛm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_appeal_2",
+          "sentence": "The school launched an appeal to raise money for a new library.",
+          "target": "appeal",
+          "ipa": "/ðʌ ˈskul ˈlɔntʃt ˈæn ˈʌpil ˈtu ˈɹeɪz ˈmʌni ˈfɔɹ ʌ ˈnu ˈlaɪbɹɛɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpil/",
+  "ipa_accent": "en-US"
+}

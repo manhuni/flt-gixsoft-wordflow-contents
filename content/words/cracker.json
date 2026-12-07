@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cracker",
+  "text": "cracker",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cracker_1",
+      "pos": "noun",
+      "definition": "a thin, dry, hard food made from flour, often salty, that is eaten with cheese or soup",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cracker_1",
+          "sentence": "We had cheese and crackers before dinner.",
+          "target": "cracker",
+          "ipa": "/ˈwi ˈhæd ˈtʃiz ʌnd ˈkɹækɝz ˈbɪfɔɹ ˈdɪnɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cracker_2",
+          "sentence": "The baby was chewing on a cracker.",
+          "target": "cracker",
+          "ipa": "/ðʌ ˈbeɪbi ˈwɑz ˈtʃuɪŋ ˈɑn ʌ ˈkɹækɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹæk.ɚ/",
+  "ipa_accent": "en-US"
+}

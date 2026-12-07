@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dizzy",
+  "text": "dizzy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dizzy_1",
+      "pos": "noun",
+      "definition": "feeling as if everything is turning around you, so that you might fall",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dizzy_1",
+          "sentence": "I felt dizzy when I stood up too quickly.",
+          "target": "dizzy",
+          "ipa": "/ˈaɪ ˈfɛlt ˈdɪzi ˈwɛn ˈaɪ ˈstʊd ˈʌp ˈtu ˈkwɪkli/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dizzy_2",
+          "sentence": "The heat made her dizzy.",
+          "target": "dizzy",
+          "ipa": "/ðʌ ˈhit ˈmeɪd hɝ ˈdɪzi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪz.i/",
+  "ipa_accent": "en-US"
+}

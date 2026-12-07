@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_curl",
+  "text": "curl",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_curl_1",
+      "pos": "noun",
+      "definition": "form or make something into a curved or round shape, or take such a shape",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_curl_1",
+          "sentence": "She curled her hair for the party.",
+          "target": "curl",
+          "ipa": "/ˈʃi ˈkɝld hɝ ˈhɛɹ ˈfɔɹ ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_curl_2",
+          "sentence": "His hair curls when it gets wet.",
+          "target": "curl",
+          "ipa": "/ˈhɪz ˈhɛɹ ˈkɝlz ˈwɛn ˈɪt ˈɡɛts ˈwɛt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɝl/",
+  "ipa_accent": "en-US"
+}

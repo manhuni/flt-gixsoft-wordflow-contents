@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_behind",
+  "text": "behind",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_behind_1",
+      "pos": "noun",
+      "definition": "at or toward the back of someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_behind_1",
+          "sentence": "The garden is behind the house.",
+          "target": "behind",
+          "ipa": "/ðʌ ˈɡɑɹdʌn ˈɪz ˈbɪhaɪnd ðʌ ˈhaʊs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_behind_2",
+          "sentence": "She hid behind the door.",
+          "target": "behind",
+          "ipa": "/ˈʃi ˈhɪd ˈbɪhaɪnd ðʌ ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈhaɪnd/",
+  "ipa_accent": "en-US"
+}

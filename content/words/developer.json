@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_developer",
+  "text": "developer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_developer_1",
+      "pos": "noun",
+      "definition": "a person or a company that creates computer programs, games, or websites",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_developer_1",
+          "sentence": "She works as a software developer.",
+          "target": "developer",
+          "ipa": "/ˈʃi ˈwɝks ˈæz ʌ ˈsɔftwɛɹ ˈdɪvɛlʌpɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_developer_2",
+          "sentence": "The developers are fixing the problem with the app.",
+          "target": "developer",
+          "ipa": "/ðʌ ˈdɪvɛlʌpɝz ˈɑɹ ˈfɪksɪŋ ðʌ ˈpɹɑblʌm ˈwɪð ðʌ ˈæp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɛl.ə.pɚ/",
+  "ipa_accent": "en-US"
+}

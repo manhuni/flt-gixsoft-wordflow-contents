@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_casual",
+  "text": "casual",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_casual_1",
+      "pos": "noun",
+      "definition": "relaxed and informal, or seeming not to worry or care much",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_casual_1",
+          "sentence": "The restaurant has a friendly, casual atmosphere.",
+          "target": "casual",
+          "ipa": "/ðʌ ˈɹɛstɝɑnt ˈhæz ʌ ˈfɹɛndli ˈkæʒʌwʌl ˈætmʌsfɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_casual_2",
+          "sentence": "He tried to sound casual, but I could tell he was nervous.",
+          "target": "casual",
+          "ipa": "/ˈhi ˈtɹaɪd ˈtu ˈsaʊnd ˈkæʒʌwʌl ˈbʌt ˈaɪ ˈkʊd ˈtɛl ˈhi ˈwɑz ˈnɝvʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæʒ.u.əl/",
+  "ipa_accent": "en-US"
+}

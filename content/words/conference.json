@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_conference",
+  "text": "conference",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_conference_1",
+      "pos": "noun",
+      "definition": "a large formal meeting, often lasting a few days, where many people with the same kind of work or interest come to give and hear talks and to share ideas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_conference_1",
+          "sentence": "She is giving a talk at a medical conference next month.",
+          "target": "conference",
+          "ipa": "/ˈʃi ˈɪz ˈɡɪvɪŋ ʌ ˈtɔk ˈæt ʌ ˈmɛdʌkʌl ˈkɑnfɝʌns ˈnɛkst ˈmʌnθ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_conference_2",
+          "sentence": "Thousands of teachers attended the conference.",
+          "target": "conference",
+          "ipa": "/ˈθaʊzʌndz ˈʌv ˈtitʃɝz ˈʌtɛndʌd ðʌ ˈkɑnfɝʌns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.fɚ.əns/",
+  "ipa_accent": "en-US"
+}

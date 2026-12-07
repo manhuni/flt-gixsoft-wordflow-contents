@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_communicate",
+  "text": "communicate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_communicate_1",
+      "pos": "noun",
+      "definition": "share information, ideas, or feelings with someone by speaking, writing, or in other ways",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_communicate_1",
+          "sentence": "We mostly communicate by email.",
+          "target": "communicate",
+          "ipa": "/ˈwi ˈmoʊstli ˈkʌmjunʌkeɪt ˈbaɪ ˈimeɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_communicate_2",
+          "sentence": "It's hard to communicate with people when you don't speak their language.",
+          "target": "communicate",
+          "ipa": "/ˈɪts ˈhɑɹd ˈtu ˈkʌmjunʌkeɪt ˈwɪð ˈpipʌl ˈwɛn ˈju ˈdoʊnt ˈspik ˈðɛɹ ˈlæŋɡwʌdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmju.nɪˌkeɪt/",
+  "ipa_accent": "en-US"
+}

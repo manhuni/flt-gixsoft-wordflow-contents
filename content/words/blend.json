@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blend",
+  "text": "blend",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blend_1",
+      "pos": "noun",
+      "definition": "mix two or more substances together, or become mixed, until they are smooth or the same all through",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blend_1",
+          "sentence": "Blend the butter and sugar until smooth.",
+          "target": "Blend",
+          "ipa": "/ˈblɛnd ðʌ ˈbʌtɝ ʌnd ˈʃʊɡɝ ˈʌntɪl ˈsmuð/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blend_2",
+          "sentence": "Blend the soup in a machine until there are no lumps.",
+          "target": "Blend",
+          "ipa": "/ˈblɛnd ðʌ ˈsup ɪn ʌ ˈmʌʃin ˈʌntɪl ˈðɛɹ ˈɑɹ ˈnoʊ ˈlʌmps/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blɛnd/",
+  "ipa_accent": "en-US"
+}

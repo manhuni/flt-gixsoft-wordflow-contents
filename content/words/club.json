@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_club",
+  "text": "club",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_club_1",
+      "pos": "noun",
+      "definition": "a group of people who meet regularly to do an activity they all enjoy, or the organization that they belong to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_club_1",
+          "sentence": "She joined a book club last year.",
+          "target": "club",
+          "ipa": "/ˈʃi ˈdʒɔɪnd ʌ ˈbʊk ˈklʌb ˈlæst ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_club_2",
+          "sentence": "The chess club meets every Thursday after school.",
+          "target": "club",
+          "ipa": "/ðʌ ˈtʃɛs ˈklʌb ˈmits ˈɛvɝi ˈθɝzdeɪ ˈæftɝ ˈskul/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klʌb/",
+  "ipa_accent": "en-US"
+}

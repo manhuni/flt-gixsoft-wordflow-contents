@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_context",
+  "text": "context",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_context_1",
+      "pos": "noun",
+      "definition": "the situation or events around something, which help you to understand it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_context_1",
+          "sentence": "You need to see these events in their historical context.",
+          "target": "context",
+          "ipa": "/ˈju ˈnid ˈtu ˈsi ˈðiz ˈɪvɛnts ɪn ˈðɛɹ ˈhɪstɔɹɪkʌl ˈkɑntɛkst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_context_2",
+          "sentence": "In this context, the decision makes sense.",
+          "target": "context",
+          "ipa": "/ɪn ˈðɪs ˈkɑntɛkst ðʌ ˈdɪsɪʒʌn ˈmeɪks ˈsɛns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.tɛkst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_alphabetize",
+  "text": "alphabetize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_alphabetize_1",
+      "pos": "noun",
+      "definition": "put a list of words or names in the order of the letters of the alphabet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_alphabetize_1",
+          "sentence": "Please alphabetize the names on the list.",
+          "target": "alphabetize",
+          "ipa": "/ˈpliz ˈælfʌbʌtaɪz ðʌ ˈneɪmz ˈɑn ðʌ ˈlɪst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_alphabetize_2",
+          "sentence": "The books are alphabetized by the writer's last name.",
+          "target": "alphabetize",
+          "ipa": "/ðʌ ˈbʊks ˈɑɹ ˈælfʌbʌtaɪzd ˈbaɪ ðʌ ˈɹaɪtɝz ˈlæst ˈneɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæl.fə.bə.taɪz/",
+  "ipa_accent": "en-US"
+}

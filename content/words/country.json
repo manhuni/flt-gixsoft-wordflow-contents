@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_country",
+  "text": "country",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_country_1",
+      "pos": "noun",
+      "definition": "an area of land that has its own government and borders",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_country_1",
+          "sentence": "How many countries have you visited?",
+          "target": "How",
+          "ipa": "/ˈhaʊ ˈmɛni ˈkʌntɹiz ˈhæv ˈju ˈvɪzʌtʌd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_country_2",
+          "sentence": "She has lived in three different countries.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈhæz ˈlaɪvd ɪn ˈθɹi ˈdɪfɝʌnt ˈkʌntɹiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌn.tɹi/",
+  "ipa_accent": "en-US"
+}

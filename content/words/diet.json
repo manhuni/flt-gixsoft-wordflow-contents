@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_diet",
+  "text": "diet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_diet_1",
+      "pos": "noun",
+      "definition": "the kinds of food that a person or animal usually eats",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_diet_1",
+          "sentence": "A healthy diet includes plenty of fruit and vegetables.",
+          "target": "diet",
+          "ipa": "/ʌ ˈhɛlθi ˈdaɪʌt ˈɪnkludz ˈplɛnti ˈʌv ˈfɹut ʌnd ˈvɛdʒtʌbʌlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_diet_2",
+          "sentence": "These birds live on a diet of seeds and insects.",
+          "target": "diet",
+          "ipa": "/ˈðiz ˈbɝdz ˈlaɪv ˈɑn ʌ ˈdaɪʌt ˈʌv ˈsidz ʌnd ˈɪnsɛkts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdaɪ.ət/",
+  "ipa_accent": "en-US"
+}

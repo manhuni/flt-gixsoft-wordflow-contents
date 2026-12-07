@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_defense",
+  "text": "defense",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_defense_1",
+      "pos": "noun",
+      "definition": "protecting someone or something against attack or harm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_defense_1",
+          "sentence": "The walls were built for the defense of the city.",
+          "target": "defense",
+          "ipa": "/ðʌ ˈwɔlz wɝ ˈbɪlt ˈfɔɹ ðʌ ˈdɪfɛns ˈʌv ðʌ ˈsɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_defense_2",
+          "sentence": "She took classes in self-defense.",
+          "target": "defense",
+          "ipa": "/ˈʃi ˈtʊk ˈklæsʌz ɪn ˈsɛlfdʌnis/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈfɛns/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_apple",
+  "text": "apple",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_apple_1",
+      "pos": "noun",
+      "definition": "a round fruit with red, green, or yellow skin and a firm, white inside",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_apple_1",
+          "sentence": "She ate an apple for lunch.",
+          "target": "apple",
+          "ipa": "/ˈʃi ˈeɪt ˈæn ˈæpʌl ˈfɔɹ ˈlʌntʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_apple_2",
+          "sentence": "These apples are sweet, but those green ones are sour.",
+          "target": "apple",
+          "ipa": "/ˈðiz ˈæpʌlz ˈɑɹ ˈswit ˈbʌt ˈðoʊz ˈɡɹin ˈwʌnz ˈɑɹ ˈsaʊɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæ.pəl/",
+  "ipa_accent": "en-US"
+}

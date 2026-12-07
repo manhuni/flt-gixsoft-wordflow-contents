@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_advance",
+  "text": "advance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_advance_1",
+      "pos": "noun",
+      "definition": "a change or a discovery that brings progress, especially in science or technology",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_advance_1",
+          "sentence": "There have been great advances in medicine in recent years.",
+          "target": "advance",
+          "ipa": "/ˈðɛɹ ˈhæv ˈbɪn ˈɡɹeɪt ˈʌdvænsʌz ɪn ˈmɛdʌsʌn ɪn ˈɹisʌnt ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_advance_2",
+          "sentence": "This new battery is a major advance.",
+          "target": "advance",
+          "ipa": "/ˈðɪs ˈnu ˈbætɝi ˈɪz ʌ ˈmeɪdʒɝ ˈʌdvæns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ədˈvæns/",
+  "ipa_accent": "en-US"
+}

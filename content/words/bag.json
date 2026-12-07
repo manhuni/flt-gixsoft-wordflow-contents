@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bag",
+  "text": "bag",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bag_1",
+      "pos": "noun",
+      "definition": "a container with an opening at the top, usually soft, that you carry or keep things in",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bag_1",
+          "sentence": "She put the groceries in a plastic bag.",
+          "target": "bag",
+          "ipa": "/ˈʃi ˈpʊt ðʌ ˈɡɹoʊsɝiz ɪn ʌ ˈplæstɪk ˈbæɡ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bag_2",
+          "sentence": "Can I have a bag, please?",
+          "target": "bag",
+          "ipa": "/ˈkæn ˈaɪ ˈhæv ʌ ˈbæɡ ˈpliz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bæɡ/",
+  "ipa_accent": "en-US"
+}

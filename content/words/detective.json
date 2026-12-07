@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_detective",
+  "text": "detective",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_detective_1",
+      "pos": "noun",
+      "definition": "a person, especially a police officer, whose job is to find out who committed a crime",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_detective_1",
+          "sentence": "Detectives are still looking for the missing painting.",
+          "target": "Detectives",
+          "ipa": "/ˈdɪtɛktɪvz ˈɑɹ ˈstɪl ˈlʊkɪŋ ˈfɔɹ ðʌ ˈmɪsɪŋ ˈpeɪntɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_detective_2",
+          "sentence": "A detective came to ask us some questions about the break-in.",
+          "target": "detective",
+          "ipa": "/ʌ ˈdɪtɛktɪv ˈkeɪm ˈtu ˈæsk ˈʌs ˈsʌm ˈkwɛstʃʌnz ˈʌbaʊt ðʌ ˈbɹeɪkɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈtɛk.tɪv/",
+  "ipa_accent": "en-US"
+}

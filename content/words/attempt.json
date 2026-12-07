@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attempt",
+  "text": "attempt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attempt_1",
+      "pos": "noun",
+      "definition": "an act of trying to do something, especially something difficult",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attempt_1",
+          "sentence": "This is my third attempt to pass the driving test.",
+          "target": "attempt",
+          "ipa": "/ˈðɪs ˈɪz ˈmaɪ ˈθɝd ˈʌtɛmpt ˈtu ˈpæs ðʌ ˈdɹaɪvɪŋ ˈtɛst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attempt_2",
+          "sentence": "She made no attempt to hide her anger.",
+          "target": "attempt",
+          "ipa": "/ˈʃi ˈmeɪd ˈnoʊ ˈʌtɛmpt ˈtu ˈhaɪd hɝ ˈæŋɡɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtɛmpt/",
+  "ipa_accent": "en-US"
+}

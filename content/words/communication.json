@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_communication",
+  "text": "communication",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_communication_1",
+      "pos": "noun",
+      "definition": "the activity of sharing information, ideas, or feelings with other people by speaking, writing, or other signs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_communication_1",
+          "sentence": "Good communication between parents and teachers helps children learn.",
+          "target": "communication",
+          "ipa": "/ˈɡʊd ˈkʌmjunʌkeɪʃʌn ˈbɪtwin ˈpɛɹʌnts ʌnd ˈtitʃɝz ˈhɛlps ˈtʃɪldɹʌn ˈlɝn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_communication_2",
+          "sentence": "There was a lack of communication between the two departments.",
+          "target": "communication",
+          "ipa": "/ˈðɛɹ ˈwɑz ʌ ˈlæk ˈʌv ˈkʌmjunʌkeɪʃʌn ˈbɪtwin ðʌ ˈtu ˈdɪpɑɹtmʌnts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˌmju.nɪˈkeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

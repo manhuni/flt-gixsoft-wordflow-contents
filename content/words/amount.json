@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_amount",
+  "text": "amount",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_amount_1",
+      "pos": "noun",
+      "definition": "how much there is of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_amount_1",
+          "sentence": "Add a small amount of salt.",
+          "target": "amount",
+          "ipa": "/ˈæd ʌ ˈsmɔl ˈʌmaʊnt ˈʌv ˈsɔlt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_amount_2",
+          "sentence": "We spent a large amount of time on the project.",
+          "target": "amount",
+          "ipa": "/ˈwi ˈspɛnt ʌ ˈlɑɹdʒ ˈʌmaʊnt ˈʌv ˈtaɪm ˈɑn ðʌ ˈpɹɑdʒɛkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈmaʊnt/",
+  "ipa_accent": "en-US"
+}

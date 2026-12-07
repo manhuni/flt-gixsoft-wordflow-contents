@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attend",
+  "text": "attend",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attend_1",
+      "pos": "noun",
+      "definition": "go to an event such as a meeting, a class, or a wedding",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attend_1",
+          "sentence": "More than a hundred people attended the meeting.",
+          "target": "attend",
+          "ipa": "/ˈmɔɹ ˈðæn ʌ ˈhʌndɹʌd ˈpipʌl ˈʌtɛndʌd ðʌ ˈmitɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attend_2",
+          "sentence": "She couldn't attend the wedding because she was sick.",
+          "target": "attend",
+          "ipa": "/ˈʃi ˈkʊdʌnt ˈʌtɛnd ðʌ ˈwɛdɪŋ ˈbɪkɔz ˈʃi ˈwɑz ˈsɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtɛnd/",
+  "ipa_accent": "en-US"
+}

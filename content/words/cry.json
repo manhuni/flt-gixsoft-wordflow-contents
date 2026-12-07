@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cry",
+  "text": "cry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cry_1",
+      "pos": "noun",
+      "definition": "a loud sound that you make with your voice because you are hurt, afraid, or excited",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cry_1",
+          "sentence": "She gave a cry of pain.",
+          "target": "cry",
+          "ipa": "/ˈʃi ˈɡeɪv ʌ ˈkɹaɪ ˈʌv ˈpeɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cry_2",
+          "sentence": "We heard cries for help from the river.",
+          "target": "We",
+          "ipa": "/ˈwi ˈhɝd ˈkɹaɪz ˈfɔɹ ˈhɛlp ˈfɹʌm ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹaɪ/",
+  "ipa_accent": "en-US"
+}

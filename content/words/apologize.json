@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_apologize",
+  "text": "apologize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_apologize_1",
+      "pos": "noun",
+      "definition": "say that you are sorry about something, especially something wrong that you have done or something that has caused a problem",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_apologize_1",
+          "sentence": "He apologized for being late.",
+          "target": "apologize",
+          "ipa": "/ˈhi ˈʌpɑlʌdʒaɪzd ˈfɔɹ ˈbiɪŋ ˈleɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_apologize_2",
+          "sentence": "She apologized to her sister for forgetting the birthday.",
+          "target": "apologize",
+          "ipa": "/ˈʃi ˈʌpɑlʌdʒaɪzd ˈtu hɝ ˈsɪstɝ ˈfɔɹ ˈfɝɡɛtɪŋ ðʌ ˈbɝθdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɑ.lə.dʒaɪz/",
+  "ipa_accent": "en-US"
+}

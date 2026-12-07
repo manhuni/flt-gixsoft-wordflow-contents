@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_april",
+  "text": "April",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_april_1",
+      "pos": "noun",
+      "definition": "the fourth month of the year",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_april_1",
+          "sentence": "Her birthday is in April.",
+          "target": "April",
+          "ipa": "/hɝ ˈbɝθdeɪ ˈɪz ɪn ˈeɪpɹʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_april_2",
+          "sentence": "We're going to visit them next April.",
+          "target": "April",
+          "ipa": "/ˈwiɹ ˈɡoʊɪŋ ˈtu ˈvɪzʌt ˈðɛm ˈnɛkst ˈeɪpɹʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪ.pɹəl/",
+  "ipa_accent": "en-US"
+}

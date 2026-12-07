@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_developing",
+  "text": "developing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_developing_1",
+      "pos": "noun",
+      "definition": "poorer and with less industry than richer countries, but growing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_developing_1",
+          "sentence": "Many developing countries depend on farming.",
+          "target": "developing",
+          "ipa": "/ˈmɛni ˈdɪvɛlʌpɪŋ ˈkʌntɹiz ˈdɪpɛnd ˈɑn ˈfɑɹmɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_developing_2",
+          "sentence": "The program sends teachers to the developing world.",
+          "target": "developing",
+          "ipa": "/ðʌ ˈpɹoʊɡɹæm ˈsɛndz ˈtitʃɝz ˈtu ðʌ ˈdɪvɛlʌpɪŋ ˈwɝld/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɛl.ə.pɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_distracted",
+  "text": "distracted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_distracted_1",
+      "pos": "noun",
+      "definition": "not able to give your full attention to something, because something else has taken it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_distracted_1",
+          "sentence": "She seemed distracted during the meeting.",
+          "target": "distracted",
+          "ipa": "/ˈʃi ˈsimd ˈdɪstɹæktʌd ˈdʊɹɪŋ ðʌ ˈmitɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_distracted_2",
+          "sentence": "Sorry, I'm a bit distracted today.",
+          "target": "distracted",
+          "ipa": "/ˈsɑɹi ˈaɪm ʌ ˈbɪt ˈdɪstɹæktʌd ˈtʌdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈstɹæk.tɪd/",
+  "ipa_accent": "en-US"
+}

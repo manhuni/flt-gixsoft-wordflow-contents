@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_consider",
+  "text": "consider",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_consider_1",
+      "pos": "noun",
+      "definition": "think carefully about something, especially before you make a decision",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_consider_1",
+          "sentence": "Please consider my offer.",
+          "target": "consider",
+          "ipa": "/ˈpliz ˈkʌnsɪdɝ ˈmaɪ ˈɔfɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_consider_2",
+          "sentence": "We're considering moving to a smaller house.",
+          "target": "consider",
+          "ipa": "/ˈwiɹ ˈkʌnsɪdɝɪŋ ˈmuvɪŋ ˈtu ʌ ˈsmɔlɝ ˈhaʊs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈsɪ.dɚ/",
+  "ipa_accent": "en-US"
+}

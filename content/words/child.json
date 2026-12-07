@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_child",
+  "text": "child",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_child_1",
+      "pos": "noun",
+      "definition": "a young person who is not yet an adult; a boy or girl",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_child_1",
+          "sentence": "A child of that age needs plenty of sleep.",
+          "target": "child",
+          "ipa": "/ʌ ˈtʃaɪld ˈʌv ˈðæt ˈeɪdʒ ˈnidz ˈplɛnti ˈʌv ˈslip/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_child_2",
+          "sentence": "The park was full of children playing.",
+          "target": "child",
+          "ipa": "/ðʌ ˈpɑɹk ˈwɑz ˈfʊl ˈʌv ˈtʃɪldɹʌn ˈpleɪɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃaɪld/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_connection",
+  "text": "connection",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_connection_1",
+      "pos": "noun",
+      "definition": "a relation between two things, people, or events, so that one is affected by or linked with the other",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_connection_1",
+          "sentence": "Police think there may be a connection between the two crimes.",
+          "target": "connection",
+          "ipa": "/ˈpʌlis ˈθɪŋk ˈðɛɹ ˈmeɪ ˈbi ʌ ˈkʌnɛkʃʌn ˈbɪtwin ðʌ ˈtu ˈkɹaɪmz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_connection_2",
+          "sentence": "There's a clear connection between diet and health.",
+          "target": "connection",
+          "ipa": "/ˈðɛɹz ʌ ˈklɪɹ ˈkʌnɛkʃʌn ˈbɪtwin ˈdaɪʌt ʌnd ˈhɛlθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈnɛk.ʃən/",
+  "ipa_accent": "en-US"
+}

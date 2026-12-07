@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dancer",
+  "text": "dancer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dancer_1",
+      "pos": "noun",
+      "definition": "a person who is dancing, or who likes to dance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dancer_1",
+          "sentence": "He's a really good dancer.",
+          "target": "dancer",
+          "ipa": "/ˈhiz ʌ ˈɹɪli ˈɡʊd ˈdænsɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dancer_2",
+          "sentence": "I'm not much of a dancer, but I'll try.",
+          "target": "dancer",
+          "ipa": "/ˈaɪm ˈnɑt ˈmʌtʃ ˈʌv ʌ ˈdænsɝ ˈbʌt ˈaɪl ˈtɹaɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdæn.sɚ/",
+  "ipa_accent": "en-US"
+}

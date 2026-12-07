@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bathe",
+  "text": "bathe",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bathe_1",
+      "pos": "noun",
+      "definition": "wash yourself or someone else in a bath",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bathe_1",
+          "sentence": "She bathes the baby every evening.",
+          "target": "bathe",
+          "ipa": "/ˈʃi ˈbeɪðz ðʌ ˈbeɪbi ˈɛvɝi ˈivnɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bathe_2",
+          "sentence": "I usually bathe before I go to bed.",
+          "target": "bathe",
+          "ipa": "/ˈaɪ ˈjuʒʌwʌli ˈbeɪð ˈbɪfɔɹ ˈaɪ ˈɡoʊ ˈtu ˈbɛd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/beɪð/",
+  "ipa_accent": "en-US"
+}

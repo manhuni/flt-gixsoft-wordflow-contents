@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_annoy",
+  "text": "annoy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_annoy_1",
+      "pos": "noun",
+      "definition": "make someone feel a little angry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_annoy_1",
+          "sentence": "His loud music annoyed the neighbors.",
+          "target": "annoy",
+          "ipa": "/ˈhɪz ˈlaʊd ˈmjuzɪk ˈʌnɔɪd ðʌ ˈneɪbɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_annoy_2",
+          "sentence": "Stop annoying your sister!",
+          "target": "annoy",
+          "ipa": "/ˈstɑp ˈʌnɔɪɪŋ ˈjɔɹ ˈsɪstɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈnɔɪ/",
+  "ipa_accent": "en-US"
+}

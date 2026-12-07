@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_body",
+  "text": "body",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_body_1",
+      "pos": "noun",
+      "definition": "the whole physical form of a person or an animal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_body_1",
+          "sentence": "Regular exercise is good for your body and your mind.",
+          "target": "body",
+          "ipa": "/ˈɹɛɡjʌlɝ ˈɛksɝsaɪz ˈɪz ˈɡʊd ˈfɔɹ ˈjɔɹ ˈbɑdi ʌnd ˈjɔɹ ˈmaɪnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_body_2",
+          "sentence": "Learn the names of the parts of the body.",
+          "target": "body",
+          "ipa": "/ˈlɝn ðʌ ˈneɪmz ˈʌv ðʌ ˈpɑɹts ˈʌv ðʌ ˈbɑdi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɑ.di/",
+  "ipa_accent": "en-US"
+}

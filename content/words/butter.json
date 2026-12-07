@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_butter",
+  "text": "butter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_butter_1",
+      "pos": "noun",
+      "definition": "a soft yellow food made from cream, which people spread on bread or use in cooking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_butter_1",
+          "sentence": "Could you pass the butter, please?",
+          "target": "butter",
+          "ipa": "/ˈkʊd ˈju ˈpæs ðʌ ˈbʌtɝ ˈpliz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_butter_2",
+          "sentence": "Spread a little butter on the toast.",
+          "target": "butter",
+          "ipa": "/ˈspɹɛd ʌ ˈlɪtʌl ˈbʌtɝ ˈɑn ðʌ ˈtoʊst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʌt.ɚ/",
+  "ipa_accent": "en-US"
+}

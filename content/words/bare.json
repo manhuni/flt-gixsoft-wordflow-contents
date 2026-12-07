@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bare",
+  "text": "bare",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bare_1",
+      "pos": "noun",
+      "definition": "not covered by clothes, shoes, or anything else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bare_1",
+          "sentence": "The children ran across the beach in bare feet.",
+          "target": "bare",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈɹæn ˈʌkɹɔs ðʌ ˈbitʃ ɪn ˈbɛɹ ˈfit/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bare_2",
+          "sentence": "Don't sit on the bare ground; use a blanket.",
+          "target": "bare",
+          "ipa": "/ˈdoʊnt ˈsɪt ˈɑn ðʌ ˈbɛɹ ˈɡɹaʊnd ˈjus ʌ ˈblæŋkʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛɹ/",
+  "ipa_accent": "en-US"
+}

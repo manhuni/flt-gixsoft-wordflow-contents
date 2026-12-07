@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bathroom",
+  "text": "bathroom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bathroom_1",
+      "pos": "noun",
+      "definition": "a room with a toilet, a sink, and usually a bath or a shower",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bathroom_1",
+          "sentence": "Our apartment has two bathrooms.",
+          "target": "bathroom",
+          "ipa": "/ˈaʊɝ ˈʌpɑɹtmʌnt ˈhæz ˈtu ˈbæθɹumz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bathroom_2",
+          "sentence": "She's in the bathroom brushing her teeth.",
+          "target": "bathroom",
+          "ipa": "/ˈʃiz ɪn ðʌ ˈbæθɹum ˈbɹʌʃɪŋ hɝ ˈtiθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæθ.ɹum/",
+  "ipa_accent": "en-US"
+}

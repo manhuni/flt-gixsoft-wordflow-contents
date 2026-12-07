@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cope",
+  "text": "cope",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cope_1",
+      "pos": "noun",
+      "definition": "deal successfully with a difficult situation or problem",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cope_1",
+          "sentence": "She's finding it hard to cope since her husband died.",
+          "target": "cope",
+          "ipa": "/ˈʃiz ˈfaɪndɪŋ ˈɪt ˈhɑɹd ˈtu ˈkoʊp ˈsɪns hɝ ˈhʌzbʌnd ˈdaɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cope_2",
+          "sentence": "How do you cope with so much work?",
+          "target": "cope",
+          "ipa": "/ˈhaʊ ˈdu ˈju ˈkoʊp ˈwɪð ˈsoʊ ˈmʌtʃ ˈwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊp/",
+  "ipa_accent": "en-US"
+}

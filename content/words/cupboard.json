@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cupboard",
+  "text": "cupboard",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cupboard_1",
+      "pos": "noun",
+      "definition": "a piece of furniture, or a small space in a wall, with a door and usually shelves, where you keep dishes, food, or other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cupboard_1",
+          "sentence": "The cups are in the cupboard above the sink.",
+          "target": "cupboard",
+          "ipa": "/ðʌ ˈkʌps ˈɑɹ ɪn ðʌ ˈkʌbɝd ˈʌbʌv ðʌ ˈsɪŋk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cupboard_2",
+          "sentence": "She opened the kitchen cupboard and took out a can of soup.",
+          "target": "cupboard",
+          "ipa": "/ˈʃi ˈoʊpʌnd ðʌ ˈkɪtʃʌn ˈkʌbɝd ʌnd ˈtʊk ˈaʊt ʌ ˈkæn ˈʌv ˈsup/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌb.ɚd/",
+  "ipa_accent": "en-US"
+}

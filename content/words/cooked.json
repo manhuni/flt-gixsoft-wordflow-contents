@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cooked",
+  "text": "cooked",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cooked_1",
+      "pos": "noun",
+      "definition": "heated so that it is ready to eat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cooked_1",
+          "sentence": "Add the cooked rice to the pan.",
+          "target": "cooked",
+          "ipa": "/ˈæd ðʌ ˈkʊkt ˈɹaɪs ˈtu ðʌ ˈpæn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cooked_2",
+          "sentence": "Is the chicken cooked all the way through?",
+          "target": "cooked",
+          "ipa": "/ˈɪz ðʌ ˈtʃɪkʌn ˈkʊkt ˈɔl ðʌ ˈweɪ ˈθɹu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʊkt/",
+  "ipa_accent": "en-US"
+}

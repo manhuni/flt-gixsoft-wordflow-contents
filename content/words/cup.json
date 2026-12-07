@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cup",
+  "text": "cup",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cup_1",
+      "pos": "noun",
+      "definition": "a small round container, usually with a handle, used for drinking, especially hot drinks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cup_1",
+          "sentence": "Can I have a clean cup?",
+          "target": "cup",
+          "ipa": "/ˈkæn ˈaɪ ˈhæv ʌ ˈklin ˈkʌp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cup_2",
+          "sentence": "She put the cups and plates on the table.",
+          "target": "cup",
+          "ipa": "/ˈʃi ˈpʊt ðʌ ˈkʌps ʌnd ˈpleɪts ˈɑn ðʌ ˈteɪbʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʌp/",
+  "ipa_accent": "en-US"
+}

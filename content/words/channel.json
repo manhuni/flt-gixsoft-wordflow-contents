@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_channel",
+  "text": "channel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_channel_1",
+      "pos": "noun",
+      "definition": "a television station, or the number you choose to watch it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_channel_1",
+          "sentence": "What's on the other channel?",
+          "target": "channel",
+          "ipa": "/ˈwʌts ˈɑn ðʌ ˈʌðɝ ˈtʃænʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_channel_2",
+          "sentence": "He kept changing channels and never watched anything.",
+          "target": "channel",
+          "ipa": "/ˈhi ˈkɛpt ˈtʃeɪndʒɪŋ ˈtʃænʌlz ʌnd ˈnɛvɝ ˈwɑtʃt ˈɛniθɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃænəl/",
+  "ipa_accent": "en-US"
+}

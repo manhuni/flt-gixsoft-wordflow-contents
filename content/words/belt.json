@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_belt",
+  "text": "belt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_belt_1",
+      "pos": "noun",
+      "definition": "a band of leather or cloth that you wear around your waist",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_belt_1",
+          "sentence": "He wore a brown leather belt.",
+          "target": "belt",
+          "ipa": "/ˈhi ˈwɔɹ ʌ ˈbɹaʊn ˈlɛðɝ ˈbɛlt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_belt_2",
+          "sentence": "These pants are too big without a belt.",
+          "target": "belt",
+          "ipa": "/ˈðiz ˈpænts ˈɑɹ ˈtu ˈbɪɡ ˈwɪθaʊt ʌ ˈbɛlt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛlt/",
+  "ipa_accent": "en-US"
+}

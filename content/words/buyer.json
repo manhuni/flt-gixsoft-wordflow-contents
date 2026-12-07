@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_buyer",
+  "text": "buyer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_buyer_1",
+      "pos": "noun",
+      "definition": "a person who pays money to get something, for example a house, a car, or a business",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_buyer_1",
+          "sentence": "We finally found a buyer for our old car.",
+          "target": "buyer",
+          "ipa": "/ˈwi ˈfaɪnʌli ˈfaʊnd ʌ ˈbaɪɝ ˈfɔɹ ˈaʊɝ ˈoʊld ˈkɑɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_buyer_2",
+          "sentence": "The buyer and the seller agreed on a price.",
+          "target": "buyer",
+          "ipa": "/ðʌ ˈbaɪɝ ʌnd ðʌ ˈsɛlɝ ˈʌɡɹid ˈɑn ʌ ˈpɹaɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbaɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

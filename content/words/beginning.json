@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beginning",
+  "text": "beginning",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beginning_1",
+      "pos": "noun",
+      "definition": "the first part of something, or the time when it starts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beginning_1",
+          "sentence": "We missed the beginning of the film.",
+          "target": "beginning",
+          "ipa": "/ˈwi ˈmɪst ðʌ ˈbɪɡɪnɪŋ ˈʌv ðʌ ˈfɪlm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beginning_2",
+          "sentence": "I'll be away at the beginning of May.",
+          "target": "beginning",
+          "ipa": "/ˈaɪl ˈbi ˈʌweɪ ˈæt ðʌ ˈbɪɡɪnɪŋ ˈʌv ˈmeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈɡɪ.nɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_database",
+  "text": "database",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_database_1",
+      "pos": "noun",
+      "definition": "a large amount of information stored in a computer in an organized way, so that it can be searched and used easily",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_database_1",
+          "sentence": "All our customers' details are kept in a database.",
+          "target": "database",
+          "ipa": "/ˈɔl ˈaʊɝ ˈkʌstʌmɝz ˈdɪteɪlz ˈɑɹ ˈkɛpt ɪn ʌ ˈdeɪtʌbeɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_database_2",
+          "sentence": "You can search the database by name or by date.",
+          "target": "database",
+          "ipa": "/ˈju ˈkæn ˈsɝtʃ ðʌ ˈdeɪtʌbeɪs ˈbaɪ ˈneɪm ˈɔɹ ˈbaɪ ˈdeɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdeɪ.təˌbeɪs/",
+  "ipa_accent": "en-US"
+}

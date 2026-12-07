@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_column",
+  "text": "column",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_column_1",
+      "pos": "noun",
+      "definition": "a line of words or numbers that goes from the top of a page or table to the bottom",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_column_1",
+          "sentence": "Add up the numbers in the second column.",
+          "target": "column",
+          "ipa": "/ˈæd ˈʌp ðʌ ˈnʌmbɝz ɪn ðʌ ˈsɛkʌnd ˈkɑlʌm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_column_2",
+          "sentence": "The newspaper page is divided into four columns.",
+          "target": "column",
+          "ipa": "/ðʌ ˈnuzpeɪpɝ ˈpeɪdʒ ˈɪz ˈdɪvaɪdʌd ˈɪntu ˈfɔɹ ˈkɑlʌmz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑ.ləm/",
+  "ipa_accent": "en-US"
+}

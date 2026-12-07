@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_busy",
+  "text": "busy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_busy_1",
+      "pos": "noun",
+      "definition": "having a lot of things to do, or working on something now",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_busy_1",
+          "sentence": "I'm too busy to talk right now.",
+          "target": "busy",
+          "ipa": "/ˈaɪm ˈtu ˈbɪzi ˈtu ˈtɔk ˈɹaɪt ˈnaʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_busy_2",
+          "sentence": "She's busy with her homework.",
+          "target": "busy",
+          "ipa": "/ˈʃiz ˈbɪzi ˈwɪð hɝ ˈhoʊmwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɪz.i/",
+  "ipa_accent": "en-US"
+}

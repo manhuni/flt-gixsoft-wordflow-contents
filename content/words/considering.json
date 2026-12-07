@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_considering",
+  "text": "considering",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_considering_1",
+      "pos": "noun",
+      "definition": "when you think about a particular fact",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_considering_1",
+          "sentence": "She played very well, considering her age.",
+          "target": "considering",
+          "ipa": "/ˈʃi ˈpleɪd ˈvɛɹi ˈwɛl ˈkʌnsɪdɝɪŋ hɝ ˈeɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_considering_2",
+          "sentence": "Considering the weather, the trip went well.",
+          "target": "Considering",
+          "ipa": "/ˈkʌnsɪdɝɪŋ ðʌ ˈwɛðɝ ðʌ ˈtɹɪp ˈwɛnt ˈwɛl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈsɪd.ɚ.ɪŋ/",
+  "ipa_accent": "en-US"
+}

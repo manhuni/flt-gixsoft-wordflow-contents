@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attack",
+  "text": "attack",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attack_1",
+      "pos": "noun",
+      "definition": "a violent act that is meant to hurt someone or damage something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attack_1",
+          "sentence": "There was an attack on a woman in the park last night.",
+          "target": "attack",
+          "ipa": "/ˈðɛɹ ˈwɑz ˈæn ˈʌtæk ˈɑn ʌ ˈwʊmʌn ɪn ðʌ ˈpɑɹk ˈlæst ˈnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attack_2",
+          "sentence": "The soldiers came under attack at dawn.",
+          "target": "attack",
+          "ipa": "/ðʌ ˈsoʊldʒɝz ˈkeɪm ˈʌndɝ ˈʌtæk ˈæt ˈdɔn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtæk/",
+  "ipa_accent": "en-US"
+}

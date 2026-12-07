@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beer",
+  "text": "beer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beer_1",
+      "pos": "noun",
+      "definition": "a drink containing alcohol, made from grain and water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beer_1",
+          "sentence": "He doesn't drink beer.",
+          "target": "beer",
+          "ipa": "/ˈhi ˈdʌzʌnt ˈdɹɪŋk ˈbɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beer_2",
+          "sentence": "This beer is made in a small town nearby.",
+          "target": "beer",
+          "ipa": "/ˈðɪs ˈbɪɹ ˈɪz ˈmeɪd ɪn ʌ ˈsmɔl ˈtaʊn ˈnɪɹbaɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪɹ/",
+  "ipa_accent": "en-US"
+}

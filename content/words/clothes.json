@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clothes",
+  "text": "clothes",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clothes_1",
+      "pos": "noun",
+      "definition": "the things that people wear to cover their bodies, such as shirts, dresses, and pants",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clothes_1",
+          "sentence": "She bought some new clothes for the trip.",
+          "target": "clothes",
+          "ipa": "/ˈʃi ˈbɑt ˈsʌm ˈnu ˈkloʊðz ˈfɔɹ ðʌ ˈtɹɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clothes_2",
+          "sentence": "Take off those wet clothes before you get sick.",
+          "target": "clothes",
+          "ipa": "/ˈteɪk ˈɔf ˈðoʊz ˈwɛt ˈkloʊðz ˈbɪfɔɹ ˈju ˈɡɛt ˈsɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kloʊðz/",
+  "ipa_accent": "en-US"
+}

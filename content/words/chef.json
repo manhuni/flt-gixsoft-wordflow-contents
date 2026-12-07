@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chef",
+  "text": "chef",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chef_1",
+      "pos": "noun",
+      "definition": "a person whose job is cooking food in a restaurant, a hotel, or a similar place, usually after special training",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chef_1",
+          "sentence": "She works as a chef in a small seafood restaurant.",
+          "target": "chef",
+          "ipa": "/ˈʃi ˈwɝks ˈæz ʌ ˈʃɛf ɪn ʌ ˈsmɔl ˈsifud ˈɹɛstɝɑnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chef_2",
+          "sentence": "The chef came out of the kitchen to ask if we liked the meal.",
+          "target": "chef",
+          "ipa": "/ðʌ ˈʃɛf ˈkeɪm ˈaʊt ˈʌv ðʌ ˈkɪtʃʌn ˈtu ˈæsk ˈɪf ˈwi ˈlaɪkt ðʌ ˈmil/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ʃɛf/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bark",
+  "text": "bark",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bark_1",
+      "pos": "noun",
+      "definition": "the short, loud sound that a dog makes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bark_1",
+          "sentence": "We heard a bark from the yard next door.",
+          "target": "bark",
+          "ipa": "/ˈwi ˈhɝd ʌ ˈbɑɹk ˈfɹʌm ðʌ ˈjɑɹd ˈnɛkst ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bark_2",
+          "sentence": "The dog gave a sharp bark when someone knocked.",
+          "target": "bark",
+          "ipa": "/ðʌ ˈdɔɡ ˈɡeɪv ʌ ˈʃɑɹp ˈbɑɹk ˈwɛn ˈsʌmwʌn ˈnɑkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɑɹk/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_broke",
+  "text": "broke",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_broke_1",
+      "pos": "noun",
+      "definition": "having no money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_broke_1",
+          "sentence": "I can't go out tonight because I'm broke.",
+          "target": "broke",
+          "ipa": "/ˈaɪ ˈkænt ˈɡoʊ ˈaʊt ˈtʌnaɪt ˈbɪkɔz ˈaɪm ˈbɹoʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_broke_2",
+          "sentence": "We were always broke when we were students.",
+          "target": "broke",
+          "ipa": "/ˈwi wɝ ˈɔlweɪz ˈbɹoʊk ˈwɛn ˈwi wɝ ˈstudʌnts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹoʊk/",
+  "ipa_accent": "en-US"
+}

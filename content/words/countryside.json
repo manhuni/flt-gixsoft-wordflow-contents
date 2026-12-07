@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_countryside",
+  "text": "countryside",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_countryside_1",
+      "pos": "noun",
+      "definition": "land outside towns and cities, with fields, farms, and woods",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_countryside_1",
+          "sentence": "They live in the countryside, far from the city.",
+          "target": "countryside",
+          "ipa": "/ˈðeɪ ˈlaɪv ɪn ðʌ ˈkʌntɹisaɪd ˈfɑɹ ˈfɹʌm ðʌ ˈsɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_countryside_2",
+          "sentence": "We drove through some beautiful countryside.",
+          "target": "countryside",
+          "ipa": "/ˈwi ˈdɹoʊv ˈθɹu ˈsʌm ˈbjutʌfʌl ˈkʌntɹisaɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌn.tɹi.saɪd/",
+  "ipa_accent": "en-US"
+}

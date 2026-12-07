@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_apartment",
+  "text": "apartment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_apartment_1",
+      "pos": "noun",
+      "definition": "a set of rooms for living in, usually on one floor of a larger building",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_apartment_1",
+          "sentence": "They live in a small apartment in the city.",
+          "target": "apartment",
+          "ipa": "/ˈðeɪ ˈlaɪv ɪn ʌ ˈsmɔl ˈʌpɑɹtmʌnt ɪn ðʌ ˈsɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_apartment_2",
+          "sentence": "Our apartment is on the fifth floor.",
+          "target": "apartment",
+          "ipa": "/ˈaʊɝ ˈʌpɑɹtmʌnt ˈɪz ˈɑn ðʌ ˈfɪfθ ˈflɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɑɹt.mənt/",
+  "ipa_accent": "en-US"
+}

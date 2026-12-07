@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_almost",
+  "text": "almost",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_almost_1",
+      "pos": "noun",
+      "definition": "nearly but not completely",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_almost_1",
+          "sentence": "I'm almost ready.",
+          "target": "almost",
+          "ipa": "/ˈaɪm ˈɔlmoʊst ˈɹɛdi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_almost_2",
+          "sentence": "It's almost five o'clock.",
+          "target": "almost",
+          "ipa": "/ˈɪts ˈɔlmoʊst ˈfaɪv ˈʌklɑk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔl.moʊst/",
+  "ipa_accent": "en-US"
+}

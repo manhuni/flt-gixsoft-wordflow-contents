@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cool",
+  "text": "cool",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cool_1",
+      "pos": "noun",
+      "definition": "fairly cold, often in a pleasant way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cool_1",
+          "sentence": "It's cool in the mornings here.",
+          "target": "cool",
+          "ipa": "/ˈɪts ˈkul ɪn ðʌ ˈmɔɹnɪŋz ˈhiɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cool_2",
+          "sentence": "Keep the medicine in a cool, dry place.",
+          "target": "cool",
+          "ipa": "/ˈkip ðʌ ˈmɛdʌsʌn ɪn ʌ ˈkul ˈdɹaɪ ˈpleɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kul/",
+  "ipa_accent": "en-US"
+}

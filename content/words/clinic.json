@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clinic",
+  "text": "clinic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clinic_1",
+      "pos": "noun",
+      "definition": "a place, or a part of a hospital, where people go to see a doctor or get treatment, usually without staying the night",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clinic_1",
+          "sentence": "She took her baby to the clinic for a checkup.",
+          "target": "clinic",
+          "ipa": "/ˈʃi ˈtʊk hɝ ˈbeɪbi ˈtu ðʌ ˈklɪnɪk ˈfɔɹ ʌ ˈtʃɛkʌp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clinic_2",
+          "sentence": "The town has a small health clinic.",
+          "target": "clinic",
+          "ipa": "/ðʌ ˈtaʊn ˈhæz ʌ ˈsmɔl ˈhɛlθ ˈklɪnɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklɪn.ɪk/",
+  "ipa_accent": "en-US"
+}

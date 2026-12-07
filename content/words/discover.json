@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_discover",
+  "text": "discover",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_discover_1",
+      "pos": "noun",
+      "definition": "find something or someone that was hidden or that no one knew about before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_discover_1",
+          "sentence": "Workers discovered some old coins under the floor.",
+          "target": "discover",
+          "ipa": "/ˈwɝkɝz ˈdɪskʌvɝd ˈsʌm ˈoʊld ˈkɔɪnz ˈʌndɝ ðʌ ˈflɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_discover_2",
+          "sentence": "Scientists have discovered a new kind of frog in the forest.",
+          "target": "discover",
+          "ipa": "/ˈsaɪʌntɪsts ˈhæv ˈdɪskʌvɝd ʌ ˈnu ˈkaɪnd ˈʌv ˈfɹɑɡ ɪn ðʌ ˈfɔɹʌst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈskʌ.vəɹ/",
+  "ipa_accent": "en-US"
+}

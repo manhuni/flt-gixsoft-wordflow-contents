@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cause",
+  "text": "cause",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cause_1",
+      "pos": "noun",
+      "definition": "a person, thing, or event that makes something happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cause_1",
+          "sentence": "The police are trying to find the cause of the fire.",
+          "target": "cause",
+          "ipa": "/ðʌ ˈpʌlis ˈɑɹ ˈtɹaɪɪŋ ˈtu ˈfaɪnd ðʌ ˈkɑz ˈʌv ðʌ ˈfaɪɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cause_2",
+          "sentence": "Heavy rain was the main cause of the flooding.",
+          "target": "cause",
+          "ipa": "/ˈhɛvi ˈɹeɪn ˈwɑz ðʌ ˈmeɪn ˈkɑz ˈʌv ðʌ ˈflʌdɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɔz/",
+  "ipa_accent": "en-US"
+}

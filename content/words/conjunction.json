@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_conjunction",
+  "text": "conjunction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_conjunction_1",
+      "pos": "noun",
+      "definition": "a word such as **and**, **but**, **because**, or **although** that joins words, phrases, or parts of a sentence",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_conjunction_1",
+          "sentence": "\"And\" and \"but\" are the most common conjunctions.",
+          "target": "conjunction",
+          "ipa": "/ʌnd ʌnd ˈbʌt ˈɑɹ ðʌ ˈmoʊst ˈkɑmʌn ˈkʌndʒʌŋkʃʌnz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_conjunction_2",
+          "sentence": "Join the two sentences with a conjunction such as \"because.\"",
+          "target": "conjunction",
+          "ipa": "/ˈdʒɔɪn ðʌ ˈtu ˈsɛntʌnsʌz ˈwɪð ʌ ˈkʌndʒʌŋkʃʌn ˈsʌtʃ ˈæz ˈbɪkɔz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈdʒʌŋk.ʃən/",
+  "ipa_accent": "en-US"
+}

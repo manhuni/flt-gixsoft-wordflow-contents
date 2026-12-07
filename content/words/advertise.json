@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_advertise",
+  "text": "advertise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_advertise_1",
+      "pos": "noun",
+      "definition": "tell the public about a product or service, usually to encourage people to buy or use it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_advertise_1",
+          "sentence": "The company advertises its products on television.",
+          "target": "advertise",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈædvɝtaɪzɪz ˈɪts ˈpɹɑdʌkts ˈɑn ˈtɛlʌvɪʒʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_advertise_2",
+          "sentence": "They advertise heavily online.",
+          "target": "advertise",
+          "ipa": "/ˈðeɪ ˈædvɝtaɪz ˈhɛvʌli ˈɔnlaɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæd.vɚ.taɪz/",
+  "ipa_accent": "en-US"
+}

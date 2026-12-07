@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_curse",
+  "text": "curse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_curse_1",
+      "pos": "noun",
+      "definition": "a rude or offensive word or phrase that someone says when they are angry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_curse_1",
+          "sentence": "He dropped the box on his foot and let out a curse.",
+          "target": "curse",
+          "ipa": "/ˈhi ˈdɹɑpt ðʌ ˈbɑks ˈɑn ˈhɪz ˈfʊt ʌnd ˈlɛt ˈaʊt ʌ ˈkɝs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_curse_2",
+          "sentence": "We could hear curses coming from the kitchen.",
+          "target": "curse",
+          "ipa": "/ˈwi ˈkʊd ˈhiɹ ˈkɝsɪz ˈkʌmɪŋ ˈfɹʌm ðʌ ˈkɪtʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɝs/",
+  "ipa_accent": "en-US"
+}

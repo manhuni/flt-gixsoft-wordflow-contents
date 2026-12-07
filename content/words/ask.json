@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ask",
+  "text": "ask",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ask_1",
+      "pos": "noun",
+      "definition": "put a question to someone in order to get information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ask_1",
+          "sentence": "Can I ask you something?",
+          "target": "ask",
+          "ipa": "/ˈkæn ˈaɪ ˈæsk ˈju ˈsʌmθɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ask_2",
+          "sentence": "She asked me where I was going.",
+          "target": "ask",
+          "ipa": "/ˈʃi ˈæskt ˈmi ˈwɛɹ ˈaɪ ˈwɑz ˈɡoʊɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æsk/",
+  "ipa_accent": "en-US"
+}

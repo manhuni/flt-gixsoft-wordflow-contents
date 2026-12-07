@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_change",
+  "text": "change",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_change_1",
+      "pos": "noun",
+      "definition": "the fact of something becoming different, or a way in which it becomes different",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_change_1",
+          "sentence": "There has been a big change in the weather.",
+          "target": "change",
+          "ipa": "/ˈðɛɹ ˈhæz ˈbɪn ʌ ˈbɪɡ ˈtʃeɪndʒ ɪn ðʌ ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_change_2",
+          "sentence": "We made a few changes to the plan.",
+          "target": "change",
+          "ipa": "/ˈwi ˈmeɪd ʌ ˈfju ˈtʃeɪndʒʌz ˈtu ðʌ ˈplæn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃeɪndʒ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_barbecue",
+  "text": "barbecue",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_barbecue_1",
+      "pos": "noun",
+      "definition": "a piece of equipment for cooking food outdoors on metal bars over heat from hot coals, gas, or a fire",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_barbecue_1",
+          "sentence": "Dad lit the barbecue an hour before the guests arrived.",
+          "target": "barbecue",
+          "ipa": "/ˈdæd ˈlɪt ðʌ ˈbɑɹbɪkju ˈæn ˈaʊɝ ˈbɪfɔɹ ðʌ ˈɡɛsts ˈɝaɪvd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_barbecue_2",
+          "sentence": "We cooked the fish on the barbecue.",
+          "target": "barbecue",
+          "ipa": "/ˈwi ˈkʊkt ðʌ ˈfɪʃ ˈɑn ðʌ ˈbɑɹbɪkju/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɑɹ.bɪ.kju/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bride",
+  "text": "bride",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bride_1",
+      "pos": "noun",
+      "definition": "a woman who is getting married, or who has just married",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bride_1",
+          "sentence": "The bride wore a long white dress.",
+          "target": "bride",
+          "ipa": "/ðʌ ˈbɹaɪd ˈwɔɹ ʌ ˈlɔŋ ˈwaɪt ˈdɹɛs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bride_2",
+          "sentence": "Everyone stood up when the bride came in.",
+          "target": "bride",
+          "ipa": "/ˈɛvɹiwʌn ˈstʊd ˈʌp ˈwɛn ðʌ ˈbɹaɪd ˈkeɪm ɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹaɪd/",
+  "ipa_accent": "en-US"
+}

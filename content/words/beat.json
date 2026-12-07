@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beat",
+  "text": "beat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beat_1",
+      "pos": "noun",
+      "definition": "the regular pattern of strong sounds in music",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beat_1",
+          "sentence": "I love the beat of this song.",
+          "target": "beat",
+          "ipa": "/ˈaɪ ˈlʌv ðʌ ˈbit ˈʌv ˈðɪs ˈsɔŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beat_2",
+          "sentence": "Clap your hands to the beat.",
+          "target": "beat",
+          "ipa": "/ˈklæp ˈjɔɹ ˈhændz ˈtu ðʌ ˈbit/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bit/",
+  "ipa_accent": "en-US"
+}

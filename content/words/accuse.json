@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_accuse",
+  "text": "accuse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_accuse_1",
+      "pos": "noun",
+      "definition": "say that someone has done something wrong or illegal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_accuse_1",
+          "sentence": "She accused him of lying.",
+          "target": "accuse",
+          "ipa": "/ˈʃi ˈʌkjuzd ˈhɪm ˈʌv ˈlaɪɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_accuse_2",
+          "sentence": "Are you accusing me of taking the money?",
+          "target": "Are",
+          "ipa": "/ˈɑɹ ˈju ˈʌkjuzɪŋ ˈmi ˈʌv ˈteɪkɪŋ ðʌ ˈmʌni/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈkjuz/",
+  "ipa_accent": "en-US"
+}

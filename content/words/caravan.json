@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_caravan",
+  "text": "caravan",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_caravan_1",
+      "pos": "noun",
+      "definition": "a group of people, animals, or vehicles traveling together, especially across a desert",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_caravan_1",
+          "sentence": "A caravan of camels crossed the desert.",
+          "target": "caravan",
+          "ipa": "/ʌ ˈkæɹʌvæn ˈʌv ˈkæmʌlz ˈkɹɔst ðʌ ˈdɛzɝt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_caravan_2",
+          "sentence": "A long caravan of trucks moved slowly along the road.",
+          "target": "caravan",
+          "ipa": "/ʌ ˈlɔŋ ˈkæɹʌvæn ˈʌv ˈtɹʌks ˈmuvd ˈsloʊli ˈʌlɔŋ ðʌ ˈɹoʊd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæɹ.əˌvæn/",
+  "ipa_accent": "en-US"
+}

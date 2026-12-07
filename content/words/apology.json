@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_apology",
+  "text": "apology",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_apology_1",
+      "pos": "noun",
+      "definition": "something that you say or write to show that you are sorry for doing something wrong or causing a problem",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_apology_1",
+          "sentence": "I think I owe you an apology.",
+          "target": "apology",
+          "ipa": "/ˈaɪ ˈθɪŋk ˈaɪ ˈoʊ ˈju ˈæn ˈʌpɑlʌdʒi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_apology_2",
+          "sentence": "She made a public apology for her mistake.",
+          "target": "apology",
+          "ipa": "/ˈʃi ˈmeɪd ʌ ˈpʌblɪk ˈʌpɑlʌdʒi ˈfɔɹ hɝ ˈmɪsteɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɑ.lə.dʒi/",
+  "ipa_accent": "en-US"
+}

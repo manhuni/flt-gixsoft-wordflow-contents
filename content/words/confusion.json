@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_confusion",
+  "text": "confusion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_confusion_1",
+      "pos": "noun",
+      "definition": "a state of not understanding what is happening, what something means, or what you should do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_confusion_1",
+          "sentence": "There was some confusion about the time of the meeting.",
+          "target": "confusion",
+          "ipa": "/ˈðɛɹ ˈwɑz ˈsʌm ˈkʌnfjuʒʌn ˈʌbaʊt ðʌ ˈtaɪm ˈʌv ðʌ ˈmitɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_confusion_2",
+          "sentence": "To avoid confusion, please write your name clearly.",
+          "target": "confusion",
+          "ipa": "/ˈtu ˈʌvɔɪd ˈkʌnfjuʒʌn ˈpliz ˈɹaɪt ˈjɔɹ ˈneɪm ˈklɪɹli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈfju.ʒən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_backpack",
+  "text": "backpack",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_backpack_1",
+      "pos": "noun",
+      "definition": "a bag that you carry on your back, with a band over each shoulder, used especially by students and by people who walk or travel a lot",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_backpack_1",
+          "sentence": "He put his books in his backpack and ran for the bus.",
+          "target": "backpack",
+          "ipa": "/ˈhi ˈpʊt ˈhɪz ˈbʊks ɪn ˈhɪz ˈbækpæk ʌnd ˈɹæn ˈfɔɹ ðʌ ˈbʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_backpack_2",
+          "sentence": "She traveled for six months with only a backpack.",
+          "target": "backpack",
+          "ipa": "/ˈʃi ˈtɹævʌld ˈfɔɹ ˈsɪks ˈmʌnθs ˈwɪð ˈoʊnli ʌ ˈbækpæk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæk.pæk/",
+  "ipa_accent": "en-US"
+}

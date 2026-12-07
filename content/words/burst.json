@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_burst",
+  "text": "burst",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_burst_1",
+      "pos": "noun",
+      "definition": "break open or apart suddenly, or make something do this, because there is too much air or water inside it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_burst_1",
+          "sentence": "The balloon burst with a loud bang.",
+          "target": "burst",
+          "ipa": "/ðʌ ˈbʌlun ˈbɝst ˈwɪð ʌ ˈlaʊd ˈbæŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_burst_2",
+          "sentence": "A water pipe burst in the kitchen and flooded the floor.",
+          "target": "burst",
+          "ipa": "/ʌ ˈwɔtɝ ˈpaɪp ˈbɝst ɪn ðʌ ˈkɪtʃʌn ʌnd ˈflʌdʌd ðʌ ˈflɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɝst/",
+  "ipa_accent": "en-US"
+}

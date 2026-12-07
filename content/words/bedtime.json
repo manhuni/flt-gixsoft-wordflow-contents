@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bedtime",
+  "text": "bedtime",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bedtime_1",
+      "pos": "noun",
+      "definition": "the time when someone usually goes to bed, or when a child is told to go to bed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bedtime_1",
+          "sentence": "It's past your bedtime, so off you go.",
+          "target": "bedtime",
+          "ipa": "/ˈɪts ˈpæst ˈjɔɹ ˈbɛdtaɪm ˈsoʊ ˈɔf ˈju ˈɡoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bedtime_2",
+          "sentence": "The kids have a regular bedtime of eight o'clock.",
+          "target": "bedtime",
+          "ipa": "/ðʌ ˈkɪdz ˈhæv ʌ ˈɹɛɡjʌlɝ ˈbɛdtaɪm ˈʌv ˈeɪt ˈʌklɑk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɛd.taɪm/",
+  "ipa_accent": "en-US"
+}

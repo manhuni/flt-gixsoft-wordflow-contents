@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_building",
+  "text": "building",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_building_1",
+      "pos": "noun",
+      "definition": "something with a roof and walls, such as a house, a school, or an office",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_building_1",
+          "sentence": "The school is the oldest building in town.",
+          "target": "building",
+          "ipa": "/ðʌ ˈskul ˈɪz ðʌ ˈoʊldʌst ˈbɪldɪŋ ɪn ˈtaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_building_2",
+          "sentence": "They work in a tall building downtown.",
+          "target": "building",
+          "ipa": "/ˈðeɪ ˈwɝk ɪn ʌ ˈtɔl ˈbɪldɪŋ ˈdaʊntaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɪl.dɪŋ/",
+  "ipa_accent": "en-US"
+}

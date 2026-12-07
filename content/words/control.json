@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_control",
+  "text": "control",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_control_1",
+      "pos": "noun",
+      "definition": "the power to make decisions about something and to decide what happens to it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_control_1",
+          "sentence": "The army has taken control of the capital.",
+          "target": "control",
+          "ipa": "/ðʌ ˈɑɹmi ˈhæz ˈteɪkʌn ˈkʌntɹoʊl ˈʌv ðʌ ˈkæpʌtʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_control_2",
+          "sentence": "Who has control of the money in your family?",
+          "target": "control",
+          "ipa": "/ˈhu ˈhæz ˈkʌntɹoʊl ˈʌv ðʌ ˈmʌni ɪn ˈjɔɹ ˈfæmʌli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈtɹoʊl/",
+  "ipa_accent": "en-US"
+}

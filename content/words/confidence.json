@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_confidence",
+  "text": "confidence",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_confidence_1",
+      "pos": "noun",
+      "definition": "the feeling that you can do things well and deal with situations successfully",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_confidence_1",
+          "sentence": "She has a lot of confidence and isn't afraid to speak in meetings.",
+          "target": "confidence",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈlɑt ˈʌv ˈkɑnfʌdʌns ʌnd ˈɪzʌnt ˈʌfɹeɪd ˈtu ˈspik ɪn ˈmitɪŋz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_confidence_2",
+          "sentence": "Losing his job really knocked his confidence.",
+          "target": "confidence",
+          "ipa": "/ˈluzɪŋ ˈhɪz ˈdʒɑb ˈɹɪli ˈnɑkt ˈhɪz ˈkɑnfʌdʌns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.fə.dəns/",
+  "ipa_accent": "en-US"
+}

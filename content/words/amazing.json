@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_amazing",
+  "text": "amazing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_amazing_1",
+      "pos": "noun",
+      "definition": "causing great surprise or wonder",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_amazing_1",
+          "sentence": "It's amazing that nobody was hurt.",
+          "target": "amazing",
+          "ipa": "/ˈɪts ˈʌmeɪzɪŋ ˈðæt ˈnoʊbɑdi ˈwɑz ˈhɝt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_amazing_2",
+          "sentence": "It's amazing how quickly she learned to drive.",
+          "target": "amazing",
+          "ipa": "/ˈɪts ˈʌmeɪzɪŋ ˈhaʊ ˈkwɪkli ˈʃi ˈlɝnɪd ˈtu ˈdɹaɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈmeɪ.zɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cookie",
+  "text": "cookie",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cookie_1",
+      "pos": "noun",
+      "definition": "a small, flat, sweet food made from flour, sugar, and butter, and baked until it is firm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cookie_1",
+          "sentence": "She baked chocolate chip cookies for the party.",
+          "target": "cookie",
+          "ipa": "/ˈʃi ˈbeɪkt ˈtʃɔklʌt ˈtʃɪp ˈkʊkiz ˈfɔɹ ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cookie_2",
+          "sentence": "Can I have a cookie with my milk?",
+          "target": "cookie",
+          "ipa": "/ˈkæn ˈaɪ ˈhæv ʌ ˈkʊki ˈwɪð ˈmaɪ ˈmɪlk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʊk.i/",
+  "ipa_accent": "en-US"
+}

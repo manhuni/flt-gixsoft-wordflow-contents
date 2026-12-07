@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_broken",
+  "text": "broken",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_broken_1",
+      "pos": "noun",
+      "definition": "cracked or in pieces because it has been hit or dropped",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_broken_1",
+          "sentence": "Be careful, there's broken glass on the floor.",
+          "target": "broken",
+          "ipa": "/ˈbi ˈkɛɹfʌl ˈðɛɹz ˈbɹoʊkʌn ˈɡlæs ˈɑn ðʌ ˈflɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_broken_2",
+          "sentence": "She has a broken arm and can't drive.",
+          "target": "broken",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈbɹoʊkʌn ˈɑɹm ʌnd ˈkænt ˈdɹaɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹoʊ.kən/",
+  "ipa_accent": "en-US"
+}

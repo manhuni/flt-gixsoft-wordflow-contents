@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_appearance",
+  "text": "appearance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_appearance_1",
+      "pos": "noun",
+      "definition": "the way someone or something looks to other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_appearance_1",
+          "sentence": "She takes great care over her appearance.",
+          "target": "appearance",
+          "ipa": "/ˈʃi ˈteɪks ˈɡɹeɪt ˈkɛɹ ˈoʊvɝ hɝ ˈʌpɪɹʌns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_appearance_2",
+          "sentence": "Don't judge people by their appearance.",
+          "target": "appearance",
+          "ipa": "/ˈdoʊnt ˈdʒʌdʒ ˈpipʌl ˈbaɪ ˈðɛɹ ˈʌpɪɹʌns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɪɹ.əns/",
+  "ipa_accent": "en-US"
+}

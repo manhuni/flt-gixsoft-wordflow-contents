@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_agent",
+  "text": "agent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_agent_1",
+      "pos": "noun",
+      "definition": "a person or a company whose job is to act for someone else, especially by arranging business, sales, or work for them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_agent_1",
+          "sentence": "Her agent found her a part in a new film.",
+          "target": "agent",
+          "ipa": "/hɝ ˈeɪdʒʌnt ˈfaʊnd hɝ ʌ ˈpɑɹt ɪn ʌ ˈnu ˈfɪlm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_agent_2",
+          "sentence": "We bought the house through a local agent.",
+          "target": "agent",
+          "ipa": "/ˈwi ˈbɑt ðʌ ˈhaʊs ˈθɹu ʌ ˈloʊkʌl ˈeɪdʒʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪ.dʒənt/",
+  "ipa_accent": "en-US"
+}

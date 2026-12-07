@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bathtub",
+  "text": "bathtub",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bathtub_1",
+      "pos": "noun",
+      "definition": "a long container that you fill with water and sit or lie in to wash your whole body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bathtub_1",
+          "sentence": "She filled the bathtub with warm water.",
+          "target": "bathtub",
+          "ipa": "/ˈʃi ˈfɪld ðʌ ˈbæθtʌb ˈwɪð ˈwɔɹm ˈwɔtɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bathtub_2",
+          "sentence": "The kids were playing with toy boats in the bathtub.",
+          "target": "bathtub",
+          "ipa": "/ðʌ ˈkɪdz wɝ ˈpleɪɪŋ ˈwɪð ˈtɔɪ ˈboʊts ɪn ðʌ ˈbæθtʌb/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæθ.tʌb/",
+  "ipa_accent": "en-US"
+}

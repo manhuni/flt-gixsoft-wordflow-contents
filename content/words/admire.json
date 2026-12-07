@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_admire",
+  "text": "admire",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_admire_1",
+      "pos": "noun",
+      "definition": "have a positive opinion of someone or something, often because of their qualities, achievements, or appearance",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_admire_1",
+          "sentence": "I really admire people who stay calm under pressure.",
+          "target": "admire",
+          "ipa": "/ˈaɪ ˈɹɪli ˈædmaɪɹ ˈpipʌl ˈhu ˈsteɪ ˈkɑm ˈʌndɝ ˈpɹɛʃɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_admire_2",
+          "sentence": "We stopped to admire the mountains.",
+          "target": "admire",
+          "ipa": "/ˈwi ˈstɑpt ˈtu ˈædmaɪɹ ðʌ ˈmaʊntʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ədˈmaɪɹ/",
+  "ipa_accent": "en-US"
+}

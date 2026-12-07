@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chicken",
+  "text": "chicken",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chicken_1",
+      "pos": "noun",
+      "definition": "a bird that people keep on farms for its eggs and meat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chicken_1",
+          "sentence": "They keep chickens in the backyard.",
+          "target": "chicken",
+          "ipa": "/ˈðeɪ ˈkip ˈtʃɪkʌnz ɪn ðʌ ˈbækjɑɹd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chicken_2",
+          "sentence": "We get fresh eggs from our chickens.",
+          "target": "chicken",
+          "ipa": "/ˈwi ˈɡɛt ˈfɹɛʃ ˈɛɡz ˈfɹʌm ˈaʊɝ ˈtʃɪkʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃɪk.ɪn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_accompany",
+  "text": "accompany",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_accompany_1",
+      "pos": "noun",
+      "definition": "go somewhere with someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_accompany_1",
+          "sentence": "Children under twelve must be accompanied by an adult.",
+          "target": "Children",
+          "ipa": "/ˈtʃɪldɹʌn ˈʌndɝ ˈtwɛlv ˈmʌst ˈbi ˈʌkʌmpʌnid ˈbaɪ ˈæn ˈʌdʌlt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_accompany_2",
+          "sentence": "She accompanied her father to the hospital.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈʌkʌmpʌnid hɝ ˈfɑðɝ ˈtu ðʌ ˈhɑspɪtʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈkʌm.pə.ni/",
+  "ipa_accent": "en-US"
+}

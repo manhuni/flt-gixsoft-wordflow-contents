@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assessment",
+  "text": "assessment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assessment_1",
+      "pos": "noun",
+      "definition": "a judgment about something that you make after thinking about it carefully, or the process of making it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assessment_1",
+          "sentence": "What's your assessment of the situation?",
+          "target": "assessment",
+          "ipa": "/ˈwʌts ˈjɔɹ ˈʌsɛsmʌnt ˈʌv ðʌ ˈsɪtʃueɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assessment_2",
+          "sentence": "Her assessment was that the plan would not work.",
+          "target": "assessment",
+          "ipa": "/hɝ ˈʌsɛsmʌnt ˈwɑz ˈðæt ðʌ ˈplæn ˈwʊd ˈnɑt ˈwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsɛs.mənt/",
+  "ipa_accent": "en-US"
+}

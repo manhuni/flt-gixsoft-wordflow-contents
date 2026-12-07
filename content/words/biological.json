@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_biological",
+  "text": "biological",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_biological_1",
+      "pos": "noun",
+      "definition": "connected with living things and the natural processes of their bodies",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_biological_1",
+          "sentence": "Sleep is a basic biological need.",
+          "target": "biological",
+          "ipa": "/ˈslip ˈɪz ʌ ˈbeɪsɪk ˈbaɪʌlɑdʒɪkʌl ˈnid/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_biological_2",
+          "sentence": "The report looks at the biological effects of the chemical.",
+          "target": "biological",
+          "ipa": "/ðʌ ˈɹipɔɹt ˈlʊks ˈæt ðʌ ˈbaɪʌlɑdʒɪkʌl ˈɪfɛkts ˈʌv ðʌ ˈkɛmʌkʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌbaɪ.əˈlɑ.dʒɪ.kəl/",
+  "ipa_accent": "en-US"
+}

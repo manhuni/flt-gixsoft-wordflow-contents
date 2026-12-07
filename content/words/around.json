@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_around",
+  "text": "around",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_around_1",
+      "pos": "noun",
+      "definition": "a little more or a little less than a number, an amount, or a time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_around_1",
+          "sentence": "There were around fifty people at the party.",
+          "target": "around",
+          "ipa": "/ˈðɛɹ wɝ ˈɝaʊnd ˈfɪfti ˈpipʌl ˈæt ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_around_2",
+          "sentence": "I'll be there around six.",
+          "target": "around",
+          "ipa": "/ˈaɪl ˈbi ˈðɛɹ ˈɝaʊnd ˈsɪks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈɹaʊnd/",
+  "ipa_accent": "en-US"
+}

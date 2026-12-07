@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crack",
+  "text": "crack",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crack_1",
+      "pos": "noun",
+      "definition": "a thin line on the surface of something where it has started to break",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crack_1",
+          "sentence": "There's a crack in the window.",
+          "target": "crack",
+          "ipa": "/ˈðɛɹz ʌ ˈkɹæk ɪn ðʌ ˈwɪndoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crack_2",
+          "sentence": "Water came in through a crack in the wall.",
+          "target": "crack",
+          "ipa": "/ˈwɔtɝ ˈkeɪm ɪn ˈθɹu ʌ ˈkɹæk ɪn ðʌ ˈwɔl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹæk/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_district",
+  "text": "district",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_district_1",
+      "pos": "noun",
+      "definition": "an area of a town or country, especially one with a particular feature or use",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_district_1",
+          "sentence": "They live in a quiet district on the edge of the city.",
+          "target": "district",
+          "ipa": "/ˈðeɪ ˈlaɪv ɪn ʌ ˈkwaɪʌt ˈdɪstɹɪkt ˈɑn ðʌ ˈɛdʒ ˈʌv ðʌ ˈsɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_district_2",
+          "sentence": "The theater district is busy every night.",
+          "target": "district",
+          "ipa": "/ðʌ ˈθiʌtɝ ˈdɪstɹɪkt ˈɪz ˈbɪzi ˈɛvɝi ˈnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪs.tɹɪkt/",
+  "ipa_accent": "en-US"
+}

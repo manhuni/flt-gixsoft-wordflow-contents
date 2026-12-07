@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_choice",
+  "text": "choice",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_choice_1",
+      "pos": "noun",
+      "definition": "a decision to take one person or thing from two or more",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_choice_1",
+          "sentence": "It was a difficult choice, but I think I made the right one.",
+          "target": "choice",
+          "ipa": "/ˈɪt ˈwɑz ʌ ˈdɪfʌkʌlt ˈtʃɔɪs ˈbʌt ˈaɪ ˈθɪŋk ˈaɪ ˈmeɪd ðʌ ˈɹaɪt ˈwʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_choice_2",
+          "sentence": "You have to make a choice between the two jobs.",
+          "target": "choice",
+          "ipa": "/ˈju ˈhæv ˈtu ˈmeɪk ʌ ˈtʃɔɪs ˈbɪtwin ðʌ ˈtu ˈdʒɑbz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃɔɪs/",
+  "ipa_accent": "en-US"
+}

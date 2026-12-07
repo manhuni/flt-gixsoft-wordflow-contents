@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_case",
+  "text": "case",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_case_1",
+      "pos": "noun",
+      "definition": "a box or a bag made to hold something and keep it safe, especially when you carry it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_case_1",
+          "sentence": "Put your glasses back in their case.",
+          "target": "case",
+          "ipa": "/ˈpʊt ˈjɔɹ ˈɡlæsʌz ˈbæk ɪn ˈðɛɹ ˈkeɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_case_2",
+          "sentence": "She keeps her violin in a hard case.",
+          "target": "case",
+          "ipa": "/ˈʃi ˈkips hɝ ˈvaɪʌlɪn ɪn ʌ ˈhɑɹd ˈkeɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/keɪs/",
+  "ipa_accent": "en-US"
+}

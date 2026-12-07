@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cabinet",
+  "text": "cabinet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cabinet_1",
+      "pos": "noun",
+      "definition": "a piece of furniture with shelves or drawers and doors, used for storing things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cabinet_1",
+          "sentence": "The cups are in the kitchen cabinet above the sink.",
+          "target": "cabinet",
+          "ipa": "/ðʌ ˈkʌps ˈɑɹ ɪn ðʌ ˈkɪtʃʌn ˈkæbʌnʌt ˈʌbʌv ðʌ ˈsɪŋk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cabinet_2",
+          "sentence": "She keeps her medicine in a cabinet in the bathroom.",
+          "target": "cabinet",
+          "ipa": "/ˈʃi ˈkips hɝ ˈmɛdʌsʌn ɪn ʌ ˈkæbʌnʌt ɪn ðʌ ˈbæθɹum/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæb.ə.nət/",
+  "ipa_accent": "en-US"
+}

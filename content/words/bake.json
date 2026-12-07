@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bake",
+  "text": "bake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bake_1",
+      "pos": "noun",
+      "definition": "cook food, especially bread and cakes, in an oven using dry heat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bake_1",
+          "sentence": "She baked a cake for his birthday.",
+          "target": "bake",
+          "ipa": "/ˈʃi ˈbeɪkt ʌ ˈkeɪk ˈfɔɹ ˈhɪz ˈbɝθdeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bake_2",
+          "sentence": "The bread bakes for about forty minutes.",
+          "target": "bake",
+          "ipa": "/ðʌ ˈbɹɛd ˈbeɪks ˈfɔɹ ˈʌbaʊt ˈfɔɹti ˈmɪnʌts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/beɪk/",
+  "ipa_accent": "en-US"
+}

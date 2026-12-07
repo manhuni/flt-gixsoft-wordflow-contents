@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_competition",
+  "text": "competition",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_competition_1",
+      "pos": "noun",
+      "definition": "a situation in which people or organizations try to be more successful than others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_competition_1",
+          "sentence": "There's a lot of competition for jobs in this city.",
+          "target": "competition",
+          "ipa": "/ˈðɛɹz ʌ ˈlɑt ˈʌv ˈkɑmpʌtɪʃʌn ˈfɔɹ ˈdʒɑbz ɪn ˈðɪs ˈsɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_competition_2",
+          "sentence": "Competition between the two companies is fierce.",
+          "target": "Competition",
+          "ipa": "/ˈkɑmpʌtɪʃʌn ˈbɪtwin ðʌ ˈtu ˈkʌmpʌniz ˈɪz ˈfɪɹs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkɑm.pəˈtɪʃ.ən/",
+  "ipa_accent": "en-US"
+}

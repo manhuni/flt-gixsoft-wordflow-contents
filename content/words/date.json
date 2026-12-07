@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_date",
+  "text": "date",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_date_1",
+      "pos": "noun",
+      "definition": "a particular day of the month or year, given by a number and often a month and a year",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_date_1",
+          "sentence": "What's the date today?",
+          "target": "date",
+          "ipa": "/ˈwʌts ðʌ ˈdeɪt ˈtʌdeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_date_2",
+          "sentence": "Please write your name and date of birth on the form.",
+          "target": "date",
+          "ipa": "/ˈpliz ˈɹaɪt ˈjɔɹ ˈneɪm ʌnd ˈdeɪt ˈʌv ˈbɝθ ˈɑn ðʌ ˈfɔɹm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/deɪt/",
+  "ipa_accent": "en-US"
+}

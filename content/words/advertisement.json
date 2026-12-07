@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_advertisement",
+  "text": "advertisement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_advertisement_1",
+      "pos": "noun",
+      "definition": "a notice, picture, film, or recording that tells people about a product, a service, or a job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_advertisement_1",
+          "sentence": "I saw an advertisement for a new phone on the bus.",
+          "target": "advertisement",
+          "ipa": "/ˈaɪ ˈsɔ ˈæn ˈʌdvɝtʌzmʌnt ˈfɔɹ ʌ ˈnu ˈfoʊn ˈɑn ðʌ ˈbʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_advertisement_2",
+          "sentence": "The company put an advertisement in the local paper for a new driver.",
+          "target": "advertisement",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈpʊt ˈæn ˈʌdvɝtʌzmʌnt ɪn ðʌ ˈloʊkʌl ˈpeɪpɝ ˈfɔɹ ʌ ˈnu ˈdɹaɪvɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌæd.vɚˈtaɪz.mənt/",
+  "ipa_accent": "en-US"
+}

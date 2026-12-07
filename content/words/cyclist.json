@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cyclist",
+  "text": "cyclist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cyclist_1",
+      "pos": "noun",
+      "definition": "a person who rides a bicycle",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cyclist_1",
+          "sentence": "The road was full of cyclists on their way to work.",
+          "target": "cyclist",
+          "ipa": "/ðʌ ˈɹoʊd ˈwɑz ˈfʊl ˈʌv ˈsaɪkʌlɪsts ˈɑn ˈðɛɹ ˈweɪ ˈtu ˈwɝk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cyclist_2",
+          "sentence": "Drivers must give cyclists plenty of space.",
+          "target": "cyclist",
+          "ipa": "/ˈdɹaɪvɝz ˈmʌst ˈɡɪv ˈsaɪkʌlɪsts ˈplɛnti ˈʌv ˈspeɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsaɪ.klɪst/",
+  "ipa_accent": "en-US"
+}

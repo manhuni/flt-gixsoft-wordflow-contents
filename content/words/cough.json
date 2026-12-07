@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cough",
+  "text": "cough",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cough_1",
+      "pos": "noun",
+      "definition": "a sudden, noisy push of air out of your throat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cough_1",
+          "sentence": "She gave a little cough to get our attention.",
+          "target": "cough",
+          "ipa": "/ˈʃi ˈɡeɪv ʌ ˈlɪtʌl ˈkɑf ˈtu ˈɡɛt ˈaʊɝ ˈʌtɛnʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cough_2",
+          "sentence": "I heard a cough from the next room.",
+          "target": "cough",
+          "ipa": "/ˈaɪ ˈhɝd ʌ ˈkɑf ˈfɹʌm ðʌ ˈnɛkst ˈɹum/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɔf/",
+  "ipa_accent": "en-US"
+}

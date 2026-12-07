@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_count",
+  "text": "count",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_count_1",
+      "pos": "noun",
+      "definition": "a man of high social rank in some European countries, whose title usually passes from father to son",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_count_1",
+          "sentence": "The count lived in a large house above the village.",
+          "target": "count",
+          "ipa": "/ðʌ ˈkaʊnt ˈlaɪvd ɪn ʌ ˈlɑɹdʒ ˈhaʊs ˈʌbʌv ðʌ ˈvɪlʌdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_count_2",
+          "sentence": "The old count left his land to his only daughter.",
+          "target": "count",
+          "ipa": "/ðʌ ˈoʊld ˈkaʊnt ˈlɛft ˈhɪz ˈlænd ˈtu ˈhɪz ˈoʊnli ˈdɔtɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kaʊnt/",
+  "ipa_accent": "en-US"
+}

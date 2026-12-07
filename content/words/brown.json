@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_brown",
+  "text": "brown",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_brown_1",
+      "pos": "noun",
+      "definition": "having the color of earth, wood, or coffee",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_brown_1",
+          "sentence": "She has brown hair and brown eyes.",
+          "target": "brown",
+          "ipa": "/ˈʃi ˈhæz ˈbɹaʊn ˈhɛɹ ʌnd ˈbɹaʊn ˈaɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_brown_2",
+          "sentence": "He was wearing brown shoes.",
+          "target": "brown",
+          "ipa": "/ˈhi ˈwɑz ˈwɛɹɪŋ ˈbɹaʊn ˈʃuz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹaʊn/",
+  "ipa_accent": "en-US"
+}

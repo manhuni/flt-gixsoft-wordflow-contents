@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cotton",
+  "text": "cotton",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cotton_1",
+      "pos": "noun",
+      "definition": "cloth or thread made from the soft white hairs that grow around the seeds of a plant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cotton_1",
+          "sentence": "This shirt is made of cotton.",
+          "target": "cotton",
+          "ipa": "/ˈðɪs ˈʃɝt ˈɪz ˈmeɪd ˈʌv ˈkɑtʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cotton_2",
+          "sentence": "I wear cotton in the summer because it keeps me cool.",
+          "target": "cotton",
+          "ipa": "/ˈaɪ ˈwɛɹ ˈkɑtʌn ɪn ðʌ ˈsʌmɝ ˈbɪkɔz ˈɪt ˈkips ˈmi ˈkul/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑt.ən/",
+  "ipa_accent": "en-US"
+}

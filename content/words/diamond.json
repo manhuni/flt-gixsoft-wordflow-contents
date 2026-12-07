@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_diamond",
+  "text": "diamond",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_diamond_1",
+      "pos": "noun",
+      "definition": "a very hard, clear stone of great value, used in jewelry and for cutting hard materials",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_diamond_1",
+          "sentence": "She wore a ring with a small diamond.",
+          "target": "diamond",
+          "ipa": "/ˈʃi ˈwɔɹ ʌ ˈɹɪŋ ˈwɪð ʌ ˈsmɔl ˈdaɪmʌnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_diamond_2",
+          "sentence": "The necklace was covered in diamonds.",
+          "target": "diamond",
+          "ipa": "/ðʌ ˈnɛklʌs ˈwɑz ˈkʌvɝd ɪn ˈdaɪmʌndz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdaɪ.ə.mənd/",
+  "ipa_accent": "en-US"
+}

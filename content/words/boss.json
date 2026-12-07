@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boss",
+  "text": "boss",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boss_1",
+      "pos": "noun",
+      "definition": "the person who is in charge of you at work and tells you what to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boss_1",
+          "sentence": "I'll have to ask my boss if I can leave early.",
+          "target": "boss",
+          "ipa": "/ˈaɪl ˈhæv ˈtu ˈæsk ˈmaɪ ˈbɑs ˈɪf ˈaɪ ˈkæn ˈliv ˈɝli/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boss_2",
+          "sentence": "She's a good boss: fair and easy to talk to.",
+          "target": "boss",
+          "ipa": "/ˈʃiz ʌ ˈɡʊd ˈbɑs ˈfɛɹ ʌnd ˈizi ˈtu ˈtɔk ˈtu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɔs/",
+  "ipa_accent": "en-US"
+}

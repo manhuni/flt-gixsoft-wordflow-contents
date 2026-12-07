@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_airplane",
+  "text": "airplane",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_airplane_1",
+      "pos": "noun",
+      "definition": "a vehicle with wings and an engine that carries people or goods through the air",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_airplane_1",
+          "sentence": "The airplane landed safely in the storm.",
+          "target": "airplane",
+          "ipa": "/ðʌ ˈɛɹpleɪn ˈlændʌd ˈseɪfli ɪn ðʌ ˈstɔɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_airplane_2",
+          "sentence": "From the window, we watched the airplanes take off.",
+          "target": "airplane",
+          "ipa": "/ˈfɹʌm ðʌ ˈwɪndoʊ ˈwi ˈwɑtʃt ðʌ ˈɛɹpleɪnz ˈteɪk ˈɔf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛɹ.pleɪn/",
+  "ipa_accent": "en-US"
+}

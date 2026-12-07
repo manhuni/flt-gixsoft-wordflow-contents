@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_corner",
+  "text": "corner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_corner_1",
+      "pos": "noun",
+      "definition": "the point or area where two walls, edges, or sides of something meet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_corner_1",
+          "sentence": "There's a lamp in the corner of the room.",
+          "target": "corner",
+          "ipa": "/ˈðɛɹz ʌ ˈlæmp ɪn ðʌ ˈkɔɹnɝ ˈʌv ðʌ ˈɹum/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_corner_2",
+          "sentence": "He wrote the date in the top right corner of the page.",
+          "target": "corner",
+          "ipa": "/ˈhi ˈɹoʊt ðʌ ˈdeɪt ɪn ðʌ ˈtɑp ˈɹaɪt ˈkɔɹnɝ ˈʌv ðʌ ˈpeɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɔɹ.nɚ/",
+  "ipa_accent": "en-US"
+}

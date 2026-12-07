@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disadvantage",
+  "text": "disadvantage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disadvantage_1",
+      "pos": "noun",
+      "definition": "something that makes a situation less good, useful, or likely to succeed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disadvantage_1",
+          "sentence": "The main disadvantage of living here is the noise.",
+          "target": "disadvantage",
+          "ipa": "/ðʌ ˈmeɪn ˈdɪsʌdvæntɪdʒ ˈʌv ˈlɪvɪŋ ˈhiɹ ˈɪz ðʌ ˈnɔɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disadvantage_2",
+          "sentence": "There are advantages and disadvantages to working from home.",
+          "target": "disadvantage",
+          "ipa": "/ˈðɛɹ ˈɑɹ ˈædvæntɪdʒɪz ʌnd ˈdɪsʌdvæntɪdʒɪz ˈtu ˈwɝkɪŋ ˈfɹʌm ˈhoʊm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɪs.ədˈvæn.tɪdʒ/",
+  "ipa_accent": "en-US"
+}

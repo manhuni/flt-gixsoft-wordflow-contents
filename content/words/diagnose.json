@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_diagnose",
+  "text": "diagnose",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_diagnose_1",
+      "pos": "noun",
+      "definition": "find out what illness someone has, by examining them or doing tests",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_diagnose_1",
+          "sentence": "She was diagnosed with diabetes when she was twelve.",
+          "target": "diagnose",
+          "ipa": "/ˈʃi ˈwɑz ˈdaɪʌɡnoʊst ˈwɪð ˈdaɪʌbitiz ˈwɛn ˈʃi ˈwɑz ˈtwɛlv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_diagnose_2",
+          "sentence": "The doctor diagnosed a broken wrist.",
+          "target": "diagnose",
+          "ipa": "/ðʌ ˈdɑktɝ ˈdaɪʌɡnoʊst ʌ ˈbɹoʊkʌn ˈɹɪst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdaɪ.əɡˈnoʊs/",
+  "ipa_accent": "en-US"
+}

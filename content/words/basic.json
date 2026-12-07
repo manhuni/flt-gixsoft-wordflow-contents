@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_basic",
+  "text": "basic",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_basic_1",
+      "pos": "noun",
+      "definition": "forming the main part of something, on which everything else depends",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_basic_1",
+          "sentence": "Food and clean water are basic needs.",
+          "target": "basic",
+          "ipa": "/ˈfud ʌnd ˈklin ˈwɔtɝ ˈɑɹ ˈbeɪsɪk ˈnidz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_basic_2",
+          "sentence": "The basic idea of the plan is very simple.",
+          "target": "basic",
+          "ipa": "/ðʌ ˈbeɪsɪk ˈaɪdiʌ ˈʌv ðʌ ˈplæn ˈɪz ˈvɛɹi ˈsɪmpʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪ.sɪk/",
+  "ipa_accent": "en-US"
+}

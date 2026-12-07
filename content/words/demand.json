@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_demand",
+  "text": "demand",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_demand_1",
+      "pos": "noun",
+      "definition": "a firm request for something, made as if you have a right to get it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_demand_1",
+          "sentence": "The workers' demands for higher pay were refused.",
+          "target": "demand",
+          "ipa": "/ðʌ ˈwɝkɝz ˈdɪmændz ˈfɔɹ ˈhaɪɝ ˈpeɪ wɝ ˈɹʌfjuzd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_demand_2",
+          "sentence": "The company finally agreed to their demands.",
+          "target": "demand",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈfaɪnʌli ˈʌɡɹid ˈtu ˈðɛɹ ˈdɪmændz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈmænd/",
+  "ipa_accent": "en-US"
+}

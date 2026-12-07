@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_demonstration",
+  "text": "demonstration",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_demonstration_1",
+      "pos": "noun",
+      "definition": "a public event in which a large group of people meet or walk together to show that they are against something or that they support it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_demonstration_1",
+          "sentence": "Thousands of people took part in the demonstration.",
+          "target": "demonstration",
+          "ipa": "/ˈθaʊzʌndz ˈʌv ˈpipʌl ˈtʊk ˈpɑɹt ɪn ðʌ ˈdɛmʌnstɹeɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_demonstration_2",
+          "sentence": "Students held a demonstration against the new rules.",
+          "target": "demonstration",
+          "ipa": "/ˈstudʌnts ˈhɛld ʌ ˈdɛmʌnstɹeɪʃʌn ˈʌɡɛnst ðʌ ˈnu ˈɹulz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɛm.ənˈstɹeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

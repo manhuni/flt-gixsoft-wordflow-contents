@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ceiling",
+  "text": "ceiling",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ceiling_1",
+      "pos": "noun",
+      "definition": "the inside surface at the top of a room",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ceiling_1",
+          "sentence": "The old house has very high ceilings.",
+          "target": "ceiling",
+          "ipa": "/ðʌ ˈoʊld ˈhaʊs ˈhæz ˈvɛɹi ˈhaɪ ˈsilɪŋz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ceiling_2",
+          "sentence": "A single light hung from the ceiling.",
+          "target": "ceiling",
+          "ipa": "/ʌ ˈsɪŋɡʌl ˈlaɪt ˈhʌŋ ˈfɹʌm ðʌ ˈsilɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsi.lɪŋ/",
+  "ipa_accent": "en-US"
+}

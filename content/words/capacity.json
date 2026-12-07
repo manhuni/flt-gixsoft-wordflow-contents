@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_capacity",
+  "text": "capacity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_capacity_1",
+      "pos": "noun",
+      "definition": "the largest amount that something can hold, or the largest number of people that a place can hold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_capacity_1",
+          "sentence": "The stadium has a capacity of forty thousand people.",
+          "target": "capacity",
+          "ipa": "/ðʌ ˈsteɪdiʌm ˈhæz ʌ ˈkʌpæsʌti ˈʌv ˈfɔɹti ˈθaʊzʌnd ˈpipʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_capacity_2",
+          "sentence": "The hall was filled to capacity.",
+          "target": "capacity",
+          "ipa": "/ðʌ ˈhɔl ˈwɑz ˈfɪld ˈtu ˈkʌpæsʌti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈpæs.ə.ti/",
+  "ipa_accent": "en-US"
+}

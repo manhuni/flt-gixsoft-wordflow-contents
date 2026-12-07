@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_breakthrough",
+  "text": "breakthrough",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_breakthrough_1",
+      "pos": "noun",
+      "definition": "an important new discovery or development that helps to solve a problem",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_breakthrough_1",
+          "sentence": "Scientists say they have made a breakthrough in the fight against the disease.",
+          "target": "breakthrough",
+          "ipa": "/ˈsaɪʌntɪsts ˈseɪ ˈðeɪ ˈhæv ˈmeɪd ʌ ˈbɹeɪkθɹu ɪn ðʌ ˈfaɪt ˈʌɡɛnst ðʌ ˈdɪziz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_breakthrough_2",
+          "sentence": "The new battery is a real breakthrough.",
+          "target": "breakthrough",
+          "ipa": "/ðʌ ˈnu ˈbætɝi ˈɪz ʌ ˈɹil ˈbɹeɪkθɹu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹeɪk.θɹu/",
+  "ipa_accent": "en-US"
+}

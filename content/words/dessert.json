@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dessert",
+  "text": "dessert",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dessert_1",
+      "pos": "noun",
+      "definition": "sweet food eaten at the end of a meal",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dessert_1",
+          "sentence": "What's for dessert?",
+          "target": "dessert",
+          "ipa": "/ˈwʌts ˈfɔɹ ˈdɪzɝt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dessert_2",
+          "sentence": "We had ice cream for dessert.",
+          "target": "dessert",
+          "ipa": "/ˈwi ˈhæd ˈaɪs ˈkɹim ˈfɔɹ ˈdɪzɝt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzɝt/",
+  "ipa_accent": "en-US"
+}

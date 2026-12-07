@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_climbing",
+  "text": "climbing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_climbing_1",
+      "pos": "noun",
+      "definition": "the sport of going up mountains, rocks, or special walls, using your hands and feet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_climbing_1",
+          "sentence": "We went climbing in the mountains last summer.",
+          "target": "climbing",
+          "ipa": "/ˈwi ˈwɛnt ˈklaɪmɪŋ ɪn ðʌ ˈmaʊntʌnz ˈlæst ˈsʌmɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_climbing_2",
+          "sentence": "Climbing is a hard sport, but she loves it.",
+          "target": "Climbing",
+          "ipa": "/ˈklaɪmɪŋ ˈɪz ʌ ˈhɑɹd ˈspɔɹt ˈbʌt ˈʃi ˈlʌvz ˈɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklaɪ.mɪŋ/",
+  "ipa_accent": "en-US"
+}

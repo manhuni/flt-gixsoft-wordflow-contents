@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deeply",
+  "text": "deeply",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deeply_1",
+      "pos": "noun",
+      "definition": "very much, or to a great degree",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deeply_1",
+          "sentence": "I'm deeply sorry for what happened.",
+          "target": "deeply",
+          "ipa": "/ˈaɪm ˈdipli ˈsɑɹi ˈfɔɹ ˈwʌt ˈhæpʌnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deeply_2",
+          "sentence": "She was deeply hurt by his words.",
+          "target": "deeply",
+          "ipa": "/ˈʃi ˈwɑz ˈdipli ˈhɝt ˈbaɪ ˈhɪz ˈwɝdz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdip.li/",
+  "ipa_accent": "en-US"
+}

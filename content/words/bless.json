@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bless",
+  "text": "bless",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bless_1",
+      "pos": "noun",
+      "definition": "ask God to protect someone or something and to give them good things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bless_1",
+          "sentence": "The old woman blessed her grandchildren before they left.",
+          "target": "bless",
+          "ipa": "/ðʌ ˈoʊld ˈwʊmʌn ˈblɛsɪd hɝ ˈɡɹæntʃɪldɹʌn ˈbɪfɔɹ ˈðeɪ ˈlɛft/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bless_2",
+          "sentence": "May God bless you and your family.",
+          "target": "bless",
+          "ipa": "/ˈmeɪ ˈɡɑd ˈblɛs ˈju ʌnd ˈjɔɹ ˈfæmʌli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blɛs/",
+  "ipa_accent": "en-US"
+}

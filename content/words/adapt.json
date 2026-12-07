@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_adapt",
+  "text": "adapt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_adapt_1",
+      "pos": "noun",
+      "definition": "change the way you behave or think so that you can deal with a new situation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_adapt_1",
+          "sentence": "Children usually adapt quickly to a new school.",
+          "target": "adapt",
+          "ipa": "/ˈtʃɪldɹʌn ˈjuʒʌwʌli ˈʌdæpt ˈkwɪkli ˈtu ʌ ˈnu ˈskul/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_adapt_2",
+          "sentence": "It took me a few months to adapt to the cold weather.",
+          "target": "adapt",
+          "ipa": "/ˈɪt ˈtʊk ˈmi ʌ ˈfju ˈmʌnθs ˈtu ˈʌdæpt ˈtu ðʌ ˈkoʊld ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈdæpt/",
+  "ipa_accent": "en-US"
+}

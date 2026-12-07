@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blessing",
+  "text": "blessing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blessing_1",
+      "pos": "noun",
+      "definition": "something good that you are lucky to have, or that brings help or happiness",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blessing_1",
+          "sentence": "Good health is a blessing.",
+          "target": "blessing",
+          "ipa": "/ˈɡʊd ˈhɛlθ ˈɪz ʌ ˈblɛsɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blessing_2",
+          "sentence": "The rain was a blessing for the farmers after the long dry summer.",
+          "target": "blessing",
+          "ipa": "/ðʌ ˈɹeɪn ˈwɑz ʌ ˈblɛsɪŋ ˈfɔɹ ðʌ ˈfɑɹmɝz ˈæftɝ ðʌ ˈlɔŋ ˈdɹaɪ ˈsʌmɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈblɛs.ɪŋ/",
+  "ipa_accent": "en-US"
+}

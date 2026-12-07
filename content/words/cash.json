@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cash",
+  "text": "cash",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cash_1",
+      "pos": "noun",
+      "definition": "money in the form of coins and paper money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cash_1",
+          "sentence": "Do you have any cash on you?",
+          "target": "cash",
+          "ipa": "/ˈdu ˈju ˈhæv ˈɛni ˈkæʃ ˈɑn ˈju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cash_2",
+          "sentence": "I paid for the shoes in cash.",
+          "target": "cash",
+          "ipa": "/ˈaɪ ˈpeɪd ˈfɔɹ ðʌ ˈʃuz ɪn ˈkæʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæʃ/",
+  "ipa_accent": "en-US"
+}

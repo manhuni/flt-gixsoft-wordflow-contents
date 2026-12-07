@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beneficial",
+  "text": "beneficial",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beneficial_1",
+      "pos": "noun",
+      "definition": "having a good effect; helping someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beneficial_1",
+          "sentence": "Fresh air and plenty of sleep are beneficial to your health.",
+          "target": "beneficial",
+          "ipa": "/ˈfɹɛʃ ˈɛɹ ʌnd ˈplɛnti ˈʌv ˈslip ˈɑɹ ˈbɛnʌfɪʃʌl ˈtu ˈjɔɹ ˈhɛlθ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beneficial_2",
+          "sentence": "The new rules should be beneficial for small businesses.",
+          "target": "beneficial",
+          "ipa": "/ðʌ ˈnu ˈɹulz ˈʃʊd ˈbi ˈbɛnʌfɪʃʌl ˈfɔɹ ˈsmɔl ˈbɪznʌsʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌbɛ.nəˈfɪ.ʃəl/",
+  "ipa_accent": "en-US"
+}

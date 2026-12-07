@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attitude",
+  "text": "attitude",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attitude_1",
+      "pos": "noun",
+      "definition": "the way you think or feel about something, which often shows in the way you behave",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attitude_1",
+          "sentence": "She has a very positive attitude to her work.",
+          "target": "attitude",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈvɛɹi ˈpɑzʌtɪv ˈætʌtud ˈtu hɝ ˈwɝk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attitude_2",
+          "sentence": "What's your attitude toward the new rules?",
+          "target": "attitude",
+          "ipa": "/ˈwʌts ˈjɔɹ ˈætʌtud ˈtʌwɔɹd ðʌ ˈnu ˈɹulz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæt.ə.tud/",
+  "ipa_accent": "en-US"
+}

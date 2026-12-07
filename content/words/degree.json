@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_degree",
+  "text": "degree",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_degree_1",
+      "pos": "noun",
+      "definition": "a unit for measuring temperature",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_degree_1",
+          "sentence": "It's thirty degrees outside today.",
+          "target": "degree",
+          "ipa": "/ˈɪts ˈθɝdi ˈdɪɡɹiz ˈaʊtsaɪd ˈtʌdeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_degree_2",
+          "sentence": "The temperature fell to five degrees below zero last night.",
+          "target": "degree",
+          "ipa": "/ðʌ ˈtɛmpɹʌtʃɝ ˈfɛl ˈtu ˈfaɪv ˈdɪɡɹiz ˈbɪloʊ ˈzɪɹoʊ ˈlæst ˈnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈɡɹi/",
+  "ipa_accent": "en-US"
+}

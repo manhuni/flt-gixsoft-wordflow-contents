@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_definition",
+  "text": "definition",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_definition_1",
+      "pos": "noun",
+      "definition": "a statement of what a word or a phrase means",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_definition_1",
+          "sentence": "Look up the definition in a dictionary.",
+          "target": "definition",
+          "ipa": "/ˈlʊk ˈʌp ðʌ ˈdɛfʌnɪʃʌn ɪn ʌ ˈdɪkʃʌnɛɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_definition_2",
+          "sentence": "Can you give me a simple definition of this word?",
+          "target": "definition",
+          "ipa": "/ˈkæn ˈju ˈɡɪv ˈmi ʌ ˈsɪmpʌl ˈdɛfʌnɪʃʌn ˈʌv ˈðɪs ˈwɝd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɛf.əˈnɪʃ.ən/",
+  "ipa_accent": "en-US"
+}

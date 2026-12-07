@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_claw",
+  "text": "claw",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_claw_1",
+      "pos": "noun",
+      "definition": "one of the sharp, curved nails on the foot of an animal or a bird",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_claw_1",
+          "sentence": "The cat dug its claws into my leg.",
+          "target": "claw",
+          "ipa": "/ðʌ ˈkæt ˈdʌɡ ˈɪts ˈklɔz ˈɪntu ˈmaɪ ˈlɛɡ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_claw_2",
+          "sentence": "The bird held the fish tightly in its claws.",
+          "target": "claw",
+          "ipa": "/ðʌ ˈbɝd ˈhɛld ðʌ ˈfɪʃ ˈtaɪtli ɪn ˈɪts ˈklɔz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɔ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bra",
+  "text": "bra",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bra_1",
+      "pos": "noun",
+      "definition": "a piece of underwear that women wear to cover and support the front of their chest",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bra_1",
+          "sentence": "She bought a new bra and some socks.",
+          "target": "bra",
+          "ipa": "/ˈʃi ˈbɑt ʌ ˈnu ˈbɹɑ ʌnd ˈsʌm ˈsɑks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bra_2",
+          "sentence": "This bra is too tight, so I'll take it back.",
+          "target": "bra",
+          "ipa": "/ˈðɪs ˈbɹɑ ˈɪz ˈtu ˈtaɪt ˈsoʊ ˈaɪl ˈteɪk ˈɪt ˈbæk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹɑ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_creature",
+  "text": "creature",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_creature_1",
+      "pos": "noun",
+      "definition": "an animal, a bird, a fish, or an insect of any kind",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_creature_1",
+          "sentence": "The forest is full of strange creatures.",
+          "target": "creature",
+          "ipa": "/ðʌ ˈfɔɹʌst ˈɪz ˈfʊl ˈʌv ˈstɹeɪndʒ ˈkɹitʃɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_creature_2",
+          "sentence": "We found a small creature under the rock.",
+          "target": "creature",
+          "ipa": "/ˈwi ˈfaʊnd ʌ ˈsmɔl ˈkɹitʃɝ ˈʌndɝ ðʌ ˈɹɑk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹi.tʃɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_appropriate",
+  "text": "appropriate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_appropriate_1",
+      "pos": "noun",
+      "definition": "suitable or right for a particular situation, purpose, or person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_appropriate_1",
+          "sentence": "Jeans are not appropriate for a job interview.",
+          "target": "appropriate",
+          "ipa": "/ˈdʒinz ˈɑɹ ˈnɑt ˈʌpɹoʊpɹiʌt ˈfɔɹ ʌ ˈdʒɑb ˈɪntɝvju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_appropriate_2",
+          "sentence": "Please wait for an appropriate moment to ask your question.",
+          "target": "appropriate",
+          "ipa": "/ˈpliz ˈweɪt ˈfɔɹ ˈæn ˈʌpɹoʊpɹiʌt ˈmoʊmʌnt ˈtu ˈæsk ˈjɔɹ ˈkwɛstʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɹoʊ.pɹi.ət/",
+  "ipa_accent": "en-US"
+}

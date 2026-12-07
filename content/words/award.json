@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_award",
+  "text": "award",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_award_1",
+      "pos": "noun",
+      "definition": "a prize, or another sign of praise such as a cup or a special piece of paper, that is given to someone for doing something well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_award_1",
+          "sentence": "She won an award for her first novel.",
+          "target": "award",
+          "ipa": "/ˈʃi ˈwʌn ˈæn ˈʌwɔɹd ˈfɔɹ hɝ ˈfɝst ˈnɑvʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_award_2",
+          "sentence": "The award for best actor went to a young newcomer.",
+          "target": "award",
+          "ipa": "/ðʌ ˈʌwɔɹd ˈfɔɹ ˈbɛst ˈæktɝ ˈwɛnt ˈtu ʌ ˈjʌŋ ˈnukʌmɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈwɔɹd/",
+  "ipa_accent": "en-US"
+}

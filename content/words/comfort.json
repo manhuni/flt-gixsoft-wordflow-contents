@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_comfort",
+  "text": "comfort",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_comfort_1",
+      "pos": "noun",
+      "definition": "a pleasant state in which you feel relaxed and have no pain, and are not too hot or too cold",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_comfort_1",
+          "sentence": "These shoes are made for comfort, not for style.",
+          "target": "comfort",
+          "ipa": "/ˈðiz ˈʃuz ˈɑɹ ˈmeɪd ˈfɔɹ ˈkʌmfɝt ˈnɑt ˈfɔɹ ˈstaɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_comfort_2",
+          "sentence": "You can watch the game in the comfort of your own home.",
+          "target": "comfort",
+          "ipa": "/ˈju ˈkæn ˈwɑtʃ ðʌ ˈɡeɪm ɪn ðʌ ˈkʌmfɝt ˈʌv ˈjɔɹ ˈoʊn ˈhoʊm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌm.fɚt/",
+  "ipa_accent": "en-US"
+}

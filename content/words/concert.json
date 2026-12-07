@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_concert",
+  "text": "concert",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_concert_1",
+      "pos": "noun",
+      "definition": "a performance of music by one or more musicians or singers in front of an audience",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_concert_1",
+          "sentence": "We went to a rock concert last night.",
+          "target": "concert",
+          "ipa": "/ˈwi ˈwɛnt ˈtu ʌ ˈɹɑk ˈkɑnsɝt ˈlæst ˈnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_concert_2",
+          "sentence": "The orchestra is giving a concert on Friday.",
+          "target": "concert",
+          "ipa": "/ðʌ ˈɔɹkʌstɹʌ ˈɪz ˈɡɪvɪŋ ʌ ˈkɑnsɝt ˈɑn ˈfɹaɪdi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.sɚt/",
+  "ipa_accent": "en-US"
+}

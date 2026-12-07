@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_backward",
+  "text": "backward",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_backward_1",
+      "pos": "noun",
+      "definition": "in the direction that is behind you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_backward_1",
+          "sentence": "She took a step backward.",
+          "target": "backward",
+          "ipa": "/ˈʃi ˈtʊk ʌ ˈstɛp ˈbækwɝd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_backward_2",
+          "sentence": "He fell backward into the pool.",
+          "target": "backward",
+          "ipa": "/ˈhi ˈfɛl ˈbækwɝd ˈɪntu ðʌ ˈpul/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæk.wɚd/",
+  "ipa_accent": "en-US"
+}

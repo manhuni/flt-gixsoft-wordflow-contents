@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_barber",
+  "text": "barber",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_barber_1",
+      "pos": "noun",
+      "definition": "a person whose job is cutting men's hair and sometimes shaving them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_barber_1",
+          "sentence": "I need to go to the barber this week.",
+          "target": "barber",
+          "ipa": "/ˈaɪ ˈnid ˈtu ˈɡoʊ ˈtu ðʌ ˈbɑɹbɝ ˈðɪs ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_barber_2",
+          "sentence": "My barber has been cutting my hair for ten years.",
+          "target": "barber",
+          "ipa": "/ˈmaɪ ˈbɑɹbɝ ˈhæz ˈbɪn ˈkʌtɪŋ ˈmaɪ ˈhɛɹ ˈfɔɹ ˈtɛn ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɑɹ.bɚ/",
+  "ipa_accent": "en-US"
+}

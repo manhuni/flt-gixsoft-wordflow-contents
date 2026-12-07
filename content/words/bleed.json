@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bleed",
+  "text": "bleed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bleed_1",
+      "pos": "noun",
+      "definition": "lose blood from an injury",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bleed_1",
+          "sentence": "The cut on his hand was bleeding badly.",
+          "target": "bleed",
+          "ipa": "/ðʌ ˈkʌt ˈɑn ˈhɪz ˈhænd ˈwɑz ˈblidɪŋ ˈbædli/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bleed_2",
+          "sentence": "Her knee was bleeding after the fall.",
+          "target": "bleed",
+          "ipa": "/hɝ ˈni ˈwɑz ˈblidɪŋ ˈæftɝ ðʌ ˈfɔl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blid/",
+  "ipa_accent": "en-US"
+}

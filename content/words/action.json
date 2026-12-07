@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_action",
+  "text": "action",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_action_1",
+      "pos": "noun",
+      "definition": "the process of doing something, especially to achieve a goal, rather than just talking or thinking about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_action_1",
+          "sentence": "The time for talking is over; now we need action.",
+          "target": "action",
+          "ipa": "/ðʌ ˈtaɪm ˈfɔɹ ˈtɔkɪŋ ˈɪz ˈoʊvɝ ˈnaʊ ˈwi ˈnid ˈækʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_action_2",
+          "sentence": "The company promised swift action on the problem.",
+          "target": "action",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈpɹɑmʌst ˈswɪft ˈækʃʌn ˈɑn ðʌ ˈpɹɑblʌm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæk.ʃən/",
+  "ipa_accent": "en-US"
+}

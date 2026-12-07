@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_critical",
+  "text": "critical",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_critical_1",
+      "pos": "noun",
+      "definition": "saying what you think is bad or wrong about someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_critical_1",
+          "sentence": "The report was highly critical of the hospital.",
+          "target": "critical",
+          "ipa": "/ðʌ ˈɹipɔɹt ˈwɑz ˈhaɪli ˈkɹɪtɪkʌl ˈʌv ðʌ ˈhɑspɪtʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_critical_2",
+          "sentence": "Why are you always so critical?",
+          "target": "critical",
+          "ipa": "/ˈwaɪ ˈɑɹ ˈju ˈɔlweɪz ˈsoʊ ˈkɹɪtɪkʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹɪt.ɪ.kəl/",
+  "ipa_accent": "en-US"
+}

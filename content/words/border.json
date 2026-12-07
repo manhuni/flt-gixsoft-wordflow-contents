@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_border",
+  "text": "border",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_border_1",
+      "pos": "noun",
+      "definition": "the line that divides two countries or areas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_border_1",
+          "sentence": "They crossed the border at night.",
+          "target": "border",
+          "ipa": "/ˈðeɪ ˈkɹɔst ðʌ ˈbɔɹdɝ ˈæt ˈnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_border_2",
+          "sentence": "The town is close to the border with the next country.",
+          "target": "border",
+          "ipa": "/ðʌ ˈtaʊn ˈɪz ˈkloʊs ˈtu ðʌ ˈbɔɹdɝ ˈwɪð ðʌ ˈnɛkst ˈkʌntɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɔɹ.dɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_childhood",
+  "text": "childhood",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_childhood_1",
+      "pos": "noun",
+      "definition": "the time of a person's life when they are a child",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_childhood_1",
+          "sentence": "She had a happy childhood on a farm.",
+          "target": "childhood",
+          "ipa": "/ˈʃi ˈhæd ʌ ˈhæpi ˈtʃaɪldhʊd ˈɑn ʌ ˈfɑɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_childhood_2",
+          "sentence": "I spent most of my childhood near the sea.",
+          "target": "childhood",
+          "ipa": "/ˈaɪ ˈspɛnt ˈmoʊst ˈʌv ˈmaɪ ˈtʃaɪldhʊd ˈnɪɹ ðʌ ˈsi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃaɪldˌhʊd/",
+  "ipa_accent": "en-US"
+}

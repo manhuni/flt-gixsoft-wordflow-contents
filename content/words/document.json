@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_document",
+  "text": "document",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_document_1",
+      "pos": "noun",
+      "definition": "an official paper that gives information or proves something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_document_1",
+          "sentence": "Please bring your passport and other travel documents.",
+          "target": "document",
+          "ipa": "/ˈpliz ˈbɹɪŋ ˈjɔɹ ˈpæspɔɹt ʌnd ˈʌðɝ ˈtɹævʌl ˈdɑkjʌmʌnts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_document_2",
+          "sentence": "She signed the documents at the bank.",
+          "target": "document",
+          "ipa": "/ˈʃi ˈsaɪnd ðʌ ˈdɑkjʌmʌnts ˈæt ðʌ ˈbæŋk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɑk.jə.mənt/",
+  "ipa_accent": "en-US"
+}

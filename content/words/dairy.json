@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dairy",
+  "text": "dairy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dairy_1",
+      "pos": "noun",
+      "definition": "milk and foods that are made from milk, such as butter and cheese",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dairy_1",
+          "sentence": "My doctor told me to cut down on dairy.",
+          "target": "dairy",
+          "ipa": "/ˈmaɪ ˈdɑktɝ ˈtoʊld ˈmi ˈtu ˈkʌt ˈdaʊn ˈɑn ˈdɛɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dairy_2",
+          "sentence": "She doesn't eat meat or dairy.",
+          "target": "dairy",
+          "ipa": "/ˈʃi ˈdʌzʌnt ˈit ˈmit ˈɔɹ ˈdɛɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛɹ.i/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dip",
+  "text": "dip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dip_1",
+      "pos": "noun",
+      "definition": "put something into a liquid for a short time and take it out again",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dip_1",
+          "sentence": "She dipped her bread in the soup.",
+          "target": "dip",
+          "ipa": "/ˈʃi ˈdɪpt hɝ ˈbɹɛd ɪn ðʌ ˈsup/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dip_2",
+          "sentence": "Dip the brush into the paint and wipe off the extra.",
+          "target": "Dip",
+          "ipa": "/ˈdɪp ðʌ ˈbɹʌʃ ˈɪntu ðʌ ˈpeɪnt ʌnd ˈwaɪp ˈɔf ðʌ ˈɛkstɹʌ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪp/",
+  "ipa_accent": "en-US"
+}

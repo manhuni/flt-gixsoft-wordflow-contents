@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clause",
+  "text": "clause",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clause_1",
+      "pos": "noun",
+      "definition": "a group of words that contains a subject and a verb and forms a sentence or part of a sentence",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clause_1",
+          "sentence": "A long sentence often has more than one clause.",
+          "target": "clause",
+          "ipa": "/ʌ ˈlɔŋ ˈsɛntʌns ˈɔfʌn ˈhæz ˈmɔɹ ˈðæn ˈwʌn ˈklɔz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clause_2",
+          "sentence": "Underline the main clause in each sentence.",
+          "target": "clause",
+          "ipa": "/ˈʌndɝlaɪn ðʌ ˈmeɪn ˈklɔz ɪn ˈitʃ ˈsɛntʌns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɔz/",
+  "ipa_accent": "en-US"
+}

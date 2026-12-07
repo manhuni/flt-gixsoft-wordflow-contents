@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_banned",
+  "text": "banned",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_banned_1",
+      "pos": "noun",
+      "definition": "not allowed by an official rule or law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_banned_1",
+          "sentence": "The player tested positive for a banned substance.",
+          "target": "banned",
+          "ipa": "/ðʌ ˈpleɪɝ ˈtɛstʌd ˈpɑzʌtɪv ˈfɔɹ ʌ ˈbænd ˈsʌbstʌns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_banned_2",
+          "sentence": "The library had a display of banned books.",
+          "target": "banned",
+          "ipa": "/ðʌ ˈlaɪbɹɛɹi ˈhæd ʌ ˈdɪspleɪ ˈʌv ˈbænd ˈbʊks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bænd/",
+  "ipa_accent": "en-US"
+}

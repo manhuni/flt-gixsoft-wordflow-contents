@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_business",
+  "text": "business",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_business_1",
+      "pos": "noun",
+      "definition": "the work of making, buying, and selling goods or services for money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_business_1",
+          "sentence": "She wants to go into business when she finishes school.",
+          "target": "business",
+          "ipa": "/ˈʃi ˈwɑnts ˈtu ˈɡoʊ ˈɪntu ˈbɪznʌs ˈwɛn ˈʃi ˈfɪnɪʃɪz ˈskul/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_business_2",
+          "sentence": "Business is good this year.",
+          "target": "Business",
+          "ipa": "/ˈbɪznʌs ˈɪz ˈɡʊd ˈðɪs ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɪz.nəs/",
+  "ipa_accent": "en-US"
+}

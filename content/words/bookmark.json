@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bookmark",
+  "text": "bookmark",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bookmark_1",
+      "pos": "noun",
+      "definition": "a narrow piece of paper, card, or leather that someone puts between the pages of a book to mark the place where they stopped reading",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bookmark_1",
+          "sentence": "She used an old bus ticket as a bookmark.",
+          "target": "bookmark",
+          "ipa": "/ˈʃi ˈjust ˈæn ˈoʊld ˈbʌs ˈtɪkʌt ˈæz ʌ ˈbʊkmɑɹk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bookmark_2",
+          "sentence": "I lost my bookmark, so I can't remember which page I was on.",
+          "target": "bookmark",
+          "ipa": "/ˈaɪ ˈlɔst ˈmaɪ ˈbʊkmɑɹk ˈsoʊ ˈaɪ ˈkænt ˈɹɪmɛmbɝ ˈwɪtʃ ˈpeɪdʒ ˈaɪ ˈwɑz ˈɑn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʊk.mɑɹk/",
+  "ipa_accent": "en-US"
+}

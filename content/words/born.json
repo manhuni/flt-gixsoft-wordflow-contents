@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_born",
+  "text": "born",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_born_1",
+      "pos": "noun",
+      "definition": "having come out of the mother's body at the start of life",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_born_1",
+          "sentence": "I was born in a small village.",
+          "target": "born",
+          "ipa": "/ˈaɪ ˈwɑz ˈbɔɹn ɪn ʌ ˈsmɔl ˈvɪlʌdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_born_2",
+          "sentence": "My sister was born on a Sunday.",
+          "target": "born",
+          "ipa": "/ˈmaɪ ˈsɪstɝ ˈwɑz ˈbɔɹn ˈɑn ʌ ˈsʌndeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɔɹn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_awful",
+  "text": "awful",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_awful_1",
+      "pos": "noun",
+      "definition": "very bad or unpleasant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_awful_1",
+          "sentence": "The weather was awful all week.",
+          "target": "awful",
+          "ipa": "/ðʌ ˈwɛðɝ ˈwɑz ˈɑfʌl ˈɔl ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_awful_2",
+          "sentence": "What an awful thing to say!",
+          "target": "awful",
+          "ipa": "/ˈwʌt ˈæn ˈɑfʌl ˈθɪŋ ˈtu ˈseɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔ.fəl/",
+  "ipa_accent": "en-US"
+}

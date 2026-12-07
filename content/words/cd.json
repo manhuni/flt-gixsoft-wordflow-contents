@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cd",
+  "text": "CD",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cd_1",
+      "pos": "noun",
+      "definition": "a small, flat, round piece of plastic on which music or information is stored",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cd_1",
+          "sentence": "I still have a box of my old CDs.",
+          "target": "CD",
+          "ipa": "/ˈaɪ ˈstɪl ˈhæv ʌ ˈbɑks ˈʌv ˈmaɪ ˈoʊld ˈsidiz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cd_2",
+          "sentence": "The album is out on CD and as a download.",
+          "target": "CD",
+          "ipa": "/ðʌ ˈælbʌm ˈɪz ˈaʊt ˈɑn ˈsidi ʌnd ˈæz ʌ ˈdaʊnloʊd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌsiˈdi/",
+  "ipa_accent": "en-US"
+}

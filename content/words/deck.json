@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deck",
+  "text": "deck",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deck_1",
+      "pos": "noun",
+      "definition": "a floor of a ship or a boat, especially the open one on top",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deck_1",
+          "sentence": "We sat on deck and watched the sun go down.",
+          "target": "deck",
+          "ipa": "/ˈwi ˈsæt ˈɑn ˈdɛk ʌnd ˈwɑtʃt ðʌ ˈsʌn ˈɡoʊ ˈdaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deck_2",
+          "sentence": "The passengers went below deck when it started to rain.",
+          "target": "deck",
+          "ipa": "/ðʌ ˈpæsʌndʒɝz ˈwɛnt ˈbɪloʊ ˈdɛk ˈwɛn ˈɪt ˈstɑɹtʌd ˈtu ˈɹeɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɛk/",
+  "ipa_accent": "en-US"
+}

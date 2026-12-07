@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blade",
+  "text": "blade",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blade_1",
+      "pos": "noun",
+      "definition": "the flat, sharp part of a knife, a tool, or a weapon, which does the cutting",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blade_1",
+          "sentence": "Be careful: the blade is very sharp.",
+          "target": "blade",
+          "ipa": "/ˈbi ˈkɛɹfʌl ðʌ ˈbleɪd ˈɪz ˈvɛɹi ˈʃɑɹp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blade_2",
+          "sentence": "This knife has a short blade.",
+          "target": "blade",
+          "ipa": "/ˈðɪs ˈnaɪf ˈhæz ʌ ˈʃɔɹt ˈbleɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bleɪd/",
+  "ipa_accent": "en-US"
+}

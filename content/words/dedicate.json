@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dedicate",
+  "text": "dedicate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dedicate_1",
+      "pos": "noun",
+      "definition": "give all or a lot of your time and effort to something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dedicate_1",
+          "sentence": "She dedicated her life to helping children.",
+          "target": "dedicate",
+          "ipa": "/ˈʃi ˈdɛdʌkeɪtʌd hɝ ˈlaɪf ˈtu ˈhɛlpɪŋ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dedicate_2",
+          "sentence": "He has dedicated himself to his music.",
+          "target": "dedicate",
+          "ipa": "/ˈhi ˈhæz ˈdɛdʌkeɪtʌd ˈhɪmsɛlf ˈtu ˈhɪz ˈmjuzɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛd.ɪ.keɪt/",
+  "ipa_accent": "en-US"
+}

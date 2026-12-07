@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_advise",
+  "text": "advise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_advise_1",
+      "pos": "noun",
+      "definition": "tell someone what you think they should do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_advise_1",
+          "sentence": "The doctor advised me to rest for a few days.",
+          "target": "advise",
+          "ipa": "/ðʌ ˈdɑktɝ ˈædvaɪzd ˈmi ˈtu ˈɹɛst ˈfɔɹ ʌ ˈfju ˈdeɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_advise_2",
+          "sentence": "I'd advise against driving in this weather.",
+          "target": "advise",
+          "ipa": "/ˈaɪd ˈædvaɪz ˈʌɡɛnst ˈdɹaɪvɪŋ ɪn ˈðɪs ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ədˈvaɪz/",
+  "ipa_accent": "en-US"
+}

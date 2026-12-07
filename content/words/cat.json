@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cat",
+  "text": "cat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cat_1",
+      "pos": "noun",
+      "definition": "a small animal with soft fur, sharp claws, and a long tail, often kept as a pet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cat_1",
+          "sentence": "We have two cats and a dog.",
+          "target": "cat",
+          "ipa": "/ˈwi ˈhæv ˈtu ˈkæts ʌnd ʌ ˈdɔɡ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cat_2",
+          "sentence": "The cat is sleeping on the sofa again.",
+          "target": "cat",
+          "ipa": "/ðʌ ˈkæt ˈɪz ˈslipɪŋ ˈɑn ðʌ ˈsoʊfʌ ˈʌɡɛn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæt/",
+  "ipa_accent": "en-US"
+}

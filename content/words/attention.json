@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attention",
+  "text": "attention",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attention_1",
+      "pos": "noun",
+      "definition": "careful listening, watching, or thinking about something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attention_1",
+          "sentence": "Please pay attention to what I'm saying.",
+          "target": "attention",
+          "ipa": "/ˈpliz ˈpeɪ ˈʌtɛnʃʌn ˈtu ˈwʌt ˈaɪm ˈseɪɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attention_2",
+          "sentence": "The teacher tried to get the children's attention.",
+          "target": "attention",
+          "ipa": "/ðʌ ˈtitʃɝ ˈtɹaɪd ˈtu ˈɡɛt ðʌ ˈtʃɪldɹʌnz ˈʌtɛnʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtɛn.ʃən/",
+  "ipa_accent": "en-US"
+}

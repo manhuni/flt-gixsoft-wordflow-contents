@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_curve",
+  "text": "curve",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_curve_1",
+      "pos": "noun",
+      "definition": "a line or a shape that bends smoothly, with no straight parts or corners",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_curve_1",
+          "sentence": "Drive slowly. There's a sharp curve in the road ahead.",
+          "target": "curve",
+          "ipa": "/ˈdɹaɪv ˈsloʊli ˈðɛɹz ʌ ˈʃɑɹp ˈkɝv ɪn ðʌ ˈɹoʊd ˈʌhɛd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_curve_2",
+          "sentence": "The river makes a wide curve around the town.",
+          "target": "curve",
+          "ipa": "/ðʌ ˈɹɪvɝ ˈmeɪks ʌ ˈwaɪd ˈkɝv ˈɝaʊnd ðʌ ˈtaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɝv/",
+  "ipa_accent": "en-US"
+}

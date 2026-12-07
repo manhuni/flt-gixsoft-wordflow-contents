@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_contrast",
+  "text": "contrast",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_contrast_1",
+      "pos": "noun",
+      "definition": "a clear difference between two or more people or things when you compare them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_contrast_1",
+          "sentence": "There is a sharp contrast between the two brothers.",
+          "target": "contrast",
+          "ipa": "/ˈðɛɹ ˈɪz ʌ ˈʃɑɹp ˈkɑntɹæst ˈbɪtwin ðʌ ˈtu ˈbɹʌðɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_contrast_2",
+          "sentence": "The contrast between the old town and the new town is striking.",
+          "target": "contrast",
+          "ipa": "/ðʌ ˈkɑntɹæst ˈbɪtwin ðʌ ˈoʊld ˈtaʊn ʌnd ðʌ ˈnu ˈtaʊn ˈɪz ˈstɹaɪkɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.tɹæst/",
+  "ipa_accent": "en-US"
+}

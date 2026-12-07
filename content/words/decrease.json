@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_decrease",
+  "text": "decrease",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_decrease_1",
+      "pos": "noun",
+      "definition": "a fall in the amount, number, or level of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_decrease_1",
+          "sentence": "There has been a decrease in the number of visitors this year.",
+          "target": "decrease",
+          "ipa": "/ˈðɛɹ ˈhæz ˈbɪn ʌ ˈdikɹis ɪn ðʌ ˈnʌmbɝ ˈʌv ˈvɪzʌtɝz ˈðɪs ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_decrease_2",
+          "sentence": "The figures show a sharp decrease in sales.",
+          "target": "decrease",
+          "ipa": "/ðʌ ˈfɪɡjɝz ˈʃoʊ ʌ ˈʃɑɹp ˈdikɹis ɪn ˈseɪlz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdi.kɹis/",
+  "ipa_accent": "en-US"
+}

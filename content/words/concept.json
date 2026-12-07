@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_concept",
+  "text": "concept",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_concept_1",
+      "pos": "noun",
+      "definition": "an idea of what something is or how it works, especially a general idea",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_concept_1",
+          "sentence": "Young children find the concept of time hard to understand.",
+          "target": "concept",
+          "ipa": "/ˈjʌŋ ˈtʃɪldɹʌn ˈfaɪnd ðʌ ˈkɑnsɛpt ˈʌv ˈtaɪm ˈhɑɹd ˈtu ˈʌndɝstænd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_concept_2",
+          "sentence": "The basic concept is simple, but the details are complex.",
+          "target": "concept",
+          "ipa": "/ðʌ ˈbeɪsɪk ˈkɑnsɛpt ˈɪz ˈsɪmpʌl ˈbʌt ðʌ ˈdɪteɪlz ˈɑɹ ˈkɑmplɛks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.sɛpt/",
+  "ipa_accent": "en-US"
+}

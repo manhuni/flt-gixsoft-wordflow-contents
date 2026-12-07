@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coding",
+  "text": "coding",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coding_1",
+      "pos": "noun",
+      "definition": "the work of writing instructions for computers in a language that they can follow",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coding_1",
+          "sentence": "She learned coding at a summer camp.",
+          "target": "coding",
+          "ipa": "/ˈʃi ˈlɝnɪd ˈkoʊdɪŋ ˈæt ʌ ˈsʌmɝ ˈkæmp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coding_2",
+          "sentence": "Coding is a useful skill in many jobs.",
+          "target": "Coding",
+          "ipa": "/ˈkoʊdɪŋ ˈɪz ʌ ˈjusfʌl ˈskɪl ɪn ˈmɛni ˈdʒɑbz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkoʊ.dɪŋ/",
+  "ipa_accent": "en-US"
+}

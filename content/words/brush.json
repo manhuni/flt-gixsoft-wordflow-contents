@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_brush",
+  "text": "brush",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_brush_1",
+      "pos": "noun",
+      "definition": "a tool made of many hairs, thin pieces of plastic, or wires fixed to a handle, used for cleaning, painting, or making hair neat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_brush_1",
+          "sentence": "She painted the door with a wide brush.",
+          "target": "brush",
+          "ipa": "/ˈʃi ˈpeɪntʌd ðʌ ˈdɔɹ ˈwɪð ʌ ˈwaɪd ˈbɹʌʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_brush_2",
+          "sentence": "Use a stiff brush to clean your shoes.",
+          "target": "brush",
+          "ipa": "/ˈjuz ʌ ˈstɪf ˈbɹʌʃ ˈtu ˈklin ˈjɔɹ ˈʃuz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹʌʃ/",
+  "ipa_accent": "en-US"
+}

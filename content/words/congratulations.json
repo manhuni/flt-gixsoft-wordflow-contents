@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_congratulations",
+  "text": "congratulations",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_congratulations_1",
+      "pos": "noun",
+      "definition": "used to tell someone that you are happy about their success or their good news",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_congratulations_1",
+          "sentence": "Congratulations! You passed the test!",
+          "target": "Congratulations",
+          "ipa": "/ˈkʌnɡɹætʃʌleɪʃʌnz ˈju ˈpæst ðʌ ˈtɛst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_congratulations_2",
+          "sentence": "Congratulations on your new baby.",
+          "target": "Congratulations",
+          "ipa": "/ˈkʌnɡɹætʃʌleɪʃʌnz ˈɑn ˈjɔɹ ˈnu ˈbeɪbi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˌɡɹætʃ.əˈleɪ.ʃənz/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_basics",
+  "text": "basics",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_basics_1",
+      "pos": "noun",
+      "definition": "the simplest and most important facts, ideas, or skills of a subject or activity, which you learn first",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_basics_1",
+          "sentence": "The first week of the course covers the basics.",
+          "target": "basics",
+          "ipa": "/ðʌ ˈfɝst ˈwik ˈʌv ðʌ ˈkɔɹs ˈkʌvɝz ðʌ ˈbeɪsɪks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_basics_2",
+          "sentence": "She taught me the basics of cooking before I left home.",
+          "target": "basics",
+          "ipa": "/ˈʃi ˈtɔt ˈmi ðʌ ˈbeɪsɪks ˈʌv ˈkʊkɪŋ ˈbɪfɔɹ ˈaɪ ˈlɛft ˈhoʊm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪ.sɪks/",
+  "ipa_accent": "en-US"
+}

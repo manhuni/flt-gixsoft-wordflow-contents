@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dedication",
+  "text": "dedication",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dedication_1",
+      "pos": "noun",
+      "definition": "the quality of giving a lot of time and effort to something because you think it is important",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dedication_1",
+          "sentence": "Her dedication to her students is clear to everyone.",
+          "target": "dedication",
+          "ipa": "/hɝ ˈdɛdʌkeɪʃʌn ˈtu hɝ ˈstudʌnts ˈɪz ˈklɪɹ ˈtu ˈɛvɹiwʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dedication_2",
+          "sentence": "It takes years of dedication to become a doctor.",
+          "target": "dedication",
+          "ipa": "/ˈɪt ˈteɪks ˈjɪɹz ˈʌv ˈdɛdʌkeɪʃʌn ˈtu ˈbɪkʌm ʌ ˈdɑktɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɛd.ɪˈkeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

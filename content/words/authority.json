@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_authority",
+  "text": "authority",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_authority_1",
+      "pos": "noun",
+      "definition": "the power to give orders and to make people obey them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_authority_1",
+          "sentence": "Only the manager has the authority to sign the contract.",
+          "target": "authority",
+          "ipa": "/ˈoʊnli ðʌ ˈmænʌdʒɝ ˈhæz ðʌ ˈʌθɔɹʌti ˈtu ˈsaɪn ðʌ ˈkɑntɹækt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_authority_2",
+          "sentence": "Parents need to have some authority over their children.",
+          "target": "authority",
+          "ipa": "/ˈpɛɹʌnts ˈnid ˈtu ˈhæv ˈsʌm ˈʌθɔɹʌti ˈoʊvɝ ˈðɛɹ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈθɔɹ.ə.ti/",
+  "ipa_accent": "en-US"
+}

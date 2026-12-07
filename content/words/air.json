@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_air",
+  "text": "air",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_air_1",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that people and animals breathe",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_air_1",
+          "sentence": "Open a window and let some fresh air in.",
+          "target": "air",
+          "ipa": "/ˈoʊpʌn ʌ ˈwɪndoʊ ʌnd ˈlɛt ˈsʌm ˈfɹɛʃ ˈɛɹ ɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_air_2",
+          "sentence": "The air in the city is often polluted.",
+          "target": "air",
+          "ipa": "/ðʌ ˈɛɹ ɪn ðʌ ˈsɪti ˈɪz ˈɔfʌn ˈpʌlutʌd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɛɹ/",
+  "ipa_accent": "en-US"
+}

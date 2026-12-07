@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_depressing",
+  "text": "depressing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_depressing_1",
+      "pos": "noun",
+      "definition": "making you feel sad and without hope",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_depressing_1",
+          "sentence": "The news on TV is so depressing these days.",
+          "target": "depressing",
+          "ipa": "/ðʌ ˈnuz ˈɑn ˈtivi ˈɪz ˈsoʊ ˈdɪpɹɛsɪŋ ˈðiz ˈdeɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_depressing_2",
+          "sentence": "It's depressing to see so many empty stores on Main Street.",
+          "target": "depressing",
+          "ipa": "/ˈɪts ˈdɪpɹɛsɪŋ ˈtu ˈsi ˈsoʊ ˈmɛni ˈɛmpti ˈstɔɹz ˈɑn ˈmeɪn ˈstɹit/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈpɹɛs.ɪŋ/",
+  "ipa_accent": "en-US"
+}

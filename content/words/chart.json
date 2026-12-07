@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chart",
+  "text": "chart",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chart_1",
+      "pos": "noun",
+      "definition": "a drawing that shows information in a simple way, often with lines, bars, or a circle divided into parts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chart_1",
+          "sentence": "The chart shows how sales have changed over the year.",
+          "target": "chart",
+          "ipa": "/ðʌ ˈtʃɑɹt ˈʃoʊz ˈhaʊ ˈseɪlz ˈhæv ˈtʃeɪndʒd ˈoʊvɝ ðʌ ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chart_2",
+          "sentence": "Mari drew a chart of the class's favorite foods.",
+          "target": "chart",
+          "ipa": "/ˈmɑɹi ˈdɹu ʌ ˈtʃɑɹt ˈʌv ðʌ ˈklæsɪz ˈfeɪvɝɪt ˈfudz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃɑɹt/",
+  "ipa_accent": "en-US"
+}

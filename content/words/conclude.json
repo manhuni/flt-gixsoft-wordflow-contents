@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_conclude",
+  "text": "conclude",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_conclude_1",
+      "pos": "noun",
+      "definition": "decide that something is true after thinking about the facts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_conclude_1",
+          "sentence": "The doctors concluded that the illness was not serious.",
+          "target": "conclude",
+          "ipa": "/ðʌ ˈdɑktɝz ˈkʌnkludʌd ˈðæt ðʌ ˈɪlnʌs ˈwɑz ˈnɑt ˈsɪɹiʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_conclude_2",
+          "sentence": "We concluded that the plan would not work.",
+          "target": "conclude",
+          "ipa": "/ˈwi ˈkʌnkludʌd ˈðæt ðʌ ˈplæn ˈwʊd ˈnɑt ˈwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈklud/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_custom",
+  "text": "custom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_custom_1",
+      "pos": "noun",
+      "definition": "a way of behaving that has been accepted for a long time by the people of a place or a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_custom_1",
+          "sentence": "It's a local custom to give gifts at the new year.",
+          "target": "custom",
+          "ipa": "/ˈɪts ʌ ˈloʊkʌl ˈkʌstʌm ˈtu ˈɡɪv ˈɡɪfts ˈæt ðʌ ˈnu ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_custom_2",
+          "sentence": "Every country has its own customs.",
+          "target": "custom",
+          "ipa": "/ˈɛvɝi ˈkʌntɹi ˈhæz ˈɪts ˈoʊn ˈkʌstʌmz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌs.təm/",
+  "ipa_accent": "en-US"
+}

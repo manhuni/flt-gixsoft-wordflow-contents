@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blueberry",
+  "text": "blueberry",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blueberry_1",
+      "pos": "noun",
+      "definition": "a small, round, dark blue fruit that grows on a bush and is often eaten fresh or cooked in cakes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blueberry_1",
+          "sentence": "I put a handful of blueberries on my cereal.",
+          "target": "I",
+          "ipa": "/ˈaɪ ˈpʊt ʌ ˈhændfʊl ˈʌv ˈblubɛɹiz ˈɑn ˈmaɪ ˈsɪɹiʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blueberry_2",
+          "sentence": "We went to the farm to pick blueberries.",
+          "target": "We",
+          "ipa": "/ˈwi ˈwɛnt ˈtu ðʌ ˈfɑɹm ˈtu ˈpɪk ˈblubɛɹiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈblu.bɛɹ.i/",
+  "ipa_accent": "en-US"
+}

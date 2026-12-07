@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_an",
+  "text": "an",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_an_1",
+      "pos": "noun",
+      "definition": "used before a singular countable noun beginning with a vowel sound, to talk about a person or thing without saying which one, especially the first time it is mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_an_1",
+          "sentence": "I saw an owl in the garden last night.",
+          "target": "an",
+          "ipa": "/ˈaɪ ˈsɔ ˈæn ˈaʊl ɪn ðʌ ˈɡɑɹdʌn ˈlæst ˈnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_an_2",
+          "sentence": "Would you like an apple?",
+          "target": "an",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ˈæn ˈæpʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ən/",
+  "ipa_accent": "en-US"
+}

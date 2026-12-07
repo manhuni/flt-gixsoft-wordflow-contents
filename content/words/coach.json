@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coach",
+  "text": "coach",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coach_1",
+      "pos": "noun",
+      "definition": "a person who trains a person or a team in a sport",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coach_1",
+          "sentence": "The coach made the players run around the field ten times.",
+          "target": "coach",
+          "ipa": "/ðʌ ˈkoʊtʃ ˈmeɪd ðʌ ˈpleɪɝz ˈɹʌn ˈɝaʊnd ðʌ ˈfild ˈtɛn ˈtaɪmz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coach_2",
+          "sentence": "She's the basketball coach at our school.",
+          "target": "coach",
+          "ipa": "/ˈʃiz ðʌ ˈbæskʌtbɔl ˈkoʊtʃ ˈæt ˈaʊɝ ˈskul/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊtʃ/",
+  "ipa_accent": "en-US"
+}

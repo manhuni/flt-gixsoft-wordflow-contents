@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_culture",
+  "text": "culture",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_culture_1",
+      "pos": "noun",
+      "definition": "the customs, beliefs, language, food, and way of life of a particular group of people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_culture_1",
+          "sentence": "Food is an important part of every culture.",
+          "target": "culture",
+          "ipa": "/ˈfud ˈɪz ˈæn ˈɪmpɔɹtʌnt ˈpɑɹt ˈʌv ˈɛvɝi ˈkʌltʃɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_culture_2",
+          "sentence": "Living abroad taught her a lot about other cultures.",
+          "target": "culture",
+          "ipa": "/ˈlɪvɪŋ ˈʌbɹɔd ˈtɔt hɝ ʌ ˈlɑt ˈʌbaʊt ˈʌðɝ ˈkʌltʃɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌl.tʃɚ/",
+  "ipa_accent": "en-US"
+}

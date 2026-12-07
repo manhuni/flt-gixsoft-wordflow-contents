@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_completely",
+  "text": "completely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_completely_1",
+      "pos": "noun",
+      "definition": "in every way or in every part; totally",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_completely_1",
+          "sentence": "I completely forgot about the meeting.",
+          "target": "completely",
+          "ipa": "/ˈaɪ ˈkʌmplitli ˈfɝɡɑt ˈʌbaʊt ðʌ ˈmitɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_completely_2",
+          "sentence": "The room was completely empty.",
+          "target": "completely",
+          "ipa": "/ðʌ ˈɹum ˈwɑz ˈkʌmplitli ˈɛmpti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈplit.li/",
+  "ipa_accent": "en-US"
+}

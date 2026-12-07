@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_banker",
+  "text": "banker",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_banker_1",
+      "pos": "noun",
+      "definition": "a person who owns a bank or has an important job in a bank",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_banker_1",
+          "sentence": "Her father is a banker.",
+          "target": "banker",
+          "ipa": "/hɝ ˈfɑðɝ ˈɪz ʌ ˈbæŋkɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_banker_2",
+          "sentence": "The bankers met to talk about the new rules.",
+          "target": "banker",
+          "ipa": "/ðʌ ˈbæŋkɝz ˈmɛt ˈtu ˈtɔk ˈʌbaʊt ðʌ ˈnu ˈɹulz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæŋ.kɚ/",
+  "ipa_accent": "en-US"
+}

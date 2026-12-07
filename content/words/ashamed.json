@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ashamed",
+  "text": "ashamed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ashamed_1",
+      "pos": "noun",
+      "definition": "feeling bad and guilty because of something wrong or stupid that you have done, or that someone close to you has done",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ashamed_1",
+          "sentence": "I'm ashamed of what I said to her.",
+          "target": "ashamed",
+          "ipa": "/ˈaɪm ˈʌʃeɪmd ˈʌv ˈwʌt ˈaɪ ˈsɛd ˈtu hɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ashamed_2",
+          "sentence": "He was too ashamed to tell his parents about the accident.",
+          "target": "ashamed",
+          "ipa": "/ˈhi ˈwɑz ˈtu ˈʌʃeɪmd ˈtu ˈtɛl ˈhɪz ˈpɛɹʌnts ˈʌbaʊt ðʌ ˈæksʌdʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈʃeɪmd/",
+  "ipa_accent": "en-US"
+}

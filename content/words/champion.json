@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_champion",
+  "text": "champion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_champion_1",
+      "pos": "noun",
+      "definition": "a person, an animal, or a team that has won a competition, especially in a sport",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_champion_1",
+          "sentence": "She is the world tennis champion.",
+          "target": "champion",
+          "ipa": "/ˈʃi ˈɪz ðʌ ˈwɝld ˈtɛnʌs ˈtʃæmpiʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_champion_2",
+          "sentence": "The defending champion lost in the first round.",
+          "target": "champion",
+          "ipa": "/ðʌ ˈdɪfɛndɪŋ ˈtʃæmpiʌn ˈlɔst ɪn ðʌ ˈfɝst ˈɹaʊnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃæm.pi.ən/",
+  "ipa_accent": "en-US"
+}

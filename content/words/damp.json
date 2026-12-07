@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_damp",
+  "text": "damp",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_damp_1",
+      "pos": "noun",
+      "definition": "slightly wet, often in a way that is not pleasant",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_damp_1",
+          "sentence": "The towels are still damp.",
+          "target": "damp",
+          "ipa": "/ðʌ ˈtaʊʌlz ˈɑɹ ˈstɪl ˈdæmp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_damp_2",
+          "sentence": "Wipe the table with a damp cloth.",
+          "target": "damp",
+          "ipa": "/ˈwaɪp ðʌ ˈteɪbʌl ˈwɪð ʌ ˈdæmp ˈklɔθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dæmp/",
+  "ipa_accent": "en-US"
+}

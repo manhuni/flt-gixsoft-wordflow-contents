@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bone",
+  "text": "bone",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bone_1",
+      "pos": "noun",
+      "definition": "one of the hard white parts inside the body of a person or an animal that together form its frame",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bone_1",
+          "sentence": "He broke a bone in his foot.",
+          "target": "bone",
+          "ipa": "/ˈhi ˈbɹoʊk ʌ ˈboʊn ɪn ˈhɪz ˈfʊt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bone_2",
+          "sentence": "The dog was chewing a bone.",
+          "target": "bone",
+          "ipa": "/ðʌ ˈdɔɡ ˈwɑz ˈtʃuɪŋ ʌ ˈboʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/boʊn/",
+  "ipa_accent": "en-US"
+}

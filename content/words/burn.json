@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_burn",
+  "text": "burn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_burn_1",
+      "pos": "noun",
+      "definition": "an injury to the skin caused by fire, heat, the sun, or a strong chemical",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_burn_1",
+          "sentence": "She has a small burn on her arm from the oven.",
+          "target": "burn",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈsmɔl ˈbɝn ˈɑn hɝ ˈɑɹm ˈfɹʌm ðʌ ˈʌvʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_burn_2",
+          "sentence": "He was taken to the hospital with serious burns.",
+          "target": "burn",
+          "ipa": "/ˈhi ˈwɑz ˈteɪkʌn ˈtu ðʌ ˈhɑspɪtʌl ˈwɪð ˈsɪɹiʌs ˈbɝnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɝn/",
+  "ipa_accent": "en-US"
+}

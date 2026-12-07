@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dismiss",
+  "text": "dismiss",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dismiss_1",
+      "pos": "noun",
+      "definition": "decide that an idea, a feeling, or a person is not important or not worth thinking about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dismiss_1",
+          "sentence": "She dismissed the idea as silly.",
+          "target": "dismiss",
+          "ipa": "/ˈʃi ˈdɪsmɪst ðʌ ˈaɪdiʌ ˈæz ˈsɪli/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dismiss_2",
+          "sentence": "Don't dismiss his advice too quickly.",
+          "target": "dismiss",
+          "ipa": "/ˈdoʊnt ˈdɪsmɪs ˈhɪz ˈædvaɪs ˈtu ˈkwɪkli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈmɪs/",
+  "ipa_accent": "en-US"
+}

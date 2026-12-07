@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chain",
+  "text": "chain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chain_1",
+      "pos": "noun",
+      "definition": "a line of metal rings joined together, used for pulling, holding, or fastening things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chain_1",
+          "sentence": "The gate was locked with a heavy chain.",
+          "target": "chain",
+          "ipa": "/ðʌ ˈɡeɪt ˈwɑz ˈlɑkt ˈwɪð ʌ ˈhɛvi ˈtʃeɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chain_2",
+          "sentence": "The chain on my bicycle came off.",
+          "target": "chain",
+          "ipa": "/ðʌ ˈtʃeɪn ˈɑn ˈmaɪ ˈbaɪsɪkʌl ˈkeɪm ˈɔf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃeɪn/",
+  "ipa_accent": "en-US"
+}

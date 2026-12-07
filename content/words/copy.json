@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_copy",
+  "text": "copy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_copy_1",
+      "pos": "noun",
+      "definition": "something that is made to be exactly the same as something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_copy_1",
+          "sentence": "Please make two copies of this letter.",
+          "target": "Please",
+          "ipa": "/ˈpliz ˈmeɪk ˈtu ˈkɑpiz ˈʌv ˈðɪs ˈlɛtɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_copy_2",
+          "sentence": "Keep a copy of your passport in a safe place.",
+          "target": "copy",
+          "ipa": "/ˈkip ʌ ˈkɑpi ˈʌv ˈjɔɹ ˈpæspɔɹt ɪn ʌ ˈseɪf ˈpleɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑ.pi/",
+  "ipa_accent": "en-US"
+}

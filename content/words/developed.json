@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_developed",
+  "text": "developed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_developed_1",
+      "pos": "noun",
+      "definition": "having many industries, a lot of wealth, and modern services",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_developed_1",
+          "sentence": "Most developed countries have good public health care.",
+          "target": "developed",
+          "ipa": "/ˈmoʊst ˈdɪvɛlʌpt ˈkʌntɹiz ˈhæv ˈɡʊd ˈpʌblɪk ˈhɛlθ ˈkɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_developed_2",
+          "sentence": "She grew up in a developing country and moved to a developed one.",
+          "target": "developed",
+          "ipa": "/ˈʃi ˈɡɹu ˈʌp ɪn ʌ ˈdɪvɛlʌpɪŋ ˈkʌntɹi ʌnd ˈmuvd ˈtu ʌ ˈdɪvɛlʌpt ˈwʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɛl.əpt/",
+  "ipa_accent": "en-US"
+}

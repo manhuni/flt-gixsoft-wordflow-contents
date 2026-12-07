@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_direction",
+  "text": "direction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_direction_1",
+      "pos": "noun",
+      "definition": "the way that someone or something is moving, pointing, or facing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_direction_1",
+          "sentence": "The wind suddenly changed direction.",
+          "target": "direction",
+          "ipa": "/ðʌ ˈwaɪnd ˈsʌdʌnli ˈtʃeɪndʒd ˈdɝɛkʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_direction_2",
+          "sentence": "They walked off in the direction of the river.",
+          "target": "direction",
+          "ipa": "/ˈðeɪ ˈwɔkt ˈɔf ɪn ðʌ ˈdɝɛkʃʌn ˈʌv ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dəˈɹɛk.ʃən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cinema",
+  "text": "cinema",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cinema_1",
+      "pos": "noun",
+      "definition": "a building where people pay to watch films on a large screen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cinema_1",
+          "sentence": "Let's go to the cinema tonight.",
+          "target": "cinema",
+          "ipa": "/ˈlɛts ˈɡoʊ ˈtu ðʌ ˈsɪnʌmʌ ˈtʌnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cinema_2",
+          "sentence": "The cinema was almost empty on a Monday afternoon.",
+          "target": "cinema",
+          "ipa": "/ðʌ ˈsɪnʌmʌ ˈwɑz ˈɔlmoʊst ˈɛmpti ˈɑn ʌ ˈmʌndi ˈæftɝnun/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪn.ə.mə/",
+  "ipa_accent": "en-US"
+}

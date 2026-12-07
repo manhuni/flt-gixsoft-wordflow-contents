@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_diverse",
+  "text": "diverse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_diverse_1",
+      "pos": "noun",
+      "definition": "including many different types of people or things, or very different from each other",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_diverse_1",
+          "sentence": "The city has a very diverse population.",
+          "target": "diverse",
+          "ipa": "/ðʌ ˈsɪti ˈhæz ʌ ˈvɛɹi ˈdaɪvɝs ˈpɑpjʌleɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_diverse_2",
+          "sentence": "Our students come from diverse backgrounds.",
+          "target": "diverse",
+          "ipa": "/ˈaʊɝ ˈstudʌnts ˈkʌm ˈfɹʌm ˈdaɪvɝs ˈbækɡɹaʊndz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/daɪˈvɝs/",
+  "ipa_accent": "en-US"
+}

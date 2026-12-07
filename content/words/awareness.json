@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_awareness",
+  "text": "awareness",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_awareness_1",
+      "pos": "noun",
+      "definition": "knowledge or understanding that something exists or is important",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_awareness_1",
+          "sentence": "Children need some awareness of the dangers of the road.",
+          "target": "awareness",
+          "ipa": "/ˈtʃɪldɹʌn ˈnid ˈsʌm ˈʌwɛɹnʌs ˈʌv ðʌ ˈdeɪndʒɝz ˈʌv ðʌ ˈɹoʊd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_awareness_2",
+          "sentence": "She showed little awareness of how her words hurt other people.",
+          "target": "awareness",
+          "ipa": "/ˈʃi ˈʃoʊd ˈlɪtʌl ˈʌwɛɹnʌs ˈʌv ˈhaʊ hɝ ˈwɝdz ˈhɝt ˈʌðɝ ˈpipʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈwɛɹ.nəs/",
+  "ipa_accent": "en-US"
+}

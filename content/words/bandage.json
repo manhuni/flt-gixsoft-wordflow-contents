@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bandage",
+  "text": "bandage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bandage_1",
+      "pos": "noun",
+      "definition": "a long, narrow piece of cloth that you wrap around a part of the body that is hurt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bandage_1",
+          "sentence": "The nurse put a clean bandage on my arm.",
+          "target": "bandage",
+          "ipa": "/ðʌ ˈnɝs ˈpʊt ʌ ˈklin ˈbændɪdʒ ˈɑn ˈmaɪ ˈɑɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bandage_2",
+          "sentence": "His head was wrapped in bandages.",
+          "target": "bandage",
+          "ipa": "/ˈhɪz ˈhɛd ˈwɑz ˈɹæpt ɪn ˈbændʌdʒʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæn.dɪdʒ/",
+  "ipa_accent": "en-US"
+}

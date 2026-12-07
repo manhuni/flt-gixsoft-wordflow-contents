@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_band",
+  "text": "band",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_band_1",
+      "pos": "noun",
+      "definition": "a group of musicians who play music together, especially popular music or jazz",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_band_1",
+          "sentence": "My brother plays guitar in a band.",
+          "target": "band",
+          "ipa": "/ˈmaɪ ˈbɹʌðɝ ˈpleɪz ˈɡɪtɑɹ ɪn ʌ ˈbænd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_band_2",
+          "sentence": "The band is going on tour next month.",
+          "target": "band",
+          "ipa": "/ðʌ ˈbænd ˈɪz ˈɡoʊɪŋ ˈɑn ˈtʊɹ ˈnɛkst ˈmʌnθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bænd/",
+  "ipa_accent": "en-US"
+}

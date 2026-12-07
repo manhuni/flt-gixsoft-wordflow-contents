@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_card",
+  "text": "card",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_card_1",
+      "pos": "noun",
+      "definition": "a folded piece of stiff paper with a picture on the front and a message inside, sent on a special day",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_card_1",
+          "sentence": "Did you send Mari a birthday card?",
+          "target": "card",
+          "ipa": "/ˈdɪd ˈju ˈsɛnd ˈmɑɹi ʌ ˈbɝθdeɪ ˈkɑɹd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_card_2",
+          "sentence": "We got lots of cards when the baby was born.",
+          "target": "card",
+          "ipa": "/ˈwi ˈɡɑt ˈlɑts ˈʌv ˈkɑɹdz ˈwɛn ðʌ ˈbeɪbi ˈwɑz ˈbɔɹn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɑɹd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_defend",
+  "text": "defend",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_defend_1",
+      "pos": "noun",
+      "definition": "protect someone or something from attack or harm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_defend_1",
+          "sentence": "The soldiers defended the city against attack.",
+          "target": "defend",
+          "ipa": "/ðʌ ˈsoʊldʒɝz ˈdɪfɛndʌd ðʌ ˈsɪti ˈʌɡɛnst ˈʌtæk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_defend_2",
+          "sentence": "She raised her arms to defend herself.",
+          "target": "defend",
+          "ipa": "/ˈʃi ˈɹeɪzd hɝ ˈɑɹmz ˈtu ˈdɪfɛnd ˈhɝsɛlf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈfɛnd/",
+  "ipa_accent": "en-US"
+}

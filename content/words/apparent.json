@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_apparent",
+  "text": "apparent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_apparent_1",
+      "pos": "noun",
+      "definition": "easy to see, notice, or understand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_apparent_1",
+          "sentence": "It soon became apparent that the plan would not work.",
+          "target": "apparent",
+          "ipa": "/ˈɪt ˈsun ˈbɪkeɪm ˈʌpɛɹʌnt ˈðæt ðʌ ˈplæn ˈwʊd ˈnɑt ˈwɝk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_apparent_2",
+          "sentence": "Her pleasure was apparent to everyone in the room.",
+          "target": "apparent",
+          "ipa": "/hɝ ˈplɛʒɝ ˈwɑz ˈʌpɛɹʌnt ˈtu ˈɛvɹiwʌn ɪn ðʌ ˈɹum/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpæɹ.ənt/",
+  "ipa_accent": "en-US"
+}

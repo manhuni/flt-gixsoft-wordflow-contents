@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clearly",
+  "text": "clearly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clearly_1",
+      "pos": "noun",
+      "definition": "in a way that is easy to see, hear, or understand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clearly_1",
+          "sentence": "Please speak clearly so that everyone can hear.",
+          "target": "clearly",
+          "ipa": "/ˈpliz ˈspik ˈklɪɹli ˈsoʊ ˈðæt ˈɛvɹiwʌn ˈkæn ˈhiɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clearly_2",
+          "sentence": "The exits are clearly marked.",
+          "target": "clearly",
+          "ipa": "/ðʌ ˈɛɡzɪts ˈɑɹ ˈklɪɹli ˈmɑɹkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklɪɹ.li/",
+  "ipa_accent": "en-US"
+}

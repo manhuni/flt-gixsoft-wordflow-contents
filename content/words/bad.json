@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bad",
+  "text": "bad",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bad_1",
+      "pos": "noun",
+      "definition": "of poor quality; not good",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bad_1",
+          "sentence": "The food at that restaurant was really bad.",
+          "target": "bad",
+          "ipa": "/ðʌ ˈfud ˈæt ˈðæt ˈɹɛstɝɑnt ˈwɑz ˈɹɪli ˈbæd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bad_2",
+          "sentence": "It was a bad movie, but the music was good.",
+          "target": "bad",
+          "ipa": "/ˈɪt ˈwɑz ʌ ˈbæd ˈmuvi ˈbʌt ðʌ ˈmjuzɪk ˈwɑz ˈɡʊd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bæd/",
+  "ipa_accent": "en-US"
+}

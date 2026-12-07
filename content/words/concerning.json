@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_concerning",
+  "text": "concerning",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_concerning_1",
+      "pos": "noun",
+      "definition": "causing worry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_concerning_1",
+          "sentence": "The test results are a little concerning.",
+          "target": "concerning",
+          "ipa": "/ðʌ ˈtɛst ˈɹɪzʌlts ˈɑɹ ʌ ˈlɪtʌl ˈkʌnsɝnɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_concerning_2",
+          "sentence": "It's concerning that nobody has heard from her.",
+          "target": "concerning",
+          "ipa": "/ˈɪts ˈkʌnsɝnɪŋ ˈðæt ˈnoʊbɑdi ˈhæz ˈhɝd ˈfɹʌm hɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈsɝ.nɪŋ/",
+  "ipa_accent": "en-US"
+}

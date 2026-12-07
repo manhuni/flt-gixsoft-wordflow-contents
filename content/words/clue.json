@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clue",
+  "text": "clue",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clue_1",
+      "pos": "noun",
+      "definition": "a piece of information or an object that helps you find the answer to a question or a problem, especially about a crime",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clue_1",
+          "sentence": "The police are still looking for clues.",
+          "target": "clue",
+          "ipa": "/ðʌ ˈpʌlis ˈɑɹ ˈstɪl ˈlʊkɪŋ ˈfɔɹ ˈkluz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clue_2",
+          "sentence": "The muddy boots were an important clue.",
+          "target": "clue",
+          "ipa": "/ðʌ ˈmʌdi ˈbuts wɝ ˈæn ˈɪmpɔɹtʌnt ˈklu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klu/",
+  "ipa_accent": "en-US"
+}

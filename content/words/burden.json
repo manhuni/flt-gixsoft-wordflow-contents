@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_burden",
+  "text": "burden",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_burden_1",
+      "pos": "noun",
+      "definition": "something or someone that causes worry, work, or cost and is hard to deal with",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_burden_1",
+          "sentence": "I don't want to be a burden to my children when I'm old.",
+          "target": "burden",
+          "ipa": "/ˈaɪ ˈdoʊnt ˈwɑnt ˈtu ˈbi ʌ ˈbɝdʌn ˈtu ˈmaɪ ˈtʃɪldɹʌn ˈwɛn ˈaɪm ˈoʊld/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_burden_2",
+          "sentence": "The new tax will be a heavy burden on small businesses.",
+          "target": "burden",
+          "ipa": "/ðʌ ˈnu ˈtæks ˈwɪl ˈbi ʌ ˈhɛvi ˈbɝdʌn ˈɑn ˈsmɔl ˈbɪznʌsʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɝ.dən/",
+  "ipa_accent": "en-US"
+}

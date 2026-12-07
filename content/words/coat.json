@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coat",
+  "text": "coat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coat_1",
+      "pos": "noun",
+      "definition": "a piece of clothing with long sleeves that you wear over your other clothes when you go outside, to keep warm or dry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coat_1",
+          "sentence": "Put your coat on; it's cold outside.",
+          "target": "coat",
+          "ipa": "/ˈpʊt ˈjɔɹ ˈkoʊt ˈɑn ˈɪts ˈkoʊld ˈaʊtsaɪd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coat_2",
+          "sentence": "She hung her coat on the hook by the door.",
+          "target": "coat",
+          "ipa": "/ˈʃi ˈhʌŋ hɝ ˈkoʊt ˈɑn ðʌ ˈhʊk ˈbaɪ ðʌ ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bitter",
+  "text": "bitter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bitter_1",
+      "pos": "noun",
+      "definition": "having a strong, sharp taste that is not sweet, like coffee with no sugar",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bitter_1",
+          "sentence": "This coffee is too bitter for me.",
+          "target": "bitter",
+          "ipa": "/ˈðɪs ˈkɑfi ˈɪz ˈtu ˈbɪtɝ ˈfɔɹ ˈmi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bitter_2",
+          "sentence": "The medicine had a bitter taste.",
+          "target": "bitter",
+          "ipa": "/ðʌ ˈmɛdʌsʌn ˈhæd ʌ ˈbɪtɝ ˈteɪst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɪt.ɚ/",
+  "ipa_accent": "en-US"
+}

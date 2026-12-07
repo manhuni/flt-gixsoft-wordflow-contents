@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ambulance",
+  "text": "ambulance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ambulance_1",
+      "pos": "noun",
+      "definition": "a vehicle with special equipment for taking sick or hurt people to a hospital",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ambulance_1",
+          "sentence": "Call an ambulance!",
+          "target": "ambulance",
+          "ipa": "/ˈkɔl ˈæn ˈæmbjʌlʌns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ambulance_2",
+          "sentence": "The ambulance arrived within minutes.",
+          "target": "ambulance",
+          "ipa": "/ðʌ ˈæmbjʌlʌns ˈɝaɪvd ˈwɪðɪn ˈmɪnʌts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæm.bjə.ləns/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_countable",
+  "text": "countable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_countable_1",
+      "pos": "noun",
+      "definition": "having a plural form and able to be used with **a**, **an**, or a number, as **chair** is but **furniture** is not",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_countable_1",
+          "sentence": "\"Chair\" is a countable noun, but \"furniture\" is not.",
+          "target": "countable",
+          "ipa": "/ˈtʃɛɹ ˈɪz ʌ ˈkaʊntʌbʌl ˈnaʊn ˈbʌt ˈfɝnɪtʃɝ ˈɪz ˈnɑt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_countable_2",
+          "sentence": "Countable nouns take \"many,\" and uncountable nouns take \"much.\"",
+          "target": "countable",
+          "ipa": "/ˈkaʊntʌbʌl ˈnaʊnz ˈteɪk ˈmɛni ʌnd ˈʌnkaʊntʌbʌl ˈnaʊnz ˈteɪk ˈmʌtʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkaʊn.tə.bəl/",
+  "ipa_accent": "en-US"
+}

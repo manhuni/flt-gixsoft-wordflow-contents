@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_brand_new",
+  "text": "brand-new",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_brand_new_1",
+      "pos": "noun",
+      "definition": "completely new, and not used or seen before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_brand_new_1",
+          "sentence": "He just bought a brand-new car.",
+          "target": "brand-new",
+          "ipa": "/ˈhi ˈdʒʌst ˈbɑt ʌ ˈbɹændnwɛ ˈkɑɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_brand_new_2",
+          "sentence": "The shoes are still in the box; they're **brand new**.",
+          "target": "The",
+          "ipa": "/ðʌ ˈʃuz ˈɑɹ ˈstɪl ɪn ðʌ ˈbɑks ˈðɛɹ ˈbɹænd ˈnu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌbɹændˈnu/",
+  "ipa_accent": "en-US"
+}

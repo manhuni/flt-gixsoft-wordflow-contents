@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bald",
+  "text": "bald",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bald_1",
+      "pos": "noun",
+      "definition": "having little or no hair on the head",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bald_1",
+          "sentence": "My father started going bald in his thirties.",
+          "target": "bald",
+          "ipa": "/ˈmaɪ ˈfɑðɝ ˈstɑɹtʌd ˈɡoʊɪŋ ˈbɔld ɪn ˈhɪz ˈθɝtiz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bald_2",
+          "sentence": "He has a bald head and a beard.",
+          "target": "bald",
+          "ipa": "/ˈhi ˈhæz ʌ ˈbɔld ˈhɛd ʌnd ʌ ˈbɪɹd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɔld/",
+  "ipa_accent": "en-US"
+}

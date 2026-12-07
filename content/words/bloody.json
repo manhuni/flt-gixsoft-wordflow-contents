@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bloody",
+  "text": "bloody",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bloody_1",
+      "pos": "noun",
+      "definition": "covered in blood, or with blood coming out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bloody_1",
+          "sentence": "He came home from the game with a bloody nose.",
+          "target": "bloody",
+          "ipa": "/ˈhi ˈkeɪm ˈhoʊm ˈfɹʌm ðʌ ˈɡeɪm ˈwɪð ʌ ˈblʌdi ˈnoʊz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bloody_2",
+          "sentence": "There were bloody footprints on the kitchen floor.",
+          "target": "bloody",
+          "ipa": "/ˈðɛɹ wɝ ˈblʌdi ˈfʊtpɹɪnts ˈɑn ðʌ ˈkɪtʃʌn ˈflɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈblʌ.di/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_awake",
+  "text": "awake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_awake_1",
+      "pos": "noun",
+      "definition": "not sleeping; conscious",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_awake_1",
+          "sentence": "The baby was awake all night.",
+          "target": "awake",
+          "ipa": "/ðʌ ˈbeɪbi ˈwɑz ˈʌweɪk ˈɔl ˈnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_awake_2",
+          "sentence": "Is she awake yet?",
+          "target": "awake",
+          "ipa": "/ˈɪz ˈʃi ˈʌweɪk ˈjɛt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈweɪk/",
+  "ipa_accent": "en-US"
+}

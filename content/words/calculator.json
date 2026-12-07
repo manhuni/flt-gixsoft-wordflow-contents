@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_calculator",
+  "text": "calculator",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_calculator_1",
+      "pos": "noun",
+      "definition": "a small electronic machine, or a program on a phone or a computer, that you use to add, multiply, and do other work with numbers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_calculator_1",
+          "sentence": "You may use a calculator in the test.",
+          "target": "calculator",
+          "ipa": "/ˈju ˈmeɪ ˈjuz ʌ ˈkælkjʌleɪtɝ ɪn ðʌ ˈtɛst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_calculator_2",
+          "sentence": "I worked out the total on my calculator.",
+          "target": "calculator",
+          "ipa": "/ˈaɪ ˈwɝkt ˈaʊt ðʌ ˈtoʊtʌl ˈɑn ˈmaɪ ˈkælkjʌleɪtɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæl.kjə.leɪ.tɚ/",
+  "ipa_accent": "en-US"
+}

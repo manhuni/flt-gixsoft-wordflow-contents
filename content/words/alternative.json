@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_alternative",
+  "text": "alternative",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_alternative_1",
+      "pos": "noun",
+      "definition": "able to be used or done instead of something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_alternative_1",
+          "sentence": "We had to take an alternative route because the bridge was closed.",
+          "target": "alternative",
+          "ipa": "/ˈwi ˈhæd ˈtu ˈteɪk ˈæn ˈɔltɝnʌtɪv ˈɹut ˈbɪkɔz ðʌ ˈbɹɪdʒ ˈwɑz ˈkloʊzd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_alternative_2",
+          "sentence": "Do you have an alternative plan if it rains?",
+          "target": "alternative",
+          "ipa": "/ˈdu ˈju ˈhæv ˈæn ˈɔltɝnʌtɪv ˈplæn ˈɪf ˈɪt ˈɹeɪnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɔlˈtɝ.nə.tɪv/",
+  "ipa_accent": "en-US"
+}

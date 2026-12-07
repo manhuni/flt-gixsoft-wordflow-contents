@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_digital",
+  "text": "digital",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_digital_1",
+      "pos": "noun",
+      "definition": "kept or sent as numbers, so that a computer can use it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_digital_1",
+          "sentence": "All our old photos are now stored in digital form.",
+          "target": "digital",
+          "ipa": "/ˈɔl ˈaʊɝ ˈoʊld ˈfoʊtoʊz ˈɑɹ ˈnaʊ ˈstɔɹd ɪn ˈdɪdʒʌtʌl ˈfɔɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_digital_2",
+          "sentence": "Do you prefer printed books or digital ones?",
+          "target": "digital",
+          "ipa": "/ˈdu ˈju ˈpɹʌfɝ ˈpɹɪntʌd ˈbʊks ˈɔɹ ˈdɪdʒʌtʌl ˈwʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪdʒ.ə.təl/",
+  "ipa_accent": "en-US"
+}

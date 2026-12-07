@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cafe",
+  "text": "cafe",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cafe_1",
+      "pos": "noun",
+      "definition": "a small restaurant that serves coffee, tea, cold drinks, and simple food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cafe_1",
+          "sentence": "We met at a little cafe near the station.",
+          "target": "cafe",
+          "ipa": "/ˈwi ˈmɛt ˈæt ʌ ˈlɪtʌl ˈkʌfeɪ ˈnɪɹ ðʌ ˈsteɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cafe_2",
+          "sentence": "Let's stop at a cafe and have a coffee.",
+          "target": "cafe",
+          "ipa": "/ˈlɛts ˈstɑp ˈæt ʌ ˈkʌfeɪ ʌnd ˈhæv ʌ ˈkɑfi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæˈfeɪ/",
+  "ipa_accent": "en-US"
+}

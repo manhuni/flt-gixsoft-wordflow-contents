@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_advanced",
+  "text": "advanced",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_advanced_1",
+      "pos": "noun",
+      "definition": "using the newest ideas and methods",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_advanced_1",
+          "sentence": "The hospital has the most advanced equipment in the region.",
+          "target": "advanced",
+          "ipa": "/ðʌ ˈhɑspɪtʌl ˈhæz ðʌ ˈmoʊst ˈʌdvænst ˈɪkwɪpmʌnt ɪn ðʌ ˈɹidʒʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_advanced_2",
+          "sentence": "This phone is much more advanced than my old one.",
+          "target": "advanced",
+          "ipa": "/ˈðɪs ˈfoʊn ˈɪz ˈmʌtʃ ˈmɔɹ ˈʌdvænst ˈðæn ˈmaɪ ˈoʊld ˈwʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ədˈvænst/",
+  "ipa_accent": "en-US"
+}

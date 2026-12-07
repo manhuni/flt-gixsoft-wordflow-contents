@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_daylight",
+  "text": "daylight",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_daylight_1",
+      "pos": "noun",
+      "definition": "the natural light of the sun during the day",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_daylight_1",
+          "sentence": "The room gets very little daylight.",
+          "target": "daylight",
+          "ipa": "/ðʌ ˈɹum ˈɡɛts ˈvɛɹi ˈlɪtʌl ˈdeɪlaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_daylight_2",
+          "sentence": "We need to find the path before the daylight goes.",
+          "target": "daylight",
+          "ipa": "/ˈwi ˈnid ˈtu ˈfaɪnd ðʌ ˈpæθ ˈbɪfɔɹ ðʌ ˈdeɪlaɪt ˈɡoʊz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdeɪ.laɪt/",
+  "ipa_accent": "en-US"
+}

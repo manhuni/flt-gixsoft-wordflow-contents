@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_complaint",
+  "text": "complaint",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_complaint_1",
+      "pos": "noun",
+      "definition": "a statement that you are not happy or satisfied with something, often made to a person in authority",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_complaint_1",
+          "sentence": "We made a complaint to the hotel manager about the noise.",
+          "target": "complaint",
+          "ipa": "/ˈwi ˈmeɪd ʌ ˈkʌmpleɪnt ˈtu ðʌ ˈhoʊtɛl ˈmænʌdʒɝ ˈʌbaʊt ðʌ ˈnɔɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_complaint_2",
+          "sentence": "The company has received hundreds of complaints about the new product.",
+          "target": "complaint",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈhæz ˈɹʌsivd ˈhʌndɹʌdz ˈʌv ˈkʌmpleɪnts ˈʌbaʊt ðʌ ˈnu ˈpɹɑdʌkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpleɪnt/",
+  "ipa_accent": "en-US"
+}

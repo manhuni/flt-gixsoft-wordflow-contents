@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_camera",
+  "text": "camera",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_camera_1",
+      "pos": "noun",
+      "definition": "a piece of equipment for taking photographs or making videos",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_camera_1",
+          "sentence": "I forgot to bring my camera.",
+          "target": "camera",
+          "ipa": "/ˈaɪ ˈfɝɡɑt ˈtu ˈbɹɪŋ ˈmaɪ ˈkæmɝʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_camera_2",
+          "sentence": "Most phones now have a good camera.",
+          "target": "camera",
+          "ipa": "/ˈmoʊst ˈfoʊnz ˈnaʊ ˈhæv ʌ ˈɡʊd ˈkæmɝʌ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæm.əɹ.ə/",
+  "ipa_accent": "en-US"
+}

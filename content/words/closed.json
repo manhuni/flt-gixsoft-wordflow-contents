@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_closed",
+  "text": "closed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_closed_1",
+      "pos": "noun",
+      "definition": "not open, so that nothing can go in or out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_closed_1",
+          "sentence": "Keep the windows closed.",
+          "target": "closed",
+          "ipa": "/ˈkip ðʌ ˈwɪndoʊz ˈkloʊzd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_closed_2",
+          "sentence": "The door was closed, so I knocked.",
+          "target": "closed",
+          "ipa": "/ðʌ ˈdɔɹ ˈwɑz ˈkloʊzd ˈsoʊ ˈaɪ ˈnɑkt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kloʊzd/",
+  "ipa_accent": "en-US"
+}

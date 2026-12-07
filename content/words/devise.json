@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_devise",
+  "text": "devise",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_devise_1",
+      "pos": "noun",
+      "definition": "plan or invent a new way of doing something, using careful thought",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_devise_1",
+          "sentence": "We need to devise a new system for paying staff.",
+          "target": "devise",
+          "ipa": "/ˈwi ˈnid ˈtu ˈdɪvaɪz ʌ ˈnu ˈsɪstʌm ˈfɔɹ ˈpeɪɪŋ ˈstæf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_devise_2",
+          "sentence": "She devised a clever plan to raise money for the school.",
+          "target": "devise",
+          "ipa": "/ˈʃi ˈdɪvaɪzd ʌ ˈklɛvɝ ˈplæn ˈtu ˈɹeɪz ˈmʌni ˈfɔɹ ðʌ ˈskul/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvaɪz/",
+  "ipa_accent": "en-US"
+}

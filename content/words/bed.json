@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bed",
+  "text": "bed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bed_1",
+      "pos": "noun",
+      "definition": "a piece of furniture that you lie on to sleep",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bed_1",
+          "sentence": "The hotel room had two small beds.",
+          "target": "bed",
+          "ipa": "/ðʌ ˈhoʊtɛl ˈɹum ˈhæd ˈtu ˈsmɔl ˈbɛdz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bed_2",
+          "sentence": "She sat on the edge of the bed and read.",
+          "target": "bed",
+          "ipa": "/ˈʃi ˈsæt ˈɑn ðʌ ˈɛdʒ ˈʌv ðʌ ˈbɛd ʌnd ˈɹɛd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛd/",
+  "ipa_accent": "en-US"
+}

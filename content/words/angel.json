@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_angel",
+  "text": "angel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_angel_1",
+      "pos": "noun",
+      "definition": "a spirit that serves God, often shown in pictures as a person with wings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_angel_1",
+          "sentence": "The children dressed up as angels for the play.",
+          "target": "angel",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈdɹɛst ˈʌp ˈæz ˈeɪndʒʌlz ˈfɔɹ ðʌ ˈpleɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_angel_2",
+          "sentence": "The painting shows an angel with white wings.",
+          "target": "angel",
+          "ipa": "/ðʌ ˈpeɪntɪŋ ˈʃoʊz ˈæn ˈeɪndʒʌl ˈwɪð ˈwaɪt ˈwɪŋz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪn.dʒəl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_diversity",
+  "text": "diversity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_diversity_1",
+      "pos": "noun",
+      "definition": "a range of many different kinds of things or ideas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_diversity_1",
+          "sentence": "The market sells a great diversity of fruit and vegetables.",
+          "target": "diversity",
+          "ipa": "/ðʌ ˈmɑɹkʌt ˈsɛlz ʌ ˈɡɹeɪt ˈdɪvɝsʌti ˈʌv ˈfɹut ʌnd ˈvɛdʒtʌbʌlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_diversity_2",
+          "sentence": "Students were surprised by the diversity of opinions in the class.",
+          "target": "diversity",
+          "ipa": "/ˈstudʌnts wɝ ˈsɝpɹaɪzd ˈbaɪ ðʌ ˈdɪvɝsʌti ˈʌv ˈʌpɪnjʌnz ɪn ðʌ ˈklæs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɝ.sə.ti/",
+  "ipa_accent": "en-US"
+}

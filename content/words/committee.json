@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_committee",
+  "text": "committee",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_committee_1",
+      "pos": "noun",
+      "definition": "a small group of people chosen to make decisions or plans about something for a larger group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_committee_1",
+          "sentence": "She's on the planning committee for the festival.",
+          "target": "committee",
+          "ipa": "/ˈʃiz ˈɑn ðʌ ˈplænɪŋ ˈkʌmɪti ˈfɔɹ ðʌ ˈfɛstʌvʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_committee_2",
+          "sentence": "The committee meets every Tuesday evening.",
+          "target": "committee",
+          "ipa": "/ðʌ ˈkʌmɪti ˈmits ˈɛvɝi ˈtuzdi ˈivnɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmɪt.i/",
+  "ipa_accent": "en-US"
+}

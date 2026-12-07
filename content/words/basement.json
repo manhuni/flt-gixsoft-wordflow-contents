@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_basement",
+  "text": "basement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_basement_1",
+      "pos": "noun",
+      "definition": "a room or rooms in a building that are partly or completely below the level of the ground",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_basement_1",
+          "sentence": "We keep our bikes in the basement.",
+          "target": "basement",
+          "ipa": "/ˈwi ˈkip ˈaʊɝ ˈbaɪks ɪn ðʌ ˈbeɪsmʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_basement_2",
+          "sentence": "The family lives in a small basement apartment.",
+          "target": "basement",
+          "ipa": "/ðʌ ˈfæmʌli ˈlɪvz ɪn ʌ ˈsmɔl ˈbeɪsmʌnt ˈʌpɑɹtmʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪs.mənt/",
+  "ipa_accent": "en-US"
+}

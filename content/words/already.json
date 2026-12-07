@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_already",
+  "text": "already",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_already_1",
+      "pos": "noun",
+      "definition": "before now, or before a particular time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_already_1",
+          "sentence": "I've already eaten, thanks.",
+          "target": "already",
+          "ipa": "/ˈaɪv ˈɔlɹɛdi ˈitʌn ˈθæŋks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_already_2",
+          "sentence": "She had already left when I arrived.",
+          "target": "already",
+          "ipa": "/ˈʃi ˈhæd ˈɔlɹɛdi ˈlɛft ˈwɛn ˈaɪ ˈɝaɪvd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɔlˈɹɛd.i/",
+  "ipa_accent": "en-US"
+}

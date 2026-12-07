@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clothing",
+  "text": "clothing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clothing_1",
+      "pos": "noun",
+      "definition": "the things that people wear to cover their bodies, especially of a particular type or for a particular purpose",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clothing_1",
+          "sentence": "Wear warm clothing, because it will be cold on the mountain.",
+          "target": "clothing",
+          "ipa": "/ˈwɛɹ ˈwɔɹm ˈkloʊðɪŋ ˈbɪkɔz ˈɪt ˈwɪl ˈbi ˈkoʊld ˈɑn ðʌ ˈmaʊntʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clothing_2",
+          "sentence": "The store sells children's clothing.",
+          "target": "clothing",
+          "ipa": "/ðʌ ˈstɔɹ ˈsɛlz ˈtʃɪldɹʌnz ˈkloʊðɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkloʊ.ðɪŋ/",
+  "ipa_accent": "en-US"
+}

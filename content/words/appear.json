@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_appear",
+  "text": "appear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_appear_1",
+      "pos": "noun",
+      "definition": "come into sight",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_appear_1",
+          "sentence": "A ship appeared on the horizon.",
+          "target": "appear",
+          "ipa": "/ʌ ˈʃɪp ˈʌpɪɹd ˈɑn ðʌ ˈhɝaɪzʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_appear_2",
+          "sentence": "She suddenly appeared in the doorway.",
+          "target": "appear",
+          "ipa": "/ˈʃi ˈsʌdʌnli ˈʌpɪɹd ɪn ðʌ ˈdɔɹweɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɪɹ/",
+  "ipa_accent": "en-US"
+}

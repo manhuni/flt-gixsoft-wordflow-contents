@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_combined",
+  "text": "combined",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_combined_1",
+      "pos": "noun",
+      "definition": "done or produced by two or more people, groups, or things together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_combined_1",
+          "sentence": "Finding the lost child was a combined effort by the police and the neighbors.",
+          "target": "combined",
+          "ipa": "/ˈfaɪndɪŋ ðʌ ˈlɔst ˈtʃaɪld ˈwɑz ʌ ˈkʌmbaɪnd ˈɛfɝt ˈbaɪ ðʌ ˈpʌlis ʌnd ðʌ ˈneɪbɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_combined_2",
+          "sentence": "The combined effect of the wind and the rain was terrible.",
+          "target": "combined",
+          "ipa": "/ðʌ ˈkʌmbaɪnd ˈɪfɛkt ˈʌv ðʌ ˈwaɪnd ʌnd ðʌ ˈɹeɪn ˈwɑz ˈtɛɹʌbʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈbaɪnd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_consumption",
+  "text": "consumption",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_consumption_1",
+      "pos": "noun",
+      "definition": "the amount of energy, fuel, water, food, or another thing that people use",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_consumption_1",
+          "sentence": "Our consumption of electricity goes up in winter.",
+          "target": "consumption",
+          "ipa": "/ˈaʊɝ ˈkʌnsʌmpʃʌn ˈʌv ˈɪlɛktɹɪsʌti ˈɡoʊz ˈʌp ɪn ˈwɪntɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_consumption_2",
+          "sentence": "The new car has much lower fuel consumption than the old one.",
+          "target": "consumption",
+          "ipa": "/ðʌ ˈnu ˈkɑɹ ˈhæz ˈmʌtʃ ˈloʊɝ ˈfjuʌl ˈkʌnsʌmpʃʌn ˈðæn ðʌ ˈoʊld ˈwʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈsʌmp.ʃən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_carpet",
+  "text": "carpet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_carpet_1",
+      "pos": "noun",
+      "definition": "a thick cloth for covering a floor, often covering a whole room",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_carpet_1",
+          "sentence": "We put a new carpet in the bedroom.",
+          "target": "carpet",
+          "ipa": "/ˈwi ˈpʊt ʌ ˈnu ˈkɑɹpʌt ɪn ðʌ ˈbɛdɹum/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_carpet_2",
+          "sentence": "I spilled coffee on the carpet.",
+          "target": "carpet",
+          "ipa": "/ˈaɪ ˈspɪld ˈkɑfi ˈɑn ðʌ ˈkɑɹpʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑɹ.pət/",
+  "ipa_accent": "en-US"
+}

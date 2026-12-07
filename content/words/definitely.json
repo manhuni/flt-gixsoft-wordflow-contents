@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_definitely",
+  "text": "definitely",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_definitely_1",
+      "pos": "noun",
+      "definition": "without any doubt; certainly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_definitely_1",
+          "sentence": "I'll definitely be there on Saturday.",
+          "target": "definitely",
+          "ipa": "/ˈaɪl ˈdɛfʌnʌtli ˈbi ˈðɛɹ ˈɑn ˈsætɝdi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_definitely_2",
+          "sentence": "This is definitely the best pizza in town.",
+          "target": "definitely",
+          "ipa": "/ˈðɪs ˈɪz ˈdɛfʌnʌtli ðʌ ˈbɛst ˈpitsʌ ɪn ˈtaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛf.ə.nət.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_a_m",
+  "text": "a.m.",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_a_m_1",
+      "pos": "noun",
+      "definition": "between midnight and noon, used after a time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_a_m_1",
+          "sentence": "The store opens at 9 a.m.",
+          "target": "a.m.",
+          "ipa": "/ðʌ ˈstɔɹ ˈoʊpʌnz ˈæt ˈnaɪn ʌ ˈɛm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_a_m_2",
+          "sentence": "My flight leaves at 6:15 a.m.",
+          "target": "a.m.",
+          "ipa": "/ˈmaɪ ˈflaɪt ˈlivz ˈæt ˈsɪksfɪtʌnd ʌ ˈɛm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌeɪˈɛm/",
+  "ipa_accent": "en-US"
+}

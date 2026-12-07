@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chin",
+  "text": "chin",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chin_1",
+      "pos": "noun",
+      "definition": "the round part of the face below the mouth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chin_1",
+          "sentence": "He rested his chin on his hand.",
+          "target": "chin",
+          "ipa": "/ˈhi ˈɹɛstʌd ˈhɪz ˈtʃɪn ˈɑn ˈhɪz ˈhænd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chin_2",
+          "sentence": "She has a small scar on her chin.",
+          "target": "chin",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈsmɔl ˈskɑɹ ˈɑn hɝ ˈtʃɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃɪn/",
+  "ipa_accent": "en-US"
+}

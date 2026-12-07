@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dear",
+  "text": "dear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dear_1",
+      "pos": "noun",
+      "definition": "used before a person's name or title at the beginning of a letter or an email",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dear_1",
+          "sentence": "Dear Ana, thank you for your letter.",
+          "target": "Dear",
+          "ipa": "/ˈdɪɹ ˈɑnʌ ˈθæŋk ˈju ˈfɔɹ ˈjɔɹ ˈlɛtɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dear_2",
+          "sentence": "Dear Ms. Kim, thank you for your quick reply.",
+          "target": "Dear",
+          "ipa": "/ˈdɪɹ ˈmɪz ˈkɪm ˈθæŋk ˈju ˈfɔɹ ˈjɔɹ ˈkwɪk ˈɹɪplaɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪɹ/",
+  "ipa_accent": "en-US"
+}

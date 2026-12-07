@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_background",
+  "text": "background",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_background_1",
+      "pos": "noun",
+      "definition": "a person's family, education, and work experience, and the kind of life they have had",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_background_1",
+          "sentence": "She comes from a farming background.",
+          "target": "background",
+          "ipa": "/ˈʃi ˈkʌmz ˈfɹʌm ʌ ˈfɑɹmɪŋ ˈbækɡɹaʊnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_background_2",
+          "sentence": "People from many different backgrounds work here.",
+          "target": "background",
+          "ipa": "/ˈpipʌl ˈfɹʌm ˈmɛni ˈdɪfɝʌnt ˈbækɡɹaʊndz ˈwɝk ˈhiɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæk.ɡɹaʊnd/",
+  "ipa_accent": "en-US"
+}

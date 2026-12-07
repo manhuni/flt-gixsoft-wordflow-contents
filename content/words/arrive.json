@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_arrive",
+  "text": "arrive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_arrive_1",
+      "pos": "noun",
+      "definition": "reach a place at the end of a journey",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_arrive_1",
+          "sentence": "We arrived at the hotel just before dark.",
+          "target": "arrive",
+          "ipa": "/ˈwi ˈɝaɪvd ˈæt ðʌ ˈhoʊtɛl ˈdʒʌst ˈbɪfɔɹ ˈdɑɹk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_arrive_2",
+          "sentence": "The train arrives in the city at noon.",
+          "target": "arrive",
+          "ipa": "/ðʌ ˈtɹeɪn ˈɝaɪvz ɪn ðʌ ˈsɪti ˈæt ˈnun/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈɹaɪv/",
+  "ipa_accent": "en-US"
+}

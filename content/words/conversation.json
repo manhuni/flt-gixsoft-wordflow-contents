@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_conversation",
+  "text": "conversation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_conversation_1",
+      "pos": "noun",
+      "definition": "a talk between two or more people in which they share news, ideas, or feelings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_conversation_1",
+          "sentence": "I had a long conversation with my sister last night.",
+          "target": "conversation",
+          "ipa": "/ˈaɪ ˈhæd ʌ ˈlɔŋ ˈkɑnvɝseɪʃʌn ˈwɪð ˈmaɪ ˈsɪstɝ ˈlæst ˈnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_conversation_2",
+          "sentence": "We got into conversation with an older couple on the train.",
+          "target": "conversation",
+          "ipa": "/ˈwi ˈɡɑt ˈɪntu ˈkɑnvɝseɪʃʌn ˈwɪð ˈæn ˈoʊldɝ ˈkʌpʌl ˈɑn ðʌ ˈtɹeɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkɑn.vɚˈseɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

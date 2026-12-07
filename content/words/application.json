@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_application",
+  "text": "application",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_application_1",
+      "pos": "noun",
+      "definition": "a formal request for something such as a job, a place at a school, or permission, usually in writing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_application_1",
+          "sentence": "I sent my application for the job last week.",
+          "target": "application",
+          "ipa": "/ˈaɪ ˈsɛnt ˈmaɪ ˈæplʌkeɪʃʌn ˈfɔɹ ðʌ ˈdʒɑb ˈlæst ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_application_2",
+          "sentence": "Her application to the university was successful.",
+          "target": "application",
+          "ipa": "/hɝ ˈæplʌkeɪʃʌn ˈtu ðʌ ˈjunʌvɝsʌti ˈwɑz ˈsʌksɛsfʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌæp.lɪˈkeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

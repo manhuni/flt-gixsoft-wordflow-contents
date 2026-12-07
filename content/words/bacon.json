@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bacon",
+  "text": "bacon",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bacon_1",
+      "pos": "noun",
+      "definition": "salted or smoked meat from the back or sides of a pig, usually cut into thin pieces and fried",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bacon_1",
+          "sentence": "We had bacon and eggs for breakfast.",
+          "target": "bacon",
+          "ipa": "/ˈwi ˈhæd ˈbeɪkʌn ʌnd ˈɛɡz ˈfɔɹ ˈbɹɛkfʌst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bacon_2",
+          "sentence": "Fry the bacon until it is crisp.",
+          "target": "bacon",
+          "ipa": "/ˈfɹaɪ ðʌ ˈbeɪkʌn ˈʌntɪl ˈɪt ˈɪz ˈkɹɪsp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪ.kən/",
+  "ipa_accent": "en-US"
+}

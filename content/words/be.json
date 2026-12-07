@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_be",
+  "text": "be",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_be_1",
+      "pos": "noun",
+      "definition": "used with the -ing form of another verb to show that an action is, was, or will be going on over a period of time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_be_1",
+          "sentence": "Yuki **is** studying for her test.",
+          "target": "Yuki",
+          "ipa": "/ˈjuki ˈɪz ˈstʌdiɪŋ ˈfɔɹ hɝ ˈtɛst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_be_2",
+          "sentence": "It **was** raining when we left the house.",
+          "target": "It",
+          "ipa": "/ˈɪt ˈwɑz ˈɹeɪnɪŋ ˈwɛn ˈwi ˈlɛft ðʌ ˈhaʊs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bi/",
+  "ipa_accent": "en-US"
+}

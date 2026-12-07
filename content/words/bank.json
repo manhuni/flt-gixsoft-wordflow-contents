@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bank",
+  "text": "bank",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bank_1",
+      "pos": "noun",
+      "definition": "a business that keeps people's money safe and lends money, or the building where it does this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bank_1",
+          "sentence": "I need to go to the bank before it closes.",
+          "target": "bank",
+          "ipa": "/ˈaɪ ˈnid ˈtu ˈɡoʊ ˈtu ðʌ ˈbæŋk ˈbɪfɔɹ ˈɪt ˈkloʊzɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bank_2",
+          "sentence": "Kim borrowed money from the bank to start her business.",
+          "target": "bank",
+          "ipa": "/ˈkɪm ˈbɑɹoʊd ˈmʌni ˈfɹʌm ðʌ ˈbæŋk ˈtu ˈstɑɹt hɝ ˈbɪznʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bæŋk/",
+  "ipa_accent": "en-US"
+}

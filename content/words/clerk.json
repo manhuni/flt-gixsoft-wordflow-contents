@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clerk",
+  "text": "clerk",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clerk_1",
+      "pos": "noun",
+      "definition": "a person whose job is to keep records, write letters, and deal with papers and forms in an office or a bank",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clerk_1",
+          "sentence": "She got a job as a clerk in a bank.",
+          "target": "clerk",
+          "ipa": "/ˈʃi ˈɡɑt ʌ ˈdʒɑb ˈæz ʌ ˈklɝk ɪn ʌ ˈbæŋk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clerk_2",
+          "sentence": "The clerk checked our papers and stamped them.",
+          "target": "clerk",
+          "ipa": "/ðʌ ˈklɝk ˈtʃɛkt ˈaʊɝ ˈpeɪpɝz ʌnd ˈstæmpt ˈðɛm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɝk/",
+  "ipa_accent": "en-US"
+}

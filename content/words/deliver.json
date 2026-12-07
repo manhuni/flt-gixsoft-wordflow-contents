@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deliver",
+  "text": "deliver",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deliver_1",
+      "pos": "noun",
+      "definition": "take letters, packages, or goods to the person or place they were sent to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deliver_1",
+          "sentence": "Can you deliver the sofa on Saturday?",
+          "target": "deliver",
+          "ipa": "/ˈkæn ˈju ˈdɪlɪvɝ ðʌ ˈsoʊfʌ ˈɑn ˈsætɝdi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deliver_2",
+          "sentence": "The package was delivered to the wrong address.",
+          "target": "deliver",
+          "ipa": "/ðʌ ˈpækʌdʒ ˈwɑz ˈdɪlɪvɝd ˈtu ðʌ ˈɹɔŋ ˈædɹɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈlɪv.ɚ/",
+  "ipa_accent": "en-US"
+}

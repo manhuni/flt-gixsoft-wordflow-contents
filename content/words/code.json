@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_code",
+  "text": "code",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_code_1",
+      "pos": "noun",
+      "definition": "a system of words, letters, numbers, or signs used to send secret messages",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_code_1",
+          "sentence": "The message was written in code.",
+          "target": "code",
+          "ipa": "/ðʌ ˈmɛsʌdʒ ˈwɑz ˈɹɪtʌn ɪn ˈkoʊd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_code_2",
+          "sentence": "It took them months to break the enemy's code.",
+          "target": "code",
+          "ipa": "/ˈɪt ˈtʊk ˈðɛm ˈmʌnθs ˈtu ˈbɹeɪk ðʌ ˈɛnʌmiz ˈkoʊd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊd/",
+  "ipa_accent": "en-US"
+}

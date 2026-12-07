@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dealer",
+  "text": "dealer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dealer_1",
+      "pos": "noun",
+      "definition": "a person or company that buys and sells a particular kind of thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dealer_1",
+          "sentence": "We bought our car from a dealer in the next town.",
+          "target": "dealer",
+          "ipa": "/ˈwi ˈbɑt ˈaʊɝ ˈkɑɹ ˈfɹʌm ʌ ˈdilɝ ɪn ðʌ ˈnɛkst ˈtaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dealer_2",
+          "sentence": "She is an art dealer with a small gallery downtown.",
+          "target": "dealer",
+          "ipa": "/ˈʃi ˈɪz ˈæn ˈɑɹt ˈdilɝ ˈwɪð ʌ ˈsmɔl ˈɡælɝi ˈdaʊntaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdi.lɚ/",
+  "ipa_accent": "en-US"
+}

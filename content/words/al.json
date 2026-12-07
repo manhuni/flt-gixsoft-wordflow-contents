@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_al",
+  "text": "-al",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_al_1",
+      "pos": "noun",
+      "definition": "added to a noun to make an adjective meaning connected with that thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_al_1",
+          "sentence": "We need a national plan.",
+          "target": "We",
+          "ipa": "/ˈwi ˈnid ʌ ˈnæʃʌnʌl ˈplæn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_al_2",
+          "sentence": "Can I ask you a personal question?",
+          "target": "Can",
+          "ipa": "/ˈkæn ˈaɪ ˈæsk ˈju ʌ ˈpɝsɪnɪl ˈkwɛstʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əl/",
+  "ipa_accent": "en-US"
+}

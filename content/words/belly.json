@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_belly",
+  "text": "belly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_belly_1",
+      "pos": "noun",
+      "definition": "the stomach, or the front part of the body below the chest",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_belly_1",
+          "sentence": "The baby laughed when I tickled her belly.",
+          "target": "belly",
+          "ipa": "/ðʌ ˈbeɪbi ˈlæft ˈwɛn ˈaɪ ˈtɪkʌld hɝ ˈbɛli/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_belly_2",
+          "sentence": "He lay on his belly in the grass.",
+          "target": "belly",
+          "ipa": "/ˈhi ˈleɪ ˈɑn ˈhɪz ˈbɛli ɪn ðʌ ˈɡɹæs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɛl.i/",
+  "ipa_accent": "en-US"
+}

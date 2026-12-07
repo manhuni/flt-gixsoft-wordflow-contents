@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_centralize",
+  "text": "centralize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_centralize_1",
+      "pos": "noun",
+      "definition": "put the control of something in one place or under one group, instead of sharing it among many",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_centralize_1",
+          "sentence": "The company centralized all its buying in one office.",
+          "target": "centralize",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈsɛntɹʌlaɪzd ˈɔl ˈɪts ˈbaɪɪŋ ɪn ˈwʌn ˈɔfʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_centralize_2",
+          "sentence": "The new government wants to centralize power in the capital.",
+          "target": "centralize",
+          "ipa": "/ðʌ ˈnu ˈɡʌvɝmʌnt ˈwɑnts ˈtu ˈsɛntɹʌlaɪz ˈpaʊɝ ɪn ðʌ ˈkæpʌtʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛn.tɹəˌlaɪz/",
+  "ipa_accent": "en-US"
+}

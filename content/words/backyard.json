@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_backyard",
+  "text": "backyard",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_backyard_1",
+      "pos": "noun",
+      "definition": "an area of land behind a house, usually with grass, where people can sit or play",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_backyard_1",
+          "sentence": "The kids are playing in the backyard.",
+          "target": "backyard",
+          "ipa": "/ðʌ ˈkɪdz ˈɑɹ ˈpleɪɪŋ ɪn ðʌ ˈbækjɑɹd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_backyard_2",
+          "sentence": "We had a barbecue in our backyard.",
+          "target": "backyard",
+          "ipa": "/ˈwi ˈhæd ʌ ˈbɑɹbɪkju ɪn ˈaʊɝ ˈbækjɑɹd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌbækˈjɑɹd/",
+  "ipa_accent": "en-US"
+}

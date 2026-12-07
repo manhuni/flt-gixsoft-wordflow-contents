@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_alcohol",
+  "text": "alcohol",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_alcohol_1",
+      "pos": "noun",
+      "definition": "drinks such as beer and wine that can make people drunk",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_alcohol_1",
+          "sentence": "He doesn't drink alcohol.",
+          "target": "alcohol",
+          "ipa": "/ˈhi ˈdʌzʌnt ˈdɹɪŋk ˈælkʌhɑl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_alcohol_2",
+          "sentence": "The shop isn't allowed to sell alcohol to children.",
+          "target": "alcohol",
+          "ipa": "/ðʌ ˈʃɑp ˈɪzʌnt ˈʌlaʊd ˈtu ˈsɛl ˈælkʌhɑl ˈtu ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæl.kəˌhɔl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_determine",
+  "text": "determine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_determine_1",
+      "pos": "noun",
+      "definition": "find out the facts about something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_determine_1",
+          "sentence": "Police are trying to determine the cause of the fire.",
+          "target": "determine",
+          "ipa": "/ˈpʌlis ˈɑɹ ˈtɹaɪɪŋ ˈtu ˈdʌtɝmʌn ðʌ ˈkɑz ˈʌv ðʌ ˈfaɪɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_determine_2",
+          "sentence": "Tests will determine whether the water is safe.",
+          "target": "determine",
+          "ipa": "/ˈtɛsts ˈwɪl ˈdʌtɝmʌn ˈwɛðɝ ðʌ ˈwɔtɝ ˈɪz ˈseɪf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈtɝ.mɪn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blow",
+  "text": "blow",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blow_1",
+      "pos": "noun",
+      "definition": "a hard hit with the hand, a weapon, or a heavy object",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blow_1",
+          "sentence": "He was knocked down by a blow to the head.",
+          "target": "blow",
+          "ipa": "/ˈhi ˈwɑz ˈnɑkt ˈdaʊn ˈbaɪ ʌ ˈbloʊ ˈtu ðʌ ˈhɛd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blow_2",
+          "sentence": "She felt a sharp blow on her back.",
+          "target": "blow",
+          "ipa": "/ˈʃi ˈfɛlt ʌ ˈʃɑɹp ˈbloʊ ˈɑn hɝ ˈbæk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bloʊ/",
+  "ipa_accent": "en-US"
+}

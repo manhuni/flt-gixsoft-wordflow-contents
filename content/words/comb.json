@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_comb",
+  "text": "comb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_comb_1",
+      "pos": "noun",
+      "definition": "a flat piece of plastic, metal, or wood with a row of thin points, used for making your hair tidy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_comb_1",
+          "sentence": "She pulled a comb through her wet hair.",
+          "target": "comb",
+          "ipa": "/ˈʃi ˈpʊld ʌ ˈkoʊm ˈθɹu hɝ ˈwɛt ˈhɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_comb_2",
+          "sentence": "He always carries a small comb in his pocket.",
+          "target": "comb",
+          "ipa": "/ˈhi ˈɔlweɪz ˈkæɹiz ʌ ˈsmɔl ˈkoʊm ɪn ˈhɪz ˈpɑkʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊm/",
+  "ipa_accent": "en-US"
+}

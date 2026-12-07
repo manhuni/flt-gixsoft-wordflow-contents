@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_battle",
+  "text": "battle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_battle_1",
+      "pos": "noun",
+      "definition": "a fight between two armies, especially one that is part of a war",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_battle_1",
+          "sentence": "Thousands of soldiers died in the battle.",
+          "target": "battle",
+          "ipa": "/ˈθaʊzʌndz ˈʌv ˈsoʊldʒɝz ˈdaɪd ɪn ðʌ ˈbætʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_battle_2",
+          "sentence": "They won the battle but lost the war.",
+          "target": "battle",
+          "ipa": "/ˈðeɪ ˈwʌn ðʌ ˈbætʌl ˈbʌt ˈlɔst ðʌ ˈwɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæt.əl/",
+  "ipa_accent": "en-US"
+}

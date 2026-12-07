@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_agency",
+  "text": "agency",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_agency_1",
+      "pos": "noun",
+      "definition": "a business that provides a particular service for people or for other companies",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_agency_1",
+          "sentence": "We booked our trip through a travel agency.",
+          "target": "agency",
+          "ipa": "/ˈwi ˈbʊkt ˈaʊɝ ˈtɹɪp ˈθɹu ʌ ˈtɹævʌl ˈeɪdʒʌnsi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_agency_2",
+          "sentence": "She found the job through an employment agency.",
+          "target": "agency",
+          "ipa": "/ˈʃi ˈfaʊnd ðʌ ˈdʒɑb ˈθɹu ˈæn ˈɛmplɔɪmʌnt ˈeɪdʒʌnsi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪ.dʒən.si/",
+  "ipa_accent": "en-US"
+}

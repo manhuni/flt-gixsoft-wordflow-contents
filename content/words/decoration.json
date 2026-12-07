@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_decoration",
+  "text": "decoration",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_decoration_1",
+      "pos": "noun",
+      "definition": "a thing that is added to something or put in a place to make it look more attractive, especially for a party or a holiday",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_decoration_1",
+          "sentence": "The children helped put up the decorations for the party.",
+          "target": "decoration",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈhɛlpt ˈpʊt ˈʌp ðʌ ˈdɛkɝeɪʃʌnz ˈfɔɹ ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_decoration_2",
+          "sentence": "We keep the holiday decorations in a box in the attic.",
+          "target": "decoration",
+          "ipa": "/ˈwi ˈkip ðʌ ˈhɑlʌdeɪ ˈdɛkɝeɪʃʌnz ɪn ʌ ˈbɑks ɪn ðʌ ˈætɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɛk.əˈɹeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crop",
+  "text": "crop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crop_1",
+      "pos": "noun",
+      "definition": "a plant that farmers grow in large amounts, especially for food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crop_1",
+          "sentence": "The main crops here are rice and corn.",
+          "target": "crop",
+          "ipa": "/ðʌ ˈmeɪn ˈkɹɑps ˈhiɹ ˈɑɹ ˈɹaɪs ʌnd ˈkɔɹn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crop_2",
+          "sentence": "Farmers grow different crops each year.",
+          "target": "crop",
+          "ipa": "/ˈfɑɹmɝz ˈɡɹoʊ ˈdɪfɝʌnt ˈkɹɑps ˈitʃ ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹɑp/",
+  "ipa_accent": "en-US"
+}

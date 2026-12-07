@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_declare",
+  "text": "declare",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_declare_1",
+      "pos": "noun",
+      "definition": "say officially or publicly that something is true or is happening",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_declare_1",
+          "sentence": "The city declared a state of emergency after the storm.",
+          "target": "declare",
+          "ipa": "/ðʌ ˈsɪti ˈdɪklɛɹd ʌ ˈsteɪt ˈʌv ˈɪmɝdʒʌnsi ˈæftɝ ðʌ ˈstɔɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_declare_2",
+          "sentence": "The doctor declared him dead at the scene.",
+          "target": "declare",
+          "ipa": "/ðʌ ˈdɑktɝ ˈdɪklɛɹd ˈhɪm ˈdɛd ˈæt ðʌ ˈsin/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈklɛɹ/",
+  "ipa_accent": "en-US"
+}

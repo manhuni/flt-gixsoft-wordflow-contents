@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_conflict",
+  "text": "conflict",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_conflict_1",
+      "pos": "noun",
+      "definition": "a serious disagreement or argument between people, groups, or countries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_conflict_1",
+          "sentence": "There has been conflict between the two families for years.",
+          "target": "conflict",
+          "ipa": "/ˈðɛɹ ˈhæz ˈbɪn ˈkʌnflɪkt ˈbɪtwin ðʌ ˈtu ˈfæmʌliz ˈfɔɹ ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_conflict_2",
+          "sentence": "She's good at handling conflict at work.",
+          "target": "conflict",
+          "ipa": "/ˈʃiz ˈɡʊd ˈæt ˈhændlɪŋ ˈkɑnflɪkt ˈæt ˈwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.flɪkt/",
+  "ipa_accent": "en-US"
+}

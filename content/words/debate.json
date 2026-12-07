@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_debate",
+  "text": "debate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_debate_1",
+      "pos": "noun",
+      "definition": "a formal discussion in which people with different opinions speak in turn",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_debate_1",
+          "sentence": "Our class had a debate about school uniforms.",
+          "target": "debate",
+          "ipa": "/ˈaʊɝ ˈklæs ˈhæd ʌ ˈdʌbeɪt ˈʌbaʊt ˈskul ˈjunʌfɔɹmz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_debate_2",
+          "sentence": "The two leaders will take part in a television debate.",
+          "target": "debate",
+          "ipa": "/ðʌ ˈtu ˈlidɝz ˈwɪl ˈteɪk ˈpɑɹt ɪn ʌ ˈtɛlʌvɪʒʌn ˈdʌbeɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈbeɪt/",
+  "ipa_accent": "en-US"
+}

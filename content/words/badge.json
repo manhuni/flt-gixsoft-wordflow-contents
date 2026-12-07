@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_badge",
+  "text": "badge",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_badge_1",
+      "pos": "noun",
+      "definition": "a small object that you wear or carry to show who you are, what your job is, or that you are allowed to go into a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_badge_1",
+          "sentence": "The police officer showed us her badge.",
+          "target": "badge",
+          "ipa": "/ðʌ ˈpʌlis ˈɔfʌsɝ ˈʃoʊd ˈʌs hɝ ˈbædʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_badge_2",
+          "sentence": "All visitors must wear a badge inside the building.",
+          "target": "badge",
+          "ipa": "/ˈɔl ˈvɪzʌtɝz ˈmʌst ˈwɛɹ ʌ ˈbædʒ ˈɪnsaɪd ðʌ ˈbɪldɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bædʒ/",
+  "ipa_accent": "en-US"
+}

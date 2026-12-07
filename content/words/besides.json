@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_besides",
+  "text": "besides",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_besides_1",
+      "pos": "noun",
+      "definition": "in addition to someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_besides_1",
+          "sentence": "Besides English, she speaks French and Arabic.",
+          "target": "Besides",
+          "ipa": "/ˈbɪsaɪdz ˈɪŋɡlɪʃ ˈʃi ˈspiks ˈfɹɛntʃ ʌnd ˈæɹʌbɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_besides_2",
+          "sentence": "Who else was at the party besides Kim?",
+          "target": "besides",
+          "ipa": "/ˈhu ˈɛls ˈwɑz ˈæt ðʌ ˈpɑɹti ˈbɪsaɪdz ˈkɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈsaɪdz/",
+  "ipa_accent": "en-US"
+}

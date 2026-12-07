@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_button",
+  "text": "button",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_button_1",
+      "pos": "noun",
+      "definition": "a small, usually round, object that is pushed through a hole to fasten clothes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_button_1",
+          "sentence": "A button came off my coat.",
+          "target": "button",
+          "ipa": "/ʌ ˈbʌtʌn ˈkeɪm ˈɔf ˈmaɪ ˈkoʊt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_button_2",
+          "sentence": "Can you sew this button back on?",
+          "target": "button",
+          "ipa": "/ˈkæn ˈju ˈsoʊ ˈðɪs ˈbʌtʌn ˈbæk ˈɑn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʌt.ən/",
+  "ipa_accent": "en-US"
+}

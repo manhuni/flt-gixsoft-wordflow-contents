@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_curly",
+  "text": "curly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_curly_1",
+      "pos": "noun",
+      "definition": "having a lot of curls, or having the shape of a curl",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_curly_1",
+          "sentence": "She has long, curly hair.",
+          "target": "curly",
+          "ipa": "/ˈʃi ˈhæz ˈlɔŋ ˈkɝli ˈhɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_curly_2",
+          "sentence": "The baby has curly blond hair.",
+          "target": "curly",
+          "ipa": "/ðʌ ˈbeɪbi ˈhæz ˈkɝli ˈblɑnd ˈhɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɝ.li/",
+  "ipa_accent": "en-US"
+}

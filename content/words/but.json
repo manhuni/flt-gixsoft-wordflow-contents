@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_but",
+  "text": "but",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_but_1",
+      "pos": "noun",
+      "definition": "used to join two ideas that are different or that seem not to agree",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_but_1",
+          "sentence": "The room is small but comfortable.",
+          "target": "but",
+          "ipa": "/ðʌ ˈɹum ˈɪz ˈsmɔl ˈbʌt ˈkʌmfɝtʌbʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_but_2",
+          "sentence": "I called her, but she did not answer.",
+          "target": "but",
+          "ipa": "/ˈaɪ ˈkɔld hɝ ˈbʌt ˈʃi ˈdɪd ˈnɑt ˈænsɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bʌt/",
+  "ipa_accent": "en-US"
+}

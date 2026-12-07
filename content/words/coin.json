@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coin",
+  "text": "coin",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coin_1",
+      "pos": "noun",
+      "definition": "a small, flat, round piece of metal used as money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coin_1",
+          "sentence": "She put a coin in the machine and pressed the button.",
+          "target": "coin",
+          "ipa": "/ˈʃi ˈpʊt ʌ ˈkɔɪn ɪn ðʌ ˈmʌʃin ʌnd ˈpɹɛst ðʌ ˈbʌtʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coin_2",
+          "sentence": "He emptied his pockets and counted the coins.",
+          "target": "coin",
+          "ipa": "/ˈhi ˈɛmptid ˈhɪz ˈpɑkʌts ʌnd ˈkaʊntʌd ðʌ ˈkɔɪnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɔɪn/",
+  "ipa_accent": "en-US"
+}

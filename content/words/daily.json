@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_daily",
+  "text": "daily",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_daily_1",
+      "pos": "noun",
+      "definition": "happening, done, or produced every day",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_daily_1",
+          "sentence": "Exercise is part of my daily routine.",
+          "target": "daily",
+          "ipa": "/ˈɛksɝsaɪz ˈɪz ˈpɑɹt ˈʌv ˈmaɪ ˈdeɪli ˈɹutin/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_daily_2",
+          "sentence": "She takes a daily walk by the river.",
+          "target": "daily",
+          "ipa": "/ˈʃi ˈteɪks ʌ ˈdeɪli ˈwɔk ˈbaɪ ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdeɪ.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dog",
+  "text": "dog",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dog_1",
+      "pos": "noun",
+      "definition": "an animal with four legs, fur, and a tail, often kept as a pet or to guard a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dog_1",
+          "sentence": "We have two dogs and a cat.",
+          "target": "dog",
+          "ipa": "/ˈwi ˈhæv ˈtu ˈdɑɡz ʌnd ʌ ˈkæt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dog_2",
+          "sentence": "I take the dog for a walk every morning.",
+          "target": "dog",
+          "ipa": "/ˈaɪ ˈteɪk ðʌ ˈdɔɡ ˈfɔɹ ʌ ˈwɔk ˈɛvɝi ˈmɔɹnɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɔɡ/",
+  "ipa_accent": "en-US"
+}

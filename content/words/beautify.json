@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beautify",
+  "text": "beautify",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beautify_1",
+      "pos": "noun",
+      "definition": "make something or someone beautiful or more attractive",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beautify_1",
+          "sentence": "The town planted trees to beautify the main street.",
+          "target": "beautify",
+          "ipa": "/ðʌ ˈtaʊn ˈplæntʌd ˈtɹiz ˈtu ˈbjutɪfaɪ ðʌ ˈmeɪn ˈstɹit/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beautify_2",
+          "sentence": "Volunteers are helping to beautify the park.",
+          "target": "beautify",
+          "ipa": "/ˈvɑlʌntɪɹz ˈɑɹ ˈhɛlpɪŋ ˈtu ˈbjutɪfaɪ ðʌ ˈpɑɹk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbju.tɪ.faɪ/",
+  "ipa_accent": "en-US"
+}

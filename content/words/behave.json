@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_behave",
+  "text": "behave",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_behave_1",
+      "pos": "noun",
+      "definition": "act in a particular way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_behave_1",
+          "sentence": "He behaved very badly at the party.",
+          "target": "behave",
+          "ipa": "/ˈhi ˈbɪheɪvd ˈvɛɹi ˈbædli ˈæt ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_behave_2",
+          "sentence": "She behaved as if nothing had happened.",
+          "target": "behave",
+          "ipa": "/ˈʃi ˈbɪheɪvd ˈæz ˈɪf ˈnʌθɪŋ ˈhæd ˈhæpʌnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈheɪv/",
+  "ipa_accent": "en-US"
+}

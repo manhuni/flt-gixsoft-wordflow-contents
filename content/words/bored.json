@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bored",
+  "text": "bored",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bored_1",
+      "pos": "noun",
+      "definition": "tired and unhappy because something is not interesting or because you have nothing to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bored_1",
+          "sentence": "I'm bored. Let's go out.",
+          "target": "bored",
+          "ipa": "/ˈaɪm ˈbɔɹd ˈlɛts ˈɡoʊ ˈaʊt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bored_2",
+          "sentence": "The children got bored on the long drive.",
+          "target": "bored",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈɡɑt ˈbɔɹd ˈɑn ðʌ ˈlɔŋ ˈdɹaɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɔɹd/",
+  "ipa_accent": "en-US"
+}

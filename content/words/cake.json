@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cake",
+  "text": "cake",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cake_1",
+      "pos": "noun",
+      "definition": "a sweet food made by baking a mixture of flour, eggs, sugar, and fat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cake_1",
+          "sentence": "She made a chocolate cake for his birthday.",
+          "target": "cake",
+          "ipa": "/ˈʃi ˈmeɪd ʌ ˈtʃɔklʌt ˈkeɪk ˈfɔɹ ˈhɪz ˈbɝθdeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cake_2",
+          "sentence": "Would you like some more cake?",
+          "target": "cake",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ˈsʌm ˈmɔɹ ˈkeɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/keɪk/",
+  "ipa_accent": "en-US"
+}

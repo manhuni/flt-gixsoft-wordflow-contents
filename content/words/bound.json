@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bound",
+  "text": "bound",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bound_1",
+      "pos": "noun",
+      "definition": "very likely or certain to happen or to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bound_1",
+          "sentence": "It's bound to rain if we leave the umbrellas at home.",
+          "target": "bound",
+          "ipa": "/ˈɪts ˈbaʊnd ˈtu ˈɹeɪn ˈɪf ˈwi ˈliv ðʌ ˈʌmbɹɛlʌz ˈæt ˈhoʊm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bound_2",
+          "sentence": "You're bound to feel nervous before your first day.",
+          "target": "bound",
+          "ipa": "/ˈjʊɹ ˈbaʊnd ˈtu ˈfil ˈnɝvʌs ˈbɪfɔɹ ˈjɔɹ ˈfɝst ˈdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/baʊnd/",
+  "ipa_accent": "en-US"
+}

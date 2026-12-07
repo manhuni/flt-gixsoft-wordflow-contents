@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beef",
+  "text": "beef",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beef_1",
+      "pos": "noun",
+      "definition": "meat from a cow",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beef_1",
+          "sentence": "We had roast beef for dinner on Sunday.",
+          "target": "beef",
+          "ipa": "/ˈwi ˈhæd ˈɹoʊst ˈbif ˈfɔɹ ˈdɪnɝ ˈɑn ˈsʌndeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beef_2",
+          "sentence": "This soup is made with beef and vegetables.",
+          "target": "beef",
+          "ipa": "/ˈðɪs ˈsup ˈɪz ˈmeɪd ˈwɪð ˈbif ʌnd ˈvɛdʒtʌbʌlz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bif/",
+  "ipa_accent": "en-US"
+}

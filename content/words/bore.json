@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bore",
+  "text": "bore",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bore_1",
+      "pos": "noun",
+      "definition": "make someone feel tired and not interested, by being dull",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bore_1",
+          "sentence": "His long stories always bore me.",
+          "target": "bore",
+          "ipa": "/ˈhɪz ˈlɔŋ ˈstɔɹiz ˈɔlweɪz ˈbɔɹ ˈmi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bore_2",
+          "sentence": "I won't bore you with all the details.",
+          "target": "bore",
+          "ipa": "/ˈaɪ ˈwoʊnt ˈbɔɹ ˈju ˈwɪð ˈɔl ðʌ ˈdɪteɪlz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɔɹ/",
+  "ipa_accent": "en-US"
+}

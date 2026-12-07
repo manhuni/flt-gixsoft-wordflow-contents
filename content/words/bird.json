@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bird",
+  "text": "bird",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bird_1",
+      "pos": "noun",
+      "definition": "an animal with feathers, two legs, and two wings, which comes out of an egg; most birds can fly",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bird_1",
+          "sentence": "The birds were singing in the trees.",
+          "target": "bird",
+          "ipa": "/ðʌ ˈbɝdz wɝ ˈsɪŋɪŋ ɪn ðʌ ˈtɹiz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bird_2",
+          "sentence": "We put out some bread for the birds.",
+          "target": "bird",
+          "ipa": "/ˈwi ˈpʊt ˈaʊt ˈsʌm ˈbɹɛd ˈfɔɹ ðʌ ˈbɝdz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɝd/",
+  "ipa_accent": "en-US"
+}

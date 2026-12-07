@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boot",
+  "text": "boot",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boot_1",
+      "pos": "noun",
+      "definition": "a strong shoe that covers the whole foot and the ankle, and sometimes part of the leg",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boot_1",
+          "sentence": "Take your boots off before you come in.",
+          "target": "boot",
+          "ipa": "/ˈteɪk ˈjɔɹ ˈbuts ˈɔf ˈbɪfɔɹ ˈju ˈkʌm ɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boot_2",
+          "sentence": "She bought a pair of leather boots.",
+          "target": "boot",
+          "ipa": "/ˈʃi ˈbɑt ʌ ˈpɛɹ ˈʌv ˈlɛðɝ ˈbuts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/but/",
+  "ipa_accent": "en-US"
+}

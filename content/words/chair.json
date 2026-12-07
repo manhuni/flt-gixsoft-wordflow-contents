@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chair",
+  "text": "chair",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chair_1",
+      "pos": "noun",
+      "definition": "a seat for one person, with a back and usually four legs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chair_1",
+          "sentence": "She sat on a wooden chair by the window.",
+          "target": "chair",
+          "ipa": "/ˈʃi ˈsæt ˈɑn ʌ ˈwʊdʌn ˈtʃɛɹ ˈbaɪ ðʌ ˈwɪndoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chair_2",
+          "sentence": "There aren't enough chairs for everyone.",
+          "target": "chair",
+          "ipa": "/ˈðɛɹ ˈɑɹʌnt ˈɪnʌf ˈtʃɛɹz ˈfɔɹ ˈɛvɹiwʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃɛɹ/",
+  "ipa_accent": "en-US"
+}

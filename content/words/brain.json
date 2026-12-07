@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_brain",
+  "text": "brain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_brain_1",
+      "pos": "noun",
+      "definition": "the part inside your head that controls how you think, feel, and move",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_brain_1",
+          "sentence": "The fall caused serious damage to his brain.",
+          "target": "brain",
+          "ipa": "/ðʌ ˈfɔl ˈkɑzd ˈsɪɹiʌs ˈdæmʌdʒ ˈtu ˈhɪz ˈbɹeɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_brain_2",
+          "sentence": "The doctors took pictures of her brain.",
+          "target": "brain",
+          "ipa": "/ðʌ ˈdɑktɝz ˈtʊk ˈpɪktʃɝz ˈʌv hɝ ˈbɹeɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹeɪn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_consequence",
+  "text": "consequence",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_consequence_1",
+      "pos": "noun",
+      "definition": "something that happens as a result of an action or situation, often something bad",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_consequence_1",
+          "sentence": "If you break the rules, you must accept the consequences.",
+          "target": "consequence",
+          "ipa": "/ˈɪf ˈju ˈbɹeɪk ðʌ ˈɹulz ˈju ˈmʌst ˈæksɛpt ðʌ ˈkɑnsʌkwɛnsʌz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_consequence_2",
+          "sentence": "Nobody thought about the consequences of the decision.",
+          "target": "consequence",
+          "ipa": "/ˈnoʊbɑdi ˈθɔt ˈʌbaʊt ðʌ ˈkɑnsʌkwɛnsʌz ˈʌv ðʌ ˈdɪsɪʒʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.sə.kwɛns/",
+  "ipa_accent": "en-US"
+}

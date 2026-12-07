@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ago",
+  "text": "ago",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ago_1",
+      "pos": "noun",
+      "definition": "before now, by the length of time stated",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ago_1",
+          "sentence": "Kim moved here three years ago.",
+          "target": "ago",
+          "ipa": "/ˈkɪm ˈmuvd ˈhiɹ ˈθɹi ˈjɪɹz ˈʌɡoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ago_2",
+          "sentence": "I saw Omar a few minutes ago.",
+          "target": "ago",
+          "ipa": "/ˈaɪ ˈsɔ ˈoʊmɑɹ ʌ ˈfju ˈmɪnʌts ˈʌɡoʊ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈɡoʊ/",
+  "ipa_accent": "en-US"
+}

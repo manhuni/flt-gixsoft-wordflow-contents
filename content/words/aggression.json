@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_aggression",
+  "text": "aggression",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_aggression_1",
+      "pos": "noun",
+      "definition": "angry or violent behavior or feelings toward another person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_aggression_1",
+          "sentence": "The dog showed signs of aggression toward strangers.",
+          "target": "aggression",
+          "ipa": "/ðʌ ˈdɔɡ ˈʃoʊd ˈsaɪnz ˈʌv ˈʌɡɹɛʃʌn ˈtʌwɔɹd ˈstɹeɪndʒɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_aggression_2",
+          "sentence": "Some children react to stress with aggression.",
+          "target": "aggression",
+          "ipa": "/ˈsʌm ˈtʃɪldɹʌn ˈɹiækt ˈtu ˈstɹɛs ˈwɪð ˈʌɡɹɛʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈɡɹɛʃ.ən/",
+  "ipa_accent": "en-US"
+}

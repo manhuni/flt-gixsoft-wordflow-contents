@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_differ",
+  "text": "differ",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_differ_1",
+      "pos": "noun",
+      "definition": "not be like someone or something else in some way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_differ_1",
+          "sentence": "The two cars differ only in color.",
+          "target": "differ",
+          "ipa": "/ðʌ ˈtu ˈkɑɹz ˈdɪfɝ ˈoʊnli ɪn ˈkʌlɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_differ_2",
+          "sentence": "How does this phone differ from the old one?",
+          "target": "differ",
+          "ipa": "/ˈhaʊ ˈdʌz ˈðɪs ˈfoʊn ˈdɪfɝ ˈfɹʌm ðʌ ˈoʊld ˈwʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪ.fɚ/",
+  "ipa_accent": "en-US"
+}

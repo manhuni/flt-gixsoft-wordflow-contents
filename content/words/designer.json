@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_designer",
+  "text": "designer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_designer_1",
+      "pos": "noun",
+      "definition": "made by a famous fashion company, and usually expensive and stylish",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_designer_1",
+          "sentence": "She was wearing designer jeans and expensive shoes.",
+          "target": "designer",
+          "ipa": "/ˈʃi ˈwɑz ˈwɛɹɪŋ ˈdɪzaɪnɝ ˈdʒinz ʌnd ˈɪkspɛnsɪv ˈʃuz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_designer_2",
+          "sentence": "He spends most of his money on designer clothes.",
+          "target": "designer",
+          "ipa": "/ˈhi ˈspɛndz ˈmoʊst ˈʌv ˈhɪz ˈmʌni ˈɑn ˈdɪzaɪnɝ ˈkloʊðz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzaɪ.nɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ceremony",
+  "text": "ceremony",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ceremony_1",
+      "pos": "noun",
+      "definition": "a formal public or religious event with set actions and words, held to show that something important has happened",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ceremony_1",
+          "sentence": "The wedding ceremony was held in the garden.",
+          "target": "ceremony",
+          "ipa": "/ðʌ ˈwɛdɪŋ ˈsɛɹʌmoʊni ˈwɑz ˈhɛld ɪn ðʌ ˈɡɑɹdʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ceremony_2",
+          "sentence": "Parents filled the hall for the graduation ceremony.",
+          "target": "ceremony",
+          "ipa": "/ˈpɛɹʌnts ˈfɪld ðʌ ˈhɔl ˈfɔɹ ðʌ ˈɡɹædʒueɪʃʌn ˈsɛɹʌmoʊni/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛɹəˌmoʊni/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bedroom",
+  "text": "bedroom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bedroom_1",
+      "pos": "noun",
+      "definition": "a room used for sleeping in",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bedroom_1",
+          "sentence": "Our apartment has two bedrooms.",
+          "target": "bedroom",
+          "ipa": "/ˈaʊɝ ˈʌpɑɹtmʌnt ˈhæz ˈtu ˈbɛdɹumz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bedroom_2",
+          "sentence": "Go and clean your bedroom before dinner.",
+          "target": "bedroom",
+          "ipa": "/ˈɡoʊ ʌnd ˈklin ˈjɔɹ ˈbɛdɹum ˈbɪfɔɹ ˈdɪnɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɛd.ɹum/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blind",
+  "text": "blind",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blind_1",
+      "pos": "noun",
+      "definition": "not able to see",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blind_1",
+          "sentence": "He has been blind since he was born.",
+          "target": "blind",
+          "ipa": "/ˈhi ˈhæz ˈbɪn ˈblaɪnd ˈsɪns ˈhi ˈwɑz ˈbɔɹn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blind_2",
+          "sentence": "She is blind in one eye.",
+          "target": "blind",
+          "ipa": "/ˈʃi ˈɪz ˈblaɪnd ɪn ˈwʌn ˈaɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blaɪnd/",
+  "ipa_accent": "en-US"
+}

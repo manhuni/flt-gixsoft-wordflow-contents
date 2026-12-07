@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clay",
+  "text": "clay",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clay_1",
+      "pos": "noun",
+      "definition": "a heavy, sticky kind of earth that becomes hard when it is heated, used for making pots and bricks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clay_1",
+          "sentence": "The children made little animals out of clay.",
+          "target": "clay",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈmeɪd ˈlɪtʌl ˈænʌmʌlz ˈaʊt ˈʌv ˈkleɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clay_2",
+          "sentence": "The soil in our garden is mostly clay.",
+          "target": "clay",
+          "ipa": "/ðʌ ˈsɔɪl ɪn ˈaʊɝ ˈɡɑɹdʌn ˈɪz ˈmoʊstli ˈkleɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kleɪ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_doctor",
+  "text": "doctor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_doctor_1",
+      "pos": "noun",
+      "definition": "a person whose job is to treat people who are ill or hurt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_doctor_1",
+          "sentence": "You should see a doctor about that cough.",
+          "target": "doctor",
+          "ipa": "/ˈju ˈʃʊd ˈsi ʌ ˈdɑktɝ ˈʌbaʊt ˈðæt ˈkɑf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_doctor_2",
+          "sentence": "I have a doctor's appointment at three.",
+          "target": "doctor",
+          "ipa": "/ˈaɪ ˈhæv ʌ ˈdɑktɝz ˈʌpɔɪntmʌnt ˈæt ˈθɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɑk.tɚ/",
+  "ipa_accent": "en-US"
+}

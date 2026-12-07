@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bookshop",
+  "text": "bookshop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bookshop_1",
+      "pos": "noun",
+      "definition": "a store that sells books",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bookshop_1",
+          "sentence": "There's a small bookshop on the corner that sells old books.",
+          "target": "bookshop",
+          "ipa": "/ˈðɛɹz ʌ ˈsmɔl ˈbʊkʃɑp ˈɑn ðʌ ˈkɔɹnɝ ˈðæt ˈsɛlz ˈoʊld ˈbʊks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bookshop_2",
+          "sentence": "I spent an hour looking around the bookshop.",
+          "target": "bookshop",
+          "ipa": "/ˈaɪ ˈspɛnt ˈæn ˈaʊɝ ˈlʊkɪŋ ˈɝaʊnd ðʌ ˈbʊkʃɑp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʊk.ʃɑp/",
+  "ipa_accent": "en-US"
+}

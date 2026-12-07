@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_auxiliary",
+  "text": "auxiliary",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_auxiliary_1",
+      "pos": "noun",
+      "definition": "a verb such as **be**, **do**, or **have** that is used with another verb to form tenses, questions, negatives, and the passive",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_auxiliary_1",
+          "sentence": "In \"She is reading,\" the auxiliary is \"is.\"",
+          "target": "auxiliary",
+          "ipa": "/ɪn ˈʃi ˈɪz ˈɹɛdɪŋ ðʌ ˈɑɡzɪljɝi ˈɪz ˈɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_auxiliary_2",
+          "sentence": "Questions in English often begin with an auxiliary: \"Do you know her?\"",
+          "target": "auxiliary",
+          "ipa": "/ˈkwɛstʃʌnz ɪn ˈɪŋɡlɪʃ ˈɔfʌn ˈbɪɡɪn ˈwɪð ˈæn ˈɑɡzɪljɝi ˈdu ˈju ˈnoʊ hɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɔɡˈzɪl.jɚ.i/",
+  "ipa_accent": "en-US"
+}

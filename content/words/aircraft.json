@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_aircraft",
+  "text": "aircraft",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_aircraft_1",
+      "pos": "noun",
+      "definition": "a vehicle that can fly, such as a plane",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_aircraft_1",
+          "sentence": "The aircraft landed safely despite the storm.",
+          "target": "aircraft",
+          "ipa": "/ðʌ ˈɛɹkɹæft ˈlændʌd ˈseɪfli ˈdɪspaɪt ðʌ ˈstɔɹm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_aircraft_2",
+          "sentence": "Five aircraft were waiting to take off.",
+          "target": "aircraft",
+          "ipa": "/ˈfaɪv ˈɛɹkɹæft wɝ ˈweɪtɪŋ ˈtu ˈteɪk ˈɔf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪɹ.kɹæft/",
+  "ipa_accent": "en-US"
+}

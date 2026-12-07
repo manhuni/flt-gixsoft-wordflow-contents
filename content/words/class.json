@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_class",
+  "text": "class",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_class_1",
+      "pos": "noun",
+      "definition": "a group of students who are taught together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_class_1",
+          "sentence": "There are thirty students in my class.",
+          "target": "class",
+          "ipa": "/ˈðɛɹ ˈɑɹ ˈθɝdi ˈstudʌnts ɪn ˈmaɪ ˈklæs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_class_2",
+          "sentence": "The whole class laughed at the joke.",
+          "target": "class",
+          "ipa": "/ðʌ ˈhoʊl ˈklæs ˈlæft ˈæt ðʌ ˈdʒoʊk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klæs/",
+  "ipa_accent": "en-US"
+}

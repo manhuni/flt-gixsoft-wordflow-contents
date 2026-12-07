@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_customer",
+  "text": "customer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_customer_1",
+      "pos": "noun",
+      "definition": "a person or a business that buys things or services from a shop or a company",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_customer_1",
+          "sentence": "The shop was full of customers.",
+          "target": "customer",
+          "ipa": "/ðʌ ˈʃɑp ˈwɑz ˈfʊl ˈʌv ˈkʌstʌmɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_customer_2",
+          "sentence": "She's one of our best customers.",
+          "target": "customer",
+          "ipa": "/ˈʃiz ˈwʌn ˈʌv ˈaʊɝ ˈbɛst ˈkʌstʌmɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌs.tə.mɚ/",
+  "ipa_accent": "en-US"
+}

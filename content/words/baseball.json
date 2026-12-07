@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_baseball",
+  "text": "baseball",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_baseball_1",
+      "pos": "noun",
+      "definition": "a game played by two teams of nine players, in which a player hits a ball with a long stick and then runs around four bases to score",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_baseball_1",
+          "sentence": "Do you want to play baseball after school?",
+          "target": "baseball",
+          "ipa": "/ˈdu ˈju ˈwɑnt ˈtu ˈpleɪ ˈbeɪsbɔl ˈæftɝ ˈskul/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_baseball_2",
+          "sentence": "He watches baseball every weekend.",
+          "target": "baseball",
+          "ipa": "/ˈhi ˈwɑtʃʌz ˈbeɪsbɔl ˈɛvɝi ˈwikɛnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪsˌbɔl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_confirmation",
+  "text": "confirmation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_confirmation_1",
+      "pos": "noun",
+      "definition": "a statement, fact, or event that shows that something is true or certain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_confirmation_1",
+          "sentence": "We are still waiting for confirmation of the news.",
+          "target": "confirmation",
+          "ipa": "/ˈwi ˈɑɹ ˈstɪl ˈweɪtɪŋ ˈfɔɹ ˈkɑnfɝmeɪʃʌn ˈʌv ðʌ ˈnuz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_confirmation_2",
+          "sentence": "The results were confirmation that the plan was working.",
+          "target": "confirmation",
+          "ipa": "/ðʌ ˈɹɪzʌlts wɝ ˈkɑnfɝmeɪʃʌn ˈðæt ðʌ ˈplæn ˈwɑz ˈwɝkɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkɑn.fɚˈmeɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

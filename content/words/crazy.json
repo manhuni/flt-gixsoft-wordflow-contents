@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crazy",
+  "text": "crazy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crazy_1",
+      "pos": "noun",
+      "definition": "very foolish or not sensible",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crazy_1",
+          "sentence": "It's crazy to drive in this snow.",
+          "target": "crazy",
+          "ipa": "/ˈɪts ˈkɹeɪzi ˈtu ˈdɹaɪv ɪn ˈðɪs ˈsnoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crazy_2",
+          "sentence": "That's the craziest idea I've ever heard.",
+          "target": "That's",
+          "ipa": "/ˈðæts ðʌ ˈkɹeɪziʌst ˈaɪdiʌ ˈaɪv ˈɛvɝ ˈhɝd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹeɪ.zi/",
+  "ipa_accent": "en-US"
+}

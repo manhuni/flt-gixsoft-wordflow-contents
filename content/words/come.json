@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_come",
+  "text": "come",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_come_1",
+      "pos": "noun",
+      "definition": "move or travel toward the person who is speaking or listening, or to the place they are talking about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_come_1",
+          "sentence": "Come here, please.",
+          "target": "Come",
+          "ipa": "/ˈkʌm ˈhiɹ ˈpliz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_come_2",
+          "sentence": "Can you come to my party on Saturday?",
+          "target": "come",
+          "ipa": "/ˈkæn ˈju ˈkʌm ˈtu ˈmaɪ ˈpɑɹti ˈɑn ˈsætɝdi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʌm/",
+  "ipa_accent": "en-US"
+}

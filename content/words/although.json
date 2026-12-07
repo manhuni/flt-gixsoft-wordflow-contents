@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_although",
+  "text": "although",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_although_1",
+      "pos": "noun",
+      "definition": "despite the fact that",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_although_1",
+          "sentence": "Although it was raining, we went for a walk.",
+          "target": "Although",
+          "ipa": "/ˈɔlðoʊ ˈɪt ˈwɑz ˈɹeɪnɪŋ ˈwi ˈwɛnt ˈfɔɹ ʌ ˈwɔk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_although_2",
+          "sentence": "We enjoyed the trip, although the hotel was not very good.",
+          "target": "although",
+          "ipa": "/ˈwi ˈɛndʒɔɪd ðʌ ˈtɹɪp ˈɔlðoʊ ðʌ ˈhoʊtɛl ˈwɑz ˈnɑt ˈvɛɹi ˈɡʊd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɔlˈðoʊ/",
+  "ipa_accent": "en-US"
+}

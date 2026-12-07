@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_destination",
+  "text": "destination",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_destination_1",
+      "pos": "noun",
+      "definition": "the place that someone or something is going to",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_destination_1",
+          "sentence": "We reached our destination just before dark.",
+          "target": "destination",
+          "ipa": "/ˈwi ˈɹitʃt ˈaʊɝ ˈdɛstʌneɪʃʌn ˈdʒʌst ˈbɪfɔɹ ˈdɑɹk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_destination_2",
+          "sentence": "The package arrived at its destination two days late.",
+          "target": "destination",
+          "ipa": "/ðʌ ˈpækʌdʒ ˈɝaɪvd ˈæt ˈɪts ˈdɛstʌneɪʃʌn ˈtu ˈdeɪz ˈleɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɛs.təˈneɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

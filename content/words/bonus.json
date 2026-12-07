@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bonus",
+  "text": "bonus",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bonus_1",
+      "pos": "noun",
+      "definition": "an extra amount of money added to someone's pay, usually as a reward for good work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bonus_1",
+          "sentence": "All the staff got a bonus at the end of the year.",
+          "target": "bonus",
+          "ipa": "/ˈɔl ðʌ ˈstæf ˈɡɑt ʌ ˈboʊnʌs ˈæt ðʌ ˈɛnd ˈʌv ðʌ ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bonus_2",
+          "sentence": "She earned a big bonus for selling more than anyone else.",
+          "target": "bonus",
+          "ipa": "/ˈʃi ˈɝnd ʌ ˈbɪɡ ˈboʊnʌs ˈfɔɹ ˈsɛlɪŋ ˈmɔɹ ˈðæn ˈɛniwʌn ˈɛls/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈboʊ.nəs/",
+  "ipa_accent": "en-US"
+}

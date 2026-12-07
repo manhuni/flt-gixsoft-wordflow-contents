@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_asap",
+  "text": "ASAP",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_asap_1",
+      "pos": "noun",
+      "definition": "as soon as possible",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_asap_1",
+          "sentence": "Please send me the file ASAP.",
+          "target": "ASAP",
+          "ipa": "/ˈpliz ˈsɛnd ˈmi ðʌ ˈfaɪl ˈeɪɛseɪpi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_asap_2",
+          "sentence": "Call me back ASAP; it's urgent.",
+          "target": "ASAP",
+          "ipa": "/ˈkɔl ˈmi ˈbæk ˈeɪɛseɪpi ˈɪts ˈɝdʒʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌeɪ.ɛs.eɪˈpi/",
+  "ipa_accent": "en-US"
+}

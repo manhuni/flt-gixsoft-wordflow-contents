@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disgust",
+  "text": "disgust",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disgust_1",
+      "pos": "noun",
+      "definition": "a strong feeling that something is very unpleasant or wrong, so that you do not want to look at it, touch it, or be near it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disgust_1",
+          "sentence": "She looked at the dirty kitchen in disgust.",
+          "target": "disgust",
+          "ipa": "/ˈʃi ˈlʊkt ˈæt ðʌ ˈdɝti ˈkɪtʃʌn ɪn ˈdɪsɡʌst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disgust_2",
+          "sentence": "He walked out of the meeting in disgust.",
+          "target": "disgust",
+          "ipa": "/ˈhi ˈwɔkt ˈaʊt ˈʌv ðʌ ˈmitɪŋ ɪn ˈdɪsɡʌst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈɡʌst/",
+  "ipa_accent": "en-US"
+}

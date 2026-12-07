@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_babysit",
+  "text": "babysit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_babysit_1",
+      "pos": "noun",
+      "definition": "look after children in their home while their parents are out for a time, often for money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_babysit_1",
+          "sentence": "I babysit for our neighbors on Saturday nights.",
+          "target": "babysit",
+          "ipa": "/ˈaɪ ˈbeɪbisɪt ˈfɔɹ ˈaʊɝ ˈneɪbɝz ˈɑn ˈsætɝdi ˈnaɪts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_babysit_2",
+          "sentence": "Can you babysit tomorrow evening?",
+          "target": "babysit",
+          "ipa": "/ˈkæn ˈju ˈbeɪbisɪt ˈtʌmɑɹoʊ ˈivnɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbeɪ.biˌsɪt/",
+  "ipa_accent": "en-US"
+}

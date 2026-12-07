@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_broom",
+  "text": "broom",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_broom_1",
+      "pos": "noun",
+      "definition": "a brush with a long handle, used for sweeping floors",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_broom_1",
+          "sentence": "She swept the kitchen floor with a broom.",
+          "target": "broom",
+          "ipa": "/ˈʃi ˈswɛpt ðʌ ˈkɪtʃʌn ˈflɔɹ ˈwɪð ʌ ˈbɹum/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_broom_2",
+          "sentence": "Where do you keep the broom?",
+          "target": "broom",
+          "ipa": "/ˈwɛɹ ˈdu ˈju ˈkip ðʌ ˈbɹum/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹum/",
+  "ipa_accent": "en-US"
+}

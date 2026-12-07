@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_asset",
+  "text": "asset",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_asset_1",
+      "pos": "noun",
+      "definition": "a person or a thing that is useful or valuable to someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_asset_1",
+          "sentence": "She is a real asset to the team.",
+          "target": "asset",
+          "ipa": "/ˈʃi ˈɪz ʌ ˈɹil ˈæsɛt ˈtu ðʌ ˈtim/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_asset_2",
+          "sentence": "His long experience is his greatest asset.",
+          "target": "asset",
+          "ipa": "/ˈhɪz ˈlɔŋ ˈɪkspɪɹiʌns ˈɪz ˈhɪz ˈɡɹeɪtʌst ˈæsɛt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæs.ɛt/",
+  "ipa_accent": "en-US"
+}

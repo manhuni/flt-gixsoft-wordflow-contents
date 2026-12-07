@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dare",
+  "text": "dare",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dare_1",
+      "pos": "noun",
+      "definition": "be brave enough to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dare_1",
+          "sentence": "I daren't tell my father what happened.",
+          "target": "dare",
+          "ipa": "/ˈaɪ ˈdɛɹʌnt ˈtɛl ˈmaɪ ˈfɑðɝ ˈwʌt ˈhæpʌnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dare_2",
+          "sentence": "He dare not go out alone at night.",
+          "target": "dare",
+          "ipa": "/ˈhi ˈdɛɹ ˈnɑt ˈɡoʊ ˈaʊt ˈʌloʊn ˈæt ˈnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɛɹ/",
+  "ipa_accent": "en-US"
+}

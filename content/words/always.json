@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_always",
+  "text": "always",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_always_1",
+      "pos": "noun",
+      "definition": "at all times; every time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_always_1",
+          "sentence": "She always walks to work.",
+          "target": "always",
+          "ipa": "/ˈʃi ˈɔlweɪz ˈwɔks ˈtu ˈwɝk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_always_2",
+          "sentence": "It's always cold in this room.",
+          "target": "always",
+          "ipa": "/ˈɪts ˈɔlweɪz ˈkoʊld ɪn ˈðɪs ˈɹum/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔl.weɪz/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_brave",
+  "text": "brave",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_brave_1",
+      "pos": "noun",
+      "definition": "willing to do things that are dangerous, painful, or frightening, without showing fear",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_brave_1",
+          "sentence": "The brave firefighter carried the child out of the house.",
+          "target": "brave",
+          "ipa": "/ðʌ ˈbɹeɪv ˈfaɪɹfaɪtɝ ˈkæɹid ðʌ ˈtʃaɪld ˈaʊt ˈʌv ðʌ ˈhaʊs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_brave_2",
+          "sentence": "Be brave; it will only hurt for a moment.",
+          "target": "brave",
+          "ipa": "/ˈbi ˈbɹeɪv ˈɪt ˈwɪl ˈoʊnli ˈhɝt ˈfɔɹ ʌ ˈmoʊmʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹeɪv/",
+  "ipa_accent": "en-US"
+}

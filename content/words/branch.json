@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_branch",
+  "text": "branch",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_branch_1",
+      "pos": "noun",
+      "definition": "one of the parts of a tree that grow out from the main stem and carry leaves",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_branch_1",
+          "sentence": "A bird was sitting on a branch outside my window.",
+          "target": "branch",
+          "ipa": "/ʌ ˈbɝd ˈwɑz ˈsɪtɪŋ ˈɑn ʌ ˈbɹæntʃ ˈaʊtsaɪd ˈmaɪ ˈwɪndoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_branch_2",
+          "sentence": "The wind broke several branches off the old tree.",
+          "target": "branch",
+          "ipa": "/ðʌ ˈwaɪnd ˈbɹoʊk ˈsɛvɹʌl ˈbɹæntʃʌz ˈɔf ðʌ ˈoʊld ˈtɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹæntʃ/",
+  "ipa_accent": "en-US"
+}

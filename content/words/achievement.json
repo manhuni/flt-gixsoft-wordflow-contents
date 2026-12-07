@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_achievement",
+  "text": "achievement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_achievement_1",
+      "pos": "noun",
+      "definition": "something good or difficult that you succeed in doing, especially after a lot of work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_achievement_1",
+          "sentence": "Finishing the race was a real achievement for her.",
+          "target": "achievement",
+          "ipa": "/ˈfɪnɪʃɪŋ ðʌ ˈɹeɪs ˈwɑz ʌ ˈɹil ˈʌtʃivmʌnt ˈfɔɹ hɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_achievement_2",
+          "sentence": "Winning the prize was the greatest achievement of his career.",
+          "target": "achievement",
+          "ipa": "/ˈwɪnɪŋ ðʌ ˈpɹaɪz ˈwɑz ðʌ ˈɡɹeɪtʌst ˈʌtʃivmʌnt ˈʌv ˈhɪz ˈkɝɪɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtʃiv.mənt/",
+  "ipa_accent": "en-US"
+}

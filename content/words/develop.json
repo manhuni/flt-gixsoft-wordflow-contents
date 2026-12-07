@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_develop",
+  "text": "develop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_develop_1",
+      "pos": "noun",
+      "definition": "grow or change slowly into something bigger, stronger, or more advanced",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_develop_1",
+          "sentence": "Children develop at different speeds.",
+          "target": "develop",
+          "ipa": "/ˈtʃɪldɹʌn ˈdɪvɛlʌp ˈæt ˈdɪfɝʌnt ˈspidz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_develop_2",
+          "sentence": "The small village has developed into a busy town.",
+          "target": "develop",
+          "ipa": "/ðʌ ˈsmɔl ˈvɪlʌdʒ ˈhæz ˈdɪvɛlʌpt ˈɪntu ʌ ˈbɪzi ˈtaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈvɛ.ləp/",
+  "ipa_accent": "en-US"
+}

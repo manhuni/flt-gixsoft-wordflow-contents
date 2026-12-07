@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_booking",
+  "text": "booking",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_booking_1",
+      "pos": "noun",
+      "definition": "an arrangement to have a seat, a room, a ticket, or a service kept for you at a particular time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_booking_1",
+          "sentence": "I made a booking for two at the restaurant.",
+          "target": "booking",
+          "ipa": "/ˈaɪ ˈmeɪd ʌ ˈbʊkɪŋ ˈfɔɹ ˈtu ˈæt ðʌ ˈɹɛstɝɑnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_booking_2",
+          "sentence": "We have a booking for three nights, starting on Friday.",
+          "target": "booking",
+          "ipa": "/ˈwi ˈhæv ʌ ˈbʊkɪŋ ˈfɔɹ ˈθɹi ˈnaɪts ˈstɑɹtɪŋ ˈɑn ˈfɹaɪdi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʊk.ɪŋ/",
+  "ipa_accent": "en-US"
+}

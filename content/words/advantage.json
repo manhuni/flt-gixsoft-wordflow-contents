@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_advantage",
+  "text": "advantage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_advantage_1",
+      "pos": "noun",
+      "definition": "something that gives you a better chance of succeeding, or a better position than others",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_advantage_1",
+          "sentence": "Speaking two languages is a big advantage in this job.",
+          "target": "advantage",
+          "ipa": "/ˈspikɪŋ ˈtu ˈlæŋɡwʌdʒʌz ˈɪz ʌ ˈbɪɡ ˈædvæntɪdʒ ɪn ˈðɪs ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_advantage_2",
+          "sentence": "There's a clear advantage in arriving early.",
+          "target": "advantage",
+          "ipa": "/ˈðɛɹz ʌ ˈklɪɹ ˈædvæntɪdʒ ɪn ˈɝaɪvɪŋ ˈɝli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ədˈvæn.tɪdʒ/",
+  "ipa_accent": "en-US"
+}

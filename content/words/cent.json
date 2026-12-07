@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cent",
+  "text": "cent",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cent_1",
+      "pos": "noun",
+      "definition": "one of the 100 equal parts of a dollar or some other unit of money, or a coin worth this much",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cent_1",
+          "sentence": "The candy cost fifty cents.",
+          "target": "cent",
+          "ipa": "/ðʌ ˈkændi ˈkɑst ˈfɪfti ˈsɛnts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cent_2",
+          "sentence": "I don't have a single cent left.",
+          "target": "cent",
+          "ipa": "/ˈaɪ ˈdoʊnt ˈhæv ʌ ˈsɪŋɡʌl ˈsɛnt ˈlɛft/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sɛnt/",
+  "ipa_accent": "en-US"
+}

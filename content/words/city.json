@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_city",
+  "text": "city",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_city_1",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_city_1",
+          "sentence": "She moved to the city to find work.",
+          "target": "city",
+          "ipa": "/ˈʃi ˈmuvd ˈtu ðʌ ˈsɪti ˈtu ˈfaɪnd ˈwɝk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_city_2",
+          "sentence": "It is one of the biggest cities in the world.",
+          "target": "It",
+          "ipa": "/ˈɪt ˈɪz ˈwʌn ˈʌv ðʌ ˈbɪɡʌst ˈsɪtiz ɪn ðʌ ˈwɝld/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪt.i/",
+  "ipa_accent": "en-US"
+}

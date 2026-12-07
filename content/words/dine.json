@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dine",
+  "text": "dine",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dine_1",
+      "pos": "noun",
+      "definition": "eat dinner, especially a formal or special one",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dine_1",
+          "sentence": "We dined at a small restaurant by the river.",
+          "target": "dine",
+          "ipa": "/ˈwi ˈdaɪnd ˈæt ʌ ˈsmɔl ˈɹɛstɝɑnt ˈbaɪ ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dine_2",
+          "sentence": "They dine together every Friday evening.",
+          "target": "dine",
+          "ipa": "/ˈðeɪ ˈdaɪn ˈtʌɡɛðɝ ˈɛvɝi ˈfɹaɪdi ˈivnɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/daɪn/",
+  "ipa_accent": "en-US"
+}

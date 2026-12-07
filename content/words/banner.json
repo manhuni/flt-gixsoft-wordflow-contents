@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_banner",
+  "text": "banner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_banner_1",
+      "pos": "noun",
+      "definition": "a long piece of cloth or paper with words or a picture on it, carried or hung up for people to see",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_banner_1",
+          "sentence": "Fans waved banners and cheered for their team.",
+          "target": "banner",
+          "ipa": "/ˈfænz ˈweɪvd ˈbænɝz ʌnd ˈtʃɪɹd ˈfɔɹ ˈðɛɹ ˈtim/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_banner_2",
+          "sentence": "A banner over the door said \"Welcome Home, Sam!\"",
+          "target": "banner",
+          "ipa": "/ʌ ˈbænɝ ˈoʊvɝ ðʌ ˈdɔɹ ˈsɛd ˈwɛlkʌm ˈhoʊm ˈsæm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæn.ɚ/",
+  "ipa_accent": "en-US"
+}

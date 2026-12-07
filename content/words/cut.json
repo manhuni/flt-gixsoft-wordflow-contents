@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cut",
+  "text": "cut",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cut_1",
+      "pos": "noun",
+      "definition": "a narrow wound on the skin made by something sharp",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cut_1",
+          "sentence": "How did you get that cut on your hand?",
+          "target": "cut",
+          "ipa": "/ˈhaʊ ˈdɪd ˈju ˈɡɛt ˈðæt ˈkʌt ˈɑn ˈjɔɹ ˈhænd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cut_2",
+          "sentence": "It's only a small cut. It will heal quickly.",
+          "target": "cut",
+          "ipa": "/ˈɪts ˈoʊnli ʌ ˈsmɔl ˈkʌt ˈɪt ˈwɪl ˈhil ˈkwɪkli/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʌt/",
+  "ipa_accent": "en-US"
+}

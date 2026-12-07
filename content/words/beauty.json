@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beauty",
+  "text": "beauty",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beauty_1",
+      "pos": "noun",
+      "definition": "the quality of being very pleasant to look at, listen to, or think about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beauty_1",
+          "sentence": "The beauty of the mountains took our breath away.",
+          "target": "beauty",
+          "ipa": "/ðʌ ˈbjuti ˈʌv ðʌ ˈmaʊntʌnz ˈtʊk ˈaʊɝ ˈbɹɛθ ˈʌweɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beauty_2",
+          "sentence": "She was admired for her beauty and her kindness.",
+          "target": "beauty",
+          "ipa": "/ˈʃi ˈwɑz ˈʌdmaɪɝd ˈfɔɹ hɝ ˈbjuti ʌnd hɝ ˈkaɪndnʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbju.ti/",
+  "ipa_accent": "en-US"
+}

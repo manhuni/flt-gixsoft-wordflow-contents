@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boring",
+  "text": "boring",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boring_1",
+      "pos": "noun",
+      "definition": "not interesting, so that you get tired of it and want to do something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boring_1",
+          "sentence": "The movie was so boring that I fell asleep.",
+          "target": "boring",
+          "ipa": "/ðʌ ˈmuvi ˈwɑz ˈsoʊ ˈbɔɹɪŋ ˈðæt ˈaɪ ˈfɛl ˈʌslip/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boring_2",
+          "sentence": "I have a boring job, but the money is good.",
+          "target": "boring",
+          "ipa": "/ˈaɪ ˈhæv ʌ ˈbɔɹɪŋ ˈdʒɑb ˈbʌt ðʌ ˈmʌni ˈɪz ˈɡʊd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɔ.ɹɪŋ/",
+  "ipa_accent": "en-US"
+}

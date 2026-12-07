@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_can",
+  "text": "can",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_can_1",
+      "pos": "noun",
+      "definition": "used to say that someone or something is able to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_can_1",
+          "sentence": "Ana can swim very well.",
+          "target": "can",
+          "ipa": "/ˈɑnʌ ˈkæn ˈswɪm ˈvɛɹi ˈwɛl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_can_2",
+          "sentence": "Can you lift this box on your own?",
+          "target": "Can",
+          "ipa": "/ˈkæn ˈju ˈlɪft ˈðɪs ˈbɑks ˈɑn ˈjɔɹ ˈoʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæn/",
+  "ipa_accent": "en-US"
+}

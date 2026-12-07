@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blood",
+  "text": "blood",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blood_1",
+      "pos": "noun",
+      "definition": "the red liquid that the heart sends around the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blood_1",
+          "sentence": "There was blood on his shirt.",
+          "target": "blood",
+          "ipa": "/ˈðɛɹ ˈwɑz ˈblʌd ˈɑn ˈhɪz ˈʃɝt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blood_2",
+          "sentence": "She lost a lot of blood in the accident.",
+          "target": "blood",
+          "ipa": "/ˈʃi ˈlɔst ʌ ˈlɑt ˈʌv ˈblʌd ɪn ðʌ ˈæksʌdʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blʌd/",
+  "ipa_accent": "en-US"
+}

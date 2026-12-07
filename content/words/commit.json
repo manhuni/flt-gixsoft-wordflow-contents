@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_commit",
+  "text": "commit",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_commit_1",
+      "pos": "noun",
+      "definition": "do something wrong or against the law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_commit_1",
+          "sentence": "He was sent to prison for a crime he did not commit.",
+          "target": "commit",
+          "ipa": "/ˈhi ˈwɑz ˈsɛnt ˈtu ˈpɹɪzʌn ˈfɔɹ ʌ ˈkɹaɪm ˈhi ˈdɪd ˈnɑt ˈkʌmɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_commit_2",
+          "sentence": "Police think the same man committed both robberies.",
+          "target": "commit",
+          "ipa": "/ˈpʌlis ˈθɪŋk ðʌ ˈseɪm ˈmæn ˈkʌmɪtʌd ˈboʊθ ˈɹɑbɝiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmɪt/",
+  "ipa_accent": "en-US"
+}

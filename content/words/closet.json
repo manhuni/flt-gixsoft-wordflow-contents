@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_closet",
+  "text": "closet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_closet_1",
+      "pos": "noun",
+      "definition": "a space built into a wall and closed off by a door, used for storing clothes and other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_closet_1",
+          "sentence": "Hang your coat in the closet by the front door.",
+          "target": "closet",
+          "ipa": "/ˈhæŋ ˈjɔɹ ˈkoʊt ɪn ðʌ ˈklɑzʌt ˈbaɪ ðʌ ˈfɹʌnt ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_closet_2",
+          "sentence": "She has a big walk-in closet in her bedroom.",
+          "target": "closet",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈbɪɡ ˈwɔkɪn ˈklɑzʌt ɪn hɝ ˈbɛdɹum/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklɑ.zət/",
+  "ipa_accent": "en-US"
+}

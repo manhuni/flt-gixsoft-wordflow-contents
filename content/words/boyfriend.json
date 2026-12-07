@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boyfriend",
+  "text": "boyfriend",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boyfriend_1",
+      "pos": "noun",
+      "definition": "a man or boy with whom someone has a romantic relationship",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boyfriend_1",
+          "sentence": "She's going to the movies with her boyfriend.",
+          "target": "boyfriend",
+          "ipa": "/ˈʃiz ˈɡoʊɪŋ ˈtu ðʌ ˈmuviz ˈwɪð hɝ ˈbɔɪfɹɛnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boyfriend_2",
+          "sentence": "Have you met Mari's new boyfriend?",
+          "target": "boyfriend",
+          "ipa": "/ˈhæv ˈju ˈmɛt ˈmɑɹiz ˈnu ˈbɔɪfɹɛnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɔɪˌfɹɛnd/",
+  "ipa_accent": "en-US"
+}

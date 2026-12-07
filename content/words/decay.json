@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_decay",
+  "text": "decay",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_decay_1",
+      "pos": "noun",
+      "definition": "slowly go bad and break down through a natural process",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_decay_1",
+          "sentence": "The fallen leaves decay and feed the soil.",
+          "target": "decay",
+          "ipa": "/ðʌ ˈfɑlʌn ˈlivz ˈdʌkeɪ ʌnd ˈfid ðʌ ˈsɔɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_decay_2",
+          "sentence": "The dead tree had begun to decay.",
+          "target": "decay",
+          "ipa": "/ðʌ ˈdɛd ˈtɹi ˈhæd ˈbɪɡʌn ˈtu ˈdʌkeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈkeɪ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_awkward",
+  "text": "awkward",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_awkward_1",
+      "pos": "noun",
+      "definition": "making people feel embarrassed or uncomfortable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_awkward_1",
+          "sentence": "There was an awkward silence after he spoke.",
+          "target": "awkward",
+          "ipa": "/ˈðɛɹ ˈwɑz ˈæn ˈɑkwɝd ˈsaɪlʌns ˈæftɝ ˈhi ˈspoʊk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_awkward_2",
+          "sentence": "She asked me an awkward question about my job.",
+          "target": "awkward",
+          "ipa": "/ˈʃi ˈæskt ˈmi ˈæn ˈɑkwɝd ˈkwɛstʃʌn ˈʌbaʊt ˈmaɪ ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔ.kwɚd/",
+  "ipa_accent": "en-US"
+}

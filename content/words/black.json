@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_black",
+  "text": "black",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_black_1",
+      "pos": "noun",
+      "definition": "having the darkest color, like the sky on a night with no moon",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_black_1",
+          "sentence": "She was wearing a black dress.",
+          "target": "black",
+          "ipa": "/ˈʃi ˈwɑz ˈwɛɹɪŋ ʌ ˈblæk ˈdɹɛs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_black_2",
+          "sentence": "We have a black cat with white feet.",
+          "target": "black",
+          "ipa": "/ˈwi ˈhæv ʌ ˈblæk ˈkæt ˈwɪð ˈwaɪt ˈfit/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blæk/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coffee",
+  "text": "coffee",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coffee_1",
+      "pos": "noun",
+      "definition": "a hot, dark brown drink with a slightly bitter taste, made from the seeds of a plant that grows in hot countries",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coffee_1",
+          "sentence": "Would you like a cup of coffee?",
+          "target": "coffee",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ʌ ˈkʌp ˈʌv ˈkɑfi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coffee_2",
+          "sentence": "I drink my coffee black, with no sugar.",
+          "target": "coffee",
+          "ipa": "/ˈaɪ ˈdɹɪŋk ˈmaɪ ˈkɑfi ˈblæk ˈwɪð ˈnoʊ ˈʃʊɡɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɔ.fi/",
+  "ipa_accent": "en-US"
+}

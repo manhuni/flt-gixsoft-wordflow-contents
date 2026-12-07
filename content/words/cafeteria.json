@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cafeteria",
+  "text": "cafeteria",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cafeteria_1",
+      "pos": "noun",
+      "definition": "a restaurant, especially in a school, office, or hospital, where you choose your food at a counter and carry it to a table yourself",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cafeteria_1",
+          "sentence": "We ate lunch in the school cafeteria.",
+          "target": "cafeteria",
+          "ipa": "/ˈwi ˈeɪt ˈlʌntʃ ɪn ðʌ ˈskul ˈkæfʌtɪɹiʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cafeteria_2",
+          "sentence": "The hospital cafeteria is open all night.",
+          "target": "cafeteria",
+          "ipa": "/ðʌ ˈhɑspɪtʌl ˈkæfʌtɪɹiʌ ˈɪz ˈoʊpʌn ˈɔl ˈnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkæf.əˈtɪɹ.i.ə/",
+  "ipa_accent": "en-US"
+}

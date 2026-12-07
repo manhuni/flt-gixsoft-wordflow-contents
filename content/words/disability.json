@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disability",
+  "text": "disability",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disability_1",
+      "pos": "noun",
+      "definition": "a physical or mental condition that makes it hard for someone to do some things that most people do easily",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disability_1",
+          "sentence": "She has a learning disability.",
+          "target": "disability",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈlɝnɪŋ ˈdɪsʌbɪlɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disability_2",
+          "sentence": "People with disabilities have the same right to work as everyone else.",
+          "target": "People",
+          "ipa": "/ˈpipʌl ˈwɪð ˈdɪsʌbɪlʌtiz ˈhæv ðʌ ˈseɪm ˈɹaɪt ˈtu ˈwɝk ˈæz ˈɛvɹiwʌn ˈɛls/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɪs.əˈbɪl.ə.ti/",
+  "ipa_accent": "en-US"
+}

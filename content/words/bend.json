@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bend",
+  "text": "bend",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bend_1",
+      "pos": "noun",
+      "definition": "be or become curved instead of straight, or make something do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bend_1",
+          "sentence": "Bend the wire into a circle.",
+          "target": "Bend",
+          "ipa": "/ˈbɛnd ðʌ ˈwaɪɝ ˈɪntu ʌ ˈsɝkʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bend_2",
+          "sentence": "The road bends sharply to the left just past the bridge.",
+          "target": "bend",
+          "ipa": "/ðʌ ˈɹoʊd ˈbɛndz ˈʃɑɹpli ˈtu ðʌ ˈlɛft ˈdʒʌst ˈpæst ðʌ ˈbɹɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛnd/",
+  "ipa_accent": "en-US"
+}

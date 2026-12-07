@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_depression",
+  "text": "depression",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_depression_1",
+      "pos": "noun",
+      "definition": "a mental illness in which someone feels very sad and without hope for a long time, and often cannot live a normal life",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_depression_1",
+          "sentence": "He has suffered from depression for years.",
+          "target": "depression",
+          "ipa": "/ˈhi ˈhæz ˈsʌfɝd ˈfɹʌm ˈdɪpɹɛʃʌn ˈfɔɹ ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_depression_2",
+          "sentence": "Depression can affect anyone, at any age.",
+          "target": "Depression",
+          "ipa": "/ˈdɪpɹɛʃʌn ˈkæn ˈʌfɛkt ˈɛniwʌn ˈæt ˈɛni ˈeɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈpɹɛʃ.ən/",
+  "ipa_accent": "en-US"
+}

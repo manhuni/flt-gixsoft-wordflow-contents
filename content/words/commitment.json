@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_commitment",
+  "text": "commitment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_commitment_1",
+      "pos": "noun",
+      "definition": "a promise or firm decision to do something, or to give money or support to something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_commitment_1",
+          "sentence": "The company made a commitment to reduce its waste by half.",
+          "target": "commitment",
+          "ipa": "/ðʌ ˈkʌmpʌni ˈmeɪd ʌ ˈkʌmɪtmʌnt ˈtu ˈɹʌdus ˈɪts ˈweɪst ˈbaɪ ˈhæf/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_commitment_2",
+          "sentence": "I can't make any commitments until I know my plans for next year.",
+          "target": "commitment",
+          "ipa": "/ˈaɪ ˈkænt ˈmeɪk ˈɛni ˈkʌmɪtmʌnts ˈʌntɪl ˈaɪ ˈnoʊ ˈmaɪ ˈplænz ˈfɔɹ ˈnɛkst ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmɪt.mənt/",
+  "ipa_accent": "en-US"
+}

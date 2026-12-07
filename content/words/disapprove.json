@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disapprove",
+  "text": "disapprove",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disapprove_1",
+      "pos": "noun",
+      "definition": "think that someone or something is bad, wrong, or not acceptable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disapprove_1",
+          "sentence": "Her parents disapprove of her new boyfriend.",
+          "target": "disapprove",
+          "ipa": "/hɝ ˈpɛɹʌnts ˈdɪsʌpɹuv ˈʌv hɝ ˈnu ˈbɔɪfɹɛnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disapprove_2",
+          "sentence": "Many people disapprove of smoking in public places.",
+          "target": "disapprove",
+          "ipa": "/ˈmɛni ˈpipʌl ˈdɪsʌpɹuv ˈʌv ˈsmoʊkɪŋ ɪn ˈpʌblɪk ˈpleɪsʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɪs.əˈpɹuv/",
+  "ipa_accent": "en-US"
+}

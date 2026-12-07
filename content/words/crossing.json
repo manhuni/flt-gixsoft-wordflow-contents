@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crossing",
+  "text": "crossing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crossing_1",
+      "pos": "noun",
+      "definition": "a place where people or vehicles can go safely over a road, a train track, a river, or a border to the other side",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crossing_1",
+          "sentence": "Cross the street at the crossing, not between the cars.",
+          "target": "crossing",
+          "ipa": "/ˈkɹɔs ðʌ ˈstɹit ˈæt ðʌ ˈkɹɔsɪŋ ˈnɑt ˈbɪtwin ðʌ ˈkɑɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crossing_2",
+          "sentence": "The car stopped at the railroad crossing to let the train pass.",
+          "target": "crossing",
+          "ipa": "/ðʌ ˈkɑɹ ˈstɑpt ˈæt ðʌ ˈɹeɪlɹoʊd ˈkɹɔsɪŋ ˈtu ˈlɛt ðʌ ˈtɹeɪn ˈpæs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹɔ.sɪŋ/",
+  "ipa_accent": "en-US"
+}

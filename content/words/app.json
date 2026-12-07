@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_app",
+  "text": "app",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_app_1",
+      "pos": "noun",
+      "definition": "a computer program, especially one that you use on a phone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_app_1",
+          "sentence": "Download the app to buy your tickets.",
+          "target": "app",
+          "ipa": "/ˈdaʊnloʊd ðʌ ˈæp ˈtu ˈbaɪ ˈjɔɹ ˈtɪkʌts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_app_2",
+          "sentence": "There's a free app for checking the weather.",
+          "target": "app",
+          "ipa": "/ˈðɛɹz ʌ ˈfɹi ˈæp ˈfɔɹ ˈtʃɛkɪŋ ðʌ ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æp/",
+  "ipa_accent": "en-US"
+}

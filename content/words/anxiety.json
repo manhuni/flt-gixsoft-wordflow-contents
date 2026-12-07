@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_anxiety",
+  "text": "anxiety",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_anxiety_1",
+      "pos": "noun",
+      "definition": "a feeling of worry and nervousness about something that might happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_anxiety_1",
+          "sentence": "She felt a lot of anxiety before the interview.",
+          "target": "anxiety",
+          "ipa": "/ˈʃi ˈfɛlt ʌ ˈlɑt ˈʌv ˈæŋzaɪʌti ˈbɪfɔɹ ðʌ ˈɪntɝvju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_anxiety_2",
+          "sentence": "There is growing anxiety about the cost of housing.",
+          "target": "anxiety",
+          "ipa": "/ˈðɛɹ ˈɪz ˈɡɹoʊɪŋ ˈæŋzaɪʌti ˈʌbaʊt ðʌ ˈkɑst ˈʌv ˈhaʊzɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æŋˈzaɪ.ə.ti/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_age",
+  "text": "age",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_age_1",
+      "pos": "noun",
+      "definition": "the number of years someone has lived, or the number of years something has existed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_age_1",
+          "sentence": "What age are you?",
+          "target": "age",
+          "ipa": "/ˈwʌt ˈeɪdʒ ˈɑɹ ˈju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_age_2",
+          "sentence": "She started school at the age of five.",
+          "target": "age",
+          "ipa": "/ˈʃi ˈstɑɹtʌd ˈskul ˈæt ðʌ ˈeɪdʒ ˈʌv ˈfaɪv/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/eɪdʒ/",
+  "ipa_accent": "en-US"
+}

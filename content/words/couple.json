@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_couple",
+  "text": "couple",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_couple_1",
+      "pos": "noun",
+      "definition": "two, or a small number of things or people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_couple_1",
+          "sentence": "I'll be back in a couple of minutes.",
+          "target": "couple",
+          "ipa": "/ˈaɪl ˈbi ˈbæk ɪn ʌ ˈkʌpʌl ˈʌv ˈmɪnʌts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_couple_2",
+          "sentence": "We've met a couple of times before.",
+          "target": "couple",
+          "ipa": "/ˈwiv ˈmɛt ʌ ˈkʌpʌl ˈʌv ˈtaɪmz ˈbɪfɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌp.əl/",
+  "ipa_accent": "en-US"
+}

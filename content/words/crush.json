@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crush",
+  "text": "crush",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crush_1",
+      "pos": "noun",
+      "definition": "a strong feeling of love for someone that usually does not last long, especially for someone you do not know well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crush_1",
+          "sentence": "I had a huge crush on my English teacher when I was twelve.",
+          "target": "crush",
+          "ipa": "/ˈaɪ ˈhæd ʌ ˈhjudʒ ˈkɹʌʃ ˈɑn ˈmaɪ ˈɪŋɡlɪʃ ˈtitʃɝ ˈwɛn ˈaɪ ˈwɑz ˈtwɛlv/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crush_2",
+          "sentence": "She has a crush on the boy who sits next to her in class.",
+          "target": "crush",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈkɹʌʃ ˈɑn ðʌ ˈbɔɪ ˈhu ˈsɪts ˈnɛkst ˈtu hɝ ɪn ˈklæs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹʌʃ/",
+  "ipa_accent": "en-US"
+}

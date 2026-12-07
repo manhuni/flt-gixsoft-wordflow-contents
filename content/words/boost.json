@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boost",
+  "text": "boost",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boost_1",
+      "pos": "noun",
+      "definition": "something that helps something to increase, improve, or become more successful",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boost_1",
+          "sentence": "The new factory will be a boost to the town's economy.",
+          "target": "boost",
+          "ipa": "/ðʌ ˈnu ˈfæktɝi ˈwɪl ˈbi ʌ ˈbust ˈtu ðʌ ˈtaʊnz ˈɪkɑnʌmi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boost_2",
+          "sentence": "Winning the game gave the team's confidence a real boost.",
+          "target": "boost",
+          "ipa": "/ˈwɪnɪŋ ðʌ ˈɡeɪm ˈɡeɪv ðʌ ˈtimz ˈkɑnfʌdʌns ʌ ˈɹil ˈbust/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bust/",
+  "ipa_accent": "en-US"
+}

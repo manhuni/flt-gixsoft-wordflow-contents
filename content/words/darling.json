@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_darling",
+  "text": "darling",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_darling_1",
+      "pos": "noun",
+      "definition": "used when speaking to someone you love, such as your partner or your child",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_darling_1",
+          "sentence": "Good night, darling.",
+          "target": "darling",
+          "ipa": "/ˈɡʊd ˈnaɪt ˈdɑɹlɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_darling_2",
+          "sentence": "Darling, have you seen my keys?",
+          "target": "Darling",
+          "ipa": "/ˈdɑɹlɪŋ ˈhæv ˈju ˈsin ˈmaɪ ˈkiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɑɹ.lɪŋ/",
+  "ipa_accent": "en-US"
+}

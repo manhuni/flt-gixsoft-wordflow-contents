@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_better",
+  "text": "better",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_better_1",
+      "pos": "noun",
+      "definition": "of a higher standard or quality, or more useful or suitable, than someone or something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_better_1",
+          "sentence": "This phone is better than my old one.",
+          "target": "better",
+          "ipa": "/ˈðɪs ˈfoʊn ˈɪz ˈbɛtɝ ˈðæn ˈmaɪ ˈoʊld ˈwʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_better_2",
+          "sentence": "She's a much better cook than I am.",
+          "target": "better",
+          "ipa": "/ˈʃiz ʌ ˈmʌtʃ ˈbɛtɝ ˈkʊk ˈðæn ˈaɪ ˈæm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɛ.tɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clip",
+  "text": "clip",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clip_1",
+      "pos": "noun",
+      "definition": "a small piece of metal or plastic that holds things together or keeps something in place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clip_1",
+          "sentence": "She held the papers together with a clip.",
+          "target": "clip",
+          "ipa": "/ˈʃi ˈhɛld ðʌ ˈpeɪpɝz ˈtʌɡɛðɝ ˈwɪð ʌ ˈklɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clip_2",
+          "sentence": "Mari wore a red clip in her hair.",
+          "target": "clip",
+          "ipa": "/ˈmɑɹi ˈwɔɹ ʌ ˈɹɛd ˈklɪp ɪn hɝ ˈhɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɪp/",
+  "ipa_accent": "en-US"
+}

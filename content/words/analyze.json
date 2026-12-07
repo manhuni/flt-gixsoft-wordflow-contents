@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_analyze",
+  "text": "analyze",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_analyze_1",
+      "pos": "noun",
+      "definition": "look at or think about something carefully, part by part, in order to understand it or explain it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_analyze_1",
+          "sentence": "Scientists spent months analyzing the results.",
+          "target": "Scientists",
+          "ipa": "/ˈsaɪʌntɪsts ˈspɛnt ˈmʌnθs ˈænʌlaɪzɪŋ ðʌ ˈɹɪzʌlts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_analyze_2",
+          "sentence": "We need to analyze why the plan failed.",
+          "target": "analyze",
+          "ipa": "/ˈwi ˈnid ˈtu ˈænʌlaɪz ˈwaɪ ðʌ ˈplæn ˈfeɪld/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæn.ə.laɪz/",
+  "ipa_accent": "en-US"
+}

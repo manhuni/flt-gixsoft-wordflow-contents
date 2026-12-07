@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_congress",
+  "text": "congress",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_congress_1",
+      "pos": "noun",
+      "definition": "the group of elected people who make the laws in some countries, usually divided into two parts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_congress_1",
+          "sentence": "Congress voted against the new tax.",
+          "target": "Congress",
+          "ipa": "/ˈkɑŋɡɹʌs ˈvoʊtʌd ˈʌɡɛnst ðʌ ˈnu ˈtæks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_congress_2",
+          "sentence": "She was elected to Congress at the age of thirty.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈwɑz ˈɪlɛktʌd ˈtu ˈkɑŋɡɹʌs ˈæt ðʌ ˈeɪdʒ ˈʌv ˈθɝdi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑŋ.ɡɹəs/",
+  "ipa_accent": "en-US"
+}

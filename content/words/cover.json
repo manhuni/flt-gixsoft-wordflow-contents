@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cover",
+  "text": "cover",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cover_1",
+      "pos": "noun",
+      "definition": "something that is put over or around something to protect it, hide it, or close it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cover_1",
+          "sentence": "Put a cover over the pan.",
+          "target": "cover",
+          "ipa": "/ˈpʊt ʌ ˈkʌvɝ ˈoʊvɝ ðʌ ˈpæn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cover_2",
+          "sentence": "She washed the cushion covers.",
+          "target": "cover",
+          "ipa": "/ˈʃi ˈwɑʃt ðʌ ˈkʊʃʌn ˈkʌvɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌv.ɚ/",
+  "ipa_accent": "en-US"
+}

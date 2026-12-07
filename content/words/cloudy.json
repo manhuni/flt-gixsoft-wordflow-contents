@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cloudy",
+  "text": "cloudy",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cloudy_1",
+      "pos": "noun",
+      "definition": "with a lot of clouds in the sky",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cloudy_1",
+          "sentence": "It was cold and cloudy all weekend.",
+          "target": "cloudy",
+          "ipa": "/ˈɪt ˈwɑz ˈkoʊld ʌnd ˈklaʊdi ˈɔl ˈwikɛnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cloudy_2",
+          "sentence": "The sky was too cloudy to see the stars.",
+          "target": "cloudy",
+          "ipa": "/ðʌ ˈskaɪ ˈwɑz ˈtu ˈklaʊdi ˈtu ˈsi ðʌ ˈstɑɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklaʊ.di/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_afternoon",
+  "text": "afternoon",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_afternoon_1",
+      "pos": "noun",
+      "definition": "the part of the day from about twelve o'clock until the evening",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_afternoon_1",
+          "sentence": "I usually go for a walk in the afternoon.",
+          "target": "afternoon",
+          "ipa": "/ˈaɪ ˈjuʒʌwʌli ˈɡoʊ ˈfɔɹ ʌ ˈwɔk ɪn ðʌ ˈæftɝnun/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_afternoon_2",
+          "sentence": "We met on a rainy Sunday afternoon.",
+          "target": "afternoon",
+          "ipa": "/ˈwi ˈmɛt ˈɑn ʌ ˈɹeɪni ˈsʌndeɪ ˈæftɝnun/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌæf.tɚˈnun/",
+  "ipa_accent": "en-US"
+}

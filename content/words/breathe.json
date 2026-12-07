@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_breathe",
+  "text": "breathe",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_breathe_1",
+      "pos": "noun",
+      "definition": "take air into your lungs and let it out again",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_breathe_1",
+          "sentence": "Breathe deeply and try to relax.",
+          "target": "Breathe",
+          "ipa": "/ˈbɹið ˈdipli ʌnd ˈtɹaɪ ˈtu ˈɹɪlæks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_breathe_2",
+          "sentence": "It was hard to breathe in the thick smoke.",
+          "target": "breathe",
+          "ipa": "/ˈɪt ˈwɑz ˈhɑɹd ˈtu ˈbɹið ɪn ðʌ ˈθɪk ˈsmoʊk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹið/",
+  "ipa_accent": "en-US"
+}

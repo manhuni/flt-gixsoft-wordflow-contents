@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_canned",
+  "text": "canned",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_canned_1",
+      "pos": "noun",
+      "definition": "kept in a closed metal container so that it stays good for a long time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_canned_1",
+          "sentence": "We always keep some canned soup in the cupboard.",
+          "target": "canned",
+          "ipa": "/ˈwi ˈɔlweɪz ˈkip ˈsʌm ˈkænd ˈsup ɪn ðʌ ˈkʌbɝd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_canned_2",
+          "sentence": "Canned tomatoes are fine for this sauce.",
+          "target": "Canned",
+          "ipa": "/ˈkænd ˈtʌmeɪtoʊz ˈɑɹ ˈfaɪn ˈfɔɹ ˈðɪs ˈsɔs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kænd/",
+  "ipa_accent": "en-US"
+}

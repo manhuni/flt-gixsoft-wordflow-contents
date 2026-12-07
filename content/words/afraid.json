@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_afraid",
+  "text": "afraid",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_afraid_1",
+      "pos": "noun",
+      "definition": "feeling fear because of a person, animal, or thing that might harm you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_afraid_1",
+          "sentence": "Kim is afraid of dogs.",
+          "target": "afraid",
+          "ipa": "/ˈkɪm ˈɪz ˈʌfɹeɪd ˈʌv ˈdɑɡz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_afraid_2",
+          "sentence": "Don't be afraid; the doctor is very gentle.",
+          "target": "afraid",
+          "ipa": "/ˈdoʊnt ˈbi ˈʌfɹeɪd ðʌ ˈdɑktɝ ˈɪz ˈvɛɹi ˈdʒɛntʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈfɹeɪd/",
+  "ipa_accent": "en-US"
+}

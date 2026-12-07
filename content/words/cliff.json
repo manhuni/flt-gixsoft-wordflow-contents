@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cliff",
+  "text": "cliff",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cliff_1",
+      "pos": "noun",
+      "definition": "a high, very steep area of rock, especially at the edge of the sea",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cliff_1",
+          "sentence": "The house stands at the top of a cliff above the sea.",
+          "target": "cliff",
+          "ipa": "/ðʌ ˈhaʊs ˈstændz ˈæt ðʌ ˈtɑp ˈʌv ʌ ˈklɪf ˈʌbʌv ðʌ ˈsi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cliff_2",
+          "sentence": "Don't walk too close to the edge of the cliff.",
+          "target": "cliff",
+          "ipa": "/ˈdoʊnt ˈwɔk ˈtu ˈkloʊs ˈtu ðʌ ˈɛdʒ ˈʌv ðʌ ˈklɪf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɪf/",
+  "ipa_accent": "en-US"
+}

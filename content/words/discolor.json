@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_discolor",
+  "text": "discolor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_discolor_1",
+      "pos": "noun",
+      "definition": "change color, or make something change color, in a way that makes it look less clean, bright, or attractive",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_discolor_1",
+          "sentence": "Smoke from the fire had discolored the walls.",
+          "target": "discolor",
+          "ipa": "/ˈsmoʊk ˈfɹʌm ðʌ ˈfaɪɝ ˈhæd ˈdɪskʌlɝd ðʌ ˈwɔlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_discolor_2",
+          "sentence": "The old photos have discolored with age.",
+          "target": "discolor",
+          "ipa": "/ðʌ ˈoʊld ˈfoʊtoʊz ˈhæv ˈdɪskʌlɝd ˈwɪð ˈeɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈkʌl.ɚ/",
+  "ipa_accent": "en-US"
+}

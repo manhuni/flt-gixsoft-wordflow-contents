@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dictionary",
+  "text": "dictionary",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dictionary_1",
+      "pos": "noun",
+      "definition": "a book or a website that lists the words of a language in alphabetical order and explains what they mean",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dictionary_1",
+          "sentence": "Look up the word in a dictionary.",
+          "target": "dictionary",
+          "ipa": "/ˈlʊk ˈʌp ðʌ ˈwɝd ɪn ʌ ˈdɪkʃʌnɛɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dictionary_2",
+          "sentence": "This dictionary is written for learners of English.",
+          "target": "dictionary",
+          "ipa": "/ˈðɪs ˈdɪkʃʌnɛɹi ˈɪz ˈɹɪtʌn ˈfɔɹ ˈlɝnɝz ˈʌv ˈɪŋɡlɪʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪk.ʃə.nɛɹ.i/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_car",
+  "text": "car",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_car_1",
+      "pos": "noun",
+      "definition": "a road vehicle with an engine and four wheels that carries a small number of people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_car_1",
+          "sentence": "We went to the beach by car.",
+          "target": "car",
+          "ipa": "/ˈwi ˈwɛnt ˈtu ðʌ ˈbitʃ ˈbaɪ ˈkɑɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_car_2",
+          "sentence": "He parked the car in front of the house.",
+          "target": "car",
+          "ipa": "/ˈhi ˈpɑɹkt ðʌ ˈkɑɹ ɪn ˈfɹʌnt ˈʌv ðʌ ˈhaʊs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɑɹ/",
+  "ipa_accent": "en-US"
+}

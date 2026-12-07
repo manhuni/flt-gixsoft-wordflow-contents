@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_astonishing",
+  "text": "astonishing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_astonishing_1",
+      "pos": "noun",
+      "definition": "very surprising, often in a way that impresses you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_astonishing_1",
+          "sentence": "She has an astonishing memory for faces.",
+          "target": "astonishing",
+          "ipa": "/ˈʃi ˈhæz ˈæn ˈʌstɑnɪʃɪŋ ˈmɛmɝi ˈfɔɹ ˈfeɪsʌz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_astonishing_2",
+          "sentence": "It's astonishing that nobody was hurt in the crash.",
+          "target": "astonishing",
+          "ipa": "/ˈɪts ˈʌstɑnɪʃɪŋ ˈðæt ˈnoʊbɑdi ˈwɑz ˈhɝt ɪn ðʌ ˈkɹæʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈstɑn.ɪ.ʃɪŋ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_accident",
+  "text": "accident",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_accident_1",
+      "pos": "noun",
+      "definition": "an unexpected event, especially one causing damage or injury, that no one intended",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_accident_1",
+          "sentence": "She was hurt in a car accident.",
+          "target": "accident",
+          "ipa": "/ˈʃi ˈwɑz ˈhɝt ɪn ʌ ˈkɑɹ ˈæksʌdʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_accident_2",
+          "sentence": "There's been an accident on the highway.",
+          "target": "accident",
+          "ipa": "/ˈðɛɹz ˈbɪn ˈæn ˈæksʌdʌnt ˈɑn ðʌ ˈhaɪweɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæk.sɪ.dənt/",
+  "ipa_accent": "en-US"
+}

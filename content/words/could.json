@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_could",
+  "text": "could",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_could_1",
+      "pos": "noun",
+      "definition": "used as the past of **can**, to say that someone was able to do something in general",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_could_1",
+          "sentence": "When I was young, I could run very fast.",
+          "target": "could",
+          "ipa": "/ˈwɛn ˈaɪ ˈwɑz ˈjʌŋ ˈaɪ ˈkʊd ˈɹʌn ˈvɛɹi ˈfæst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_could_2",
+          "sentence": "She couldn't swim until she was ten.",
+          "target": "could",
+          "ipa": "/ˈʃi ˈkʊdʌnt ˈswɪm ˈʌntɪl ˈʃi ˈwɑz ˈtɛn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kʊd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bench",
+  "text": "bench",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bench_1",
+      "pos": "noun",
+      "definition": "a long seat for two or more people, often made of wood",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bench_1",
+          "sentence": "We sat on a park bench and ate our lunch.",
+          "target": "bench",
+          "ipa": "/ˈwi ˈsæt ˈɑn ʌ ˈpɑɹk ˈbɛntʃ ʌnd ˈeɪt ˈaʊɝ ˈlʌntʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bench_2",
+          "sentence": "There's a bench by the door where you can take off your shoes.",
+          "target": "bench",
+          "ipa": "/ˈðɛɹz ʌ ˈbɛntʃ ˈbaɪ ðʌ ˈdɔɹ ˈwɛɹ ˈju ˈkæn ˈteɪk ˈɔf ˈjɔɹ ˈʃuz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛntʃ/",
+  "ipa_accent": "en-US"
+}

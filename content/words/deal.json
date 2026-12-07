@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deal",
+  "text": "deal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deal_1",
+      "pos": "noun",
+      "definition": "an agreement between people or organizations, especially in business, in which each side gets something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deal_1",
+          "sentence": "The two companies signed a deal worth millions.",
+          "target": "deal",
+          "ipa": "/ðʌ ˈtu ˈkʌmpʌniz ˈsaɪnd ʌ ˈdil ˈwɝθ ˈmɪljʌnz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deal_2",
+          "sentence": "We made a deal: I cook and you wash the dishes.",
+          "target": "deal",
+          "ipa": "/ˈwi ˈmeɪd ʌ ˈdil ˈaɪ ˈkʊk ʌnd ˈju ˈwɑʃ ðʌ ˈdɪʃʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dil/",
+  "ipa_accent": "en-US"
+}

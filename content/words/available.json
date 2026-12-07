@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_available",
+  "text": "available",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_available_1",
+      "pos": "noun",
+      "definition": "able to be bought, used, found, or obtained",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_available_1",
+          "sentence": "This model is available in three colors.",
+          "target": "available",
+          "ipa": "/ˈðɪs ˈmɑdʌl ˈɪz ˈʌveɪlʌbʌl ɪn ˈθɹi ˈkʌlɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_available_2",
+          "sentence": "Tickets are available online.",
+          "target": "available",
+          "ipa": "/ˈtɪkʌts ˈɑɹ ˈʌveɪlʌbʌl ˈɔnlaɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈveɪ.lə.bəl/",
+  "ipa_accent": "en-US"
+}

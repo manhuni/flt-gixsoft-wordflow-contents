@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disgusting",
+  "text": "disgusting",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disgusting_1",
+      "pos": "noun",
+      "definition": "extremely unpleasant, so that it makes you feel almost sick",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disgusting_1",
+          "sentence": "This soup tastes disgusting.",
+          "target": "disgusting",
+          "ipa": "/ˈðɪs ˈsup ˈteɪsts ˈdɪsɡʌstɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disgusting_2",
+          "sentence": "There was a disgusting smell coming from the fridge.",
+          "target": "disgusting",
+          "ipa": "/ˈðɛɹ ˈwɑz ʌ ˈdɪsɡʌstɪŋ ˈsmɛl ˈkʌmɪŋ ˈfɹʌm ðʌ ˈfɹɪdʒ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈɡʌs.tɪŋ/",
+  "ipa_accent": "en-US"
+}

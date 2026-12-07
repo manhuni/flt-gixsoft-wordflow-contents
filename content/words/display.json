@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_display",
+  "text": "display",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_display_1",
+      "pos": "noun",
+      "definition": "an arrangement of things put in a public place for people to look at",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_display_1",
+          "sentence": "The store has a window display of winter coats.",
+          "target": "display",
+          "ipa": "/ðʌ ˈstɔɹ ˈhæz ʌ ˈwɪndoʊ ˈdɪspleɪ ˈʌv ˈwɪntɝ ˈkoʊts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_display_2",
+          "sentence": "There's a display of old coins in the library.",
+          "target": "display",
+          "ipa": "/ˈðɛɹz ʌ ˈdɪspleɪ ˈʌv ˈoʊld ˈkɔɪnz ɪn ðʌ ˈlaɪbɹɛɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈspleɪ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_browser",
+  "text": "browser",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_browser_1",
+      "pos": "noun",
+      "definition": "a computer program that you use to find and look at pages on the internet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_browser_1",
+          "sentence": "Open your browser and type in the address.",
+          "target": "browser",
+          "ipa": "/ˈoʊpʌn ˈjɔɹ ˈbɹaʊzɝ ʌnd ˈtaɪp ɪn ðʌ ˈædɹɛs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_browser_2",
+          "sentence": "This website works best in an up-to-date browser.",
+          "target": "browser",
+          "ipa": "/ˈðɪs ˈwɛbsaɪt ˈwɝks ˈbɛst ɪn ˈæn ˈʌtpoʊtʌd ˈbɹaʊzɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹaʊ.zɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_barn",
+  "text": "barn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_barn_1",
+      "pos": "noun",
+      "definition": "a large building on a farm for keeping animals, crops, or machines",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_barn_1",
+          "sentence": "The cows stay in the barn during the winter.",
+          "target": "barn",
+          "ipa": "/ðʌ ˈkaʊz ˈsteɪ ɪn ðʌ ˈbɑɹn ˈdʊɹɪŋ ðʌ ˈwɪntɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_barn_2",
+          "sentence": "They stored hay in the old barn.",
+          "target": "barn",
+          "ipa": "/ˈðeɪ ˈstɔɹd ˈheɪ ɪn ðʌ ˈoʊld ˈbɑɹn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɑɹn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_as",
+  "text": "as",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_as_1",
+      "pos": "noun",
+      "definition": "to the same degree or amount",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_as_1",
+          "sentence": "She's as tall as her brother.",
+          "target": "as",
+          "ipa": "/ˈʃiz ˈæz ˈtɔl ˈæz hɝ ˈbɹʌðɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_as_2",
+          "sentence": "Come as quickly as you can.",
+          "target": "as",
+          "ipa": "/ˈkʌm ˈæz ˈkwɪkli ˈæz ˈju ˈkæn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æz/",
+  "ipa_accent": "en-US"
+}

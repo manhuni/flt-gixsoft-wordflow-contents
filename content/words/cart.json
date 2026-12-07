@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cart",
+  "text": "cart",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cart_1",
+      "pos": "noun",
+      "definition": "a large metal basket on wheels that you push around a store and fill with the things you want to buy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cart_1",
+          "sentence": "She pushed her cart down the aisle.",
+          "target": "cart",
+          "ipa": "/ˈʃi ˈpʊʃt hɝ ˈkɑɹt ˈdaʊn ðʌ ˈaɪl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cart_2",
+          "sentence": "Can you get a cart while I find the list?",
+          "target": "cart",
+          "ipa": "/ˈkæn ˈju ˈɡɛt ʌ ˈkɑɹt ˈwaɪl ˈaɪ ˈfaɪnd ðʌ ˈlɪst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɑɹt/",
+  "ipa_accent": "en-US"
+}

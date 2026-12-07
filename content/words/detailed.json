@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_detailed",
+  "text": "detailed",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_detailed_1",
+      "pos": "noun",
+      "definition": "including many facts or small parts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_detailed_1",
+          "sentence": "She gave the police a detailed description of the man.",
+          "target": "detailed",
+          "ipa": "/ˈʃi ˈɡeɪv ðʌ ˈpʌlis ʌ ˈdɪteɪld ˈdɪskɹɪpʃʌn ˈʌv ðʌ ˈmæn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_detailed_2",
+          "sentence": "We need a more detailed plan before we start.",
+          "target": "detailed",
+          "ipa": "/ˈwi ˈnid ʌ ˈmɔɹ ˈdɪteɪld ˈplæn ˈbɪfɔɹ ˈwi ˈstɑɹt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈteɪld/",
+  "ipa_accent": "en-US"
+}

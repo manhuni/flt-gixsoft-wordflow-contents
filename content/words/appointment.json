@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_appointment",
+  "text": "appointment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_appointment_1",
+      "pos": "noun",
+      "definition": "an arrangement to see someone, such as a doctor or a lawyer, at a particular time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_appointment_1",
+          "sentence": "I have an appointment with the dentist at ten.",
+          "target": "appointment",
+          "ipa": "/ˈaɪ ˈhæv ˈæn ˈʌpɔɪntmʌnt ˈwɪð ðʌ ˈdɛntʌst ˈæt ˈtɛn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_appointment_2",
+          "sentence": "You can make an appointment online.",
+          "target": "appointment",
+          "ipa": "/ˈju ˈkæn ˈmeɪk ˈæn ˈʌpɔɪntmʌnt ˈɔnlaɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɔɪnt.mənt/",
+  "ipa_accent": "en-US"
+}

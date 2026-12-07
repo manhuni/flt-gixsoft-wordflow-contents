@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bargain",
+  "text": "bargain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bargain_1",
+      "pos": "noun",
+      "definition": "something that you buy for less than its usual price, or for less than it is worth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bargain_1",
+          "sentence": "At that price, the coat is a real bargain.",
+          "target": "bargain",
+          "ipa": "/ˈæt ˈðæt ˈpɹaɪs ðʌ ˈkoʊt ˈɪz ʌ ˈɹil ˈbɑɹɡʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bargain_2",
+          "sentence": "I found some great bargains at the market this morning.",
+          "target": "bargain",
+          "ipa": "/ˈaɪ ˈfaʊnd ˈsʌm ˈɡɹeɪt ˈbɑɹɡʌnz ˈæt ðʌ ˈmɑɹkʌt ˈðɪs ˈmɔɹnɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɑɹ.ɡən/",
+  "ipa_accent": "en-US"
+}

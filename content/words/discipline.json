@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_discipline",
+  "text": "discipline",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_discipline_1",
+      "pos": "noun",
+      "definition": "the practice of making people obey rules and behave well, and of punishing them when they do not",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_discipline_1",
+          "sentence": "The new teacher had trouble keeping discipline in the classroom.",
+          "target": "discipline",
+          "ipa": "/ðʌ ˈnu ˈtitʃɝ ˈhæd ˈtɹʌbʌl ˈkipɪŋ ˈdɪsʌplʌn ɪn ðʌ ˈklæsɹum/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_discipline_2",
+          "sentence": "Parents disagree about the best kind of discipline for young children.",
+          "target": "discipline",
+          "ipa": "/ˈpɛɹʌnts ˈdɪsʌɡɹi ˈʌbaʊt ðʌ ˈbɛst ˈkaɪnd ˈʌv ˈdɪsʌplʌn ˈfɔɹ ˈjʌŋ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪs.ə.plɪn/",
+  "ipa_accent": "en-US"
+}

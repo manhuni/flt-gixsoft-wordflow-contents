@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_correct",
+  "text": "correct",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_correct_1",
+      "pos": "noun",
+      "definition": "having no mistakes; true or right",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_correct_1",
+          "sentence": "Your answer is correct.",
+          "target": "correct",
+          "ipa": "/ˈjɔɹ ˈænsɝ ˈɪz ˈkɝɛkt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_correct_2",
+          "sentence": "Is this the correct address?",
+          "target": "correct",
+          "ipa": "/ˈɪz ˈðɪs ðʌ ˈkɝɛkt ˈædɹɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈɹɛkt/",
+  "ipa_accent": "en-US"
+}

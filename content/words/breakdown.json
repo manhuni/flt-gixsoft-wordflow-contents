@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_breakdown",
+  "text": "breakdown",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_breakdown_1",
+      "pos": "noun",
+      "definition": "a time when a vehicle or a machine stops working",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_breakdown_1",
+          "sentence": "We had a breakdown on the highway and had to wait for help.",
+          "target": "breakdown",
+          "ipa": "/ˈwi ˈhæd ʌ ˈbɹeɪkdaʊn ˈɑn ðʌ ˈhaɪweɪ ʌnd ˈhæd ˈtu ˈweɪt ˈfɔɹ ˈhɛlp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_breakdown_2",
+          "sentence": "The bus was late because of a breakdown.",
+          "target": "breakdown",
+          "ipa": "/ðʌ ˈbʌs ˈwɑz ˈleɪt ˈbɪkɔz ˈʌv ʌ ˈbɹeɪkdaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹeɪk.daʊn/",
+  "ipa_accent": "en-US"
+}

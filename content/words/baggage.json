@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_baggage",
+  "text": "baggage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_baggage_1",
+      "pos": "noun",
+      "definition": "the bags and cases that you take with you when you travel",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_baggage_1",
+          "sentence": "How much baggage are you taking on the trip?",
+          "target": "baggage",
+          "ipa": "/ˈhaʊ ˈmʌtʃ ˈbæɡʌdʒ ˈɑɹ ˈju ˈteɪkɪŋ ˈɑn ðʌ ˈtɹɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_baggage_2",
+          "sentence": "We waited an hour to collect our baggage at the airport.",
+          "target": "baggage",
+          "ipa": "/ˈwi ˈweɪtʌd ˈæn ˈaʊɝ ˈtu ˈkʌlɛkt ˈaʊɝ ˈbæɡʌdʒ ˈæt ðʌ ˈɛɹpɔɹt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbæɡ.ɪdʒ/",
+  "ipa_accent": "en-US"
+}

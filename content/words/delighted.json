@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_delighted",
+  "text": "delighted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_delighted_1",
+      "pos": "noun",
+      "definition": "very pleased and happy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_delighted_1",
+          "sentence": "I'm delighted to meet you at last.",
+          "target": "delighted",
+          "ipa": "/ˈaɪm ˈdɪlaɪtʌd ˈtu ˈmit ˈju ˈæt ˈlæst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_delighted_2",
+          "sentence": "We were delighted with the results.",
+          "target": "delighted",
+          "ipa": "/ˈwi wɝ ˈdɪlaɪtʌd ˈwɪð ðʌ ˈɹɪzʌlts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈlaɪ.tɪd/",
+  "ipa_accent": "en-US"
+}

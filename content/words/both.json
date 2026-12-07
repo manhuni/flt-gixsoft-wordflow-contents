@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_both",
+  "text": "both",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_both_1",
+      "pos": "noun",
+      "definition": "used before a plural noun to say that something is true of two people or things, not just one of them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_both_1",
+          "sentence": "Both hands were freezing by the time we got home.",
+          "target": "Both",
+          "ipa": "/ˈboʊθ ˈhændz wɝ ˈfɹizɪŋ ˈbaɪ ðʌ ˈtaɪm ˈwi ˈɡɑt ˈhoʊm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_both_2",
+          "sentence": "I'll take both colors, please.",
+          "target": "both",
+          "ipa": "/ˈaɪl ˈteɪk ˈboʊθ ˈkʌlɝz ˈpliz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/boʊθ/",
+  "ipa_accent": "en-US"
+}

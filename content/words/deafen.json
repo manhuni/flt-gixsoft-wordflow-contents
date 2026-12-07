@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_deafen",
+  "text": "deafen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_deafen_1",
+      "pos": "noun",
+      "definition": "make someone unable to hear anything else, because a noise is very loud",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_deafen_1",
+          "sentence": "The music in the club deafened us.",
+          "target": "deafen",
+          "ipa": "/ðʌ ˈmjuzɪk ɪn ðʌ ˈklʌb ˈdɛfʌnd ˈʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_deafen_2",
+          "sentence": "We were deafened by the noise of the engines.",
+          "target": "deafen",
+          "ipa": "/ˈwi wɝ ˈdɛfʌnd ˈbaɪ ðʌ ˈnɔɪz ˈʌv ðʌ ˈɛndʒʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛf.ən/",
+  "ipa_accent": "en-US"
+}

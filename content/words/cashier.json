@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cashier",
+  "text": "cashier",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cashier_1",
+      "pos": "noun",
+      "definition": "a person whose job is to take money from customers and give them change in a store, a restaurant, or a bank",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cashier_1",
+          "sentence": "Please pay the cashier at the front of the store.",
+          "target": "cashier",
+          "ipa": "/ˈpliz ˈpeɪ ðʌ ˈkæʃɪɹ ˈæt ðʌ ˈfɹʌnt ˈʌv ðʌ ˈstɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cashier_2",
+          "sentence": "Mari works as a cashier at the supermarket.",
+          "target": "cashier",
+          "ipa": "/ˈmɑɹi ˈwɝks ˈæz ʌ ˈkæʃɪɹ ˈæt ðʌ ˈsupɝmɑɹkɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæˈʃɪɹ/",
+  "ipa_accent": "en-US"
+}

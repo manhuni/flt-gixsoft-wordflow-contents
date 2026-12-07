@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_confide",
+  "text": "confide",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_confide_1",
+      "pos": "noun",
+      "definition": "tell someone a secret or something private because you trust them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_confide_1",
+          "sentence": "She confided to me that she was afraid of flying.",
+          "target": "confide",
+          "ipa": "/ˈʃi ˈkʌnfaɪdʌd ˈtu ˈmi ˈðæt ˈʃi ˈwɑz ˈʌfɹeɪd ˈʌv ˈflaɪɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_confide_2",
+          "sentence": "He confided his worries to his older sister.",
+          "target": "confide",
+          "ipa": "/ˈhi ˈkʌnfaɪdʌd ˈhɪz ˈwɝiz ˈtu ˈhɪz ˈoʊldɝ ˈsɪstɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈfaɪd/",
+  "ipa_accent": "en-US"
+}

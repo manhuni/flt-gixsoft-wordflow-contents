@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_caution",
+  "text": "caution",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_caution_1",
+      "pos": "noun",
+      "definition": "care that you take to avoid danger or mistakes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_caution_1",
+          "sentence": "Please drive with caution: the roads are icy.",
+          "target": "caution",
+          "ipa": "/ˈpliz ˈdɹaɪv ˈwɪð ˈkɑʃʌn ðʌ ˈɹoʊdz ˈɑɹ ˈaɪsi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_caution_2",
+          "sentence": "Use caution when you open the box, because the edges are sharp.",
+          "target": "caution",
+          "ipa": "/ˈjus ˈkɑʃʌn ˈwɛn ˈju ˈoʊpʌn ðʌ ˈbɑks ˈbɪkɔz ðʌ ˈɛdʒʌz ˈɑɹ ˈʃɑɹp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɔ.ʃən/",
+  "ipa_accent": "en-US"
+}

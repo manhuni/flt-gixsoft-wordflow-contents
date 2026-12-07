@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disappointment",
+  "text": "disappointment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disappointment_1",
+      "pos": "noun",
+      "definition": "the feeling of being unhappy because something you hoped for did not happen or was not as good as you expected",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disappointment_1",
+          "sentence": "She couldn't hide her disappointment.",
+          "target": "disappointment",
+          "ipa": "/ˈʃi ˈkʊdʌnt ˈhaɪd hɝ ˈdɪsʌpɔɪntmʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disappointment_2",
+          "sentence": "There was great disappointment when the team lost.",
+          "target": "disappointment",
+          "ipa": "/ˈðɛɹ ˈwɑz ˈɡɹeɪt ˈdɪsʌpɔɪntmʌnt ˈwɛn ðʌ ˈtim ˈlɔst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌdɪs.əˈpɔɪnt.mənt/",
+  "ipa_accent": "en-US"
+}

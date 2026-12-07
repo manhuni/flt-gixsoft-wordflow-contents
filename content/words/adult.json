@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_adult",
+  "text": "adult",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_adult_1",
+      "pos": "noun",
+      "definition": "fully grown, or meant for or belonging to people who are fully grown",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_adult_1",
+          "sentence": "An adult elephant can weigh several tons.",
+          "target": "adult",
+          "ipa": "/ˈæn ˈʌdʌlt ˈɛlʌfʌnt ˈkæn ˈweɪ ˈsɛvɹʌl ˈtʌnz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_adult_2",
+          "sentence": "The city offers free adult education classes.",
+          "target": "adult",
+          "ipa": "/ðʌ ˈsɪti ˈɔfɝz ˈfɹi ˈʌdʌlt ˈɛdʒʌkeɪʃʌn ˈklæsʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæd.ʌlt/",
+  "ipa_accent": "en-US"
+}

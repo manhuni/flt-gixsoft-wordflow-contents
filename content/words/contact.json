@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_contact",
+  "text": "contact",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_contact_1",
+      "pos": "noun",
+      "definition": "talking, writing, or meeting with a person or group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_contact_1",
+          "sentence": "We have been in contact by email all week.",
+          "target": "contact",
+          "ipa": "/ˈwi ˈhæv ˈbɪn ɪn ˈkɑntækt ˈbaɪ ˈimeɪl ˈɔl ˈwik/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_contact_2",
+          "sentence": "She lost contact with most of her old friends.",
+          "target": "contact",
+          "ipa": "/ˈʃi ˈlɔst ˈkɑntækt ˈwɪð ˈmoʊst ˈʌv hɝ ˈoʊld ˈfɹɛndz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.tækt/",
+  "ipa_accent": "en-US"
+}

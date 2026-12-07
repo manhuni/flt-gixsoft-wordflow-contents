@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_america",
+  "text": "America",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_america_1",
+      "pos": "noun",
+      "definition": "the US",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_america_1",
+          "sentence": "My cousin moved to America when she was ten.",
+          "target": "America",
+          "ipa": "/ˈmaɪ ˈkʌzʌn ˈmuvd ˈtu ˈʌmɛɹʌkʌ ˈwɛn ˈʃi ˈwɑz ˈtɛn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_america_2",
+          "sentence": "Is this your first trip to America?",
+          "target": "America",
+          "ipa": "/ˈɪz ˈðɪs ˈjɔɹ ˈfɝst ˈtɹɪp ˈtu ˈʌmɛɹʌkʌ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈmɛɹ.ɪ.kə/",
+  "ipa_accent": "en-US"
+}

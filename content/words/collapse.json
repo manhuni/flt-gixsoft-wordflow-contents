@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_collapse",
+  "text": "collapse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_collapse_1",
+      "pos": "noun",
+      "definition": "a sudden fall of a building, bridge, or other structure, because it is weak or damaged",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_collapse_1",
+          "sentence": "The collapse of the old bridge closed the road for months.",
+          "target": "collapse",
+          "ipa": "/ðʌ ˈkʌlæps ˈʌv ðʌ ˈoʊld ˈbɹɪdʒ ˈkloʊzd ðʌ ˈɹoʊd ˈfɔɹ ˈmʌnθs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_collapse_2",
+          "sentence": "Heavy snow on the roof caused its collapse.",
+          "target": "collapse",
+          "ipa": "/ˈhɛvi ˈsnoʊ ˈɑn ðʌ ˈɹuf ˈkɑzd ˈɪts ˈkʌlæps/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈlæps/",
+  "ipa_accent": "en-US"
+}

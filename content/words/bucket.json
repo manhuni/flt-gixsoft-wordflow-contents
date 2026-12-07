@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bucket",
+  "text": "bucket",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bucket_1",
+      "pos": "noun",
+      "definition": "a round, open container with a handle, used for carrying water or other things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bucket_1",
+          "sentence": "She filled the bucket with water.",
+          "target": "bucket",
+          "ipa": "/ˈʃi ˈfɪld ðʌ ˈbʌkʌt ˈwɪð ˈwɔtɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bucket_2",
+          "sentence": "We put a bucket under the hole in the roof.",
+          "target": "bucket",
+          "ipa": "/ˈwi ˈpʊt ʌ ˈbʌkʌt ˈʌndɝ ðʌ ˈhoʊl ɪn ðʌ ˈɹuf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʌk.ɪt/",
+  "ipa_accent": "en-US"
+}

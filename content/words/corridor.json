@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_corridor",
+  "text": "corridor",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_corridor_1",
+      "pos": "noun",
+      "definition": "a long, narrow space inside a building or a train, with doors along it that lead to rooms",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_corridor_1",
+          "sentence": "Her office is at the end of the corridor.",
+          "target": "corridor",
+          "ipa": "/hɝ ˈɔfʌs ˈɪz ˈæt ðʌ ˈɛnd ˈʌv ðʌ ˈkɔɹʌdɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_corridor_2",
+          "sentence": "We walked down a long, dark corridor.",
+          "target": "corridor",
+          "ipa": "/ˈwi ˈwɔkt ˈdaʊn ʌ ˈlɔŋ ˈdɑɹk ˈkɔɹʌdɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɔɹ.ə.dɚ/",
+  "ipa_accent": "en-US"
+}

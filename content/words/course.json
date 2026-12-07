@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_course",
+  "text": "course",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_course_1",
+      "pos": "noun",
+      "definition": "a series of lessons or lectures on a subject",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_course_1",
+          "sentence": "She's taking a course in Spanish.",
+          "target": "course",
+          "ipa": "/ˈʃiz ˈteɪkɪŋ ʌ ˈkɔɹs ɪn ˈspænɪʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_course_2",
+          "sentence": "I signed up for a cooking course.",
+          "target": "course",
+          "ipa": "/ˈaɪ ˈsaɪnd ˈʌp ˈfɔɹ ʌ ˈkʊkɪŋ ˈkɔɹs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɔɹs/",
+  "ipa_accent": "en-US"
+}

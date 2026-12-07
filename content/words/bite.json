@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bite",
+  "text": "bite",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bite_1",
+      "pos": "noun",
+      "definition": "an act of cutting into something with your teeth, or the piece of food that you take into your mouth in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bite_1",
+          "sentence": "Can I have a bite of your sandwich?",
+          "target": "bite",
+          "ipa": "/ˈkæn ˈaɪ ˈhæv ʌ ˈbaɪt ˈʌv ˈjɔɹ ˈsændwɪtʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bite_2",
+          "sentence": "He took a big bite of the apple.",
+          "target": "bite",
+          "ipa": "/ˈhi ˈtʊk ʌ ˈbɪɡ ˈbaɪt ˈʌv ðʌ ˈæpʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/baɪt/",
+  "ipa_accent": "en-US"
+}

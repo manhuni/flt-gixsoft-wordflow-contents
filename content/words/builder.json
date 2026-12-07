@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_builder",
+  "text": "builder",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_builder_1",
+      "pos": "noun",
+      "definition": "a person or company whose job is to put up houses and other buildings",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_builder_1",
+          "sentence": "The builder said the house would be finished by the spring.",
+          "target": "builder",
+          "ipa": "/ðʌ ˈbɪldɝ ˈsɛd ðʌ ˈhaʊs ˈwʊd ˈbi ˈfɪnɪʃt ˈbaɪ ðʌ ˈspɹɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_builder_2",
+          "sentence": "Their home was built by a local builder.",
+          "target": "builder",
+          "ipa": "/ˈðɛɹ ˈhoʊm ˈwɑz ˈbɪlt ˈbaɪ ʌ ˈloʊkʌl ˈbɪldɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɪl.dɚ/",
+  "ipa_accent": "en-US"
+}

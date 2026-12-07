@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ache",
+  "text": "ache",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ache_1",
+      "pos": "noun",
+      "definition": "a pain that goes on for a long time and is not sharp or very strong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ache_1",
+          "sentence": "I have an ache in my lower back.",
+          "target": "ache",
+          "ipa": "/ˈaɪ ˈhæv ˈæn ˈeɪk ɪn ˈmaɪ ˈloʊɝ ˈbæk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ache_2",
+          "sentence": "She felt a dull ache in her knee after the run.",
+          "target": "ache",
+          "ipa": "/ˈʃi ˈfɛlt ʌ ˈdʌl ˈeɪk ɪn hɝ ˈni ˈæftɝ ðʌ ˈɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/eɪk/",
+  "ipa_accent": "en-US"
+}

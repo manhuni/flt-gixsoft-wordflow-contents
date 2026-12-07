@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cheat",
+  "text": "cheat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cheat_1",
+      "pos": "noun",
+      "definition": "a person who breaks the rules or is not honest in order to get an advantage",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cheat_1",
+          "sentence": "He's a cheat. He looked at my answers during the test.",
+          "target": "cheat",
+          "ipa": "/ˈhiz ʌ ˈtʃit ˈhi ˈlʊkt ˈæt ˈmaɪ ˈænsɝz ˈdʊɹɪŋ ðʌ ˈtɛst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cheat_2",
+          "sentence": "Nobody wants to play cards with a cheat.",
+          "target": "cheat",
+          "ipa": "/ˈnoʊbɑdi ˈwɑnts ˈtu ˈpleɪ ˈkɑɹdz ˈwɪð ʌ ˈtʃit/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃit/",
+  "ipa_accent": "en-US"
+}

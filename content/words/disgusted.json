@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disgusted",
+  "text": "disgusted",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disgusted_1",
+      "pos": "noun",
+      "definition": "feeling or showing strong dislike, anger, or sickness because of something very unpleasant or wrong",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disgusted_1",
+          "sentence": "I was disgusted by the smell in the kitchen.",
+          "target": "disgusted",
+          "ipa": "/ˈaɪ ˈwɑz ˈdɪsɡʌstʌd ˈbaɪ ðʌ ˈsmɛl ɪn ðʌ ˈkɪtʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disgusted_2",
+          "sentence": "Many people were disgusted at the way the animals were treated.",
+          "target": "disgusted",
+          "ipa": "/ˈmɛni ˈpipʌl wɝ ˈdɪsɡʌstʌd ˈæt ðʌ ˈweɪ ðʌ ˈænʌmʌlz wɝ ˈtɹitʌd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈɡʌs.tɪd/",
+  "ipa_accent": "en-US"
+}

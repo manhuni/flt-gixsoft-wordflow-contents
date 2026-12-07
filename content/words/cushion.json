@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cushion",
+  "text": "cushion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cushion_1",
+      "pos": "noun",
+      "definition": "a soft bag filled with soft material that you sit on or lean against",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cushion_1",
+          "sentence": "She put a cushion behind her back and sat down.",
+          "target": "cushion",
+          "ipa": "/ˈʃi ˈpʊt ʌ ˈkʊʃʌn ˈbɪhaɪnd hɝ ˈbæk ʌnd ˈsæt ˈdaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cushion_2",
+          "sentence": "The sofa has three big cushions.",
+          "target": "cushion",
+          "ipa": "/ðʌ ˈsoʊfʌ ˈhæz ˈθɹi ˈbɪɡ ˈkʊʃʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʊʃ.ən/",
+  "ipa_accent": "en-US"
+}

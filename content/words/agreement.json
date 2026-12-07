@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_agreement",
+  "text": "agreement",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_agreement_1",
+      "pos": "noun",
+      "definition": "a decision or arrangement that two or more people, groups, or countries have reached together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_agreement_1",
+          "sentence": "The two companies signed an agreement.",
+          "target": "agreement",
+          "ipa": "/ðʌ ˈtu ˈkʌmpʌniz ˈsaɪnd ˈæn ˈʌɡɹimʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_agreement_2",
+          "sentence": "They reached an agreement after hours of talks.",
+          "target": "agreement",
+          "ipa": "/ˈðeɪ ˈɹitʃt ˈæn ˈʌɡɹimʌnt ˈæftɝ ˈaʊɝz ˈʌv ˈtɔks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈɡɹi.mənt/",
+  "ipa_accent": "en-US"
+}

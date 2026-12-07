@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bomb",
+  "text": "bomb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bomb_1",
+      "pos": "noun",
+      "definition": "a weapon made to explode, or to burn things, when it is thrown, dropped, or set off",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bomb_1",
+          "sentence": "A bomb went off in the station, but nobody was hurt.",
+          "target": "bomb",
+          "ipa": "/ʌ ˈbɑm ˈwɛnt ˈɔf ɪn ðʌ ˈsteɪʃʌn ˈbʌt ˈnoʊbɑdi ˈwɑz ˈhɝt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bomb_2",
+          "sentence": "The police found a bomb under a car.",
+          "target": "bomb",
+          "ipa": "/ðʌ ˈpʌlis ˈfaʊnd ʌ ˈbɑm ˈʌndɝ ʌ ˈkɑɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɑm/",
+  "ipa_accent": "en-US"
+}

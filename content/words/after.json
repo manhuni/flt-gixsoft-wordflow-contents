@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_after",
+  "text": "after",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_after_1",
+      "pos": "noun",
+      "definition": "later than a time or an event that has been mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_after_1",
+          "sentence": "We had dinner, and soon after, we went to bed.",
+          "target": "after",
+          "ipa": "/ˈwi ˈhæd ˈdɪnɝ ʌnd ˈsun ˈæftɝ ˈwi ˈwɛnt ˈtu ˈbɛd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_after_2",
+          "sentence": "I saw her again the day after.",
+          "target": "after",
+          "ipa": "/ˈaɪ ˈsɔ hɝ ˈʌɡɛn ðʌ ˈdeɪ ˈæftɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæf.tɚ/",
+  "ipa_accent": "en-US"
+}

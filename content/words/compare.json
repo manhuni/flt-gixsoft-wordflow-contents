@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_compare",
+  "text": "compare",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_compare_1",
+      "pos": "noun",
+      "definition": "look at two or more things to see how they are the same and how they are different",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_compare_1",
+          "sentence": "Compare the two pictures. Can you see any differences?",
+          "target": "Compare",
+          "ipa": "/ˈkʌmpɛɹ ðʌ ˈtu ˈpɪktʃɝz ˈkæn ˈju ˈsi ˈɛni ˈdɪfɝʌnsɪz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_compare_2",
+          "sentence": "We compared prices at three different stores.",
+          "target": "compare",
+          "ipa": "/ˈwi ˈkʌmpɛɹd ˈpɹaɪsʌz ˈæt ˈθɹi ˈdɪfɝʌnt ˈstɔɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpɛɹ/",
+  "ipa_accent": "en-US"
+}

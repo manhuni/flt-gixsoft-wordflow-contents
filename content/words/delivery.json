@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_delivery",
+  "text": "delivery",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_delivery_1",
+      "pos": "noun",
+      "definition": "the taking of letters, packages, or goods to the place where someone wants them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_delivery_1",
+          "sentence": "Delivery is free if you spend more than fifty dollars.",
+          "target": "Delivery",
+          "ipa": "/ˈdɪlɪvɝi ˈɪz ˈfɹi ˈɪf ˈju ˈspɛnd ˈmɔɹ ˈðæn ˈfɪfti ˈdɑlɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_delivery_2",
+          "sentence": "We get two deliveries of fresh bread a day.",
+          "target": "We",
+          "ipa": "/ˈwi ˈɡɛt ˈtu ˈdɪlɪvɝiz ˈʌv ˈfɹɛʃ ˈbɹɛd ʌ ˈdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈlɪv.ɚ.i/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_any",
+  "text": "any",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_any_1",
+      "pos": "noun",
+      "definition": "used before a plural or uncountable noun in a question or a negative sentence for an amount or number that is not stated",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_any_1",
+          "sentence": "Do you have any questions before we start?",
+          "target": "any",
+          "ipa": "/ˈdu ˈju ˈhæv ˈɛni ˈkwɛstʃʌnz ˈbɪfɔɹ ˈwi ˈstɑɹt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_any_2",
+          "sentence": "I don't have any brothers or sisters.",
+          "target": "any",
+          "ipa": "/ˈaɪ ˈdoʊnt ˈhæv ˈɛni ˈbɹʌðɝz ˈɔɹ ˈsɪstɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.i/",
+  "ipa_accent": "en-US"
+}

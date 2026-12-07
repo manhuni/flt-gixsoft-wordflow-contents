@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_breeze",
+  "text": "breeze",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_breeze_1",
+      "pos": "noun",
+      "definition": "a light, pleasant wind",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_breeze_1",
+          "sentence": "A cool breeze came in through the open window.",
+          "target": "breeze",
+          "ipa": "/ʌ ˈkul ˈbɹiz ˈkeɪm ɪn ˈθɹu ðʌ ˈoʊpʌn ˈwɪndoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_breeze_2",
+          "sentence": "The leaves moved gently in the breeze.",
+          "target": "breeze",
+          "ipa": "/ðʌ ˈlivz ˈmuvd ˈdʒɛntli ɪn ðʌ ˈbɹiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹiz/",
+  "ipa_accent": "en-US"
+}

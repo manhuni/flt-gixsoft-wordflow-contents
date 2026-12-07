@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_comparative",
+  "text": "comparative",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_comparative_1",
+      "pos": "noun",
+      "definition": "based on looking at two or more things of the same kind to see how they are the same and how they are different",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_comparative_1",
+          "sentence": "She wrote a comparative study of city and country schools.",
+          "target": "comparative",
+          "ipa": "/ˈʃi ˈɹoʊt ʌ ˈkʌmpɛɹʌtɪv ˈstʌdi ˈʌv ˈsɪti ʌnd ˈkʌntɹi ˈskulz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_comparative_2",
+          "sentence": "The course takes a comparative approach to religion.",
+          "target": "comparative",
+          "ipa": "/ðʌ ˈkɔɹs ˈteɪks ʌ ˈkʌmpɛɹʌtɪv ˈʌpɹoʊtʃ ˈtu ˈɹɪlɪdʒʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpæɹ.ə.tɪv/",
+  "ipa_accent": "en-US"
+}

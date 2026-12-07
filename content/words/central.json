@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_central",
+  "text": "central",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_central_1",
+      "pos": "noun",
+      "definition": "in the middle of a place or thing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_central_1",
+          "sentence": "The hotel is in the central part of the city.",
+          "target": "central",
+          "ipa": "/ðʌ ˈhoʊtɛl ˈɪz ɪn ðʌ ˈsɛntɹʌl ˈpɑɹt ˈʌv ðʌ ˈsɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_central_2",
+          "sentence": "There is a fountain in the central square.",
+          "target": "central",
+          "ipa": "/ˈðɛɹ ˈɪz ʌ ˈfaʊntʌn ɪn ðʌ ˈsɛntɹʌl ˈskwɛɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɛn.tɹəl/",
+  "ipa_accent": "en-US"
+}

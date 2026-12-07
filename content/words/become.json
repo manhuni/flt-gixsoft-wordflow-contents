@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_become",
+  "text": "become",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_become_1",
+      "pos": "noun",
+      "definition": "start to be something, or start to have a particular quality",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_become_1",
+          "sentence": "She became a doctor after years of hard study.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈbɪkeɪm ʌ ˈdɑktɝ ˈæftɝ ˈjɪɹz ˈʌv ˈhɑɹd ˈstʌdi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_become_2",
+          "sentence": "The sky became dark before the storm.",
+          "target": "The",
+          "ipa": "/ðʌ ˈskaɪ ˈbɪkeɪm ˈdɑɹk ˈbɪfɔɹ ðʌ ˈstɔɹm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈkʌm/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cereal",
+  "text": "cereal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cereal_1",
+      "pos": "noun",
+      "definition": "a food made from grain, often in the form of small dry pieces, that people usually eat with milk for breakfast",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cereal_1",
+          "sentence": "I had a bowl of cereal for breakfast.",
+          "target": "cereal",
+          "ipa": "/ˈaɪ ˈhæd ʌ ˈboʊl ˈʌv ˈsɪɹiʌl ˈfɔɹ ˈbɹɛkfʌst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cereal_2",
+          "sentence": "The kids always want the sweetest cereals in the store.",
+          "target": "cereal",
+          "ipa": "/ðʌ ˈkɪdz ˈɔlweɪz ˈwɑnt ðʌ ˈswitʌst ˈsɪɹiʌlz ɪn ðʌ ˈstɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪɹiəl/",
+  "ipa_accent": "en-US"
+}

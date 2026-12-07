@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_candidate",
+  "text": "candidate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_candidate_1",
+      "pos": "noun",
+      "definition": "a person who is trying to be chosen for a job or position, or to be elected",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_candidate_1",
+          "sentence": "There are three candidates for the job.",
+          "target": "candidate",
+          "ipa": "/ˈðɛɹ ˈɑɹ ˈθɹi ˈkændʌdeɪts ˈfɔɹ ðʌ ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_candidate_2",
+          "sentence": "She is the best candidate for the position.",
+          "target": "candidate",
+          "ipa": "/ˈʃi ˈɪz ðʌ ˈbɛst ˈkændʌdeɪt ˈfɔɹ ðʌ ˈpʌzɪʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæn.də.deɪt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ankle",
+  "text": "ankle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ankle_1",
+      "pos": "noun",
+      "definition": "the joint between the foot and the leg, which lets the foot bend and turn",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ankle_1",
+          "sentence": "She twisted her ankle when she stepped off the curb.",
+          "target": "ankle",
+          "ipa": "/ˈʃi ˈtwɪstʌd hɝ ˈæŋkʌl ˈwɛn ˈʃi ˈstɛpt ˈɔf ðʌ ˈkɝb/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ankle_2",
+          "sentence": "My ankles get swollen if I stand all day.",
+          "target": "ankle",
+          "ipa": "/ˈmaɪ ˈæŋkʌlz ˈɡɛt ˈswoʊlʌn ˈɪf ˈaɪ ˈstænd ˈɔl ˈdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæŋ.kəl/",
+  "ipa_accent": "en-US"
+}

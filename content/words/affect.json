@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_affect",
+  "text": "affect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_affect_1",
+      "pos": "noun",
+      "definition": "change or influence someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_affect_1",
+          "sentence": "The weather can affect your mood.",
+          "target": "affect",
+          "ipa": "/ðʌ ˈwɛðɝ ˈkæn ˈʌfɛkt ˈjɔɹ ˈmud/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_affect_2",
+          "sentence": "The new law will affect thousands of workers.",
+          "target": "affect",
+          "ipa": "/ðʌ ˈnu ˈlɔ ˈwɪl ˈʌfɛkt ˈθaʊzʌndz ˈʌv ˈwɝkɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈfɛkt/",
+  "ipa_accent": "en-US"
+}

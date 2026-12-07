@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_continue",
+  "text": "continue",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_continue_1",
+      "pos": "noun",
+      "definition": "keep happening, or keep doing something, without stopping",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_continue_1",
+          "sentence": "The rain continued all night.",
+          "target": "continue",
+          "ipa": "/ðʌ ˈɹeɪn ˈkʌntɪnjud ˈɔl ˈnaɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_continue_2",
+          "sentence": "Prices continue to rise.",
+          "target": "continue",
+          "ipa": "/ˈpɹaɪsʌz ˈkʌntɪnju ˈtu ˈɹaɪz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈtɪn.ju/",
+  "ipa_accent": "en-US"
+}

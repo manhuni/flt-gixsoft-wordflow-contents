@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dedicated",
+  "text": "dedicated",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dedicated_1",
+      "pos": "noun",
+      "definition": "working hard at something because you think it is important",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dedicated_1",
+          "sentence": "She is a dedicated teacher who often stays late to help her students.",
+          "target": "dedicated",
+          "ipa": "/ˈʃi ˈɪz ʌ ˈdɛdʌkeɪtʌd ˈtitʃɝ ˈhu ˈɔfʌn ˈsteɪz ˈleɪt ˈtu ˈhɛlp hɝ ˈstudʌnts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dedicated_2",
+          "sentence": "The hospital has a small but dedicated team of nurses.",
+          "target": "dedicated",
+          "ipa": "/ðʌ ˈhɑspɪtʌl ˈhæz ʌ ˈsmɔl ˈbʌt ˈdɛdʌkeɪtʌd ˈtim ˈʌv ˈnɝsʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛd.ɪ.keɪ.tɪd/",
+  "ipa_accent": "en-US"
+}

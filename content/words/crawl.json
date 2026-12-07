@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crawl",
+  "text": "crawl",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crawl_1",
+      "pos": "noun",
+      "definition": "move along on your hands and knees, or with your body close to the ground",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crawl_1",
+          "sentence": "Our baby is just starting to crawl.",
+          "target": "crawl",
+          "ipa": "/ˈaʊɝ ˈbeɪbi ˈɪz ˈdʒʌst ˈstɑɹtɪŋ ˈtu ˈkɹɔl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crawl_2",
+          "sentence": "We crawled under the fence and ran.",
+          "target": "crawl",
+          "ipa": "/ˈwi ˈkɹɔld ˈʌndɝ ðʌ ˈfɛns ʌnd ˈɹæn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹɔl/",
+  "ipa_accent": "en-US"
+}

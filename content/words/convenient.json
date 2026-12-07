@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_convenient",
+  "text": "convenient",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_convenient_1",
+      "pos": "noun",
+      "definition": "easy to use or to do, and so saving time or trouble",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_convenient_1",
+          "sentence": "Paying by phone is quick and convenient.",
+          "target": "convenient",
+          "ipa": "/ˈpeɪɪŋ ˈbaɪ ˈfoʊn ˈɪz ˈkwɪk ʌnd ˈkʌnvinjʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_convenient_2",
+          "sentence": "Frozen food is convenient, but it is not always healthy.",
+          "target": "convenient",
+          "ipa": "/ˈfɹoʊzʌn ˈfud ˈɪz ˈkʌnvinjʌnt ˈbʌt ˈɪt ˈɪz ˈnɑt ˈɔlweɪz ˈhɛlθi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈvin.jənt/",
+  "ipa_accent": "en-US"
+}

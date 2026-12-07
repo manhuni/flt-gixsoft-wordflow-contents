@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_demonstrate",
+  "text": "demonstrate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_demonstrate_1",
+      "pos": "noun",
+      "definition": "show clearly that something is true by giving facts or evidence",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_demonstrate_1",
+          "sentence": "The study demonstrates that regular exercise improves sleep.",
+          "target": "demonstrate",
+          "ipa": "/ðʌ ˈstʌdi ˈdɛmʌnstɹeɪts ˈðæt ˈɹɛɡjʌlɝ ˈɛksɝsaɪz ˈɪmpɹuvz ˈslip/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_demonstrate_2",
+          "sentence": "These results demonstrate the need for better training.",
+          "target": "demonstrate",
+          "ipa": "/ˈðiz ˈɹɪzʌlts ˈdɛmʌnstɹeɪt ðʌ ˈnid ˈfɔɹ ˈbɛtɝ ˈtɹeɪnɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɛm.ən.stɹeɪt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_brainstorm",
+  "text": "brainstorm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_brainstorm_1",
+      "pos": "noun",
+      "definition": "think of a lot of ideas quickly, often together with other people, before choosing the best ones",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_brainstorm_1",
+          "sentence": "Let's brainstorm some names for the new café.",
+          "target": "brainstorm",
+          "ipa": "/ˈlɛts ˈbɹeɪnstɔɹm ˈsʌm ˈneɪmz ˈfɔɹ ðʌ ˈnu ˈkʌfeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_brainstorm_2",
+          "sentence": "The team brainstormed for an hour and filled the board with ideas.",
+          "target": "brainstorm",
+          "ipa": "/ðʌ ˈtim ˈbɹeɪnstɔɹmd ˈfɔɹ ˈæn ˈaʊɝ ʌnd ˈfɪld ðʌ ˈbɔɹd ˈwɪð ˈaɪdiʌz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹeɪn.stɔɹm/",
+  "ipa_accent": "en-US"
+}

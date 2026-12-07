@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_another",
+  "text": "another",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_another_1",
+      "pos": "noun",
+      "definition": "used before a singular noun for one more of the same kind, in addition to one already mentioned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_another_1",
+          "sentence": "Would you like another cup of coffee?",
+          "target": "another",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ˈʌnʌðɝ ˈkʌp ˈʌv ˈkɑfi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_another_2",
+          "sentence": "Could I have another chance to explain?",
+          "target": "another",
+          "ipa": "/ˈkʊd ˈaɪ ˈhæv ˈʌnʌðɝ ˈtʃæns ˈtu ˈɪkspleɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈnʌð.ɚ/",
+  "ipa_accent": "en-US"
+}

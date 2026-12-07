@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assist",
+  "text": "assist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assist_1",
+      "pos": "noun",
+      "definition": "help someone do something, often by doing part of the work",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assist_1",
+          "sentence": "A nurse assisted the doctor during the operation.",
+          "target": "assist",
+          "ipa": "/ʌ ˈnɝs ˈʌsɪstʌd ðʌ ˈdɑktɝ ˈdʊɹɪŋ ðʌ ˈɑpɝeɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assist_2",
+          "sentence": "Can I assist you with your bags?",
+          "target": "assist",
+          "ipa": "/ˈkæn ˈaɪ ˈʌsɪst ˈju ˈwɪð ˈjɔɹ ˈbæɡz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsɪst/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_aggressive",
+  "text": "aggressive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_aggressive_1",
+      "pos": "noun",
+      "definition": "behaving in an angry, threatening way, as if you want to fight or attack",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_aggressive_1",
+          "sentence": "The dog became aggressive when strangers came near.",
+          "target": "aggressive",
+          "ipa": "/ðʌ ˈdɔɡ ˈbɪkeɪm ˈʌɡɹɛsɪv ˈwɛn ˈstɹeɪndʒɝz ˈkeɪm ˈnɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_aggressive_2",
+          "sentence": "He gets aggressive when he loses an argument.",
+          "target": "aggressive",
+          "ipa": "/ˈhi ˈɡɛts ˈʌɡɹɛsɪv ˈwɛn ˈhi ˈluzʌz ˈæn ˈɑɹɡjʌmʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈɡɹɛ.sɪv/",
+  "ipa_accent": "en-US"
+}

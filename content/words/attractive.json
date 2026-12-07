@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attractive",
+  "text": "attractive",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attractive_1",
+      "pos": "noun",
+      "definition": "pleasant to look at",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attractive_1",
+          "sentence": "She is a very attractive woman.",
+          "target": "attractive",
+          "ipa": "/ˈʃi ˈɪz ʌ ˈvɛɹi ˈʌtɹæktɪv ˈwʊmʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attractive_2",
+          "sentence": "He found her attractive from the moment they met.",
+          "target": "attractive",
+          "ipa": "/ˈhi ˈfaʊnd hɝ ˈʌtɹæktɪv ˈfɹʌm ðʌ ˈmoʊmʌnt ˈðeɪ ˈmɛt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtɹæk.tɪv/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_decision",
+  "text": "decision",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_decision_1",
+      "pos": "noun",
+      "definition": "a choice that you make after thinking about what to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_decision_1",
+          "sentence": "Leaving my job was a difficult decision.",
+          "target": "decision",
+          "ipa": "/ˈlivɪŋ ˈmaɪ ˈdʒɑb ˈwɑz ʌ ˈdɪfʌkʌlt ˈdɪsɪʒʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_decision_2",
+          "sentence": "Have you made a decision yet?",
+          "target": "decision",
+          "ipa": "/ˈhæv ˈju ˈmeɪd ʌ ˈdɪsɪʒʌn ˈjɛt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈsɪʒ.ən/",
+  "ipa_accent": "en-US"
+}

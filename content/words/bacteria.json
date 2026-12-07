@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bacteria",
+  "text": "bacteria",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bacteria_1",
+      "pos": "noun",
+      "definition": "very small living things, each made of only one cell, that live in soil, water, air, and bodies, and some of which cause illness",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bacteria_1",
+          "sentence": "Wash your hands to get rid of bacteria.",
+          "target": "bacteria",
+          "ipa": "/ˈwɑʃ ˈjɔɹ ˈhændz ˈtu ˈɡɛt ˈɹɪd ˈʌv ˈbæktɪɹiʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bacteria_2",
+          "sentence": "Some bacteria are good for your health.",
+          "target": "bacteria",
+          "ipa": "/ˈsʌm ˈbæktɪɹiʌ ˈɑɹ ˈɡʊd ˈfɔɹ ˈjɔɹ ˈhɛlθ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bækˈtɪɹ.i.ə/",
+  "ipa_accent": "en-US"
+}

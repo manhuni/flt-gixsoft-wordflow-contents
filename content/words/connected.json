@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_connected",
+  "text": "connected",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_connected_1",
+      "pos": "noun",
+      "definition": "related to something else in some way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_connected_1",
+          "sentence": "The two problems are closely connected.",
+          "target": "connected",
+          "ipa": "/ðʌ ˈtu ˈpɹɑblʌmz ˈɑɹ ˈkloʊsli ˈkʌnɛktʌd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_connected_2",
+          "sentence": "Police think the two fires are connected.",
+          "target": "connected",
+          "ipa": "/ˈpʌlis ˈθɪŋk ðʌ ˈtu ˈfaɪɝz ˈɑɹ ˈkʌnɛktʌd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈnɛk.tɪd/",
+  "ipa_accent": "en-US"
+}

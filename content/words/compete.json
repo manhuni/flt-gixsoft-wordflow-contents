@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_compete",
+  "text": "compete",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_compete_1",
+      "pos": "noun",
+      "definition": "try to be more successful than other people or groups, or try to get something that others also want",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_compete_1",
+          "sentence": "Small shops can't compete with large supermarkets.",
+          "target": "compete",
+          "ipa": "/ˈsmɔl ˈʃɑps ˈkænt ˈkʌmpit ˈwɪð ˈlɑɹdʒ ˈsupɝmɑɹkɪts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_compete_2",
+          "sentence": "Hundreds of people are competing for the same job.",
+          "target": "Hundreds",
+          "ipa": "/ˈhʌndɹʌdz ˈʌv ˈpipʌl ˈɑɹ ˈkʌmpitɪŋ ˈfɔɹ ðʌ ˈseɪm ˈdʒɑb/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpit/",
+  "ipa_accent": "en-US"
+}

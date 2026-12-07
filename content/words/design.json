@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_design",
+  "text": "design",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_design_1",
+      "pos": "noun",
+      "definition": "a drawing or a plan that shows how something will be made or how it will look",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_design_1",
+          "sentence": "The architect showed us the designs for the new house.",
+          "target": "design",
+          "ipa": "/ðʌ ˈɑɹkʌtɛkt ˈʃoʊd ˈʌs ðʌ ˈdɪzaɪnz ˈfɔɹ ðʌ ˈnu ˈhaʊs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_design_2",
+          "sentence": "She drew a design for a dress.",
+          "target": "design",
+          "ipa": "/ˈʃi ˈdɹu ʌ ˈdɪzaɪn ˈfɔɹ ʌ ˈdɹɛs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzaɪn/",
+  "ipa_accent": "en-US"
+}

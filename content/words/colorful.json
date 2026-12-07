@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_colorful",
+  "text": "colorful",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_colorful_1",
+      "pos": "noun",
+      "definition": "having many bright colors",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_colorful_1",
+          "sentence": "The market was full of colorful fruit and flowers.",
+          "target": "colorful",
+          "ipa": "/ðʌ ˈmɑɹkʌt ˈwɑz ˈfʊl ˈʌv ˈkʌlɝfʌl ˈfɹut ʌnd ˈflaʊɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_colorful_2",
+          "sentence": "She always wears bright, colorful clothes.",
+          "target": "colorful",
+          "ipa": "/ˈʃi ˈɔlweɪz ˈwɛɹz ˈbɹaɪt ˈkʌlɝfʌl ˈkloʊðz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌl.ɚ.fəl/",
+  "ipa_accent": "en-US"
+}

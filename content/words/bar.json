@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bar",
+  "text": "bar",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bar_1",
+      "pos": "noun",
+      "definition": "a place where people go to buy and drink alcoholic drinks, and sometimes to eat",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bar_1",
+          "sentence": "We met at a bar near the station.",
+          "target": "bar",
+          "ipa": "/ˈwi ˈmɛt ˈæt ʌ ˈbɑɹ ˈnɪɹ ðʌ ˈsteɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bar_2",
+          "sentence": "The hotel has a bar on the top floor.",
+          "target": "bar",
+          "ipa": "/ðʌ ˈhoʊtɛl ˈhæz ʌ ˈbɑɹ ˈɑn ðʌ ˈtɑp ˈflɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɑɹ/",
+  "ipa_accent": "en-US"
+}

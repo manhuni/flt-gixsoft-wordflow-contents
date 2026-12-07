@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_amaze",
+  "text": "amaze",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_amaze_1",
+      "pos": "noun",
+      "definition": "surprise someone very much",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_amaze_1",
+          "sentence": "Her skill on the piano amazed everyone.",
+          "target": "amaze",
+          "ipa": "/hɝ ˈskɪl ˈɑn ðʌ ˈpiænoʊ ˈʌmeɪzd ˈɛvɹiwʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_amaze_2",
+          "sentence": "It amazes me how quickly children learn.",
+          "target": "amaze",
+          "ipa": "/ˈɪt ˈʌmeɪzɪz ˈmi ˈhaʊ ˈkwɪkli ˈtʃɪldɹʌn ˈlɝn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈmeɪz/",
+  "ipa_accent": "en-US"
+}

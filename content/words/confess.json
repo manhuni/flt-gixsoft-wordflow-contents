@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_confess",
+  "text": "confess",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_confess_1",
+      "pos": "noun",
+      "definition": "say that you have done something wrong or illegal, especially to the police",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_confess_1",
+          "sentence": "After hours of questioning, he confessed to the crime.",
+          "target": "confess",
+          "ipa": "/ˈæftɝ ˈaʊɝz ˈʌv ˈkwɛstʃʌnɪŋ ˈhi ˈkʌnfɛst ˈtu ðʌ ˈkɹaɪm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_confess_2",
+          "sentence": "She confessed that she had taken the money.",
+          "target": "confess",
+          "ipa": "/ˈʃi ˈkʌnfɛst ˈðæt ˈʃi ˈhæd ˈteɪkʌn ðʌ ˈmʌni/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈfɛs/",
+  "ipa_accent": "en-US"
+}

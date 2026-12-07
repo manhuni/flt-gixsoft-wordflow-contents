@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_artist",
+  "text": "artist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_artist_1",
+      "pos": "noun",
+      "definition": "a person who makes paintings, drawings, or other works of art",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_artist_1",
+          "sentence": "She is a well-known artist.",
+          "target": "artist",
+          "ipa": "/ˈʃi ˈɪz ʌ ˈwɛlkɔnɝ ˈɑɹtʌst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_artist_2",
+          "sentence": "The artist painted the picture from memory.",
+          "target": "artist",
+          "ipa": "/ðʌ ˈɑɹtʌst ˈpeɪntʌd ðʌ ˈpɪktʃɝ ˈfɹʌm ˈmɛmɝi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑɹ.tɪst/",
+  "ipa_accent": "en-US"
+}

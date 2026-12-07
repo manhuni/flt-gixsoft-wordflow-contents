@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_charity",
+  "text": "charity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_charity_1",
+      "pos": "noun",
+      "definition": "an organization that collects money and uses it to help people in need or animals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_charity_1",
+          "sentence": "She works for a charity that helps people with no home.",
+          "target": "charity",
+          "ipa": "/ˈʃi ˈwɝks ˈfɔɹ ʌ ˈtʃɛɹɪti ˈðæt ˈhɛlps ˈpipʌl ˈwɪð ˈnoʊ ˈhoʊm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_charity_2",
+          "sentence": "The charity gives food to families in the area.",
+          "target": "charity",
+          "ipa": "/ðʌ ˈtʃɛɹɪti ˈɡɪvz ˈfud ˈtu ˈfæmʌliz ɪn ðʌ ˈɛɹiʌ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃɛɹəti/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dawn",
+  "text": "dawn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dawn_1",
+      "pos": "noun",
+      "definition": "the time early in the morning when light first appears in the sky, before the sun comes up",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dawn_1",
+          "sentence": "We left at dawn to miss the traffic.",
+          "target": "dawn",
+          "ipa": "/ˈwi ˈlɛft ˈæt ˈdɔn ˈtu ˈmɪs ðʌ ˈtɹæfɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dawn_2",
+          "sentence": "The birds start singing just before dawn.",
+          "target": "dawn",
+          "ipa": "/ðʌ ˈbɝdz ˈstɑɹt ˈsɪŋɪŋ ˈdʒʌst ˈbɪfɔɹ ˈdɔn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɔn/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dishonest",
+  "text": "dishonest",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dishonest_1",
+      "pos": "noun",
+      "definition": "willing to lie, cheat, or steal, or meant to trick people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dishonest_1",
+          "sentence": "A dishonest worker had been taking money from the shop.",
+          "target": "dishonest",
+          "ipa": "/ʌ ˈdɪsɑnʌst ˈwɝkɝ ˈhæd ˈbɪn ˈteɪkɪŋ ˈmʌni ˈfɹʌm ðʌ ˈʃɑp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dishonest_2",
+          "sentence": "It was dishonest of you to keep the money you found.",
+          "target": "dishonest",
+          "ipa": "/ˈɪt ˈwɑz ˈdɪsɑnʌst ˈʌv ˈju ˈtu ˈkip ðʌ ˈmʌni ˈju ˈfaʊnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈɑ.nɪst/",
+  "ipa_accent": "en-US"
+}

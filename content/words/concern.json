@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_concern",
+  "text": "concern",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_concern_1",
+      "pos": "noun",
+      "definition": "a feeling of worry about something, or a thing that makes you worry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_concern_1",
+          "sentence": "There is growing concern about the safety of the old bridge.",
+          "target": "concern",
+          "ipa": "/ˈðɛɹ ˈɪz ˈɡɹoʊɪŋ ˈkʌnsɝn ˈʌbaʊt ðʌ ˈseɪfti ˈʌv ðʌ ˈoʊld ˈbɹɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_concern_2",
+          "sentence": "Parents have raised concerns about the new school rules.",
+          "target": "concern",
+          "ipa": "/ˈpɛɹʌnts ˈhæv ˈɹeɪzd ˈkʌnsɝnz ˈʌbaʊt ðʌ ˈnu ˈskul ˈɹulz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈsɝn/",
+  "ipa_accent": "en-US"
+}

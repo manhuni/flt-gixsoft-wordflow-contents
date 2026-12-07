@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_damaged",
+  "text": "damaged",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_damaged_1",
+      "pos": "noun",
+      "definition": "harmed or broken, so that it does not look or work as well as before",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_damaged_1",
+          "sentence": "The package arrived damaged.",
+          "target": "damaged",
+          "ipa": "/ðʌ ˈpækʌdʒ ˈɝaɪvd ˈdæmʌdʒd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_damaged_2",
+          "sentence": "We had to throw away the damaged fruit.",
+          "target": "damaged",
+          "ipa": "/ˈwi ˈhæd ˈtu ˈθɹoʊ ˈʌweɪ ðʌ ˈdæmʌdʒd ˈfɹut/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdæm.ɪdʒd/",
+  "ipa_accent": "en-US"
+}

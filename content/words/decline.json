@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_decline",
+  "text": "decline",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_decline_1",
+      "pos": "noun",
+      "definition": "a fall in the amount, number, quality, or strength of something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_decline_1",
+          "sentence": "There has been a sharp decline in the number of visitors.",
+          "target": "decline",
+          "ipa": "/ˈðɛɹ ˈhæz ˈbɪn ʌ ˈʃɑɹp ˈdɪklaɪn ɪn ðʌ ˈnʌmbɝ ˈʌv ˈvɪzʌtɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_decline_2",
+          "sentence": "The town went into decline when the factory closed.",
+          "target": "decline",
+          "ipa": "/ðʌ ˈtaʊn ˈwɛnt ˈɪntu ˈdɪklaɪn ˈwɛn ðʌ ˈfæktɝi ˈkloʊzd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈklaɪn/",
+  "ipa_accent": "en-US"
+}

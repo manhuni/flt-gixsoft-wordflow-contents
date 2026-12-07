@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bring",
+  "text": "bring",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bring_1",
+      "pos": "noun",
+      "definition": "take something or someone with you to a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bring_1",
+          "sentence": "Please bring your ID to the interview.",
+          "target": "bring",
+          "ipa": "/ˈpliz ˈbɹɪŋ ˈjɔɹ ˈɪd ˈtu ðʌ ˈɪntɝvju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bring_2",
+          "sentence": "She brought a friend to the party.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈbɹɔt ʌ ˈfɹɛnd ˈtu ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹɪŋ/",
+  "ipa_accent": "en-US"
+}

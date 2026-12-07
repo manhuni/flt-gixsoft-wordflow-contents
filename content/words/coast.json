@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coast",
+  "text": "coast",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coast_1",
+      "pos": "noun",
+      "definition": "the land next to the sea, or the line where the land and the sea meet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coast_1",
+          "sentence": "We drove along the coast for three hours.",
+          "target": "coast",
+          "ipa": "/ˈwi ˈdɹoʊv ˈʌlɔŋ ðʌ ˈkoʊst ˈfɔɹ ˈθɹi ˈaʊɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coast_2",
+          "sentence": "They live in a small town on the east coast.",
+          "target": "coast",
+          "ipa": "/ˈðeɪ ˈlaɪv ɪn ʌ ˈsmɔl ˈtaʊn ˈɑn ðʌ ˈist ˈkoʊst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊst/",
+  "ipa_accent": "en-US"
+}

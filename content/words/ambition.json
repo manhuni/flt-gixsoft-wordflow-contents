@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ambition",
+  "text": "ambition",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ambition_1",
+      "pos": "noun",
+      "definition": "a strong wish to be successful, rich, or powerful",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ambition_1",
+          "sentence": "She has a lot of ambition.",
+          "target": "ambition",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈlɑt ˈʌv ˈæmbɪʃʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ambition_2",
+          "sentence": "His teachers said he lacked ambition.",
+          "target": "ambition",
+          "ipa": "/ˈhɪz ˈtitʃɝz ˈsɛd ˈhi ˈlækt ˈæmbɪʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æmˈbɪʃ.ən/",
+  "ipa_accent": "en-US"
+}

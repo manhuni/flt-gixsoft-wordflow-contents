@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_article",
+  "text": "article",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_article_1",
+      "pos": "noun",
+      "definition": "a piece of writing about one subject that appears in a newspaper, on a website, or in something similar",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_article_1",
+          "sentence": "She wrote an article about local schools for the newspaper.",
+          "target": "article",
+          "ipa": "/ˈʃi ˈɹoʊt ˈæn ˈɑɹtʌkʌl ˈʌbaʊt ˈloʊkʌl ˈskulz ˈfɔɹ ðʌ ˈnuzpeɪpɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_article_2",
+          "sentence": "The magazine published a long article on climate.",
+          "target": "article",
+          "ipa": "/ðʌ ˈmæɡʌzin ˈpʌblɪʃt ʌ ˈlɔŋ ˈɑɹtʌkʌl ˈɑn ˈklaɪmʌt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɑɹ.tɪ.kəl/",
+  "ipa_accent": "en-US"
+}

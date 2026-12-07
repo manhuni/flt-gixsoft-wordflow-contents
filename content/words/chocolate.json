@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_chocolate",
+  "text": "chocolate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_chocolate_1",
+      "pos": "noun",
+      "definition": "a sweet brown food made from the seeds of a tree that grows in hot countries, eaten as candy or used to give flavor to cakes and drinks",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_chocolate_1",
+          "sentence": "Would you like a piece of chocolate?",
+          "target": "chocolate",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ʌ ˈpis ˈʌv ˈtʃɔklʌt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_chocolate_2",
+          "sentence": "I bought a big bar of chocolate for the trip.",
+          "target": "chocolate",
+          "ipa": "/ˈaɪ ˈbɑt ʌ ˈbɪɡ ˈbɑɹ ˈʌv ˈtʃɔklʌt ˈfɔɹ ðʌ ˈtɹɪp/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈtʃɑk.lət/",
+  "ipa_accent": "en-US"
+}

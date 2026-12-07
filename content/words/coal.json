@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_coal",
+  "text": "coal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_coal_1",
+      "pos": "noun",
+      "definition": "a hard black substance that is taken out of the ground and burned to give heat or power",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_coal_1",
+          "sentence": "The old house was heated by coal.",
+          "target": "coal",
+          "ipa": "/ðʌ ˈoʊld ˈhaʊs ˈwɑz ˈhitʌd ˈbaɪ ˈkoʊl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_coal_2",
+          "sentence": "Some power stations still burn coal to make electricity.",
+          "target": "coal",
+          "ipa": "/ˈsʌm ˈpaʊɝ ˈsteɪʃʌnz ˈstɪl ˈbɝn ˈkoʊl ˈtu ˈmeɪk ˈɪlɛktɹɪsʌti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/koʊl/",
+  "ipa_accent": "en-US"
+}

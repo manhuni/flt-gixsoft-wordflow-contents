@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_desire",
+  "text": "desire",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_desire_1",
+      "pos": "noun",
+      "definition": "a strong feeling of wanting something or wanting to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_desire_1",
+          "sentence": "She had a strong desire to travel.",
+          "target": "desire",
+          "ipa": "/ˈʃi ˈhæd ʌ ˈstɹɔŋ ˈdɪzaɪɝ ˈtu ˈtɹævʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_desire_2",
+          "sentence": "He has no desire to see them again.",
+          "target": "desire",
+          "ipa": "/ˈhi ˈhæz ˈnoʊ ˈdɪzaɪɝ ˈtu ˈsi ˈðɛm ˈʌɡɛn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzaɪ.ɚ/",
+  "ipa_accent": "en-US"
+}

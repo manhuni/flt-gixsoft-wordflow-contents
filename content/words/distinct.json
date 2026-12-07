@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_distinct",
+  "text": "distinct",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_distinct_1",
+      "pos": "noun",
+      "definition": "clearly different or separate from something else",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_distinct_1",
+          "sentence": "The island has two distinct seasons, wet and dry.",
+          "target": "distinct",
+          "ipa": "/ðʌ ˈaɪlʌnd ˈhæz ˈtu ˈdɪstɪŋkt ˈsizʌnz ˈwɛt ʌnd ˈdɹaɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_distinct_2",
+          "sentence": "Each of the three languages is distinct from the others.",
+          "target": "distinct",
+          "ipa": "/ˈitʃ ˈʌv ðʌ ˈθɹi ˈlæŋɡwʌdʒʌz ˈɪz ˈdɪstɪŋkt ˈfɹʌm ðʌ ˈʌðɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈstɪŋkt/",
+  "ipa_accent": "en-US"
+}

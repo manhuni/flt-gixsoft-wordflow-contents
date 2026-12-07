@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_customs",
+  "text": "customs",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_customs_1",
+      "pos": "noun",
+      "definition": "the government department that checks the goods and bags that people bring into a country, and collects taxes on some of them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_customs_1",
+          "sentence": "Customs found the drugs hidden inside a suitcase.",
+          "target": "Customs",
+          "ipa": "/ˈkʌstʌmz ˈfaʊnd ðʌ ˈdɹʌɡz ˈhɪdʌn ˈɪnsaɪd ʌ ˈsutkeɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_customs_2",
+          "sentence": "Customs have stopped the shipment at the port.",
+          "target": "Customs",
+          "ipa": "/ˈkʌstʌmz ˈhæv ˈstɑpt ðʌ ˈʃɪpmʌnt ˈæt ðʌ ˈpɔɹt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌs.təmz/",
+  "ipa_accent": "en-US"
+}

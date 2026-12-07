@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_common",
+  "text": "common",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_common_1",
+      "pos": "noun",
+      "definition": "seen, done, or found a lot, by many people or in many places",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_common_1",
+          "sentence": "Brown is a common color for hair.",
+          "target": "common",
+          "ipa": "/ˈbɹaʊn ˈɪz ʌ ˈkɑmʌn ˈkʌlɝ ˈfɔɹ ˈhɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_common_2",
+          "sentence": "It's a very common mistake.",
+          "target": "common",
+          "ipa": "/ˈɪts ʌ ˈvɛɹi ˈkɑmʌn ˈmɪsteɪk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑ.mən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_belief",
+  "text": "belief",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_belief_1",
+      "pos": "noun",
+      "definition": "an idea that you accept as true, often without proof",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_belief_1",
+          "sentence": "She has strong political beliefs.",
+          "target": "belief",
+          "ipa": "/ˈʃi ˈhæz ˈstɹɔŋ ˈpʌlɪtʌkʌl ˈbɪlifs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_belief_2",
+          "sentence": "It's a common belief that cats hate water.",
+          "target": "belief",
+          "ipa": "/ˈɪts ʌ ˈkɑmʌn ˈbɪlif ˈðæt ˈkæts ˈheɪt ˈwɔtɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈlif/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cell",
+  "text": "cell",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cell_1",
+      "pos": "noun",
+      "definition": "one of the very small parts that all living things are made of",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cell_1",
+          "sentence": "We looked at onion cells under a microscope.",
+          "target": "cell",
+          "ipa": "/ˈwi ˈlʊkt ˈæt ˈʌnjʌn ˈsɛlz ˈʌndɝ ʌ ˈmaɪkɹʌskoʊp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cell_2",
+          "sentence": "The disease attacks cells in the brain.",
+          "target": "cell",
+          "ipa": "/ðʌ ˈdɪziz ˈʌtæks ˈsɛlz ɪn ðʌ ˈbɹeɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/sɛl/",
+  "ipa_accent": "en-US"
+}

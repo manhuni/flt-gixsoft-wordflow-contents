@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dissolve",
+  "text": "dissolve",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dissolve_1",
+      "pos": "noun",
+      "definition": "mix with a liquid and become part of it, or make something do this",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dissolve_1",
+          "sentence": "Stir the tea until the sugar dissolves.",
+          "target": "dissolve",
+          "ipa": "/ˈstɝ ðʌ ˈti ˈʌntɪl ðʌ ˈʃʊɡɝ ˈdɪzɑlvz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dissolve_2",
+          "sentence": "Dissolve the salt in a cup of warm water.",
+          "target": "Dissolve",
+          "ipa": "/ˈdɪzɑlv ðʌ ˈsɔlt ɪn ʌ ˈkʌp ˈʌv ˈwɔɹm ˈwɔtɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈzɑlv/",
+  "ipa_accent": "en-US"
+}

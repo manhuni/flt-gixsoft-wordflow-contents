@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boil",
+  "text": "boil",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boil_1",
+      "pos": "noun",
+      "definition": "become so hot that bubbles rise and it starts to change into steam, or heat a liquid until this happens",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boil_1",
+          "sentence": "The water is boiling; you can add the pasta now.",
+          "target": "boil",
+          "ipa": "/ðʌ ˈwɔtɝ ˈɪz ˈbɔɪlɪŋ ˈju ˈkæn ˈæd ðʌ ˈpɑstʌ ˈnaʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boil_2",
+          "sentence": "Boil some water for the tea.",
+          "target": "Boil",
+          "ipa": "/ˈbɔɪl ˈsʌm ˈwɔtɝ ˈfɔɹ ðʌ ˈti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɔɪl/",
+  "ipa_accent": "en-US"
+}

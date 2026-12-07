@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cruel",
+  "text": "cruel",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cruel_1",
+      "pos": "noun",
+      "definition": "causing pain or suffering to people or animals on purpose, or without caring about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cruel_1",
+          "sentence": "Don't be cruel to the cat!",
+          "target": "cruel",
+          "ipa": "/ˈdoʊnt ˈbi ˈkɹuʌl ˈtu ðʌ ˈkæt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cruel_2",
+          "sentence": "It was a cruel thing to say.",
+          "target": "cruel",
+          "ipa": "/ˈɪt ˈwɑz ʌ ˈkɹuʌl ˈθɪŋ ˈtu ˈseɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹu.əl/",
+  "ipa_accent": "en-US"
+}

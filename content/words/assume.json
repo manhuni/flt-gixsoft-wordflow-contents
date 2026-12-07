@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_assume",
+  "text": "assume",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_assume_1",
+      "pos": "noun",
+      "definition": "believe that something is true without checking or having proof",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_assume_1",
+          "sentence": "I assumed you knew already.",
+          "target": "assume",
+          "ipa": "/ˈaɪ ˈʌsumd ˈju ˈnu ˈɔlɹɛdi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_assume_2",
+          "sentence": "Let's not assume the worst.",
+          "target": "assume",
+          "ipa": "/ˈlɛts ˈnɑt ˈʌsum ðʌ ˈwɝst/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈsum/",
+  "ipa_accent": "en-US"
+}

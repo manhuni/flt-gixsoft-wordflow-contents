@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_category",
+  "text": "category",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_category_1",
+      "pos": "noun",
+      "definition": "a group of people or things that have the same features or qualities and are put together for that reason",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_category_1",
+          "sentence": "The books in the library are arranged by category.",
+          "target": "category",
+          "ipa": "/ðʌ ˈbʊks ɪn ðʌ ˈlaɪbɹɛɹi ˈɑɹ ˈɝeɪndʒd ˈbaɪ ˈkætʌɡɔɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_category_2",
+          "sentence": "Which category does this question fall into?",
+          "target": "category",
+          "ipa": "/ˈwɪtʃ ˈkætʌɡɔɹi ˈdʌz ˈðɪs ˈkwɛstʃʌn ˈfɔl ˈɪntu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkætəˌɡɔɹi/",
+  "ipa_accent": "en-US"
+}

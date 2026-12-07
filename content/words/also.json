@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_also",
+  "text": "also",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_also_1",
+      "pos": "noun",
+      "definition": "as well as that; too",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_also_1",
+          "sentence": "He plays the guitar, and he also sings.",
+          "target": "also",
+          "ipa": "/ˈhi ˈpleɪz ðʌ ˈɡɪtɑɹ ʌnd ˈhi ˈɔlsoʊ ˈsɪŋz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_also_2",
+          "sentence": "I'm hungry, and I'm also really tired.",
+          "target": "also",
+          "ipa": "/ˈaɪm ˈhʌŋɡɹi ʌnd ˈaɪm ˈɔlsoʊ ˈɹɪli ˈtaɪɝd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔl.soʊ/",
+  "ipa_accent": "en-US"
+}

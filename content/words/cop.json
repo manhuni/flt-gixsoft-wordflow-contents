@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cop",
+  "text": "cop",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cop_1",
+      "pos": "noun",
+      "definition": "a police officer",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cop_1",
+          "sentence": "A cop stopped us and asked where we were going.",
+          "target": "cop",
+          "ipa": "/ʌ ˈkɑp ˈstɑpt ˈʌs ʌnd ˈæskt ˈwɛɹ ˈwi wɝ ˈɡoʊɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cop_2",
+          "sentence": "Somebody call the cops!",
+          "target": "cop",
+          "ipa": "/ˈsʌmbɑdi ˈkɔl ðʌ ˈkɑps/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɑp/",
+  "ipa_accent": "en-US"
+}

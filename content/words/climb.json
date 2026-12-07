@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_climb",
+  "text": "climb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_climb_1",
+      "pos": "noun",
+      "definition": "go up something such as stairs, a hill, a tree, or a ladder, often using your hands and feet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_climb_1",
+          "sentence": "We climbed the hill to see the view.",
+          "target": "climb",
+          "ipa": "/ˈwi ˈklaɪmd ðʌ ˈhɪl ˈtu ˈsi ðʌ ˈvju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_climb_2",
+          "sentence": "The children love climbing trees.",
+          "target": "climb",
+          "ipa": "/ðʌ ˈtʃɪldɹʌn ˈlʌv ˈklaɪmɪŋ ˈtɹiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klaɪm/",
+  "ipa_accent": "en-US"
+}

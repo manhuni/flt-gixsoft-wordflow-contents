@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_approve",
+  "text": "approve",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_approve_1",
+      "pos": "noun",
+      "definition": "think that someone or something is good, right, or acceptable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_approve_1",
+          "sentence": "My parents don't approve of my new friends.",
+          "target": "approve",
+          "ipa": "/ˈmaɪ ˈpɛɹʌnts ˈdoʊnt ˈʌpɹuv ˈʌv ˈmaɪ ˈnu ˈfɹɛndz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_approve_2",
+          "sentence": "I don't approve of people smoking near children.",
+          "target": "approve",
+          "ipa": "/ˈaɪ ˈdoʊnt ˈʌpɹuv ˈʌv ˈpipʌl ˈsmoʊkɪŋ ˈnɪɹ ˈtʃɪldɹʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɹuv/",
+  "ipa_accent": "en-US"
+}

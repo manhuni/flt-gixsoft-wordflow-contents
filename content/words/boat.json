@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boat",
+  "text": "boat",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boat_1",
+      "pos": "noun",
+      "definition": "a vehicle for traveling on water, usually smaller than a ship, moved by oars, sails, or an engine",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boat_1",
+          "sentence": "We rowed the boat across the lake.",
+          "target": "boat",
+          "ipa": "/ˈwi ˈɹoʊd ðʌ ˈboʊt ˈʌkɹɔs ðʌ ˈleɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boat_2",
+          "sentence": "They went out in a small fishing boat.",
+          "target": "boat",
+          "ipa": "/ˈðeɪ ˈwɛnt ˈaʊt ɪn ʌ ˈsmɔl ˈfɪʃɪŋ ˈboʊt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/boʊt/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_concerned",
+  "text": "concerned",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_concerned_1",
+      "pos": "noun",
+      "definition": "worried about something that may be a problem",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_concerned_1",
+          "sentence": "We're concerned about her health.",
+          "target": "concerned",
+          "ipa": "/ˈwiɹ ˈkʌnsɝnd ˈʌbaʊt hɝ ˈhɛlθ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_concerned_2",
+          "sentence": "Many parents are concerned that their children spend too much time online.",
+          "target": "concerned",
+          "ipa": "/ˈmɛni ˈpɛɹʌnts ˈɑɹ ˈkʌnsɝnd ˈðæt ˈðɛɹ ˈtʃɪldɹʌn ˈspɛnd ˈtu ˈmʌtʃ ˈtaɪm ˈɔnlaɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈsɝnd/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_classmate",
+  "text": "classmate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_classmate_1",
+      "pos": "noun",
+      "definition": "a person who is or was in the same class as you at school or college",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_classmate_1",
+          "sentence": "She was my classmate in high school.",
+          "target": "classmate",
+          "ipa": "/ˈʃi ˈwɑz ˈmaɪ ˈklæsmeɪt ɪn ˈhaɪ ˈskul/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_classmate_2",
+          "sentence": "He asked a classmate to help him with his homework.",
+          "target": "classmate",
+          "ipa": "/ˈhi ˈæskt ʌ ˈklæsmeɪt ˈtu ˈhɛlp ˈhɪm ˈwɪð ˈhɪz ˈhoʊmwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklæsˌmeɪt/",
+  "ipa_accent": "en-US"
+}

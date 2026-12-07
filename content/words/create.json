@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_create",
+  "text": "create",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_create_1",
+      "pos": "noun",
+      "definition": "make something new exist, or make something by using your skill or imagination",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_create_1",
+          "sentence": "The new factory will create hundreds of jobs.",
+          "target": "create",
+          "ipa": "/ðʌ ˈnu ˈfæktɝi ˈwɪl ˈkɹieɪt ˈhʌndɹʌdz ˈʌv ˈdʒɑbz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_create_2",
+          "sentence": "She created a website for her small business.",
+          "target": "create",
+          "ipa": "/ˈʃi ˈkɹieɪtʌd ʌ ˈwɛbsaɪt ˈfɔɹ hɝ ˈsmɔl ˈbɪznʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹiˈeɪt/",
+  "ipa_accent": "en-US"
+}

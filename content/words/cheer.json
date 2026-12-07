@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cheer",
+  "text": "cheer",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cheer_1",
+      "pos": "noun",
+      "definition": "a shout of happiness, praise, or support",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cheer_1",
+          "sentence": "A loud cheer went up from the crowd.",
+          "target": "cheer",
+          "ipa": "/ʌ ˈlaʊd ˈtʃɪɹ ˈwɛnt ˈʌp ˈfɹʌm ðʌ ˈkɹaʊd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cheer_2",
+          "sentence": "The players left the field to cheers from their fans.",
+          "target": "cheer",
+          "ipa": "/ðʌ ˈpleɪɝz ˈlɛft ðʌ ˈfild ˈtu ˈtʃɪɹz ˈfɹʌm ˈðɛɹ ˈfænz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃɪɹ/",
+  "ipa_accent": "en-US"
+}

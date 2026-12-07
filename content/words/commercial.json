@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_commercial",
+  "text": "commercial",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_commercial_1",
+      "pos": "noun",
+      "definition": "connected with buying and selling things, or with business in general",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_commercial_1",
+          "sentence": "The port is an important commercial center.",
+          "target": "commercial",
+          "ipa": "/ðʌ ˈpɔɹt ˈɪz ˈæn ˈɪmpɔɹtʌnt ˈkʌmɝʃʌl ˈsɛntɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_commercial_2",
+          "sentence": "He studied commercial law.",
+          "target": "commercial",
+          "ipa": "/ˈhi ˈstʌdid ˈkʌmɝʃʌl ˈlɔ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmɝ.ʃəl/",
+  "ipa_accent": "en-US"
+}

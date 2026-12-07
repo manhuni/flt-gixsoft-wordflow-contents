@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ash",
+  "text": "ash",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ash_1",
+      "pos": "noun",
+      "definition": "a tall tree with smooth gray bark and leaves made up of several small leaves along one stem",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ash_1",
+          "sentence": "An old ash stood at the corner of the field.",
+          "target": "ash",
+          "ipa": "/ˈæn ˈoʊld ˈæʃ ˈstʊd ˈæt ðʌ ˈkɔɹnɝ ˈʌv ðʌ ˈfild/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ash_2",
+          "sentence": "We sat in the shade of a big ash tree.",
+          "target": "ash",
+          "ipa": "/ˈwi ˈsæt ɪn ðʌ ˈʃeɪd ˈʌv ʌ ˈbɪɡ ˈæʃ ˈtɹi/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/æʃ/",
+  "ipa_accent": "en-US"
+}

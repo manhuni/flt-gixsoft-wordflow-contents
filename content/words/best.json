@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_best",
+  "text": "best",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_best_1",
+      "pos": "noun",
+      "definition": "better than all others in quality, skill, or how useful or suitable something is",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_best_1",
+          "sentence": "This is the best pizza I've ever had.",
+          "target": "best",
+          "ipa": "/ˈðɪs ˈɪz ðʌ ˈbɛst ˈpitsʌ ˈaɪv ˈɛvɝ ˈhæd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_best_2",
+          "sentence": "She's the best player on the team.",
+          "target": "best",
+          "ipa": "/ˈʃiz ðʌ ˈbɛst ˈpleɪɝ ˈɑn ðʌ ˈtim/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛst/",
+  "ipa_accent": "en-US"
+}

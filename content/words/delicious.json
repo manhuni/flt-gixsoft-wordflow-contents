@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_delicious",
+  "text": "delicious",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_delicious_1",
+      "pos": "noun",
+      "definition": "having a very good taste or smell",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_delicious_1",
+          "sentence": "This soup is delicious!",
+          "target": "delicious",
+          "ipa": "/ˈðɪs ˈsup ˈɪz ˈdɪlɪʃʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_delicious_2",
+          "sentence": "Thank you for a delicious meal.",
+          "target": "delicious",
+          "ipa": "/ˈθæŋk ˈju ˈfɔɹ ʌ ˈdɪlɪʃʌs ˈmil/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈlɪʃ.əs/",
+  "ipa_accent": "en-US"
+}

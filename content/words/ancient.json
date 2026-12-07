@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ancient",
+  "text": "ancient",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ancient_1",
+      "pos": "noun",
+      "definition": "belonging to a time in history thousands of years ago",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ancient_1",
+          "sentence": "We visited the ruins of an ancient city.",
+          "target": "ancient",
+          "ipa": "/ˈwi ˈvɪzʌtʌd ðʌ ˈɹuʌnz ˈʌv ˈæn ˈeɪntʃʌnt ˈsɪti/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ancient_2",
+          "sentence": "The museum has a large collection of ancient coins.",
+          "target": "ancient",
+          "ipa": "/ðʌ ˈmjuziʌm ˈhæz ʌ ˈlɑɹdʒ ˈkʌlɛkʃʌn ˈʌv ˈeɪntʃʌnt ˈkɔɪnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈeɪn.ʃənt/",
+  "ipa_accent": "en-US"
+}

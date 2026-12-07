@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cautious",
+  "text": "cautious",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cautious_1",
+      "pos": "noun",
+      "definition": "careful to avoid danger, risk, or mistakes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cautious_1",
+          "sentence": "She's a very cautious driver.",
+          "target": "cautious",
+          "ipa": "/ˈʃiz ʌ ˈvɛɹi ˈkɔʃʌs ˈdɹaɪvɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cautious_2",
+          "sentence": "Be cautious about giving your address to people online.",
+          "target": "cautious",
+          "ipa": "/ˈbi ˈkɔʃʌs ˈʌbaʊt ˈɡɪvɪŋ ˈjɔɹ ˈædɹɛs ˈtu ˈpipʌl ˈɔnlaɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɔ.ʃəs/",
+  "ipa_accent": "en-US"
+}

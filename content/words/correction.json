@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_correction",
+  "text": "correction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_correction_1",
+      "pos": "noun",
+      "definition": "a change that removes a mistake from something, or the process of making such changes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_correction_1",
+          "sentence": "The teacher made a few corrections to my essay.",
+          "target": "correction",
+          "ipa": "/ðʌ ˈtitʃɝ ˈmeɪd ʌ ˈfju ˈkɝɛkʃʌnz ˈtu ˈmaɪ ˈɛseɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_correction_2",
+          "sentence": "Please write your corrections in red.",
+          "target": "correction",
+          "ipa": "/ˈpliz ˈɹaɪt ˈjɔɹ ˈkɝɛkʃʌnz ɪn ˈɹɛd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈɹɛk.ʃən/",
+  "ipa_accent": "en-US"
+}

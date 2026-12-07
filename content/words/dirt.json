@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dirt",
+  "text": "dirt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dirt_1",
+      "pos": "noun",
+      "definition": "dust, mud, or any other substance that makes something not clean",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dirt_1",
+          "sentence": "Wipe the dirt off your shoes before you come in.",
+          "target": "dirt",
+          "ipa": "/ˈwaɪp ðʌ ˈdɝt ˈɔf ˈjɔɹ ˈʃuz ˈbɪfɔɹ ˈju ˈkʌm ɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dirt_2",
+          "sentence": "The windows were covered in dirt.",
+          "target": "dirt",
+          "ipa": "/ðʌ ˈwɪndoʊz wɝ ˈkʌvɝd ɪn ˈdɝt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɝt/",
+  "ipa_accent": "en-US"
+}

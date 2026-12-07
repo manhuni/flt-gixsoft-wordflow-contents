@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bulb",
+  "text": "bulb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bulb_1",
+      "pos": "noun",
+      "definition": "a glass object with a thin wire or other part inside that gives light when electricity passes through it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bulb_1",
+          "sentence": "The bulb in the hall has burned out.",
+          "target": "bulb",
+          "ipa": "/ðʌ ˈbʌlb ɪn ðʌ ˈhɔl ˈhæz ˈbɝnd ˈaʊt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bulb_2",
+          "sentence": "Can you help me change the bulb in the kitchen?",
+          "target": "bulb",
+          "ipa": "/ˈkæn ˈju ˈhɛlp ˈmi ˈtʃeɪndʒ ðʌ ˈbʌlb ɪn ðʌ ˈkɪtʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bʌlb/",
+  "ipa_accent": "en-US"
+}

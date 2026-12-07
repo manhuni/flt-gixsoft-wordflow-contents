@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_conclusion",
+  "text": "conclusion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_conclusion_1",
+      "pos": "noun",
+      "definition": "something that you decide is true after you have thought about the facts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_conclusion_1",
+          "sentence": "What conclusion did you reach?",
+          "target": "conclusion",
+          "ipa": "/ˈwʌt ˈkʌnkluʒʌn ˈdɪd ˈju ˈɹitʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_conclusion_2",
+          "sentence": "We came to the conclusion that the plan would not work.",
+          "target": "conclusion",
+          "ipa": "/ˈwi ˈkeɪm ˈtu ðʌ ˈkʌnkluʒʌn ˈðæt ðʌ ˈplæn ˈwʊd ˈnɑt ˈwɝk/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈklu.ʒən/",
+  "ipa_accent": "en-US"
+}

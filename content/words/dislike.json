@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dislike",
+  "text": "dislike",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dislike_1",
+      "pos": "noun",
+      "definition": "feel that someone or something is unpleasant or not good",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dislike_1",
+          "sentence": "I dislike cold weather.",
+          "target": "dislike",
+          "ipa": "/ˈaɪ ˈdɪslaɪk ˈkoʊld ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dislike_2",
+          "sentence": "She dislikes being told what to do.",
+          "target": "dislike",
+          "ipa": "/ˈʃi ˈdɪslaɪks ˈbiɪŋ ˈtoʊld ˈwʌt ˈtu ˈdu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪsˈlaɪk/",
+  "ipa_accent": "en-US"
+}

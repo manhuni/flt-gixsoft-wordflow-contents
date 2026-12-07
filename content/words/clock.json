@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clock",
+  "text": "clock",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clock_1",
+      "pos": "noun",
+      "definition": "an instrument that shows what time it is, for example on a wall, on a table, or on a screen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clock_1",
+          "sentence": "The clock on the kitchen wall says ten past three.",
+          "target": "clock",
+          "ipa": "/ðʌ ˈklɑk ˈɑn ðʌ ˈkɪtʃʌn ˈwɔl ˈsɛz ˈtɛn ˈpæst ˈθɹi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clock_2",
+          "sentence": "I looked at the clock and saw that I was late.",
+          "target": "clock",
+          "ipa": "/ˈaɪ ˈlʊkt ˈæt ðʌ ˈklɑk ʌnd ˈsɔ ˈðæt ˈaɪ ˈwɑz ˈleɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɑk/",
+  "ipa_accent": "en-US"
+}

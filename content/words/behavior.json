@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_behavior",
+  "text": "behavior",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_behavior_1",
+      "pos": "noun",
+      "definition": "the way that a person acts, especially toward other people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_behavior_1",
+          "sentence": "His behavior at the party was terrible.",
+          "target": "behavior",
+          "ipa": "/ˈhɪz ˈbɪheɪvjɝ ˈæt ðʌ ˈpɑɹti ˈwɑz ˈtɛɹʌbʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_behavior_2",
+          "sentence": "The teacher praised the children's good behavior.",
+          "target": "behavior",
+          "ipa": "/ðʌ ˈtitʃɝ ˈpɹeɪzd ðʌ ˈtʃɪldɹʌnz ˈɡʊd ˈbɪheɪvjɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈheɪv.jɚ/",
+  "ipa_accent": "en-US"
+}

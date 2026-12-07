@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_careful",
+  "text": "careful",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_careful_1",
+      "pos": "noun",
+      "definition": "giving attention to what you are doing so that you do not have an accident, cause damage, or make a mistake",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_careful_1",
+          "sentence": "Be careful! The floor is wet.",
+          "target": "careful",
+          "ipa": "/ˈbi ˈkɛɹfʌl ðʌ ˈflɔɹ ˈɪz ˈwɛt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_careful_2",
+          "sentence": "Be careful with that knife.",
+          "target": "careful",
+          "ipa": "/ˈbi ˈkɛɹfʌl ˈwɪð ˈðæt ˈnaɪf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛɹ.fəl/",
+  "ipa_accent": "en-US"
+}

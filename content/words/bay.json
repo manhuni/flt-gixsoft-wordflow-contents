@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bay",
+  "text": "bay",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bay_1",
+      "pos": "noun",
+      "definition": "a part of the sea or of a large lake where the land curves in, so that the water is partly surrounded by land",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bay_1",
+          "sentence": "The boat sailed slowly into the bay.",
+          "target": "bay",
+          "ipa": "/ðʌ ˈboʊt ˈseɪld ˈsloʊli ˈɪntu ðʌ ˈbeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bay_2",
+          "sentence": "From the hotel there is a lovely view across the bay.",
+          "target": "bay",
+          "ipa": "/ˈfɹʌm ðʌ ˈhoʊtɛl ˈðɛɹ ˈɪz ʌ ˈlʌvli ˈvju ˈʌkɹɔs ðʌ ˈbeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/beɪ/",
+  "ipa_accent": "en-US"
+}

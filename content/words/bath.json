@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bath",
+  "text": "bath",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bath_1",
+      "pos": "noun",
+      "definition": "a time when you wash your whole body while you sit or lie in water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bath_1",
+          "sentence": "I'm going to take a bath before bed.",
+          "target": "bath",
+          "ipa": "/ˈaɪm ˈɡoʊɪŋ ˈtu ˈteɪk ʌ ˈbæθ ˈbɪfɔɹ ˈbɛd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bath_2",
+          "sentence": "A hot bath helps me relax.",
+          "target": "bath",
+          "ipa": "/ʌ ˈhɑt ˈbæθ ˈhɛlps ˈmi ˈɹɪlæks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bæθ/",
+  "ipa_accent": "en-US"
+}

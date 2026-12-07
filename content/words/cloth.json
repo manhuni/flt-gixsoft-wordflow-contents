@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cloth",
+  "text": "cloth",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cloth_1",
+      "pos": "noun",
+      "definition": "material made by weaving or knitting threads of cotton, wool, silk, or other fibers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cloth_1",
+          "sentence": "The dress was made of a soft, light cloth.",
+          "target": "cloth",
+          "ipa": "/ðʌ ˈdɹɛs ˈwɑz ˈmeɪd ˈʌv ʌ ˈsɑft ˈlaɪt ˈklɔθ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cloth_2",
+          "sentence": "She bought three meters of cloth to make curtains.",
+          "target": "cloth",
+          "ipa": "/ˈʃi ˈbɑt ˈθɹi ˈmitɝz ˈʌv ˈklɔθ ˈtu ˈmeɪk ˈkɝtʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/klɔθ/",
+  "ipa_accent": "en-US"
+}

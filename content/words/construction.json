@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_construction",
+  "text": "construction",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_construction_1",
+      "pos": "noun",
+      "definition": "the work of building something such as a house, road, or bridge",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_construction_1",
+          "sentence": "Construction of the new hospital will begin next year.",
+          "target": "Construction",
+          "ipa": "/ˈkʌnstɹʌkʃʌn ˈʌv ðʌ ˈnu ˈhɑspɪtʌl ˈwɪl ˈbɪɡɪn ˈnɛkst ˈjɪɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_construction_2",
+          "sentence": "The road is closed because it is under construction.",
+          "target": "construction",
+          "ipa": "/ðʌ ˈɹoʊd ˈɪz ˈkloʊzd ˈbɪkɔz ˈɪt ˈɪz ˈʌndɝ ˈkʌnstɹʌkʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈstɹʌk.ʃən/",
+  "ipa_accent": "en-US"
+}

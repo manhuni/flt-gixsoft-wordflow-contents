@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_companion",
+  "text": "companion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_companion_1",
+      "pos": "noun",
+      "definition": "a person or animal that you spend time with or travel with",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_companion_1",
+          "sentence": "The old man's dog was his only companion.",
+          "target": "companion",
+          "ipa": "/ðʌ ˈoʊld ˈmænz ˈdɔɡ ˈwɑz ˈhɪz ˈoʊnli ˈkʌmpænjʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_companion_2",
+          "sentence": "She was a pleasant traveling companion.",
+          "target": "companion",
+          "ipa": "/ˈʃi ˈwɑz ʌ ˈplɛzʌnt ˈtɹævʌlɪŋ ˈkʌmpænjʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəmˈpæn.jən/",
+  "ipa_accent": "en-US"
+}

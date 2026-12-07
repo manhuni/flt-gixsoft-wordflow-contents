@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_conscious",
+  "text": "conscious",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_conscious_1",
+      "pos": "noun",
+      "definition": "awake and able to see, hear, and think",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_conscious_1",
+          "sentence": "The driver was still conscious when help arrived.",
+          "target": "conscious",
+          "ipa": "/ðʌ ˈdɹaɪvɝ ˈwɑz ˈstɪl ˈkɑnʃʌs ˈwɛn ˈhɛlp ˈɝaɪvd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_conscious_2",
+          "sentence": "She was badly hurt but fully conscious.",
+          "target": "conscious",
+          "ipa": "/ˈʃi ˈwɑz ˈbædli ˈhɝt ˈbʌt ˈfʊli ˈkɑnʃʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑn.ʃəs/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_capital",
+  "text": "capital",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_capital_1",
+      "pos": "noun",
+      "definition": "in the large form used at the start of a sentence or a name, such as A rather than a",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_capital_1",
+          "sentence": "Write your name in capital letters.",
+          "target": "capital",
+          "ipa": "/ˈɹaɪt ˈjɔɹ ˈneɪm ɪn ˈkæpʌtʌl ˈlɛtɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_capital_2",
+          "sentence": "Start each sentence with a capital letter.",
+          "target": "capital",
+          "ipa": "/ˈstɑɹt ˈitʃ ˈsɛntʌns ˈwɪð ʌ ˈkæpʌtʌl ˈlɛtɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæp.ə.təl/",
+  "ipa_accent": "en-US"
+}

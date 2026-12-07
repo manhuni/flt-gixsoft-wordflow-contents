@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_collaborate",
+  "text": "collaborate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_collaborate_1",
+      "pos": "noun",
+      "definition": "work with another person or group to make or produce something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_collaborate_1",
+          "sentence": "The two companies collaborated on the new design.",
+          "target": "collaborate",
+          "ipa": "/ðʌ ˈtu ˈkʌmpʌniz ˈkʌlæbɝeɪtʌd ˈɑn ðʌ ˈnu ˈdɪzaɪn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_collaborate_2",
+          "sentence": "She has collaborated with several well-known musicians.",
+          "target": "collaborate",
+          "ipa": "/ˈʃi ˈhæz ˈkʌlæbɝeɪtʌd ˈwɪð ˈsɛvɹʌl ˈwɛlkɔnɝ ˈmjuzɪʃʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈlæb.əˌɹeɪt/",
+  "ipa_accent": "en-US"
+}

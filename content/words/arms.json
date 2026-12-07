@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_arms",
+  "text": "arms",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_arms_1",
+      "pos": "noun",
+      "definition": "weapons, especially guns and bombs used by soldiers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_arms_1",
+          "sentence": "The government has stopped selling arms to both sides.",
+          "target": "arms",
+          "ipa": "/ðʌ ˈɡʌvɝmʌnt ˈhæz ˈstɑpt ˈsɛlɪŋ ˈɑɹmz ˈtu ˈboʊθ ˈsaɪdz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_arms_2",
+          "sentence": "Police found arms hidden under the floor.",
+          "target": "arms",
+          "ipa": "/ˈpʌlis ˈfaʊnd ˈɑɹmz ˈhɪdʌn ˈʌndɝ ðʌ ˈflɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɑɹmz/",
+  "ipa_accent": "en-US"
+}

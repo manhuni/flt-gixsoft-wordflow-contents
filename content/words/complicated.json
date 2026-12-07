@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_complicated",
+  "text": "complicated",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_complicated_1",
+      "pos": "noun",
+      "definition": "having many parts or details, and so difficult to understand, explain, or deal with",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_complicated_1",
+          "sentence": "The instructions were too complicated for me to follow.",
+          "target": "complicated",
+          "ipa": "/ðʌ ˈɪnstɹʌkʃʌnz wɝ ˈtu ˈkɑmplʌkeɪtʌd ˈfɔɹ ˈmi ˈtu ˈfɑloʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_complicated_2",
+          "sentence": "It's a complicated situation, and there's no easy answer.",
+          "target": "complicated",
+          "ipa": "/ˈɪts ʌ ˈkɑmplʌkeɪtʌd ˈsɪtʃueɪʃʌn ʌnd ˈðɛɹz ˈnoʊ ˈizi ˈænsɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑm.plə.keɪ.tɪd/",
+  "ipa_accent": "en-US"
+}

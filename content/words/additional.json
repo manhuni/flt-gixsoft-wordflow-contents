@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_additional",
+  "text": "additional",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_additional_1",
+      "pos": "noun",
+      "definition": "more than what already exists or was first planned",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_additional_1",
+          "sentence": "The hotel charges an additional fee for late checkout.",
+          "target": "additional",
+          "ipa": "/ðʌ ˈhoʊtɛl ˈtʃɑɹdʒʌz ˈæn ˈʌdɪʃʌnʌl ˈfi ˈfɔɹ ˈleɪt ˈtʃɛkaʊt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_additional_2",
+          "sentence": "We need additional information before we can decide.",
+          "target": "additional",
+          "ipa": "/ˈwi ˈnid ˈʌdɪʃʌnʌl ˈɪnfɝmeɪʃʌn ˈbɪfɔɹ ˈwi ˈkæn ˈdɪsaɪd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈdɪ.ʃə.nəl/",
+  "ipa_accent": "en-US"
+}

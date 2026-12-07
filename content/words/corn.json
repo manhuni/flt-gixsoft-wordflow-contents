@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_corn",
+  "text": "corn",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_corn_1",
+      "pos": "noun",
+      "definition": "a tall plant that produces long ears of yellow seeds, or the seeds themselves, eaten as a vegetable or used to make flour and oil",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_corn_1",
+          "sentence": "We had grilled corn with butter at the barbecue.",
+          "target": "corn",
+          "ipa": "/ˈwi ˈhæd ˈɡɹɪld ˈkɔɹn ˈwɪð ˈbʌtɝ ˈæt ðʌ ˈbɑɹbɪkju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_corn_2",
+          "sentence": "Farmers here grow corn and soybeans.",
+          "target": "corn",
+          "ipa": "/ˈfɑɹmɝz ˈhiɹ ˈɡɹoʊ ˈkɔɹn ʌnd ˈsɔɪbinz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɔɹn/",
+  "ipa_accent": "en-US"
+}

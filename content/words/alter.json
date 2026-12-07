@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_alter",
+  "text": "alter",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_alter_1",
+      "pos": "noun",
+      "definition": "change something, usually in a small way, or become different",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_alter_1",
+          "sentence": "We had to alter our plans because of the weather.",
+          "target": "alter",
+          "ipa": "/ˈwi ˈhæd ˈtu ˈɔltɝ ˈaʊɝ ˈplænz ˈbɪkɔz ˈʌv ðʌ ˈwɛðɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_alter_2",
+          "sentence": "The town hasn't altered much in twenty years.",
+          "target": "alter",
+          "ipa": "/ðʌ ˈtaʊn ˈhæzʌnt ˈɔltɝd ˈmʌtʃ ɪn ˈtwɛnti ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔl.tɚ/",
+  "ipa_accent": "en-US"
+}

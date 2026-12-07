@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_beginner",
+  "text": "beginner",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_beginner_1",
+      "pos": "noun",
+      "definition": "a person who is starting to learn a skill or do an activity and does not yet have much experience of it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_beginner_1",
+          "sentence": "This yoga class is for beginners.",
+          "target": "beginner",
+          "ipa": "/ˈðɪs ˈjoʊɡʌ ˈklæs ˈɪz ˈfɔɹ ˈbɪɡɪnɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_beginner_2",
+          "sentence": "I'm a complete beginner at chess, so please be patient.",
+          "target": "beginner",
+          "ipa": "/ˈaɪm ʌ ˈkʌmplit ˈbɪɡɪnɝ ˈæt ˈtʃɛs ˈsoʊ ˈpliz ˈbi ˈpeɪʃʌnt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɪˈɡɪn.ɚ/",
+  "ipa_accent": "en-US"
+}

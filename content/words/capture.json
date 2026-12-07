@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_capture",
+  "text": "capture",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_capture_1",
+      "pos": "noun",
+      "definition": "catch a person or an animal and keep them so that they cannot escape",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_capture_1",
+          "sentence": "The soldier was captured and kept as a prisoner for two years.",
+          "target": "capture",
+          "ipa": "/ðʌ ˈsoʊldʒɝ ˈwɑz ˈkæptʃɝd ʌnd ˈkɛpt ˈæz ʌ ˈpɹɪzʌnɝ ˈfɔɹ ˈtu ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_capture_2",
+          "sentence": "The police captured the man after a long chase.",
+          "target": "capture",
+          "ipa": "/ðʌ ˈpʌlis ˈkæptʃɝd ðʌ ˈmæn ˈæftɝ ʌ ˈlɔŋ ˈtʃeɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæp.tʃɚ/",
+  "ipa_accent": "en-US"
+}

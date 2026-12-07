@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_damage",
+  "text": "damage",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_damage_1",
+      "pos": "noun",
+      "definition": "physical harm done to something or to part of someone's body, so that it is broken, spoiled, or does not work as well",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_damage_1",
+          "sentence": "The storm caused serious damage to the houses near the coast.",
+          "target": "damage",
+          "ipa": "/ðʌ ˈstɔɹm ˈkɑzd ˈsɪɹiʌs ˈdæmʌdʒ ˈtu ðʌ ˈhaʊsʌz ˈnɪɹ ðʌ ˈkoʊst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_damage_2",
+          "sentence": "Was there any damage to your car?",
+          "target": "damage",
+          "ipa": "/ˈwɑz ˈðɛɹ ˈɛni ˈdæmʌdʒ ˈtu ˈjɔɹ ˈkɑɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdæm.ɪdʒ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_anyone",
+  "text": "anyone",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_anyone_1",
+      "pos": "noun",
+      "definition": "any person at all",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_anyone_1",
+          "sentence": "Did anyone see what happened?",
+          "target": "anyone",
+          "ipa": "/ˈdɪd ˈɛniwʌn ˈsi ˈwʌt ˈhæpʌnd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_anyone_2",
+          "sentence": "I didn't invite anyone to the party.",
+          "target": "anyone",
+          "ipa": "/ˈaɪ ˈdɪdʌnt ˈɪnvaɪt ˈɛniwʌn ˈtu ðʌ ˈpɑɹti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɛn.iˌwʌn/",
+  "ipa_accent": "en-US"
+}

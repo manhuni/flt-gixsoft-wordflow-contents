@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bell",
+  "text": "bell",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bell_1",
+      "pos": "noun",
+      "definition": "a metal object shaped like a cup with its open end down, that makes a clear, ringing sound when it is hit",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bell_1",
+          "sentence": "The church bells were ringing across the town.",
+          "target": "bell",
+          "ipa": "/ðʌ ˈtʃɝtʃ ˈbɛlz wɝ ˈɹɪŋɪŋ ˈʌkɹɔs ðʌ ˈtaʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bell_2",
+          "sentence": "A small bell hung over the shop door.",
+          "target": "bell",
+          "ipa": "/ʌ ˈsmɔl ˈbɛl ˈhʌŋ ˈoʊvɝ ðʌ ˈʃɑp ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɛl/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bio",
+  "text": "bio-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bio_1",
+      "pos": "noun",
+      "definition": "used at the start of words to mean life, or living things",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bio_1",
+          "sentence": "She studies biology at college.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈstʌdiz ˈbaɪɑlʌdʒi ˈæt ˈkɑlɪdʒ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bio_2",
+          "sentence": "I'm reading a biography of a famous painter.",
+          "target": "I'm",
+          "ipa": "/ˈaɪm ˈɹɛdɪŋ ʌ ˈbaɪɑɡɹʌfi ˈʌv ʌ ˈfeɪmʌs ˈpeɪntɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbaɪ.oʊ/",
+  "ipa_accent": "en-US"
+}

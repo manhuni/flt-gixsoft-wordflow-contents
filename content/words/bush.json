@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bush",
+  "text": "bush",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bush_1",
+      "pos": "noun",
+      "definition": "a plant like a small tree with many thin branches growing close to the ground",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bush_1",
+          "sentence": "There are rose bushes along the fence.",
+          "target": "bush",
+          "ipa": "/ˈðɛɹ ˈɑɹ ˈɹoʊz ˈbʊʃʌz ˈʌlɔŋ ðʌ ˈfɛns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bush_2",
+          "sentence": "The cat was hiding under a bush.",
+          "target": "bush",
+          "ipa": "/ðʌ ˈkæt ˈwɑz ˈhaɪdɪŋ ˈʌndɝ ʌ ˈbʊʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bʊʃ/",
+  "ipa_accent": "en-US"
+}

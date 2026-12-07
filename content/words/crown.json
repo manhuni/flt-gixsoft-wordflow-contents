@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crown",
+  "text": "crown",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crown_1",
+      "pos": "noun",
+      "definition": "a ring, usually of gold and often with jewels on it, that a king or a queen wears on their head at special events",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crown_1",
+          "sentence": "The queen wore a gold crown covered in jewels.",
+          "target": "crown",
+          "ipa": "/ðʌ ˈkwin ˈwɔɹ ʌ ˈɡoʊld ˈkɹaʊn ˈkʌvɝd ɪn ˈdʒuʌlz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crown_2",
+          "sentence": "The new king was given the crown in a long ceremony.",
+          "target": "crown",
+          "ipa": "/ðʌ ˈnu ˈkɪŋ ˈwɑz ˈɡɪvʌn ðʌ ˈkɹaʊn ɪn ʌ ˈlɔŋ ˈsɛɹʌmoʊni/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kɹaʊn/",
+  "ipa_accent": "en-US"
+}

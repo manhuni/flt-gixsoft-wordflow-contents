@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cheese",
+  "text": "cheese",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_07_nutrition_food_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cheese_1",
+      "pos": "noun",
+      "definition": "a solid food made from milk, which can be soft or hard and has many different tastes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cheese_1",
+          "sentence": "Would you like some cheese on your pasta?",
+          "target": "cheese",
+          "ipa": "/ˈwʊd ˈju ˈlaɪk ˈsʌm ˈtʃiz ˈɑn ˈjɔɹ ˈpɑstʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cheese_2",
+          "sentence": "She cut a thin slice of cheese.",
+          "target": "cheese",
+          "ipa": "/ˈʃi ˈkʌt ʌ ˈθɪn ˈslaɪs ˈʌv ˈtʃiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/tʃiz/",
+  "ipa_accent": "en-US"
+}

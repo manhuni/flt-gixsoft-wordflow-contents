@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_curiosity",
+  "text": "curiosity",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_curiosity_1",
+      "pos": "noun",
+      "definition": "a strong wish to know or learn about something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_curiosity_1",
+          "sentence": "Young children are full of curiosity about the world.",
+          "target": "curiosity",
+          "ipa": "/ˈjʌŋ ˈtʃɪldɹʌn ˈɑɹ ˈfʊl ˈʌv ˈkjʊɹiɑsʌti ˈʌbaʊt ðʌ ˈwɝld/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_curiosity_2",
+          "sentence": "I opened the box out of curiosity.",
+          "target": "curiosity",
+          "ipa": "/ˈaɪ ˈoʊpʌnd ðʌ ˈbɑks ˈaʊt ˈʌv ˈkjʊɹiɑsʌti/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkjʊɹ.iˈɑs.ə.ti/",
+  "ipa_accent": "en-US"
+}

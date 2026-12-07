@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_aspect",
+  "text": "aspect",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_aspect_1",
+      "pos": "noun",
+      "definition": "one part or feature of a situation, a problem, a plan, or an idea",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_aspect_1",
+          "sentence": "Money is only one aspect of the problem.",
+          "target": "aspect",
+          "ipa": "/ˈmʌni ˈɪz ˈoʊnli ˈwʌn ˈæspɛkt ˈʌv ðʌ ˈpɹɑblʌm/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_aspect_2",
+          "sentence": "We talked about every aspect of the plan.",
+          "target": "aspect",
+          "ipa": "/ˈwi ˈtɔkt ˈʌbaʊt ˈɛvɝi ˈæspɛkt ˈʌv ðʌ ˈplæn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæs.pɛkt/",
+  "ipa_accent": "en-US"
+}

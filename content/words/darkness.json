@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_darkness",
+  "text": "darkness",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_darkness_1",
+      "pos": "noun",
+      "definition": "a state in which there is no light or very little light",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_darkness_1",
+          "sentence": "The room was in complete darkness.",
+          "target": "darkness",
+          "ipa": "/ðʌ ˈɹum ˈwɑz ɪn ˈkʌmplit ˈdɑɹknʌs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_darkness_2",
+          "sentence": "Her eyes slowly got used to the darkness.",
+          "target": "darkness",
+          "ipa": "/hɝ ˈaɪz ˈsloʊli ˈɡɑt ˈjuzd ˈtu ðʌ ˈdɑɹknʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɑɹk.nəs/",
+  "ipa_accent": "en-US"
+}

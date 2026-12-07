@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_criticize",
+  "text": "criticize",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_criticize_1",
+      "pos": "noun",
+      "definition": "say what you think is bad or wrong about someone or something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_criticize_1",
+          "sentence": "The new law was strongly criticized by teachers.",
+          "target": "criticize",
+          "ipa": "/ðʌ ˈnu ˈlɔ ˈwɑz ˈstɹɔŋli ˈkɹɪtʌsaɪzd ˈbaɪ ˈtitʃɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_criticize_2",
+          "sentence": "My boss criticized me for being late again.",
+          "target": "criticize",
+          "ipa": "/ˈmaɪ ˈbɑs ˈkɹɪtʌsaɪzd ˈmi ˈfɔɹ ˈbiɪŋ ˈleɪt ˈʌɡɛn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹɪt.ə.saɪz/",
+  "ipa_accent": "en-US"
+}

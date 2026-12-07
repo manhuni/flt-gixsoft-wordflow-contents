@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_compliment",
+  "text": "compliment",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_compliment_1",
+      "pos": "noun",
+      "definition": "something nice that you say to someone about them, to show that you like or admire them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_compliment_1",
+          "sentence": "Thanks for the compliment!",
+          "target": "compliment",
+          "ipa": "/ˈθæŋks ˈfɔɹ ðʌ ˈkɑmplʌmʌnt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_compliment_2",
+          "sentence": "He paid me a compliment on my cooking.",
+          "target": "compliment",
+          "ipa": "/ˈhi ˈpeɪd ˈmi ʌ ˈkɑmplʌmʌnt ˈɑn ˈmaɪ ˈkʊkɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɑm.plə.mənt/",
+  "ipa_accent": "en-US"
+}

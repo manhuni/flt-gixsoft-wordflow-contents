@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_civil",
+  "text": "civil",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_civil_1",
+      "pos": "noun",
+      "definition": "relating to the ordinary people of a country and their rights, rather than to the army or a religion",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_civil_1",
+          "sentence": "The couple had a civil wedding instead of a religious one.",
+          "target": "civil",
+          "ipa": "/ðʌ ˈkʌpʌl ˈhæd ʌ ˈsɪvʌl ˈwɛdɪŋ ˈɪnstɛd ˈʌv ʌ ˈɹɪlɪdʒʌs ˈwʌn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_civil_2",
+          "sentence": "Thousands of people marched for equal civil rights.",
+          "target": "civil",
+          "ipa": "/ˈθaʊzʌndz ˈʌv ˈpipʌl ˈmɑɹtʃt ˈfɔɹ ˈikwʌl ˈsɪvʌl ˈɹaɪts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪv.əl/",
+  "ipa_accent": "en-US"
+}

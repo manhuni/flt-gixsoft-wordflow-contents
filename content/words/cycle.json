@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cycle",
+  "text": "cycle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_21_recruitment_careers"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cycle_1",
+      "pos": "noun",
+      "definition": "a series of events that happen again and again in the same order",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cycle_1",
+          "sentence": "The book follows the life cycle of a butterfly.",
+          "target": "cycle",
+          "ipa": "/ðʌ ˈbʊk ˈfɑloʊz ðʌ ˈlaɪf ˈsaɪkʌl ˈʌv ʌ ˈbʌtɝflaɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cycle_2",
+          "sentence": "Farmers plan their work around the cycle of the seasons.",
+          "target": "cycle",
+          "ipa": "/ˈfɑɹmɝz ˈplæn ˈðɛɹ ˈwɝk ˈɝaʊnd ðʌ ˈsaɪkʌl ˈʌv ðʌ ˈsizʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsaɪ.kəl/",
+  "ipa_accent": "en-US"
+}

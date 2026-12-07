@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_audience",
+  "text": "audience",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_audience_1",
+      "pos": "noun",
+      "definition": "the people who watch or listen to a play, a concert, a speech, or a film together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_audience_1",
+          "sentence": "The audience clapped for five minutes.",
+          "target": "audience",
+          "ipa": "/ðʌ ˈɑdiʌns ˈklæpt ˈfɔɹ ˈfaɪv ˈmɪnʌts/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_audience_2",
+          "sentence": "There was a large audience at the concert.",
+          "target": "audience",
+          "ipa": "/ˈðɛɹ ˈwɑz ʌ ˈlɑɹdʒ ˈɑdiʌns ˈæt ðʌ ˈkɑnsɝt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈɔ.di.əns/",
+  "ipa_accent": "en-US"
+}

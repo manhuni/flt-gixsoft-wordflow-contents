@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_campaign",
+  "text": "campaign",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_campaign_1",
+      "pos": "noun",
+      "definition": "a set of planned activities that a group carries out over a period of time to get a result, especially to change people's opinions or behavior",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_campaign_1",
+          "sentence": "The government started a campaign to stop people from smoking.",
+          "target": "campaign",
+          "ipa": "/ðʌ ˈɡʌvɝmʌnt ˈstɑɹtʌd ʌ ˈkæmpeɪn ˈtu ˈstɑp ˈpipʌl ˈfɹʌm ˈsmoʊkɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_campaign_2",
+          "sentence": "Local parents are running a campaign for a new playground.",
+          "target": "campaign",
+          "ipa": "/ˈloʊkʌl ˈpɛɹʌnts ˈɑɹ ˈɹʌnɪŋ ʌ ˈkæmpeɪn ˈfɔɹ ʌ ˈnu ˈpleɪɡɹaʊnd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæmˈpeɪn/",
+  "ipa_accent": "en-US"
+}

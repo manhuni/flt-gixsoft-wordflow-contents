@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_clever",
+  "text": "clever",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_clever_1",
+      "pos": "noun",
+      "definition": "able to learn and understand things quickly and easily",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_clever_1",
+          "sentence": "She's a very clever girl.",
+          "target": "clever",
+          "ipa": "/ˈʃiz ʌ ˈvɛɹi ˈklɛvɝ ˈɡɝl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_clever_2",
+          "sentence": "He was clever enough to pass the exam without studying.",
+          "target": "clever",
+          "ipa": "/ˈhi ˈwɑz ˈklɛvɝ ˈɪnʌf ˈtu ˈpæs ðʌ ˈɪɡzæm ˈwɪθaʊt ˈstʌdiɪŋ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈklɛv.ɚ/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_appreciate",
+  "text": "appreciate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_appreciate_1",
+      "pos": "noun",
+      "definition": "be grateful for something that someone has done or offered",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_appreciate_1",
+          "sentence": "Thanks for your help; I really appreciate it.",
+          "target": "appreciate",
+          "ipa": "/ˈθæŋks ˈfɔɹ ˈjɔɹ ˈhɛlp ˈaɪ ˈɹɪli ˈʌpɹiʃieɪt ˈɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_appreciate_2",
+          "sentence": "I'd appreciate it if you could call me back today.",
+          "target": "appreciate",
+          "ipa": "/ˈaɪd ˈʌpɹiʃieɪt ˈɪt ˈɪf ˈju ˈkʊd ˈkɔl ˈmi ˈbæk ˈtʌdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈpɹi.ʃi.eɪt/",
+  "ipa_accent": "en-US"
+}

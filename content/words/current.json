@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_current",
+  "text": "current",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_current_1",
+      "pos": "noun",
+      "definition": "happening, existing, or being used now",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_current_1",
+          "sentence": "What is your current address?",
+          "target": "current",
+          "ipa": "/ˈwʌt ˈɪz ˈjɔɹ ˈkɝʌnt ˈædɹɛs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_current_2",
+          "sentence": "The current situation is very difficult.",
+          "target": "current",
+          "ipa": "/ðʌ ˈkɝʌnt ˈsɪtʃueɪʃʌn ˈɪz ˈvɛɹi ˈdɪfʌkʌlt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɝ.ənt/",
+  "ipa_accent": "en-US"
+}

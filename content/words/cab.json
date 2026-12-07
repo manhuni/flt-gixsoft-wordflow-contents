@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cab",
+  "text": "cab",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cab_1",
+      "pos": "noun",
+      "definition": "a car with a driver that you pay to take you where you want to go",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cab_1",
+          "sentence": "Let's take a cab to the airport.",
+          "target": "cab",
+          "ipa": "/ˈlɛts ˈteɪk ʌ ˈkæb ˈtu ðʌ ˈɛɹpɔɹt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cab_2",
+          "sentence": "It was raining, so we called a cab.",
+          "target": "cab",
+          "ipa": "/ˈɪt ˈwɑz ˈɹeɪnɪŋ ˈsoʊ ˈwi ˈkɔld ʌ ˈkæb/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kæb/",
+  "ipa_accent": "en-US"
+}

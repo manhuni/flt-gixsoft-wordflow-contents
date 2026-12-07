@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cable",
+  "text": "cable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cable_1",
+      "pos": "noun",
+      "definition": "a set of wires, covered in plastic or rubber, that carries electricity or signals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cable_1",
+          "sentence": "Plug the cable into the back of the computer.",
+          "target": "cable",
+          "ipa": "/ˈplʌɡ ðʌ ˈkeɪbʌl ˈɪntu ðʌ ˈbæk ˈʌv ðʌ ˈkʌmpjutɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cable_2",
+          "sentence": "We'll need about ten meters of cable for the new lights.",
+          "target": "cable",
+          "ipa": "/ˈwil ˈnid ˈʌbaʊt ˈtɛn ˈmitɝz ˈʌv ˈkeɪbʌl ˈfɔɹ ðʌ ˈnu ˈlaɪts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkeɪ.bəl/",
+  "ipa_accent": "en-US"
+}

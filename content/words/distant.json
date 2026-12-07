@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_distant",
+  "text": "distant",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_distant_1",
+      "pos": "noun",
+      "definition": "far away in space",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_distant_1",
+          "sentence": "We could hear the sound of distant thunder.",
+          "target": "distant",
+          "ipa": "/ˈwi ˈkʊd ˈhiɹ ðʌ ˈsaʊnd ˈʌv ˈdɪstʌnt ˈθʌndɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_distant_2",
+          "sentence": "They traveled to a distant village in the mountains.",
+          "target": "distant",
+          "ipa": "/ˈðeɪ ˈtɹævʌld ˈtu ʌ ˈdɪstʌnt ˈvɪlʌdʒ ɪn ðʌ ˈmaʊntʌnz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈdɪs.tənt/",
+  "ipa_accent": "en-US"
+}

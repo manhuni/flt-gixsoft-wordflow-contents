@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_briefly",
+  "text": "briefly",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_briefly_1",
+      "pos": "noun",
+      "definition": "for a short time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_briefly_1",
+          "sentence": "He paused briefly at the door.",
+          "target": "briefly",
+          "ipa": "/ˈhi ˈpɔzd ˈbɹifli ˈæt ðʌ ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_briefly_2",
+          "sentence": "The lights went out briefly during the storm.",
+          "target": "briefly",
+          "ipa": "/ðʌ ˈlaɪts ˈwɛnt ˈaʊt ˈbɹifli ˈdʊɹɪŋ ðʌ ˈstɔɹm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹif.li/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_breathing",
+  "text": "breathing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_breathing_1",
+      "pos": "noun",
+      "definition": "the action of taking air into your body and letting it out again",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_breathing_1",
+          "sentence": "His breathing was slow and regular while he slept.",
+          "target": "breathing",
+          "ipa": "/ˈhɪz ˈbɹiðɪŋ ˈwɑz ˈsloʊ ʌnd ˈɹɛɡjʌlɝ ˈwaɪl ˈhi ˈslɛpt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_breathing_2",
+          "sentence": "Deep breathing can help you relax.",
+          "target": "breathing",
+          "ipa": "/ˈdip ˈbɹiðɪŋ ˈkæn ˈhɛlp ˈju ˈɹɪlæks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹi.ðɪŋ/",
+  "ipa_accent": "en-US"
+}

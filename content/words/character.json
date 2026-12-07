@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_character",
+  "text": "character",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_character_1",
+      "pos": "noun",
+      "definition": "the whole set of a person's qualities, good and bad, that makes them the kind of person they are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_character_1",
+          "sentence": "She has a cheerful, friendly character.",
+          "target": "character",
+          "ipa": "/ˈʃi ˈhæz ʌ ˈtʃɪɹfʌl ˈfɹɛndli ˈkɛɹɪktɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_character_2",
+          "sentence": "The two brothers are very different in character.",
+          "target": "character",
+          "ipa": "/ðʌ ˈtu ˈbɹʌðɝz ˈɑɹ ˈvɛɹi ˈdɪfɝʌnt ɪn ˈkɛɹɪktɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɛɹ.ək.tɚ/",
+  "ipa_accent": "en-US"
+}

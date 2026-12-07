@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_animal",
+  "text": "animal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_animal_1",
+      "pos": "noun",
+      "definition": "a living creature such as a dog, a bird, a fish, or an insect, as opposed to a plant or a person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_animal_1",
+          "sentence": "Farm animals need food and water every day.",
+          "target": "animal",
+          "ipa": "/ˈfɑɹm ˈænʌmʌlz ˈnid ˈfud ʌnd ˈwɔtɝ ˈɛvɝi ˈdeɪ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_animal_2",
+          "sentence": "Do you have any animals at home?",
+          "target": "animal",
+          "ipa": "/ˈdu ˈju ˈhæv ˈɛni ˈænʌmʌlz ˈæt ˈhoʊm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæn.ə.məl/",
+  "ipa_accent": "en-US"
+}

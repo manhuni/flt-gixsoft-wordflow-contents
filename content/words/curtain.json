@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_curtain",
+  "text": "curtain",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_curtain_1",
+      "pos": "noun",
+      "definition": "a piece of cloth that hangs across a window or an opening and can be pulled to cover it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_curtain_1",
+          "sentence": "Can you close the curtains?",
+          "target": "curtain",
+          "ipa": "/ˈkæn ˈju ˈkloʊz ðʌ ˈkɝtʌnz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_curtain_2",
+          "sentence": "She opened the curtains and let the sun in.",
+          "target": "curtain",
+          "ipa": "/ˈʃi ˈoʊpʌnd ðʌ ˈkɝtʌnz ʌnd ˈlɛt ðʌ ˈsʌn ɪn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɝ.tən/",
+  "ipa_accent": "en-US"
+}

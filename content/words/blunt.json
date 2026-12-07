@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_blunt",
+  "text": "blunt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_blunt_1",
+      "pos": "noun",
+      "definition": "not having a sharp edge or point, and so not able to cut or make a hole easily",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_blunt_1",
+          "sentence": "This knife is blunt; it won't cut the bread.",
+          "target": "blunt",
+          "ipa": "/ˈðɪs ˈnaɪf ˈɪz ˈblʌnt ˈɪt ˈwoʊnt ˈkʌt ðʌ ˈbɹɛd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_blunt_2",
+          "sentence": "Use a pencil sharpener on that blunt pencil.",
+          "target": "blunt",
+          "ipa": "/ˈjuz ʌ ˈpɛnsʌl ˈʃɑɹpʌnɝ ˈɑn ˈðæt ˈblʌnt ˈpɛnsʌl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/blʌnt/",
+  "ipa_accent": "en-US"
+}

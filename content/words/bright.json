@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bright",
+  "text": "bright",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bright_1",
+      "pos": "noun",
+      "definition": "giving out or full of a lot of light",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bright_1",
+          "sentence": "The sun was very bright this morning.",
+          "target": "bright",
+          "ipa": "/ðʌ ˈsʌn ˈwɑz ˈvɛɹi ˈbɹaɪt ˈðɪs ˈmɔɹnɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bright_2",
+          "sentence": "The kitchen is bright and warm.",
+          "target": "bright",
+          "ipa": "/ðʌ ˈkɪtʃʌn ˈɪz ˈbɹaɪt ʌnd ˈwɔɹm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹaɪt/",
+  "ipa_accent": "en-US"
+}

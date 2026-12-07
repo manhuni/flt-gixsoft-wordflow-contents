@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_capable",
+  "text": "capable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_capable_1",
+      "pos": "noun",
+      "definition": "having the skill, power, or qualities needed to do something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_capable_1",
+          "sentence": "She is capable of running the business on her own.",
+          "target": "capable",
+          "ipa": "/ˈʃi ˈɪz ˈkeɪpʌbʌl ˈʌv ˈɹʌnɪŋ ðʌ ˈbɪznʌs ˈɑn hɝ ˈoʊn/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_capable_2",
+          "sentence": "The new car is capable of very high speeds.",
+          "target": "capable",
+          "ipa": "/ðʌ ˈnu ˈkɑɹ ˈɪz ˈkeɪpʌbʌl ˈʌv ˈvɛɹi ˈhaɪ ˈspidz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkeɪ.pə.bəl/",
+  "ipa_accent": "en-US"
+}

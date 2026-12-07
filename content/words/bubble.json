@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bubble",
+  "text": "bubble",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bubble_1",
+      "pos": "noun",
+      "definition": "a small ball of air or gas inside a liquid",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bubble_1",
+          "sentence": "Bubbles rose to the top of the glass.",
+          "target": "Bubbles",
+          "ipa": "/ˈbʌbʌlz ˈɹoʊz ˈtu ðʌ ˈtɑp ˈʌv ðʌ ˈɡlæs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bubble_2",
+          "sentence": "When the water starts to boil, you'll see big bubbles.",
+          "target": "bubble",
+          "ipa": "/ˈwɛn ðʌ ˈwɔtɝ ˈstɑɹts ˈtu ˈbɔɪl ˈjul ˈsi ˈbɪɡ ˈbʌbʌlz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbʌb.əl/",
+  "ipa_accent": "en-US"
+}

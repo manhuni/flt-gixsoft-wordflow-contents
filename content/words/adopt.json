@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_adopt",
+  "text": "adopt",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_adopt_1",
+      "pos": "noun",
+      "definition": "take a child who is not your own biological child into your family, permanently and legally",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_adopt_1",
+          "sentence": "They adopted a baby girl from overseas.",
+          "target": "adopt",
+          "ipa": "/ˈðeɪ ˈʌdɑptʌd ʌ ˈbeɪbi ˈɡɝl ˈfɹʌm ˈoʊvɝsiz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_adopt_2",
+          "sentence": "She was adopted when she was two.",
+          "target": "adopt",
+          "ipa": "/ˈʃi ˈwɑz ˈʌdɑptʌd ˈwɛn ˈʃi ˈwɑz ˈtu/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈdɑpt/",
+  "ipa_accent": "en-US"
+}

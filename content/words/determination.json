@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_determination",
+  "text": "determination",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_determination_1",
+      "pos": "noun",
+      "definition": "the quality of continuing to try to do something, even when it is difficult",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_determination_1",
+          "sentence": "She showed great determination to finish the race.",
+          "target": "determination",
+          "ipa": "/ˈʃi ˈʃoʊd ˈɡɹeɪt ˈdɪtɝmʌneɪʃʌn ˈtu ˈfɪnɪʃ ðʌ ˈɹeɪs/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_determination_2",
+          "sentence": "It took hard work and determination to build the business.",
+          "target": "determination",
+          "ipa": "/ˈɪt ˈtʊk ˈhɑɹd ˈwɝk ʌnd ˈdɪtɝmʌneɪʃʌn ˈtu ˈbɪld ðʌ ˈbɪznʌs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˌtɝ.məˈneɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

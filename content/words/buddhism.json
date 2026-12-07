@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_buddhism",
+  "text": "Buddhism",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_buddhism_1",
+      "pos": "noun",
+      "definition": "the religion and way of life based on the teaching of Buddha",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_buddhism_1",
+          "sentence": "She became interested in Buddhism after a trip to Asia.",
+          "target": "Buddhism",
+          "ipa": "/ˈʃi ˈbɪkeɪm ˈɪntɹʌstʌd ɪn ˈbudɪzʌm ˈæftɝ ʌ ˈtɹɪp ˈtu ˈeɪʒʌ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_buddhism_2",
+          "sentence": "He has been reading about Buddhism and meditation.",
+          "target": "Buddhism",
+          "ipa": "/ˈhi ˈhæz ˈbɪn ˈɹɛdɪŋ ˈʌbaʊt ˈbudɪzʌm ʌnd ˈmɛdʌteɪʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbu.dɪ.zəm/",
+  "ipa_accent": "en-US"
+}

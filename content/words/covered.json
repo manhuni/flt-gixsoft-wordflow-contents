@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_covered",
+  "text": "covered",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_covered_1",
+      "pos": "noun",
+      "definition": "having a layer of something on top of it or all over it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_covered_1",
+          "sentence": "The car was covered in snow.",
+          "target": "covered",
+          "ipa": "/ðʌ ˈkɑɹ ˈwɑz ˈkʌvɝd ɪn ˈsnoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_covered_2",
+          "sentence": "His boots were covered with mud.",
+          "target": "covered",
+          "ipa": "/ˈhɪz ˈbuts wɝ ˈkʌvɝd ˈwɪð ˈmʌd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌ.vəɹd/",
+  "ipa_accent": "en-US"
+}

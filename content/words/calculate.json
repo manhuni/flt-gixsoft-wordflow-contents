@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_calculate",
+  "text": "calculate",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_calculate_1",
+      "pos": "noun",
+      "definition": "work out an amount or a number using mathematics",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_calculate_1",
+          "sentence": "Calculate the total cost of the trip.",
+          "target": "Calculate",
+          "ipa": "/ˈkælkjʌleɪt ðʌ ˈtoʊtʌl ˈkɑst ˈʌv ðʌ ˈtɹɪp/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_calculate_2",
+          "sentence": "She calculated how much paint they would need.",
+          "target": "calculate",
+          "ipa": "/ˈʃi ˈkælkjʌleɪtʌd ˈhaʊ ˈmʌtʃ ˈpeɪnt ˈðeɪ ˈwʊd ˈnid/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæl.kjə.leɪt/",
+  "ipa_accent": "en-US"
+}

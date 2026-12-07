@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_commander",
+  "text": "commander",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_commander_1",
+      "pos": "noun",
+      "definition": "a person who is in charge of a group of soldiers, a military action, or a group of police officers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_commander_1",
+          "sentence": "The commander ordered his soldiers to wait until morning.",
+          "target": "commander",
+          "ipa": "/ðʌ ˈkʌmændɝ ˈɔɹdɝd ˈhɪz ˈsoʊldʒɝz ˈtu ˈweɪt ˈʌntɪl ˈmɔɹnɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_commander_2",
+          "sentence": "She was the first woman to become commander of the base.",
+          "target": "commander",
+          "ipa": "/ˈʃi ˈwɑz ðʌ ˈfɝst ˈwʊmʌn ˈtu ˈbɪkʌm ˈkʌmændɝ ˈʌv ðʌ ˈbeɪs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kəˈmæn.dɚ/",
+  "ipa_accent": "en-US"
+}

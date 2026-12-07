@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_discussion",
+  "text": "discussion",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_discussion_1",
+      "pos": "noun",
+      "definition": "a conversation about something, especially an important subject, in which people give their opinions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_discussion_1",
+          "sentence": "We had a long discussion about the future.",
+          "target": "discussion",
+          "ipa": "/ˈwi ˈhæd ʌ ˈlɔŋ ˈdɪskʌʃʌn ˈʌbaʊt ðʌ ˈfjutʃɝ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_discussion_2",
+          "sentence": "The plan is still under discussion.",
+          "target": "discussion",
+          "ipa": "/ðʌ ˈplæn ˈɪz ˈstɪl ˈʌndɝ ˈdɪskʌʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈskʌʃ.ən/",
+  "ipa_accent": "en-US"
+}

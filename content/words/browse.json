@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_browse",
+  "text": "browse",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_browse_1",
+      "pos": "noun",
+      "definition": "look at things in a store without a clear plan to buy anything",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_browse_1",
+          "sentence": "\"Can I help you?\" \"No, thanks, I'm just browsing.\"",
+          "target": "Can",
+          "ipa": "/ˈkæn ˈaɪ ˈhɛlp ˈju ˈnoʊ ˈθæŋks ˈaɪm ˈdʒʌst ˈbɹaʊzɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_browse_2",
+          "sentence": "We spent the afternoon browsing in bookstores.",
+          "target": "We",
+          "ipa": "/ˈwi ˈspɛnt ðʌ ˈæftɝnun ˈbɹaʊzɪŋ ɪn ˈbʊkstɔɹz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bɹaʊz/",
+  "ipa_accent": "en-US"
+}

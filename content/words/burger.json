@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_burger",
+  "text": "burger",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_burger_1",
+      "pos": "noun",
+      "definition": "a flat, round piece of cooked meat, usually beef, served between two halves of a round piece of bread",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_burger_1",
+          "sentence": "I'll have a burger and fries, please.",
+          "target": "burger",
+          "ipa": "/ˈaɪl ˈhæv ʌ ˈbɝɡɝ ʌnd ˈfɹaɪz ˈpliz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_burger_2",
+          "sentence": "We cooked burgers in the backyard.",
+          "target": "burger",
+          "ipa": "/ˈwi ˈkʊkt ˈbɝɡɝz ɪn ðʌ ˈbækjɑɹd/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɝ.ɡɚ/",
+  "ipa_accent": "en-US"
+}

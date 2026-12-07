@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_cattle",
+  "text": "cattle",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_cattle_1",
+      "pos": "noun",
+      "definition": "cows and bulls that are kept on a farm for their meat or milk",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_cattle_1",
+          "sentence": "The farmer keeps about two hundred cattle.",
+          "target": "cattle",
+          "ipa": "/ðʌ ˈfɑɹmɝ ˈkips ˈʌbaʊt ˈtu ˈhʌndɹʌd ˈkætʌl/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_cattle_2",
+          "sentence": "Cattle were eating grass in the field by the river.",
+          "target": "Cattle",
+          "ipa": "/ˈkætʌl wɝ ˈitɪŋ ˈɡɹæs ɪn ðʌ ˈfild ˈbaɪ ðʌ ˈɹɪvɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkæt.əl/",
+  "ipa_accent": "en-US"
+}

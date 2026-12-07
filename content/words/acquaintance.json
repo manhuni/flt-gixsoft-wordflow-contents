@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_acquaintance",
+  "text": "acquaintance",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_acquaintance_1",
+      "pos": "noun",
+      "definition": "a person you have met and know a little, but who is not a close friend",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_acquaintance_1",
+          "sentence": "He isn't really a friend, just an acquaintance.",
+          "target": "acquaintance",
+          "ipa": "/ˈhi ˈɪzʌnt ˈɹɪli ʌ ˈfɹɛnd ˈdʒʌst ˈæn ˈʌkweɪntʌns/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_acquaintance_2",
+          "sentence": "She ran into an old acquaintance at the station.",
+          "target": "acquaintance",
+          "ipa": "/ˈʃi ˈɹæn ˈɪntu ˈæn ˈoʊld ˈʌkweɪntʌns ˈæt ðʌ ˈsteɪʃʌn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈkweɪn.təns/",
+  "ipa_accent": "en-US"
+}

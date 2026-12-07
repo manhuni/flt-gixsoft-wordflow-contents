@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_confusing",
+  "text": "confusing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_confusing_1",
+      "pos": "noun",
+      "definition": "difficult to understand, or making you unsure about what is happening or what to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_confusing_1",
+          "sentence": "The instructions were really confusing.",
+          "target": "confusing",
+          "ipa": "/ðʌ ˈɪnstɹʌkʃʌnz wɝ ˈɹɪli ˈkʌnfjuzɪŋ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_confusing_2",
+          "sentence": "It's confusing to have two people with the same name in the class.",
+          "target": "confusing",
+          "ipa": "/ˈɪts ˈkʌnfjuzɪŋ ˈtu ˈhæv ˈtu ˈpipʌl ˈwɪð ðʌ ˈseɪm ˈneɪm ɪn ðʌ ˈklæs/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈfju.zɪŋ/",
+  "ipa_accent": "en-US"
+}

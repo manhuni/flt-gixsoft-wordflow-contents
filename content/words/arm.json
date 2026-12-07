@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_arm",
+  "text": "arm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_arm_1",
+      "pos": "noun",
+      "definition": "one of the two long parts of the body that join the shoulders to the hands",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_arm_1",
+          "sentence": "She broke her arm when she fell off her bike.",
+          "target": "arm",
+          "ipa": "/ˈʃi ˈbɹoʊk hɝ ˈɑɹm ˈwɛn ˈʃi ˈfɛl ˈɔf hɝ ˈbaɪk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_arm_2",
+          "sentence": "He put his arm around her.",
+          "target": "arm",
+          "ipa": "/ˈhi ˈpʊt ˈhɪz ˈɑɹm ˈɝaʊnd hɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ɑɹm/",
+  "ipa_accent": "en-US"
+}

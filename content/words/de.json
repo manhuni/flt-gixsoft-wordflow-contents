@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_de",
+  "text": "de-",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_de_1",
+      "pos": "noun",
+      "definition": "added to a noun or verb to make a verb meaning remove the thing named or take something out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_de_1",
+          "sentence": "Defrost the chicken before you cook it.",
+          "target": "Defrost",
+          "ipa": "/ˈdɪfɹɔst ðʌ ˈtʃɪkʌn ˈbɪfɔɹ ˈju ˈkʊk ˈɪt/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_de_2",
+          "sentence": "They had to de-ice the plane before it could take off.",
+          "target": "de-",
+          "ipa": "/ˈðeɪ ˈhæd ˈtu ˈdis ðʌ ˈpleɪn ˈbɪfɔɹ ˈɪt ˈkʊd ˈteɪk ˈɔf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/di/",
+  "ipa_accent": "en-US"
+}

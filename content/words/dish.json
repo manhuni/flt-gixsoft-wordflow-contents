@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_dish",
+  "text": "dish",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_dish_1",
+      "pos": "noun",
+      "definition": "a container, usually wider than it is deep, used especially for cooking or serving food",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_dish_1",
+          "sentence": "She put the potatoes in a large dish.",
+          "target": "dish",
+          "ipa": "/ˈʃi ˈpʊt ðʌ ˈpʌteɪtoʊz ɪn ʌ ˈlɑɹdʒ ˈdɪʃ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_dish_2",
+          "sentence": "Put the dish in the oven for twenty minutes.",
+          "target": "dish",
+          "ipa": "/ˈpʊt ðʌ ˈdɪʃ ɪn ðʌ ˈʌvʌn ˈfɔɹ ˈtwɛnti ˈmɪnʌts/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪʃ/",
+  "ipa_accent": "en-US"
+}

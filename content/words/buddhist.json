@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_buddhist",
+  "text": "Buddhist",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_buddhist_1",
+      "pos": "noun",
+      "definition": "a person who follows Buddhism",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_buddhist_1",
+          "sentence": "He has been a Buddhist for many years.",
+          "target": "Buddhist",
+          "ipa": "/ˈhi ˈhæz ˈbɪn ʌ ˈbudʌst ˈfɔɹ ˈmɛni ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_buddhist_2",
+          "sentence": "Many Buddhists in the town meet every week to meditate.",
+          "target": "Buddhist",
+          "ipa": "/ˈmɛni ˈbudʌsts ɪn ðʌ ˈtaʊn ˈmit ˈɛvɝi ˈwik ˈtu ˈmɛdʌteɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbu.dɪst/",
+  "ipa_accent": "en-US"
+}

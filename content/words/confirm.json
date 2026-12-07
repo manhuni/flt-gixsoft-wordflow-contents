@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_confirm",
+  "text": "confirm",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_confirm_1",
+      "pos": "noun",
+      "definition": "say or show that something is true or correct",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_confirm_1",
+          "sentence": "Tests confirmed that the water was safe to drink.",
+          "target": "confirm",
+          "ipa": "/ˈtɛsts ˈkʌnfɝmd ˈðæt ðʌ ˈwɔtɝ ˈwɑz ˈseɪf ˈtu ˈdɹɪŋk/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_confirm_2",
+          "sentence": "The police have not confirmed the man's name.",
+          "target": "confirm",
+          "ipa": "/ðʌ ˈpʌlis ˈhæv ˈnɑt ˈkʌnfɝmd ðʌ ˈmænz ˈneɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˈfɝm/",
+  "ipa_accent": "en-US"
+}

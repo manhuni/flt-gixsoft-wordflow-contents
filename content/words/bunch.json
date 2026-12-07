@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bunch",
+  "text": "bunch",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bunch_1",
+      "pos": "noun",
+      "definition": "a number of things of the same kind that are tied, held, or growing together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bunch_1",
+          "sentence": "He bought her a bunch of flowers.",
+          "target": "bunch",
+          "ipa": "/ˈhi ˈbɑt hɝ ʌ ˈbʌntʃ ˈʌv ˈflaʊɝz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bunch_2",
+          "sentence": "She took a bunch of grapes from the bowl.",
+          "target": "bunch",
+          "ipa": "/ˈʃi ˈtʊk ʌ ˈbʌntʃ ˈʌv ˈɡɹeɪps ˈfɹʌm ðʌ ˈboʊl/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bʌntʃ/",
+  "ipa_accent": "en-US"
+}

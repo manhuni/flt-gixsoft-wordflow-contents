@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_athlete",
+  "text": "athlete",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_athlete_1",
+      "pos": "noun",
+      "definition": "a person who is good at sports and takes part in them, especially in competitions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_athlete_1",
+          "sentence": "She is one of the best athletes in the school.",
+          "target": "athlete",
+          "ipa": "/ˈʃi ˈɪz ˈwʌn ˈʌv ðʌ ˈbɛst ˈæθlits ɪn ðʌ ˈskul/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_athlete_2",
+          "sentence": "Professional athletes train almost every day.",
+          "target": "athlete",
+          "ipa": "/ˈpɹʌfɛʃʌnʌl ˈæθlits ˈtɹeɪn ˈɔlmoʊst ˈɛvɝi ˈdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈæθ.lit/",
+  "ipa_accent": "en-US"
+}

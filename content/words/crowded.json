@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crowded",
+  "text": "crowded",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crowded_1",
+      "pos": "noun",
+      "definition": "full of people, so that there is little room to move",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crowded_1",
+          "sentence": "The train was so crowded that we had to stand.",
+          "target": "crowded",
+          "ipa": "/ðʌ ˈtɹeɪn ˈwɑz ˈsoʊ ˈkɹaʊdʌd ˈðæt ˈwi ˈhæd ˈtu ˈstænd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crowded_2",
+          "sentence": "We walked through the crowded streets of the old town.",
+          "target": "crowded",
+          "ipa": "/ˈwi ˈwɔkt ˈθɹu ðʌ ˈkɹaʊdʌd ˈstɹits ˈʌv ðʌ ˈoʊld ˈtaʊn/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹaʊ.dɪd/",
+  "ipa_accent": "en-US"
+}

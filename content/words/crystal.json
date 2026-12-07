@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crystal",
+  "text": "crystal",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_39_sports_outdoors"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crystal_1",
+      "pos": "noun",
+      "definition": "a small piece of a solid substance with a regular shape and flat sides, such as ice or salt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crystal_1",
+          "sentence": "Tiny ice crystals had formed on the window.",
+          "target": "crystal",
+          "ipa": "/ˈtaɪni ˈaɪs ˈkɹɪstʌlz ˈhæd ˈfɔɹmd ˈɑn ðʌ ˈwɪndoʊ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crystal_2",
+          "sentence": "As the water dried, the salt was left as small white crystals.",
+          "target": "crystal",
+          "ipa": "/ˈæz ðʌ ˈwɔtɝ ˈdɹaɪd ðʌ ˈsɔlt ˈwɑz ˈlɛft ˈæz ˈsmɔl ˈwaɪt ˈkɹɪstʌlz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkɹɪs.təl/",
+  "ipa_accent": "en-US"
+}

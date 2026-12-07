@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_congratulation",
+  "text": "congratulation",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_congratulation_1",
+      "pos": "noun",
+      "definition": "words that you say or write to someone to show that you are happy about their success or their good news",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_congratulation_1",
+          "sentence": "Please give her my congratulations on the new baby.",
+          "target": "congratulation",
+          "ipa": "/ˈpliz ˈɡɪv hɝ ˈmaɪ ˈkʌnɡɹætʃʌleɪʃʌnz ˈɑn ðʌ ˈnu ˈbeɪbi/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_congratulation_2",
+          "sentence": "We sent our warmest congratulations to the winners.",
+          "target": "congratulation",
+          "ipa": "/ˈwi ˈsɛnt ˈaʊɝ ˈwɔɹmʌst ˈkʌnɡɹætʃʌleɪʃʌnz ˈtu ðʌ ˈwɪnɝz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/kənˌɡɹætʃ.əˈleɪ.ʃən/",
+  "ipa_accent": "en-US"
+}

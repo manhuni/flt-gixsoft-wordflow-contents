@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_citizen",
+  "text": "citizen",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_citizen_1",
+      "pos": "noun",
+      "definition": "a person who belongs to a particular country by law and has the rights that this gives",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_citizen_1",
+          "sentence": "She became a citizen after living here for ten years.",
+          "target": "citizen",
+          "ipa": "/ˈʃi ˈbɪkeɪm ʌ ˈsɪtʌzʌn ˈæftɝ ˈlɪvɪŋ ˈhiɹ ˈfɔɹ ˈtɛn ˈjɪɹz/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_citizen_2",
+          "sentence": "He is a citizen of two countries.",
+          "target": "citizen",
+          "ipa": "/ˈhi ˈɪz ʌ ˈsɪtʌzʌn ˈʌv ˈtu ˈkʌntɹiz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈsɪt.ə.zən/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_adjust",
+  "text": "adjust",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_adjust_1",
+      "pos": "noun",
+      "definition": "change something a little so that it works better, fits better, or is more correct",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_adjust_1",
+          "sentence": "You can adjust the height of the chair.",
+          "target": "adjust",
+          "ipa": "/ˈju ˈkæn ˈʌdʒʌst ðʌ ˈhaɪt ˈʌv ðʌ ˈtʃɛɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_adjust_2",
+          "sentence": "I adjusted the mirror before I drove off.",
+          "target": "adjust",
+          "ipa": "/ˈaɪ ˈʌdʒʌstʌd ðʌ ˈmɪɹɝ ˈbɪfɔɹ ˈaɪ ˈdɹoʊv ˈɔf/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈdʒʌst/",
+  "ipa_accent": "en-US"
+}

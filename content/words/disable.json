@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disable",
+  "text": "disable",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disable_1",
+      "pos": "noun",
+      "definition": "stop a machine, a system, or a part of a computer program from working",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disable_1",
+          "sentence": "Disable the alarm before you open the door.",
+          "target": "Disable",
+          "ipa": "/ˈdɪseɪbʌl ðʌ ˈʌlɑɹm ˈbɪfɔɹ ˈju ˈoʊpʌn ðʌ ˈdɔɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disable_2",
+          "sentence": "You can disable this feature in the settings.",
+          "target": "disable",
+          "ipa": "/ˈju ˈkæn ˈdɪseɪbʌl ˈðɪs ˈfitʃɝ ɪn ðʌ ˈsɛtɪŋz/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈseɪ.bəl/",
+  "ipa_accent": "en-US"
+}

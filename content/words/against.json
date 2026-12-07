@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_against",
+  "text": "against",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_against_1",
+      "pos": "noun",
+      "definition": "opposed to or in conflict with a person, an idea, or a plan",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_against_1",
+          "sentence": "Many people voted against the new law.",
+          "target": "against",
+          "ipa": "/ˈmɛni ˈpipʌl ˈvoʊtʌd ˈʌɡɛnst ðʌ ˈnu ˈlɔ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_against_2",
+          "sentence": "It's against the rules to smoke here.",
+          "target": "against",
+          "ipa": "/ˈɪts ˈʌɡɛnst ðʌ ˈɹulz ˈtu ˈsmoʊk ˈhiɹ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈɡɛnst/",
+  "ipa_accent": "en-US"
+}

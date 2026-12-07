@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_crystal_clear",
+  "text": "crystal-clear",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_crystal_clear_1",
+      "pos": "noun",
+      "definition": "very easy to understand, so that there can be no doubt",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_crystal_clear_1",
+          "sentence": "She made it crystal clear that she wasn't interested.",
+          "target": "She",
+          "ipa": "/ˈʃi ˈmeɪd ˈɪt ˈkɹɪstʌl ˈklɪɹ ˈðæt ˈʃi ˈwɑzʌnt ˈɪntɹʌstʌd/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_crystal_clear_2",
+          "sentence": "The message from the boss was crystal clear: no more mistakes.",
+          "target": "The",
+          "ipa": "/ðʌ ˈmɛsʌdʒ ˈfɹʌm ðʌ ˈbɑs ˈwɑz ˈkɹɪstʌl ˈklɪɹ ˈnoʊ ˈmɔɹ ˈmɪsteɪks/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˌkɹɪs.təlˈklɪɹ/",
+  "ipa_accent": "en-US"
+}

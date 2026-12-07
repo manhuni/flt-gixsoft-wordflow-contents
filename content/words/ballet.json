@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_ballet",
+  "text": "ballet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_ballet_1",
+      "pos": "noun",
+      "definition": "a kind of dance with careful, beautiful movements, usually performed on a stage to music, often to tell a story",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_ballet_1",
+          "sentence": "She has studied ballet since she was six.",
+          "target": "ballet",
+          "ipa": "/ˈʃi ˈhæz ˈstʌdid ˈbæleɪ ˈsɪns ˈʃi ˈwɑz ˈsɪks/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_ballet_2",
+          "sentence": "He loves ballet but has never been to a real performance.",
+          "target": "ballet",
+          "ipa": "/ˈhi ˈlʌvz ˈbæleɪ ˈbʌt ˈhæz ˈnɛvɝ ˈbɪn ˈtu ʌ ˈɹil ˈpɝfɔɹmʌns/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/bæˈleɪ/",
+  "ipa_accent": "en-US"
+}

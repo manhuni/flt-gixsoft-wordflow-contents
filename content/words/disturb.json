@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_disturb",
+  "text": "disturb",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_disturb_1",
+      "pos": "noun",
+      "definition": "stop someone from working, sleeping, or resting by making noise or by talking to them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_disturb_1",
+          "sentence": "Sorry to disturb you, but there's a call for you.",
+          "target": "disturb",
+          "ipa": "/ˈsɑɹi ˈtu ˈdɪstɝb ˈju ˈbʌt ˈðɛɹz ʌ ˈkɔl ˈfɔɹ ˈju/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_disturb_2",
+          "sentence": "The noise from the street disturbed us all night.",
+          "target": "disturb",
+          "ipa": "/ðʌ ˈnɔɪz ˈfɹʌm ðʌ ˈstɹit ˈdɪstɝbd ˈʌs ˈɔl ˈnaɪt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/dɪˈstɝb/",
+  "ipa_accent": "en-US"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_color",
+  "text": "color",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_color_1",
+      "pos": "noun",
+      "definition": "the quality of being red, blue, yellow, green, and so on",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_color_1",
+          "sentence": "What color is your new car?",
+          "target": "color",
+          "ipa": "/ˈwʌt ˈkʌlɝ ˈɪz ˈjɔɹ ˈnu ˈkɑɹ/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_color_2",
+          "sentence": "Green is my favorite color.",
+          "target": "color",
+          "ipa": "/ˈɡɹin ˈɪz ˈmaɪ ˈfeɪvɝɪt ˈkʌlɝ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈkʌl.ɚ/",
+  "ipa_accent": "en-US"
+}

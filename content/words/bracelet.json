@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_bracelet",
+  "text": "bracelet",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_bracelet_1",
+      "pos": "noun",
+      "definition": "a piece of jewelry that you wear around your arm, just above your hand",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_bracelet_1",
+          "sentence": "She wore a thin gold bracelet on her left wrist.",
+          "target": "bracelet",
+          "ipa": "/ˈʃi ˈwɔɹ ʌ ˈθɪn ˈɡoʊld ˈbɹeɪslʌt ˈɑn hɝ ˈlɛft ˈɹɪst/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_bracelet_2",
+          "sentence": "He gave me a silver bracelet for my birthday.",
+          "target": "bracelet",
+          "ipa": "/ˈhi ˈɡeɪv ˈmi ʌ ˈsɪlvɝ ˈbɹeɪslʌt ˈfɔɹ ˈmaɪ ˈbɝθdeɪ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɹeɪs.lət/",
+  "ipa_accent": "en-US"
+}

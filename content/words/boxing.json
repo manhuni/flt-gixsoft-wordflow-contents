@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_boxing",
+  "text": "boxing",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_boxing_1",
+      "pos": "noun",
+      "definition": "a sport in which two people fight each other with their hands, wearing large, thick gloves",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_boxing_1",
+          "sentence": "He took up boxing when he was fifteen.",
+          "target": "boxing",
+          "ipa": "/ˈhi ˈtʊk ˈʌp ˈbɑksɪŋ ˈwɛn ˈhi ˈwɑz ˈfɪftin/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_boxing_2",
+          "sentence": "Boxing can be a dangerous sport.",
+          "target": "Boxing",
+          "ipa": "/ˈbɑksɪŋ ˈkæn ˈbi ʌ ˈdeɪndʒɝʌs ˈspɔɹt/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ˈbɑk.sɪŋ/",
+  "ipa_accent": "en-US"
+}

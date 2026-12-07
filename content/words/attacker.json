@@ -1,0 +1,38 @@
+{
+  "id": "lx_argos_attacker",
+  "text": "attacker",
+  "type": "WORD",
+  "frequency": 50,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_argos_attacker_1",
+      "pos": "noun",
+      "definition": "a person who uses violence to try to hurt someone",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_argos_attacker_1",
+          "sentence": "She was able to describe her attacker to the police.",
+          "target": "attacker",
+          "ipa": "/ˈʃi ˈwɑz ˈeɪbʌl ˈtu ˈdɪskɹaɪb hɝ ˈʌtækɝ ˈtu ðʌ ˈpʌlis/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_argos_attacker_2",
+          "sentence": "The attacker ran off before anyone could stop him.",
+          "target": "attacker",
+          "ipa": "/ðʌ ˈʌtækɝ ˈɹæn ˈɔf ˈbɪfɔɹ ˈɛniwʌn ˈkʊd ˈstɑp ˈhɪm/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/əˈtæk.ɚ/",
+  "ipa_accent": "en-US"
+}
