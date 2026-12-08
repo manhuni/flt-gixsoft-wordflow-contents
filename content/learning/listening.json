@@ -376,5 +376,131 @@
     "prompt": "What can be stated about September, and what firm commitment accompanies it?",
     "answer": "September is a target. A July progress report is promised, with a revised timetable if September is no longer realistic.",
     "transcript": "We could say that services will be restored by September. That would certainly reassure people, assuming we can stand behind it. At present, the electrical work isn't even under contract. Then perhaps we say September remains our target. I'd accept that, as long as we also commit to publishing a progress report in July. Otherwise, target reads like a promise we can quietly move. Agreed. The July report should include a revised timetable if the deadline is no longer realistic."
+  },
+  {
+    "id": "listening_sports_centre",
+    "area": "listening",
+    "level": "A1",
+    "order": 19,
+    "title": "Join a class at the sports centre",
+    "summary": "Listen for day, time and what to bring.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "On the first pass, identify the class the visitor chooses. On the second pass, write down the schedule and the one item the visitor must supply."
+      },
+      {
+        "heading": "Review",
+        "text": "Retell the decision in a short voice message to a friend using the class name, day and start time."
+      }
+    ],
+    "transcript": "Hello. Do you have a swimming class for beginners?\n\nYes. We have one on Monday at six and one on Saturday at nine.\n\nI work on Monday evenings. Is there a place on Saturday?\n\nYes, there is. The class starts at nine, but please come ten minutes early.\n\nDo I need to bring a towel?\n\nYes, please. We have lockers, so you don't need to bring a lock.\n\nGreat. I'd like to book the Saturday class.",
+    "prompt": "Which class does the visitor choose, when should they arrive, and what should they bring?",
+    "answer": "They choose beginner swimming on Saturday. They should arrive at ten to nine and bring a towel."
+  },
+  {
+    "id": "listening_library_card",
+    "area": "listening",
+    "level": "A2",
+    "order": 20,
+    "title": "Replace a lost library card",
+    "summary": "Follow a service conversation with a choice and a condition.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for what the librarian can do now and what the borrower must bring another day."
+      },
+      {
+        "heading": "Review",
+        "text": "Give a short instruction to someone in the same situation. Include what is allowed while they wait for the replacement."
+      }
+    ],
+    "transcript": "Hi. I lost my library card. Can I still borrow this book?\n\nDo you have a photo ID with you?\n\nI have my passport, but my address isn't on it.\n\nThat's fine for borrowing today. To get a replacement card, bring a document with your current address as well.\n\nCan I show you a bill on my phone?\n\nYes, as long as it has your name and address. The new card costs two pounds.\n\nCan I get it tomorrow morning?\n\nTomorrow we open at eleven, so come after that.",
+    "prompt": "What can the visitor do today, and what two things are needed to get the new card tomorrow?",
+    "answer": "They can borrow the book today with photo ID. They need proof of their current address and two pounds for the new card. The library opens at eleven."
+  },
+  {
+    "id": "listening_volunteer_briefing",
+    "area": "listening",
+    "level": "B1",
+    "order": 21,
+    "title": "A volunteer handover before a public event",
+    "summary": "Listen for an update that changes earlier instructions.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Draw three columns: original plan, change, person responsible. Listen for phrases signalling corrections or cancellations."
+      },
+      {
+        "heading": "Review",
+        "text": "Give a handover to someone arriving late. Include what to do if the queue grows."
+      }
+    ],
+    "transcript": "Before the doors open, there's a change to the plan. We were going to check tickets at the main entrance, but the lift there has stopped working. Use the side entrance next to the café instead; it's step-free.\n\nDo we still need someone at the main door?\n\nYes, for the first half hour. Leo, could you stay there and direct people to the café? Bea and I will check tickets at the side entrance.\n\nWhat if the queue reaches the café tables?\n\nAsk people to form a second line along the wall. Don't let the line block the café door. I'll fetch another scanner if the wait goes over five minutes.",
+    "prompt": "Where will tickets be checked, what will Leo do, and who gets an extra scanner if needed?",
+    "answer": "Tickets are checked at the side entrance by the café. Leo directs arrivals from the main door for the first half hour. The person giving the briefing fetches an extra scanner if the wait exceeds five minutes."
+  },
+  {
+    "id": "listening_combined_departments",
+    "area": "listening",
+    "level": "B2",
+    "order": 22,
+    "title": "A work discussion about merging two service desks",
+    "summary": "Distinguish the proposed change from the decision actually reached.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for each speaker's main concern. Then note which two activities will remain separate in the trial."
+      },
+      {
+        "heading": "Review",
+        "text": "Summarise the agreement in three sentences without presenting expansion as guaranteed."
+      }
+    ],
+    "transcript": "If we combine the desks, customers won't have to work out which team owns their request.\n\nThey're already coming to one counter. The problem is that our two teams record requests differently, so information gets lost during handover.\n\nThen we could use a single intake form. Would that require us to merge staff shifts as well?\n\nI don't think so. Some claims need a trained adviser, particularly later in the day. I'd keep specialist appointments separate for now.\n\nCould we trial the shared form at the north branch for three weeks and compare incomplete handovers with the previous month?\n\nYes, but please record whether advisers spend more time fixing mistakes. Fewer incomplete fields would not be a win if we've simply moved the work.\n\nAgreed. No change to staffing or appointments during the trial.",
+    "prompt": "What will be trialled, what will stay separate, and what two results should be evaluated?",
+    "answer": "One shared intake form at the north branch for three weeks. Staff arrangements and specialist appointments stay separate. Track incomplete handovers and adviser time spent fixing mistakes."
+  },
+  {
+    "id": "listening_interview_missing_clients",
+    "area": "listening",
+    "level": "C1",
+    "order": 23,
+    "title": "An interview about falling complaint numbers",
+    "summary": "Distinguish an encouraging indicator from alternative explanations.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for the interpretation favoured by the interviewer, then list independent checks proposed by the interviewee."
+      },
+      {
+        "heading": "Review",
+        "text": "Rewrite the interviewer's claim as a short headline that keeps the uncertainty visible."
+      }
+    ],
+    "transcript": "Complaints have fallen by almost a third since the new application system launched. Is it fair to say it's become easier to use?\n\nIt's possible, but the complaint form also moved. People have to log into their accounts before they can report a problem now, which may be exactly what they're struggling to do.\n\nCould we compare the number of finished applications instead?\n\nYes, and look at where people stop. More finished applications would be encouraging, but we also need to know whether fewer people started.\n\nWhat would persuade you that the experience really had improved?\n\nI'd want to see completion rates rise for comparable groups, and I'd ask people who abandoned an application what happened. A fall in formal complaints is worth noting, but it doesn't settle the question.",
+    "prompt": "Why might complaints have fallen even if the experience did not improve, and what evidence would help decide?",
+    "answer": "The move behind login could prevent people with problems from complaining. Compare completion rates for similar groups and speak to people who abandoned applications."
+  },
+  {
+    "id": "listening_conditional_budget",
+    "area": "listening",
+    "level": "C2",
+    "order": 24,
+    "title": "A committee negotiates a budget trigger",
+    "summary": "Track how wording changes the action a committee is obliged to take.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Identify the distinction between a trigger for review and a trigger for spending. Listen for the threshold and the default action."
+      },
+      {
+        "heading": "Review",
+        "text": "Draft a sentence recording the final commitment without turning a review into automatic approval."
+      }
+    ],
+    "transcript": "I'd release the reserve once the contractor says the job will cost more than forecast.\n\nThat would turn a contractor's estimate into permission to spend. We could ask for an independent estimate and bring both figures back to the committee.\n\nAn extra meeting might delay urgent repairs. What if we make the review automatic only when the estimated overrun exceeds ten percent?\n\nThat helps, provided review still means checking options, not releasing funds. The existing emergency route can cover cases where there is a safety risk.\n\nThen the minutes should state that estimates above ten percent trigger an independent review. Below that threshold, budget holders retain their usual discretion within the approved limit.\n\nAgreed. Add that any reserve allocation still requires a separate decision, unless the existing emergency procedure applies.",
+    "prompt": "What happens above ten percent, what happens below it, and what approval is still required?",
+    "answer": "An estimate above ten percent triggers an independent review. Below that, budget holders retain discretion within their approved limit. Reserve spending still requires a separate decision unless the existing emergency procedure applies."
   }
 ]
