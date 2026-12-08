@@ -818,5 +818,445 @@
     ],
     "prompt": "Rewrite We spoke to managers and engineers from Leeds to specify that only the engineers came from Leeds.",
     "answer": "We spoke to managers and to engineers who came from Leeds. For an explicit exclusion: The engineers came from Leeds; the managers did not."
+  },
+  {
+    "id": "grammar_plural_nouns",
+    "area": "grammar",
+    "level": "A1",
+    "order": 42,
+    "title": "Regular and irregular noun plurals",
+    "summary": "Most count nouns add -s",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Most count nouns add -s. Sibilant endings usually take -es, and a consonant plus y often becomes -ies."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Book becomes books, box becomes boxes, and city becomes cities. Learn common irregular forms individually: child–children, person–people, tooth–teeth. Some plurals match the singular, as in sheep."
+      }
+    ],
+    "prompt": "Give the plural of box, city, child and sheep.",
+    "answer": "boxes, cities, children, sheep."
+  },
+  {
+    "id": "grammar_possessive_nouns",
+    "area": "grammar",
+    "level": "A1",
+    "order": 43,
+    "title": "Possession with apostrophes",
+    "summary": "Add apostrophe-s to most singular possessors and add an apostrophe alone to regular plurals ending in s.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Add apostrophe-s to most singular possessors and add an apostrophe alone to regular plurals ending in s."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The girl's bag belongs to one girl. The girls' bags belong to multiple girls. The children's bags use apostrophe-s because children does not end in s."
+      }
+    ],
+    "prompt": "Write a phrase for the room shared by two teachers.",
+    "answer": "The teachers' room."
+  },
+  {
+    "id": "grammar_adjective_position",
+    "area": "grammar",
+    "level": "A1",
+    "order": 44,
+    "title": "Adjectives before nouns and after be",
+    "summary": "An attributive adjective normally comes before its noun",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "An attributive adjective normally comes before its noun. A predicative adjective can follow a linking verb such as be, seem or become."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "A quiet room becomes The room is quiet in a full clause. English adjectives generally do not take plural endings: two quiet rooms."
+      }
+    ],
+    "prompt": "Correct: The rooms are quiets, and we need a room quiet.",
+    "answer": "The rooms are quiet, and we need a quiet room."
+  },
+  {
+    "id": "grammar_adjective_adverb",
+    "area": "grammar",
+    "level": "A2",
+    "order": 45,
+    "title": "Adjectives and manner adverbs",
+    "summary": "Adjectives describe a noun or the subject of a linking verb",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Adjectives describe a noun or the subject of a linking verb. Manner adverbs often describe an action."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She is careful and She checked carefully show the difference. Good becomes well in She sings well. Fast can be an adjective or an adverb: a fast runner, runs fast."
+      }
+    ],
+    "prompt": "Choose quiet or quietly: The office was ___; we spoke ___.",
+    "answer": "quiet; quietly."
+  },
+  {
+    "id": "grammar_double_objects",
+    "area": "grammar",
+    "level": "A2",
+    "order": 46,
+    "title": "Double objects and prepositional alternatives",
+    "summary": "Some verbs allow a recipient before the thing given, or after it in a to-phrase",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Some verbs allow a recipient before the thing given, or after it in a to-phrase. Other verbs require their own construction."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She sent me a file and She sent a file to me both work. Explain the rule to me is standard. Explain me the rule is generally unsuitable in standard edited English."
+      }
+    ],
+    "prompt": "Rewrite Give the key to Nina with two objects. Then make a request using explain.",
+    "answer": "Give Nina the key. Please explain the rule to Nina."
+  },
+  {
+    "id": "grammar_intensifiers",
+    "area": "grammar",
+    "level": "A2",
+    "order": 47,
+    "title": "Too, enough and degree modifiers",
+    "summary": "Too marks an excess relative to a purpose",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Too marks an excess relative to a purpose. Enough marks a sufficient amount. Very increases degree without inherently expressing excess."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The box is too heavy to lift. The box is light enough to carry. We have enough space. Enough goes after an adjective but before a noun."
+      }
+    ],
+    "prompt": "Complete: This seat is not wide ___ for two people, even though the room has ___ space for another chair.",
+    "answer": "enough; enough."
+  },
+  {
+    "id": "grammar_tag_questions",
+    "area": "grammar",
+    "level": "B1",
+    "order": 48,
+    "title": "Question tags and polarity",
+    "summary": "A common question tag repeats the auxiliary with reversed polarity and a matching subject pronoun.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A common question tag repeats the auxiliary with reversed polarity and a matching subject pronoun."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "You have finished, haven't you? She doesn't drive, does she? If the statement has no auxiliary, use do: They work here, don't they? A rising tag often sounds more like a genuine question."
+      }
+    ],
+    "prompt": "Add tags: The lights are on. You didn't lock the door.",
+    "answer": "The lights are on, aren't they? You didn't lock the door, did you?"
+  },
+  {
+    "id": "grammar_indefinite_pronouns",
+    "area": "grammar",
+    "level": "B1",
+    "order": 49,
+    "title": "Indefinite pronouns and agreement",
+    "summary": "Someone, everybody and nobody normally take singular verb agreement",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Someone, everybody and nobody normally take singular verb agreement. Singular they can refer back to a person whose gender is unknown or irrelevant."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Everyone has a ticket. If someone loses their ticket, they can ask for help. Nobody knows the final date uses a single negative in standard English."
+      }
+    ],
+    "prompt": "Complete: Everyone ___ here, but someone has left ___ coat behind.",
+    "answer": "is; their."
+  },
+  {
+    "id": "grammar_reciprocal_reflexive",
+    "area": "grammar",
+    "level": "B1",
+    "order": 50,
+    "title": "Reciprocal and reflexive meaning",
+    "summary": "Use each other or one another for a two-way relationship and reflexive forms when the object refers back to the subject.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use each other or one another for a two-way relationship and reflexive forms when the object refers back to the subject."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "They introduced each other means each person presented the other. They introduced themselves means each person said who they were. Reflexives can also add emphasis: I wrote it myself."
+      }
+    ],
+    "prompt": "Two people gave their own names. Should you write They introduced each other or They introduced themselves?",
+    "answer": "They introduced themselves."
+  },
+  {
+    "id": "grammar_preposition_complements",
+    "area": "grammar",
+    "level": "B1",
+    "order": 51,
+    "title": "Adjectives, verbs and their prepositions",
+    "summary": "Learn the preposition with the word that selects it",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Learn the preposition with the word that selects it. A preposition can take a noun phrase or an -ing clause."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Be responsible for the schedule and be responsible for recruiting volunteers use the same preposition. Depend on, object to and interested in have different patterns. In object to waiting, to is a preposition."
+      }
+    ],
+    "prompt": "Complete: She objected ___ changing the plan but agreed ___ discuss it.",
+    "answer": "to; to. The first introduces a prepositional complement, the second an infinitive."
+  },
+  {
+    "id": "grammar_modal_perfect_contrast",
+    "area": "grammar",
+    "level": "B2",
+    "order": 52,
+    "title": "Should have, needn't have and didn't need to",
+    "summary": "Should have can express an unfulfilled recommendation or regret",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Should have can express an unfulfilled recommendation or regret. Needn't have often says an action happened unnecessarily. Didn't need to states lack of necessity."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "You should have called suggests calling was advisable. You needn't have printed it implies you printed it. I didn't need to print it is compatible with either outcome, though context often suggests I did not."
+      }
+    ],
+    "prompt": "Explain why The tickets were digital; you needn't have printed them implies more than no obligation.",
+    "answer": "It implies the person did print the tickets, although printing was unnecessary."
+  },
+  {
+    "id": "grammar_reporting_patterns",
+    "area": "grammar",
+    "level": "B2",
+    "order": 53,
+    "title": "Reporting verbs and complement patterns",
+    "summary": "A reporting verb selects particular complement structures",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A reporting verb selects particular complement structures. Choose the structure that preserves who was expected to act."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She promised to return places the future action with her. She urged me to return places it with me. She denied returning rejects a description of her own action."
+      }
+    ],
+    "prompt": "Report: I definitely did not open the letter, Leo said.",
+    "answer": "Leo denied opening the letter."
+  },
+  {
+    "id": "grammar_reduced_relatives",
+    "area": "grammar",
+    "level": "B2",
+    "order": 54,
+    "title": "Reduced relative clauses",
+    "summary": "A present participle can replace some active relative clauses, and a past participle can replace some passive ones.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A present participle can replace some active relative clauses, and a past participle can replace some passive ones."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The people waiting outside means the people who are waiting outside. The files submitted yesterday means the files that were submitted yesterday. Do not drop a finite verb when its tense or modality is essential."
+      }
+    ],
+    "prompt": "Reduce: The tickets that were printed yesterday are invalid.",
+    "answer": "The tickets printed yesterday are invalid."
+  },
+  {
+    "id": "grammar_passive_reporting",
+    "area": "grammar",
+    "level": "B2",
+    "order": 55,
+    "title": "Impersonal and personal reporting passives",
+    "summary": "Use it + passive + that-clause, or use a raised subject with an infinitive where the verb permits it.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use it + passive + that-clause, or use a raised subject with an infinitive where the verb permits it."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "It is believed that the ship sank in 1910 can become The ship is believed to have sunk in 1910. The perfect infinitive marks the sinking as earlier than the belief."
+      }
+    ],
+    "prompt": "Rewrite It is thought that the manuscript dates from 1820 with the manuscript as subject.",
+    "answer": "The manuscript is thought to date from 1820."
+  },
+  {
+    "id": "grammar_conditional_inversion",
+    "area": "grammar",
+    "level": "C1",
+    "order": 56,
+    "title": "Inverted conditionals",
+    "summary": "Formal conditionals can omit if when should, were or had moves before the subject in the appropriate construction.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Formal conditionals can omit if when should, were or had moves before the subject in the appropriate construction."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Should you need help means If you need help in a formal conditional. Had we known means If we had known. Were the plan to fail means If the plan were to fail."
+      }
+    ],
+    "prompt": "Rewrite If they had checked the figures, they would have seen the error using inversion.",
+    "answer": "Had they checked the figures, they would have seen the error."
+  },
+  {
+    "id": "grammar_extraposition",
+    "area": "grammar",
+    "level": "C1",
+    "order": 57,
+    "title": "Dummy it and extraposition",
+    "summary": "A long subject clause can move to the end, with it occupying subject position",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A long subject clause can move to the end, with it occupying subject position. Anticipatory it has no independent referent."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "That the schedule changed was surprising becomes It was surprising that the schedule changed. It is hard to hear the speaker similarly puts the infinitival clause later."
+      }
+    ],
+    "prompt": "Rewrite That both proposals were rejected seems unlikely with anticipatory it.",
+    "answer": "It seems unlikely that both proposals were rejected."
+  },
+  {
+    "id": "grammar_nonfinite_perfect",
+    "area": "grammar",
+    "level": "C1",
+    "order": 58,
+    "title": "Perfect and passive non-finite clauses",
+    "summary": "A perfect non-finite clause marks an earlier event",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A perfect non-finite clause marks an earlier event. A passive non-finite clause presents its understood subject as the receiver of the action."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She seems to have left suggests earlier departure. Being asked to wait annoyed him describes receiving the request. Having been warned already, he checked the instructions twice uses both perfect and passive."
+      }
+    ],
+    "prompt": "Rewrite After she had been told about the delay, Maya cancelled her ticket with a non-finite opening.",
+    "answer": "Having been told about the delay, Maya cancelled her ticket."
+  },
+  {
+    "id": "grammar_relative_prepositions",
+    "area": "grammar",
+    "level": "C1",
+    "order": 59,
+    "title": "Prepositions in relative clauses",
+    "summary": "In ordinary English, a preposition can remain at the end of a relative clause",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "In ordinary English, a preposition can remain at the end of a relative clause. More formal styles can place it before whom or which."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The person I spoke to and the person to whom I spoke are both possible. After a fronted preposition, use whom or which rather than that."
+      }
+    ],
+    "prompt": "Give a formal equivalent of The room we met in was closed.",
+    "answer": "The room in which we met was closed."
+  },
+  {
+    "id": "grammar_negative_raising",
+    "area": "grammar",
+    "level": "C2",
+    "order": 60,
+    "title": "Negation with believe, think and expect",
+    "summary": "A negative main clause can often be understood as casting the embedded proposition as unlikely",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A negative main clause can often be understood as casting the embedded proposition as unlikely. That pragmatic reading depends on the verb and context."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I don't think she'll come commonly suggests I think she won't come, but the first can express weaker commitment. I didn't promise I'd come denies the promise; it does not generally mean I promised not to come."
+      }
+    ],
+    "prompt": "Does I don't expect the system to fail guarantee that it will work?",
+    "answer": "No. It expresses an expectation against failure; it does not establish that failure is impossible."
+  },
+  {
+    "id": "grammar_free_relatives",
+    "area": "grammar",
+    "level": "C2",
+    "order": 61,
+    "title": "Free relatives and fused heads",
+    "summary": "A free relative can function as a noun phrase without a separately expressed antecedent.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A free relative can function as a noun phrase without a separately expressed antecedent."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Take what you need means Take the things that you need. Whoever arrives first can open the door has a free relative as subject. Contrast I asked what you need, where the embedded clause expresses a question."
+      }
+    ],
+    "prompt": "In I kept what she sent, what does what she sent refer to?",
+    "answer": "The item or items she sent. It functions as the object of kept."
+  },
+  {
+    "id": "grammar_tense_backshift",
+    "area": "grammar",
+    "level": "C2",
+    "order": 62,
+    "title": "Backshift, temporal viewpoint and continuing truth",
+    "summary": "A past reporting verb often triggers backshift, but original tense may be retained when the speaker treats the proposition as current and context permits it.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A past reporting verb often triggers backshift, but original tense may be retained when the speaker treats the proposition as current and context permits it."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She said she was tired places the tiredness at the time of speaking by default. She said her office is in Leeds can present the location as still current. Past perfect can explicitly mark an event prior to the reported viewpoint."
+      }
+    ],
+    "prompt": "Can She said she lived in Leeds tell us whether she lives there now?",
+    "answer": "No. The past can be backshifted from her original present-tense statement. Context determines whether she still lives there."
+  },
+  {
+    "id": "grammar_comparative_ambiguity",
+    "area": "grammar",
+    "level": "C2",
+    "order": 63,
+    "title": "Comparative clauses and missing material",
+    "summary": "A comparative clause may omit recoverable material",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A comparative clause may omit recoverable material. When multiple reconstructions are possible, restore enough wording to determine the comparison."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Mira likes jazz more than Sam can mean more than Sam likes jazz or more than Mira likes Sam. Writing each comparison in full avoids the ambiguity."
+      }
+    ],
+    "prompt": "Rewrite Alex trusts Morgan more than Casey so Casey is the other person doing the trusting.",
+    "answer": "Alex trusts Morgan more than Casey trusts Morgan."
   }
 ]
