@@ -2158,5 +2158,165 @@
     ],
     "prompt": "Explain the current-time reading of He acts as if he owned the place.",
     "answer": "Owned marks the comparison as remote from reality; the sentence can be about his present behaviour."
+  },
+  {
+    "id": "grammar_polite_would_like",
+    "area": "grammar",
+    "level": "A1",
+    "order": 109,
+    "title": "Would like for polite wants and offers",
+    "summary": "Use would like plus a noun or to plus a base verb",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use would like plus a noun or to plus a base verb. The short form I'd like is common in conversation."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I'd like a ticket, please. I'd like to sit by the window. To offer something, put would before the subject: Would you like some water?"
+      }
+    ],
+    "prompt": "Ask politely for a window seat. Then offer your companion water.",
+    "answer": "I'd like a window seat, please. Would you like some water?"
+  },
+  {
+    "id": "grammar_past_be",
+    "area": "grammar",
+    "level": "A2",
+    "order": 110,
+    "title": "Was and were in questions and negatives",
+    "summary": "Use was with I, he, she and it, and were with you, we and they",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use was with I, he, she and it, and were with you, we and they. Move the verb before the subject to make a question."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The lights weren't on. Was the office open? Where were you yesterday? The past form of be makes its own questions without did."
+      }
+    ],
+    "prompt": "Correct: Did the office was open? The lights wasn't on.",
+    "answer": "Was the office open? The lights weren't on."
+  },
+  {
+    "id": "grammar_narrative_tenses",
+    "area": "grammar",
+    "level": "B1",
+    "order": 111,
+    "title": "Sequence a story with three past tenses",
+    "summary": "Use past simple for the main events, past continuous for background in progress and past perfect for an earlier event when that relationship needs marking.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use past simple for the main events, past continuous for background in progress and past perfect for an earlier event when that relationship needs marking."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I was waiting outside when the caretaker arrived. He had left his keys at home, so we called the manager. The arrival and the call move the plot forward; the waiting sets the scene."
+      }
+    ],
+    "prompt": "Tell the sequence using one form of each verb: it rain when we arrive; someone already lock the gate.",
+    "answer": "It was raining when we arrived. Someone had already locked the gate."
+  },
+  {
+    "id": "grammar_future_perfect_progressive",
+    "area": "grammar",
+    "level": "B2",
+    "order": 112,
+    "title": "Future perfect continuous",
+    "summary": "Use will have been plus -ing when you look back from a future point and foreground accumulated duration.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use will have been plus -ing when you look back from a future point and foreground accumulated duration."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "By June, I'll have been working here for a year. By June, I'll have completed three projects instead foregrounds completed results. With many state verbs, prefer the simple form: By June, I'll have known her for a year."
+      }
+    ],
+    "prompt": "A repair began at nine and is still underway at noon. At eleven, predict the duration it will reach by noon.",
+    "answer": "By noon, they will have been working on the repair for three hours."
+  },
+  {
+    "id": "grammar_would_past_habit",
+    "area": "grammar",
+    "level": "B2",
+    "order": 113,
+    "title": "Would for repeated past actions",
+    "summary": "Use would to describe repeated actions within an established past setting",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use would to describe repeated actions within an established past setting. Use used to or past simple for many past states."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "When we lived by the sea, my grandfather would walk along the shore each morning. He used to own a small boat describes a past state. Without a past frame, he would walk might be interpreted as hypothetical."
+      }
+    ],
+    "prompt": "Describe a former house near the station and a repeated trip to the station.",
+    "answer": "We used to live near the station. On Sundays, we would walk there to buy a newspaper."
+  },
+  {
+    "id": "grammar_passive_auxiliary_chains",
+    "area": "grammar",
+    "level": "C1",
+    "order": 114,
+    "title": "Passive forms across tense and modality",
+    "summary": "The passive uses be plus a past participle",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "The passive uses be plus a past participle. Place the unstressed forms of be correctly after the tense, aspect or modal operator."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The file is being reviewed uses progressive being; has been reviewed uses perfect been; may have been reviewed combines a modal, perfect aspect and passive voice. The file must be reviewed places the obligation on the review."
+      }
+    ],
+    "prompt": "Rewrite The team should have sent the letters earlier with the letters as the subject.",
+    "answer": "The letters should have been sent earlier."
+  },
+  {
+    "id": "grammar_passive_narrative",
+    "area": "grammar",
+    "level": "C1",
+    "order": 115,
+    "title": "Use the passive to maintain narrative focus",
+    "summary": "Choose voice by which participant the reader is following and how much the agent matters.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Choose voice by which participant the reader is following and how much the agent matters."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The painting was removed before the gallery opened. It had been wrapped the previous evening, and by noon it was being checked at the new site. Reusing the painting as subject keeps the object central across time shifts."
+      }
+    ],
+    "prompt": "Continue The files disappeared with a passive sentence showing that staff had already copied them before they disappeared.",
+    "answer": "The files had already been copied before they disappeared."
+  },
+  {
+    "id": "grammar_object_raising",
+    "area": "grammar",
+    "level": "C2",
+    "order": 116,
+    "title": "Infinitives after presume, declare and remember",
+    "summary": "Some verbs allow an object followed by an infinitive describing that same person or thing",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Some verbs allow an object followed by an infinitive describing that same person or thing. The pattern is often formal and availability depends on the verb."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The inspectors presumed the site to be empty. The court declared the contract to be void. I remember the hall to have been brighter is possible in formal usage; I remember the hall being brighter is more natural in many contexts."
+      }
+    ],
+    "prompt": "Rewrite Investigators presumed that the damage had occurred overnight with damage before a perfect infinitive.",
+    "answer": "Investigators presumed the damage to have occurred overnight."
   }
 ]
