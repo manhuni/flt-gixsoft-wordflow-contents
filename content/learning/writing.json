@@ -358,5 +358,149 @@
     ],
     "prompt": "Respond to the objection that evening roadworks would shift noise onto residents who cannot move away during the works.",
     "answer": "Evening works could concentrate noise on residents who are at home and cannot readily leave. Limit the loudest tasks to earlier hours, publish a daily work window and track noise complaints by street. These safeguards would reduce exposure but may extend the works, so the revised schedule should disclose the expected delay."
+  },
+  {
+    "id": "writing_lost_item_notice",
+    "area": "writing",
+    "level": "A1",
+    "order": 19,
+    "title": "Write a lost-item notice",
+    "summary": "Describe an item and give a clear way to return it.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Start with Lost and the item. Add one distinguishing detail, the last place you saw it, and a place to leave it. Place and time can go together in a short sentence."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Lost: blue lunch bag\nI left it in Room 4 after lunch on Tuesday. It has a red zip. Please leave it at the school office."
+      },
+      {
+        "heading": "Self-check",
+        "text": "Can the reader identify the item and return it without asking for more information?"
+      }
+    ],
+    "prompt": "Write a notice for a black umbrella with a yellow handle. You last saw it by the library door on Monday. Ask the finder to take it to reception.",
+    "answer": "Lost: black umbrella\nI left it by the library door on Monday. It has a yellow handle. Please take it to reception."
+  },
+  {
+    "id": "writing_simple_review",
+    "area": "writing",
+    "level": "A2",
+    "order": 20,
+    "title": "Write a review with a reason",
+    "summary": "Give one specific positive point and one limitation.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Name the place or item and say when you used it. Give reasons with because or add a contrast with but. Finish with advice for someone who might use it."
+      },
+      {
+        "heading": "Worked example",
+        "text": "I visited River CafÃ© on Friday. I liked the soup because it was hot and fresh. The cafÃ© was noisy at lunchtime, but we found a quiet table outside. Go before noon if you want to sit indoors."
+      },
+      {
+        "heading": "Self-check",
+        "text": "Does each opinion have a concrete reason or example?"
+      }
+    ],
+    "prompt": "Review a small museum that you liked for its models. The labels were hard to read. Suggest an improvement.",
+    "answer": "I visited the town museum on Sunday. I liked the models because they showed how the old boats worked. Some labels were hard to read. Larger print would help visitors."
+  },
+  {
+    "id": "writing_application_cover_email",
+    "area": "writing",
+    "level": "B1",
+    "order": 21,
+    "title": "Write a short application email",
+    "summary": "Connect a requirement to evidence from your own experience.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Name what you are applying for in the first sentence. Match a concrete example to something the reader needs. Say when you are available or what you have attached. Use a short closing appropriate to the reader."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Iâ€™m applying for the Saturday welcome desk role. At my college open day, I greeted visitors and helped them find their rooms. I can work on Saturdays from April. Thank you for considering my application."
+      },
+      {
+        "heading": "Self-check",
+        "text": "Does the example show a skill the role actually needs?"
+      }
+    ],
+    "prompt": "Apply to volunteer at a weekend book fair. You have sorted donations before and can work Sunday mornings.",
+    "answer": "Dear Book Fair Team,\nIâ€™m applying for the volunteer role at the weekend book fair. I have sorted book donations for my local library, so I can help organise the stock. Iâ€™m available on Sunday mornings.\nBest wishes,\nSam"
+  },
+  {
+    "id": "writing_incident_report",
+    "area": "writing",
+    "level": "B2",
+    "order": 22,
+    "title": "Write an incident report from notes",
+    "summary": "Distinguish observation, reports from others and actions taken.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Record the order of events. Attribute anything you did not observe. Use times where known and leave a cause open when evidence is missing. End with the action already taken or a specific recommendation."
+      },
+      {
+        "heading": "Worked example",
+        "text": "At 10:20, I saw water on the floor near the lift. A visitor said the area had been dry five minutes earlier. I placed a warning sign by the lift and called maintenance. The source of the water had not been identified when I left."
+      },
+      {
+        "heading": "Self-check",
+        "text": "Is each reported detail clearly attributed? Have you avoided turning a possible cause into a finding?"
+      }
+    ],
+    "prompt": "Write a report. At 14:05 you found a rear door open. A colleague said she heard a loud noise earlier. You closed the door and asked security to check the latch.",
+    "answer": "At 14:05, I found the rear door open. A colleague reported hearing a loud noise earlier. I closed the door and asked security to check the latch. The reason the door was open had not been established."
+  },
+  {
+    "id": "writing_rebuttal_letter",
+    "area": "writing",
+    "level": "C1",
+    "order": 23,
+    "title": "Write a response to editorial feedback",
+    "summary": "Show what changed and justify any decision to retain wording.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Answer each point separately. Identify the revision and its location. If you retain wording, acknowledge the concern and explain the evidence or scope that supports it. Quote revised text only when it helps the editor verify the change."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Comment: Clarify the sample.\nResponse: We now state in paragraph 2 that the survey covered weekday visitors at two branches. We also narrowed the conclusion to those visitors."
+      },
+      {
+        "heading": "Self-check",
+        "text": "Can the reader locate the change and understand why you kept the table?"
+      }
+    ],
+    "prompt": "The editor asks you to distinguish survey responses from attendance records and to remove the month-by-month table. Explain that you clarified the sources and kept the table because the annual total masks a closure.",
+    "answer": "We have clarified in Methods that satisfaction comes from survey responses and monthly visit counts come from attendance records. We retained the monthly table because the annual total masks the closure period. The caption now identifies the closure months so readers can interpret those figures."
+  },
+  {
+    "id": "writing_evidence_correction",
+    "area": "writing",
+    "level": "C2",
+    "order": 24,
+    "title": "Write a transparent correction to a published result",
+    "summary": "Correct the record and explain which conclusions are affected.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "State the original error and corrected result up front. Explain its cause if established. Trace the correction through each affected conclusion and state what evidence still supports any conclusion you retain. Give enough detail for someone who used the original figure to repair their own work."
+      },
+      {
+        "heading": "Worked example",
+        "text": "In the original briefing, we reported 68 completed applications. The correct count is 61 because seven duplicate records were included. This lowers the completion rate from 68% to 61%; completion is still above the 50% benchmark. Table 2 and the chart have been updated."
+      },
+      {
+        "heading": "Self-check",
+        "text": "Are the count, percentage and benchmark conclusion mutually consistent?"
+      }
+    ],
+    "prompt": "A report claimed 34 of 40 sites met a target, including four sites whose records were provisional. Verification found that two of those four fell short. The benchmark was 80%. Draft a correction.",
+    "answer": "Our report stated that 34 of 40 sites met the target. Two sites counted on provisional records fell short on verification, bringing the confirmed count to 32 of 40. The corrected rate is 80%, so the group met the benchmark exactly. The original claim that it exceeded the benchmark has been corrected."
   }
 ]
