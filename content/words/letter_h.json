@@ -1,0 +1,66 @@
+{
+  "id": "lx_letter_h",
+  "text": "H",
+  "type": "WORD",
+  "frequency": 100,
+  "forms": [
+    "h"
+  ],
+  "topic_ids": [
+    "topic_vocab_021_grammar_sentence_structures",
+    "topic_vocab_022_pronunciation_phonetics"
+  ],
+  "senses": [
+    {
+      "id": "sn_letter_h_alphabet",
+      "pos": "noun",
+      "definition": "the 8th letter of the English alphabet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_letter_h_1",
+          "sentence": "H is the 8th letter of the English alphabet.",
+          "target": "H",
+          "ipa": "/eɪtʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    },
+    {
+      "id": "sn_letter_h_symbol",
+      "pos": "noun",
+      "definition": "the written or printed character used to represent this letter",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_letter_h_2",
+          "sentence": "The word \"h\" begins with H.",
+          "target": "H",
+          "ipa": "/eɪtʃ/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/eɪtʃ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "VERIFIED",
+    "origin_language": "Latin via Greek",
+    "historical_forms": [],
+    "explanation_en": "The English letter-name and alphabetic symbol belong to the alphabetic tradition transmitted through Greek and Latin; individual letter-name histories vary.",
+    "explanation_vi": "Tên và ký hiệu chữ cái tiếng Anh thuộc truyền thống bảng chữ cái truyền qua tiếng Hy Lạp và La-tinh; lịch sử từng tên chữ có thể khác nhau.",
+    "sources": [
+      {
+        "title": "English alphabet",
+        "url": "https://en.wikipedia.org/wiki/English_alphabet",
+        "accessed_at": "2026-12-08"
+      }
+    ],
+    "confidence_note": "General alphabetic history; individual etymologies may require separate source review."
+  }
+}
