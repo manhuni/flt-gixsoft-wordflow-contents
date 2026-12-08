@@ -1878,5 +1878,285 @@
     ],
     "prompt": "Rewrite The old bicycles need regular maintenance as a generalisation about old bicycles.",
     "answer": "Old bicycles need regular maintenance."
+  },
+  {
+    "id": "grammar_do_support",
+    "area": "grammar",
+    "level": "A1",
+    "order": 95,
+    "title": "Do, does and did in questions",
+    "summary": "Use do, does or did in questions and negatives when the clause has an ordinary lexical verb and no other auxiliary.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use do, does or did in questions and negatives when the clause has an ordinary lexical verb and no other auxiliary."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Does Maya work here? uses does for third-person singular and work in the base form. Did Maya work here? marks past time with did. Can Maya work here? already has the auxiliary can, so no do is needed."
+      }
+    ],
+    "prompt": "Make a present question and a past negative from Maya works here.",
+    "answer": "Does Maya work here? Maya didn't work here."
+  },
+  {
+    "id": "grammar_neither_so",
+    "area": "grammar",
+    "level": "A2",
+    "order": 96,
+    "title": "Short replies with so and neither",
+    "summary": "Use so plus an auxiliary and subject to agree with an affirmative sentence, and neither plus an auxiliary and subject to agree with a negative one.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use so plus an auxiliary and subject to agree with an affirmative sentence, and neither plus an auxiliary and subject to agree with a negative one."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I like tea. So do I. I can't drive. Neither can I. Match the auxiliary to the original clause. A reply such as I do too uses ordinary subject–auxiliary order."
+      }
+    ],
+    "prompt": "Agree with I haven't seen the film and I was there yesterday.",
+    "answer": "Neither have I. So was I."
+  },
+  {
+    "id": "grammar_verb_to_purpose",
+    "area": "grammar",
+    "level": "A2",
+    "order": 97,
+    "title": "Infinitive of purpose and verb complements",
+    "summary": "A purpose infinitive answers why an action was done",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A purpose infinitive answers why an action was done. An infinitival complement completes the meaning of a verb that selects it."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She stopped to rest means she paused another activity in order to rest. She stopped resting means the resting ended. In She decided to rest, to rest supplies what she decided to do."
+      }
+    ],
+    "prompt": "Explain the difference between He stopped to talk and He stopped talking.",
+    "answer": "He stopped another activity in order to talk in the first. He ceased talking in the second."
+  },
+  {
+    "id": "grammar_modals_obligation_negation",
+    "area": "grammar",
+    "level": "B1",
+    "order": 98,
+    "title": "Mustn't, don't have to and should",
+    "summary": "Keep prohibition, absence of necessity and advice separate.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Keep prohibition, absence of necessity and advice separate."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "You mustn't enter means entry is forbidden. You don't have to enter means entry is optional. You shouldn't enter gives advice against entering and need not imply a formal rule."
+      }
+    ],
+    "prompt": "Explain the rule: Visitors may use the lift but are forbidden to enter the staff corridor.",
+    "answer": "Visitors don't have to use the lift, and they mustn't enter the staff corridor."
+  },
+  {
+    "id": "grammar_articles_institutions",
+    "area": "grammar",
+    "level": "B1",
+    "order": 99,
+    "title": "Articles with institutions and places",
+    "summary": "Some familiar institutions have conventional article patterns",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Some familiar institutions have conventional article patterns. These can depend on whether you mean the usual institutional activity or a particular building."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "In British English, The children are at school refers to attending school. I left my coat at the school can refer to the building. Hospital usage differs across accents: in hospital is common in Britain; in the hospital is common in the United States."
+      }
+    ],
+    "prompt": "In British English, choose the form for pupils attending class: at school or at the school.",
+    "answer": "At school is the usual choice when the point is attendance."
+  },
+  {
+    "id": "grammar_finite_nonfinite",
+    "area": "grammar",
+    "level": "B1",
+    "order": 100,
+    "title": "Finite and non-finite verb forms",
+    "summary": "A finite verb anchors a clause in tense or functions as its modal operator",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A finite verb anchors a clause in tense or functions as its modal operator. Infinitives and participles do not independently mark finite tense."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "In Maya has been working, has is finite; been and working are non-finite. In Maya hopes to leave, hopes is finite; to leave is an infinitival complement."
+      }
+    ],
+    "prompt": "Identify the finite verb in They might have missed the train.",
+    "answer": "Might is the finite modal operator; have and missed are non-finite."
+  },
+  {
+    "id": "grammar_stative_dynamic",
+    "area": "grammar",
+    "level": "B2",
+    "order": 101,
+    "title": "Stative and dynamic readings of verbs",
+    "summary": "The same verb can describe a state or a temporary activity",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "The same verb can describe a state or a temporary activity. The progressive often favours the activity reading."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I think you're right expresses an opinion. I'm thinking about your proposal describes an ongoing activity. I have a car expresses possession; I'm having lunch describes an event."
+      }
+    ],
+    "prompt": "Choose the natural forms: I ___ this soup tastes good; I ___ it to check the seasoning. Use think and taste.",
+    "answer": "I think this soup tastes good; I'm tasting it to check the seasoning."
+  },
+  {
+    "id": "grammar_negative_adverbials",
+    "area": "grammar",
+    "level": "B2",
+    "order": 102,
+    "title": "Negative adverbials and alternatives",
+    "summary": "Distinguish complete absence, infrequency and very small degree.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Distinguish complete absence, infrequency and very small degree."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Never means at no time. Rarely means infrequently. Hardly ever means almost never. Hardly could appear before a verb, but I could hardly hear means I could hear very little, not that hearing was infrequent."
+      }
+    ],
+    "prompt": "Use hardly to describe very low audibility during a loud call.",
+    "answer": "I could hardly hear you over the noise."
+  },
+  {
+    "id": "grammar_coordination_correlatives",
+    "area": "grammar",
+    "level": "B2",
+    "order": 103,
+    "title": "Either…or, neither…nor and not only…but also",
+    "summary": "Place both parts of a paired construction beside the constituents they coordinate.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Place both parts of a paired construction beside the constituents they coordinate."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She will either send a report or call us coordinates verb phrases. The plan needs not only more staff but also more time coordinates noun phrases. Keep forms parallel and name both alternatives clearly."
+      }
+    ],
+    "prompt": "Rewrite We either need to hire two people or a longer deadline using parallel noun phrases.",
+    "answer": "We need either two additional staff members or a longer deadline."
+  },
+  {
+    "id": "grammar_raising_control",
+    "area": "grammar",
+    "level": "C1",
+    "order": 104,
+    "title": "Raising and control with infinitival clauses",
+    "summary": "In raising constructions, the surface subject can be understood as belonging to the lower predicate",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "In raising constructions, the surface subject can be understood as belonging to the lower predicate. A control verb gives its subject or object a role in the main clause and determines the understood infinitival subject."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Maya seems to be waiting does not describe an action Maya performs called seeming. Maya decided to wait attributes a decision to Maya. There seems to be a delay is possible with dummy there; There decided to be a delay is not."
+      }
+    ],
+    "prompt": "Who leaves in Maya persuaded Leo to leave? Who leaves in Maya promised Leo to leave?",
+    "answer": "Leo leaves in the persuasion sentence. Maya leaves in the promise sentence."
+  },
+  {
+    "id": "grammar_tough_construction",
+    "area": "grammar",
+    "level": "C1",
+    "order": 105,
+    "title": "Adjectives such as easy, hard and impossible",
+    "summary": "Some adjective constructions make the object of the infinitive the subject of the main clause.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Some adjective constructions make the object of the infinitive the subject of the main clause."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "This book is easy to read means it is easy for someone to read this book. It differs from Maya is eager to read, where Maya is the reader. Do not repeat an object that the construction already supplies."
+      }
+    ],
+    "prompt": "Correct The instructions are easy to follow them.",
+    "answer": "The instructions are easy to follow."
+  },
+  {
+    "id": "grammar_passive_get_be",
+    "area": "grammar",
+    "level": "C1",
+    "order": 106,
+    "title": "Get-passives and be-passives",
+    "summary": "Use the be-passive as the general passive construction",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use the be-passive as the general passive construction. Get-passives favour events, especially in less formal contexts, and can emphasize what happens to the subject."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The window was broken can describe an event or an existing state. The window got broken usually presents an event. The rules are known is natural for a state; The rules get known suggests a process of becoming known."
+      }
+    ],
+    "prompt": "Rewrite The file became damaged during transfer using a get-passive.",
+    "answer": "The file got damaged during transfer."
+  },
+  {
+    "id": "grammar_information_structure",
+    "area": "grammar",
+    "level": "C2",
+    "order": 107,
+    "title": "Given information and end focus",
+    "summary": "English often places recoverable material early and new, heavier or contrastive material later",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "English often places recoverable material early and new, heavier or contrastive material later. Context can justify a different order."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Question: Who found the missing keys? The missing keys were found by Sara makes the new answer come last. Question: What did Sara find? Sara found the missing keys keeps the new object last."
+      }
+    ],
+    "prompt": "Choose a natural response to Where was the evidence found? Include the lab as the new information.",
+    "answer": "The evidence was found in the lab."
+  },
+  {
+    "id": "grammar_as_if_modal_remoteness",
+    "area": "grammar",
+    "level": "C2",
+    "order": 108,
+    "title": "As if, as though and modal remoteness",
+    "summary": "A past form after as if may signal distance from reality rather than past time",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A past form after as if may signal distance from reality rather than past time. A present form can leave a possibility open."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She looks as if she knows the answer presents that as possible. She talks as if she knew everything often suggests the speaker doubts it. He looked as if he had seen a ghost places the apparent seeing before the past observation."
+      }
+    ],
+    "prompt": "Explain the current-time reading of He acts as if he owned the place.",
+    "answer": "Owned marks the comparison as remote from reality; the sentence can be about his present behaviour."
   }
 ]
