@@ -358,5 +358,125 @@
     ],
     "prompt": "Grant that a plan is inexpensive while arguing that cost does not settle its merits.",
     "answer": "Even granting that the plan is inexpensive, the long-term maintenance burden still needs to be assessed."
+  },
+  {
+    "id": "phrases_polite_shop_requests",
+    "area": "phrases",
+    "level": "A1",
+    "order": 19,
+    "title": "Polite requests in a shop",
+    "summary": "Use short expressions to ask for something or to decline an offer.",
+    "sections": [
+      {
+        "heading": "Usage",
+        "text": "Can I have â€¦, please? is a natural way to order. Do you have â€¦? asks whether an item is available. No, thanks politely declines an offer. At a counter, For here, please and To take away, please answer where you want to eat."
+      },
+      {
+        "heading": "In context",
+        "text": "Customer: Can I have a cheese sandwich, please?\nServer: For here or to take away?\nCustomer: For here, please.\nServer: Would you like anything to drink?\nCustomer: No, thanks."
+      }
+    ],
+    "prompt": "How would you politely ask whether the shop has oat milk?",
+    "answer": "Do you have oat milk?"
+  },
+  {
+    "id": "phrases_inseparable_phrasal_verbs",
+    "area": "phrases",
+    "level": "A2",
+    "order": 20,
+    "title": "Phrasal verbs with fixed object position",
+    "summary": "Distinguish fixed-position phrasal verbs from separable ones.",
+    "sections": [
+      {
+        "heading": "Usage",
+        "text": "With look for, run into and get over, put the object after the particle or preposition, even when that object is a pronoun. With separable put away, a pronoun goes in the middle. Learn each pattern with an example."
+      },
+      {
+        "heading": "In context",
+        "text": "I looked for my keys. I looked for them.\nI ran into Maya. I ran into her.\nHe got over the cold. He got over it.\nPut the books away. Put them away."
+      }
+    ],
+    "prompt": "Replace my headphones with them in Iâ€™m looking for my headphones.",
+    "answer": "Iâ€™m looking for them."
+  },
+  {
+    "id": "phrases_make_take_do_collocations",
+    "area": "phrases",
+    "level": "B1",
+    "order": 21,
+    "title": "Make, take and do in everyday collocations",
+    "summary": "Learn common verbâ€“noun pairs as complete units.",
+    "sections": [
+      {
+        "heading": "Usage",
+        "text": "Use make with a decision, an effort and a mistake. Use take with a break, a seat and responsibility for something. Use do with research, the dishes and someone a favour. Keep the usual article or preposition when learning the chunk."
+      },
+      {
+        "heading": "In context",
+        "text": "Letâ€™s take a break before we make a decision.\nCould you do me a favour and take the dishes downstairs?\nI did some research before I made an offer."
+      }
+    ],
+    "prompt": "Complete the sentence with two different verbs: We need to ___ some research before we ___ a decision.",
+    "answer": "Do some research and make a decision."
+  },
+  {
+    "id": "phrases_figurative_progress",
+    "area": "phrases",
+    "level": "B2",
+    "order": 22,
+    "title": "Idioms for progress and setbacks",
+    "summary": "Recognise figurative language in project discussions and choose a plain alternative.",
+    "sections": [
+      {
+        "heading": "Usage",
+        "text": "Get the ball rolling means start a process. Hit a snag means encounter an unexpected difficulty. Be back to square one means restart because earlier progress no longer helps. Be on track means be progressing towards the intended result or schedule."
+      },
+      {
+        "heading": "In context",
+        "text": "We got the ball rolling on Tuesday but hit a snag when the venue cancelled. We kept the speakers, so weâ€™re still on track for May rather than back to square one."
+      }
+    ],
+    "prompt": "A supplier is late, but the delivery deadline can still be met. Which two idioms describe the difficulty and overall situation?",
+    "answer": "We hit a snag, but weâ€™re still on track."
+  },
+  {
+    "id": "phrases_research_collocations",
+    "area": "phrases",
+    "level": "C1",
+    "order": 23,
+    "title": "Collocations for assessing research evidence",
+    "summary": "Choose verbs that reflect what evidence actually does.",
+    "sections": [
+      {
+        "heading": "Usage",
+        "text": "Evidence may support a claim, corroborate an account, cast doubt on a conclusion, or rule out an explanation. Corroborate implies an independent contribution that strengthens existing evidence. Rule out is stronger than cast doubt on and needs a basis for exclusion."
+      },
+      {
+        "heading": "In context",
+        "text": "The second interview corroborated her account of the meeting. The time stamps cast doubt on the proposed timeline, but they did not rule out a delay in uploading the files."
+      }
+    ],
+    "prompt": "A second, independent device produced readings consistent with the first. Write a sentence describing what the second set does.",
+    "answer": "The second set of readings corroborates the first."
+  },
+  {
+    "id": "phrases_fixed_expressions_legal_register",
+    "area": "phrases",
+    "level": "C2",
+    "order": 24,
+    "title": "Fixed expressions in formal rules and agreements",
+    "summary": "Interpret formulaic expressions that set scope, exceptions and reservations.",
+    "sections": [
+      {
+        "heading": "Usage",
+        "text": "Subject to means the statement depends on another condition or provision. Notwithstanding means despite another provision. For the avoidance of doubt introduces a clarification. Without prejudice to signals that another right or position is preserved, with its effect depending on context."
+      },
+      {
+        "heading": "In context",
+        "text": "Subject to written approval, the archive may lend selected items. Notwithstanding this permission, items listed in Schedule B may not leave the building. For the avoidance of doubt, on-site access remains available."
+      }
+    ],
+    "prompt": "Can approval alone permit the loan of a Schedule B item in this passage? Which expression tells you?",
+    "answer": "No. Notwithstanding introduces a restriction that applies despite the general permission."
   }
 ]
