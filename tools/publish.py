@@ -180,11 +180,13 @@ LEARNING_AREAS = {
     "grammar", "phrases", "sentences", "pronunciation",
     "reading", "listening", "writing", "speaking",
 }
+LEARNING_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 
 
 def read_learning_lessons():
     lessons = []
     seen = set()
+    coverage = {area: set() for area in LEARNING_AREAS}
     required = {"id", "area", "level", "order", "title", "summary", "sections", "prompt", "answer"}
     for path in sorted((CONTENT / "learning").glob("*.json")):
         records = read(path)
@@ -199,7 +201,7 @@ def read_learning_lessons():
             seen.add(lesson_id)
             if lesson["area"] not in LEARNING_AREAS or lesson["area"] != path.stem:
                 raise ValueError(f"{lesson_id}: wrong lesson area")
-            if lesson["level"] not in ("A1", "A2", "B1", "B2", "C1", "C2"):
+            if lesson["level"] not in LEARNING_LEVELS:
                 raise ValueError(f"{lesson_id}: invalid CEFR level")
             if type(lesson["order"]) is not int or lesson["order"] < 1:
                 raise ValueError(f"{lesson_id}: invalid display order")
@@ -220,8 +222,11 @@ def read_learning_lessons():
                 if not isinstance(transcript, str) or not transcript.strip():
                     raise ValueError(f"{lesson_id}: missing transcript")
             lessons.append(lesson)
-    if {lesson["area"] for lesson in lessons} != LEARNING_AREAS:
-        raise ValueError("The learning library must include all eight areas")
+            coverage[lesson["area"]].add(lesson["level"])
+    for area, levels in sorted(coverage.items()):
+        missing = [level for level in LEARNING_LEVELS if level not in levels]
+        if missing:
+            raise ValueError(f"{area}: missing lessons for {', '.join(missing)}")
     return lessons
 
 
