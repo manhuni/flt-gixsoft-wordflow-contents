@@ -358,5 +358,125 @@
     ],
     "prompt": "Rewrite We reviewed the contracts with the lawyers that were signed last week so it clearly modifies contracts.",
     "answer": "With the lawyers, we reviewed the contracts that were signed last week."
+  },
+  {
+    "id": "sentences_available_objects",
+    "area": "sentences",
+    "level": "A1",
+    "order": 19,
+    "title": "Say what is available",
+    "summary": "Use there is and there are to introduce items.",
+    "sections": [
+      {
+        "heading": "Pattern",
+        "text": "Use There is + a singular noun or an uncountable noun. Use There are + a plural noun. For questions, move is or are before there."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "There is a kettle in the kitchen. There is some tea next to it. There are two cups on the shelf. Are there any spoons?"
+      }
+    ],
+    "prompt": "Ask whether the room has two chairs.",
+    "answer": "Are there two chairs in the room?"
+  },
+  {
+    "id": "sentences_alternative_suggestions",
+    "area": "sentences",
+    "level": "A2",
+    "order": 20,
+    "title": "Offer options and make a suggestion",
+    "summary": "Use everyday patterns for proposing and comparing options.",
+    "sections": [
+      {
+        "heading": "Pattern",
+        "text": "How about takes a noun or an -ing form. We could takes the plain verb. Would you rather takes a plain verb and can put two alternatives on either side of or."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "How about taking the bus? We could walk if the weather improves. Would you rather leave now or wait ten minutes?"
+      }
+    ],
+    "prompt": "Suggest meeting on Saturday with How about, then offer Sunday as another option.",
+    "answer": "How about meeting on Saturday? We could meet on Sunday instead."
+  },
+  {
+    "id": "sentences_report_requests",
+    "area": "sentences",
+    "level": "B1",
+    "order": 21,
+    "title": "Report advice, instructions and requests",
+    "summary": "Choose sentence patterns that preserve who should act.",
+    "sections": [
+      {
+        "heading": "Pattern",
+        "text": "Tell, ask and advise can take a person and a to-infinitive. Use not to before the verb for a negative instruction. Say usually introduces the reported words or a clause, as in She said that the door should stay closed."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "â€˜Please bring your ID,â€™ the clerk said. â†’ The clerk asked us to bring our ID.\nâ€˜Donâ€™t open that door,â€™ the guard said. â†’ The guard told us not to open that door."
+      }
+    ],
+    "prompt": "Report the trainer's advice to two new colleagues: â€˜You should save a backup before editing.â€™",
+    "answer": "The trainer advised the two new colleagues to save a backup before editing."
+  },
+  {
+    "id": "sentences_hedged_complaints",
+    "area": "sentences",
+    "level": "B2",
+    "order": 22,
+    "title": "Raise a concern and request a remedy",
+    "summary": "Separate an observation, its impact and the requested action.",
+    "sections": [
+      {
+        "heading": "Pattern",
+        "text": "Start with a verifiable event. Use This means that â€¦ to give its impact, or Iâ€™m concerned that â€¦ to flag a possible impact. Use Would it be possible to â€¦? to request a specific action when appropriate."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "The invoice includes two charges for delivery. Iâ€™m concerned that the second charge may be a duplicate. Would it be possible to check the order and send a corrected invoice if necessary?"
+      }
+    ],
+    "prompt": "Write a short message about a booking confirmation that lists the wrong date. Request a correction.",
+    "answer": "The confirmation lists 12 May, but I booked for 21 May. Iâ€™m concerned that the room may be held for the wrong night. Could you check the booking and send an updated confirmation?"
+  },
+  {
+    "id": "sentences_emphatic_inversion",
+    "area": "sentences",
+    "level": "C1",
+    "order": 23,
+    "title": "Emphasise a condition with inversion",
+    "summary": "Front a restrictive expression where emphasis suits the register.",
+    "sections": [
+      {
+        "heading": "Pattern",
+        "text": "After fronted only when, reverse the subject and auxiliary in the main clause. Keep normal order inside the when-clause. If the main clause has no auxiliary, use do, does or did and the plain form of the main verb."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "The team released the figures only after the audit ended. â†’ Only after the audit ended did the team release the figures.\nWe will redraw the boundary only when the new measurements are available. â†’ Only when the new measurements are available will we redraw the boundary."
+      }
+    ],
+    "prompt": "Rewrite starting with Only after: The registrar approved the change only after both parties signed.",
+    "answer": "Only after both parties signed did the registrar approve the change."
+  },
+  {
+    "id": "sentences_attribution_scope",
+    "area": "sentences",
+    "level": "C2",
+    "order": 24,
+    "title": "Make the source and scope of a claim explicit",
+    "summary": "Distinguish reported findings, author interpretation and present inference.",
+    "sections": [
+      {
+        "heading": "Pattern",
+        "text": "An attribution at the start of a sentence normally frames the proposition that follows. If the next proposition belongs to you or another source, mark the shift or start a new sentence. Use may account for to express a plausible mechanism while preserving uncertainty."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "Unclear: According to the team, use declined and rising costs explain the decline.\nClear: The team reported that use declined. An independent review suggested that rising costs may account for part of the decline."
+      }
+    ],
+    "prompt": "A city report documents fewer bus journeys. A separate survey suggests longer waiting times may be one reason. Write two sentences without implying that causation was proved.",
+    "answer": "The city report documents a decline in bus journeys. A separate survey suggests that longer waiting times may have contributed to it."
   }
 ]
