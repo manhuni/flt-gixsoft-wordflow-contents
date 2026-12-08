@@ -2318,5 +2318,165 @@
     ],
     "prompt": "Rewrite Investigators presumed that the damage had occurred overnight with damage before a perfect infinitive.",
     "answer": "Investigators presumed the damage to have occurred overnight."
+  },
+  {
+    "id": "grammar_possessive_determiners",
+    "area": "grammar",
+    "level": "A1",
+    "title": "My, your, his, her and their",
+    "summary": "Use a possessive determiner before a noun and a possessive pronoun in place of the whole noun phrase.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Choose my, your, his, her, its, our or their according to the owner. The noun can be singular or plural. Use mine, yours, his, hers, ours or theirs to stand alone."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "This is her ticket. This ticket is hers. Those are their seats. Those seats are theirs."
+      }
+    ],
+    "prompt": "Rewrite These are our bags without repeating bags.",
+    "answer": "These bags are ours. These are ours also works when the bags are already clear.",
+    "order": 117
+  },
+  {
+    "id": "grammar_other_another",
+    "area": "grammar",
+    "level": "A2",
+    "title": "Other, another, the other and others",
+    "summary": "Choose forms by countability and whether the remaining set is known.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Another normally takes a singular count noun when it means one more or a different one. Other can modify plural or uncountable nouns. The other points to a definite remaining item or group. Others stands alone."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "Could I have another seat? Are there other seats? One seat is taken; the other is free. Some visitors stayed; others left."
+      }
+    ],
+    "prompt": "You have two keys. One opens the office. Complete: ___ key opens the store room.",
+    "answer": "The other key opens the store room.",
+    "order": 118
+  },
+  {
+    "id": "grammar_preposition_objects",
+    "area": "grammar",
+    "level": "A2",
+    "title": "Pronouns and -ing forms after prepositions",
+    "summary": "Choose object pronouns and gerunds in prepositional phrases.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "After an ordinary preposition, use an object pronoun such as me, her or them. If the complement describes an activity, use an -ing form. Remember that to can be a preposition in expressions such as look forward to."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "This message is for him. Thanks for helping. We look forward to meeting you."
+      }
+    ],
+    "prompt": "Complete: I'm looking forward to ___ (visit) the new library.",
+    "answer": "I'm looking forward to visiting the new library.",
+    "order": 119
+  },
+  {
+    "id": "grammar_future_time_clauses",
+    "area": "grammar",
+    "level": "B1",
+    "title": "Future meaning in when and until clauses",
+    "summary": "Choose a present form in a future time clause.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "In a time clause introduced by when, before, after, as soon as or until, a present form often refers to the future. A separate embedded question introduced by when can use will."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "I'll call when I arrive. Wait until the shop opens. I don't know when the shop will open."
+      }
+    ],
+    "prompt": "Combine I'll send the report and the manager will approve it using after.",
+    "answer": "I'll send the report after the manager approves it. After the manager has approved it is also possible.",
+    "order": 120
+  },
+  {
+    "id": "grammar_non_finite_perception",
+    "area": "grammar",
+    "level": "B2",
+    "title": "Perception verbs with bare infinitives and -ing",
+    "summary": "Distinguish observing a complete event from observing an event in progress.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Hear, see, notice and watch can take an object followed by a bare infinitive or an -ing form. With the bare infinitive, the event is often presented as a whole. With -ing, the focus is commonly on the activity as it unfolds."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "I saw Priya cross the road. I saw Priya crossing the road. In the be-passive, the bare infinitive normally becomes a to-infinitive: Priya was seen to cross the road."
+      }
+    ],
+    "prompt": "You looked up briefly and saw a cyclist halfway across the bridge. Which form best describes the part you observed?",
+    "answer": "I saw a cyclist crossing the bridge.",
+    "order": 121
+  },
+  {
+    "id": "grammar_exclamative_inversion_boundaries",
+    "area": "grammar",
+    "level": "C1",
+    "title": "Recognise where inversion belongs",
+    "summary": "Distinguish inversion after a restrictive fronted adjunct from ordinary order after a restrictive subject.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "If an initial only phrase modifies the clause as an adjunct, subject–auxiliary inversion can follow. If only modifies the subject, keep ordinary order. In Only when …, keep normal order within the when clause."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "Only after lunch did the team sign. Only the team signed. Only when the auditors left did we lock the office."
+      }
+    ],
+    "prompt": "Complete both: Only Mina ___ the figures. Only after lunch ___ Mina check the figures.",
+    "answer": "Only Mina checked the figures. Only after lunch did Mina check the figures.",
+    "order": 122
+  },
+  {
+    "id": "grammar_absolute_clauses",
+    "area": "grammar",
+    "level": "C1",
+    "title": "Absolute clauses with their own subject",
+    "summary": "Use supplementary clauses such as Weather permitting without creating a dangling modifier.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "An absolute clause has its own explicit subject and is often compressed. Its relation to the main clause may be a condition, reason or accompanying circumstance. Add a conjunction in a full clause when the intended relation could be unclear."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "Weather permitting, we will meet outside. The first draft complete, the team began checking its sources. With all the exits locked, we used the main entrance."
+      }
+    ],
+    "prompt": "Rewrite If time permits, we will take questions as an absolute construction.",
+    "answer": "Time permitting, we will take questions.",
+    "order": 123
+  },
+  {
+    "id": "grammar_anaphora_binding",
+    "area": "grammar",
+    "level": "C2",
+    "title": "Reference and binding in a complex sentence",
+    "summary": "Identify where a reflexive can refer and how a personal pronoun changes the reading.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A reflexive commonly refers to another phrase in its local clause. A personal pronoun often refers outside that local relationship. Emphatic reflexives and certain picture-noun contexts behave differently, so test the structure in the whole sentence."
+      },
+      {
+        "heading": "Worked examples",
+        "text": "Maya said Alex blamed himself usually means Alex blamed Alex. Maya said Alex blamed her may mean he blamed Maya or another contextually known person. In Maya herself replied, herself adds emphasis."
+      }
+    ],
+    "prompt": "In Priya said Dan photographed himself, who was photographed? Make Priya the person photographed.",
+    "answer": "Dan was photographed. To make Priya the target, say Priya said Dan photographed her, and supply context if her is ambiguous.",
+    "order": 124
   }
 ]
