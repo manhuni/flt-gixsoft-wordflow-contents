@@ -544,5 +544,131 @@
     "transcript": "I can come on Tuesday. Can you come on Tuesday? Yes, I can. I can come on Tuesday, but I can't stay late.",
     "prompt": "Which pronunciation is more likely for can at the end of Yes, I can?",
     "answer": "Strong /kæn/, because can carries the information in the short reply."
+  },
+  {
+    "id": "pronunciation_initial_h",
+    "area": "pronunciation",
+    "level": "A1",
+    "order": 27,
+    "title": "Hear initial /h/",
+    "summary": "Which word begins with /h/: eat or heat?",
+    "sections": [
+      {
+        "heading": "How to practise",
+        "text": "Place a light breath before the vowel in heat /hiːt/. Start directly with the vowel in eat /iːt/. Say each pair slowly and then naturally."
+      },
+      {
+        "heading": "Practice aloud",
+        "text": "Heat. Eat. Turn up the heat. Let's eat."
+      }
+    ],
+    "prompt": "Which word begins with /h/: eat or heat?",
+    "answer": "Heat.",
+    "transcript": "Heat. Eat. Turn up the heat. Let's eat."
+  },
+  {
+    "id": "pronunciation_noun_verb_stress",
+    "area": "pronunciation",
+    "level": "A2",
+    "order": 28,
+    "title": "Stress in record and present",
+    "summary": "Where is the stress in Please record my answer and Keep a record?",
+    "sections": [
+      {
+        "heading": "How to practise",
+        "text": "In these pairs the noun stresses the first syllable and the verb stresses the second. Contrast a REcord /ˈrekɔːd/ with to reCORD /rɪˈkɔːd/ (standard southern British English)."
+      },
+      {
+        "heading": "Practice aloud",
+        "text": "Please record my answer. Keep a record."
+      }
+    ],
+    "prompt": "Where is the stress in Please record my answer and Keep a record?",
+    "answer": "Second syllable in the verb, first in the noun.",
+    "transcript": "Please record my answer. Keep a record."
+  },
+  {
+    "id": "pronunciation_echo_question_pitch",
+    "area": "pronunciation",
+    "level": "B1",
+    "order": 29,
+    "title": "Use echo questions to check a detail",
+    "summary": "Someone says the bus leaves from Gate Eight. Ask an echo question checking the number.",
+    "sections": [
+      {
+        "heading": "How to practise",
+        "text": "Repeat the detail you want checked and try a rise on its stressed syllable. To FRIday? checks the day. It MOVED? checks the change."
+      },
+      {
+        "heading": "Practice aloud",
+        "text": "The bus leaves from gate eight. Gate eight?"
+      }
+    ],
+    "prompt": "Someone says the bus leaves from Gate Eight. Ask an echo question checking the number.",
+    "answer": "Gate EIGHT? Put the pitch rise on eight.",
+    "transcript": "The bus leaves from gate eight. Gate eight?"
+  },
+  {
+    "id": "pronunciation_tag_pitch",
+    "area": "pronunciation",
+    "level": "B2",
+    "order": 30,
+    "title": "Compare rising and falling question tags",
+    "summary": "You are unsure whether last entry is at six. How could you say Last entry is at six, isn't it?",
+    "sections": [
+      {
+        "heading": "How to practise",
+        "text": "A rising tag can signal uncertainty and invite an answer. A falling tag can show that the speaker expects agreement. Try both on The room is open, isn't it?"
+      },
+      {
+        "heading": "Practice aloud",
+        "text": "Last entry is at six, isn't it?"
+      }
+    ],
+    "prompt": "You are unsure whether last entry is at six. How could you say Last entry is at six, isn't it?",
+    "answer": "Try a rising tag to ask the listener to confirm.",
+    "transcript": "Last entry is at six, isn't it?"
+  },
+  {
+    "id": "pronunciation_aside_pitch",
+    "area": "pronunciation",
+    "level": "C1",
+    "order": 31,
+    "title": "Set off an aside in speech",
+    "summary": "Where is the aside in The papers, according to the archivist, arrived on Friday?",
+    "sections": [
+      {
+        "heading": "How to practise",
+        "text": "Say the main clause on its own. Insert the aside at a slightly lower pitch or with short pauses. Return to the main pitch range as the main clause resumes."
+      },
+      {
+        "heading": "Practice aloud",
+        "text": "The papers, according to the archivist, arrived on Friday."
+      }
+    ],
+    "prompt": "Where is the aside in The papers, according to the archivist, arrived on Friday?",
+    "answer": "According to the archivist. The papers arrived on Friday contains the main message.",
+    "transcript": "The papers, according to the archivist, arrived on Friday."
+  },
+  {
+    "id": "pronunciation_quoting_pitch",
+    "area": "pronunciation",
+    "level": "C2",
+    "order": 32,
+    "title": "Distinguish a quotation from your own assessment",
+    "summary": "Report that a sponsor called a result decisive and state your own reservation without relying on irony.",
+    "sections": [
+      {
+        "heading": "How to practise",
+        "text": "A pause and a pitch reset can separate quoted language from your response. Give explicit attribution where it matters who called the result decisive."
+      },
+      {
+        "heading": "Practice aloud",
+        "text": "The sponsor called the result decisive. The evidence I've seen supports a more limited conclusion."
+      }
+    ],
+    "prompt": "Report that a sponsor called a result decisive and state your own reservation without relying on irony.",
+    "answer": "The sponsor called the result decisive. The evidence I've seen supports a more limited conclusion. Pause and reset your pitch after decisive.",
+    "transcript": "The sponsor called the result decisive. The evidence I've seen supports a more limited conclusion."
   }
 ]
