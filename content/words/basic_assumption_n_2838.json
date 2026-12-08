@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_basic_assumption_n_2838",
+  "text": "basic assumption",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_38_agriculture_resources"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_basic_assumption_n_2838_1",
+      "pos": "noun",
+      "definition": "an assumption that is basic to an argument",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_basic_assumption_n_2838_1",
+          "sentence": "The person discussed basic assumption in the assessment.",
+          "target": "basic assumption",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_basic_assumption_n_2838_2",
+          "sentence": "This example shows how basic assumption is used in context.",
+          "target": "basic assumption",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

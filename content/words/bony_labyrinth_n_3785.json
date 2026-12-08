@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bony_labyrinth_n_3785",
+  "text": "bony labyrinth",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bony_labyrinth_n_3785_1",
+      "pos": "noun",
+      "definition": "cavity in the petrous part of the temporal bone that contains the membranous labyrinth",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bony_labyrinth_n_3785_1",
+          "sentence": "The person discussed bony labyrinth in the assessment.",
+          "target": "bony labyrinth",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bony_labyrinth_n_3785_2",
+          "sentence": "This example shows how bony labyrinth is used in context.",
+          "target": "bony labyrinth",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

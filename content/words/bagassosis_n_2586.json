@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bagassosis_n_2586",
+  "text": "bagassosis",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bagassosis_n_2586_1",
+      "pos": "noun",
+      "definition": "alveolitis caused by inhaling bagasse (sugarcane dust)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bagassosis_n_2586_1",
+          "sentence": "The person discussed bagassosis in the assessment.",
+          "target": "bagassosis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bagassosis_n_2586_2",
+          "sentence": "This example shows how bagassosis is used in context.",
+          "target": "bagassosis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

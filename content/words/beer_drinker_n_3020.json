@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_beer_drinker_n_3020",
+  "text": "beer drinker",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_beer_drinker_n_3020_1",
+      "pos": "noun",
+      "definition": "someone whose favorite drink is beer or ale",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_beer_drinker_n_3020_1",
+          "sentence": "The person discussed beer drinker in the assessment.",
+          "target": "beer drinker",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_beer_drinker_n_3020_2",
+          "sentence": "This example shows how beer drinker is used in context.",
+          "target": "beer drinker",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

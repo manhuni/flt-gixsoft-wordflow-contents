@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_bandwagon_n_2693",
+  "text": "bandwagon",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bandwagon_n_2693_1",
+      "pos": "noun",
+      "definition": "a popular trend that attracts growing support",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bandwagon_n_2693_1",
+          "sentence": "when they saw how things were going everybody jumped on the bandwagon",
+          "target": "bandwagon",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

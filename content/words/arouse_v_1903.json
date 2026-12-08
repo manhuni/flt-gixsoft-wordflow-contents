@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_arouse_v_1903",
+  "text": "arouse",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_arouse_v_1903_1",
+      "pos": "verb",
+      "definition": "call forth (emotions, feelings, and responses)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_arouse_v_1903_1",
+          "sentence": "arouse pity",
+          "target": "arouse",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_arouse_v_1903_2",
+          "sentence": "raise a smile",
+          "target": "raise",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

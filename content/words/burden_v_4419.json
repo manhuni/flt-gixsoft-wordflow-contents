@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_burden_v_4419",
+  "text": "burden",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_burden_v_4419_1",
+      "pos": "verb",
+      "definition": "weight down with a load",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_burden_v_4419_1",
+          "sentence": "The person discussed burden in the assessment.",
+          "target": "burden",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_burden_v_4419_2",
+          "sentence": "This example shows how burden is used in context.",
+          "target": "burden",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bonding_n_3760",
+  "text": "bonding",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_40_geography_world_cultures"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bonding_n_3760_1",
+      "pos": "noun",
+      "definition": "(dentistry) a technique for repairing a tooth; resinous material is applied to the surface of the tooth where it adheres to the tooth's enamel",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bonding_n_3760_1",
+          "sentence": "The person discussed bonding in the assessment.",
+          "target": "bonding",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bonding_n_3760_2",
+          "sentence": "This example shows how bonding is used in context.",
+          "target": "bonding",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

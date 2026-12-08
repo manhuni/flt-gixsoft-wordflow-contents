@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_busman_n_4503",
+  "text": "busman",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_busman_n_4503_1",
+      "pos": "noun",
+      "definition": "someone who drives a bus",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_busman_n_4503_1",
+          "sentence": "The person discussed busman in the assessment.",
+          "target": "busman",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_busman_n_4503_2",
+          "sentence": "This example shows how busman is used in context.",
+          "target": "busman",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

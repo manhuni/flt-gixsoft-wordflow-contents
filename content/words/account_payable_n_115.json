@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_account_payable_n_115",
+  "text": "account payable",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_account_payable_n_115_1",
+      "pos": "noun",
+      "definition": "a liability account showing how much is owed for goods and services purchased on credit",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_account_payable_n_115_1",
+          "sentence": "the problem was to match receivables and payables in the same currency",
+          "target": "the",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_alzheimer_s_disease_n_1043",
+  "text": "Alzheimer's disease",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_alzheimer_s_disease_n_1043_1",
+      "pos": "noun",
+      "definition": "a progressive form of presenile dementia that is similar to senile dementia except that it usually starts in the 40s or 50s; first symptoms are impaired memory which is followed by impaired thought and speech and finally complete helplessness",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_alzheimer_s_disease_n_1043_1",
+          "sentence": "The person discussed Alzheimer's disease in the assessment.",
+          "target": "Alzheimer's disease",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_alzheimer_s_disease_n_1043_2",
+          "sentence": "This example shows how Alzheimer's disease is used in context.",
+          "target": "Alzheimer's disease",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

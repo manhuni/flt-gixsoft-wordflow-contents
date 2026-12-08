@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_cabin_v_4572",
+  "text": "cabin",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_cabin_v_4572_1",
+      "pos": "verb",
+      "definition": "confine to a small space, such as a cabin",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_cabin_v_4572_1",
+          "sentence": "The person discussed cabin in the assessment.",
+          "target": "cabin",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_cabin_v_4572_2",
+          "sentence": "This example shows how cabin is used in context.",
+          "target": "cabin",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

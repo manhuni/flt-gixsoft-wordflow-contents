@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_agglutinate_v_686",
+  "text": "agglutinate",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_agglutinate_v_686_1",
+      "pos": "verb",
+      "definition": "clump together; as of bacteria, red blood cells, etc.",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_agglutinate_v_686_1",
+          "sentence": "The person discussed agglutinate in the assessment.",
+          "target": "agglutinate",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_agglutinate_v_686_2",
+          "sentence": "This example shows how agglutinate is used in context.",
+          "target": "agglutinate",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

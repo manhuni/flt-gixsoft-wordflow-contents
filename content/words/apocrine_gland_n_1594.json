@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_apocrine_gland_n_1594",
+  "text": "apocrine gland",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_apocrine_gland_n_1594_1",
+      "pos": "noun",
+      "definition": "a large sweat gland that produces both a fluid and an apocrine secretion; in human beings located in hairy regions of the body",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_apocrine_gland_n_1594_1",
+          "sentence": "The person discussed apocrine gland in the assessment.",
+          "target": "apocrine gland",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_apocrine_gland_n_1594_2",
+          "sentence": "This example shows how apocrine gland is used in context.",
+          "target": "apocrine gland",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bring_out_v_4136",
+  "text": "bring out",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bring_out_v_4136_1",
+      "pos": "verb",
+      "definition": "bring out of a specific state",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bring_out_v_4136_1",
+          "sentence": "The person discussed bring out in the assessment.",
+          "target": "bring out",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bring_out_v_4136_2",
+          "sentence": "This example shows how bring out is used in context.",
+          "target": "bring out",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

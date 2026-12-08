@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_achlorhydria_n_297",
+  "text": "achlorhydria",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_achlorhydria_n_297_1",
+      "pos": "noun",
+      "definition": "an abnormal deficiency or absence of free hydrochloric acid in the gastric juice; often associated with severe anemias and cancer of the stomach",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_achlorhydria_n_297_1",
+          "sentence": "The person discussed achlorhydria in the assessment.",
+          "target": "achlorhydria",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_achlorhydria_n_297_2",
+          "sentence": "This example shows how achlorhydria is used in context.",
+          "target": "achlorhydria",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

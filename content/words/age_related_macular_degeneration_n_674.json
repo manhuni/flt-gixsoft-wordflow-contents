@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_age_related_macular_degeneration_n_674",
+  "text": "age-related macular degeneration",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_age_related_macular_degeneration_n_674_1",
+      "pos": "noun",
+      "definition": "macular degeneration that is age-related",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_age_related_macular_degeneration_n_674_1",
+          "sentence": "The person discussed age-related macular degeneration in the assessment.",
+          "target": "age-related macular degeneration",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_age_related_macular_degeneration_n_674_2",
+          "sentence": "This example shows how age-related macular degeneration is used in context.",
+          "target": "age-related macular degeneration",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

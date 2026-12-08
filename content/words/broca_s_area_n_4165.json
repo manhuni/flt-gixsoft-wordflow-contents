@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_broca_s_area_n_4165",
+  "text": "Broca's area",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_broca_s_area_n_4165_1",
+      "pos": "noun",
+      "definition": "the motor speech center in the left hemisphere of the brain in most people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_broca_s_area_n_4165_1",
+          "sentence": "The person discussed Broca's area in the assessment.",
+          "target": "Broca's area",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_broca_s_area_n_4165_2",
+          "sentence": "This example shows how Broca's area is used in context.",
+          "target": "Broca's area",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

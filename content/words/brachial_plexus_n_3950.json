@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_brachial_plexus_n_3950",
+  "text": "brachial plexus",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_brachial_plexus_n_3950_1",
+      "pos": "noun",
+      "definition": "a network of nerves formed by cervical and thoracic spinal nerves and supplying the arm and parts of the shoulder",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_brachial_plexus_n_3950_1",
+          "sentence": "The person discussed brachial plexus in the assessment.",
+          "target": "brachial plexus",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_brachial_plexus_n_3950_2",
+          "sentence": "This example shows how brachial plexus is used in context.",
+          "target": "brachial plexus",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

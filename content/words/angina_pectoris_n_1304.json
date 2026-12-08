@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_angina_pectoris_n_1304",
+  "text": "angina pectoris",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_angina_pectoris_n_1304_1",
+      "pos": "noun",
+      "definition": "a heart condition marked by paroxysms of chest pain due to reduced oxygen to the heart",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_angina_pectoris_n_1304_1",
+          "sentence": "The person discussed angina pectoris in the assessment.",
+          "target": "angina pectoris",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_angina_pectoris_n_1304_2",
+          "sentence": "This example shows how angina pectoris is used in context.",
+          "target": "angina pectoris",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

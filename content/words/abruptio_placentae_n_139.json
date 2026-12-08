@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_abruptio_placentae_n_139",
+  "text": "abruptio placentae",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_abruptio_placentae_n_139_1",
+      "pos": "noun",
+      "definition": "a disorder of pregnancy in which the placenta prematurely separates from the wall of the uterus",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_abruptio_placentae_n_139_1",
+          "sentence": "The person discussed abruptio placentae in the assessment.",
+          "target": "abruptio placentae",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_abruptio_placentae_n_139_2",
+          "sentence": "This example shows how abruptio placentae is used in context.",
+          "target": "abruptio placentae",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

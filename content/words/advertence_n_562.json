@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_advertence_n_562",
+  "text": "advertence",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_advertence_n_562_1",
+      "pos": "noun",
+      "definition": "the process of being heedful",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_advertence_n_562_1",
+          "sentence": "The person discussed advertence in the assessment.",
+          "target": "advertence",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_advertence_n_562_2",
+          "sentence": "This example shows how advertence is used in context.",
+          "target": "advertence",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

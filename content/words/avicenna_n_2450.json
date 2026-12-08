@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_avicenna_n_2450",
+  "text": "Avicenna",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_avicenna_n_2450_1",
+      "pos": "noun",
+      "definition": "Arabian physician and influential Islamic philosopher; his interpretation of Aristotle influenced St. Thomas Aquinas; writings on medicine were important for almost 500 years (980-1037)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_avicenna_n_2450_1",
+          "sentence": "The person discussed Avicenna in the assessment.",
+          "target": "Avicenna",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_avicenna_n_2450_2",
+          "sentence": "This example shows how Avicenna is used in context.",
+          "target": "Avicenna",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

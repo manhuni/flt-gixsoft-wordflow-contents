@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_adverse_witness_n_558",
+  "text": "adverse witness",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_adverse_witness_n_558_1",
+      "pos": "noun",
+      "definition": "a witness whose relationship to the opposing party is such that his or her testimony may be prejudiced against the opposing party",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_adverse_witness_n_558_1",
+          "sentence": "a hostile witness can be asked leading questions and cross-examined",
+          "target": "a",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

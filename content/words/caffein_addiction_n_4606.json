@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_caffein_addiction_n_4606",
+  "text": "caffein addiction",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_caffein_addiction_n_4606_1",
+      "pos": "noun",
+      "definition": "an addiction to caffein",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_caffein_addiction_n_4606_1",
+          "sentence": "The person discussed caffein addiction in the assessment.",
+          "target": "caffein addiction",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_caffein_addiction_n_4606_2",
+          "sentence": "This example shows how caffein addiction is used in context.",
+          "target": "caffein addiction",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

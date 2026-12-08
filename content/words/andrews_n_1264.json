@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_andrews_n_1264",
+  "text": "Andrews",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_andrews_n_1264_1",
+      "pos": "noun",
+      "definition": "United States naturalist who contributed to paleontology and geology (1884-1960)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_andrews_n_1264_1",
+          "sentence": "The person discussed Andrews in the assessment.",
+          "target": "Andrews",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_andrews_n_1264_2",
+          "sentence": "This example shows how Andrews is used in context.",
+          "target": "Andrews",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

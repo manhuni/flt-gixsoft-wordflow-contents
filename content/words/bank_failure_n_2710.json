@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bank_failure_n_2710",
+  "text": "bank failure",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bank_failure_n_2710_1",
+      "pos": "noun",
+      "definition": "the inability of a bank to meet its credit obligations",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bank_failure_n_2710_1",
+          "sentence": "The person discussed bank failure in the assessment.",
+          "target": "bank failure",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bank_failure_n_2710_2",
+          "sentence": "This example shows how bank failure is used in context.",
+          "target": "bank failure",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

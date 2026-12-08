@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_balance_of_power_n_2618",
+  "text": "balance of power",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_balance_of_power_n_2618_1",
+      "pos": "noun",
+      "definition": "an equilibrium of power between nations",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_balance_of_power_n_2618_1",
+          "sentence": "The person discussed balance of power in the assessment.",
+          "target": "balance of power",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_balance_of_power_n_2618_2",
+          "sentence": "This example shows how balance of power is used in context.",
+          "target": "balance of power",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

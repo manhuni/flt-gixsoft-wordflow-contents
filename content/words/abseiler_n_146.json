@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_abseiler_n_146",
+  "text": "abseiler",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_abseiler_n_146_1",
+      "pos": "noun",
+      "definition": "a person who descends down a nearly vertical face by using a doubled rope that is wrapped around the body and attached to some high point",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_abseiler_n_146_1",
+          "sentence": "The person discussed abseiler in the assessment.",
+          "target": "abseiler",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_abseiler_n_146_2",
+          "sentence": "This example shows how abseiler is used in context.",
+          "target": "abseiler",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

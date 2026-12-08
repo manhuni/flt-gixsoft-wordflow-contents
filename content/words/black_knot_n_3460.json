@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_black_knot_n_3460",
+  "text": "black knot",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_black_knot_n_3460_1",
+      "pos": "noun",
+      "definition": "disease of plum and cherry trees characterized by black excrescences on the branches",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_black_knot_n_3460_1",
+          "sentence": "The person discussed black knot in the assessment.",
+          "target": "black knot",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_black_knot_n_3460_2",
+          "sentence": "This example shows how black knot is used in context.",
+          "target": "black knot",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_ancestor_n_1230",
+  "text": "ancestor",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_ancestor_n_1230_1",
+      "pos": "noun",
+      "definition": "someone from whom you are descended (but usually more remote than a grandparent)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_ancestor_n_1230_1",
+          "sentence": "The person discussed ancestor in the assessment.",
+          "target": "ancestor",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_ancestor_n_1230_2",
+          "sentence": "This example shows how ancestor is used in context.",
+          "target": "ancestor",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_black_rot_n_3468",
+  "text": "black rot",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_black_rot_n_3468_1",
+      "pos": "noun",
+      "definition": "a fungous disease causing darkening and decay of the leaves of fruits and vegetables",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_black_rot_n_3468_1",
+          "sentence": "The person discussed black rot in the assessment.",
+          "target": "black rot",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_black_rot_n_3468_2",
+          "sentence": "This example shows how black rot is used in context.",
+          "target": "black rot",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

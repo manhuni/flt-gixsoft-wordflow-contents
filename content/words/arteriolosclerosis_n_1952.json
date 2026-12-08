@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_arteriolosclerosis_n_1952",
+  "text": "arteriolosclerosis",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_arteriolosclerosis_n_1952_1",
+      "pos": "noun",
+      "definition": "sclerosis of the arterioles",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_arteriolosclerosis_n_1952_1",
+          "sentence": "The person discussed arteriolosclerosis in the assessment.",
+          "target": "arteriolosclerosis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_arteriolosclerosis_n_1952_2",
+          "sentence": "This example shows how arteriolosclerosis is used in context.",
+          "target": "arteriolosclerosis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

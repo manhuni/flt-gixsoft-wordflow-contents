@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_anoint_v_1413",
+  "text": "anoint",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_anoint_v_1413_1",
+      "pos": "verb",
+      "definition": "administer an oil or ointment to ; often in a religious ceremony of blessing",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_anoint_v_1413_1",
+          "sentence": "The person discussed anoint in the assessment.",
+          "target": "anoint",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_anoint_v_1413_2",
+          "sentence": "This example shows how anoint is used in context.",
+          "target": "anoint",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

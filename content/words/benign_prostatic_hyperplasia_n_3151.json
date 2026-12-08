@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_benign_prostatic_hyperplasia_n_3151",
+  "text": "benign prostatic hyperplasia",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_benign_prostatic_hyperplasia_n_3151_1",
+      "pos": "noun",
+      "definition": "enlarged prostate; appears to be part of the natural aging process",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_benign_prostatic_hyperplasia_n_3151_1",
+          "sentence": "The person discussed benign prostatic hyperplasia in the assessment.",
+          "target": "benign prostatic hyperplasia",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_benign_prostatic_hyperplasia_n_3151_2",
+          "sentence": "This example shows how benign prostatic hyperplasia is used in context.",
+          "target": "benign prostatic hyperplasia",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

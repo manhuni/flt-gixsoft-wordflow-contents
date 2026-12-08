@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_appendix_n_1643",
+  "text": "appendix",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_appendix_n_1643_1",
+      "pos": "noun",
+      "definition": "a vestigial process that extends from the lower end of the cecum and that resembles a small pouch",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_appendix_n_1643_1",
+          "sentence": "The person discussed appendix in the assessment.",
+          "target": "appendix",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_appendix_n_1643_2",
+          "sentence": "This example shows how appendix is used in context.",
+          "target": "appendix",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

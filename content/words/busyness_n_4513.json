@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_busyness_n_4513",
+  "text": "busyness",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_busyness_n_4513_1",
+      "pos": "noun",
+      "definition": "the state of being or appearing to be actively engaged in an activity",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_busyness_n_4513_1",
+          "sentence": "they manifested all the busyness of a pack of beavers",
+          "target": "busyness",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_busyness_n_4513_2",
+          "sentence": "there is a constant hum of military preparation",
+          "target": "there",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bell_captain_n_3086",
+  "text": "bell captain",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bell_captain_n_3086_1",
+      "pos": "noun",
+      "definition": "the supervisor of bellboys in a hotel",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bell_captain_n_3086_1",
+          "sentence": "The person discussed bell captain in the assessment.",
+          "target": "bell captain",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bell_captain_n_3086_2",
+          "sentence": "This example shows how bell captain is used in context.",
+          "target": "bell captain",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

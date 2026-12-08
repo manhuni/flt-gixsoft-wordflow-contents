@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_black_bile_n_3450",
+  "text": "black bile",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_black_bile_n_3450_1",
+      "pos": "noun",
+      "definition": "a humor that was once believed to be secreted by the kidneys or spleen and to cause sadness and melancholy",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_black_bile_n_3450_1",
+          "sentence": "The person discussed black bile in the assessment.",
+          "target": "black bile",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_black_bile_n_3450_2",
+          "sentence": "This example shows how black bile is used in context.",
+          "target": "black bile",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

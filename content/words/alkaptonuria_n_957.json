@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_alkaptonuria_n_957",
+  "text": "alkaptonuria",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_alkaptonuria_n_957_1",
+      "pos": "noun",
+      "definition": "a rare recessive metabolic anomaly marked by ochronosis and the presence of alkapton in the urine",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_alkaptonuria_n_957_1",
+          "sentence": "The person discussed alkaptonuria in the assessment.",
+          "target": "alkaptonuria",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_alkaptonuria_n_957_2",
+          "sentence": "This example shows how alkaptonuria is used in context.",
+          "target": "alkaptonuria",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bad_weather_n_2577",
+  "text": "bad weather",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_17_maps_directions"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bad_weather_n_2577_1",
+      "pos": "noun",
+      "definition": "weather unsuitable for outdoor activities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bad_weather_n_2577_1",
+          "sentence": "The person discussed bad weather in the assessment.",
+          "target": "bad weather",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bad_weather_n_2577_2",
+          "sentence": "This example shows how bad weather is used in context.",
+          "target": "bad weather",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

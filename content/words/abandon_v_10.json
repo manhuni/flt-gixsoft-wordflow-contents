@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_abandon_v_10",
+  "text": "abandon",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_abandon_v_10_1",
+      "pos": "verb",
+      "definition": "stop maintaining or insisting on; of ideas or claims",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_abandon_v_10_1",
+          "sentence": "He abandoned the thought of asking for her hand in marriage",
+          "target": "abandon",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_abandon_v_10_2",
+          "sentence": "Both sides have to give up some claims in these negotiations",
+          "target": "Both",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

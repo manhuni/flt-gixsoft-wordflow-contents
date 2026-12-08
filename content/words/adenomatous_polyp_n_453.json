@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_adenomatous_polyp_n_453",
+  "text": "adenomatous polyp",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_adenomatous_polyp_n_453_1",
+      "pos": "noun",
+      "definition": "a polyp that consists of benign neoplastic tissue derived from glandular epithelium",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_adenomatous_polyp_n_453_1",
+          "sentence": "adenomatous polyps are visible protrusions that can develop on the mucosal surface of the colon or rectum",
+          "target": "adenomatous polyp",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

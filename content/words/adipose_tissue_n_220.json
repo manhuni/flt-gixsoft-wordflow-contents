@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_adipose_tissue_n_220",
+  "text": "adipose tissue",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_adipose_tissue_n_220_1",
+      "pos": "noun",
+      "definition": "a kind of body tissue containing stored fat that serves as a source of energy; it also cushions and insulates vital organs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_adipose_tissue_n_220_1",
+          "sentence": "fatty tissue protected them from the severe cold",
+          "target": "fatty",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

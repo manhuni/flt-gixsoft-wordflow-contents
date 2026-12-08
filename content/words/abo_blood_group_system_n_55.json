@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_abo_blood_group_system_n_55",
+  "text": "ABO blood group system",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_abo_blood_group_system_n_55_1",
+      "pos": "noun",
+      "definition": "a classification system for the antigens of human blood; used in blood transfusion therapy; four groups are A and B and AB and O",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_abo_blood_group_system_n_55_1",
+          "sentence": "The person discussed ABO blood group system in the assessment.",
+          "target": "ABO blood group system",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_abo_blood_group_system_n_55_2",
+          "sentence": "This example shows how ABO blood group system is used in context.",
+          "target": "ABO blood group system",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

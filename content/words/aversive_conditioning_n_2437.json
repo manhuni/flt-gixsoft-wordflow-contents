@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_aversive_conditioning_n_2437",
+  "text": "aversive conditioning",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_aversive_conditioning_n_2437_1",
+      "pos": "noun",
+      "definition": "conditioning to avoid an aversive stimulus",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_aversive_conditioning_n_2437_1",
+          "sentence": "The person discussed aversive conditioning in the assessment.",
+          "target": "aversive conditioning",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_aversive_conditioning_n_2437_2",
+          "sentence": "This example shows how aversive conditioning is used in context.",
+          "target": "aversive conditioning",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

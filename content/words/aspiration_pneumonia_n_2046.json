@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_aspiration_pneumonia_n_2046",
+  "text": "aspiration pneumonia",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_aspiration_pneumonia_n_2046_1",
+      "pos": "noun",
+      "definition": "inflammation of the lungs caused by inhaling or choking on vomitus; may occur during unconsciousness (anesthesia or drunkenness or seizure or cardiac arrest)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_aspiration_pneumonia_n_2046_1",
+          "sentence": "The person discussed aspiration pneumonia in the assessment.",
+          "target": "aspiration pneumonia",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_aspiration_pneumonia_n_2046_2",
+          "sentence": "This example shows how aspiration pneumonia is used in context.",
+          "target": "aspiration pneumonia",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bodybuilder_n_3691",
+  "text": "bodybuilder",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bodybuilder_n_3691_1",
+      "pos": "noun",
+      "definition": "someone who does special exercises to develop a brawny musculature",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bodybuilder_n_3691_1",
+          "sentence": "The person discussed bodybuilder in the assessment.",
+          "target": "bodybuilder",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bodybuilder_n_3691_2",
+          "sentence": "This example shows how bodybuilder is used in context.",
+          "target": "bodybuilder",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

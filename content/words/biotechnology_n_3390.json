@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_biotechnology_n_3390",
+  "text": "biotechnology",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_biotechnology_n_3390_1",
+      "pos": "noun",
+      "definition": "the branch of engineering science in which biological science is used to study the relation between workers and their environments",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_biotechnology_n_3390_1",
+          "sentence": "The person discussed biotechnology in the assessment.",
+          "target": "biotechnology",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_biotechnology_n_3390_2",
+          "sentence": "This example shows how biotechnology is used in context.",
+          "target": "biotechnology",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

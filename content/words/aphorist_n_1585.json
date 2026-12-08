@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_aphorist_n_1585",
+  "text": "aphorist",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_aphorist_n_1585_1",
+      "pos": "noun",
+      "definition": "someone who formulates aphorisms or who repeats aphorisms",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_aphorist_n_1585_1",
+          "sentence": "The person discussed aphorist in the assessment.",
+          "target": "aphorist",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_aphorist_n_1585_2",
+          "sentence": "This example shows how aphorist is used in context.",
+          "target": "aphorist",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

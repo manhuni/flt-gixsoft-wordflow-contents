@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_acidemia_n_314",
+  "text": "acidemia",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_acidemia_n_314_1",
+      "pos": "noun",
+      "definition": "a blood disorder characterized by an increased concentration of hydrogen ions in the blood (which falls below 7 on the pH scale)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_acidemia_n_314_1",
+          "sentence": "The person discussed acidemia in the assessment.",
+          "target": "acidemia",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_acidemia_n_314_2",
+          "sentence": "This example shows how acidemia is used in context.",
+          "target": "acidemia",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

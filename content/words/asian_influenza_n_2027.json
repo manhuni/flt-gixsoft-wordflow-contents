@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_asian_influenza_n_2027",
+  "text": "Asian influenza",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_asian_influenza_n_2027_1",
+      "pos": "noun",
+      "definition": "influenza caused by the Asian virus that was first isolated in 1957",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_asian_influenza_n_2027_1",
+          "sentence": "The person discussed Asian influenza in the assessment.",
+          "target": "Asian influenza",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_asian_influenza_n_2027_2",
+          "sentence": "This example shows how Asian influenza is used in context.",
+          "target": "Asian influenza",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

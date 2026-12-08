@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_basilic_vein_n_2849",
+  "text": "basilic vein",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_basilic_vein_n_2849_1",
+      "pos": "noun",
+      "definition": "a vein that drains the back of the hand and forearm and empties into the axillary vein",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_basilic_vein_n_2849_1",
+          "sentence": "The person discussed basilic vein in the assessment.",
+          "target": "basilic vein",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_basilic_vein_n_2849_2",
+          "sentence": "This example shows how basilic vein is used in context.",
+          "target": "basilic vein",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

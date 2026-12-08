@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bovine_spongiform_encephalitis_n_3906",
+  "text": "bovine spongiform encephalitis",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bovine_spongiform_encephalitis_n_3906_1",
+      "pos": "noun",
+      "definition": "a fatal disease of cattle that affects the central nervous system; causes staggering and agitation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bovine_spongiform_encephalitis_n_3906_1",
+          "sentence": "The person discussed bovine spongiform encephalitis in the assessment.",
+          "target": "bovine spongiform encephalitis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bovine_spongiform_encephalitis_n_3906_2",
+          "sentence": "This example shows how bovine spongiform encephalitis is used in context.",
+          "target": "bovine spongiform encephalitis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

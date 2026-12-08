@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_amyotrophic_lateral_sclerosis_n_1153",
+  "text": "amyotrophic lateral sclerosis",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_amyotrophic_lateral_sclerosis_n_1153_1",
+      "pos": "noun",
+      "definition": "thickening of tissue in the motor tracts of the lateral columns and anterior horns of the spinal cord; results in progressive muscle atrophy that starts in the limbs",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_amyotrophic_lateral_sclerosis_n_1153_1",
+          "sentence": "The person discussed amyotrophic lateral sclerosis in the assessment.",
+          "target": "amyotrophic lateral sclerosis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_amyotrophic_lateral_sclerosis_n_1153_2",
+          "sentence": "This example shows how amyotrophic lateral sclerosis is used in context.",
+          "target": "amyotrophic lateral sclerosis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

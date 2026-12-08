@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_arithmetic_mean_n_1844",
+  "text": "arithmetic mean",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_arithmetic_mean_n_1844_1",
+      "pos": "noun",
+      "definition": "the sum of the values of a random variable divided by the number of values",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_arithmetic_mean_n_1844_1",
+          "sentence": "The person discussed arithmetic mean in the assessment.",
+          "target": "arithmetic mean",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_arithmetic_mean_n_1844_2",
+          "sentence": "This example shows how arithmetic mean is used in context.",
+          "target": "arithmetic mean",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

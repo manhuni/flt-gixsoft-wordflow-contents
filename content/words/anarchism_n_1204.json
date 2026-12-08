@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_anarchism_n_1204",
+  "text": "anarchism",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_anarchism_n_1204_1",
+      "pos": "noun",
+      "definition": "a political theory favoring the abolition of governments",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_anarchism_n_1204_1",
+          "sentence": "The person discussed anarchism in the assessment.",
+          "target": "anarchism",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_anarchism_n_1204_2",
+          "sentence": "This example shows how anarchism is used in context.",
+          "target": "anarchism",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

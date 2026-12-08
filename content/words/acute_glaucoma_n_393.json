@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_acute_glaucoma_n_393",
+  "text": "acute glaucoma",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_acute_glaucoma_n_393_1",
+      "pos": "noun",
+      "definition": "glaucoma in which the iris blocks the outflow of aqueous humor",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_acute_glaucoma_n_393_1",
+          "sentence": "closed-angle glaucoma can cause a rapid buildup of high intraocular pressure that results in permanent visual damage in a couple of days",
+          "target": "closed-angle",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_anorexia_nervosa_n_1430",
+  "text": "anorexia nervosa",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_anorexia_nervosa_n_1430_1",
+      "pos": "noun",
+      "definition": "(psychiatry) a psychological disorder characterized by somatic delusions that you are too fat despite being emaciated",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_anorexia_nervosa_n_1430_1",
+          "sentence": "The person discussed anorexia nervosa in the assessment.",
+          "target": "anorexia nervosa",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_anorexia_nervosa_n_1430_2",
+          "sentence": "This example shows how anorexia nervosa is used in context.",
+          "target": "anorexia nervosa",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

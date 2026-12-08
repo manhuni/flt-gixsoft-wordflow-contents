@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_black_panther_n_3464",
+  "text": "Black Panther",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_black_panther_n_3464_1",
+      "pos": "noun",
+      "definition": "a member of the Black Panthers political party",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_black_panther_n_3464_1",
+          "sentence": "The person discussed Black Panther in the assessment.",
+          "target": "Black Panther",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_black_panther_n_3464_2",
+          "sentence": "This example shows how Black Panther is used in context.",
+          "target": "Black Panther",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

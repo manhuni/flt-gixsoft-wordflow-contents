@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bradley_n_3968",
+  "text": "Bradley",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bradley_n_3968_1",
+      "pos": "noun",
+      "definition": "United States politician who was elected the first black mayor of Los Angeles (1917-1998)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bradley_n_3968_1",
+          "sentence": "The person discussed Bradley in the assessment.",
+          "target": "Bradley",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bradley_n_3968_2",
+          "sentence": "This example shows how Bradley is used in context.",
+          "target": "Bradley",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

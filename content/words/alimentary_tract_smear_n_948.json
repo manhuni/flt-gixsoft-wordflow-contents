@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_alimentary_tract_smear_n_948",
+  "text": "alimentary tract smear",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_alimentary_tract_smear_n_948_1",
+      "pos": "noun",
+      "definition": "any of several cytologic smears obtained from different parts of the alimentary tract; obtained by specialized lavage techniques and used mainly to diagnose cancer in those parts",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_alimentary_tract_smear_n_948_1",
+          "sentence": "The person discussed alimentary tract smear in the assessment.",
+          "target": "alimentary tract smear",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_alimentary_tract_smear_n_948_2",
+          "sentence": "This example shows how alimentary tract smear is used in context.",
+          "target": "alimentary tract smear",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

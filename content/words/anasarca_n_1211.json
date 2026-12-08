@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_anasarca_n_1211",
+  "text": "anasarca",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_anasarca_n_1211_1",
+      "pos": "noun",
+      "definition": "generalized edema with accumulation of serum in subcutaneous connective tissue",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_anasarca_n_1211_1",
+          "sentence": "The person discussed anasarca in the assessment.",
+          "target": "anasarca",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_anasarca_n_1211_2",
+          "sentence": "This example shows how anasarca is used in context.",
+          "target": "anasarca",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

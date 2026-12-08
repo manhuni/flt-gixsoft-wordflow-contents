@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bowman_s_capsule_n_3927",
+  "text": "Bowman's capsule",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bowman_s_capsule_n_3927_1",
+      "pos": "noun",
+      "definition": "thin double membrane surrounding the glomerulus of a nephron",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bowman_s_capsule_n_3927_1",
+          "sentence": "The person discussed Bowman's capsule in the assessment.",
+          "target": "Bowman's capsule",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bowman_s_capsule_n_3927_2",
+          "sentence": "This example shows how Bowman's capsule is used in context.",
+          "target": "Bowman's capsule",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

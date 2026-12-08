@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_acute_glossitis_n_394",
+  "text": "acute glossitis",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_acute_glossitis_n_394_1",
+      "pos": "noun",
+      "definition": "glossitis resulting from injury or infection and characterized by swelling and pain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_acute_glossitis_n_394_1",
+          "sentence": "The person discussed acute glossitis in the assessment.",
+          "target": "acute glossitis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_acute_glossitis_n_394_2",
+          "sentence": "This example shows how acute glossitis is used in context.",
+          "target": "acute glossitis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

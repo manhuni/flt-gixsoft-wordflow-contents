@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_brotherhood_n_4206",
+  "text": "brotherhood",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_brotherhood_n_4206_1",
+      "pos": "noun",
+      "definition": "the feeling that men should treat one another like brothers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_brotherhood_n_4206_1",
+          "sentence": "The person discussed brotherhood in the assessment.",
+          "target": "brotherhood",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_brotherhood_n_4206_2",
+          "sentence": "This example shows how brotherhood is used in context.",
+          "target": "brotherhood",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

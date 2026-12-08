@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_alveolitis_n_1037",
+  "text": "alveolitis",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_alveolitis_n_1037_1",
+      "pos": "noun",
+      "definition": "inflammation of the alveoli in the lungs caused by inhaling dust; with repeated exposure the condition may become chronic",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_alveolitis_n_1037_1",
+          "sentence": "The person discussed alveolitis in the assessment.",
+          "target": "alveolitis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_alveolitis_n_1037_2",
+          "sentence": "This example shows how alveolitis is used in context.",
+          "target": "alveolitis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

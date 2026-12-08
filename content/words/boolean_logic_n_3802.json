@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_boolean_logic_n_3802",
+  "text": "Boolean logic",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_boolean_logic_n_3802_1",
+      "pos": "noun",
+      "definition": "a system of symbolic logic devised by George Boole; used in computers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_boolean_logic_n_3802_1",
+          "sentence": "The person discussed Boolean logic in the assessment.",
+          "target": "Boolean logic",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_boolean_logic_n_3802_2",
+          "sentence": "This example shows how Boolean logic is used in context.",
+          "target": "Boolean logic",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

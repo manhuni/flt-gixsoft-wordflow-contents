@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_ancient_history_n_1245",
+  "text": "ancient history",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_ancient_history_n_1245_1",
+      "pos": "noun",
+      "definition": "knowledge of some recent fact or event that has become so commonly known that it has lost its original pertinence",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_ancient_history_n_1245_1",
+          "sentence": "The person discussed ancient history in the assessment.",
+          "target": "ancient history",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_ancient_history_n_1245_2",
+          "sentence": "This example shows how ancient history is used in context.",
+          "target": "ancient history",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

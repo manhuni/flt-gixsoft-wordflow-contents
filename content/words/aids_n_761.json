@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_aids_n_761",
+  "text": "AIDS",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_aids_n_761_1",
+      "pos": "noun",
+      "definition": "a serious (often fatal) disease of the immune system transmitted through blood products especially by sexual contact or contaminated needles",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_aids_n_761_1",
+          "sentence": "The person discussed AIDS in the assessment.",
+          "target": "AIDS",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_aids_n_761_2",
+          "sentence": "This example shows how AIDS is used in context.",
+          "target": "AIDS",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_audio_lingual_acquisition_n_2308",
+  "text": "audio lingual acquisition",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_28_software_data_ai"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_audio_lingual_acquisition_n_2308_1",
+      "pos": "noun",
+      "definition": "system of language acquisition focusing intensively on listening and speaking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_audio_lingual_acquisition_n_2308_1",
+          "sentence": "The person discussed audio lingual acquisition in the assessment.",
+          "target": "audio lingual acquisition",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_audio_lingual_acquisition_n_2308_2",
+          "sentence": "This example shows how audio lingual acquisition is used in context.",
+          "target": "audio lingual acquisition",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

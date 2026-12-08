@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_anterior_pituitary_n_1459",
+  "text": "anterior pituitary",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_anterior_pituitary_n_1459_1",
+      "pos": "noun",
+      "definition": "the anterior lobe of the pituitary body; primarily glandular in nature",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_anterior_pituitary_n_1459_1",
+          "sentence": "The person discussed anterior pituitary in the assessment.",
+          "target": "anterior pituitary",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_anterior_pituitary_n_1459_2",
+          "sentence": "This example shows how anterior pituitary is used in context.",
+          "target": "anterior pituitary",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

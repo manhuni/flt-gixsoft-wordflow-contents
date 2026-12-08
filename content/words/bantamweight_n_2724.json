@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bantamweight_n_2724",
+  "text": "bantamweight",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bantamweight_n_2724_1",
+      "pos": "noun",
+      "definition": "an amateur boxer who weighs no more than 119 pounds",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bantamweight_n_2724_1",
+          "sentence": "The person discussed bantamweight in the assessment.",
+          "target": "bantamweight",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bantamweight_n_2724_2",
+          "sentence": "This example shows how bantamweight is used in context.",
+          "target": "bantamweight",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

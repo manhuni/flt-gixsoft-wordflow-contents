@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bulbar_conjunctiva_n_4336",
+  "text": "bulbar conjunctiva",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bulbar_conjunctiva_n_4336_1",
+      "pos": "noun",
+      "definition": "the part of the conjunctiva covering the anterior face of the sclera and the surface epithelium of the cornea",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bulbar_conjunctiva_n_4336_1",
+          "sentence": "The person discussed bulbar conjunctiva in the assessment.",
+          "target": "bulbar conjunctiva",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bulbar_conjunctiva_n_4336_2",
+          "sentence": "This example shows how bulbar conjunctiva is used in context.",
+          "target": "bulbar conjunctiva",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

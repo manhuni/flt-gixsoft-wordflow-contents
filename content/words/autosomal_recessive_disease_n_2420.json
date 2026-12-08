@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_autosomal_recessive_disease_n_2420",
+  "text": "autosomal recessive disease",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_autosomal_recessive_disease_n_2420_1",
+      "pos": "noun",
+      "definition": "a disease caused by the presence of two recessive mutant genes on an autosome",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_autosomal_recessive_disease_n_2420_1",
+          "sentence": "The person discussed autosomal recessive disease in the assessment.",
+          "target": "autosomal recessive disease",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_autosomal_recessive_disease_n_2420_2",
+          "sentence": "This example shows how autosomal recessive disease is used in context.",
+          "target": "autosomal recessive disease",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_archimedes_principle_n_1769",
+  "text": "Archimedes' principle",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_archimedes_principle_n_1769_1",
+      "pos": "noun",
+      "definition": "(hydrostatics) the apparent loss in weight of a body immersed in a fluid is equal to the weight of the displaced fluid",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_archimedes_principle_n_1769_1",
+          "sentence": "The person discussed Archimedes' principle in the assessment.",
+          "target": "Archimedes' principle",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_archimedes_principle_n_1769_2",
+          "sentence": "This example shows how Archimedes' principle is used in context.",
+          "target": "Archimedes' principle",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

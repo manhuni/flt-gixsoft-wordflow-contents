@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_asperger_s_syndrome_n_2035",
+  "text": "Asperger's syndrome",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_asperger_s_syndrome_n_2035_1",
+      "pos": "noun",
+      "definition": "a psychiatric disorder usually noted during early school years; characterized by impaired social relations and by repetitive patterns of behavior",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_asperger_s_syndrome_n_2035_1",
+          "sentence": "The person discussed Asperger's syndrome in the assessment.",
+          "target": "Asperger's syndrome",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_asperger_s_syndrome_n_2035_2",
+          "sentence": "This example shows how Asperger's syndrome is used in context.",
+          "target": "Asperger's syndrome",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_aeronautical_engineering_n_589",
+  "text": "aeronautical engineering",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_aeronautical_engineering_n_589_1",
+      "pos": "noun",
+      "definition": "the branch of engineering science concerned with the design and construction of aircraft",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_aeronautical_engineering_n_589_1",
+          "sentence": "The person discussed aeronautical engineering in the assessment.",
+          "target": "aeronautical engineering",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_aeronautical_engineering_n_589_2",
+          "sentence": "This example shows how aeronautical engineering is used in context.",
+          "target": "aeronautical engineering",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

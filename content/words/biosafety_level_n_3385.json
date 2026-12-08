@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_biosafety_level_n_3385",
+  "text": "biosafety level",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_25_business_sales_supply_chain"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_biosafety_level_n_3385_1",
+      "pos": "noun",
+      "definition": "the level of safety from exposure to infectious agents; depends on work practices and safety equipment and facilities",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_biosafety_level_n_3385_1",
+          "sentence": "The person discussed biosafety level in the assessment.",
+          "target": "biosafety level",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_biosafety_level_n_3385_2",
+          "sentence": "This example shows how biosafety level is used in context.",
+          "target": "biosafety level",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_binomial_n_3356",
+  "text": "binomial",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_binomial_n_3356_1",
+      "pos": "noun",
+      "definition": "(mathematics) a quantity expressed as a sum or difference of two terms; a polynomial with two terms",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_binomial_n_3356_1",
+          "sentence": "The person discussed binomial in the assessment.",
+          "target": "binomial",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_binomial_n_3356_2",
+          "sentence": "This example shows how binomial is used in context.",
+          "target": "binomial",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_alcibiades_n_853",
+  "text": "Alcibiades",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_alcibiades_n_853_1",
+      "pos": "noun",
+      "definition": "ancient Athenian statesman and general in the Peloponnesian War (circa 450-404 BC)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_alcibiades_n_853_1",
+          "sentence": "The person discussed Alcibiades in the assessment.",
+          "target": "Alcibiades",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_alcibiades_n_853_2",
+          "sentence": "This example shows how Alcibiades is used in context.",
+          "target": "Alcibiades",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

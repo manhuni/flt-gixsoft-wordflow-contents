@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_bounce_out_v_3896",
+  "text": "bounce out",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_bounce_out_v_3896_1",
+      "pos": "verb",
+      "definition": "bounce a ball so that it becomes an out",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_bounce_out_v_3896_1",
+          "sentence": "The person discussed bounce out in the assessment.",
+          "target": "bounce out",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_bounce_out_v_3896_2",
+          "sentence": "This example shows how bounce out is used in context.",
+          "target": "bounce out",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

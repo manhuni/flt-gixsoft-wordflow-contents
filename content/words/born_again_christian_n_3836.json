@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_born_again_christian_n_3836",
+  "text": "born-again Christian",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_born_again_christian_n_3836_1",
+      "pos": "noun",
+      "definition": "a Christian who has experienced a dramatic conversion to faith in Jesus",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_born_again_christian_n_3836_1",
+          "sentence": "The person discussed born-again Christian in the assessment.",
+          "target": "born-again Christian",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_born_again_christian_n_3836_2",
+          "sentence": "This example shows how born-again Christian is used in context.",
+          "target": "born-again Christian",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

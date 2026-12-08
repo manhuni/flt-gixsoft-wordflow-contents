@@ -1,0 +1,47 @@
+{
+  "id": "lx_wn5_anthropomorphism_n_1488",
+  "text": "anthropomorphism",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_anthropomorphism_n_1488_1",
+      "pos": "noun",
+      "definition": "the representation of objects (especially a god) as having human form or traits",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_anthropomorphism_n_1488_1",
+          "sentence": "The person discussed anthropomorphism in the assessment.",
+          "target": "anthropomorphism",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        },
+        {
+          "id": "ex_wn5_anthropomorphism_n_1488_2",
+          "sentence": "This example shows how anthropomorphism is used in context.",
+          "target": "anthropomorphism",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

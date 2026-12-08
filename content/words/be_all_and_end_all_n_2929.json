@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_be_all_and_end_all_n_2929",
+  "text": "be-all and end-all",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_be_all_and_end_all_n_2929_1",
+      "pos": "noun",
+      "definition": "the essential factor; the all-important element; the supreme aim",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_be_all_and_end_all_n_2929_1",
+          "sentence": "profit is the be-all and end-all of business",
+          "target": "be-all and end-all",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn5_attractive_nuisance_n_2288",
+  "text": "attractive nuisance",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn5_attractive_nuisance_n_2288_1",
+      "pos": "noun",
+      "definition": "anything on your premises that might attract children into danger or harm",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn5_attractive_nuisance_n_2288_1",
+          "sentence": "their swimming pool is an attractive nuisance; they should fence it in",
+          "target": "attractive nuisance",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet sourced",
+    "historical_forms": [],
+    "explanation_en": "The historical origin requires source-based review.",
+    "explanation_vi": "Nguồn gốc lịch sử cần được kiểm chứng bằng nguồn chuyên khảo.",
+    "sources": [],
+    "confidence_note": "Report stronger evidence if available."
+  }
+}
