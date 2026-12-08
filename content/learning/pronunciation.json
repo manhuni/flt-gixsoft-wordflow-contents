@@ -376,5 +376,173 @@
     "transcript": "Say cot once more. Say caught once more. I heard the word cot. I heard the word caught.",
     "prompt": "Can identical vowels in cot and caught be consistent with a fluent dialect?",
     "answer": "Yes. In varieties with the cot–caught merger, the pair can be homophonous."
+  },
+  {
+    "id": "pronunciation_ipa_roadmap",
+    "area": "pronunciation",
+    "level": "A1",
+    "order": 19,
+    "title": "Read a dictionary pronunciation",
+    "summary": "Treat the IPA line as a sequence of sounds.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "Slashes enclose a broad transcription. In /ˈtiːtʃə/, the mark /ˈ/ comes before the stressed syllable, /ː/ is a length mark, and /tʃ/ represents the affricate heard at the start of chair. This example uses a non-rhotic British model."
+      },
+      {
+        "heading": "Practice",
+        "text": "Look at teacher, chair and tea in a dictionary set to one accent. Locate the symbol for each consonant and tap once for each vowel nucleus."
+      }
+    ],
+    "transcript": "Tea. Teacher. Chair. The teacher sits on the chair.",
+    "prompt": "In /ˈtiːtʃə/, which syllable is stressed and how many syllables are there?",
+    "answer": "The first syllable is stressed. There are two syllables."
+  },
+  {
+    "id": "pronunciation_vowel_trap_dress",
+    "area": "pronunciation",
+    "level": "A1",
+    "order": 20,
+    "title": "Contrast the vowels in bed and bad",
+    "summary": "Make a reliable distinction between DRESS and TRAP vowels.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "A common broad transcription uses /ɛ/ in bed /bɛd/ and /æ/ in bad /bæd/. Some dictionaries write /e/ for DRESS. TRAP is typically more open, although its exact quality differs by accent."
+      },
+      {
+        "heading": "Practice",
+        "text": "Alternate bed–bad, men–man and pen–pan. Speak the consonants identically so you can hear the vowel change."
+      }
+    ],
+    "transcript": "Bed. Bad. Men. Man. Pen. Pan. Put the pen beside the pan.",
+    "prompt": "Which pair has the TRAP vowel in its second item: pen–pan or man–men?",
+    "answer": "Pen–pan. Pan has the TRAP vowel, while men has the DRESS vowel."
+  },
+  {
+    "id": "pronunciation_r_l_contrast",
+    "area": "pronunciation",
+    "level": "A1",
+    "order": 21,
+    "title": "Contrast /r/ and /l/",
+    "summary": "Practise the contrast at the beginning of words.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "Most mainstream English /r/ sounds do not require the tongue tip to touch the roof of the mouth. For a common /l/, the tip touches the ridge just behind the upper teeth while air escapes around the sides."
+      },
+      {
+        "heading": "Practice",
+        "text": "Alternate right–light, road–load and rock–lock. Try saying right and light slowly before putting them in a sentence."
+      }
+    ],
+    "transcript": "Right. Light. Road. Load. Rock. Lock. The light is on the right.",
+    "prompt": "Which consonant begins light?",
+    "answer": "/l/. Right begins with /r/."
+  },
+  {
+    "id": "pronunciation_foot_goose",
+    "area": "pronunciation",
+    "level": "A2",
+    "order": 22,
+    "title": "Contrast the vowels in full and fool",
+    "summary": "Listen for FOOT and GOOSE vowel quality.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "Full /fʊl/ and fool /fuːl/ commonly contrast in quality and duration. Exact tongue position differs by accent, and both vowels may sound different before /l/ than elsewhere."
+      },
+      {
+        "heading": "Practice",
+        "text": "Try pull–pool, full–fool and look–Luke. Keep the other sounds steady and try telling a partner which word to repeat."
+      }
+    ],
+    "transcript": "Pull. Pool. Full. Fool. Look. Luke. Look at the full pool.",
+    "prompt": "Which two words in The pool is full use different vowels, and which has /ʊ/?",
+    "answer": "Pool and full. Full has /ʊ/."
+  },
+  {
+    "id": "pronunciation_gliding_vowels",
+    "area": "pronunciation",
+    "level": "A2",
+    "order": 23,
+    "title": "Hear the vowel glides in face, price and choice",
+    "summary": "Follow how the vowel quality changes within one syllable.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "A common broad IPA model uses /eɪ/ in face, /aɪ/ in price and /ɔɪ/ in choice. The vowel glide stays inside a single syllable. Some accents realise a lexical set with less audible movement."
+      },
+      {
+        "heading": "Practice",
+        "text": "Say face, ice and choice slowly. Stretch the vowel without inserting a pause or adding another syllable."
+      }
+    ],
+    "transcript": "Face. Ice. Choice. Wait. White. Boy. The boy made a choice.",
+    "prompt": "How many syllables does choice have, and which glide does it contain in this model?",
+    "answer": "One syllable; /ɔɪ/."
+  },
+  {
+    "id": "pronunciation_affricates",
+    "area": "pronunciation",
+    "level": "A2",
+    "order": 24,
+    "title": "Distinguish ch, j and sh sounds",
+    "summary": "Contrast /tʃ/, /dʒ/ and /ʃ/ using airflow and voicing.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "In cheap /tʃiːp/, airflow is briefly stopped then released with friction. Jeep /dʒiːp/ has the voiced counterpart. Sheep /ʃiːp/ begins with continuous friction without the initial stop."
+      },
+      {
+        "heading": "Practice",
+        "text": "Practise cheap–jeep–sheep, then catch–cash. Listen for the small closure before the release in catch."
+      }
+    ],
+    "transcript": "Cheap. Jeep. Sheep. Catch. Cash. That jeep is cheap.",
+    "prompt": "Which word starts with continuous friction without an initial closure: cheap, jeep or sheep?",
+    "answer": "Sheep, which starts with /ʃ/."
+  },
+  {
+    "id": "pronunciation_nasal_endings",
+    "area": "pronunciation",
+    "level": "B1",
+    "order": 25,
+    "title": "Contrast /n/ and /ŋ/ at the end of words",
+    "summary": "Use the position of the tongue to separate alveolar and velar nasals.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "For /n/ the tongue tip meets the ridge behind the upper teeth. For /ŋ/ the back of the tongue contacts the soft palate. Sing /sɪŋ/ ends in /ŋ/ in widely used standards; finger normally contains /ŋɡ/."
+      },
+      {
+        "heading": "Practice",
+        "text": "Alternate thin–thing and ran–rang. Sustain the final sound briefly and notice which part of the tongue makes contact."
+      }
+    ],
+    "transcript": "Thin. Thing. Ran. Rang. Sing. Finger. The phone rang when I began to sing.",
+    "prompt": "Does sing normally require a separate /ɡ/ at the end in the model described here?",
+    "answer": "No. The final /ŋ/ is one consonant. Finger is a case where /ɡ/ normally follows /ŋ/."
+  },
+  {
+    "id": "pronunciation_strong_weak_forms",
+    "area": "pronunciation",
+    "level": "B2",
+    "order": 26,
+    "title": "Strong and weak forms of function words",
+    "summary": "Recognise how emphasis changes the pronunciation of short grammatical words.",
+    "sections": [
+      {
+        "heading": "IPA and articulation",
+        "text": "In many accents, unstressed can has a reduced form /kən/, while strong can has /kæn/. In I can go, can is often weak. In Yes, I can, can carries the answer and tends to be strong."
+      },
+      {
+        "heading": "Practice",
+        "text": "Compare I can come on Tuesday and Yes, I can. Say both naturally, then repeat with contrastive stress on can in the first sentence."
+      }
+    ],
+    "transcript": "I can come on Tuesday. Can you come on Tuesday? Yes, I can. I can come on Tuesday, but I can't stay late.",
+    "prompt": "Which pronunciation is more likely for can at the end of Yes, I can?",
+    "answer": "Strong /kæn/, because can carries the information in the short reply."
   }
 ]
