@@ -1258,5 +1258,325 @@
     ],
     "prompt": "Rewrite Alex trusts Morgan more than Casey so Casey is the other person doing the trusting.",
     "answer": "Alex trusts Morgan more than Casey trusts Morgan."
+  },
+  {
+    "id": "grammar_past_simple",
+    "area": "grammar",
+    "level": "A1",
+    "order": 64,
+    "title": "Past simple and irregular verbs",
+    "summary": "Use the past simple for a completed event at a past time.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use the past simple for a completed event at a past time."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Regular verbs often add -ed: walk becomes walked. Common irregulars include go–went, see–saw and have–had. After did, use the base form: Did she go? She didn't go. With be, use was or were directly."
+      }
+    ],
+    "prompt": "Correct: Did they went home? They didn't went home, but I goed home.",
+    "answer": "Did they go home? They didn't go home, but I went home."
+  },
+  {
+    "id": "grammar_each_every",
+    "area": "grammar",
+    "level": "A2",
+    "order": 65,
+    "title": "Each, every, all and both",
+    "summary": "Choose a determiner by how it treats the members of a group.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Choose a determiner by how it treats the members of a group."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Each and every usually precede singular count nouns: each ticket, every ticket. All can precede a plural or mass noun: all tickets, all water. Both selects two: both tickets. Say each of the tickets with a plural complement and normally a singular verb."
+      }
+    ],
+    "prompt": "Rewrite All two doors are locked and Each doors has a key.",
+    "answer": "Both doors are locked. Each door has a key."
+  },
+  {
+    "id": "grammar_pronoun_one",
+    "area": "grammar",
+    "level": "A2",
+    "order": 66,
+    "title": "One and ones as substitutes",
+    "summary": "Use one or ones to substitute for a count noun after a modifier or demonstrative.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use one or ones to substitute for a count noun after a modifier or demonstrative."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I want a blue folder, not a red one. These shoes are worn; try those ones. For mass nouns use the noun or omit it where possible: Is there any fresh bread? I bought some fresh bread."
+      }
+    ],
+    "prompt": "Replace the repeated noun: I want the small plates, not the large plates.",
+    "answer": "I want the small plates, not the large ones."
+  },
+  {
+    "id": "grammar_motion_prepositions",
+    "area": "grammar",
+    "level": "A2",
+    "order": 67,
+    "title": "Prepositions of motion and position",
+    "summary": "Use a motion preposition to show a path or destination and a position preposition to show location.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use a motion preposition to show a path or destination and a position preposition to show location."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The cat ran into the room and then slept in it. She walked across the bridge and through the tunnel. Into highlights entry, across traversal of a surface, and through passage within an area or enclosed space."
+      }
+    ],
+    "prompt": "Complete: We walked ___ the square, went ___ the station and waited ___ it.",
+    "answer": "across; into; in."
+  },
+  {
+    "id": "grammar_present_perfect_continuous",
+    "area": "grammar",
+    "level": "B1",
+    "order": 68,
+    "title": "Present perfect simple and continuous",
+    "summary": "Choose whether to foreground a result or an activity continuing over time.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Choose whether to foreground a result or an activity continuing over time."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I've written three pages focuses on a result. I've been writing since eight focuses on activity and may imply it continues. Many stative verbs prefer the simple: I've known Kim for years."
+      }
+    ],
+    "prompt": "Which form best foregrounds an unfinished activity: I've repaired the bikes or I've been repairing the bikes?",
+    "answer": "I've been repairing the bikes foregrounds the activity and leaves completion open."
+  },
+  {
+    "id": "grammar_zero_first_conditionals",
+    "area": "grammar",
+    "level": "B1",
+    "order": 69,
+    "title": "General and open future conditions",
+    "summary": "A present–present conditional often describes a regular result",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A present–present conditional often describes a regular result. A present condition with a future main clause describes an open future possibility."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "If you press this button, the light comes on describes a general behavior. If you press it now, the light will come on predicts a result on this occasion. For ordinary future conditions, use present tense after if."
+      }
+    ],
+    "prompt": "Write one general rule and one future consequence about a timer reaching zero.",
+    "answer": "If the timer reaches zero, the alarm sounds. If it reaches zero while we're outside, we won't hear it."
+  },
+  {
+    "id": "grammar_second_third_conditionals",
+    "area": "grammar",
+    "level": "B1",
+    "order": 70,
+    "title": "Unreal present and past conditions",
+    "summary": "Use a past form plus would for a hypothetical present or future and past perfect plus would have for an unreal past.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use a past form plus would for a hypothetical present or future and past perfect plus would have for an unreal past."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "If I had a car, I would drive describes a hypothetical current situation. If I had had a car yesterday, I would have driven describes a past alternative. Were is possible in If I were you."
+      }
+    ],
+    "prompt": "Explain yesterday's missed train: you left late and therefore missed it.",
+    "answer": "If I had left earlier, I would have caught the train."
+  },
+  {
+    "id": "grammar_used_to_contrast",
+    "area": "grammar",
+    "level": "B1",
+    "order": 71,
+    "title": "Used to, be used to and get used to",
+    "summary": "Distinguish a former habit from familiarity and the process of becoming familiar.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Distinguish a former habit from familiarity and the process of becoming familiar."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I used to wake up early describes a former habit. I'm used to waking up early means it feels familiar. I'm getting used to waking up early means familiarity is developing. In the last two patterns, to is a preposition."
+      }
+    ],
+    "prompt": "Say that working at night felt strange at first but now feels normal.",
+    "answer": "I'm used to working at night now. It felt strange at first."
+  },
+  {
+    "id": "grammar_past_perfect_continuous",
+    "area": "grammar",
+    "level": "B2",
+    "order": 72,
+    "title": "Past perfect simple and continuous",
+    "summary": "Look back from a past reference point and choose whether a result or an ongoing activity matters.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Look back from a past reference point and choose whether a result or an ongoing activity matters."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "By noon, she had repaired two bikes gives the result. At noon, she was tired because she had been repairing bikes all morning explains the situation through a preceding activity."
+      }
+    ],
+    "prompt": "Explain why the floor was wet when we arrived. Focus on rain continuing for hours before arrival.",
+    "answer": "The floor was wet because it had been raining for hours and water had come in."
+  },
+  {
+    "id": "grammar_future_cont_perfect",
+    "area": "grammar",
+    "level": "B2",
+    "order": 73,
+    "title": "Future continuous and future perfect",
+    "summary": "Use the future continuous for an activity in progress at a future time and the future perfect for something completed by a future time.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use the future continuous for an activity in progress at a future time and the future perfect for something completed by a future time."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "At two, I'll be interviewing candidates. By four, I'll have interviewed all three. The reference time determines which event is in progress and which has already finished."
+      }
+    ],
+    "prompt": "Interviews run from two to three. Write one sentence about half past two and one about four.",
+    "answer": "At half past two, I'll be interviewing candidates. By four, I'll have finished the interviews."
+  },
+  {
+    "id": "grammar_wish_if_only",
+    "area": "grammar",
+    "level": "B2",
+    "order": 74,
+    "title": "Wish, if only and past forms",
+    "summary": "Use past forms for an unreal present and past perfect for regret about the past.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use past forms for an unreal present and past perfect for regret about the past."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I wish I had more time refers to now. If only I had called earlier regrets a past decision. I wish they would turn it down expresses a desired change, often with irritation."
+      }
+    ],
+    "prompt": "Express regret that you didn't save a backup, and a separate wish for more space now.",
+    "answer": "I wish I had saved a backup. I wish I had more space."
+  },
+  {
+    "id": "grammar_mandative_that_contrast",
+    "area": "grammar",
+    "level": "C1",
+    "order": 75,
+    "title": "Mandative versus descriptive that-clauses",
+    "summary": "A that-clause after suggest or insist can report a claim or express a requirement",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A that-clause after suggest or insist can report a claim or express a requirement. The clause form and context distinguish the meanings."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "She insisted that he was present asserts his presence. She insisted that he be present demands it. Her notes suggest that he was present uses suggest to mean indicate."
+      }
+    ],
+    "prompt": "Write two sentences with insisted: one asserting the lights were off, one requiring that they be off.",
+    "answer": "She insisted that the lights were off. She insisted that the lights be off."
+  },
+  {
+    "id": "grammar_multiword_predicates",
+    "area": "grammar",
+    "level": "C1",
+    "order": 76,
+    "title": "Particle verbs and prepositional verbs",
+    "summary": "Object placement and stress can help distinguish particles from prepositions.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Object placement and stress can help distinguish particles from prepositions."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Turn the offer down and turn it down allow separation. Depend on your colleague and depend on them keep the object after on. Put up with the noise contains both a particle and a preposition."
+      }
+    ],
+    "prompt": "Replace objects with pronouns: turn down the offer; depend on the guide; put up with the delay.",
+    "answer": "turn it down; depend on them; put up with it."
+  },
+  {
+    "id": "grammar_collective_agreement",
+    "area": "grammar",
+    "level": "C1",
+    "order": 77,
+    "title": "Agreement with collective nouns and measures",
+    "summary": "Agreement can reflect whether a group is viewed as a unit or its members, and dialect conventions differ.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Agreement can reflect whether a group is viewed as a unit or its members, and dialect conventions differ."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The committee has issued its report treats it as one unit. In British usage, The committee are divided can emphasize the members. A sum taken as one amount is often singular: Twenty dollars is enough."
+      }
+    ],
+    "prompt": "Pick a verb: Ten kilometres ___ a long way to walk. Explain why.",
+    "answer": "is. The distance is treated as one measure."
+  },
+  {
+    "id": "grammar_only_inversion",
+    "area": "grammar",
+    "level": "C2",
+    "order": 78,
+    "title": "Restrictions and operator inversion",
+    "summary": "A fronted restrictive adjunct can trigger subject–auxiliary inversion",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A fronted restrictive adjunct can trigger subject–auxiliary inversion. A restrictive phrase inside the subject does not."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Only after the audit did we learn the answer places only on a time adjunct. Only the auditors learned the answer places only inside the subject, with ordinary word order."
+      }
+    ],
+    "prompt": "Front only after publication in We detected the error only after publication. Then restrict the subject to the editors.",
+    "answer": "Only after publication did we detect the error. Only the editors detected the error."
+  },
+  {
+    "id": "grammar_gapping",
+    "area": "grammar",
+    "level": "C2",
+    "order": 79,
+    "title": "Coordination and gapping",
+    "summary": "A repeated verb can be omitted in some coordinated clauses when its interpretation is recoverable.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A repeated verb can be omitted in some coordinated clauses when its interpretation is recoverable."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I ordered tea and Maya coffee leaves ordered understood in the second clause. A full verb is preferable where the intended tense, role or contrast would be unclear."
+      }
+    ],
+    "prompt": "Expand Next week I'll cover Monday, and Priya Thursday.",
+    "answer": "Next week I'll cover Monday, and Priya will cover Thursday."
   }
 ]
