@@ -358,5 +358,125 @@
     ],
     "prompt": "What evidence would make a claim of no practically meaningful effect more defensible?",
     "answer": "Define the bounds of practical equivalence before analysis and obtain a sufficiently precise estimate whose interval lies inside those bounds, using a design that reliably measures exposure."
+  },
+  {
+    "id": "reading_bakery_notice",
+    "area": "reading",
+    "level": "A1",
+    "order": 19,
+    "title": "A bakery pickup card",
+    "summary": "Find the collection window and identify what to bring.",
+    "sections": [
+      {
+        "heading": "Reading strategy",
+        "text": "Read the card once for the date and again for the condition that applies to late collection."
+      },
+      {
+        "heading": "Passage",
+        "text": "North Street Bakery\nOrder 51: two brown loaves and one lemon cake.\nCollect on Saturday between 9 a.m. and noon. Bring this card or show a photo of it. Please call before noon if you cannot come on time. We close at 1 p.m.\nThe cake contains eggs and milk. Keep it in the fridge after collection. The bread is best on the day you collect it."
+      }
+    ],
+    "prompt": "Can you arrive at 12:30 without calling? Can you show a photo instead of the card?",
+    "answer": "No. The collection window ends at noon, even though the shop closes at 1 p.m. Yes, the card explicitly allows a photo."
+  },
+  {
+    "id": "reading_parcel_tracking",
+    "area": "reading",
+    "level": "A2",
+    "order": 20,
+    "title": "Follow a parcel through three updates",
+    "summary": "Build a timeline from short service messages.",
+    "sections": [
+      {
+        "heading": "Reading strategy",
+        "text": "Underline location, time, and the person or place responsible for the next step."
+      },
+      {
+        "heading": "Passage",
+        "text": "Monday, 8:15 a.m. â€” Your parcel has left our warehouse. We expect to deliver it on Wednesday.\nWednesday, 2:40 p.m. â€” We tried to deliver your parcel. Nobody answered. We have not left it outside because the sender asked for a signature.\nWednesday, 5:05 p.m. â€” Your parcel is now at the post office on Hill Road. Bring photo ID and the delivery number. The parcel can be collected from Thursday morning. The post office will keep it until the end of next Wednesday."
+      }
+    ],
+    "prompt": "Where can the customer get the parcel on Thursday, and what two things must they take?",
+    "answer": "At the Hill Road post office. They must take photo ID and the delivery number."
+  },
+  {
+    "id": "reading_science_shadow",
+    "area": "reading",
+    "level": "B1",
+    "order": 21,
+    "title": "Why the same shadow changes length",
+    "summary": "Track the relationship between a model and an observation.",
+    "sections": [
+      {
+        "heading": "Reading strategy",
+        "text": "Separate the observation, explanation, and limits of the classroom experiment."
+      },
+      {
+        "heading": "Passage",
+        "text": "Before the first lesson, students drew a line around the shadow of a stick in the school yard. The shadow reached almost to the wall. When they checked at noon, it was much shorter. The stick had not moved.\nIn class, they held a torch above a pencil. As they lowered the torch towards the edge of the table, its light hit the pencil from the side and the shadow grew longer. The torch model helped explain the yard measurements. When the Sun appears low in the sky, a vertical object generally casts a longer shadow than when the Sun appears high.\nTheir teacher pointed out a limit: the torch was close enough to change how bright the table looked when it moved. This part of the model did not represent the distance between Earth and the Sun."
+      }
+    ],
+    "prompt": "What did the torch model explain, and what did the teacher say it did not represent well?",
+    "answer": "It explained why the shadow grows longer when light arrives at a lower angle. The nearby torch did not represent the distance between Earth and the Sun."
+  },
+  {
+    "id": "reading_memoir_archive",
+    "area": "reading",
+    "level": "B2",
+    "order": 22,
+    "title": "A remembered journey",
+    "summary": "Distinguish what a memoir establishes from what a record can confirm.",
+    "sections": [
+      {
+        "heading": "Reading strategy",
+        "text": "Track the concrete details in each source and notice where the narrator explicitly signals uncertainty."
+      },
+      {
+        "heading": "Passage",
+        "text": "When I tell the story, the station clock always says six. My father is already on the train, tapping a paper bag against the window so that I will see it. I am carrying the smaller suitcase, although my sister insists I carried nothing that day. The paper bag is what I remember most clearly: a dark patch was spreading from the bottom where a peach had split.\nYears later I found the ticket in my fatherâ€™s letters. The conductor had punched it at 6:42. That makes my station clock unlikely, but it does not settle the argument about the suitcase. My sister was standing on the other side of the carriage. She could see my father, but not what was in my hands. I no longer trust the whole picture. I still trust the peach.\nThe ticket office closed in 1984. The station itself remained open for another nine years, a detail I learned from a report in the local paper."
+      }
+    ],
+    "prompt": "Which part of the memory can the ticket challenge? Why is the disagreement about the suitcase harder to resolve?",
+    "answer": "The ticket can challenge the remembered time, although it records a punch rather than the clock reading. It says nothing about the suitcase, and the sister had a limited view."
+  },
+  {
+    "id": "reading_medical_trial_design",
+    "area": "reading",
+    "level": "C1",
+    "order": 23,
+    "title": "Read a trial abstract critically",
+    "summary": "Distinguish a measured outcome from a wider promise.",
+    "sections": [
+      {
+        "heading": "Reading strategy",
+        "text": "Read the conclusion alongside the outcome definition and ask what objective evidence was collected."
+      },
+      {
+        "heading": "Passage",
+        "text": "A fictional trial assigned 240 adults who reported difficulty sleeping to either a four-week guided relaxation program or weekly general health messages. Participants completed the same sleep-quality survey before assignment and immediately after week four. The program group reported a larger improvement. Neither group wore a sleep monitor, and participants knew which program they had received. Follow-up was available for 203 participants. The authors describe the result as evidence that the program improved short-term perceived sleep quality among the people who completed both surveys.\nA press release says the trial proves that the program makes people sleep longer. The trial report discusses the possibility that knowing which group they were in affected what participants reported. The authors recommend using objective measures and longer follow-up in a second trial."
+      }
+    ],
+    "prompt": "Which two changes would be needed to test whether the program produces lasting increases in time asleep?",
+    "answer": "Use an objective sleep-duration measure such as a suitable monitor and collect data beyond the immediate four-week endpoint. This would address duration and persistence separately."
+  },
+  {
+    "id": "reading_legal_scope",
+    "area": "reading",
+    "level": "C2",
+    "order": 24,
+    "title": "Compare the rule, exception and example",
+    "summary": "Resolve the scope of an exception in an institutional policy.",
+    "sections": [
+      {
+        "heading": "Reading strategy",
+        "text": "Identify which sentence creates the obligation, which conditions the exception, and what the illustrative example leaves unresolved."
+      },
+      {
+        "heading": "Passage",
+        "text": "A fictional archive's policy reads: Any person making a copy of a restricted document must obtain written permission. A staff member may make a working copy without permission if it is required to preserve the document and is kept on the secure internal server. Working copies may not be shared outside the archive without separate authorisation.\nThe operational handbook adds: A conservator may scan a damaged letter before repairing it, provided the scan is uploaded to the internal server. Staff sometimes treat this example as a general permission to scan fragile documents. But the wording in the policy turns on whether the copy is required for preservation, a condition the example happens to satisfy and does not remove. The handbook is silent on whether a staff member may send an encrypted copy to a consultant.\nA later circular encourages consultation before irreversible treatment. It does not amend the copy policy or specify how a consultant may inspect the original."
+      }
+    ],
+    "prompt": "Can an employee send a scan to a consultant solely because consultation is encouraged? Explain which permissions are separate.",
+    "answer": "No. The circular encourages consultation but does not authorise external sharing. Making an internal working copy may qualify for the preservation exception. Sharing it outside requires separate authorisation."
   }
 ]
