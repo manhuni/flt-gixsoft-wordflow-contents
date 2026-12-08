@@ -376,5 +376,131 @@
     "transcript": "We can reserve a team for July now. I can confirm the start date once Finance signs off on the budget by 15 June. If approval slips, we'll review the first available slot before making a public announcement.",
     "prompt": "Commit to running a workshop if registrations reach fifteen by Monday, and specify what happens otherwise.",
     "answer": "I'll reserve the room now and confirm the workshop on Monday if at least fifteen people have registered. If we have fewer than fifteen, I'll contact those who signed up and offer a later date."
+  },
+  {
+    "id": "speaking_spell_name",
+    "area": "speaking",
+    "level": "A1",
+    "order": 19,
+    "title": "Spell a name at reception",
+    "summary": "Say and check letters one by one.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Say Itâ€™s â€¦ and then spell the name. If someone hears a wrong letter, repeat the correct one and spell the whole name again."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read one role with the model, then respond aloud to the new situation before revealing the sample answer."
+      }
+    ],
+    "prompt": "Your surname is Park. Spell it. The receptionist hears B instead of P. Correct the letter and repeat the name.",
+    "answer": "Itâ€™s Park. Pâ€“Aâ€“Râ€“K. P, please. Pâ€“Aâ€“Râ€“K.",
+    "transcript": "Receptionist: Whatâ€™s your surname?\nGuest: Itâ€™s Lane. Lâ€“Aâ€“Nâ€“E.\nReceptionist: Lâ€“Aâ€“Mâ€“E?\nGuest: N, please. Lâ€“Aâ€“Nâ€“E."
+  },
+  {
+    "id": "speaking_ask_food_ingredients",
+    "area": "speaking",
+    "level": "A2",
+    "order": 20,
+    "title": "Ask about ingredients at a restaurant",
+    "summary": "Check an ingredient and ask for an alternative.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Ask Does the â€¦ contain â€¦? Wait for a clear answer. Use Could I have â€¦ instead? when you decide to change your order."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read one role with the model, then respond aloud to the new situation before revealing the sample answer."
+      }
+    ],
+    "prompt": "Ask whether a sandwich contains egg. After hearing that it does, ask about another dish before ordering it.",
+    "answer": "Does the sandwich contain egg? Thanks. Does the rice salad contain egg? If it doesnâ€™t, Iâ€™ll have that, please.",
+    "transcript": "Guest: Does the soup contain milk?\nServer: Yes, we add cream.\nGuest: Could I have the tomato salad instead? Does that contain milk?\nServer: No, it doesnâ€™t."
+  },
+  {
+    "id": "speaking_telephone_service_problem",
+    "area": "speaking",
+    "level": "B1",
+    "order": 21,
+    "title": "Explain a service problem by phone",
+    "summary": "Give the reference number, describe the problem and confirm what will happen next.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "State why you are calling before giving background. Read back names or dates that affect the next action."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read one role with the model, then respond aloud to the new situation before revealing the sample answer."
+      }
+    ],
+    "prompt": "Call about booking 709. Your confirmation shows a single room, but you booked a double. Ask when the correction will be confirmed.",
+    "answer": "Iâ€™m calling about booking 709. My confirmation shows a single room, but I booked a double. Could you check that for me? When should I expect a corrected confirmation?",
+    "transcript": "Agent: How can I help?\nCaller: Iâ€™m calling about order 1437. The tracking page says it arrived yesterday, but it isnâ€™t here.\nAgent: Iâ€™ll contact the driver and email you tomorrow morning.\nCaller: Thanks. So I should expect an email tomorrow morning?"
+  },
+  {
+    "id": "speaking_explain_change_to_team",
+    "area": "speaking",
+    "level": "B2",
+    "order": 22,
+    "title": "Explain a change and take questions",
+    "summary": "Describe what changes, what stays the same and who needs to act.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Open with the effective date. Explain the reason briefly and name one action listeners can take. If you do not know an answer, say how you will find it."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read one role with the model, then respond aloud to the new situation before revealing the sample answer."
+      }
+    ],
+    "prompt": "Tell your team that Wednesdayâ€™s meeting moves online, stays at 2 p.m., and requires no new account. Answer a question about the recording when the decision is unknown.",
+    "answer": "Wednesdayâ€™s meeting will be online at 2 p.m. as scheduled. Use the link in the invitation; you donâ€™t need a new account. I havenâ€™t confirmed whether itâ€™ll be recorded, so Iâ€™ll ask the organiser and let you know before the meeting.",
+    "transcript": "Lead: From Monday, send urgent requests to the shared inbox. The phone number stays the same. Please update your shortcuts by Friday.\nColleague: Will the old address forward messages?\nLead: Iâ€™ll check with support and confirm this afternoon."
+  },
+  {
+    "id": "speaking_negotiate_feedback",
+    "area": "speaking",
+    "level": "C1",
+    "order": 23,
+    "title": "Negotiate the scope of feedback",
+    "summary": "Acknowledge a request and agree on the changes that matter for the current draft.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Summarise the feedback before proposing a boundary. Offer a concrete change and a separate time for work outside the immediate scope."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read one role with the model, then respond aloud to the new situation before revealing the sample answer."
+      }
+    ],
+    "prompt": "A reviewer wants new interviews and clearer caveats before Friday. You can revise the caveats by Friday and propose an interview plan next week. Negotiate the scope.",
+    "answer": "I agree the current evidence needs clearer caveats, and I can revise those by Friday. New interviews will take longer. Would it work if I send an interview plan next week and keep Fridayâ€™s draft focused on the existing evidence?",
+    "transcript": "Reviewer: This needs a stronger comparison and a new appendix.\nAuthor: I agree that the comparison needs clearer criteria. I can revise that today. Could we decide after this draft whether the appendix is necessary?\nReviewer: Yes. Show me how you plan to compare the options."
+  },
+  {
+    "id": "speaking_public_question_ambiguous_premise",
+    "area": "speaking",
+    "level": "C2",
+    "order": 24,
+    "title": "Answer a public question with a disputed premise",
+    "summary": "Acknowledge the concern and clarify what the evidence establishes before responding.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Separate the factual premise from the question about what to do next. Name any unresolved issue and commit only to an action you can actually take."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read one role with the model, then respond aloud to the new situation before revealing the sample answer."
+      }
+    ],
+    "prompt": "An audience member asks why a new form drove people away. Applications fell overall, but demand also fell in offices without the form. Respond and identify the comparison that would help.",
+    "answer": "The fall in applications deserves attention. It occurred in offices without the form as well, so the overall decline does not establish that the form drove applicants away. Comparing the size of the decline across otherwise similar offices would help us assess its contribution.",
+    "transcript": "Audience member: Why did the pilot fail when you said it would reduce costs?\nSpeaker: Itâ€™s fair to ask about costs. The pilot met its service target, but we donâ€™t yet know whether it reduced full-year costs. Weâ€™ll publish the comparison once the year-end figures are available."
   }
 ]
