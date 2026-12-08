@@ -502,5 +502,131 @@
     "transcript": "I'd release the reserve once the contractor says the job will cost more than forecast.\n\nThat would turn a contractor's estimate into permission to spend. We could ask for an independent estimate and bring both figures back to the committee.\n\nAn extra meeting might delay urgent repairs. What if we make the review automatic only when the estimated overrun exceeds ten percent?\n\nThat helps, provided review still means checking options, not releasing funds. The existing emergency route can cover cases where there is a safety risk.\n\nThen the minutes should state that estimates above ten percent trigger an independent review. Below that threshold, budget holders retain their usual discretion within the approved limit.\n\nAgreed. Add that any reserve allocation still requires a separate decision, unless the existing emergency procedure applies.",
     "prompt": "What happens above ten percent, what happens below it, and what approval is still required?",
     "answer": "An estimate above ten percent triggers an independent review. Below that, budget holders retain discretion within their approved limit. Reserve spending still requires a separate decision unless the existing emergency procedure applies."
+  },
+  {
+    "id": "listening_swim_announcement",
+    "area": "listening",
+    "level": "A1",
+    "order": 25,
+    "title": "A swimming lesson announcement",
+    "summary": "Listen for a room, a time and an item to bring.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen once for the place, then again for the time and the item."
+      },
+      {
+        "heading": "Review",
+        "text": "Answer from memory first. Reveal the transcript and find the exact words that support your answer."
+      }
+    ],
+    "transcript": "The beginner swimming class starts at nine fifteen today. Please meet at the blue door, next to the ticket desk. Bring a towel. You can leave your shoes in the changing room. The pool door is closed until your teacher arrives.",
+    "prompt": "Where and when should beginners meet, and what should they bring?",
+    "answer": "At the blue door next to the ticket desk at nine fifteen. They should bring a towel."
+  },
+  {
+    "id": "listening_hotel_breakfast",
+    "area": "listening",
+    "level": "A2",
+    "order": 26,
+    "title": "A hotel guest asks about breakfast",
+    "summary": "Distinguish the regular schedule from an early option.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for three times and match each to its action."
+      },
+      {
+        "heading": "Review",
+        "text": "Answer from memory first. Reveal the transcript and find the exact words that support your answer."
+      }
+    ],
+    "transcript": "Guest: What time is breakfast on Sundays?\nReceptionist: The dining room opens at eight. Are you leaving before then?\nGuest: Yes, our taxi comes at seven thirty.\nReceptionist: We can make a breakfast bag. Please order it by nine this evening and collect it from reception in the morning.\nGuest: Two bags, please. We'll pick them up at seven fifteen.",
+    "prompt": "Why does the guest order bags, and when will they collect them?",
+    "answer": "Their taxi leaves before the dining room opens. They will collect the bags at seven fifteen."
+  },
+  {
+    "id": "listening_volunteer_induction",
+    "area": "listening",
+    "level": "B1",
+    "order": 27,
+    "title": "A volunteer's first shift",
+    "summary": "Distinguish the routine from the instructions that apply only on day one.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Make two columns for first-shift instructions and ongoing instructions."
+      },
+      {
+        "heading": "Review",
+        "text": "Answer from memory first. Reveal the transcript and find the exact words that support your answer."
+      }
+    ],
+    "transcript": "On your first shift, come to the main gate fifteen minutes before your start time, so we can make your badge. On later shifts, you can go straight to the tool shed at the start time. Tell me if you haven't used a tool before; I'll pair you with another volunteer. If heavy rain is forecast, check the group message in the morning. Light rain doesn't usually cancel a shift. And if you can't come, please message me directly. Posting in the general group can be easy to miss.",
+    "prompt": "Where should a new volunteer go on their first shift, and who should they contact if absent?",
+    "answer": "They should arrive at the main gate fifteen minutes early and message the speaker directly if they cannot attend."
+  },
+  {
+    "id": "listening_podcast_repair_cafe",
+    "area": "listening",
+    "level": "B2",
+    "order": 28,
+    "title": "A podcast about a repair cafÃ©",
+    "summary": "Separate the headline figure from the detail that qualifies it.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for what the number counts, then for the categories outside it."
+      },
+      {
+        "heading": "Review",
+        "text": "Answer from memory first. Reveal the transcript and find the exact words that support your answer."
+      }
+    ],
+    "transcript": "Host: Your cafÃ© repaired half the items brought in last month. Is that the main measure of success?\nOrganiser: It's one measure. For some things, we found the fault but didn't have the spare part. People could still leave knowing what to order. And sometimes an owner decided not to repair an item after learning the cost.\nHost: So the other half weren't necessarily failed attempts?\nOrganiser: Exactly. We record on-the-day repairs separately from diagnoses and decisions not to go ahead. Otherwise we'd count every useful conversation with no immediate repair as a failure.",
+    "prompt": "Give two reasons an item might not be repaired that day even if the visit was useful.",
+    "answer": "The owner might learn which missing spare part to order, or learn the cost and make an informed decision against repair."
+  },
+  {
+    "id": "listening_museum_oral_history",
+    "area": "listening",
+    "level": "C1",
+    "order": 29,
+    "title": "An oral-history interview about a closed factory",
+    "summary": "Track the shift from personal memory to a claim about records.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Note each milestone and whose perspective gives it importance."
+      },
+      {
+        "heading": "Review",
+        "text": "Answer from memory first. Reveal the transcript and find the exact words that support your answer."
+      }
+    ],
+    "transcript": "Interviewer: You described the whole street as going quiet when the factory shut. Do you remember the actual closing day?\nResident: I remember the last whistle, or at least what I thought was the last one. My brother's team stayed on to empty the workshops, so for him it ended several weeks later. The newspaper dated the closure to the last day of production. That's a reasonable date for the paper. It isn't quite the date my family would use.\nInterviewer: What was different for you?\nResident: For me the quiet came when the morning buses stopped turning at our corner. They ran for another month. That's why I'd hesitate to put one date on the change.",
+    "prompt": "Why can the newspaper date and the residentâ€™s account both make sense?",
+    "answer": "The newspaper dates the end of production. The resident describes lived effects that continued or appeared later, such as clearing the workshops and the buses stopping."
+  },
+  {
+    "id": "listening_evaluation_data_bias",
+    "area": "listening",
+    "level": "C2",
+    "order": 30,
+    "title": "A panel questions an evaluation metric",
+    "summary": "Identify the inference a metric supports and the selection effect that limits it.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for the denominator, clock start and population outside the dashboard."
+      },
+      {
+        "heading": "Review",
+        "text": "Answer from memory first. Reveal the transcript and find the exact words that support your answer."
+      }
+    ],
+    "transcript": "Chair: The dashboard says response times improved after online reporting was introduced. Do we know whether residents got help sooner overall?\nAnalyst: For logged cases, median time from ticket creation to first contact fell. That clock starts after the resident has submitted the form. People who gave up before submission don't appear in the system.\nDirector: Could we compare the hotline with online reporting?\nAnalyst: Yes, provided we use a comparable start point and allow for differences in the cases users bring to each route. We should also ask a sample of residents about attempts that never produced a ticket.\nChair: So the dashboard can still tell us how our teams handled received cases, but it can't tell us whether seeking help got easier.\nAnalyst: That's the distinction I'd put in the report.",
+    "prompt": "What does the improved metric support, and what two limitations matter for a comparison between reporting channels?",
+    "answer": "It supports faster first contact for logged cases after ticket creation. A comparison needs a common start point that considers attempts before submission and must account for differences in case mix between routes."
   }
 ]
