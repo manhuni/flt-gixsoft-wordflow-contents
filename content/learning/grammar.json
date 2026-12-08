@@ -1578,5 +1578,305 @@
     ],
     "prompt": "Expand Next week I'll cover Monday, and Priya Thursday.",
     "answer": "Next week I'll cover Monday, and Priya will cover Thursday."
+  },
+  {
+    "id": "grammar_basic_conjunctions",
+    "area": "grammar",
+    "level": "A1",
+    "order": 80,
+    "title": "And, but and or",
+    "summary": "Join words or clauses according to the relation you want to express.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Join words or clauses according to the relation you want to express."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "And adds a detail, but signals contrast, and or presents an alternative. In You can wait here or come back later, the subject and modal apply to both options."
+      }
+    ],
+    "prompt": "Join the pair with the best conjunction: The bag is small. It is heavy.",
+    "answer": "The bag is small, but it is heavy."
+  },
+  {
+    "id": "grammar_object_pronouns",
+    "area": "grammar",
+    "level": "A1",
+    "order": 81,
+    "title": "Subject and object pronoun forms",
+    "summary": "Choose a pronoun form according to its role in a clause or prepositional phrase.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Choose a pronoun form according to its role in a clause or prepositional phrase."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I called her uses I as subject and her as object. She called me reverses the roles. Use object forms after ordinary prepositions: with us, for them."
+      }
+    ],
+    "prompt": "Correct: Me called they, then went with she.",
+    "answer": "I called them, then went with her."
+  },
+  {
+    "id": "grammar_adjective_order",
+    "area": "grammar",
+    "level": "A2",
+    "order": 82,
+    "title": "Order of adjectives before a noun",
+    "summary": "Natural adjective order reflects meaning and context",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Natural adjective order reflects meaning and context. Broad evaluations commonly precede physical properties, and a noun's material or close classifier tends to sit near the head."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "A lovely small wooden box sounds natural as a neutral description. The emphasis can change in contexts that coordinate adjectives: The room was small but bright."
+      }
+    ],
+    "prompt": "Put these in a natural neutral order: a chair, wooden, comfortable, small.",
+    "answer": "A comfortable small wooden chair."
+  },
+  {
+    "id": "grammar_comparative_modifiers",
+    "area": "grammar",
+    "level": "A2",
+    "order": 83,
+    "title": "Modify a comparative and express equality",
+    "summary": "Use much, far or a little with a comparative, and as…as for equality.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use much, far or a little with a comparative, and as…as for equality."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The new route is much shorter. This room is a little colder. The two doors are as wide as each other. Say much better, rather than very better."
+      }
+    ],
+    "prompt": "Rewrite The new bag is very lighter and The bags are the same size using a comparative modifier and as…as.",
+    "answer": "The new bag is much lighter. The bags are as large as each other."
+  },
+  {
+    "id": "grammar_indefinite_place_adverbs",
+    "area": "grammar",
+    "level": "A2",
+    "order": 84,
+    "title": "Somewhere, anywhere and nowhere",
+    "summary": "Use somewhere for an unspecified place, anywhere commonly with questions or negatives, and nowhere for absence of a place.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use somewhere for an unspecified place, anywhere commonly with questions or negatives, and nowhere for absence of a place."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I left it somewhere upstairs. Did you go anywhere yesterday? There's nowhere to sit. Anywhere can also express free choice: Sit anywhere."
+      }
+    ],
+    "prompt": "Rewrite I didn't find a place to sit using nowhere and no additional negative.",
+    "answer": "I found nowhere to sit."
+  },
+  {
+    "id": "grammar_object_complement",
+    "area": "grammar",
+    "level": "B1",
+    "order": 85,
+    "title": "Objects and object complements",
+    "summary": "An object complement gives a description, name or resulting state of the object.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "An object complement gives a description, name or resulting state of the object."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "They painted the door green means green describes the door after painting. They elected Mara chair gives Mara a role. Compare They sent Mara a letter, where a letter is a separate object."
+      }
+    ],
+    "prompt": "Identify the object and its resulting state: We left the window open.",
+    "answer": "The window is the object. Open describes its state."
+  },
+  {
+    "id": "grammar_degree_result",
+    "area": "grammar",
+    "level": "B1",
+    "order": 86,
+    "title": "So and such with result clauses",
+    "summary": "Use so with adjectives and adverbs, and such with noun phrases",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use so with adjectives and adverbs, and such with noun phrases. A that-clause can give the result."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "It was so cold that the lake froze. It was such a cold night that the lake froze. With plural or mass nouns there is no singular article: such heavy rain."
+      }
+    ],
+    "prompt": "Rewrite It was so noisy that I couldn't work using such and the noun room.",
+    "answer": "It was such a noisy room that I couldn't work."
+  },
+  {
+    "id": "grammar_adverb_position",
+    "area": "grammar",
+    "level": "B1",
+    "order": 87,
+    "title": "Place adverbs to show what they modify",
+    "summary": "Time, manner and sentence adverbs can occupy different positions",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Time, manner and sentence adverbs can occupy different positions. Move a modifier only when the intended scope stays clear."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "We waited outside yesterday gives place and time. Fortunately, we waited outside treats the entire choice as fortunate. We only waited outside can be ambiguous without context or spoken focus."
+      }
+    ],
+    "prompt": "Rewrite Luckily the alarm sounded early to show the alarm itself sounded in a lucky way, if any.",
+    "answer": "The original normally means it was fortunate that the alarm sounded early. To describe the alarm's sound, use a manner phrase such as The alarm sounded sharply."
+  },
+  {
+    "id": "grammar_noun_phrase_structure",
+    "area": "grammar",
+    "level": "B2",
+    "order": 88,
+    "title": "Heads, modifiers and complements in noun phrases",
+    "summary": "Find the head to determine what the whole phrase denotes",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Find the head to determine what the whole phrase denotes. Complements can supply information selected by a noun."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "In the recent decision to close the pool, decision is the head. Recent modifies it, and to close the pool specifies the content of the decision. In a box of old photos, box is the head."
+      }
+    ],
+    "prompt": "Find the head and the complement in two proposals to extend the trial.",
+    "answer": "Proposals is the head; to extend the trial specifies the content of the proposals."
+  },
+  {
+    "id": "grammar_apposition",
+    "area": "grammar",
+    "level": "B2",
+    "order": 89,
+    "title": "Apposition with names and descriptions",
+    "summary": "Apposition supplies a second expression for the same person or thing",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Apposition supplies a second expression for the same person or thing. Supplementary apposition is usually set off by punctuation."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Nadia, our chair, called the meeting. Our chair Nadia called the meeting can be used when the name identifies which chair is meant. The comma version treats the description as supplementary."
+      }
+    ],
+    "prompt": "Add punctuation when everyone already knows which river is meant: The Ouse the river behind the station flooded overnight.",
+    "answer": "The Ouse, the river behind the station, flooded overnight."
+  },
+  {
+    "id": "grammar_concessive_clauses",
+    "area": "grammar",
+    "level": "B2",
+    "order": 90,
+    "title": "Although, despite and even if",
+    "summary": "Choose a concessive structure by its complement and by whether the concession is presented as true or hypothetical.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Choose a concessive structure by its complement and by whether the concession is presented as true or hypothetical."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Although the road was icy, we continued presents the ice as factual. Despite the ice takes a noun phrase. Even if the road is icy, we will continue leaves the ice hypothetical."
+      }
+    ],
+    "prompt": "Rewrite Although it rained, they finished using despite. Then make the rain hypothetical.",
+    "answer": "Despite the rain, they finished. Even if it rains, they will finish."
+  },
+  {
+    "id": "grammar_exclamatives",
+    "area": "grammar",
+    "level": "C1",
+    "order": 91,
+    "title": "Exclamatives and degree emphasis",
+    "summary": "English exclamatives can foreground a degree or quality",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "English exclamatives can foreground a degree or quality. Their word order differs from an ordinary interrogative."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "What a difficult question that was! How quickly the queue moved! In a neutral question, use How quickly did the queue move? The auxiliary inversion belongs to the question form."
+      }
+    ],
+    "prompt": "Turn The instructions were remarkably clear into an exclamative with how.",
+    "answer": "How clear the instructions were!"
+  },
+  {
+    "id": "grammar_wh_ever_concessives",
+    "area": "grammar",
+    "level": "C1",
+    "order": 92,
+    "title": "Whoever, whatever and however concessives",
+    "summary": "A wh-ever expression can introduce a condition covering a range of possibilities.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A wh-ever expression can introduce a condition covering a range of possibilities."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Whatever route we choose, we need a map means the need holds across choices. However carefully you check, some errors may escape notice means the risk persists regardless of degree."
+      }
+    ],
+    "prompt": "Rewrite No matter how hard we try, we cannot finish today using however.",
+    "answer": "However hard we try, we cannot finish today."
+  },
+  {
+    "id": "grammar_supplement_ambiguity",
+    "area": "grammar",
+    "level": "C2",
+    "order": 93,
+    "title": "Supplementary clauses and their anchors",
+    "summary": "A supplementary clause can comment on a noun phrase or on the preceding proposition",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A supplementary clause can comment on a noun phrase or on the preceding proposition. Make the intended anchor explicit when it matters."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I sent the revised schedule, which surprised the team can mean the action surprised them or the schedule did. The team was surprised that I sent it makes the action the source of surprise."
+      }
+    ],
+    "prompt": "Rewrite They rejected the proposal, which alarmed us so the decision to reject caused the alarm.",
+    "answer": "We were alarmed by their decision to reject the proposal."
+  },
+  {
+    "id": "grammar_generic_reference",
+    "area": "grammar",
+    "level": "C2",
+    "order": 94,
+    "title": "Generic and specific noun-phrase reference",
+    "summary": "A noun phrase can refer to a type or group generally, or to particular individuals in context.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A noun phrase can refer to a type or group generally, or to particular individuals in context."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Bees are important pollinators makes a generic claim. The bees in this hive are unusually active selects a particular group. A bee has six legs treats a representative member as a way to describe the class."
+      }
+    ],
+    "prompt": "Rewrite The old bicycles need regular maintenance as a generalisation about old bicycles.",
+    "answer": "Old bicycles need regular maintenance."
   }
 ]
