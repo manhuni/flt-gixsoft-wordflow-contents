@@ -80,3 +80,9 @@ gói. Metadata chưa duyệt vẫn nằm trong nguồn gốc nhưng không xuấ
 
 Kiểm tra phần bổ sung bằng `python tools/check_additive.py <published-ref>`
 và `python tools/publish.py --check` trước khi push.
+
+## Learning library
+
+The eight files in `content/learning/` contain independently editable lessons by area. Each lesson has a stable `id`, an `area` matching its filename, a CEFR `level` from A1 to C2, a positive display `order`, a `title`, a `summary`, at least two `sections` with `heading` and `text`, and a practice `prompt` and model `answer`. Listening lessons require a `transcript`. Pronunciation and speaking lessons may include one for playback with the Android speech engine.
+
+To add a lesson, copy an existing record from the relevant area, give it a new ID, place it at the intended order, and write original teaching material and a model answer. Keep existing IDs when correcting a lesson so app references remain stable. Run `python tools/publish.py --check` before committing. The publish workflow includes the lesson table in the regular offline pack. Apps with the learning library can download the resulting pack through Offline Content.

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "speaking_introductions",
+    "area": "speaking",
+    "level": "A1",
+    "order": 1,
+    "title": "Introduce yourself and continue a conversation",
+    "summary": "Take turns and ask a follow-up question.",
+    "sections": [
+      {
+        "heading": "Useful language",
+        "text": "Hi, I'm Maya. Nice to meet you. Where are you from? What do you do? Take turns rather than asking several questions at once."
+      },
+      {
+        "heading": "Role-play",
+        "text": "A: Hi, I'm Maya. Are you new here?\nB: Yes, I started today. I'm Lee.\nA: Nice to meet you, Lee. Which team are you joining?"
+      }
+    ],
+    "prompt": "Introduce yourself and ask your partner one follow-up question.",
+    "answer": "Hi, I'm Alex. Nice to meet you. Which team are you joining?",
+    "transcript": "Hi, I’m Maya. Are you new here?\nYes, I started today. I’m Lee.\nNice to meet you, Lee. Which team are you joining?"
+  },
+  {
+    "id": "speaking_requests",
+    "area": "speaking",
+    "level": "A2",
+    "order": 2,
+    "title": "Make and respond to a polite request",
+    "summary": "Give the listener enough context to accept or offer an alternative.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Use Could you …? for a polite request. Respond with Sure or Sorry, I can’t right now. If useful, offer a specific alternative."
+      },
+      {
+        "heading": "Worked example",
+        "text": "A: Could you help me carry this box? B: Sorry, I’m on a call. I can help in five minutes."
+      }
+    ],
+    "prompt": "Ask a colleague to cover the desk for ten minutes.",
+    "answer": "Could you cover the desk for ten minutes, please?",
+    "transcript": "Could you help me carry this box?\nSorry, I’m on a call. I can help in five minutes.\nThanks. Five minutes is fine."
+  },
+  {
+    "id": "speaking_clarification",
+    "area": "speaking",
+    "level": "B1",
+    "order": 3,
+    "title": "Clarify instructions without interrupting the flow",
+    "summary": "Check your understanding and ask for a precise detail.",
+    "sections": [
+      {
+        "heading": "Useful language",
+        "text": "Can I just check…? asks politely for confirmation. When you say Friday, do you mean this Friday? asks about an ambiguity. Repeat the agreed point at the end."
+      },
+      {
+        "heading": "Role-play",
+        "text": "A: Please send the form before the review.\nB: Can I just check when the review starts?\nA: At two.\nB: So you need the form before two. Got it."
+      }
+    ],
+    "prompt": "Ask for clarification: ‘Send the short version before the meeting.’",
+    "answer": "Can I just check which version you mean by ‘short’, and what time the meeting starts?",
+    "transcript": "Please send the form before the review.\nCan I just check when the review starts?\nAt two.\nSo you need the form before two. Got it."
+  },
+  {
+    "id": "speaking_negotiation",
+    "area": "speaking",
+    "level": "B2",
+    "order": 4,
+    "title": "Negotiate a deadline",
+    "summary": "Explain constraints, offer a trade-off and confirm the agreement.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Acknowledge the original request. State what is feasible and pair it with a specific alternative."
+      },
+      {
+        "heading": "Worked example",
+        "text": "A: Could you finish the full report by Friday? B: I can send the summary on Friday and the full report on Monday. Would that work?"
+      }
+    ],
+    "prompt": "You need two more days. Propose a partial delivery.",
+    "answer": "I can share the draft charts on Thursday and the full analysis on Saturday. Would that give you enough for the meeting?",
+    "transcript": "Could you finish the full report by Friday?\nI can send the summary on Friday and the full report on Monday. Would that work?\nYes. The summary is enough for our Friday meeting."
+  },
+  {
+    "id": "speaking_discussion",
+    "area": "speaking",
+    "level": "C1",
+    "order": 5,
+    "title": "Challenge a proposal tactfully",
+    "summary": "Distinguish a concern about an assumption from rejecting the plan.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Start with the part you accept. Identify the assumption that needs evidence and ask a focused question."
+      },
+      {
+        "heading": "Worked example",
+        "text": "I can see the benefits of the new process. My concern is the training time. What happens if we cannot train everyone before launch?"
+      }
+    ],
+    "prompt": "Challenge a claim about customer demand without dismissing the speaker.",
+    "answer": "I see why the early response is encouraging. Do we know whether the sample represents customers who have not used the service before?",
+    "transcript": "I can see the benefits of the new process. My concern is the training time. What happens if we cannot train everyone before launch?\nWe could start with one team and expand gradually."
+  },
+  {
+    "id": "speaking_mediation",
+    "area": "speaking",
+    "level": "C2",
+    "order": 6,
+    "title": "Mediate a disagreement and agree next steps",
+    "summary": "Represent both positions accurately and turn the discussion into an actionable decision.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Paraphrase the positions in neutral terms. Identify the shared aim. Propose a decision that can be revisited with better evidence."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Both teams want fewer delays. Support prefers a steady rollout; Engineering wants early performance data. Could we run a small trial, with explicit stop criteria, and review it after a week?"
+      }
+    ],
+    "prompt": "Help two teams agree when one wants speed and the other wants more testing.",
+    "answer": "We share the aim of launching safely and soon. Could we agree on a short pilot with clear success and stop criteria, then make the launch decision together?",
+    "transcript": "Both teams want fewer delays. Support prefers a steady rollout. Engineering wants early performance data. Could we run a small trial, with explicit stop criteria, and review it after a week?"
+  },
+  {
+    "id": "speaking_ordering",
+    "area": "speaking",
+    "level": "A1",
+    "order": 7,
+    "title": "Order a drink and confirm the size",
+    "summary": "Ask for an item and respond to a simple follow-up.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Start with Can I have...? Give the size when asked. Use That's all, thanks to finish the order."
+      },
+      {
+        "heading": "Model response",
+        "text": "A: Hi. What can I get you?\nB: Can I have a tea, please?\nA: Small or large?\nB: Small, please. That's all, thanks."
+      }
+    ],
+    "transcript": "Hi. What can I get you?\nCan I have a tea, please?\nSmall or large?\nSmall, please. That's all, thanks.",
+    "prompt": "Order a large coffee and decline anything else.",
+    "answer": "Can I have a large coffee, please? No, that's all, thanks."
+  },
+  {
+    "id": "speaking_information_desk",
+    "area": "speaking",
+    "level": "A1",
+    "order": 8,
+    "title": "Find a place in a public building",
+    "summary": "Ask where something is and check the direction.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Open with Excuse me. Ask where a place is, then repeat the key detail as a short question if you need to check it."
+      },
+      {
+        "heading": "Model response",
+        "text": "A: Excuse me, where are the toilets?\nB: They're upstairs, next to the lift.\nA: Upstairs, next to the lift?\nB: That's right.\nA: Thanks!"
+      }
+    ],
+    "transcript": "Excuse me, where are the toilets?\nThey're upstairs, next to the lift.\nUpstairs, next to the lift?\nThat's right.\nThanks!",
+    "prompt": "Ask for the ticket office. Check that it is next to the entrance.",
+    "answer": "Excuse me, where is the ticket office? Next to the entrance? Thank you."
+  },
+  {
+    "id": "speaking_reschedule",
+    "area": "speaking",
+    "level": "A2",
+    "order": 9,
+    "title": "Reschedule an appointment",
+    "summary": "Explain briefly, suggest a new time and confirm the agreement.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Identify the appointment before explaining the problem. Offer a concrete alternative and repeat the agreed time before ending the call."
+      },
+      {
+        "heading": "Model response",
+        "text": "A: Hi, I have an appointment on Tuesday at two. Could I move it to Thursday?\nB: Thursday at four is free. Does that work?\nA: Yes, Thursday at four. Thank you for changing it."
+      }
+    ],
+    "transcript": "Hi, I have an appointment on Tuesday at two. Could I move it to Thursday?\nThursday at four is free. Does that work?\nYes, Thursday at four. Thank you for changing it.",
+    "prompt": "Move a Wednesday morning appointment to Friday afternoon. Ask for the exact time.",
+    "answer": "Hi, I have an appointment on Wednesday morning. Could I move it to Friday afternoon, please? What time is available?"
+  },
+  {
+    "id": "speaking_return_item",
+    "area": "speaking",
+    "level": "A2",
+    "order": 10,
+    "title": "Ask to exchange something",
+    "summary": "Describe the problem politely and say what outcome you want.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "State what you bought, explain the problem using one clear detail, then ask whether an exchange is possible."
+      },
+      {
+        "heading": "Model response",
+        "text": "A: Hi, I bought these shoes yesterday. They're too small. Could I exchange them for a larger size?\nB: Do you have the receipt?\nA: Yes, here it is."
+      }
+    ],
+    "transcript": "Hi, I bought these shoes yesterday. They're too small. Could I exchange them for a larger size?\nDo you have the receipt?\nYes, here it is.",
+    "prompt": "Ask to exchange a lamp that does not turn on. Say you have the receipt.",
+    "answer": "Hi, I bought this lamp yesterday, but it doesn't turn on. Could I exchange it? I have the receipt here."
+  },
+  {
+    "id": "speaking_misunderstanding",
+    "area": "speaking",
+    "level": "B1",
+    "order": 11,
+    "title": "Repair a misunderstanding",
+    "summary": "Correct one detail without derailing the conversation.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Signal the correction calmly, repeat the detail and check the next action. If the mistake was yours, acknowledge it in one sentence and move on."
+      },
+      {
+        "heading": "Model response",
+        "text": "A: I'll send you the slides next Friday.\nB: Sorry, I meant this Friday, the twelfth. Is that still enough time?\nA: Yes, thanks for clarifying. I'll review them on Monday."
+      }
+    ],
+    "transcript": "I'll send you the slides next Friday.\nSorry, I meant this Friday, the twelfth. Is that still enough time?\nYes, thanks for clarifying. I'll review them on Monday.",
+    "prompt": "Your partner says the meeting is in Room Four. It is on the fourth floor in Room Two. Correct and check.",
+    "answer": "Just to clarify, it's on the fourth floor, in Room Two. Can you still meet us there at ten?"
+  },
+  {
+    "id": "speaking_experience_story",
+    "area": "speaking",
+    "level": "B1",
+    "order": 12,
+    "title": "Tell a short story in conversation",
+    "summary": "Set the scene, explain a complication and finish with a result.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Keep the opening brief. Use one time marker to orient the listener and another for the turning point. Invite a reaction or return a question to the listener."
+      },
+      {
+        "heading": "Model response",
+        "text": "We went camping last weekend. On the first evening, our tent started leaking. A family nearby lent us a spare cover, so we stayed dry. Have you ever had something like that happen?"
+      }
+    ],
+    "transcript": "We went camping last weekend. On the first evening, our tent started leaking. A family nearby lent us a spare cover, so we stayed dry. Have you ever had something like that happen?",
+    "prompt": "Tell a short story about a late bus and an unexpected solution.",
+    "answer": "I missed the last bus on Saturday. While I was looking for a taxi, a friend called and offered me a lift. We got home before the rain started. What would you have done?"
+  },
+  {
+    "id": "speaking_job_interview",
+    "area": "speaking",
+    "level": "B2",
+    "order": 13,
+    "title": "Answer an interview question with evidence",
+    "summary": "Use a concrete example to show what you did and what changed.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Give just enough context to explain the constraint. Distinguish your action from the team's work. End with an observable result and avoid inventing figures."
+      },
+      {
+        "heading": "Model response",
+        "text": "Two colleagues had interpreted the instructions differently. I put both interpretations side by side, asked the client to confirm the intended one and updated the shared checklist. The next batch passed review without the same error."
+      }
+    ],
+    "transcript": "Two colleagues had interpreted the instructions differently. I put both interpretations side by side, asked the client to confirm the intended one and updated the shared checklist. The next batch passed review without the same error.",
+    "prompt": "Describe a time you handled unclear instructions. Include a constraint and an outcome.",
+    "answer": "A supplier needed a response by noon, but the brief gave two delivery dates. I checked the contract, called the project lead and sent a written confirmation to both teams. The supplier booked the agreed date before the cutoff."
+  },
+  {
+    "id": "speaking_facilitate_discussion",
+    "area": "speaking",
+    "level": "B2",
+    "order": 14,
+    "title": "Bring a group discussion back on track",
+    "summary": "Acknowledge the detour and give the group a decision to make.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Summarise the unresolved point in neutral language. Park related issues with a clear place to revisit them. Ask a bounded question that leads to a decision."
+      },
+      {
+        "heading": "Model response",
+        "text": "Transport costs are worth discussing, but today we need to choose a date. I'll add costs to tomorrow's agenda. Of the two dates still available, which works for people on the late shift?"
+      }
+    ],
+    "transcript": "Transport costs are worth discussing, but today we need to choose a date. I'll add costs to tomorrow's agenda. Of the two dates still available, which works for people on the late shift?",
+    "prompt": "People are debating the venue. Tonight's objective is to choose a recruitment target. Acknowledge the venue issue and ask a focused question.",
+    "answer": "The venue will affect capacity, so let's put it on our next agenda. For tonight, which recruitment target can we support with the volunteers we already have?"
+  },
+  {
+    "id": "speaking_respond_to_critique",
+    "area": "speaking",
+    "level": "C1",
+    "order": 15,
+    "title": "Respond to a skeptical question after a talk",
+    "summary": "Address the question directly while keeping uncertainty visible.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Restate the issue briefly if the question is compound. Separate what the evidence supports from what it leaves open. Offer a proportionate next test."
+      },
+      {
+        "heading": "Model response",
+        "text": "You're asking whether the effect reflects the tool or the extra training. Our pilot changed both, so we can't separate them. The next comparison will hold training constant and vary access to the tool."
+      }
+    ],
+    "transcript": "You're asking whether the effect reflects the tool or the extra training. Our pilot changed both, so we can't separate them. The next comparison will hold training constant and vary access to the tool.",
+    "prompt": "Respond to a listener who asks whether a short pilot proves a long-term benefit.",
+    "answer": "It establishes an improvement during the pilot period. We haven't measured whether that improvement persists. I'd follow the same group for another term and compare it with a group using the previous process."
+  },
+  {
+    "id": "speaking_escalate_problem",
+    "area": "speaking",
+    "level": "C1",
+    "order": 16,
+    "title": "Raise a problem with a senior colleague",
+    "summary": "State the impact and request a decision while preserving a working relationship.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Open with the observable problem. Explain what has already been tried, then offer two viable options. Give the decision deadline and state what depends on it."
+      },
+      {
+        "heading": "Model response",
+        "text": "We're missing two approvals for Friday's rollout. I've checked whether we can cover them during normal hours, and neither reviewer is available. Could you assign a substitute by noon, or should we move the rollout to Monday?"
+      }
+    ],
+    "transcript": "We're missing two approvals for Friday's rollout. I've checked whether we can cover them during normal hours, and neither reviewer is available. Could you assign a substitute by noon, or should we move the rollout to Monday?",
+    "prompt": "Escalate a delayed accessibility review. A limited launch or a postponement is possible.",
+    "answer": "The accessibility review won't finish before Thursday's launch. We've checked for another reviewer and no one is available. Could we agree by tomorrow whether to launch only the reviewed sections or postpone the full release?"
+  },
+  {
+    "id": "speaking_neutral_summary",
+    "area": "speaking",
+    "level": "C2",
+    "order": 17,
+    "title": "Summarise disagreement without flattening it",
+    "summary": "Represent competing claims and identify a test both parties can accept.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Name the shared principle. Distinguish disagreement about evidence from disagreement about values or priorities. Ask each party to confirm that your summary captures their concern."
+      },
+      {
+        "heading": "Model response",
+        "text": "You both want quicker access. One of you doubts the current figures capture long waits, while the other accepts the figures but gives average waiting time greater weight. Would a breakdown by appointment slot help us decide which changes to trial?"
+      }
+    ],
+    "transcript": "You both want quicker access. One of you doubts the current figures capture long waits, while the other accepts the figures but gives average waiting time greater weight. Would a breakdown by appointment slot help us decide which changes to trial?",
+    "prompt": "Summarise a disagreement over extending library hours. One side doubts demand; the other accepts demand but worries about staffing costs.",
+    "answer": "Both sides want the service to reach more readers. One side questions whether enough people would use evening hours. The other expects demand but is concerned about staffing costs. Could we measure evening visits and cost per visit during a four-week trial?"
+  },
+  {
+    "id": "speaking_conditional_commitment",
+    "area": "speaking",
+    "level": "C2",
+    "order": 18,
+    "title": "Make a conditional commitment explicit",
+    "summary": "Agree to an action with a measurable trigger and clearly stated limits.",
+    "sections": [
+      {
+        "heading": "Speaking strategy",
+        "text": "Distinguish what you can commit to now from what depends on a future check. Name who will make that check, when it will happen and what happens if the condition fails."
+      },
+      {
+        "heading": "Model response",
+        "text": "We can reserve a team for July now. I can confirm the start date once Finance signs off on the budget by 15 June. If approval slips, we'll review the first available slot before making a public announcement."
+      }
+    ],
+    "transcript": "We can reserve a team for July now. I can confirm the start date once Finance signs off on the budget by 15 June. If approval slips, we'll review the first available slot before making a public announcement.",
+    "prompt": "Commit to running a workshop if registrations reach fifteen by Monday, and specify what happens otherwise.",
+    "answer": "I'll reserve the room now and confirm the workshop on Monday if at least fifteen people have registered. If we have fewer than fifteen, I'll contact those who signed up and offer a later date."
+  }
+]

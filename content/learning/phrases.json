@@ -1,0 +1,362 @@
+[
+  {
+    "id": "phrases_social_formulas",
+    "area": "phrases",
+    "level": "A1",
+    "order": 1,
+    "title": "Everyday social expressions",
+    "summary": "Respond naturally to greetings and thanks.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Good morning and Hi suit different registers. Reply to Nice to meet you with Nice to meet you too."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Reply to Thank you with You’re welcome or No problem in a casual setting. As a polite reply to an apology, try That’s all right."
+      }
+    ],
+    "prompt": "Respond to: Thanks for showing me the room.",
+    "answer": "You’re welcome."
+  },
+  {
+    "id": "phrases_collocations",
+    "area": "phrases",
+    "level": "A2",
+    "order": 2,
+    "title": "Common verb–noun collocations",
+    "summary": "Learn which words regularly appear together.",
+    "sections": [
+      {
+        "heading": "Natural combinations",
+        "text": "Make a decision, take a break, do homework and have a chat are common combinations. Learn the verb and its noun as a unit."
+      },
+      {
+        "heading": "Whole expressions",
+        "text": "We made a decision after lunch. Let's take a short break. Can we have a quick chat? Adjectives such as short and quick can fit between the verb and noun."
+      }
+    ],
+    "prompt": "Choose the verbs: ___ a decision and ___ a break.",
+    "answer": "make a decision; take a break."
+  },
+  {
+    "id": "phrases_phrasal_verbs",
+    "area": "phrases",
+    "level": "B1",
+    "order": 3,
+    "title": "Phrasal verbs and object position",
+    "summary": "Use separable and inseparable phrasal verbs accurately.",
+    "sections": [
+      {
+        "heading": "Separable",
+        "text": "Turn off the lights and turn the lights off are both possible. With an object pronoun, use turn them off."
+      },
+      {
+        "heading": "Inseparable",
+        "text": "Look after the dog becomes look after it. The pronoun stays after after. Learn position with each sense."
+      }
+    ],
+    "prompt": "Replace the objects with pronouns: turn off the lights; look after the dog.",
+    "answer": "turn them off; look after it."
+  },
+  {
+    "id": "phrases_idioms",
+    "area": "phrases",
+    "level": "B1",
+    "order": 4,
+    "title": "Idioms in context",
+    "summary": "Interpret figurative expressions from context and register.",
+    "sections": [
+      {
+        "heading": "Figurative meaning",
+        "text": "Break the ice means make people feel comfortable at the start of a social encounter. It does not describe breaking anything in that use."
+      },
+      {
+        "heading": "Appropriate register",
+        "text": "Under the weather is a casual way to say you feel unwell. In a clinical report use precise symptoms instead."
+      }
+    ],
+    "prompt": "Interpret: The host asked a simple question to break the ice.",
+    "answer": "The question helped the group relax and begin talking."
+  },
+  {
+    "id": "phrases_fixed_pairs",
+    "area": "phrases",
+    "level": "B2",
+    "order": 5,
+    "title": "Fixed word pairs and binomials",
+    "summary": "Recognise conventional word order in fixed pairs.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "English tends to use fixed sequences: sooner or later, safe and sound, and trial and error. Reversing them often sounds unnatural."
+      },
+      {
+        "heading": "Worked example",
+        "text": "The team found a solution by trial and error. All the hikers came back safe and sound."
+      }
+    ],
+    "prompt": "Reorder: sound and safe.",
+    "answer": "safe and sound"
+  },
+  {
+    "id": "phrases_academic_bundles",
+    "area": "phrases",
+    "level": "C1",
+    "order": 6,
+    "title": "Academic phrase bundles",
+    "summary": "Choose formulaic phrases that state the strength of evidence.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Use is consistent with for evidence compatible with an interpretation. Use demonstrates only where the evidence directly establishes the claim."
+      },
+      {
+        "heading": "Worked example",
+        "text": "The increase is consistent with a seasonal effect. A plausible alternative is improved data collection."
+      }
+    ],
+    "prompt": "Write a cautious version of: The increase proves that the policy worked.",
+    "answer": "The increase is consistent with an effect of the policy."
+  },
+  {
+    "id": "phrases_idiom_register",
+    "area": "phrases",
+    "level": "C2",
+    "order": 7,
+    "title": "Idioms, stance and register",
+    "summary": "Notice figurative language that frames a dispute.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Moving the goalposts accuses someone of changing requirements after the work has begun. It is a stronger accusation than revising the criteria."
+      },
+      {
+        "heading": "Worked example",
+        "text": "In a neutral report, write The approval criteria changed after submission. In opinion writing, moving the goalposts can communicate the writer’s stance."
+      }
+    ],
+    "prompt": "Give a neutral version of: They moved the goalposts again.",
+    "answer": "They revised the assessment criteria again after the assessment started."
+  },
+  {
+    "id": "phrases_daily_routines",
+    "area": "phrases",
+    "level": "A1",
+    "order": 8,
+    "title": "Daily routine collocations",
+    "summary": "Learn common verb and noun combinations as whole units.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Learn common verb and noun combinations as whole units."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Say have breakfast, take a shower, get dressed and go to bed. In many British contexts, have a shower is equally natural."
+      }
+    ],
+    "prompt": "Complete: I usually ___ dressed before I ___ breakfast.",
+    "answer": "get; have."
+  },
+  {
+    "id": "phrases_time_chunks",
+    "area": "phrases",
+    "level": "A1",
+    "order": 9,
+    "title": "Useful expressions for telling time",
+    "summary": "Learn patterns that tell someone when to act.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Learn patterns that tell someone when to act."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Say at noon for an exact time, around noon for an approximate time, and by noon for a deadline. I'll be there by noon allows an earlier arrival."
+      }
+    ],
+    "prompt": "Which phrase gives the latest acceptable time: at noon, around noon or by noon?",
+    "answer": "By noon."
+  },
+  {
+    "id": "phrases_travel_chunks",
+    "area": "phrases",
+    "level": "A2",
+    "order": 10,
+    "title": "Common travel collocations",
+    "summary": "Combine travel verbs with the things they naturally take.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Combine travel verbs with the things they naturally take."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Catch a bus means board it in time; miss a bus means fail to catch it. You can book a seat, get on a bus, get off at a stop, and change trains."
+      }
+    ],
+    "prompt": "Complete: We ___ the first train, so we had to ___ trains at York instead.",
+    "answer": "missed; change."
+  },
+  {
+    "id": "phrases_household_particles",
+    "area": "phrases",
+    "level": "A2",
+    "order": 11,
+    "title": "Phrasal verbs for household tasks",
+    "summary": "Practise particles and pronoun placement.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Practise particles and pronoun placement."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Turn the light off and turn off the light both work. With it, say turn it off. Put the books away follows the same pattern: put them away."
+      }
+    ],
+    "prompt": "Replace the noun with a pronoun: Take out the rubbish.",
+    "answer": "Take it out."
+  },
+  {
+    "id": "phrases_look_patterns",
+    "area": "phrases",
+    "level": "B1",
+    "order": 12,
+    "title": "Look after, look into and look up",
+    "summary": "Distinguish meanings and test which objects can move.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Distinguish meanings and test which objects can move."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Look after the children means care for them. Look into a complaint means investigate it. Look up a word means search for its meaning, and look it up moves the pronoun. Say look after them and look into it."
+      }
+    ],
+    "prompt": "Replace the object with a pronoun: The council will look into the complaint.",
+    "answer": "The council will look into it."
+  },
+  {
+    "id": "phrases_deadline_idioms",
+    "area": "phrases",
+    "level": "B1",
+    "order": 13,
+    "title": "Idioms about work under pressure",
+    "summary": "Infer meaning from the outcome described around an idiom.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Infer meaning from the outcome described around an idiom."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Cut corners means skip steps, usually to save time or money. Work against the clock means work with very limited time. Keep someone in the loop means continue giving them updates."
+      }
+    ],
+    "prompt": "Which phrase fits a team that skipped a quality check to save time?",
+    "answer": "They cut corners."
+  },
+  {
+    "id": "phrases_evidence_collocations",
+    "area": "phrases",
+    "level": "B2",
+    "order": 14,
+    "title": "Collocations for evidence and conclusions",
+    "summary": "Use combinations that convey different strengths of support.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use combinations that convey different strengths of support."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Evidence may support a claim, cast doubt on a claim, or rule out an explanation. Draw a conclusion describes the reasoning step. Strong evidence and conclusive evidence differ in certainty."
+      }
+    ],
+    "prompt": "Choose a phrase for new data that make an explanation impossible.",
+    "answer": "The new data rule out the explanation."
+  },
+  {
+    "id": "phrases_discussion_organizers",
+    "area": "phrases",
+    "level": "B2",
+    "order": 15,
+    "title": "Expressions for steering a discussion",
+    "summary": "Choose a phrase that fits a turn in a meeting.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Choose a phrase that fits a turn in a meeting."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "To pick up on that adds to a previous contribution. Before we move on brings attention to an unfinished point. On that note can move a discussion to a closely related point or conclude it."
+      }
+    ],
+    "prompt": "Ask to settle an unresolved budget question before the next topic.",
+    "answer": "Before we move on, can we settle the budget question?"
+  },
+  {
+    "id": "phrases_institutional_collocations",
+    "area": "phrases",
+    "level": "C1",
+    "order": 16,
+    "title": "Collocations for decisions and accountability",
+    "summary": "Use established combinations in work and policy contexts.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use established combinations in work and policy contexts."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "People reach a consensus, allocate resources, delegate authority and accept responsibility. Hold someone accountable describes what others do; take responsibility describes what the person does."
+      }
+    ],
+    "prompt": "Write a sentence contrasting authority and accountability.",
+    "answer": "The board delegated authority to the director but continued to hold the director accountable for the outcome."
+  },
+  {
+    "id": "phrases_strategic_idioms",
+    "area": "phrases",
+    "level": "C1",
+    "order": 17,
+    "title": "Idioms for risk and options",
+    "summary": "Tell apart idioms that describe testing, avoidance and long-term plans.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Tell apart idioms that describe testing, avoidance and long-term plans."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Test the waters means try something on a small scale. Hedge your bets means protect against more than one outcome. Kick the can down the road criticises deferring an unresolved problem."
+      }
+    ],
+    "prompt": "Which idiom fits a team that tries a service in one neighbourhood before deciding whether to expand?",
+    "answer": "They are testing the waters."
+  },
+  {
+    "id": "phrases_formal_concession",
+    "area": "phrases",
+    "level": "C2",
+    "order": 18,
+    "title": "Concessive expressions in formal argument",
+    "summary": "Select a phrase that grants a point without conceding the conclusion.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Select a phrase that grants a point without conceding the conclusion."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Be that as it may accepts a point provisionally and turns back to another concern, often with a dismissive tone. Even granting that is more explicit about the assumption. That being said introduces a qualification."
+      }
+    ],
+    "prompt": "Grant that a plan is inexpensive while arguing that cost does not settle its merits.",
+    "answer": "Even granting that the plan is inexpensive, the long-term maintenance burden still needs to be assessed."
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "writing_short_message",
+    "area": "writing",
+    "level": "A1",
+    "order": 1,
+    "title": "Write a short practical message",
+    "summary": "Include the event, time and next action.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Name the event first. Use a simple time expression and one request."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Hi Sam, I’m at the front door. Can you let me in? Thanks!"
+      }
+    ],
+    "prompt": "Tell a friend you will be ten minutes late and say where to meet.",
+    "answer": "Hi Sam, I’m ten minutes late. Please meet me by the front door."
+  },
+  {
+    "id": "writing_email",
+    "area": "writing",
+    "level": "A2",
+    "order": 2,
+    "title": "Write a clear request email",
+    "summary": "Give the recipient a clear action and deadline.",
+    "sections": [
+      {
+        "heading": "Structure",
+        "text": "Open with your reason for writing. Make one specific request. Give any deadline or useful detail. Close politely."
+      },
+      {
+        "heading": "Model",
+        "text": "Hi Sam, could you send me the updated timetable by Friday? I need it to confirm the room bookings. Thanks, Emma"
+      }
+    ],
+    "prompt": "Write a short email asking for the meeting notes by Tuesday.",
+    "answer": "Hi Alex, could you send me the meeting notes by Tuesday? I need them to prepare the project update. Thanks, Jordan."
+  },
+  {
+    "id": "writing_complaint",
+    "area": "writing",
+    "level": "B1",
+    "order": 3,
+    "title": "Write a constructive complaint",
+    "summary": "Separate the problem, its effect and the remedy.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "State the facts, including a date or reference. Explain the effect without attacking the recipient. Ask for a specific remedy."
+      },
+      {
+        "heading": "Worked example",
+        "text": "I received order 184 on Tuesday, but two parts were missing. I cannot assemble the shelf. Could you send the missing parts this week?"
+      }
+    ],
+    "prompt": "Describe a damaged delivery and request a replacement.",
+    "answer": "My parcel arrived on Monday with a cracked lid. Could you send a replacement lid or confirm how I can exchange the item?"
+  },
+  {
+    "id": "writing_argument_paragraph",
+    "area": "writing",
+    "level": "B2",
+    "order": 4,
+    "title": "Build a supported argument paragraph",
+    "summary": "Use a claim, evidence, interpretation and qualification.",
+    "sections": [
+      {
+        "heading": "Structure",
+        "text": "State the claim clearly. Give evidence and explain how it supports the claim. Add a limitation if the evidence is narrow."
+      },
+      {
+        "heading": "Model",
+        "text": "A quiet study room can make group work easier to organise. In our trial, teams finished planning sooner when they booked a quiet room. The improvement may reflect fewer interruptions, although the trial involved only two classes."
+      }
+    ],
+    "prompt": "Draft a paragraph arguing for a later library closing time. Avoid inventing statistics.",
+    "answer": "Later opening could support students with daytime jobs. A two-week pilot would allow the library to measure evening attendance and check whether demand justifies additional staffing."
+  },
+  {
+    "id": "writing_synthesis",
+    "area": "writing",
+    "level": "C1",
+    "order": 5,
+    "title": "Write a synthesis of two sources",
+    "summary": "Organise the paragraph around points of agreement and difference.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Use one sentence to identify the common question. Report each source in comparable terms. End by explaining what the overlap or gap means."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Both studies examine work interruptions. The first measures time lost, while the second measures perceived stress. Taken together, they suggest that interruptions can affect both efficiency and wellbeing."
+      }
+    ],
+    "prompt": "Synthesize one source on exam scores and another on attendance.",
+    "answer": "Both sources evaluate the new timetable. One reports stable exam scores, while the other reports better attendance. The timetable may improve participation without an immediate change in scores."
+  },
+  {
+    "id": "writing_executive_summary",
+    "area": "writing",
+    "level": "C2",
+    "order": 6,
+    "title": "Write an executive summary with trade-offs",
+    "summary": "Make the recommendation actionable while preserving material uncertainty.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Open with the decision and rationale. Summarise material evidence and name the strongest constraint. State the next step, the owner and the review point where available."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Approve the two-site pilot for one month. Demand is credible, but training capacity is limited. Operations should review adoption and incident data before considering wider rollout."
+      }
+    ],
+    "prompt": "Summarise a pilot proposal with promising early data and uncertain costs.",
+    "answer": "Approve a limited pilot with a cost cap. Early evidence supports continuing, but procurement should verify the unit cost before expansion. Review the result after one month."
+  },
+  {
+    "id": "writing_invitation",
+    "area": "writing",
+    "level": "A1",
+    "order": 7,
+    "title": "Invite someone and ask for a reply",
+    "summary": "Include an activity, time and place in a short invitation.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Start with a greeting and invite the reader with Would you like to...? Give the details in the order someone needs to find you."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Hi Jo! Would you like to play tennis on Saturday? Let's meet at ten at the sports centre. Can you come? — Lea"
+      }
+    ],
+    "prompt": "Invite a classmate to a picnic on Sunday at noon in Green Park.",
+    "answer": "Hi Ana! Would you like to come to a picnic on Sunday? Let's meet at noon in Green Park. Can you come?"
+  },
+  {
+    "id": "writing_personal_profile",
+    "area": "writing",
+    "level": "A1",
+    "order": 8,
+    "title": "Write a short personal profile",
+    "summary": "Use simple sentences about where you live, what you do and what you enjoy.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Use one sentence for each idea. Join two closely related activities with and. Check capital letters in names, places and I."
+      },
+      {
+        "heading": "Worked example",
+        "text": "My name is Noor. I live in Brighton. I work in a café. I like cooking and playing football."
+      }
+    ],
+    "prompt": "Write a profile for a student called Eli who lives in Bristol and enjoys drawing and cycling.",
+    "answer": "My name is Eli. I live in Bristol. I am a student. I like drawing and cycling."
+  },
+  {
+    "id": "writing_sequence",
+    "area": "writing",
+    "level": "A2",
+    "order": 9,
+    "title": "Describe a process in order",
+    "summary": "Write instructions someone can follow without asking for missing information.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Put each action in the order it happens. Use the base verb to start steps and add checks or warnings only where needed."
+      },
+      {
+        "heading": "Worked example",
+        "text": "First, wash the jar. Next, fill it halfway with water and add the flower stems. Change the water every two days. Keep the jar away from direct heat."
+      }
+    ],
+    "prompt": "Write four steps for returning a book at a library desk, including how to check the return was recorded.",
+    "answer": "Take the book to the returns desk. Give it to a member of staff. Ask for a return receipt. Check that the title appears on the receipt."
+  },
+  {
+    "id": "writing_past_recount",
+    "area": "writing",
+    "level": "A2",
+    "order": 10,
+    "title": "Write a short account of an event",
+    "summary": "Sequence a past experience and finish with a reaction.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Use a time phrase to establish when the event happened. Use past-simple verbs for the main events, then end with the result or your reaction."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Last Saturday, we took a bus to the coast. It started to rain, so we ate lunch indoors. When the sky cleared, we walked along the beach. I was glad we stayed."
+      }
+    ],
+    "prompt": "Describe a visit that started with a problem and ended well in four sentences.",
+    "answer": "Yesterday, I went to the market with my cousin. We missed our bus, so we walked there. We arrived in time to buy the last basket of strawberries. I was glad we didn't turn back."
+  },
+  {
+    "id": "writing_meeting_minutes",
+    "area": "writing",
+    "level": "B1",
+    "order": 11,
+    "title": "Write meeting notes people can act on",
+    "summary": "Summarise a decision and capture the owner and deadline for each action.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Separate topics discussed from decisions reached. Record each agreed action with an owner and date. Leave unresolved questions open explicitly."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Decision: Replace the welcome leaflet next month. Action: Priya will send draft copy by 14 May. Open question: The group still needs to choose a printer."
+      }
+    ],
+    "prompt": "Record this outcome: The event stays on 6 June. Tom will book a room by Thursday. Catering is undecided.",
+    "answer": "Decision: Keep the event on 6 June. Action: Tom will book a room by Thursday. Open question: Catering arrangements remain undecided."
+  },
+  {
+    "id": "writing_compare_options",
+    "area": "writing",
+    "level": "B1",
+    "order": 12,
+    "title": "Write a practical comparison",
+    "summary": "Compare options against the same criteria and give a reasoned recommendation.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Choose two or three criteria that matter to the reader. Give comparable information for both choices and explain which criterion drives your recommendation."
+      },
+      {
+        "heading": "Worked example",
+        "text": "The station hall is cheaper, but it has no lift. The civic centre costs more and has step-free access. I recommend the civic centre because every invited guest needs to be able to enter independently."
+      }
+    ],
+    "prompt": "Recommend a route given that the direct bus costs five dollars and arrives at ten, while the train costs eight dollars and arrives at nine thirty. The meeting starts at nine forty-five.",
+    "answer": "The direct bus costs five dollars but arrives after the meeting starts. The train costs eight dollars and arrives fifteen minutes early. I recommend taking the train because arriving on time matters more than saving three dollars."
+  },
+  {
+    "id": "writing_data_commentary",
+    "area": "writing",
+    "level": "B2",
+    "order": 13,
+    "title": "Write a short data commentary",
+    "summary": "Describe the pattern and avoid claiming more than the figures show.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Select the main change and use one comparison to explain it. Name the measured quantity and its units. Treat possible causes as interpretations unless you have independent evidence."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Weekend visits rose from 400 to 520 per month, while weekday visits remained near 600. The change occurred after Saturday hours were extended. The figures do not show how much of the rise can be attributed to the longer hours."
+      }
+    ],
+    "prompt": "Summarise: Average delivery time went from five to four days. Late arrivals increased from 3 percent to 7 percent.",
+    "answer": "Average delivery time fell by one day, from five to four days. However, the share of late deliveries increased by four percentage points, from 3 percent to 7 percent. Deliveries became faster on average while lateness became more common."
+  },
+  {
+    "id": "writing_instructions_warnings",
+    "area": "writing",
+    "level": "B2",
+    "order": 14,
+    "title": "Write clear technical instructions",
+    "summary": "Place conditions and warnings where a reader needs them.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Start with the desired outcome and any prerequisite. Put a warning before the risky step. Describe how to verify success and what to do if verification fails."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Before changing the profile, save a copy of the current one. Apply the new profile, then reopen Settings to check that its name appears. If Settings still shows the old name, restore your saved profile and contact support."
+      }
+    ],
+    "prompt": "Explain how to export a draft and confirm the export before removing the draft from the editor.",
+    "answer": "Save the draft, then choose Export and select a folder. Open the exported file and confirm that the final paragraph is present. Remove the draft from the editor only after you have verified the export. If the file is incomplete, keep the draft and try exporting again."
+  },
+  {
+    "id": "writing_proposal",
+    "area": "writing",
+    "level": "C1",
+    "order": 15,
+    "title": "Write a proposal with a measurable pilot",
+    "summary": "Connect a problem, proposed intervention and evaluation.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Describe the current problem in observable terms. Make the requested decision explicit. Name at least one success measure and a condition for ending or revising the pilot."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Approve a six-week evening clinic at one site. Compare completed appointments and staff overtime with the previous six weeks, broken down by appointment time. Review the pilot before expanding if overtime rises above the agreed limit."
+      }
+    ],
+    "prompt": "Propose a pilot to reduce abandoned help requests, including a measure and a stopping condition.",
+    "answer": "Run a four-week callback pilot during the busiest afternoon hours. Compare abandonment rates and median callback times with the preceding four weeks. Pause the pilot if callback queues regularly extend past closing time, and use the review to adjust staffing before relaunching."
+  },
+  {
+    "id": "writing_revise_register",
+    "area": "writing",
+    "level": "C1",
+    "order": 16,
+    "title": "Adapt a message for two audiences",
+    "summary": "Keep the same facts while changing detail, tone and terminology.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Identify what each audience needs to know or do. Keep uncertainty, dates and conditions consistent. Define technical terms only where they help the reader act."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Internal: The email queue is retrying failed deliveries. Monitor the retry count until 4 p.m. Public: Some emails are delayed. We expect to post an update by 4 p.m. You do not need to send your request again."
+      }
+    ],
+    "prompt": "Write one sentence for technicians and one for affected users when a search index is being rebuilt. Search may omit new records until 7 p.m.",
+    "answer": "Technicians: Rebuild the search index and check that newly created records are returned by 7 p.m. Users: Recent records may be missing from search results until 7 p.m.; you can still open them directly."
+  },
+  {
+    "id": "writing_qualification",
+    "area": "writing",
+    "level": "C2",
+    "order": 17,
+    "title": "Revise overconfident conclusions",
+    "summary": "Calibrate certainty without making the conclusion evasive.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "Specify the population, comparison and outcome. Replace causal language if the design only supports an association. Include a material limitation alongside what the evidence does support."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Employees who opted into the new schedule reported fewer interruptions over four weeks. Because the groups were self-selected, the survey cannot establish whether the schedule caused the difference."
+      }
+    ],
+    "prompt": "Revise The new booking form eliminated missed appointments. In one clinic, the rate fell from 12 percent to 8 percent after rollout, with no comparison clinic.",
+    "answer": "Missed appointments at the clinic fell from 12 percent to 8 percent after the new form was introduced. The reduction is encouraging, but the absence of a comparison clinic limits what can be attributed to the form."
+  },
+  {
+    "id": "writing_policy_response",
+    "area": "writing",
+    "level": "C2",
+    "order": 18,
+    "title": "Respond to a strong objection in a policy brief",
+    "summary": "Address the substance of an objection and state the residual trade-off.",
+    "sections": [
+      {
+        "heading": "Writing strategy",
+        "text": "State the objection in terms its proponents would recognize. Explain what change would address it, how you would test that change and what uncertainty remains."
+      },
+      {
+        "heading": "Worked example",
+        "text": "A digital-only process could exclude residents who share devices. Keep a staffed telephone route and publish completion rates by channel. The city would save some processing time, but running two channels would reduce the projected savings."
+      }
+    ],
+    "prompt": "Respond to the objection that evening roadworks would shift noise onto residents who cannot move away during the works.",
+    "answer": "Evening works could concentrate noise on residents who are at home and cannot readily leave. Limit the loudest tasks to earlier hours, publish a daily work window and track noise complaints by street. These safeguards would reduce exposure but may extend the works, so the revised schedule should disclose the expected delay."
+  }
+]

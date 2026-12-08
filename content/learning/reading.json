@@ -1,0 +1,362 @@
+[
+  {
+    "id": "reading_notice",
+    "area": "reading",
+    "level": "A1",
+    "order": 1,
+    "title": "A library notice",
+    "summary": "Find opening hours and practical rules.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "The library opens at 9 a.m. from Monday to Friday. On Saturday it opens at 10 a.m. The reading room closes fifteen minutes before the library."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Scan for days and numbers. Check which place each time refers to before answering."
+      }
+    ],
+    "prompt": "What time does the library open on Saturday?",
+    "answer": "10 a.m."
+  },
+  {
+    "id": "reading_instructions",
+    "area": "reading",
+    "level": "A2",
+    "order": 2,
+    "title": "Read instructions for borrowing a bike",
+    "summary": "Follow a practical sequence and identify a condition.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "First, scan the code on the bike. The app will unlock the rear wheel. When you finish, return the bike to any marked bay. If a bay is full, use the next one. Take a photo after you lock the bike."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Identify sequence words such as first and after. The word if introduces a condition, so the next-bay instruction applies only when the first bay is full."
+      }
+    ],
+    "prompt": "When should you take the photo?",
+    "answer": "After locking the returned bike."
+  },
+  {
+    "id": "reading_inference",
+    "area": "reading",
+    "level": "B1",
+    "order": 3,
+    "title": "Infer a speaker’s attitude from an email",
+    "summary": "Combine indirect wording with concrete details.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Thanks for arranging the rehearsal. The new time should be manageable, although I may need to leave ten minutes early to collect my son. If it moves later again, please let me know before Friday."
+      },
+      {
+        "heading": "Worked example",
+        "text": "The writer accepts the current plan with a qualification. Should be manageable is less certain than works perfectly."
+      }
+    ],
+    "prompt": "Is the writer rejecting the current time?",
+    "answer": "No. They can probably attend, but may need to leave early."
+  },
+  {
+    "id": "reading_argument",
+    "area": "reading",
+    "level": "B2",
+    "order": 4,
+    "title": "Read an argument about street trees",
+    "summary": "Separate a claim from evidence and a qualification.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "Street trees can make walking more comfortable during heat waves. In one local survey, walkers chose shaded routes even when those routes were longer. However, a shaded route may still be inaccessible if the pavement is narrow or uneven."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Identify the claim, the example used to support it and the limitation signalled by however."
+      }
+    ],
+    "prompt": "Does the passage claim that shade alone makes a route accessible?",
+    "answer": "No. Pavement width and condition can also affect accessibility."
+  },
+  {
+    "id": "reading_synthesis",
+    "area": "reading",
+    "level": "C1",
+    "order": 5,
+    "title": "Compare two accounts of the same policy",
+    "summary": "Distinguish disagreement about evidence from disagreement about priorities.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "The transport office says bus priority has improved punctuality in the morning. A traders’ group says the new delivery restrictions have increased costs during those same hours."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Both claims could be true. The accounts measure different outcomes and represent different priorities. Look for evidence on each outcome before comparing overall costs and benefits."
+      }
+    ],
+    "prompt": "Do the two accounts directly contradict each other?",
+    "answer": "No. One concerns punctuality and the other concerns delivery costs."
+  },
+  {
+    "id": "reading_argument_limits",
+    "area": "reading",
+    "level": "C2",
+    "order": 6,
+    "title": "Evaluate the limits of a conclusion",
+    "summary": "Check whether the evidence supports the scope of the claim.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "A programme improved attendance in two voluntary pilot schools. The report concludes that the programme will reduce absence in every secondary school, whether voluntary or not."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Distinguish internal evidence from generalisability. Selection effects, group context and implementation can change the result. A promising pilot is grounds for further study."
+      }
+    ],
+    "prompt": "Rewrite the conclusion to fit the evidence.",
+    "answer": "Attendance improved in the two pilot schools. Further evaluation is needed to estimate the effect in other schools."
+  },
+  {
+    "id": "reading_school_note",
+    "area": "reading",
+    "level": "A1",
+    "order": 7,
+    "title": "A note about sports day",
+    "summary": "Find a date, a place and two things to bring.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "Sports Day is on Friday. Meet in your classroom at nine. The games start at ten in the park. Bring a bottle of water and a hat. You can buy lunch in the park, but there is no shop for drinks."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Make a list with three headings: when, where and what to bring. Take extra care when the text gives two different places."
+      }
+    ],
+    "prompt": "Where do students meet, and why should they bring water?",
+    "answer": "They meet in their classroom. There is no shop for drinks in the park."
+  },
+  {
+    "id": "reading_family_messages",
+    "area": "reading",
+    "level": "A1",
+    "order": 8,
+    "title": "Two messages about a lost bag",
+    "summary": "Follow a short exchange and locate an object.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "Hi Ben, I can't find my blue bag. Is it in your car? I need it for work tomorrow. — Mia\n\nHi Mia. The blue bag isn't in my car. It's on the chair in the kitchen. Your keys are inside the bag. — Ben"
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Read the names first so you know who asks and who answers. Compare the first guess with the final location."
+      }
+    ],
+    "prompt": "Where are Mia's keys?",
+    "answer": "They are inside the blue bag on the chair in the kitchen."
+  },
+  {
+    "id": "reading_return_policy",
+    "area": "reading",
+    "level": "A2",
+    "order": 9,
+    "title": "A shop's return policy",
+    "summary": "Check a deadline and decide if an exception applies.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "You may return most items within 30 days. Bring the item and your receipt. To receive your money back, use the same payment card you used to buy it. Items from a clearance sale can only be exchanged. If an item is damaged when you open the box, tell us within seven days so we can check it."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Read the general rule first. Underline the words that limit it, such as most and only. Apply the exception before giving advice."
+      }
+    ],
+    "prompt": "A customer bought a clearance jacket ten days ago and has the receipt. Can they normally get their money back under this policy?",
+    "answer": "No. Clearance items can only be exchanged under the stated policy."
+  },
+  {
+    "id": "reading_community_garden",
+    "area": "reading",
+    "level": "A2",
+    "order": 10,
+    "title": "A community garden profile",
+    "summary": "Follow a short local news story and identify cause and result.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "There was once a car park behind the station. When the station closed, the car park stayed empty for two years. Last spring, residents asked to use the land as a garden. They built wooden boxes because the old ground was too hard for planting. Now local families grow herbs and vegetables there. Every Saturday, one family shows new visitors how to look after the plants."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Build a timeline before answering. Then connect each action to its reason where the text supplies one."
+      }
+    ],
+    "prompt": "Why did the residents put their plants in boxes?",
+    "answer": "The old ground was too hard for planting."
+  },
+  {
+    "id": "reading_repair_story",
+    "area": "reading",
+    "level": "B1",
+    "order": 11,
+    "title": "A short story about a broken clock",
+    "summary": "Make an inference about a character from an action.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "On her way to the market, Nila passed the closed clock shop. Its clock had shown the same time ever since the owner retired. She usually hurried past, but that morning someone had cleaned the window and put a chair outside. A handwritten sign read: Bring one thing you can't bear to throw away.\n\nNila took the bus home without buying anything. When she returned, she carried a kitchen timer in a paper bag. It had belonged to her father. She placed it beside the chair, then waited with both hands resting on the bag."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Separate what the text states from what you infer. Look for the detail that explains why the timer is worth more to Nila than its price."
+      }
+    ],
+    "prompt": "Why does Nila probably return with that particular timer?",
+    "answer": "It belonged to her father, so it likely has sentimental value. That fits the invitation to bring something she cannot bear to throw away."
+  },
+  {
+    "id": "reading_how_to_report",
+    "area": "reading",
+    "level": "B1",
+    "order": 12,
+    "title": "A guide to reporting a hazard",
+    "summary": "Identify the correct action from a conditional procedure.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "If you see an obstruction on a shared path, stop somewhere safe before taking a photo. Include a nearby house number or junction in your report so the maintenance team can find it. Use the online form for routine problems such as an overgrown hedge. Call the emergency number if there is an immediate danger, such as a fallen power line. Once you receive a reference number, use it when sending updates. Sending a second report can delay the team's response."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Turn each if-clause into a decision question. Check how the procedure distinguishes adding information from opening a new case."
+      }
+    ],
+    "prompt": "You reported an overgrown hedge and now have a clearer photo. What should you do?",
+    "answer": "Send the photo as an update using the reference number from the existing report."
+  },
+  {
+    "id": "reading_school_later_start",
+    "area": "reading",
+    "level": "B2",
+    "order": 13,
+    "title": "An editorial on later school starts",
+    "summary": "Separate a claim, its support and a counterargument.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "Starting school later could reduce the number of pupils who arrive exhausted. Our school already has survey responses from students who struggle to stay alert in first period, although a survey cannot tell us how much a timetable change would help.\n\nThe strongest objection comes from families who depend on older siblings for afternoon care. A later finish could make that arrangement impossible. A workable trial would therefore shift the start and end times for only one year group, offer supervised care during the transition and compare attendance and alertness with the previous term. If those benefits fail to appear, the school should be willing to stop the trial."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Classify each paragraph by its job in the argument. Locate the proposal that addresses the counterargument directly."
+      }
+    ],
+    "prompt": "Which part of the proposal responds to the childcare objection, and what would count against continuing the trial?",
+    "answer": "Supervised care during the transition addresses childcare. A failure to see the anticipated improvements in attendance and alertness would count against continuing."
+  },
+  {
+    "id": "reading_temperature_report",
+    "area": "reading",
+    "level": "B2",
+    "order": 14,
+    "title": "Interpreting a local temperature report",
+    "summary": "Explain why two apparently conflicting observations can coexist.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "Sensors on twelve city streets recorded their highest daytime temperatures on roads with the least shade. Overnight, the warmest sites were not always the same ones. A narrow street lined with tall buildings was cooler just after lunch than an open square, yet it remained warm well into the evening. The researchers suggested that the buildings blocked sunlight during the day while limiting the release of heat at night. Their readings covered one week of clear weather, so they plan to repeat the measurements in other seasons."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Track both variables, location and time, before calling two observations contradictory. Mark suggested explanations separately from measurements."
+      }
+    ],
+    "prompt": "How can the narrow street be cooler at lunchtime and warmer later, according to the report?",
+    "answer": "Buildings may provide shade during the day and slow heat loss at night. The pattern was measured, while that mechanism was offered as an explanation."
+  },
+  {
+    "id": "reading_grant_threshold",
+    "area": "reading",
+    "level": "C1",
+    "order": 15,
+    "title": "An evaluation of a small-business grant",
+    "summary": "Identify a comparison that weakens a causal claim.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "The grant programme was designed to help new shops survive their first year. Among applicants, 78 percent of recipients were still trading after twelve months, compared with 65 percent of unsuccessful applicants. The difference appears encouraging. However, assessors had been told to favour applicants with detailed cash-flow forecasts and evidence of repeat customers. Both characteristics could be associated with survival even without the funding.\n\nA second analysis compared applicants immediately above and below the scoring threshold. Their survival rates were similar, but the number of shops in this comparison was small. The evaluation therefore treats a large benefit as unproven while leaving room for a smaller effect."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Separate selection into the programme from the effects of the programme itself. Examine why the threshold analysis has a different weakness."
+      }
+    ],
+    "prompt": "Why is the headline comparison weak evidence of causation, and why is the threshold comparison inconclusive?",
+    "answer": "Assessors selected businesses with characteristics associated with survival, which may account for the headline gap. The threshold sample was small, limiting precision."
+  },
+  {
+    "id": "reading_oral_history",
+    "area": "reading",
+    "level": "C1",
+    "order": 16,
+    "title": "An oral history and an official record",
+    "summary": "Compare what two sources document and what they omit.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "The council minutes describe the closure of the swimming baths as a decision made after a review of repair costs. According to the minutes, the vote was unanimous. They do not say who could attend the meeting or who had been consulted.\n\nYears later, a former swimming instructor remembered learning of the closure from a notice on the door. She recalled families gathering there the next evening and questioning why the repairs could not be staged. Her account establishes how at least one person experienced the announcement. It cannot establish how much support the baths had across the whole town. Together the documents make the timing and visibility of public consultation a better historical question than whether one source must be wrong."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Ask what each source can establish directly. Look for a question that arises only when you read the sources together."
+      }
+    ],
+    "prompt": "Can both the unanimous vote and the opposition outside the baths be true? Explain what you would investigate next.",
+    "answer": "Yes. The vote records councillors' decisions; the gathering records opposition among some residents. A next step is to check who was consulted and whether that happened before or after the vote."
+  },
+  {
+    "id": "reading_policy_metric",
+    "area": "reading",
+    "level": "C2",
+    "order": 17,
+    "title": "A policy brief on a misleading target",
+    "summary": "Trace a metric's incentive and identify who might be missed.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "The complaints team introduced a target to close 90 percent of cases within ten days. Within three months, the share closed on time exceeded the target. Managers presented the figures as evidence that residents were receiving faster resolutions. A closer examination found that staff increasingly closed cases when they sent the first substantive reply, even if the underlying problem remained. Residents who followed up were sometimes assigned a new case number.\n\nThe reporting team proposed adding reopen rates. That would reveal some premature closures, but it would still miss residents who gave up or could not navigate the follow-up system. The analyst therefore recommended sampling closed cases and confirming the outcome directly with residents, including a deliberate effort to contact people who had not sent a follow-up."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Distinguish the administrative event from the outcome the target was intended to represent. Test each revised metric for blind spots."
+      }
+    ],
+    "prompt": "Why would tracking reopen rates alone still give an incomplete picture?",
+    "answer": "It depends on residents being able and willing to reopen cases. People whose problems persist but who give up or struggle to follow up would still be undercounted."
+  },
+  {
+    "id": "reading_review_uncertainty",
+    "area": "reading",
+    "level": "C2",
+    "order": 18,
+    "title": "Peer review of an absence claim",
+    "summary": "Evaluate the relationship between precision, evidence and wording.",
+    "sections": [
+      {
+        "heading": "Read",
+        "text": "The report concludes that adding quiet work rooms had no effect on staff concentration. Its estimate was close to zero, but the confidence interval was wide enough to include both a substantial improvement and a modest decline. Staff in two departments could choose their work location, and their use of the rooms was not tracked consistently. The study therefore cannot tell whether the intervention was ineffective or whether the study captured too little exposure and too much variation to estimate its effect reliably.\n\nThe reviewer suggests stating that the study did not produce a precise estimate of the effect. They also recommend predefining a practically meaningful change for the next study. If a sufficiently narrow interval falls entirely within that range of negligible effects, an absence claim would be easier to defend."
+      },
+      {
+        "heading": "Reading strategy",
+        "text": "Compare the certainty of the conclusion with the range of effects that remains compatible with the data. Find what the reviewer wants defined before the next analysis."
+      }
+    ],
+    "prompt": "What evidence would make a claim of no practically meaningful effect more defensible?",
+    "answer": "Define the bounds of practical equivalence before analysis and obtain a sufficiently precise estimate whose interval lies inside those bounds, using a design that reliably measures exposure."
+  }
+]

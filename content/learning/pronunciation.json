@@ -1,0 +1,380 @@
+[
+  {
+    "id": "pronunciation_vowels",
+    "area": "pronunciation",
+    "level": "A1",
+    "order": 1,
+    "title": "Hear the difference between ship and sheep",
+    "summary": "Practise the vowel contrast /ɪ/ versus /iː/.",
+    "sections": [
+      {
+        "heading": "IPA contrast",
+        "text": "Ship /ʃɪp/ has /ɪ/. Sheep /ʃiːp/ has /iː/. Tongue position and vowel quality matter as well as length."
+      },
+      {
+        "heading": "Minimal pairs",
+        "text": "Practise ship–sheep, sit–seat and fill–feel. Say one item from each pair, then use it in a sentence."
+      }
+    ],
+    "prompt": "Which vowel do you hear in seat?",
+    "answer": "/iː/. Sit has /ɪ/.",
+    "transcript": "Ship. Sheep. Sit. Seat. Fill. Feel. Please sit in this seat. The sheep travelled by ship."
+  },
+  {
+    "id": "pronunciation_word_stress",
+    "area": "pronunciation",
+    "level": "A2",
+    "order": 2,
+    "title": "Word stress and weak syllables",
+    "summary": "Read stress marks and listen for contrast between strong and weak syllables.",
+    "sections": [
+      {
+        "heading": "Stress in IPA",
+        "text": "The mark ˈ appears before the primary stressed syllable. In about /əˈbaʊt/, the second syllable is stressed."
+      },
+      {
+        "heading": "Practice",
+        "text": "Say TAble and aBOUT. A stressed syllable often has a clearer vowel and greater duration; weak vowels may become /ə/."
+      }
+    ],
+    "prompt": "Which syllable is stressed in /əˈraɪv/?",
+    "answer": "The second syllable: aRRIVE.",
+    "transcript": "Table. About. Arrive. We will arrive at about three. Put your bag on the table."
+  },
+  {
+    "id": "pronunciation_intonation",
+    "area": "pronunciation",
+    "level": "B1",
+    "order": 3,
+    "title": "Intonation and focus",
+    "summary": "Use pitch movement to guide a listener through a message.",
+    "sections": [
+      {
+        "heading": "Pitch movement",
+        "text": "A falling contour often closes a statement or a wh-question. A rising contour can invite confirmation. These are tendencies that depend on context."
+      },
+      {
+        "heading": "Contrastive focus",
+        "text": "In I wanted the BLUE one, the strong beat on blue corrects the colour. Put the strong beat on wanted to contrast wanting with another action."
+      }
+    ],
+    "prompt": "Say ‘I asked for a small coffee’ to correct the size.",
+    "answer": "Place the strongest beat on SMALL.",
+    "transcript": "Is this the right station? This is the right station. I asked for a small coffee. A small coffee, please."
+  },
+  {
+    "id": "pronunciation_connected_speech",
+    "area": "pronunciation",
+    "level": "B2",
+    "order": 4,
+    "title": "Linking and reduction in connected speech",
+    "summary": "Hear weak forms and links between words in natural speech.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Function words often have weak forms in unstressed positions: to can be /tə/ and can can be /kən/. Use stronger forms when contrasting or emphasising."
+      },
+      {
+        "heading": "Worked example",
+        "text": "In I can swim, can is often weak. In I CAN swim, the stronger form corrects a belief. Practise the whole phrase at a comfortable pace."
+      }
+    ],
+    "prompt": "Why does can sound different in I can swim and Yes, I CAN?",
+    "answer": "In the second sentence can carries contrastive stress.",
+    "transcript": "I can swim. Can you swim? Yes, I can. We went to the park. Did you go to the park?"
+  },
+  {
+    "id": "pronunciation_thought_groups",
+    "area": "pronunciation",
+    "level": "C1",
+    "order": 5,
+    "title": "Thought groups and pitch reset",
+    "summary": "Use phrasing to signal relationships in longer sentences.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Group words by meaning. A slight pause and pitch reset can mark the start of a new thought: If the door is locked | call reception."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Different groupings can change interpretation. Keep closely connected words together unless the separation is deliberate."
+      }
+    ],
+    "prompt": "Mark a natural phrase boundary: After you finish the survey please return it to reception.",
+    "answer": "After you finish the survey | please return it to reception.",
+    "transcript": "If the door is locked, call reception. After you finish the survey, please return it to reception."
+  },
+  {
+    "id": "pronunciation_accent_variation",
+    "area": "pronunciation",
+    "level": "C2",
+    "order": 6,
+    "title": "Recognise systematic accent variation",
+    "summary": "Interpret pronunciation differences without treating one accent as the standard for every speaker.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Many North American accents pronounce /ɹ/ after a vowel in car; many southern British accents do not unless a vowel follows. This is a systematic rhoticity difference."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Keep an accent label with each transcription. Compare recordings of the same word in a full sentence to hear how position and connected speech affect it."
+      }
+    ],
+    "prompt": "Why can speakers pronounce the r in car differently and both be intelligible?",
+    "answer": "The presence of post-vocalic /ɹ/ depends on the accent and following context.",
+    "transcript": "The car is by the door. The driver parked the car far from the entrance. Is the car outside?"
+  },
+  {
+    "id": "pronunciation_th_sounds",
+    "area": "pronunciation",
+    "level": "A1",
+    "order": 7,
+    "title": "Two sounds spelled th",
+    "summary": "Distinguish /θ/ in thin from /ð/ in this.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "Rest the tip of the tongue lightly against the upper teeth and let air escape. Both are fricatives. /θ/ is voiceless; /ð/ is voiced."
+      },
+      {
+        "heading": "Practice",
+        "text": "Say thin, then this. Feel for voicing at the throat. Contrast thigh and thy, then start both words without closing the airflow."
+      }
+    ],
+    "transcript": "Thin. This. Thigh. Thy. Think about this. Those three things belong to them.",
+    "prompt": "Which sound starts those?",
+    "answer": "/ð/, the voiced dental fricative."
+  },
+  {
+    "id": "pronunciation_final_voicing",
+    "area": "pronunciation",
+    "level": "A1",
+    "order": 8,
+    "title": "Hear final consonant contrasts",
+    "summary": "Practise final /t/ versus /d/ and /s/ versus /z/.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "Compare bat /bæt/ and bad /bæd/. In many accents a vowel is longer before a voiced final consonant. Final /d/ may have little audible voicing, so attend to the vowel and the release together."
+      },
+      {
+        "heading": "Practice",
+        "text": "Say the pairs without adding an extra vowel after the last consonant: bat–bad, seat–seed, bus–buzz."
+      }
+    ],
+    "transcript": "Bat. Bad. Seat. Seed. Bus. Buzz. The bat is in the bag. The seed is on the seat.",
+    "prompt": "Which word ends in /z/: bus or buzz?",
+    "answer": "Buzz ends in /z/. Bus ends in /s/."
+  },
+  {
+    "id": "pronunciation_plural_endings",
+    "area": "pronunciation",
+    "level": "A2",
+    "order": 9,
+    "title": "Plural and third-person -s endings",
+    "summary": "Choose /s/, /z/ or /ɪz/ from the sound before the suffix.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "After a voiceless sound such as /k/ use /s/: books. After a vowel or other voiced non-sibilant use /z/: days, bags. After a sibilant use an extra syllable /ɪz/: buses, watches."
+      },
+      {
+        "heading": "Practice",
+        "text": "Sort cats, dogs, classes, plays, cups and washes into three groups, then say each group aloud."
+      }
+    ],
+    "transcript": "Cats. Dogs. Classes. Plays. Cups. Washes. She plays on Sundays and washes the cups afterward.",
+    "prompt": "Why does watches have an extra syllable?",
+    "answer": "The base ends in /tʃ/, a sibilant, so the suffix is pronounced /ɪz/."
+  },
+  {
+    "id": "pronunciation_past_endings",
+    "area": "pronunciation",
+    "level": "A2",
+    "order": 10,
+    "title": "Regular past-tense -ed endings",
+    "summary": "Choose /t/, /d/ or /ɪd/ from the end of the base verb.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "After a voiceless consonant other than /t/, use /t/ as in walked. After a voiced sound other than /d/, use /d/ as in played. After /t/ or /d/, add /ɪd/ as in wanted and needed."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read each as a whole word: missed, called, started. Tap once per syllable and avoid inserting a vowel into missed or called."
+      }
+    ],
+    "transcript": "Walked. Played. Wanted. Needed. I missed the call, but I called back before the meeting started.",
+    "prompt": "Which of walked, played and wanted has two syllables?",
+    "answer": "Wanted. The base ends in /t/, so the suffix adds /ɪd/."
+  },
+  {
+    "id": "pronunciation_schwa",
+    "area": "pronunciation",
+    "level": "B1",
+    "order": 11,
+    "title": "Schwa in unstressed syllables",
+    "summary": "Hear and produce /ə/ where an unstressed vowel is reduced.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "Schwa appears in the opening syllable of about /əˈbaʊt/ and the second syllable of sofa /ˈsəʊfə/ in standard southern British English. Spelling alone does not identify schwa, and some unstressed vowels retain a full quality."
+      },
+      {
+        "heading": "Practice",
+        "text": "Keep the unstressed vowel short and relaxed. Alternate about, around and away. Then exaggerate the strong syllable once before returning to natural speech."
+      }
+    ],
+    "transcript": "About. Around. Away. The sofa is around the corner. We can talk about it later.",
+    "prompt": "Where is schwa in about?",
+    "answer": "In the opening unstressed syllable /ə/. Stress falls on /baʊt/."
+  },
+  {
+    "id": "pronunciation_clusters",
+    "area": "pronunciation",
+    "level": "B1",
+    "order": 12,
+    "title": "Consonant clusters without extra vowels",
+    "summary": "Keep consonants in order and avoid adding a syllable.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "Start /stɑːt/ in a non-rhotic British model begins with /st/. Next /nekst/ ends in /kst/. Move directly between consonants. In connected speech some speakers simplify clusters, but practise the clear form first."
+      },
+      {
+        "heading": "Practice",
+        "text": "Build next from the end: /t/, /st/, /kst/, then /nekst/. Try next stop slowly and then at a normal pace."
+      }
+    ],
+    "transcript": "Start. Stop. Next. Next stop. Ask for the next stop before you start walking.",
+    "prompt": "How many syllables does next have?",
+    "answer": "One. Its final /kst/ sequence contains no additional vowel."
+  },
+  {
+    "id": "pronunciation_stress_shift",
+    "area": "pronunciation",
+    "level": "B2",
+    "order": 13,
+    "title": "Word stress in related forms",
+    "summary": "Notice where stress moves when a word takes a suffix.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "Compare photograph /ˈfəʊtəɡrɑːf/ with photography /fəˈtɒɡrəfi/ in a standard southern British model. Stress can move and vowel quality can change. The primary stress mark goes before the stressed syllable."
+      },
+      {
+        "heading": "Practice",
+        "text": "Alternate photograph, photography and photographic. Mark the stressed syllable before recording yourself in two sentences."
+      }
+    ],
+    "transcript": "I took a photograph. I study photography. We examined photographic evidence.",
+    "prompt": "Which syllable takes primary stress in photography?",
+    "answer": "The second syllable, indicated by the stress mark before /tɒɡ/."
+  },
+  {
+    "id": "pronunciation_contrastive_prominence",
+    "area": "pronunciation",
+    "level": "B2",
+    "order": 14,
+    "title": "Prominence changes the implied correction",
+    "summary": "Move the strongest stress to signal the item you are correcting.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "In Lee ordered tea, stressing Lee corrects the person, ordered corrects the action, and tea corrects the item. Prominence can involve a pitch movement, more duration or stronger articulation."
+      },
+      {
+        "heading": "Practice",
+        "text": "Read the same line after each question: Did Sam order tea? Did Lee make tea? Did Lee order coffee? Deliberately move the strongest beat."
+      }
+    ],
+    "transcript": "Did Sam order tea? Lee ordered tea. Did Lee make tea? Lee ordered tea. Did Lee order coffee? Lee ordered tea.",
+    "prompt": "Which word should be prominent when correcting coffee?",
+    "answer": "Tea. It supplies the contrasting item."
+  },
+  {
+    "id": "pronunciation_boundary_tones",
+    "area": "pronunciation",
+    "level": "C1",
+    "order": 15,
+    "title": "Use intonation to mark continuation and closure",
+    "summary": "Hear how rises and falls help a listener group an utterance.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "A speaker may use a non-final rise on the first items in a list and a fall on the last. This is a useful pattern rather than a rule. A rise can also invite confirmation, depending on dialect and context."
+      },
+      {
+        "heading": "Practice",
+        "text": "Say We need paper, pens, and tape. Give paper and pens a continuation cue and tape a close. Then say And tape? to check whether an item was forgotten."
+      }
+    ],
+    "transcript": "We need paper, pens, and tape. And tape? Yes, tape as well.",
+    "prompt": "What could a final rise on And tape? communicate?",
+    "answer": "It can invite confirmation that tape is included. The reading depends on context."
+  },
+  {
+    "id": "pronunciation_assimilation",
+    "area": "pronunciation",
+    "level": "C1",
+    "order": 16,
+    "title": "Assimilation in spontaneous speech",
+    "summary": "Recognise optional changes where adjacent consonants influence each other.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "In fast speech, ten bikes may have [m] instead of [n] before [b], because both [m] and [b] use the lips. Use brackets for an observed phonetic realization: [tem] captures one possible realization of ten there."
+      },
+      {
+        "heading": "Practice",
+        "text": "Compare ten cars and ten bikes at a careful pace and then at conversation speed. Treat the unassimilated versions as valid pronunciations."
+      }
+    ],
+    "transcript": "I saw ten cars outside. I saw ten bikes outside. Did you count ten bikes or twelve?",
+    "prompt": "Why might ten bikes contain an [m] sound?",
+    "answer": "The [n] may shift toward the bilabial place of the following [b]."
+  },
+  {
+    "id": "pronunciation_narrow_transcription",
+    "area": "pronunciation",
+    "level": "C2",
+    "order": 17,
+    "title": "From broad IPA to narrow transcription",
+    "summary": "Distinguish a phoneme label from details of actual articulation.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "Broad /p/ covers different realizations. In many English varieties pin begins with aspirated [pʰ], while spin has unaspirated [p]. Brackets mark a phonetic realization and slashes mark a phonemic category."
+      },
+      {
+        "heading": "Practice",
+        "text": "Hold a small piece of paper in front of your lips and compare pin and spin. Use the observation as a cue rather than treating it as a precise measurement."
+      }
+    ],
+    "transcript": "Pin. Spin. Take. Stake. Cool. School. Put the pin near the spinning wheel.",
+    "prompt": "Why do pin and spin both have /p/ in a broad transcription?",
+    "answer": "The aspirated and unaspirated realizations are contextual variants of /p/ in English."
+  },
+  {
+    "id": "pronunciation_dialect_mergers",
+    "area": "pronunciation",
+    "level": "C2",
+    "order": 18,
+    "title": "Vowel mergers across accents",
+    "summary": "Recognise a contrast that is present in some accents and absent in others.",
+    "sections": [
+      {
+        "heading": "Sound and usage",
+        "text": "Some North American speakers distinguish cot and caught, often transcribed /kɑt/ and /kɔt/ in a broad model. Other speakers merge those vowel categories. A word pair can be a useful contrast only for speakers who maintain it."
+      },
+      {
+        "heading": "Practice",
+        "text": "Listen to two English speakers saying cot and caught in the same frame. Judge whether each speaker contrasts the vowels before comparing them across speakers."
+      }
+    ],
+    "transcript": "Say cot once more. Say caught once more. I heard the word cot. I heard the word caught.",
+    "prompt": "Can identical vowels in cot and caught be consistent with a fluent dialect?",
+    "answer": "Yes. In varieties with the cot–caught merger, the pair can be homophonous."
+  }
+]

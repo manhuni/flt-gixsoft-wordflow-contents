@@ -1,0 +1,380 @@
+[
+  {
+    "id": "listening_station",
+    "area": "listening",
+    "level": "A1",
+    "order": 1,
+    "title": "A platform announcement",
+    "summary": "Listen for a destination, time and platform.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen once for the destination and again for the platform. The correction in the second sentence overrides the first number."
+      },
+      {
+        "heading": "Review",
+        "text": "Retell the announcement using the destination, the correct platform and the departure time."
+      }
+    ],
+    "prompt": "Which platform should the passengers go to?",
+    "answer": "Platform five. Platform three is explicitly corrected.",
+    "transcript": "Attention, please. The next train to Bristol leaves at ten thirty. Please go to platform five, not platform three."
+  },
+  {
+    "id": "listening_directions",
+    "area": "listening",
+    "level": "A2",
+    "order": 2,
+    "title": "Directions to reception",
+    "summary": "Follow landmarks and distinguish the final destination from a landmark.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Listen for the route in order. Note which objects are landmarks and which place is the destination."
+      },
+      {
+        "heading": "Worked example",
+        "text": "After listening, draw a simple path from the entrance to reception."
+      }
+    ],
+    "prompt": "Where is reception relative to the stairs?",
+    "answer": "It is on the right just before the stairs.",
+    "transcript": "Walk through the main entrance and go past the café. Reception is on your right just before the stairs. If you reach the lift, you have gone too far."
+  },
+  {
+    "id": "listening_booking",
+    "area": "listening",
+    "level": "B1",
+    "order": 3,
+    "title": "A changed appointment",
+    "summary": "Follow a change of plan and confirm the final arrangement.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Write the original appointment, the option that is rejected and the time finally agreed."
+      },
+      {
+        "heading": "Review",
+        "text": "Listen again for the phrases does that work and I can make that. Notice how the speakers confirm the agreement."
+      }
+    ],
+    "prompt": "What time is the final appointment?",
+    "answer": "Thursday at two thirty.",
+    "transcript": "Receptionist: Your appointment is on Wednesday at eleven. Could you come on Thursday instead?\nCaller: I am at work until one. Is there anything later?\nReceptionist: We have Thursday at two thirty. Does that work?\nCaller: Yes, I can make that."
+  },
+  {
+    "id": "listening_meeting",
+    "area": "listening",
+    "level": "B2",
+    "order": 4,
+    "title": "Summarise a meeting decision",
+    "summary": "Separate proposals from decisions and conditions.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Listen once for the decision. Listen again for the reason and the condition attached to it."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Summarise the result in one sentence without including rejected options as agreements."
+      }
+    ],
+    "prompt": "What did the team agree to do?",
+    "answer": "Run the pilot in two branches next month, provided the training is ready.",
+    "transcript": "Chair: We could launch everywhere, but we do not have enough trainers. Priya: Could we pilot in two branches next month? Chair: Yes, provided the training is ready. We will review the result before deciding on a wider launch."
+  },
+  {
+    "id": "listening_stance",
+    "area": "listening",
+    "level": "C1",
+    "order": 5,
+    "title": "Hear stance and reservation in an interview",
+    "summary": "Find the point a speaker accepts and the doubt they retain.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Listen for I accept and what worries me. The contrast identifies the reservation."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Explain the reservation without interpreting it as opposition to the entire plan."
+      }
+    ],
+    "prompt": "What is the speaker’s main concern?",
+    "answer": "Whether the results will last after the funding ends.",
+    "transcript": "Interviewer: Do you support the research programme? Analyst: I accept that its early results are promising. What worries me is whether those results will last after the funding ends. It is too early to tell."
+  },
+  {
+    "id": "listening_implicit_disagreement",
+    "area": "listening",
+    "level": "C2",
+    "order": 6,
+    "title": "Recognise indirect disagreement",
+    "summary": "Infer a response from a qualified endorsement and an implied condition.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Notice the difference between reasonable in principle and ready to implement. Listen for the condition that would make the plan workable."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Write the speaker’s position in plain language while retaining the qualification."
+      }
+    ],
+    "prompt": "What is implied about launching this week?",
+    "answer": "The speaker thinks it is premature because the team has not agreed who takes responsibility.",
+    "transcript": "The proposal seems reasonable in principle. I would be more comfortable committing to a date once we know who will take responsibility for the handover. This week feels a little ambitious."
+  },
+  {
+    "id": "listening_shop_total",
+    "area": "listening",
+    "level": "A1",
+    "order": 7,
+    "title": "Paying at a shop",
+    "summary": "Listen for prices, a total and the payment method.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Write down each amount you hear. One amount is the total."
+      },
+      {
+        "heading": "Review",
+        "text": "Listen again and repeat the question that asks about paying by card."
+      }
+    ],
+    "prompt": "What does the customer pay, and how?",
+    "answer": "Three pounds fifty by card.",
+    "transcript": "The notebook is two pounds fifty, and the pen is one pound. That's three pounds fifty together. Would you like to pay by cash or card? Card, please. Of course. Hold your card next to the screen."
+  },
+  {
+    "id": "listening_phone_message",
+    "area": "listening",
+    "level": "A1",
+    "order": 8,
+    "title": "A message about dinner",
+    "summary": "Identify when and where friends will meet.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for the day, the place and the revised time. You will hear two times."
+      },
+      {
+        "heading": "Review",
+        "text": "Repeat the final meeting details without looking at the transcript."
+      }
+    ],
+    "prompt": "When and where should the listener meet Ava?",
+    "answer": "Friday at half past six at the café next to the library.",
+    "transcript": "Hi, it's Ava. Dinner is still on Friday, at the café next to the library. I said six earlier, but I finish work at six. Can we meet at half past six? Send me a message if that's too late."
+  },
+  {
+    "id": "listening_museum_hours",
+    "area": "listening",
+    "level": "A2",
+    "order": 9,
+    "title": "Changes to museum opening hours",
+    "summary": "Separate a regular schedule from an exception.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "First, identify which day has a change. On the second pass, write down both closing times."
+      },
+      {
+        "heading": "Review",
+        "text": "Explain which entrance to use as if speaking to a visitor."
+      }
+    ],
+    "prompt": "What time does the museum close this Thursday, and where should a ticket holder enter?",
+    "answer": "It closes at three. Use the entrance facing the park.",
+    "transcript": "The museum is open from ten until five from Tuesday to Sunday. This Thursday, however, we'll close at three for staff training. The north door is being repaired all week. Please use the entrance facing the park, even if you already have a ticket."
+  },
+  {
+    "id": "listening_order_problem",
+    "area": "listening",
+    "level": "A2",
+    "order": 10,
+    "title": "Correcting a food order",
+    "summary": "Recognise a correction and confirm the replacement.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for the item the customer received, the item they ordered and the side dish they keep."
+      },
+      {
+        "heading": "Review",
+        "text": "Practise the customer's polite opening, then substitute a different item."
+      }
+    ],
+    "prompt": "What needs replacing, and what can stay?",
+    "answer": "The chicken soup needs replacing with vegetable soup. The bread can stay.",
+    "transcript": "Excuse me, I ordered the vegetable soup, but this is chicken. I'm sorry about that. I'll bring the vegetable soup now. Would you like fresh bread as well? No, thanks. The bread is fine. Shall I take this bowl away? Yes, please."
+  },
+  {
+    "id": "listening_travel_options",
+    "area": "listening",
+    "level": "B1",
+    "order": 11,
+    "title": "Choosing a route after a cancellation",
+    "summary": "Compare travel options using time, cost and constraints.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Note when the traveller needs to arrive. Then listen for the drawback of each option."
+      },
+      {
+        "heading": "Review",
+        "text": "Retell the advice using although and because."
+      }
+    ],
+    "prompt": "Which option meets the traveller's deadline, and what must they pay for separately?",
+    "answer": "The ten forty train arrives at twelve twenty. They need a separate train ticket.",
+    "transcript": "The ten o'clock coach is cancelled. The replacement leaves at eleven and reaches York at one fifteen. I have to be there before one. Is there another option? There is a train at ten forty. It should get in at twelve twenty, but your coach ticket isn't valid on it. Can I claim a refund for the coach? Yes, at the ticket desk or through the app."
+  },
+  {
+    "id": "listening_radio_forecast",
+    "area": "listening",
+    "level": "B1",
+    "order": 12,
+    "title": "An evening weather bulletin",
+    "summary": "Connect forecast details with practical advice.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for the time and location of the strongest winds."
+      },
+      {
+        "heading": "Review",
+        "text": "Give a one-sentence warning for someone planning to cycle along the coast."
+      }
+    ],
+    "prompt": "Who needs to change plans tonight, and why?",
+    "answer": "People cycling along the coast after seven should consider another route or time because winds will strengthen, especially on exposed bridges.",
+    "transcript": "Rain will move east across the region this afternoon. By early evening, most inland areas should be dry. Along the coast, though, winds will strengthen after seven, especially on exposed bridges. If you are travelling by bicycle, leave earlier if you can or take a sheltered route. Tomorrow looks brighter, with a few showers around noon."
+  },
+  {
+    "id": "listening_service_outage",
+    "area": "listening",
+    "level": "B2",
+    "order": 13,
+    "title": "A service outage briefing",
+    "summary": "Distinguish known facts, suspected causes and next steps.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Create three headings in your notes: confirmed, possible and promised."
+      },
+      {
+        "heading": "Review",
+        "text": "Record a neutral briefing in your own words using the same three categories."
+      }
+    ],
+    "prompt": "What is confirmed, what is provisional, and what should staff avoid doing?",
+    "answer": "Single charges are confirmed. A retry after a timeout is only suspected. Staff should avoid refunding based just on a duplicate email.",
+    "transcript": "At around eight, some customers started seeing duplicate payment confirmations. We have verified that the affected transactions were only charged once. We suspect the confirmation service retried messages after a timeout, but we're still checking the logs. Please don't issue refunds on the basis of a duplicate email alone. We'll publish a list of affected accounts before noon and contact those customers directly."
+  },
+  {
+    "id": "listening_community_debate",
+    "area": "listening",
+    "level": "B2",
+    "order": 14,
+    "title": "A proposal for a night bus",
+    "summary": "Compare two speakers' priorities and a compromise.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Identify one benefit and one concern before listening for the proposed compromise."
+      },
+      {
+        "heading": "Review",
+        "text": "Summarise the conversation in three sentences without taking either speaker's side."
+      }
+    ],
+    "prompt": "Under what conditions would the second speaker support the trial?",
+    "answer": "It must serve the hospital and publish ridership figures. A review after twelve weeks is proposed.",
+    "transcript": "A night bus would help staff who finish after the last train. The problem is that the full route would cost almost twice what we budgeted. Could we start with a Friday and Saturday service? I could support a trial, provided it also serves the hospital and we publish the ridership figures. Then let's price a shorter route and review the figures after twelve weeks."
+  },
+  {
+    "id": "listening_research_limit",
+    "area": "listening",
+    "level": "C1",
+    "order": 15,
+    "title": "A researcher qualifies a headline",
+    "summary": "Track the gap between a strong headline and a limited result.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for which people were studied, what was measured and what remains unknown."
+      },
+      {
+        "heading": "Review",
+        "text": "Rewrite a headline that says Paths make everybody safer so it fits the evidence."
+      }
+    ],
+    "prompt": "Name two reasons the headline overstates the finding.",
+    "answer": "The study does not reliably establish a change in pedestrian injury risk, and the effect of the lanes cannot be separated from the lower speed limits. The roads studied were also a small local sample.",
+    "transcript": "The headline says separated cycle lanes make streets safer for everyone. That's a broader claim than we can make. We tracked collisions involving cyclists on three redesigned roads and saw a reduction over the following year. Pedestrian injuries were too rare in the sample to estimate a change reliably. We also can't separate the effect of the lanes from the lower speed limits introduced at the same time. I'd frame it as an encouraging local result that merits follow-up."
+  },
+  {
+    "id": "listening_project_tradeoff",
+    "area": "listening",
+    "level": "C1",
+    "order": 16,
+    "title": "A product review with implicit reservations",
+    "summary": "Interpret support for a proposal with an unstated preference.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Mark phrases where a speaker agrees in principle but signals a reservation."
+      },
+      {
+        "heading": "Review",
+        "text": "Suggest one follow-up question that addresses their reservation directly."
+      }
+    ],
+    "prompt": "What approach does the speaker appear to prefer, and what safeguard do they propose otherwise?",
+    "answer": "They appear to prefer a staged rollout. If the launch is parallel, assign dedicated staff to document problems.",
+    "transcript": "I can see the attraction of launching in three cities at once. It would certainly make the campaign easier to explain. I do wonder, though, how much we'd learn if every team were too busy to document the problems. The smaller rollout last spring gave us time to correct the onboarding before the second city came online. If we do go ahead in parallel, I'd want named staff whose only job is to capture what isn't working."
+  },
+  {
+    "id": "listening_public_evidence",
+    "area": "listening",
+    "level": "C2",
+    "order": 17,
+    "title": "A public hearing on conflicting evidence",
+    "summary": "Follow a rebuttal that challenges how two measures were interpreted.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Separate the claims about average waiting time and long waits. Listen for the comparison that is missing."
+      },
+      {
+        "heading": "Review",
+        "text": "Summarise why both the improvement and the complaint could be true."
+      }
+    ],
+    "prompt": "What comparison would resolve the main dispute?",
+    "answer": "Compare the distribution of waiting times before and after the change within different appointment slots, especially late appointments.",
+    "transcript": "Our dashboard shows that average waiting times fell after the new schedule was introduced. I don't dispute that figure. I dispute the inference that the experience improved across the board. The median also fell, but the final appointment of the day was far more likely to start over an hour late. That's exactly when hourly workers tend to book. To assess whether the schedule has met its objective, we need the distribution of delays by appointment time, not just a single figure for the whole service."
+  },
+  {
+    "id": "listening_negotiated_statement",
+    "area": "listening",
+    "level": "C2",
+    "order": 18,
+    "title": "Negotiating exact wording for a joint statement",
+    "summary": "Infer the commitment a speaker wants to preserve.",
+    "sections": [
+      {
+        "heading": "Before listening",
+        "text": "Listen for the contrast between announcing an outcome and promising a process."
+      },
+      {
+        "heading": "Review",
+        "text": "Draft the final statement in one or two sentences that both sides could accept."
+      }
+    ],
+    "prompt": "What can be stated about September, and what firm commitment accompanies it?",
+    "answer": "September is a target. A July progress report is promised, with a revised timetable if September is no longer realistic.",
+    "transcript": "We could say that services will be restored by September. That would certainly reassure people, assuming we can stand behind it. At present, the electrical work isn't even under contract. Then perhaps we say September remains our target. I'd accept that, as long as we also commit to publishing a progress report in July. Otherwise, target reads like a promise we can quietly move. Agreed. The July report should include a revised timetable if the deadline is no longer realistic."
+  }
+]

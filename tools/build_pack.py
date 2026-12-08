@@ -11,6 +11,11 @@ from pathlib import Path
 SCHEMA = """
 PRAGMA foreign_keys = ON;
 
+CREATE TABLE learning_lesson (
+    id TEXT PRIMARY KEY,
+    payload TEXT NOT NULL
+);
+
 CREATE TABLE content_meta (
   key TEXT PRIMARY KEY,
   value TEXT NOT NULL
@@ -299,6 +304,12 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
         )""",
         ({**entry, "validation_errors": json.dumps(entry["validation_errors"], ensure_ascii=False)}
          for entry in corpus.get("ipa_validation", [])),
+    )
+
+    cursor.executemany(
+        "INSERT INTO learning_lesson VALUES (?, ?)",
+        ((lesson["id"], json.dumps(lesson, ensure_ascii=False))
+         for lesson in corpus.get("learning_lessons", [])),
     )
 
     for topic in corpus.get("topics", []):

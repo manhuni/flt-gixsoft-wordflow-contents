@@ -1,0 +1,822 @@
+[
+  {
+    "id": "grammar_present_time",
+    "area": "grammar",
+    "level": "A1",
+    "order": 1,
+    "title": "Habits and actions in progress",
+    "summary": "Choose the present simple or present continuous by meaning.",
+    "sections": [
+      {
+        "heading": "Habits and states",
+        "text": "Use the present simple for routines and stable states. I cycle to work. She knows the answer. In the third person singular, add -s or -es: She cycles."
+      },
+      {
+        "heading": "In progress",
+        "text": "Use am/is/are + -ing for an activity happening now or a temporary situation: She is cycling home. I am staying with a friend this week."
+      }
+    ],
+    "prompt": "Complete: My brother usually ___ (cook), but tonight I ___ (make) dinner.",
+    "answer": "cooks; am making. Usually signals a routine; tonight refers to a temporary arrangement."
+  },
+  {
+    "id": "grammar_a_an_the",
+    "area": "grammar",
+    "level": "A1",
+    "order": 2,
+    "title": "Articles and first mention",
+    "summary": "Choose a, an, the or no article.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use a or an with one non-specific singular count noun: a book, an hour. Choose by sound: a university, an umbrella."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use the when the listener can identify the thing: I bought a book. The book is on the desk. Use no article for general plural or mass nouns: Books are useful. Water freezes."
+      }
+    ],
+    "prompt": "Fill in: I saw ___ owl. ___ owl was in the garden.",
+    "answer": "an; The."
+  },
+  {
+    "id": "grammar_countability",
+    "area": "grammar",
+    "level": "A1",
+    "order": 3,
+    "title": "Count nouns, mass nouns and quantity",
+    "summary": "Choose many, much, fewer or less.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Count nouns can take a number and a plural ending: three chairs, many chairs. In edited prose use fewer chairs."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Mass nouns include information and furniture. Use much information or less furniture. A piece of information gives a countable unit."
+      }
+    ],
+    "prompt": "Which is standard: many informations or a lot of information?",
+    "answer": "A lot of information. Information is ordinarily uncountable."
+  },
+  {
+    "id": "grammar_negation",
+    "area": "grammar",
+    "level": "A1",
+    "order": 4,
+    "title": "Negatives and short answers",
+    "summary": "Form negatives with be, do and modal verbs.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use not after be or a modal: He isn't ready. She can't come. In the present and past simple, use do, does or did + not + base verb: He doesn't live here."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use the auxiliary in short answers: Did you call? Yes, I did. Is she here? No, she isn't."
+      }
+    ],
+    "prompt": "Make this negative: She likes coffee.",
+    "answer": "She doesn't like coffee."
+  },
+  {
+    "id": "grammar_pronouns",
+    "area": "grammar",
+    "level": "A1",
+    "order": 5,
+    "title": "Personal, possessive and reflexive pronouns",
+    "summary": "Choose the right pronoun for its sentence role.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use I, he, she, we and they as subjects, and me, him, her, us and them as objects. Put possessive determiners before a noun: my bag, their tickets. Possessive pronouns stand alone: mine, theirs."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use a reflexive pronoun when the subject and object refer to the same person: He hurt himself. For emphasis, say I did it myself."
+      }
+    ],
+    "prompt": "Replace ‘our seats’ without repeating seats: These seats are ___.",
+    "answer": "ours."
+  },
+  {
+    "id": "grammar_past_time",
+    "area": "grammar",
+    "level": "A2",
+    "order": 6,
+    "title": "Past events and background",
+    "summary": "Combine the past simple and past continuous to tell a story.",
+    "sections": [
+      {
+        "heading": "Main events",
+        "text": "Use the past simple for completed events: The bus arrived at eight. Use did + base form for most negatives and questions: Did the bus arrive?"
+      },
+      {
+        "heading": "Background",
+        "text": "Use was/were + -ing for a past action in progress: I was waiting when the bus arrived. The waiting was already in progress."
+      }
+    ],
+    "prompt": "Combine: I walked home. It started to rain during my walk.",
+    "answer": "I was walking home when it started to rain."
+  },
+  {
+    "id": "grammar_modals",
+    "area": "grammar",
+    "level": "A2",
+    "order": 7,
+    "title": "Ability, permission and obligation",
+    "summary": "Express what someone can, may, must or should do.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A modal is followed by the base form: She can swim. Use can or may to ask permission. Use should to offer advice."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Mustn't means prohibited. Don't have to means optional. You mustn't park here and You don't have to park here have different meanings."
+      }
+    ],
+    "prompt": "Complete: Attendance is optional, so you ___ attend.",
+    "answer": "don't have to."
+  },
+  {
+    "id": "grammar_present_perfect",
+    "area": "grammar",
+    "level": "A2",
+    "order": 8,
+    "title": "Present perfect and finished time",
+    "summary": "Connect past events to the present where appropriate.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use have/has + past participle for an experience without a finished time: I've visited Paris twice. Use it for a state continuing up to now: I've lived here for three years."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use the past simple with a finished time: I visited Paris in 2022. Since names a starting point; for names a period."
+      }
+    ],
+    "prompt": "Choose: I (have sent / sent) the document yesterday.",
+    "answer": "sent. Yesterday specifies a finished past time."
+  },
+  {
+    "id": "grammar_future",
+    "area": "grammar",
+    "level": "A2",
+    "order": 9,
+    "title": "Future plans, predictions and schedules",
+    "summary": "Select a future form that fits the evidence.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use going to for intentions or predictions based on present evidence: Look at those clouds. It's going to rain. Use the present continuous for arrangements: I'm meeting Lee at nine."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use will for spontaneous decisions or predictions: I'll answer it. Use the present simple for timetables: The train leaves at eight."
+      }
+    ],
+    "prompt": "A phone rings and you offer to answer. Which form is natural?",
+    "answer": "I'll answer it."
+  },
+  {
+    "id": "grammar_degrees",
+    "area": "grammar",
+    "level": "A2",
+    "order": 10,
+    "title": "Comparatives and superlatives",
+    "summary": "Compare two things or identify an extreme in a group.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Many short adjectives take -er and -est: smaller, smallest. Longer adjectives often use more and most: more useful, most useful. Good has better and best."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use than to compare: This bag is lighter than that one. Use the with many superlatives: the lightest bag in the shop."
+      }
+    ],
+    "prompt": "Complete: This exercise is ___ (easy) than the last one.",
+    "answer": "easier."
+  },
+  {
+    "id": "grammar_relative_clauses",
+    "area": "grammar",
+    "level": "B1",
+    "order": 11,
+    "title": "Defining and non-defining relative clauses",
+    "summary": "Use relative clauses for identification and extra information.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A defining clause identifies the referent: The students who arrived late waited outside. Without the clause, the group is less clear."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "A non-defining clause adds information and takes commas: My sister, who lives in Leeds, is visiting. Do not use that in a non-defining relative clause."
+      }
+    ],
+    "prompt": "Add punctuation: My only brother who lives in York is ringing.",
+    "answer": "My only brother, who lives in York, is ringing."
+  },
+  {
+    "id": "grammar_conditionals",
+    "area": "grammar",
+    "level": "B1",
+    "order": 12,
+    "title": "Conditions and consequences",
+    "summary": "Use open and hypothetical conditions.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "An open future condition commonly uses present simple in the if-clause and will in the result: If it rains, we'll stay inside."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use the past form and would for an imagined present or future: If I had more time, I'd read more. Use if + past perfect and would have + participle for an imagined past: If we'd left earlier, we'd have caught the train."
+      }
+    ],
+    "prompt": "Imagine a different past: We did not check. We missed the update.",
+    "answer": "If we had checked, we would not have missed the update."
+  },
+  {
+    "id": "grammar_passive",
+    "area": "grammar",
+    "level": "B1",
+    "order": 13,
+    "title": "Passive voice and agents",
+    "summary": "Focus on what receives an action.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use be + past participle, and put the tense on be: The forms were collected at four. The object of the active version becomes the passive subject."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Include a by-phrase if the agent matters: The painting was restored by a local artist. Omit an unknown or obvious agent where useful."
+      }
+    ],
+    "prompt": "Rewrite with focus on the samples: The technicians tested the samples yesterday.",
+    "answer": "The samples were tested yesterday."
+  },
+  {
+    "id": "grammar_reported_speech",
+    "area": "grammar",
+    "level": "B1",
+    "order": 14,
+    "title": "Reported statements and questions",
+    "summary": "Preserve meaning while adapting perspective.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "After a past reporting verb, tense often shifts back: ‘I'm tired’ became She said she was tired. Backshift can be optional for information still true."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "In reported questions use statement order: He asked where the station was. For yes/no questions use if or whether: She asked if I could come."
+      }
+    ],
+    "prompt": "Report: ‘Where do you live?’ she asked me.",
+    "answer": "She asked me where I lived."
+  },
+  {
+    "id": "grammar_verb_patterns",
+    "area": "grammar",
+    "level": "B2",
+    "order": 15,
+    "title": "Verb patterns with -ing and to",
+    "summary": "Distinguish complements that change meaning.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Enjoy takes an -ing complement: I enjoy walking. Decide takes a to-infinitive: We decided to leave. Learn patterns along with the verb."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Stop doing means cease the activity. Stop to do means pause another activity for a purpose: We stopped walking. We stopped to take a photograph."
+      }
+    ],
+    "prompt": "Explain: He stopped to call Mara.",
+    "answer": "He paused what he was doing in order to call Mara."
+  },
+  {
+    "id": "grammar_aspect",
+    "area": "grammar",
+    "level": "B2",
+    "order": 16,
+    "title": "Perfect and progressive aspect",
+    "summary": "Choose between a finished result and an ongoing process.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "The present perfect simple can emphasise a result: I've written three pages. The present perfect continuous can emphasise duration or activity: I've been writing for two hours."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Stative verbs often resist the continuous form when used as states: I've known her for years. The past perfect places an event before another past reference point."
+      }
+    ],
+    "prompt": "Which form highlights a completed quantity: I've been reading or I've read five chapters?",
+    "answer": "I've read five chapters."
+  },
+  {
+    "id": "grammar_inversion",
+    "area": "grammar",
+    "level": "C1",
+    "order": 17,
+    "title": "Inversion after restrictive phrases",
+    "summary": "Use auxiliary inversion in formal emphasis.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "A fronted negative or restrictive phrase can trigger inversion: Never have I seen the room so crowded. Use do-support when needed: Rarely does she miss a deadline."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "After only when, invert the main clause, not the subordinate clause: Only when the lights went out did we realise the problem."
+      }
+    ],
+    "prompt": "Rewrite formally: I understood the mistake only later.",
+    "answer": "Only later did I understand the mistake."
+  },
+  {
+    "id": "grammar_focus",
+    "area": "grammar",
+    "level": "C1",
+    "order": 18,
+    "title": "Cleft sentences and information focus",
+    "summary": "Control which part of a message receives emphasis.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use an it-cleft to highlight a constituent: It was the timing that concerned us. The rest of the sentence supplies the shared frame."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Use a wh-cleft for a contrast or delayed focus: What we need is a clear deadline. Choose a cleft if the contrast would otherwise be unclear."
+      }
+    ],
+    "prompt": "Highlight ‘the timing’ in The timing caused the problem.",
+    "answer": "It was the timing that caused the problem."
+  },
+  {
+    "id": "grammar_ellipsis",
+    "area": "grammar",
+    "level": "C2",
+    "order": 19,
+    "title": "Ellipsis and substitution in complex clauses",
+    "summary": "Avoid repetition while preserving a clear antecedent.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "After an auxiliary, an understood verb phrase can be omitted: Maya could attend and Lee could too. A substitution can stand for whole content: I think so."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Check scope before omitting words. She said he might resign and so might Jo can make the repeated meaning clear only if the context identifies the speaker and the subject of resign."
+      }
+    ],
+    "prompt": "Make the parallel explicit: Maya might revise the report, and Lee might too.",
+    "answer": "Maya might revise the report, and Lee might revise it too."
+  },
+  {
+    "id": "grammar_be_have",
+    "area": "grammar",
+    "level": "A1",
+    "order": 20,
+    "title": "Be and have",
+    "summary": "Use be for identity, state and location",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use be for identity, state and location. Use have to talk about possession, relationships and experiences."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I am at home. She is tired. We have two tickets. In questions, invert be itself: Is she tired? With ordinary have, use do: Do you have a ticket?"
+      }
+    ],
+    "prompt": "Make questions from She is ready and They have a key.",
+    "answer": "Is she ready? Do they have a key?"
+  },
+  {
+    "id": "grammar_demonstratives",
+    "area": "grammar",
+    "level": "A1",
+    "order": 21,
+    "title": "This, that, these and those",
+    "summary": "Choose by number and by distance from the speaker",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Choose by number and by distance from the speaker. This and that are singular; these and those are plural."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "This cup is mine. Those cups on the far shelf are yours. A demonstrative can also stand alone: These are mine."
+      }
+    ],
+    "prompt": "Correct: This shoes are wet.",
+    "answer": "These shoes are wet if they are near; Those shoes are wet if they are farther away."
+  },
+  {
+    "id": "grammar_there_be",
+    "area": "grammar",
+    "level": "A1",
+    "order": 22,
+    "title": "There is and there are",
+    "summary": "Use existential there to introduce something that exists or is present.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use existential there to introduce something that exists or is present."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "There is a bus stop outside. There are two stops nearby. Compare The stop is outside, which locates a stop already identified."
+      }
+    ],
+    "prompt": "Describe a room containing one table and three chairs.",
+    "answer": "There is a table, and there are three chairs."
+  },
+  {
+    "id": "grammar_question_words",
+    "area": "grammar",
+    "level": "A1",
+    "order": 23,
+    "title": "Wh-questions and subject questions",
+    "summary": "Use who, what, where, when, why or how to specify the missing information.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use who, what, where, when, why or how to specify the missing information."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Who called you? asks for the subject and needs no do. Who did you call? asks for the object and uses did."
+      }
+    ],
+    "prompt": "Ask about the subject and then the object of Maya invited Leo.",
+    "answer": "Who invited Leo? Who did Maya invite?"
+  },
+  {
+    "id": "grammar_prepositions_time_place",
+    "area": "grammar",
+    "level": "A1",
+    "order": 24,
+    "title": "Common prepositions of time and place",
+    "summary": "Use at for a point, on for a day or surface, and in for a period or enclosure, subject to conventional expressions.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use at for a point, on for a day or surface, and in for a period or enclosure, subject to conventional expressions."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "At six, on Monday and in April express time. At the station, on the platform and in the waiting room represent different spatial relationships."
+      }
+    ],
+    "prompt": "Complete: Meet me ___ the station ___ Monday ___ noon.",
+    "answer": "at the station; on Monday; at noon."
+  },
+  {
+    "id": "grammar_frequency_adverbs",
+    "area": "grammar",
+    "level": "A1",
+    "order": 25,
+    "title": "Frequency adverbs",
+    "summary": "Place an adverb like often before a main verb and usually after be",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Place an adverb like often before a main verb and usually after be. Time phrases can go at the end."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "We often walk home. She is usually early. I check my inbox twice a day."
+      }
+    ],
+    "prompt": "Add never to My train is late and I miss the train.",
+    "answer": "My train is never late. I never miss the train."
+  },
+  {
+    "id": "grammar_imperatives",
+    "area": "grammar",
+    "level": "A2",
+    "order": 26,
+    "title": "Instructions and invitations",
+    "summary": "Start imperatives with the base verb",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Start imperatives with the base verb. For negative instructions, use do not or don't. Use let's for a joint suggestion."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Turn left at the gate. Don't cross the tracks. Let's take the next train. Tone and please can soften an instruction."
+      }
+    ],
+    "prompt": "Tell someone politely to wait and suggest a joint break.",
+    "answer": "Please wait here. Let's take a break."
+  },
+  {
+    "id": "grammar_quantity_contrast",
+    "area": "grammar",
+    "level": "A2",
+    "order": 27,
+    "title": "Few, little, some and any",
+    "summary": "Few with count nouns and little with mass nouns emphasize shortage",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Few with count nouns and little with mass nouns emphasize shortage. A few and a little emphasize that something is available."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Few seats remain suggests scarcity; a few seats remain offers a possibility. Use some in many offers: Would you like some tea?"
+      }
+    ],
+    "prompt": "Choose the optimistic option: We still have little/a little time.",
+    "answer": "A little time emphasizes that some time remains."
+  },
+  {
+    "id": "grammar_past_habits",
+    "area": "grammar",
+    "level": "A2",
+    "order": 28,
+    "title": "Used to and past habits",
+    "summary": "Used to describes a past habit or state that contrasts with the present",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Used to describes a past habit or state that contrasts with the present. Use did not use to in standard writing."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I used to live nearby. We used to walk after dinner. For an event that happened once, use the past simple: We moved last May."
+      }
+    ],
+    "prompt": "Describe a former habit and a single past event.",
+    "answer": "We used to eat outside on Sundays. We ate inside last Sunday because it rained."
+  },
+  {
+    "id": "grammar_indirect_questions",
+    "area": "grammar",
+    "level": "A2",
+    "order": 29,
+    "title": "Embedded questions",
+    "summary": "In a question embedded after Do you know or Could you tell me, use statement word order in the embedded clause.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "In a question embedded after Do you know or Could you tell me, use statement word order in the embedded clause."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Where is the bank? becomes Could you tell me where the bank is? Use if or whether for a yes-no question."
+      }
+    ],
+    "prompt": "Embed Does the shop open at nine? after Do you know.",
+    "answer": "Do you know if the shop opens at nine?"
+  },
+  {
+    "id": "grammar_perfect_duration",
+    "area": "grammar",
+    "level": "B1",
+    "order": 30,
+    "title": "Since, for and continuing duration",
+    "summary": "Use since with a starting point and for with a length of time",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use since with a starting point and for with a length of time. The tense determines whether the period reaches the present."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I have lived here for two years can describe a continuing situation. I lived there for two years presents the period as finished."
+      }
+    ],
+    "prompt": "Complete a sentence about a job you began in May and still have.",
+    "answer": "I have worked here since May."
+  },
+  {
+    "id": "grammar_causatives",
+    "area": "grammar",
+    "level": "B1",
+    "order": 31,
+    "title": "Have and get something done",
+    "summary": "Use have/get + object + past participle when arranging for another person to perform a service.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use have/get + object + past participle when arranging for another person to perform a service."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "I had my bike repaired. I got the lock replaced. Compare I repaired my bike, in which I performed the work."
+      }
+    ],
+    "prompt": "Say that a technician installed your new router.",
+    "answer": "I had my new router installed."
+  },
+  {
+    "id": "grammar_agreement",
+    "area": "grammar",
+    "level": "B1",
+    "order": 32,
+    "title": "Subject–verb agreement",
+    "summary": "Match the finite verb to the grammatical subject",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Match the finite verb to the grammatical subject. An intervening phrase usually does not control agreement."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The list of names is long. The names on the list are unfamiliar. Each of the names is spelled correctly."
+      }
+    ],
+    "prompt": "Choose is or are: Each of the three routes ___ open.",
+    "answer": "is; Each is singular."
+  },
+  {
+    "id": "grammar_clause_connectors",
+    "area": "grammar",
+    "level": "B1",
+    "order": 33,
+    "title": "Reason, result, purpose and contrast",
+    "summary": "Because introduces a reason, so introduces a result, and although marks a concession",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Because introduces a reason, so introduces a result, and although marks a concession. To plus infinitive can express the purpose of an action."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "We left early because roads were icy. Roads were icy, so we left early. We left early to arrive before dark."
+      }
+    ],
+    "prompt": "Rewrite Although it rained, we played as two connected independent clauses.",
+    "answer": "It rained, but we played anyway."
+  },
+  {
+    "id": "grammar_modal_deduction",
+    "area": "grammar",
+    "level": "B2",
+    "order": 34,
+    "title": "Deduction in the present and past",
+    "summary": "Use must for a strong positive inference, might for possibility and cannot for a strong negative inference",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Use must for a strong positive inference, might for possibility and cannot for a strong negative inference. Add have + participle for past deductions."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Her bike is outside, so she must be here. She might have left her phone at home. He cannot have caught the earlier train; he was with us then."
+      }
+    ],
+    "prompt": "Express an uncertain inference about why a guest failed to arrive.",
+    "answer": "They might have missed the train."
+  },
+  {
+    "id": "grammar_mixed_conditionals",
+    "area": "grammar",
+    "level": "B2",
+    "order": 35,
+    "title": "Mixed time conditionals",
+    "summary": "An unreal past condition can explain a present result, and an unreal present state can explain a past result.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "An unreal past condition can explain a present result, and an unreal present state can explain a past result."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "If I had saved the file, I would have it now. If she spoke Italian, she would have joined yesterday's call."
+      }
+    ],
+    "prompt": "Explain why you cannot unlock the door now because you forgot your keys.",
+    "answer": "If I had remembered my keys, I could unlock the door now."
+  },
+  {
+    "id": "grammar_participle_clauses",
+    "area": "grammar",
+    "level": "B2",
+    "order": 36,
+    "title": "Participle clauses and implied subjects",
+    "summary": "In a participle clause modifying a main clause, the understood subject normally matches the main subject.",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "In a participle clause modifying a main clause, the understood subject normally matches the main subject."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "Having checked the figures, I sent the report. Written in plain language, the notice was easy to understand. In Walking to work, the rain started, the rain cannot be the walker."
+      }
+    ],
+    "prompt": "Repair Walking home, the streetlights came on.",
+    "answer": "As I was walking home, the streetlights came on."
+  },
+  {
+    "id": "grammar_subjunctive",
+    "area": "grammar",
+    "level": "C1",
+    "order": 37,
+    "title": "Mandative subjunctive and alternatives",
+    "summary": "After certain verbs or nouns of recommendation, use a base verb in a that-clause",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "After certain verbs or nouns of recommendation, use a base verb in a that-clause. A should clause is also established, especially in British English."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "They recommended that the rule be revised. They recommended that the rule should be revised. Distinguish a recommendation from a report: The evidence suggests that the rule is ineffective."
+      }
+    ],
+    "prompt": "Complete: The committee requires that every applicant ___ proof of identity (provide).",
+    "answer": "provide; should provide is also possible."
+  },
+  {
+    "id": "grammar_nominalisation",
+    "area": "grammar",
+    "level": "C1",
+    "order": 38,
+    "title": "Nominalisation and clarity",
+    "summary": "Nominalisation turns a process or quality into a noun",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Nominalisation turns a process or quality into a noun. It can organize information across sentences but can also obscure who did what."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The council rejected the plan. This rejection delayed construction. Compare An assessment was undertaken with The engineer assessed the bridge."
+      }
+    ],
+    "prompt": "Rewrite A review of the decision was undertaken by the board with a finite verb.",
+    "answer": "The board reviewed the decision."
+  },
+  {
+    "id": "grammar_fronting",
+    "area": "grammar",
+    "level": "C1",
+    "order": 39,
+    "title": "Fronting, end weight and emphasis",
+    "summary": "Fronting moves a constituent before the subject",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Fronting moves a constituent before the subject. It can establish contrast or frame a topic. Heavy new material often reads more naturally at the end."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "The first proposal we can accept; the second needs revision. In the attic stood a wardrobe with three cracked mirrors. Restrictive adverbial fronting can require inversion: Only then did we notice."
+      }
+    ],
+    "prompt": "Front the restriction in We understood the figures only after the audit.",
+    "answer": "Only after the audit did we understand the figures."
+  },
+  {
+    "id": "grammar_scope_ambiguity",
+    "area": "grammar",
+    "level": "C2",
+    "order": 40,
+    "title": "Scope of negation and quantifiers",
+    "summary": "The relative scope of negation and quantifiers can affect who did what",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "The relative scope of negation and quantifiers can affect who did what. Clarify the intended reading in technical or legal communication."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "All participants did not respond can be read as none responded or as not all responded. None of the participants responded and Some participants did not respond separate the readings."
+      }
+    ],
+    "prompt": "Rewrite The reviewers didn't check every citation to state explicitly that several citations were checked.",
+    "answer": "The reviewers checked several citations, but they did not check them all."
+  },
+  {
+    "id": "grammar_coordination_scope",
+    "area": "grammar",
+    "level": "C2",
+    "order": 41,
+    "title": "Coordination, attachment and parallelism",
+    "summary": "Coordination can group words or whole phrases",
+    "sections": [
+      {
+        "heading": "Rule",
+        "text": "Coordination can group words or whole phrases. Misaligned forms and ambiguous modifier attachment obscure the grouping."
+      },
+      {
+        "heading": "Usage and examples",
+        "text": "We interviewed teachers and students from Lyon could locate both groups in Lyon or only the students. We interviewed Lyon teachers and Lyon students resolves one reading."
+      }
+    ],
+    "prompt": "Rewrite We spoke to managers and engineers from Leeds to specify that only the engineers came from Leeds.",
+    "answer": "We spoke to managers and to engineers who came from Leeds. For an explicit exclusion: The engineers came from Leeds; the managers did not."
+  }
+]

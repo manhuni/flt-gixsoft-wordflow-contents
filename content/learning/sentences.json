@@ -1,0 +1,362 @@
+[
+  {
+    "id": "sentences_basic_order",
+    "area": "sentences",
+    "level": "A1",
+    "order": 1,
+    "title": "Build a clear basic sentence",
+    "summary": "Identify subjects, verbs, objects and complements.",
+    "sections": [
+      {
+        "heading": "Objects after verbs",
+        "text": "In Maya reads novels, Maya is the subject, reads is the verb and novels is the object."
+      },
+      {
+        "heading": "Complements after be",
+        "text": "In Maya is tired, tired describes the subject. It is a complement rather than something affected by an action."
+      }
+    ],
+    "prompt": "Reorder: the new instructions / understands / she.",
+    "answer": "She understands the new instructions."
+  },
+  {
+    "id": "sentences_questions",
+    "area": "sentences",
+    "level": "A2",
+    "order": 2,
+    "title": "Questions and polite requests",
+    "summary": "Choose a direct question or a polite embedded question.",
+    "sections": [
+      {
+        "heading": "Direct order",
+        "text": "Where is the station? uses auxiliary inversion. What does the ticket cost? uses does with the base form cost."
+      },
+      {
+        "heading": "Embedded order",
+        "text": "Could you tell me where the station is? keeps statement order after the opening request."
+      }
+    ],
+    "prompt": "Make this more polite: Where is the nearest pharmacy?",
+    "answer": "Could you tell me where the nearest pharmacy is?"
+  },
+  {
+    "id": "sentences_sentence_combining",
+    "area": "sentences",
+    "level": "B1",
+    "order": 3,
+    "title": "Combine clauses clearly",
+    "summary": "Use coordination and subordination for different relationships.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "And adds, but contrasts, and so indicates a result. Because supplies a cause and although acknowledges a contrast."
+      },
+      {
+        "heading": "Worked example",
+        "text": "We cancelled the walk because it was raining. Although it was raining, we kept walking. Choose the connector by the point you want to make."
+      }
+    ],
+    "prompt": "Combine with although: The instructions were long. The task was simple.",
+    "answer": "Although the instructions were long, the task was simple."
+  },
+  {
+    "id": "sentences_hedging",
+    "area": "sentences",
+    "level": "B2",
+    "order": 4,
+    "title": "Express probability and uncertainty",
+    "summary": "Show how sure you are without weakening every sentence.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Might, could and may express possibility. Likely and probably express a stronger expectation. Use must have for a strong inference about the past."
+      },
+      {
+        "heading": "Worked example",
+        "text": "The change may be seasonal. The queue is probably longer on Fridays. These expressions describe different degrees of certainty."
+      }
+    ],
+    "prompt": "Rewrite cautiously: The supplier caused the delay.",
+    "answer": "The supplier may have caused the delay."
+  },
+  {
+    "id": "sentences_parallelism",
+    "area": "sentences",
+    "level": "C1",
+    "order": 5,
+    "title": "Build parallel sentence patterns",
+    "summary": "Align the grammatical form of items that serve the same function.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Use parallel structures in lists and comparisons: The role involves planning lessons, preparing materials and assessing work."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Balance both halves of not only … but also: She not only designed the study but also analysed the results."
+      }
+    ],
+    "prompt": "Fix: We aim to reduce waste, improving safety and faster service.",
+    "answer": "We aim to reduce waste, improve safety and deliver faster service."
+  },
+  {
+    "id": "sentences_concession",
+    "area": "sentences",
+    "level": "C2",
+    "order": 6,
+    "title": "Structure a nuanced concession",
+    "summary": "Acknowledge a competing point and preserve the main claim.",
+    "sections": [
+      {
+        "heading": "Key idea",
+        "text": "Granted that acknowledges a point; even so moves back to the main claim. While can signal contrast, but it should not leave the relationship ambiguous."
+      },
+      {
+        "heading": "Worked example",
+        "text": "Granted, the first trial was small. Even so, the consistent result across groups merits a larger trial."
+      }
+    ],
+    "prompt": "Concede cost while arguing for a pilot programme.",
+    "answer": "Granted, the pilot will require staffing. Even so, it would let us assess demand before making a permanent commitment."
+  },
+  {
+    "id": "sentences_subject_be",
+    "area": "sentences",
+    "level": "A1",
+    "order": 7,
+    "title": "Describe people and places with be",
+    "summary": "Build sentences that give identity, state or location.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Build sentences that give identity, state or location."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Use subject + am, is or are + complement. I am ready. The room is quiet. The shops are near the station."
+      }
+    ],
+    "prompt": "Make a sentence from the keys and on the table.",
+    "answer": "The keys are on the table."
+  },
+  {
+    "id": "sentences_basic_preference",
+    "area": "sentences",
+    "level": "A1",
+    "order": 8,
+    "title": "Say what you like and need",
+    "summary": "Use one pattern for a preference and another for an immediate need.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use one pattern for a preference and another for an immediate need."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Use I like + noun or -ing to talk about preferences: I like music. I like swimming. Use I need + noun or to + verb: I need a ticket. I need to leave."
+      }
+    ],
+    "prompt": "Say you enjoy walking but need to take a bus today.",
+    "answer": "I like walking, but I need to take a bus today."
+  },
+  {
+    "id": "sentences_purpose_patterns",
+    "area": "sentences",
+    "level": "A2",
+    "order": 9,
+    "title": "Say why you are doing something",
+    "summary": "Use to + verb for your purpose and so that for a fuller clause.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use to + verb for your purpose and so that for a fuller clause."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "I called to check the address. I sent the address so that everyone could find the office. Use so that when a different person carries out the intended action."
+      }
+    ],
+    "prompt": "Combine: I opened the door. My friend needed to bring the box in.",
+    "answer": "I opened the door so that my friend could bring the box in."
+  },
+  {
+    "id": "sentences_directions_sequence",
+    "area": "sentences",
+    "level": "A2",
+    "order": 10,
+    "title": "Give directions and mark the destination",
+    "summary": "Build a sequence using movement verbs and landmarks.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Build a sequence using movement verbs and landmarks."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Go past the bank. Turn left at the traffic lights. The clinic is on your right. Past signals that you continue beyond the landmark."
+      }
+    ],
+    "prompt": "Tell someone to pass the station, turn right at a café and look on the left.",
+    "answer": "Go past the station and turn right at the café. The entrance is on your left."
+  },
+  {
+    "id": "sentences_paired_comparison",
+    "area": "sentences",
+    "level": "B1",
+    "order": 11,
+    "title": "Compare two changes in one sentence",
+    "summary": "Use the comparative pair to connect two changing conditions.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use the comparative pair to connect two changing conditions."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "The longer we wait, the less time we have for repairs. Each half begins with the plus a comparative. The pattern presents the two changes as related."
+      }
+    ],
+    "prompt": "Combine: As demand gets higher, spare capacity gets lower.",
+    "answer": "The higher the demand, the lower the spare capacity."
+  },
+  {
+    "id": "sentences_recommendations",
+    "area": "sentences",
+    "level": "B1",
+    "order": 12,
+    "title": "Recommend an action with a reason",
+    "summary": "Make clear who should act and what outcome you expect.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Make clear who should act and what outcome you expect."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "I suggest booking early because seats are limited. I recommend that the team book early makes the actor explicit. Avoid suggest someone to do something in standard English."
+      }
+    ],
+    "prompt": "Recommend that everyone check their email address so confirmations reach them.",
+    "answer": "I suggest that everyone check their email address so that they receive their confirmation."
+  },
+  {
+    "id": "sentences_condition_exception",
+    "area": "sentences",
+    "level": "B2",
+    "order": 13,
+    "title": "Make a rule and its exception clear",
+    "summary": "Use unless, provided that and even if with distinct meanings.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use unless, provided that and even if with distinct meanings."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Unless means except if. Provided that introduces a condition under which something is allowed. Even if makes clear that a particular circumstance does not change the outcome."
+      }
+    ],
+    "prompt": "Say deliveries can enter only if a guard is present, even if they have a pass.",
+    "answer": "Deliveries may enter provided that a guard is present. This applies even if the driver has a pass."
+  },
+  {
+    "id": "sentences_reported_speech_summary",
+    "area": "sentences",
+    "level": "B2",
+    "order": 14,
+    "title": "Summarise what someone did with words",
+    "summary": "Choose a reporting verb that describes the speaker's action.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Choose a reporting verb that describes the speaker's action."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "She offered to help describes a commitment she volunteered. She warned us not to enter describes caution directed at someone. She denied taking it disputes a claim."
+      }
+    ],
+    "prompt": "Report: I can cover the morning shift if you need me, said Sam.",
+    "answer": "Sam offered to cover the morning shift if needed."
+  },
+  {
+    "id": "sentences_scope_focus",
+    "area": "sentences",
+    "level": "C1",
+    "order": 15,
+    "title": "Place only where its scope is clear",
+    "summary": "Change the focus of only by moving it next to the intended phrase.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Change the focus of only by moving it next to the intended phrase."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "Only Kim approved the report excludes other approvers. Kim approved only the report excludes other approvals by Kim. Spoken stress can clarify scope, but written placement matters."
+      }
+    ],
+    "prompt": "Rewrite Kim only reviewed the budget to make clear she did not review the schedule.",
+    "answer": "Kim reviewed only the budget."
+  },
+  {
+    "id": "sentences_synthesis_pattern",
+    "area": "sentences",
+    "level": "C1",
+    "order": 16,
+    "title": "Contrast sources in one accurate sentence",
+    "summary": "Use while or whereas to compare claims without merging them.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use while or whereas to compare claims without merging them."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "While the survey describes perceived delays, the service records measure elapsed time. Keep the matched ideas in parallel positions and name the two sources."
+      }
+    ],
+    "prompt": "Compare user interviews about service quality and records about completion rates.",
+    "answer": "Whereas the interviews describe how users experienced the service, the records show how many requests were completed."
+  },
+  {
+    "id": "sentences_causal_boundaries",
+    "area": "sentences",
+    "level": "C2",
+    "order": 17,
+    "title": "State a result and its causal limits",
+    "summary": "Use a paired construction to avoid overstating what follows from a finding.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Use a paired construction to avoid overstating what follows from a finding."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "The results show that attendance rose after the change, but they do not establish that the change caused the rise. Give the actual finding before naming the stronger claim that remains open."
+      }
+    ],
+    "prompt": "Rewrite The policy improved retention using the observation that more employees stayed after the change without a comparison group.",
+    "answer": "More employees stayed after the policy changed, but without a comparison group the figures do not establish that the policy improved retention."
+  },
+  {
+    "id": "sentences_dense_revision",
+    "area": "sentences",
+    "level": "C2",
+    "order": 18,
+    "title": "Untangle a sentence with competing attachments",
+    "summary": "Place modifiers beside the phrase they modify and repeat an actor where ambiguity remains.",
+    "sections": [
+      {
+        "heading": "When to use it",
+        "text": "Place modifiers beside the phrase they modify and repeat an actor where ambiguity remains."
+      },
+      {
+        "heading": "Forms in context",
+        "text": "The managers discussed the audit with staff who arrived late locates the lateness with staff. If the managers arrived late, say The managers arrived late, then discussed the audit with staff."
+      }
+    ],
+    "prompt": "Rewrite We reviewed the contracts with the lawyers that were signed last week so it clearly modifies contracts.",
+    "answer": "With the lawyers, we reviewed the contracts that were signed last week."
+  }
+]

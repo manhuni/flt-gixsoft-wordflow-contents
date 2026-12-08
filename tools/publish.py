@@ -176,6 +176,55 @@ def validate_lexical_details(entry, base, *, sense=False):
             date.fromisoformat(accessed_at)
 
 
+LEARNING_AREAS = {
+    "grammar", "phrases", "sentences", "pronunciation",
+    "reading", "listening", "writing", "speaking",
+}
+
+
+def read_learning_lessons():
+    lessons = []
+    seen = set()
+    required = {"id", "area", "level", "order", "title", "summary", "sections", "prompt", "answer"}
+    for path in sorted((CONTENT / "learning").glob("*.json")):
+        records = read(path)
+        if not isinstance(records, list):
+            raise ValueError(f"{path}: expected a list of lessons")
+        for lesson in records:
+            if not isinstance(lesson, dict) or required - lesson.keys():
+                raise ValueError(f"{path}: invalid lesson record")
+            lesson_id = lesson["id"]
+            if not re.fullmatch(r"[a-z][a-z0-9_]+", lesson_id) or lesson_id in seen:
+                raise ValueError(f"{path}: invalid or duplicate lesson ID {lesson_id}")
+            seen.add(lesson_id)
+            if lesson["area"] not in LEARNING_AREAS or lesson["area"] != path.stem:
+                raise ValueError(f"{lesson_id}: wrong lesson area")
+            if lesson["level"] not in ("A1", "A2", "B1", "B2", "C1", "C2"):
+                raise ValueError(f"{lesson_id}: invalid CEFR level")
+            if type(lesson["order"]) is not int or lesson["order"] < 1:
+                raise ValueError(f"{lesson_id}: invalid display order")
+            for field in ("title", "summary", "prompt", "answer"):
+                if not isinstance(lesson[field], str) or not lesson[field].strip():
+                    raise ValueError(f"{lesson_id}: missing {field}")
+            sections = lesson["sections"]
+            if not isinstance(sections, list) or len(sections) < 2:
+                raise ValueError(f"{lesson_id}: add two or more sections")
+            for section in sections:
+                if not isinstance(section, dict) or any(
+                    not isinstance(section.get(field), str) or not section[field].strip()
+                    for field in ("heading", "text")
+                ):
+                    raise ValueError(f"{lesson_id}: incomplete section")
+            if "transcript" in lesson or lesson["area"] == "listening":
+                transcript = lesson.get("transcript")
+                if not isinstance(transcript, str) or not transcript.strip():
+                    raise ValueError(f"{lesson_id}: missing transcript")
+            lessons.append(lesson)
+    if {lesson["area"] for lesson in lessons} != LEARNING_AREAS:
+        raise ValueError("The learning library must include all eight areas")
+    return lessons
+
+
 def assemble(version):
     reviewed = read(CONTENT / "reviewed-lexical-details.json")
     if not isinstance(reviewed, dict):
@@ -192,6 +241,7 @@ def assemble(version):
         validate_lexical_details(entry, base, sense=sense)
 
     corpus = read(CONTENT / "pack.json")
+    corpus["learning_lessons"] = read_learning_lessons()
     # Keep existing generated alias IDs stable across publication and OSes.
     baseline = (ROOT / DATABASE).as_uri() + "?mode=ro"
     with closing(connect(baseline, uri=True)) as db:
