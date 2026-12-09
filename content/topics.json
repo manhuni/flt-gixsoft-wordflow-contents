@@ -26410,5 +26410,37 @@
   {
     "id": "topic_everyday_essentials",
     "name": "Everyday Life Essentials"
+  },
+  {
+    "id": "topic_scenario_shopping",
+    "name": "Shopping and Grocery Trips"
+  },
+  {
+    "id": "topic_scenario_cinema",
+    "name": "Cinema and Movies"
+  },
+  {
+    "id": "topic_scenario_concert",
+    "name": "Live Music and Concerts"
+  },
+  {
+    "id": "topic_scenario_school",
+    "name": "School and Classes"
+  },
+  {
+    "id": "topic_scenario_airport",
+    "name": "Airport and Flight Travel"
+  },
+  {
+    "id": "topic_scenario_museum",
+    "name": "Museums and History"
+  },
+  {
+    "id": "topic_scenario_exhibition",
+    "name": "Exhibitions and Galleries"
+  },
+  {
+    "id": "topic_scenario_aviation",
+    "name": "Aviation Exhibitions"
   }
 ]
