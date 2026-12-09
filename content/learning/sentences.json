@@ -4,20 +4,90 @@
     "area": "sentences",
     "level": "A1",
     "order": 1,
-    "title": "Build a clear basic sentence",
-    "summary": "Identify subjects, verbs, objects and complements.",
+    "title": "Basic sentence structure",
+    "summary": "Subjects, verbs, objects and complements have different roles.",
     "sections": [
       {
         "heading": "Objects after verbs",
-        "text": "In Maya reads novels, Maya is the subject, reads is the verb and novels is the object."
+        "text": "In Maya reads novels, Maya is the subject, reads is the verb and novels is the object.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Tân ngữ sau động từ",
+            "es": "Objetos después del verbo",
+            "fr": "Compléments d’objet après le verbe",
+            "de": "Objekte nach Verben"
+          },
+          "ipa": {
+            "us": "/ˈɑbdʒɛkts ˈæftər vɝbz/",
+            "uk": "/ˈɒbdʒekts ˈɑːftə vɜːbz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trong Maya reads novels (Maya đọc tiểu thuyết), Maya là chủ ngữ, reads là động từ và novels là tân ngữ.",
+            "es": "En Maya reads novels (Maya lee novelas), Maya es el sujeto, reads es el verbo y novels es el objeto directo.",
+            "fr": "Dans Maya reads novels (Maya lit des romans), Maya est le sujet, reads est le verbe et novels est le complément d’objet direct.",
+            "de": "In Maya reads novels (Maya liest Romane) ist Maya das Subjekt, reads das Verb und novels das Objekt."
+          },
+          "ipa": {
+            "us": "/ɪn ˈmaɪə ridz ˈnɑvəlz, ˈmaɪə ɪz ðə ˈsʌbdʒɛkt, ridz ɪz ðə vɝb ənd ˈnɑvəlz ɪz ði ˈɑbdʒɛkt/",
+            "uk": "/ɪn ˈmaɪə riːdz ˈnɒvəlz, ˈmaɪə ɪz ðə ˈsʌbdʒekt, riːdz ɪz ðə vɜːb ənd ˈnɒvəlz ɪz ði ˈɒbdʒekt/"
+          }
+        }
       },
       {
         "heading": "Complements after be",
-        "text": "In Maya is tired, tired describes the subject. It is a complement rather than something affected by an action."
+        "text": "In Maya is tired, tired describes the subject. It is a complement rather than something affected by an action.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Bổ ngữ sau be",
+            "es": "Atributos después de be",
+            "fr": "Attributs après be",
+            "de": "Prädikative nach be"
+          },
+          "ipa": {
+            "us": "/ˈkɑmpləmənts ˈæftər bi/",
+            "uk": "/ˈkɒmplɪmənts ˈɑːftə biː/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trong Maya is tired (Maya mệt), tired mô tả chủ ngữ. Đây là bổ ngữ chỉ trạng thái, không phải tân ngữ chịu tác động của một hành động.",
+            "es": "En Maya is tired (Maya está cansada), tired describe al sujeto. Es un atributo, no algo sobre lo que recae una acción.",
+            "fr": "Dans Maya is tired (Maya est fatiguée), tired décrit le sujet. C’est un attribut, et non un élément qui subit une action.",
+            "de": "In Maya is tired (Maya ist müde) beschreibt tired das Subjekt. Es ist ein Prädikativ und bezeichnet nichts, worauf eine Handlung einwirkt."
+          },
+          "ipa": {
+            "us": "/ɪn ˈmaɪə ɪz taɪrd, taɪrd dɪˈskraɪbz ðə ˈsʌbdʒɛkt. ɪt ɪz ə ˈkɑmpləmənt ˈræðər ðæn ˈsʌmθɪŋ əˈfɛktəd baɪ ən ˈækʃən/",
+            "uk": "/ɪn ˈmaɪə ɪz taɪəd, taɪəd dɪˈskraɪbz ðə ˈsʌbdʒekt. ɪt ɪz ə ˈkɒmplɪmənt ˈrɑːðə ðən ˈsʌmθɪŋ əˈfektɪd baɪ ən ˈækʃən/"
+          }
+        }
       }
     ],
-    "prompt": "Reorder: the new instructions / understands / she.",
-    "answer": "She understands the new instructions."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cấu trúc câu cơ bản",
+        "es": "Estructura básica de la oración",
+        "fr": "Structure de base de la phrase",
+        "de": "Grundstruktur des Satzes"
+      },
+      "ipa": {
+        "us": "/ˈbeɪsɪk ˈsɛntəns ˈstrʌktʃər/",
+        "uk": "/ˈbeɪsɪk ˈsentəns ˈstrʌktʃə/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Chủ ngữ, động từ, tân ngữ và bổ ngữ đảm nhiệm những vai trò khác nhau.",
+        "es": "El sujeto, el verbo, el objeto y el atributo cumplen funciones distintas.",
+        "fr": "Le sujet, le verbe, le complément d’objet et l’attribut ont des rôles différents.",
+        "de": "Subjekt, Verb, Objekt und Prädikativ haben unterschiedliche Funktionen."
+      },
+      "ipa": {
+        "us": "/ˈsʌbdʒɛkts, vɝbz, ˈɑbdʒɛkts ənd ˈkɑmpləmənts hæv ˈdɪfərənt roʊlz/",
+        "uk": "/ˈsʌbdʒekts, vɜːbz, ˈɒbdʒekts ənd ˈkɒmplɪmənts hæv ˈdɪfərənt rəʊlz/"
+      }
+    }
   },
   {
     "id": "sentences_questions",
@@ -25,39 +95,179 @@
     "level": "A2",
     "order": 2,
     "title": "Questions and polite requests",
-    "summary": "Choose a direct question or a polite embedded question.",
+    "summary": "Direct and embedded questions use different word order.",
     "sections": [
       {
         "heading": "Direct order",
-        "text": "Where is the station? uses auxiliary inversion. What does the ticket cost? uses does with the base form cost."
+        "text": "In Where is the station?, is comes before the subject. What does the ticket cost? uses does before the subject and the base form cost after it.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trật tự từ trong câu hỏi trực tiếp",
+            "es": "Orden en preguntas directas",
+            "fr": "Ordre dans la question directe",
+            "de": "Wortstellung in direkten Fragen"
+          },
+          "ipa": {
+            "us": "/dəˈrɛkt ˈɔrdər/",
+            "uk": "/dɪˈrekt ˈɔːdə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trong Where is the station? (Nhà ga ở đâu?), is đứng trước chủ ngữ. Trong What does the ticket cost? (Vé giá bao nhiêu?), does đứng trước chủ ngữ và động từ nguyên mẫu cost đứng sau chủ ngữ.",
+            "es": "En Where is the station? (¿Dónde está la estación?), is va antes del sujeto. En What does the ticket cost? (¿Cuánto cuesta el billete?), does va antes del sujeto y la forma base cost, después.",
+            "fr": "Dans Where is the station? (Où est la gare ?), is précède le sujet. Dans What does the ticket cost? (Combien coûte le billet ?), does précède le sujet et la base verbale cost le suit.",
+            "de": "In Where is the station? (Wo ist der Bahnhof?) steht is vor dem Subjekt. In What does the ticket cost? (Was kostet die Fahrkarte?) steht does vor dem Subjekt und die Verbgrundform cost danach."
+          },
+          "ipa": {
+            "us": "/ɪn wɛr ɪz ðə ˈsteɪʃən, ɪz kʌmz bɪˈfɔr ðə ˈsʌbdʒɛkt. wʌt dʌz ðə ˈtɪkət kɔst ˈjuzɪz dʌz bɪˈfɔr ðə ˈsʌbdʒɛkt ənd ðə beɪs fɔrm kɔst ˈæftər ɪt/",
+            "uk": "/ɪn weər ɪz ðə ˈsteɪʃən, ɪz kʌmz bɪˈfɔː ðə ˈsʌbdʒekt. wɒt dʌz ðə ˈtɪkɪt kɒst ˈjuːzɪz dʌz bɪˈfɔː ðə ˈsʌbdʒekt ənd ðə beɪs fɔːm kɒst ˈɑːftər ɪt/"
+          }
+        }
       },
       {
         "heading": "Embedded order",
-        "text": "Could you tell me where the station is? keeps statement order after the opening request."
+        "text": "Could you tell me where the station is? keeps statement order after the opening request.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trật tự từ trong câu hỏi gián tiếp",
+            "es": "Orden en preguntas subordinadas",
+            "fr": "Ordre dans l’interrogative indirecte",
+            "de": "Wortstellung in eingebetteten Fragen"
+          },
+          "ipa": {
+            "us": "/ɪmˈbɛdəd ˈɔrdər/",
+            "uk": "/ɪmˈbedɪd ˈɔːdə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Could you tell me where the station is? (Bạn có thể cho tôi biết nhà ga ở đâu không?) giữ trật tự câu trần thuật ở phần sau lời yêu cầu: the station đứng trước is.",
+            "es": "Could you tell me where the station is? (¿Podrías decirme dónde está la estación?) mantiene en la parte subordinada el orden de una afirmación en inglés: the station va antes de is.",
+            "fr": "Could you tell me where the station is? (Pourriez-vous me dire où se trouve la gare ?) garde l’ordre d’une phrase déclarative anglaise après la formule de demande : the station précède is.",
+            "de": "Could you tell me where the station is? (Könnten Sie mir sagen, wo der Bahnhof ist?) behält nach der einleitenden Bitte die englische Aussagesatzstellung bei: the station steht vor is."
+          },
+          "ipa": {
+            "us": "/kʊd ju tɛl mi wɛr ðə ˈsteɪʃən ɪz kips ˈsteɪtmənt ˈɔrdər ˈæftər ði ˈoʊpənɪŋ rɪˈkwɛst/",
+            "uk": "/kʊd ju tel mi weə ðə ˈsteɪʃən ɪz kiːps ˈsteɪtmənt ˈɔːdər ˈɑːftər ði ˈəʊpənɪŋ rɪˈkwest/"
+          }
+        }
       }
     ],
-    "prompt": "Make this more polite: Where is the nearest pharmacy?",
-    "answer": "Could you tell me where the nearest pharmacy is?"
+    "title_annotations": {
+      "translations": {
+        "vi": "Câu hỏi và lời yêu cầu lịch sự",
+        "es": "Preguntas y peticiones corteses",
+        "fr": "Questions et demandes polies",
+        "de": "Fragen und höfliche Bitten"
+      },
+      "ipa": {
+        "us": "/ˈkwɛstʃənz ənd pəˈlaɪt rɪˈkwɛsts/",
+        "uk": "/ˈkwestʃənz ənd pəˈlaɪt rɪˈkwests/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Câu hỏi trực tiếp và câu hỏi nằm trong một mệnh đề khác dùng trật tự từ khác nhau.",
+        "es": "Las preguntas directas y las subordinadas tienen un orden de palabras distinto.",
+        "fr": "Les questions directes et les interrogatives indirectes ont un ordre des mots différent.",
+        "de": "Direkte und eingebettete Fragen unterscheiden sich in der Wortstellung."
+      },
+      "ipa": {
+        "us": "/dəˈrɛkt ənd ɪmˈbɛdəd ˈkwɛstʃənz juz ˈdɪfərənt wɝd ˈɔrdər/",
+        "uk": "/dɪˈrekt ənd ɪmˈbedɪd ˈkwestʃənz juːz ˈdɪfərənt wɜːd ˈɔːdə/"
+      }
+    }
   },
   {
     "id": "sentences_sentence_combining",
     "area": "sentences",
     "level": "B1",
     "order": 3,
-    "title": "Combine clauses clearly",
-    "summary": "Use coordination and subordination for different relationships.",
+    "title": "Connections between clauses",
+    "summary": "Coordination joins clauses of equal status. Subordination makes one clause dependent on another.",
     "sections": [
       {
         "heading": "Key idea",
-        "text": "And adds, but contrasts, and so indicates a result. Because supplies a cause and although acknowledges a contrast."
+        "text": "And adds, but contrasts, and so indicates a result. Because supplies a cause and although acknowledges a contrast.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ý chính",
+            "es": "Idea clave",
+            "fr": "Idée clé",
+            "de": "Kerngedanke"
+          },
+          "ipa": {
+            "us": "/ki aɪˈdiə/",
+            "uk": "/kiː aɪˈdɪə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "And thêm thông tin, but nêu sự đối lập, còn so chỉ kết quả. Because nêu nguyên nhân, còn although thừa nhận một điều trái với kết quả có thể chờ đợi.",
+            "es": "And añade información, but marca un contraste y so indica un resultado. Because introduce una causa y although reconoce un contraste.",
+            "fr": "And ajoute une information, but marque une opposition et so introduit un résultat. Because donne une cause et although reconnaît un contraste.",
+            "de": "And fügt etwas hinzu, but drückt einen Gegensatz aus und so zeigt eine Folge an. Because nennt einen Grund und although räumt einen Gegensatz ein."
+          },
+          "ipa": {
+            "us": "/ænd ædz, bʌt kənˈtræsts, ənd soʊ ˈɪndəˌkeɪts ə rɪˈzʌlt. bɪˈkɔz səˈplaɪz ə kɔz ənd ɔlˈðoʊ əkˈnɑlɪdʒɪz ə ˈkɑntræst/",
+            "uk": "/ænd ædz, bʌt kənˈtrɑːsts, ənd səʊ ˈɪndɪkeɪts ə rɪˈzʌlt. bɪˈkɒz səˈplaɪz ə kɔːz ənd ɔːlˈðəʊ əkˈnɒlɪdʒɪz ə ˈkɒntrɑːst/"
+          }
+        }
       },
       {
         "heading": "Worked example",
-        "text": "We cancelled the walk because it was raining. Although it was raining, we kept walking. Choose the connector by the point you want to make."
+        "text": "We cancelled the walk because it was raining. Although it was raining, we kept walking. In the first sentence, the rain explains the decision. In the second, it makes the decision to keep walking unexpected.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ có giải thích",
+            "es": "Ejemplo comentado",
+            "fr": "Exemple commenté",
+            "de": "Erläutertes Beispiel"
+          },
+          "ipa": {
+            "us": "/wɝkt ɪɡˈzæmpəl/",
+            "uk": "/wɜːkt ɪɡˈzɑːmpəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chúng tôi hủy buổi đi dạo vì trời mưa. Dù trời mưa, chúng tôi vẫn đi tiếp. Trong câu đầu, cơn mưa giải thích quyết định. Trong câu thứ hai, cơn mưa khiến việc đi tiếp trở thành điều bất ngờ.",
+            "es": "Cancelamos el paseo porque llovía. Aunque llovía, seguimos caminando. En la primera oración, la lluvia explica la decisión. En la segunda, hace que la decisión de seguir caminando resulte inesperada.",
+            "fr": "Nous avons annulé la promenade parce qu’il pleuvait. Bien qu’il pleuve, nous avons continué à marcher. Dans la première phrase, la pluie explique la décision. Dans la seconde, elle rend inattendue la décision de continuer.",
+            "de": "Wir haben den Spaziergang abgesagt, weil es regnete. Obwohl es regnete, gingen wir weiter. Im ersten Satz erklärt der Regen die Entscheidung. Im zweiten macht er die Entscheidung weiterzugehen unerwartet."
+          },
+          "ipa": {
+            "us": "/wi ˈkænsəld ðə wɔk bɪˈkɔz ɪt wəz ˈreɪnɪŋ. ɔlˈðoʊ ɪt wəz ˈreɪnɪŋ, wi kɛpt ˈwɔkɪŋ. ɪn ðə fɝst ˈsɛntəns, ðə reɪn ɪkˈspleɪnz ðə dɪˈsɪʒən. ɪn ðə ˈsɛkənd, ɪt meɪks ðə dɪˈsɪʒən tə kip ˈwɔkɪŋ ˌʌnɪkˈspɛktəd/",
+            "uk": "/wi ˈkænsəld ðə wɔːk bɪˈkɒz ɪt wəz ˈreɪnɪŋ. ɔːlˈðəʊ ɪt wəz ˈreɪnɪŋ, wi kept ˈwɔːkɪŋ. ɪn ðə fɜːst ˈsentəns, ðə reɪn ɪkˈspleɪnz ðə dɪˈsɪʒən. ɪn ðə ˈsekənd, ɪt meɪks ðə dɪˈsɪʒən tə kiːp ˈwɔːkɪŋ ˌʌnɪkˈspektɪd/"
+          }
+        }
       }
     ],
-    "prompt": "Combine with although: The instructions were long. The task was simple.",
-    "answer": "Although the instructions were long, the task was simple."
+    "title_annotations": {
+      "translations": {
+        "vi": "Quan hệ giữa các mệnh đề",
+        "es": "Relaciones entre cláusulas",
+        "fr": "Relations entre les propositions",
+        "de": "Beziehungen zwischen Teilsätzen"
+      },
+      "ipa": {
+        "us": "/kəˈnɛkʃənz bɪˈtwin ˈklɔzɪz/",
+        "uk": "/kəˈnekʃənz bɪˈtwiːn ˈklɔːzɪz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Phép đẳng lập nối các mệnh đề cùng cấp. Phép phụ thuộc khiến một mệnh đề phụ thuộc vào mệnh đề khác.",
+        "es": "La coordinación une cláusulas del mismo nivel. La subordinación hace que una cláusula dependa de otra.",
+        "fr": "La coordination relie des propositions de même niveau. La subordination rend une proposition dépendante d’une autre.",
+        "de": "Koordination verbindet gleichrangige Teilsätze. Subordination ordnet einen Teilsatz einem anderen unter."
+      },
+      "ipa": {
+        "us": "/koʊˌɔrdəˈneɪʃən dʒɔɪnz ˈklɔzɪz əv ˈikwəl ˈsteɪtəs. səˌbɔrdəˈneɪʃən meɪks wʌn klɔz dɪˈpɛndənt ɑn əˈnʌðər/",
+        "uk": "/kəʊˌɔːdɪˈneɪʃən dʒɔɪnz ˈklɔːzɪz əv ˈiːkwəl ˈsteɪtəs. səˌbɔːdɪˈneɪʃən meɪks wʌn klɔːz dɪˈpendənt ɒn əˈnʌðə/"
+      }
+    }
   },
   {
     "id": "sentences_hedging",
@@ -65,418 +275,1888 @@
     "level": "B2",
     "order": 4,
     "title": "Express probability and uncertainty",
-    "summary": "Show how sure you are without weakening every sentence.",
+    "summary": "Modal verbs and adverbs signal different degrees of certainty.",
     "sections": [
       {
-        "heading": "Key idea",
-        "text": "Might, could and may express possibility. Likely and probably express a stronger expectation. Use must have for a strong inference about the past."
+        "heading": "Possibility, expectation and inference",
+        "text": "Might, could and may express possibility. Likely and probably express a stronger expectation. Must have followed by a past participle expresses a strong inference about the past.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khả năng, dự đoán và suy luận",
+            "es": "Posibilidad, expectativa e inferencia",
+            "fr": "Possibilité, attente et inférence",
+            "de": "Möglichkeit, Erwartung und Schlussfolgerung"
+          },
+          "ipa": {
+            "us": "/ˌpɑsəˈbɪləti ˌɛkspɛkˈteɪʃən ænd ˈɪnfərəns/",
+            "uk": "/ˌpɒsəˈbɪləti ˌekspekˈteɪʃən ænd ˈɪnfərəns/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Might, could và may diễn đạt khả năng. Likely và probably thể hiện dự đoán có độ chắc chắn cao hơn. Must have đi với quá khứ phân từ diễn đạt một suy luận có cơ sở vững chắc về quá khứ.",
+            "es": "Might, could y may expresan posibilidad. Likely y probably expresan una expectativa más firme. Must have seguido de un participio pasado expresa una inferencia firme sobre el pasado.",
+            "fr": "Might, could et may expriment une possibilité. Likely et probably indiquent une attente plus forte. Must have suivi d’un participe passé exprime une déduction forte à propos du passé.",
+            "de": "Might, could und may drücken eine Möglichkeit aus. Likely und probably stehen für eine stärkere Erwartung. Must have mit einem Partizip Perfekt drückt eine starke Schlussfolgerung über die Vergangenheit aus."
+          },
+          "ipa": {
+            "us": "/maɪt kʊd ænd meɪ ɪkˈsprɛs ˌpɑsəˈbɪləti. ˈlaɪkli ænd ˈprɑbəbli ɪkˈsprɛs ə ˈstrɔŋɡɚ ˌɛkspɛkˈteɪʃən. mʌst hæv ˈfɑloʊd baɪ ə pæst ˈpɑrtəsɪpəl ɪkˈsprɛsɪz ə strɔŋ ˈɪnfərəns əˈbaʊt ðə pæst./",
+            "uk": "/maɪt kʊd ænd meɪ ɪkˈspres ˌpɒsəˈbɪləti. ˈlaɪkli ænd ˈprɒbəbli ɪkˈspres ə ˈstrɒŋɡə ˌekspekˈteɪʃən. mʌst hæv ˈfɒləʊd baɪ ə pɑːst ˈpɑːtɪsɪpəl ɪkˈspresɪz ə strɒŋ ˈɪnfərəns əˈbaʊt ðə pɑːst./"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "The change may be seasonal. The queue is probably longer on Fridays. These expressions describe different degrees of certainty."
+        "heading": "Examples in context",
+        "text": "The change may be seasonal. The queue is probably longer on Fridays. It must have rained overnight, judging by the puddles.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ trong ngữ cảnh",
+            "es": "Ejemplos en contexto",
+            "fr": "Exemples en contexte",
+            "de": "Beispiele im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪɡˈzæmpəlz ɪn ˈkɑntɛkst/",
+            "uk": "/ɪɡˈzɑːmpəlz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Thay đổi này có thể mang tính thời vụ. Hàng người chờ có lẽ dài hơn vào thứ Sáu. Nhìn những vũng nước, hẳn là đêm qua trời đã mưa.",
+            "es": "El cambio puede ser estacional. La cola probablemente sea más larga los viernes. A juzgar por los charcos, debe de haber llovido durante la noche.",
+            "fr": "Le changement est peut-être saisonnier. La file d’attente est probablement plus longue le vendredi. À en juger par les flaques, il a dû pleuvoir pendant la nuit.",
+            "de": "Die Veränderung könnte saisonbedingt sein. Freitags ist die Warteschlange wahrscheinlich länger. Den Pfützen nach zu urteilen, muss es über Nacht geregnet haben."
+          },
+          "ipa": {
+            "us": "/ðə tʃeɪndʒ meɪ bi ˈsizənəl. ðə kju ɪz ˈprɑbəbli ˈlɔŋɡɚ ɑn ˈfraɪdeɪz. ɪt mʌst hæv reɪnd ˌoʊvɚˈnaɪt ˈdʒʌdʒɪŋ baɪ ðə ˈpʌdəlz./",
+            "uk": "/ðə tʃeɪndʒ meɪ biː ˈsiːzənəl. ðə kjuː ɪz ˈprɒbəbli ˈlɒŋɡər ɒn ˈfraɪdeɪz. ɪt mʌst hæv reɪnd ˌəʊvəˈnaɪt ˈdʒʌdʒɪŋ baɪ ðə ˈpʌdəlz./"
+          }
+        }
       }
     ],
-    "prompt": "Rewrite cautiously: The supplier caused the delay.",
-    "answer": "The supplier may have caused the delay."
+    "title_annotations": {
+      "translations": {
+        "vi": "Diễn đạt khả năng và sự không chắc chắn",
+        "es": "Expresar probabilidad e incertidumbre",
+        "fr": "Exprimer la probabilité et l’incertitude",
+        "de": "Wahrscheinlichkeit und Unsicherheit ausdrücken"
+      },
+      "ipa": {
+        "us": "/ɪkˈsprɛs ˌprɑbəˈbɪləti ænd ʌnˈsɝtənti/",
+        "uk": "/ɪkˈspres ˌprɒbəˈbɪləti ænd ʌnˈsɜːtənti/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Động từ tình thái và trạng từ thể hiện các mức độ chắc chắn khác nhau.",
+        "es": "Los verbos modales y los adverbios indican distintos grados de certeza.",
+        "fr": "Les verbes modaux et les adverbes indiquent différents degrés de certitude.",
+        "de": "Modalverben und Adverbien drücken unterschiedliche Grade der Gewissheit aus."
+      },
+      "ipa": {
+        "us": "/ˈmoʊdəl vɝbz ænd ˈædvɝbz ˈsɪɡnəl ˈdɪfərənt dɪˈɡriz əv ˈsɝtənti/",
+        "uk": "/ˈməʊdəl vɜːbz ænd ˈædvɜːbz ˈsɪɡnəl ˈdɪfərənt dɪˈɡriːz əv ˈsɜːtənti/"
+      }
+    }
   },
   {
     "id": "sentences_parallelism",
     "area": "sentences",
     "level": "C1",
     "order": 5,
-    "title": "Build parallel sentence patterns",
-    "summary": "Align the grammatical form of items that serve the same function.",
+    "title": "Parallel structure",
+    "summary": "Parallel structure gives items with the same grammatical role a matching form.",
     "sections": [
       {
-        "heading": "Key idea",
-        "text": "Use parallel structures in lists and comparisons: The role involves planning lessons, preparing materials and assessing work."
+        "heading": "Lists and comparisons",
+        "text": "The role involves planning lessons, preparing materials and assessing work. All three activities use an ing form. The comparison She prefers reading to watching television pairs two ing forms.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Liệt kê và so sánh",
+            "es": "Enumeraciones y comparaciones",
+            "fr": "Énumérations et comparaisons",
+            "de": "Aufzählungen und Vergleiche"
+          },
+          "ipa": {
+            "us": "/lɪsts ænd kəmˈpærəsənz/",
+            "uk": "/lɪsts ænd kəmˈpærɪsənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Công việc gồm soạn bài, chuẩn bị tài liệu và đánh giá bài làm. Cả ba hoạt động đều dùng dạng đuôi ing. Câu so sánh She prefers reading to watching television (Cô ấy thích đọc sách hơn xem ti vi) đặt hai dạng đuôi ing song song.",
+            "es": "El puesto implica planificar las clases, preparar los materiales y evaluar el trabajo. Las tres actividades se expresan en inglés con formas en ing. La comparación She prefers reading to watching television (Prefiere leer a ver la televisión) empareja dos formas en ing.",
+            "fr": "Le poste consiste à préparer les cours, à réunir le matériel et à évaluer les travaux. En anglais, les trois activités sont exprimées par des formes en ing. La comparaison She prefers reading to watching television (Elle préfère lire plutôt que regarder la télévision) associe deux formes en ing.",
+            "de": "Zu den Aufgaben gehören die Unterrichtsplanung, die Vorbereitung von Materialien und die Bewertung von Arbeiten. Im Englischen stehen alle drei Tätigkeiten in der ing-Form. Der Vergleich She prefers reading to watching television (Sie liest lieber, als fernzusehen) verbindet zwei ing-Formen."
+          },
+          "ipa": {
+            "us": "/ðə roʊl ɪnˈvɑlvz ˈplænɪŋ ˈlɛsənz prɪˈpɛrɪŋ məˈtɪriəlz ænd əˈsɛsɪŋ wɝk. ɔl θri ækˈtɪvətiz juz ən ɪŋ fɔrm. ðə kəmˈpærəsən ʃi prɪˈfɝz ˈridɪŋ tə ˈwɑtʃɪŋ ˈtɛləˌvɪʒən pɛrz tu ɪŋ fɔrmz./",
+            "uk": "/ðə rəʊl ɪnˈvɒlvz ˈplænɪŋ ˈlesənz prɪˈpeərɪŋ məˈtɪəriəlz ænd əˈsesɪŋ wɜːk. ɔːl θriː ækˈtɪvətiz juːz ən ɪŋ fɔːm. ðə kəmˈpærɪsən ʃiː prɪˈfɜːz ˈriːdɪŋ tə ˈwɒtʃɪŋ ˈtelɪvɪʒən peəz tuː ɪŋ fɔːmz./"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Balance both halves of not only … but also: She not only designed the study but also analysed the results."
+        "heading": "Paired conjunctions",
+        "text": "She not only designed the study but also analysed the results. The paired conjunctions introduce two verb phrases with a shared subject. Paired conjunctions can also join nouns, as in both the method and the results.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cặp liên từ",
+            "es": "Conjunciones correlativas",
+            "fr": "Conjonctions corrélatives",
+            "de": "Paarige Konjunktionen"
+          },
+          "ipa": {
+            "us": "/pɛrd kənˈdʒʌŋkʃənz/",
+            "uk": "/peəd kənˈdʒʌŋkʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Cô ấy không chỉ thiết kế nghiên cứu mà còn phân tích kết quả. Cặp liên từ dẫn vào hai cụm động từ cùng chủ ngữ. Cặp liên từ cũng có thể nối các cụm danh từ, như both the method and the results (cả phương pháp lẫn kết quả).",
+            "es": "Ella no solo diseñó el estudio, sino que también analizó los resultados. Las conjunciones correlativas introducen dos grupos verbales que comparten el sujeto. También pueden unir grupos nominales, como en both the method and the results (tanto el método como los resultados).",
+            "fr": "Elle a non seulement conçu l’étude, mais aussi analysé les résultats. Les conjonctions corrélatives introduisent deux groupes verbaux qui ont le même sujet. Elles peuvent aussi relier des groupes nominaux, comme dans both the method and the results (à la fois la méthode et les résultats).",
+            "de": "Sie konzipierte nicht nur die Studie, sondern wertete auch die Ergebnisse aus. Die paarigen Konjunktionen leiten zwei Verbgruppen mit demselben Subjekt ein. Sie können auch Nominalgruppen verbinden, etwa in both the method and the results (sowohl die Methode als auch die Ergebnisse)."
+          },
+          "ipa": {
+            "us": "/ʃi nɑt ˈoʊnli dɪˈzaɪnd ðə ˈstʌdi bʌt ˈɔlsoʊ ˈænəlaɪzd ðə rɪˈzʌlts. ðə pɛrd kənˈdʒʌŋkʃənz ˌɪntrəˈdus tu vɝb ˈfreɪzɪz wɪð ə ʃɛrd ˈsʌbdʒɪkt. pɛrd kənˈdʒʌŋkʃənz kæn ˈɔlsoʊ dʒɔɪn naʊnz æz ɪn boʊθ ðə ˈmɛθəd ænd ðə rɪˈzʌlts./",
+            "uk": "/ʃiː nɒt ˈəʊnli dɪˈzaɪnd ðə ˈstʌdi bʌt ˈɔːlsəʊ ˈænəlaɪzd ðə rɪˈzʌlts. ðə peəd kənˈdʒʌŋkʃənz ˌɪntrəˈdjuːs tuː vɜːb ˈfreɪzɪz wɪð ə ʃeəd ˈsʌbdʒɪkt. peəd kənˈdʒʌŋkʃənz kæn ˈɔːlsəʊ dʒɔɪn naʊnz æz ɪn bəʊθ ðə ˈmeθəd ænd ðə rɪˈzʌlts./"
+          }
+        }
       }
     ],
-    "prompt": "Fix: We aim to reduce waste, improving safety and faster service.",
-    "answer": "We aim to reduce waste, improve safety and deliver faster service."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cấu trúc song song",
+        "es": "Estructura paralela",
+        "fr": "Structure parallèle",
+        "de": "Parallelstruktur"
+      },
+      "ipa": {
+        "us": "/ˈpærəlɛl ˈstrʌktʃɚ/",
+        "uk": "/ˈpærəlel ˈstrʌktʃə/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Cấu trúc song song dùng dạng ngữ pháp tương ứng cho những thành phần có cùng chức năng.",
+        "es": "La estructura paralela da una forma equivalente a los elementos que cumplen la misma función gramatical.",
+        "fr": "Le parallélisme donne une forme équivalente aux éléments qui remplissent la même fonction grammaticale.",
+        "de": "Bei einer Parallelstruktur haben Elemente mit derselben grammatischen Funktion eine entsprechende Form."
+      },
+      "ipa": {
+        "us": "/ˈpærəlɛl ˈstrʌktʃɚ ɡɪvz ˈaɪtəmz wɪð ðə seɪm ɡrəˈmætɪkəl roʊl ə ˈmætʃɪŋ fɔrm/",
+        "uk": "/ˈpærəlel ˈstrʌktʃə ɡɪvz ˈaɪtəmz wɪð ðə seɪm ɡrəˈmætɪkəl rəʊl ə ˈmætʃɪŋ fɔːm/"
+      }
+    }
   },
   {
     "id": "sentences_concession",
     "area": "sentences",
     "level": "C2",
     "order": 6,
-    "title": "Structure a nuanced concession",
-    "summary": "Acknowledge a competing point and preserve the main claim.",
+    "title": "Concession and contrast",
+    "summary": "A concession acknowledges a counterpoint while keeping the main claim in view.",
     "sections": [
       {
-        "heading": "Key idea",
-        "text": "Granted that acknowledges a point; even so moves back to the main claim. While can signal contrast, but it should not leave the relationship ambiguous."
+        "heading": "Signals of concession",
+        "text": "Granted that introduces a point the writer accepts. Even so signals that the main claim still stands. While can express time or contrast. Although makes the concessive reading explicit.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Dấu hiệu nhận biết cấu trúc nhượng bộ",
+            "es": "Marcadores de concesión",
+            "fr": "Marqueurs de concession",
+            "de": "Signale für Einräumungen"
+          },
+          "ipa": {
+            "us": "/ˈsɪɡnəlz əv kənˈsɛʃən/",
+            "uk": "/ˈsɪɡnəlz əv kənˈseʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Granted that dẫn vào một ý mà người viết chấp nhận. Even so báo hiệu rằng luận điểm chính vẫn đứng vững. While có thể diễn tả thời gian hoặc sự tương phản. Although thể hiện rõ quan hệ nhượng bộ.",
+            "es": "Granted that introduce un punto que el autor admite. Even so indica que la tesis principal sigue en pie. While puede expresar tiempo o contraste. Although hace explícita la concesión.",
+            "fr": "Granted that introduit un point que l’auteur admet. Even so indique que la thèse principale reste valable. While peut exprimer le temps ou le contraste. Although explicite la concession.",
+            "de": "Granted that leitet einen Punkt ein, den der Verfasser einräumt. Even so zeigt an, dass die Hauptthese weiterhin gilt. While kann Zeit oder Gegensatz ausdrücken. Although macht die Einräumung deutlich."
+          },
+          "ipa": {
+            "us": "/ˈɡræntɪd ðæt ˌɪntrəˈdusɪz ə pɔɪnt ðə ˈraɪtɚ əkˈsɛpts. ˈivən soʊ ˈsɪɡnəlz ðæt ðə meɪn kleɪm stɪl stændz. waɪl kæn ɪkˈsprɛs taɪm ɔr ˈkɑntræst. ɔlˈðoʊ meɪks ðə kənˈsɛsɪv ˈridɪŋ ɪkˈsplɪsɪt./",
+            "uk": "/ˈɡrɑːntɪd ðæt ˌɪntrəˈdjuːsɪz ə pɔɪnt ðə ˈraɪtə əkˈsepts. ˈiːvən səʊ ˈsɪɡnəlz ðæt ðə meɪn kleɪm stɪl stændz. waɪl kæn ɪkˈspres taɪm ɔː ˈkɒntrɑːst. ɔːlˈðəʊ meɪks ðə kənˈsesɪv ˈriːdɪŋ ɪkˈsplɪsɪt./"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Granted, the first trial was small. Even so, the consistent result across groups merits a larger trial."
+        "heading": "Concession in research writing",
+        "text": "Granted, the first trial was small. Even so, the consistent result across groups merits a larger trial. The first sentence acknowledges a limitation. The second argues for further testing.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Nhượng bộ trong văn bản nghiên cứu",
+            "es": "La concesión en la escritura académica",
+            "fr": "La concession dans les écrits de recherche",
+            "de": "Einräumung in wissenschaftlichen Texten"
+          },
+          "ipa": {
+            "us": "/kənˈsɛʃən ɪn ˈrisɝtʃ ˈraɪtɪŋ/",
+            "uk": "/kənˈseʃən ɪn rɪˈsɜːtʃ ˈraɪtɪŋ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Đúng là thử nghiệm đầu tiên có quy mô nhỏ. Dù vậy, kết quả nhất quán giữa các nhóm là lý do để tiến hành thử nghiệm lớn hơn. Câu đầu thừa nhận một hạn chế. Câu sau nêu lý do cần thử nghiệm thêm.",
+            "es": "Es cierto que el primer ensayo fue pequeño. Aun así, la coincidencia de los resultados entre los grupos justifica un ensayo más amplio. La primera frase reconoce una limitación. La segunda argumenta a favor de realizar más pruebas.",
+            "fr": "Certes, le premier essai était de petite taille. Malgré cela, la concordance des résultats entre les groupes justifie un essai plus vaste. La première phrase reconnaît une limite. La seconde plaide pour des essais supplémentaires.",
+            "de": "Zugegeben, die erste Studie war klein. Dennoch rechtfertigen die übereinstimmenden Ergebnisse in den Gruppen eine größere Studie. Der erste Satz räumt eine Einschränkung ein. Der zweite spricht sich für weitere Untersuchungen aus."
+          },
+          "ipa": {
+            "us": "/ˈɡræntɪd ðə fɝst ˈtraɪəl wəz smɔl. ˈivən soʊ ðə kənˈsɪstənt rɪˈzʌlt əˈkrɔs ɡrups ˈmɛrɪts ə ˈlɑrdʒɚ ˈtraɪəl. ðə fɝst ˈsɛntəns əkˈnɑlɪdʒɪz ə ˌlɪmɪˈteɪʃən. ðə ˈsɛkənd ˈɑrɡjuz fər ˈfɝðɚ ˈtɛstɪŋ./",
+            "uk": "/ˈɡrɑːntɪd ðə fɜːst ˈtraɪəl wəz smɔːl. ˈiːvən səʊ ðə kənˈsɪstənt rɪˈzʌlt əˈkrɒs ɡruːps ˈmerɪts ə ˈlɑːdʒə ˈtraɪəl. ðə fɜːst ˈsentəns əkˈnɒlɪdʒɪz ə ˌlɪmɪˈteɪʃən. ðə ˈsekənd ˈɑːɡjuːz fə ˈfɜːðə ˈtestɪŋ./"
+          }
+        }
       }
     ],
-    "prompt": "Concede cost while arguing for a pilot programme.",
-    "answer": "Granted, the pilot will require staffing. Even so, it would let us assess demand before making a permanent commitment."
+    "title_annotations": {
+      "translations": {
+        "vi": "Nhượng bộ và tương phản",
+        "es": "Concesión y contraste",
+        "fr": "Concession et contraste",
+        "de": "Einräumung und Gegensatz"
+      },
+      "ipa": {
+        "us": "/kənˈsɛʃən ænd ˈkɑntræst/",
+        "uk": "/kənˈseʃən ænd ˈkɒntrɑːst/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Cấu trúc nhượng bộ thừa nhận một ý kiến trái chiều mà vẫn giữ trọng tâm ở luận điểm chính.",
+        "es": "Una concesión reconoce un argumento contrario sin perder de vista la tesis principal.",
+        "fr": "Une concession reconnaît un argument contraire tout en gardant la thèse principale à l’esprit.",
+        "de": "Eine Einräumung erkennt ein Gegenargument an und behält dabei die Hauptthese im Blick."
+      },
+      "ipa": {
+        "us": "/ə kənˈsɛʃən əkˈnɑlɪdʒɪz ə ˈkaʊntɚˌpɔɪnt waɪl ˈkipɪŋ ðə meɪn kleɪm ɪn vju/",
+        "uk": "/ə kənˈseʃən əkˈnɒlɪdʒɪz ə ˈkaʊntəpɔɪnt waɪl ˈkiːpɪŋ ðə meɪn kleɪm ɪn vjuː/"
+      }
+    }
   },
   {
     "id": "sentences_subject_be",
     "area": "sentences",
     "level": "A1",
     "order": 7,
-    "title": "Describe people and places with be",
-    "summary": "Build sentences that give identity, state or location.",
+    "title": "The verb be",
+    "summary": "Be can identify someone, describe a state or give a location.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Build sentences that give identity, state or location."
+        "heading": "Present forms",
+        "text": "Use am with I, is with he, she and it, and are with you, we and they.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Các dạng ở hiện tại",
+            "es": "Formas del presente",
+            "fr": "Formes du présent",
+            "de": "Präsensformen"
+          },
+          "ipa": {
+            "us": "/ˈprɛzənt fɔrmz/",
+            "uk": "/ˈprezənt fɔːmz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng am với I, is với he, she và it, còn are với you, we và they.",
+            "es": "Usa am con I, is con he, she e it, y are con you, we y they.",
+            "fr": "On emploie am avec I, is avec he, she et it, et are avec you, we et they.",
+            "de": "Am steht bei I, is bei he, she und it und are bei you, we und they."
+          },
+          "ipa": {
+            "us": "/juz æm wɪð aɪ ɪz wɪð hi ʃi ænd ɪt ænd ɑr wɪð ju wi ænd ðeɪ/",
+            "uk": "/juːz æm wɪð aɪ ɪz wɪð hiː ʃiː ænd ɪt ænd ɑː wɪð juː wiː ænd ðeɪ/"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "Use subject + am, is or are + complement. I am ready. The room is quiet. The shops are near the station."
+        "heading": "Complements in context",
+        "text": "She is a doctor. I am ready. The shops are near the station. The complements give an identity, a state and a location, respectively.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Bổ ngữ trong ngữ cảnh",
+            "es": "Complementos en contexto",
+            "fr": "Compléments en contexte",
+            "de": "Ergänzungen im Kontext"
+          },
+          "ipa": {
+            "us": "/ˈkɑmpləmənts ɪn ˈkɑntɛkst/",
+            "uk": "/ˈkɒmplɪmənts ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Cô ấy là bác sĩ. Tôi đã sẵn sàng. Các cửa hàng ở gần nhà ga. Lần lượt, các bổ ngữ cho biết người đó là ai, đang ở trạng thái nào và địa điểm ở đâu.",
+            "es": "Ella es médica. Estoy listo. Las tiendas están cerca de la estación. Los complementos indican, respectivamente, una identidad, un estado y una ubicación.",
+            "fr": "Elle est médecin. Je suis prêt. Les magasins sont près de la gare. Les compléments indiquent respectivement une identité, un état et un lieu.",
+            "de": "Sie ist Ärztin. Ich bin bereit. Die Geschäfte liegen in der Nähe des Bahnhofs. Die Ergänzungen geben der Reihe nach eine Identität, einen Zustand und einen Ort an."
+          },
+          "ipa": {
+            "us": "/ʃi ɪz ə ˈdɑktɚ. aɪ æm ˈrɛdi. ðə ʃɑps ɑr nɪr ðə ˈsteɪʃən. ðə ˈkɑmpləmənts ɡɪv ən aɪˈdɛntəti ə steɪt ænd ə loʊˈkeɪʃən rɪˈspɛktɪvli./",
+            "uk": "/ʃiː ɪz ə ˈdɒktə. aɪ æm ˈredi. ðə ʃɒps ɑː nɪə ðə ˈsteɪʃən. ðə ˈkɒmplɪmənts ɡɪv ən aɪˈdentəti ə steɪt ænd ə ləʊˈkeɪʃən rɪˈspektɪvli./"
+          }
+        }
       }
     ],
-    "prompt": "Make a sentence from the keys and on the table.",
-    "answer": "The keys are on the table."
+    "title_annotations": {
+      "translations": {
+        "vi": "Động từ be",
+        "es": "El verbo be",
+        "fr": "Le verbe be",
+        "de": "Das Verb be"
+      },
+      "ipa": {
+        "us": "/ðə vɝb bi/",
+        "uk": "/ðə vɜːb biː/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Be có thể cho biết một người là ai, mô tả trạng thái hoặc chỉ vị trí.",
+        "es": "Be permite identificar a alguien, describir un estado o indicar un lugar.",
+        "fr": "Be permet d’identifier quelqu’un, de décrire un état ou d’indiquer un lieu.",
+        "de": "Be kann eine Person identifizieren, einen Zustand beschreiben oder einen Ort angeben."
+      },
+      "ipa": {
+        "us": "/bi kæn aɪˈdɛntəˌfaɪ ˈsʌmˌwʌn dɪˈskraɪb ə steɪt ɔr ɡɪv ə loʊˈkeɪʃən/",
+        "uk": "/biː kæn aɪˈdentɪfaɪ ˈsʌmwʌn dɪˈskraɪb ə steɪt ɔː ɡɪv ə ləʊˈkeɪʃən/"
+      }
+    }
   },
   {
     "id": "sentences_basic_preference",
     "area": "sentences",
     "level": "A1",
     "order": 8,
-    "title": "Say what you like and need",
-    "summary": "Use one pattern for a preference and another for an immediate need.",
+    "title": "Like and need",
+    "summary": "Like expresses enjoyment or preference. Need expresses necessity.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Use one pattern for a preference and another for an immediate need."
+        "heading": "Nouns and activities after like",
+        "text": "I like music. I like swimming. Music is a noun. Swimming has an ing ending and names an activity.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Danh từ và hoạt động sau like",
+            "es": "Sustantivos y actividades después de like",
+            "fr": "Noms et activités après like",
+            "de": "Substantive und Tätigkeiten nach like"
+          },
+          "ipa": {
+            "us": "/naʊnz ænd ækˈtɪvətiz ˈæftɚ laɪk/",
+            "uk": "/naʊnz ænd ækˈtɪvətiz ˈɑːftə laɪk/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi thích âm nhạc. Tôi thích bơi. Music là danh từ. Swimming có đuôi ing và chỉ một hoạt động.",
+            "es": "Me gusta la música. Me gusta nadar. Music es un sustantivo. Swimming termina en ing y designa una actividad.",
+            "fr": "J’aime la musique. J’aime nager. Music est un nom. Swimming se termine par ing et désigne une activité.",
+            "de": "Ich mag Musik. Ich schwimme gern. Music ist ein Substantiv. Swimming endet auf ing und bezeichnet eine Tätigkeit."
+          },
+          "ipa": {
+            "us": "/aɪ laɪk ˈmjuzɪk. aɪ laɪk ˈswɪmɪŋ. ˈmjuzɪk ɪz ə naʊn. ˈswɪmɪŋ hæz ən ɪŋ ˈɛndɪŋ ænd neɪmz ən ækˈtɪvəti./",
+            "uk": "/aɪ laɪk ˈmjuːzɪk. aɪ laɪk ˈswɪmɪŋ. ˈmjuːzɪk ɪz ə naʊn. ˈswɪmɪŋ hæz ən ɪŋ ˈendɪŋ ænd neɪmz ən ækˈtɪvəti./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "Use I like + noun or -ing to talk about preferences: I like music. I like swimming. Use I need + noun or to + verb: I need a ticket. I need to leave."
+        "heading": "Things and actions after need",
+        "text": "I need a ticket. I need to leave. A noun phrase names what is needed. To followed by a verb names the necessary action.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Sự vật và hành động sau need",
+            "es": "Cosas y acciones después de need",
+            "fr": "Choses et actions après need",
+            "de": "Dinge und Handlungen nach need"
+          },
+          "ipa": {
+            "us": "/θɪŋz ænd ˈækʃənz ˈæftɚ nid/",
+            "uk": "/θɪŋz ænd ˈækʃənz ˈɑːftə niːd/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi cần một vé. Tôi cần rời đi. Cụm danh từ cho biết cần thứ gì. To đi với động từ cho biết cần làm gì.",
+            "es": "Necesito un billete. Necesito irme. Un grupo nominal indica qué se necesita. To seguido de un verbo indica qué acción es necesaria.",
+            "fr": "J’ai besoin d’un billet. Il faut que je parte. Un groupe nominal indique ce dont on a besoin. To suivi d’un verbe indique l’action nécessaire.",
+            "de": "Ich brauche eine Fahrkarte. Ich muss gehen. Eine Nominalgruppe gibt an, was gebraucht wird. To mit einem Verb gibt an, welche Handlung nötig ist."
+          },
+          "ipa": {
+            "us": "/aɪ nid ə ˈtɪkɪt. aɪ nid tə liv. ə naʊn freɪz neɪmz wʌt ɪz ˈnidɪd. tu ˈfɑloʊd baɪ ə vɝb neɪmz ðə ˈnɛsəˌsɛri ˈækʃən./",
+            "uk": "/aɪ niːd ə ˈtɪkɪt. aɪ niːd tə liːv. ə naʊn freɪz neɪmz wɒt ɪz ˈniːdɪd. tuː ˈfɒləʊd baɪ ə vɜːb neɪmz ðə ˈnesəsəri ˈækʃən./"
+          }
+        }
       }
     ],
-    "prompt": "Say you enjoy walking but need to take a bus today.",
-    "answer": "I like walking, but I need to take a bus today."
+    "title_annotations": {
+      "translations": {
+        "vi": "Diễn đạt sở thích và nhu cầu",
+        "es": "Cómo expresar gustos y necesidades",
+        "fr": "Exprimer ses goûts et ses besoins",
+        "de": "Vorlieben und Bedürfnisse ausdrücken"
+      },
+      "ipa": {
+        "us": "/laɪk ænd nid/",
+        "uk": "/laɪk ænd niːd/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Like diễn đạt sự yêu thích hoặc sở thích. Need diễn đạt điều cần thiết.",
+        "es": "Like expresa gusto o preferencia. Need expresa necesidad.",
+        "fr": "Like exprime un goût ou une préférence. Need exprime un besoin.",
+        "de": "Like drückt Gefallen oder eine Vorliebe aus. Need drückt eine Notwendigkeit aus."
+      },
+      "ipa": {
+        "us": "/laɪk ɪkˈsprɛsɪz ɪnˈdʒɔɪmənt ɔr ˈprɛfərəns. nid ɪkˈsprɛsɪz nəˈsɛsəti./",
+        "uk": "/laɪk ɪkˈspresɪz ɪnˈdʒɔɪmənt ɔː ˈprefərəns. niːd ɪkˈspresɪz nəˈsesəti./"
+      }
+    }
   },
   {
     "id": "sentences_purpose_patterns",
     "area": "sentences",
     "level": "A2",
     "order": 9,
-    "title": "Say why you are doing something",
-    "summary": "Use to + verb for your purpose and so that for a fuller clause.",
+    "title": "Expressing purpose",
+    "summary": "A purpose clause explains what an action is meant to achieve.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Use to + verb for your purpose and so that for a fuller clause."
+        "heading": "The infinitive of purpose",
+        "text": "I called to check the address. The same person makes the call and checks the address. In order to can make the purpose more explicit.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Động từ nguyên mẫu chỉ mục đích",
+            "es": "El infinitivo de finalidad",
+            "fr": "L’infinitif de but",
+            "de": "Der Infinitiv zur Angabe eines Zwecks"
+          },
+          "ipa": {
+            "us": "/ði ɪnˈfɪnətɪv əv ˈpɝpəs/",
+            "uk": "/ði ɪnˈfɪnətɪv əv ˈpɜːpəs/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi gọi để kiểm tra địa chỉ. Người gọi cũng chính là người kiểm tra địa chỉ. Có thể dùng in order to để nêu mục đích rõ hơn.",
+            "es": "Llamé para comprobar la dirección. La misma persona llama y comprueba la dirección. In order to puede hacer más explícita la finalidad.",
+            "fr": "J’ai appelé pour vérifier l’adresse. C’est la même personne qui appelle et qui vérifie l’adresse. In order to permet de rendre le but plus explicite.",
+            "de": "Ich rief an, um die Adresse zu überprüfen. Dieselbe Person ruft an und überprüft die Adresse. In order to kann den Zweck deutlicher machen."
+          },
+          "ipa": {
+            "us": "/aɪ kɔld tə tʃɛk ði əˈdrɛs. ðə seɪm ˈpɝsən meɪks ðə kɔl ænd tʃɛks ði əˈdrɛs. ɪn ˈɔrdɚ tu kæn meɪk ðə ˈpɝpəs mɔr ɪkˈsplɪsɪt./",
+            "uk": "/aɪ kɔːld tə tʃek ði əˈdres. ðə seɪm ˈpɜːsən meɪks ðə kɔːl ænd tʃeks ði əˈdres. ɪn ˈɔːdə tuː kæn meɪk ðə ˈpɜːpəs mɔː ɪkˈsplɪsɪt./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "I called to check the address. I sent the address so that everyone could find the office. Use so that when a different person carries out the intended action."
+        "heading": "A clause with so that",
+        "text": "I sent the address so that everyone could find the office. The purpose clause has its own subject, everyone. So that also works when the subject stays the same.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Mệnh đề với so that",
+            "es": "Una oración con so that",
+            "fr": "Une proposition avec so that",
+            "de": "Ein Nebensatz mit so that"
+          },
+          "ipa": {
+            "us": "/ə klɔz wɪð soʊ ðæt/",
+            "uk": "/ə klɔːz wɪð səʊ ðæt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi gửi địa chỉ để mọi người có thể tìm được văn phòng. Mệnh đề chỉ mục đích có chủ ngữ riêng là everyone. Cũng có thể dùng so that khi hai mệnh đề có cùng chủ ngữ.",
+            "es": "Envié la dirección para que todos pudieran encontrar la oficina. La oración de finalidad tiene su propio sujeto, everyone. So that también se puede usar cuando el sujeto es el mismo.",
+            "fr": "J’ai envoyé l’adresse pour que tout le monde puisse trouver le bureau. La proposition de but a son propre sujet, everyone. So that s’emploie aussi lorsque le sujet reste le même.",
+            "de": "Ich schickte die Adresse, damit alle das Büro finden konnten. Der Finalsatz hat mit everyone ein eigenes Subjekt. So that ist auch möglich, wenn das Subjekt gleich bleibt."
+          },
+          "ipa": {
+            "us": "/aɪ sɛnt ði əˈdrɛs soʊ ðæt ˈɛvriˌwʌn kʊd faɪnd ði ˈɔfɪs. ðə ˈpɝpəs klɔz hæz ɪts oʊn ˈsʌbdʒɪkt ˈɛvriˌwʌn. soʊ ðæt ˈɔlsoʊ wɝks wɛn ðə ˈsʌbdʒɪkt steɪz ðə seɪm./",
+            "uk": "/aɪ sent ði əˈdres səʊ ðæt ˈevriwʌn kʊd faɪnd ði ˈɒfɪs. ðə ˈpɜːpəs klɔːz hæz ɪts əʊn ˈsʌbdʒɪkt ˈevriwʌn. səʊ ðæt ˈɔːlsəʊ wɜːks wen ðə ˈsʌbdʒɪkt steɪz ðə seɪm./"
+          }
+        }
       }
     ],
-    "prompt": "Combine: I opened the door. My friend needed to bring the box in.",
-    "answer": "I opened the door so that my friend could bring the box in."
+    "title_annotations": {
+      "translations": {
+        "vi": "Diễn đạt mục đích",
+        "es": "Expresar la finalidad",
+        "fr": "Exprimer le but",
+        "de": "Einen Zweck ausdrücken"
+      },
+      "ipa": {
+        "us": "/ɪkˈsprɛsɪŋ ˈpɝpəs/",
+        "uk": "/ɪkˈspresɪŋ ˈpɜːpəs/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Mệnh đề chỉ mục đích giải thích hành động nhằm đạt được điều gì.",
+        "es": "Una oración de finalidad explica qué se pretende lograr con una acción.",
+        "fr": "Une proposition de but indique le résultat visé par une action.",
+        "de": "Ein Finalsatz erklärt, was mit einer Handlung erreicht werden soll."
+      },
+      "ipa": {
+        "us": "/ə ˈpɝpəs klɔz ɪkˈspleɪnz wʌt ən ˈækʃən ɪz mɛnt tə əˈtʃiv/",
+        "uk": "/ə ˈpɜːpəs klɔːz ɪkˈspleɪnz wɒt ən ˈækʃən ɪz ment tə əˈtʃiːv/"
+      }
+    }
   },
   {
     "id": "sentences_directions_sequence",
     "area": "sentences",
     "level": "A2",
     "order": 10,
-    "title": "Give directions and mark the destination",
-    "summary": "Build a sequence using movement verbs and landmarks.",
+    "title": "Giving directions",
+    "summary": "A route combines movement instructions and landmarks.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Build a sequence using movement verbs and landmarks."
+        "heading": "Landmarks along the route",
+        "text": "Go past the bank. Turn left at the traffic lights. Past means to continue beyond the bank. At locates the turn.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Các mốc trên đường đi",
+            "es": "Puntos de referencia en el camino",
+            "fr": "Points de repère sur le trajet",
+            "de": "Orientierungspunkte auf dem Weg"
+          },
+          "ipa": {
+            "us": "/ˈlændˌmɑrks əˈlɔŋ ðə rut/",
+            "uk": "/ˈlændmɑːks əˈlɒŋ ðə ruːt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Đi qua ngân hàng. Rẽ trái ở chỗ có đèn giao thông. Past nghĩa là đi tiếp qua ngân hàng. At chỉ vị trí cần rẽ.",
+            "es": "Pasa de largo el banco. Gira a la izquierda en el semáforo. Past indica que hay que seguir más allá del banco. At señala dónde girar.",
+            "fr": "Dépassez la banque. Tournez à gauche au feu. Past indique qu’il faut continuer au-delà de la banque. At précise où tourner.",
+            "de": "Geh an der Bank vorbei. Bieg an der Ampel links ab. Past bedeutet, dass du an der Bank vorbeigehst. At gibt an, wo du abbiegst."
+          },
+          "ipa": {
+            "us": "/ɡoʊ pæst ðə bæŋk. tɝn lɛft æt ðə ˈtræfɪk laɪts. pæst minz tə kənˈtɪnju biˈjɑnd ðə bæŋk. æt ˈloʊkeɪts ðə tɝn./",
+            "uk": "/ɡəʊ pɑːst ðə bæŋk. tɜːn left æt ðə ˈtræfɪk laɪts. pɑːst miːnz tə kənˈtɪnjuː bɪˈjɒnd ðə bæŋk. æt ləʊˈkeɪts ðə tɜːn./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "Go past the bank. Turn left at the traffic lights. The clinic is on your right. Past signals that you continue beyond the landmark."
+        "heading": "Locating the destination",
+        "text": "The clinic is on your right, opposite the library. On your right refers to the side you see after turning. Opposite locates the clinic across from a landmark.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Xác định vị trí điểm đến",
+            "es": "Localizar el destino",
+            "fr": "Situer la destination",
+            "de": "Das Ziel beschreiben"
+          },
+          "ipa": {
+            "us": "/ˈloʊkeɪtɪŋ ðə ˌdɛstəˈneɪʃən/",
+            "uk": "/ləʊˈkeɪtɪŋ ðə ˌdestɪˈneɪʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Phòng khám ở bên phải bạn, đối diện thư viện. On your right chỉ phía bên phải theo hướng bạn nhìn sau khi rẽ. Opposite cho biết phòng khám nằm đối diện một địa điểm làm mốc.",
+            "es": "La clínica está a tu derecha, enfrente de la biblioteca. On your right indica el lado derecho según la dirección en la que miras después de girar. Opposite sitúa la clínica frente a un punto de referencia.",
+            "fr": "La clinique se trouve à votre droite, en face de la bibliothèque. On your right désigne le côté droit dans le sens où vous regardez après avoir tourné. Opposite situe la clinique en face d’un point de repère.",
+            "de": "Die Klinik liegt rechts von dir, gegenüber der Bibliothek. On your right bezeichnet die rechte Seite in deiner Blickrichtung nach dem Abbiegen. Opposite zeigt, dass die Klinik einem Orientierungspunkt gegenüberliegt."
+          },
+          "ipa": {
+            "us": "/ðə ˈklɪnɪk ɪz ɑn jʊr raɪt ˈɑpəzət ðə ˈlaɪˌbrɛri. ɑn jʊr raɪt rɪˈfɝz tə ðə saɪd ju si ˈæftɚ ˈtɝnɪŋ. ˈɑpəzət ˈloʊkeɪts ðə ˈklɪnɪk əˈkrɔs frəm ə ˈlændˌmɑrk./",
+            "uk": "/ðə ˈklɪnɪk ɪz ɒn jɔː raɪt ˈɒpəzɪt ðə ˈlaɪbrəri. ɒn jɔː raɪt rɪˈfɜːz tə ðə saɪd juː siː ˈɑːftə ˈtɜːnɪŋ. ˈɒpəzɪt ləʊˈkeɪts ðə ˈklɪnɪk əˈkrɒs frəm ə ˈlændmɑːk./"
+          }
+        }
       }
     ],
-    "prompt": "Tell someone to pass the station, turn right at a café and look on the left.",
-    "answer": "Go past the station and turn right at the café. The entrance is on your left."
+    "title_annotations": {
+      "translations": {
+        "vi": "Chỉ đường",
+        "es": "Dar indicaciones",
+        "fr": "Indiquer un itinéraire",
+        "de": "Den Weg beschreiben"
+      },
+      "ipa": {
+        "us": "/ˈɡɪvɪŋ dəˈrɛkʃənz/",
+        "uk": "/ˈɡɪvɪŋ dɪˈrekʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Một lộ trình kết hợp các chỉ dẫn di chuyển với những địa điểm dễ nhận biết.",
+        "es": "Un itinerario combina instrucciones de desplazamiento y puntos de referencia.",
+        "fr": "Un itinéraire combine des consignes de déplacement et des points de repère.",
+        "de": "Eine Wegbeschreibung verbindet Anweisungen mit Orientierungspunkten."
+      },
+      "ipa": {
+        "us": "/ə rut kəmˈbaɪnz ˈmuvmənt ɪnˈstrʌkʃənz ænd ˈlændˌmɑrks/",
+        "uk": "/ə ruːt kəmˈbaɪnz ˈmuːvmənt ɪnˈstrʌkʃənz ænd ˈlændmɑːks/"
+      }
+    }
   },
   {
     "id": "sentences_paired_comparison",
     "area": "sentences",
     "level": "B1",
     "order": 11,
-    "title": "Compare two changes in one sentence",
-    "summary": "Use the comparative pair to connect two changing conditions.",
+    "title": "Paired comparatives",
+    "summary": "This pattern shows how one change relates to another.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Use the comparative pair to connect two changing conditions."
+        "heading": "Form and meaning",
+        "text": "The longer we wait, the less time we have for repairs. Each clause starts with the and a comparative expression. The first clause sets the condition. The second describes the corresponding change.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cấu trúc và ý nghĩa",
+            "es": "Forma y significado",
+            "fr": "Forme et sens",
+            "de": "Form und Bedeutung"
+          },
+          "ipa": {
+            "us": "/fɔrm ænd ˈminɪŋ/",
+            "uk": "/fɔːm ænd ˈmiːnɪŋ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Càng chờ lâu, chúng ta càng có ít thời gian để sửa chữa. Mỗi mệnh đề bắt đầu bằng the và một cụm so sánh hơn. Mệnh đề đầu nêu điều kiện. Mệnh đề sau mô tả sự thay đổi tương ứng.",
+            "es": "Cuanto más esperamos, menos tiempo tenemos para hacer las reparaciones. Cada oración comienza con the y una expresión comparativa. La primera plantea la condición. La segunda describe el cambio correspondiente.",
+            "fr": "Plus nous attendons, moins nous avons de temps pour les réparations. Chaque proposition commence par the et une expression comparative. La première pose la condition. La seconde décrit le changement correspondant.",
+            "de": "Je länger wir warten, desto weniger Zeit bleibt uns für die Reparaturen. Jeder Teilsatz beginnt mit the und einem Vergleichsausdruck. Der erste Teilsatz nennt die Bedingung. Der zweite beschreibt die dazugehörige Veränderung."
+          },
+          "ipa": {
+            "us": "/ðə ˈlɔŋɡɚ wi weɪt ðə lɛs taɪm wi hæv fər rɪˈpɛrz. itʃ klɔz stɑrts wɪð ðə ænd ə kəmˈpærətɪv ɪkˈsprɛʃən. ðə fɝst klɔz sɛts ðə kənˈdɪʃən. ðə ˈsɛkənd dɪˈskraɪbz ðə ˌkɔrəˈspɑndɪŋ tʃeɪndʒ./",
+            "uk": "/ðə ˈlɒŋɡə wiː weɪt ðə les taɪm wiː hæv fə rɪˈpeəz. iːtʃ klɔːz stɑːts wɪð ðə ænd ə kəmˈpærətɪv ɪkˈspreʃən. ðə fɜːst klɔːz sets ðə kənˈdɪʃən. ðə ˈsekənd dɪˈskraɪbz ðə ˌkɒrəˈspɒndɪŋ tʃeɪndʒ./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "The longer we wait, the less time we have for repairs. Each half begins with the plus a comparative. The pattern presents the two changes as related."
+        "heading": "Short forms",
+        "text": "The sooner, the better. This short form leaves the action unstated because the context makes it clear.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Dạng rút gọn",
+            "es": "Formas abreviadas",
+            "fr": "Formes abrégées",
+            "de": "Kurzformen"
+          },
+          "ipa": {
+            "us": "/ʃɔrt fɔrmz/",
+            "uk": "/ʃɔːt fɔːmz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Càng sớm càng tốt. Dạng rút gọn này lược bỏ hành động vì ngữ cảnh đã cho biết đó là việc gì.",
+            "es": "Cuanto antes, mejor. Esta forma breve omite la acción porque el contexto la deja clara.",
+            "fr": "Le plus tôt sera le mieux. Cette forme abrégée omet l’action, car le contexte permet de la comprendre.",
+            "de": "Je eher, desto besser. Diese Kurzform lässt die Handlung weg, weil sie sich aus dem Zusammenhang ergibt."
+          },
+          "ipa": {
+            "us": "/ðə ˈsunɚ ðə ˈbɛtɚ. ðɪs ʃɔrt fɔrm livz ði ˈækʃən ʌnˈsteɪtɪd bɪˈkʌz ðə ˈkɑntɛkst meɪks ɪt klɪr./",
+            "uk": "/ðə ˈsuːnə ðə ˈbetə. ðɪs ʃɔːt fɔːm liːvz ði ˈækʃən ʌnˈsteɪtɪd bɪˈkɒz ðə ˈkɒntekst meɪks ɪt klɪə./"
+          }
+        }
       }
     ],
-    "prompt": "Combine: As demand gets higher, spare capacity gets lower.",
-    "answer": "The higher the demand, the lower the spare capacity."
+    "title_annotations": {
+      "translations": {
+        "vi": "So sánh kép",
+        "es": "Comparativos correlativos",
+        "fr": "Comparatifs corrélatifs",
+        "de": "Korrelative Vergleiche"
+      },
+      "ipa": {
+        "us": "/pɛrd kəmˈpærətɪvz/",
+        "uk": "/peəd kəmˈpærətɪvz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Cấu trúc này cho thấy hai thay đổi liên hệ với nhau như thế nào.",
+        "es": "Esta estructura muestra cómo se relacionan dos cambios.",
+        "fr": "Cette structure montre le lien entre deux changements.",
+        "de": "Diese Struktur zeigt, wie zwei Veränderungen zusammenhängen."
+      },
+      "ipa": {
+        "us": "/ðɪs ˈpætɚn ʃoʊz haʊ wʌn tʃeɪndʒ rɪˈleɪts tə əˈnʌðɚ/",
+        "uk": "/ðɪs ˈpætən ʃəʊz haʊ wʌn tʃeɪndʒ rɪˈleɪts tə əˈnʌðə/"
+      }
+    }
   },
   {
     "id": "sentences_recommendations",
     "area": "sentences",
     "level": "B1",
     "order": 12,
-    "title": "Recommend an action with a reason",
-    "summary": "Make clear who should act and what outcome you expect.",
+    "title": "Making recommendations",
+    "summary": "Suggest and recommend can introduce an action or a clause naming who should act.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Make clear who should act and what outcome you expect."
+        "heading": "Recommending an action",
+        "text": "I suggest booking early because seats are limited. Booking names the action. Because introduces the reason. Recommend can also take an ing form.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đề xuất một hành động",
+            "es": "Recomendar una acción",
+            "fr": "Recommander une action",
+            "de": "Eine Handlung empfehlen"
+          },
+          "ipa": {
+            "us": "/ˌrɛkəˈmɛndɪŋ ən ˈækʃən/",
+            "uk": "/ˌrekəˈmendɪŋ ən ˈækʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi đề nghị đặt chỗ sớm vì số chỗ có hạn. Booking nêu hành động được đề xuất. Because dẫn vào lý do. Recommend cũng có thể đi với dạng đuôi ing.",
+            "es": "Sugiero reservar con antelación porque las plazas son limitadas. Booking indica la acción. Because introduce el motivo. Recommend también admite una forma en ing.",
+            "fr": "Je suggère de réserver tôt, car les places sont limitées. Booking désigne l’action. Because introduit la raison. Recommend peut aussi être suivi d’une forme en ing.",
+            "de": "Ich schlage vor, früh zu buchen, da die Plätze begrenzt sind. Booking bezeichnet die Handlung. Because leitet die Begründung ein. Auf recommend kann ebenfalls eine ing-Form folgen."
+          },
+          "ipa": {
+            "us": "/aɪ səˈdʒɛst ˈbʊkɪŋ ˈɝli bɪˈkʌz sits ɑr ˈlɪmətɪd. ˈbʊkɪŋ neɪmz ði ˈækʃən. bɪˈkʌz ˌɪntrəˈdusɪz ðə ˈrizən. ˌrɛkəˈmɛnd kæn ˈɔlsoʊ teɪk ən ɪŋ fɔrm./",
+            "uk": "/aɪ səˈdʒest ˈbʊkɪŋ ˈɜːli bɪˈkɒz siːts ɑː ˈlɪmɪtɪd. ˈbʊkɪŋ neɪmz ði ˈækʃən. bɪˈkɒz ˌɪntrəˈdjuːsɪz ðə ˈriːzən. ˌrekəˈmend kæn ˈɔːlsəʊ teɪk ən ɪŋ fɔːm./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "I suggest booking early because seats are limited. I recommend that the team book early makes the actor explicit. Avoid suggest someone to do something in standard English."
+        "heading": "Naming who should act",
+        "text": "I recommend that she book early. The clause names her as the person who should book. Book is the base form. I recommend that she should book early is another option, especially in British English.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Nêu rõ ai nên thực hiện",
+            "es": "Indicar quién debería actuar",
+            "fr": "Préciser qui devrait agir",
+            "de": "Angeben, wer handeln sollte"
+          },
+          "ipa": {
+            "us": "/ˈneɪmɪŋ hu ʃʊd ækt/",
+            "uk": "/ˈneɪmɪŋ huː ʃʊd ækt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi khuyên cô ấy nên đặt chỗ sớm. Mệnh đề cho biết cô ấy là người nên đặt chỗ. Book ở dạng nguyên mẫu. Cũng có thể dùng I recommend that she should book early, nhất là trong tiếng Anh Anh.",
+            "es": "Recomiendo que reserve con antelación. La oración indica que ella es quien debería reservar. Book aparece en su forma base. I recommend that she should book early es otra opción, sobre todo en inglés británico.",
+            "fr": "Je lui recommande de réserver tôt. La proposition indique que c’est elle qui devrait réserver. Book est à la forme de base. I recommend that she should book early est aussi possible, surtout en anglais britannique.",
+            "de": "Ich empfehle ihr, früh zu buchen. Der Nebensatz gibt an, dass sie buchen sollte. Book steht in der Grundform. I recommend that she should book early ist eine weitere Möglichkeit, besonders im britischen Englisch."
+          },
+          "ipa": {
+            "us": "/aɪ ˌrɛkəˈmɛnd ðæt ʃi bʊk ˈɝli. ðə klɔz neɪmz hɚ æz ðə ˈpɝsən hu ʃʊd bʊk. bʊk ɪz ðə beɪs fɔrm. aɪ ˌrɛkəˈmɛnd ðæt ʃi ʃʊd bʊk ˈɝli ɪz əˈnʌðɚ ˈɑpʃən ɪˈspɛʃəli ɪn ˈbrɪtɪʃ ˈɪŋɡlɪʃ./",
+            "uk": "/aɪ ˌrekəˈmend ðæt ʃiː bʊk ˈɜːli. ðə klɔːz neɪmz hɜːr æz ðə ˈpɜːsən huː ʃʊd bʊk. bʊk ɪz ðə beɪs fɔːm. aɪ ˌrekəˈmend ðæt ʃiː ʃʊd bʊk ˈɜːli ɪz əˈnʌðər ˈɒpʃən ɪˈspeʃəli ɪn ˈbrɪtɪʃ ˈɪŋɡlɪʃ./"
+          }
+        }
       }
     ],
-    "prompt": "Recommend that everyone check their email address so confirmations reach them.",
-    "answer": "I suggest that everyone check their email address so that they receive their confirmation."
+    "title_annotations": {
+      "translations": {
+        "vi": "Đưa ra đề xuất",
+        "es": "Hacer recomendaciones",
+        "fr": "Formuler des recommandations",
+        "de": "Empfehlungen aussprechen"
+      },
+      "ipa": {
+        "us": "/ˈmeɪkɪŋ ˌrɛkəmɛnˈdeɪʃənz/",
+        "uk": "/ˈmeɪkɪŋ ˌrekəmenˈdeɪʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Suggest và recommend có thể dẫn vào một hành động hoặc một mệnh đề nêu rõ ai nên thực hiện.",
+        "es": "Suggest y recommend pueden introducir una acción o una oración que indique quién debería actuar.",
+        "fr": "Suggest et recommend peuvent introduire une action ou une proposition qui précise qui devrait agir.",
+        "de": "Suggest und recommend können eine Handlung oder einen Nebensatz einleiten, der angibt, wer handeln sollte."
+      },
+      "ipa": {
+        "us": "/səˈdʒɛst ænd ˌrɛkəˈmɛnd kæn ˌɪntrəˈdus ən ˈækʃən ɔr ə klɔz ˈneɪmɪŋ hu ʃʊd ækt/",
+        "uk": "/səˈdʒest ænd ˌrekəˈmend kæn ˌɪntrəˈdjuːs ən ˈækʃən ɔːr ə klɔːz ˈneɪmɪŋ huː ʃʊd ækt/"
+      }
+    }
   },
   {
     "id": "sentences_condition_exception",
     "area": "sentences",
     "level": "B2",
     "order": 13,
-    "title": "Make a rule and its exception clear",
-    "summary": "Use unless, provided that and even if with distinct meanings.",
+    "title": "Conditions and exceptions",
+    "summary": "Unless, provided that and even if express different logical relationships.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Use unless, provided that and even if with distinct meanings."
+        "heading": "Exceptions and requirements",
+        "text": "The library stays open unless there is a power cut. Unless introduces an exception. You can borrow the laptop provided that you return it today. Provided that introduces a requirement.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ngoại lệ và điều kiện cần đáp ứng",
+            "es": "Excepciones y requisitos",
+            "fr": "Exceptions et conditions à remplir",
+            "de": "Ausnahmen und Voraussetzungen"
+          },
+          "ipa": {
+            "us": "/ɪkˈsɛpʃənz ænd rɪˈkwaɪrmənts/",
+            "uk": "/ɪkˈsepʃənz ænd rɪˈkwaɪəmənts/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Thư viện vẫn mở cửa trừ khi mất điện. Unless nêu ngoại lệ. Bạn có thể mượn máy tính xách tay với điều kiện trả lại trong hôm nay. Provided that nêu điều kiện cần đáp ứng.",
+            "es": "La biblioteca sigue abierta a menos que haya un corte de luz. Unless introduce una excepción. Puedes tomar prestado el portátil con tal de que lo devuelvas hoy. Provided that introduce un requisito.",
+            "fr": "La bibliothèque reste ouverte sauf en cas de coupure de courant. Unless introduit une exception. Vous pouvez emprunter l’ordinateur portable à condition de le rendre aujourd’hui. Provided that introduit une condition à remplir.",
+            "de": "Die Bibliothek bleibt geöffnet, es sei denn, der Strom fällt aus. Unless leitet eine Ausnahme ein. Du kannst den Laptop ausleihen, sofern du ihn heute zurückgibst. Provided that leitet eine Voraussetzung ein."
+          },
+          "ipa": {
+            "us": "/ðə ˈlaɪˌbrɛri steɪz ˈoʊpən ənˈlɛs ðɛr ɪz ə ˈpaʊɚ kʌt. ənˈlɛs ˌɪntrəˈdusɪz ən ɪkˈsɛpʃən. ju kæn ˈbɑroʊ ðə ˈlæpˌtɑp prəˈvaɪdɪd ðæt ju rɪˈtɝn ɪt təˈdeɪ. prəˈvaɪdɪd ðæt ˌɪntrəˈdusɪz ə rɪˈkwaɪrmənt./",
+            "uk": "/ðə ˈlaɪbrəri steɪz ˈəʊpən ənˈles ðeər ɪz ə ˈpaʊə kʌt. ənˈles ˌɪntrəˈdjuːsɪz ən ɪkˈsepʃən. juː kæn ˈbɒrəʊ ðə ˈlæptɒp prəˈvaɪdɪd ðæt juː rɪˈtɜːn ɪt təˈdeɪ. prəˈvaɪdɪd ðæt ˌɪntrəˈdjuːsɪz ə rɪˈkwaɪəmənt./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "Unless means except if. Provided that introduces a condition under which something is allowed. Even if makes clear that a particular circumstance does not change the outcome."
+        "heading": "An unchanged outcome",
+        "text": "The tour will go ahead even if it rains. Rain is a possibility. The plan stays the same either way.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Kết quả không thay đổi",
+            "es": "Un resultado que no cambia",
+            "fr": "Un résultat qui reste le même",
+            "de": "Ein unverändertes Ergebnis"
+          },
+          "ipa": {
+            "us": "/ən ʌnˈtʃeɪndʒd ˈaʊtˌkʌm/",
+            "uk": "/ən ʌnˈtʃeɪndʒd ˈaʊtkʌm/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chuyến tham quan vẫn diễn ra ngay cả khi trời mưa. Trời có thể mưa. Dù mưa hay không, kế hoạch vẫn giữ nguyên.",
+            "es": "La visita se realizará aunque llueva. La lluvia es una posibilidad. El plan se mantiene en ambos casos.",
+            "fr": "La visite aura lieu même s’il pleut. Il pourrait pleuvoir. Le programme reste le même dans les deux cas.",
+            "de": "Die Führung findet statt, selbst wenn es regnet. Regen ist möglich. Der Plan bleibt in beiden Fällen gleich."
+          },
+          "ipa": {
+            "us": "/ðə tʊr wɪl ɡoʊ əˈhɛd ˈivən ɪf ɪt reɪnz. reɪn ɪz ə ˌpɑsəˈbɪləti. ðə plæn steɪz ðə seɪm ˈiðɚ weɪ./",
+            "uk": "/ðə tʊə wɪl ɡəʊ əˈhed ˈiːvən ɪf ɪt reɪnz. reɪn ɪz ə ˌpɒsəˈbɪləti. ðə plæn steɪz ðə seɪm ˈaɪðə weɪ./"
+          }
+        }
       }
     ],
-    "prompt": "Say deliveries can enter only if a guard is present, even if they have a pass.",
-    "answer": "Deliveries may enter provided that a guard is present. This applies even if the driver has a pass."
+    "title_annotations": {
+      "translations": {
+        "vi": "Điều kiện và ngoại lệ",
+        "es": "Condiciones y excepciones",
+        "fr": "Conditions et exceptions",
+        "de": "Bedingungen und Ausnahmen"
+      },
+      "ipa": {
+        "us": "/kənˈdɪʃənz ænd ɪkˈsɛpʃənz/",
+        "uk": "/kənˈdɪʃənz ænd ɪkˈsepʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Unless, provided that và even if diễn đạt các quan hệ logic khác nhau.",
+        "es": "Unless, provided that y even if expresan relaciones lógicas distintas.",
+        "fr": "Unless, provided that et even if expriment des relations logiques différentes.",
+        "de": "Unless, provided that und even if drücken unterschiedliche logische Beziehungen aus."
+      },
+      "ipa": {
+        "us": "/ənˈlɛs prəˈvaɪdɪd ðæt ænd ˈivən ɪf ɪkˈsprɛs ˈdɪfərənt ˈlɑdʒɪkəl rɪˈleɪʃənˌʃɪps/",
+        "uk": "/ənˈles prəˈvaɪdɪd ðæt ænd ˈiːvən ɪf ɪkˈspres ˈdɪfərənt ˈlɒdʒɪkəl rɪˈleɪʃənʃɪps/"
+      }
+    }
   },
   {
     "id": "sentences_reported_speech_summary",
     "area": "sentences",
     "level": "B2",
     "order": 14,
-    "title": "Summarise what someone did with words",
-    "summary": "Choose a reporting verb that describes the speaker's action.",
+    "title": "Reporting verbs",
+    "summary": "A reporting verb can show what a speaker intended to do.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Choose a reporting verb that describes the speaker's action."
+        "heading": "Offers and warnings",
+        "text": "She offered to help. The person making the offer would do the helping. She warned us not to enter. Us identifies the people receiving the warning.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Lời đề nghị giúp đỡ và lời cảnh báo",
+            "es": "Ofrecimientos y advertencias",
+            "fr": "Offres et avertissements",
+            "de": "Angebote und Warnungen"
+          },
+          "ipa": {
+            "us": "/ˈɔfɚz ænd ˈwɔrnɪŋz/",
+            "uk": "/ˈɒfəz ænd ˈwɔːnɪŋz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Cô ấy ngỏ ý giúp đỡ. Người ngỏ lời cũng là người sẽ giúp. Cô ấy cảnh báo chúng tôi không được vào. Us chỉ những người nhận lời cảnh báo.",
+            "es": "Ella se ofreció a ayudar. Quien hizo el ofrecimiento sería quien prestara la ayuda. Nos advirtió que no entráramos. Us identifica a quienes recibieron la advertencia.",
+            "fr": "Elle a proposé son aide. C’est la personne qui a fait l’offre qui apporterait son aide. Elle nous a avertis de ne pas entrer. Us désigne les personnes à qui s’adresse l’avertissement.",
+            "de": "Sie bot an zu helfen. Die Person, die das Angebot machte, würde selbst helfen. Sie warnte uns davor, hineinzugehen. Us bezeichnet die Personen, an die sich die Warnung richtet."
+          },
+          "ipa": {
+            "us": "/ʃi ˈɔfɚd tə hɛlp. ðə ˈpɝsən ˈmeɪkɪŋ ði ˈɔfɚ wʊd du ðə ˈhɛlpɪŋ. ʃi wɔrnd ʌs nɑt tə ˈɛntɚ. ʌs aɪˈdɛntəfaɪz ðə ˈpipəl rɪˈsivɪŋ ðə ˈwɔrnɪŋ./",
+            "uk": "/ʃiː ˈɒfəd tə help. ðə ˈpɜːsən ˈmeɪkɪŋ ði ˈɒfə wʊd duː ðə ˈhelpɪŋ. ʃiː wɔːnd ʌs nɒt tə ˈentə. ʌs aɪˈdentɪfaɪz ðə ˈpiːpəl rɪˈsiːvɪŋ ðə ˈwɔːnɪŋ./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "She offered to help describes a commitment she volunteered. She warned us not to enter describes caution directed at someone. She denied taking it disputes a claim."
+        "heading": "Denials",
+        "text": "She denied taking it. Deny takes an ing form or a clause. She denied that she had taken it reports the same denial with an explicit subject.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Lời phủ nhận",
+            "es": "Negaciones",
+            "fr": "Démentis",
+            "de": "Dementis"
+          },
+          "ipa": {
+            "us": "/dɪˈnaɪəlz/",
+            "uk": "/dɪˈnaɪəlz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Cô ấy phủ nhận đã lấy nó. Deny có thể đi với dạng đuôi ing hoặc một mệnh đề. She denied that she had taken it tường thuật cùng lời phủ nhận đó và nêu rõ chủ ngữ.",
+            "es": "Negó haberlo cogido. Deny admite una forma en ing o una oración subordinada. She denied that she had taken it comunica la misma negación con un sujeto explícito.",
+            "fr": "Elle a nié l’avoir pris. Deny se construit avec une forme en ing ou une proposition. She denied that she had taken it rapporte le même démenti avec un sujet explicite.",
+            "de": "Sie bestritt, es genommen zu haben. Auf deny kann eine ing-Form oder ein Nebensatz folgen. She denied that she had taken it gibt dasselbe Dementi mit einem ausdrücklich genannten Subjekt wieder."
+          },
+          "ipa": {
+            "us": "/ʃi dɪˈnaɪd ˈteɪkɪŋ ɪt. dɪˈnaɪ teɪks ən ɪŋ fɔrm ɔr ə klɔz. ʃi dɪˈnaɪd ðæt ʃi hæd ˈteɪkən ɪt rɪˈpɔrts ðə seɪm dɪˈnaɪəl wɪð ən ɪkˈsplɪsɪt ˈsʌbdʒɪkt./",
+            "uk": "/ʃiː dɪˈnaɪd ˈteɪkɪŋ ɪt. dɪˈnaɪ teɪks ən ɪŋ fɔːm ɔːr ə klɔːz. ʃiː dɪˈnaɪd ðæt ʃiː hæd ˈteɪkən ɪt rɪˈpɔːts ðə seɪm dɪˈnaɪəl wɪð ən ɪkˈsplɪsɪt ˈsʌbdʒɪkt./"
+          }
+        }
       }
     ],
-    "prompt": "Report: I can cover the morning shift if you need me, said Sam.",
-    "answer": "Sam offered to cover the morning shift if needed."
+    "title_annotations": {
+      "translations": {
+        "vi": "Động từ tường thuật",
+        "es": "Verbos de reporte",
+        "fr": "Verbes introducteurs du discours rapporté",
+        "de": "Verben der Redewiedergabe"
+      },
+      "ipa": {
+        "us": "/rɪˈpɔrtɪŋ vɝbz/",
+        "uk": "/rɪˈpɔːtɪŋ vɜːbz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Động từ tường thuật có thể cho biết mục đích của người nói khi phát ngôn.",
+        "es": "Un verbo de reporte puede indicar qué pretendía hacer quien habló.",
+        "fr": "Un verbe introducteur peut indiquer ce que la personne voulait faire en parlant.",
+        "de": "Ein Verb der Redewiedergabe kann zeigen, was die sprechende Person beabsichtigte."
+      },
+      "ipa": {
+        "us": "/ə rɪˈpɔrtɪŋ vɝb kæn ʃoʊ wʌt ə ˈspikɚ ɪnˈtɛndɪd tə du/",
+        "uk": "/ə rɪˈpɔːtɪŋ vɜːb kæn ʃəʊ wɒt ə ˈspiːkər ɪnˈtendɪd tə duː/"
+      }
+    }
   },
   {
     "id": "sentences_scope_focus",
     "area": "sentences",
     "level": "C1",
     "order": 15,
-    "title": "Place only where its scope is clear",
-    "summary": "Change the focus of only by moving it next to the intended phrase.",
+    "title": "The scope of only",
+    "summary": "The position of only can change which alternatives a sentence rules out.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Change the focus of only by moving it next to the intended phrase."
+        "heading": "Subject and object focus",
+        "text": "Only Kim approved the report. Nobody else approved it. Kim approved only the report. Kim approved no other item under discussion.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trọng tâm ở chủ ngữ và tân ngữ",
+            "es": "Foco en el sujeto y el complemento directo",
+            "fr": "Mise en relief du sujet et du complément d’objet",
+            "de": "Fokus auf Subjekt und Objekt"
+          },
+          "ipa": {
+            "us": "/ˈsʌbdʒɪkt ænd ˈɑbdʒɪkt ˈfoʊkəs/",
+            "uk": "/ˈsʌbdʒɪkt ænd ˈɒbdʒɪkt ˈfəʊkəs/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chỉ Kim phê duyệt báo cáo. Không ai khác phê duyệt báo cáo đó. Kim chỉ phê duyệt báo cáo. Kim không phê duyệt mục nào khác đang được thảo luận.",
+            "es": "Solo Kim aprobó el informe. Nadie más lo aprobó. Kim aprobó únicamente el informe. Kim no aprobó ningún otro punto de los que se estaban tratando.",
+            "fr": "Seule Kim a approuvé le rapport. Personne d’autre ne l’a approuvé. Kim n’a approuvé que le rapport. Elle n’a approuvé aucun autre élément à l’étude.",
+            "de": "Nur Kim hat den Bericht genehmigt. Niemand sonst hat ihn genehmigt. Kim hat nur den Bericht genehmigt. Keinen anderen der besprochenen Punkte hat Kim genehmigt."
+          },
+          "ipa": {
+            "us": "/ˈoʊnli kɪm əˈpruvd ðə rɪˈpɔrt. ˈnoʊˌbɑdi ɛls əˈpruvd ɪt. kɪm əˈpruvd ˈoʊnli ðə rɪˈpɔrt. kɪm əˈpruvd noʊ ˈʌðɚ ˈaɪtəm ˈʌndɚ dɪˈskʌʃən./",
+            "uk": "/ˈəʊnli kɪm əˈpruːvd ðə rɪˈpɔːt. ˈnəʊbədi els əˈpruːvd ɪt. kɪm əˈpruːvd ˈəʊnli ðə rɪˈpɔːt. kɪm əˈpruːvd nəʊ ˈʌðər ˈaɪtəm ˈʌndə dɪˈskʌʃən./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "Only Kim approved the report excludes other approvers. Kim approved only the report excludes other approvals by Kim. Spoken stress can clarify scope, but written placement matters."
+        "heading": "Stress and placement",
+        "text": "In speech, stress can show which phrase is in focus. In writing, putting only next to that phrase often makes the intended meaning clearer.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trọng âm và vị trí",
+            "es": "Acento y posición",
+            "fr": "Accentuation et position",
+            "de": "Betonung und Stellung"
+          },
+          "ipa": {
+            "us": "/strɛs ænd ˈpleɪsmənt/",
+            "uk": "/stres ænd ˈpleɪsmənt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Khi nói, trọng âm có thể cho biết cụm từ nào được nhấn mạnh. Khi viết, đặt only cạnh cụm từ đó thường giúp diễn đạt rõ ý hơn.",
+            "es": "Al hablar, el acento puede indicar qué grupo de palabras se destaca. Al escribir, colocar only junto a ese grupo suele aclarar el sentido.",
+            "fr": "À l’oral, l’accentuation peut signaler le groupe mis en relief. À l’écrit, placer only près de ce groupe rend souvent le sens plus clair.",
+            "de": "Beim Sprechen kann die Betonung zeigen, welche Wortgruppe im Fokus steht. Beim Schreiben wird die beabsichtigte Bedeutung oft klarer, wenn only direkt neben dieser Wortgruppe steht."
+          },
+          "ipa": {
+            "us": "/ɪn spitʃ strɛs kæn ʃoʊ wɪtʃ freɪz ɪz ɪn ˈfoʊkəs. ɪn ˈraɪtɪŋ ˈpʊtɪŋ ˈoʊnli nɛkst tə ðæt freɪz ˈɔfən meɪks ði ɪnˈtɛndɪd ˈminɪŋ ˈklɪrɚ./",
+            "uk": "/ɪn spiːtʃ stres kæn ʃəʊ wɪtʃ freɪz ɪz ɪn ˈfəʊkəs. ɪn ˈraɪtɪŋ ˈpʊtɪŋ ˈəʊnli nekst tə ðæt freɪz ˈɒfən meɪks ði ɪnˈtendɪd ˈmiːnɪŋ ˈklɪərə./"
+          }
+        }
       }
     ],
-    "prompt": "Rewrite Kim only reviewed the budget to make clear she did not review the schedule.",
-    "answer": "Kim reviewed only the budget."
+    "title_annotations": {
+      "translations": {
+        "vi": "Phạm vi tác động của only",
+        "es": "El alcance de only",
+        "fr": "La portée de only",
+        "de": "Der Geltungsbereich von only"
+      },
+      "ipa": {
+        "us": "/ðə skoʊp əv ˈoʊnli/",
+        "uk": "/ðə skəʊp əv ˈəʊnli/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Vị trí của only có thể thay đổi những khả năng mà câu loại trừ.",
+        "es": "La posición de only puede cambiar qué alternativas descarta la oración.",
+        "fr": "La place de only peut changer les possibilités que la phrase exclut.",
+        "de": "Die Stellung von only kann verändern, welche Alternativen der Satz ausschließt."
+      },
+      "ipa": {
+        "us": "/ðə pəˈzɪʃən əv ˈoʊnli kæn tʃeɪndʒ wɪtʃ ɔlˈtɝnətɪvz ə ˈsɛntəns rulz aʊt/",
+        "uk": "/ðə pəˈzɪʃən əv ˈəʊnli kæn tʃeɪndʒ wɪtʃ ɔːlˈtɜːnətɪvz ə ˈsentəns ruːlz aʊt/"
+      }
+    }
   },
   {
     "id": "sentences_synthesis_pattern",
     "area": "sentences",
     "level": "C1",
     "order": 16,
-    "title": "Contrast sources in one accurate sentence",
-    "summary": "Use while or whereas to compare claims without merging them.",
+    "title": "Contrasting sources",
+    "summary": "While and whereas can contrast what two sources describe or measure.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Use while or whereas to compare claims without merging them."
+        "heading": "Parallel clauses",
+        "text": "While the survey describes perceived delays, the service records measure elapsed time. Each clause names its source and states what it captures.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Các mệnh đề song song",
+            "es": "Oraciones paralelas",
+            "fr": "Propositions parallèles",
+            "de": "Parallele Teilsätze"
+          },
+          "ipa": {
+            "us": "/ˈpærəlɛl ˈklɔzɪz/",
+            "uk": "/ˈpærəlel ˈklɔːzɪz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Khảo sát mô tả sự chậm trễ theo cảm nhận của người trả lời, trong khi hồ sơ dịch vụ ghi nhận thời gian thực tế đã trôi qua. Mỗi mệnh đề nêu rõ nguồn và thông tin mà nguồn đó ghi nhận.",
+            "es": "Mientras que la encuesta describe las demoras percibidas, los registros del servicio miden el tiempo transcurrido. Cada oración identifica su fuente e indica qué información recoge.",
+            "fr": "L’enquête décrit les retards perçus, tandis que les registres du service mesurent le temps écoulé. Chaque proposition nomme sa source et précise ce qu’elle permet d’observer.",
+            "de": "Während die Umfrage wahrgenommene Verzögerungen beschreibt, erfassen die Serviceprotokolle die verstrichene Zeit. Jeder Teilsatz nennt seine Quelle und gibt an, was sie erfasst."
+          },
+          "ipa": {
+            "us": "/waɪl ðə ˈsɝveɪ dɪˈskraɪbz pɚˈsivd dɪˈleɪz ðə ˈsɝvəs ˈrɛkɚdz ˈmɛʒɚ ɪˈlæpst taɪm. itʃ klɔz neɪmz ɪts sɔrs ænd steɪts wʌt ɪt ˈkæptʃɚz./",
+            "uk": "/waɪl ðə ˈsɜːveɪ dɪˈskraɪbz pəˈsiːvd dɪˈleɪz ðə ˈsɜːvɪs ˈrekɔːdz ˈmeʒər ɪˈlæpst taɪm. iːtʃ klɔːz neɪmz ɪts sɔːs ænd steɪts wɒt ɪt ˈkæptʃəz./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "While the survey describes perceived delays, the service records measure elapsed time. Keep the matched ideas in parallel positions and name the two sources."
+        "heading": "Choosing the conjunction",
+        "text": "While can also mean during the time that. Whereas marks a contrast explicitly. A contrast between measures alone does not establish that the sources disagree.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Chọn liên từ",
+            "es": "Elegir la conjunción",
+            "fr": "Choisir la conjonction",
+            "de": "Die passende Konjunktion wählen"
+          },
+          "ipa": {
+            "us": "/ˈtʃuzɪŋ ðə kənˈdʒʌŋkʃən/",
+            "uk": "/ˈtʃuːzɪŋ ðə kənˈdʒʌŋkʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "While cũng có thể nghĩa là trong lúc. Whereas thể hiện rõ sự tương phản. Chỉ riêng việc hai nguồn dùng thước đo khác nhau chưa đủ để kết luận rằng chúng mâu thuẫn.",
+            "es": "While también puede significar durante el tiempo en que. Whereas marca un contraste explícito. La diferencia entre las medidas no basta para concluir que las fuentes discrepan.",
+            "fr": "While peut aussi vouloir dire pendant que. Whereas marque explicitement un contraste. Une différence entre les mesures ne suffit pas à établir que les sources se contredisent.",
+            "de": "While kann auch während im zeitlichen Sinn bedeuten. Whereas kennzeichnet einen Gegensatz ausdrücklich. Unterschiedliche Messgrößen allein belegen keinen Widerspruch zwischen den Quellen."
+          },
+          "ipa": {
+            "us": "/waɪl kæn ˈɔlsoʊ min ˈdʊrɪŋ ðə taɪm ðæt. wɛrˈæz mɑrks ə ˈkɑntræst ɪkˈsplɪsətli. ə ˈkɑntræst bɪˈtwin ˈmɛʒɚz əˈloʊn dʌz nɑt ɪˈstæblɪʃ ðæt ðə ˈsɔrsɪz ˌdɪsəˈɡri./",
+            "uk": "/waɪl kæn ˈɔːlsəʊ miːn ˈdjʊərɪŋ ðə taɪm ðæt. weərˈæz mɑːks ə ˈkɒntrɑːst ɪkˈsplɪsɪtli. ə ˈkɒntrɑːst bɪˈtwiːn ˈmeʒəz əˈləʊn dʌz nɒt ɪˈstæblɪʃ ðæt ðə ˈsɔːsɪz ˌdɪsəˈɡriː./"
+          }
+        }
       }
     ],
-    "prompt": "Compare user interviews about service quality and records about completion rates.",
-    "answer": "Whereas the interviews describe how users experienced the service, the records show how many requests were completed."
+    "title_annotations": {
+      "translations": {
+        "vi": "Đối chiếu các nguồn",
+        "es": "Contrastar fuentes",
+        "fr": "Comparer des sources",
+        "de": "Quellen gegenüberstellen"
+      },
+      "ipa": {
+        "us": "/kənˈtræstɪŋ ˈsɔrsɪz/",
+        "uk": "/kənˈtrɑːstɪŋ ˈsɔːsɪz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "While và whereas có thể dùng để đối chiếu những gì hai nguồn mô tả hoặc đo lường.",
+        "es": "While y whereas permiten contrastar lo que dos fuentes describen o miden.",
+        "fr": "While et whereas permettent de mettre en regard ce que deux sources décrivent ou mesurent.",
+        "de": "While und whereas können gegenüberstellen, was zwei Quellen beschreiben oder messen."
+      },
+      "ipa": {
+        "us": "/waɪl ænd wɛrˈæz kæn kənˈtræst wʌt tu ˈsɔrsɪz dɪˈskraɪb ɔr ˈmɛʒɚ/",
+        "uk": "/waɪl ænd weərˈæz kæn kənˈtrɑːst wɒt tuː ˈsɔːsɪz dɪˈskraɪb ɔː ˈmeʒə/"
+      }
+    }
   },
   {
     "id": "sentences_causal_boundaries",
     "area": "sentences",
     "level": "C2",
     "order": 17,
-    "title": "State a result and its causal limits",
-    "summary": "Use a paired construction to avoid overstating what follows from a finding.",
+    "title": "Findings and causal limits",
+    "summary": "Separate what the data show from what would require more evidence.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Use a paired construction to avoid overstating what follows from a finding."
+        "heading": "Observation and cause",
+        "text": "Attendance rose after the change, but the data do not establish that the change caused the rise. After gives the order of events. Caused makes a stronger claim.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Quan sát và nguyên nhân",
+            "es": "Observación y causa",
+            "fr": "Observation et cause",
+            "de": "Beobachtung und Ursache"
+          },
+          "ipa": {
+            "us": "/ˌɑbzɚˈveɪʃən ænd kɔz/",
+            "uk": "/ˌɒbzəˈveɪʃən ænd kɔːz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Số người tham dự tăng sau thay đổi, nhưng dữ liệu chưa chứng minh rằng thay đổi đó làm số người tham dự tăng. After cho biết thứ tự các sự kiện. Caused đưa ra một khẳng định mạnh hơn.",
+            "es": "La asistencia aumentó después del cambio, pero los datos no demuestran que el cambio causara el aumento. After indica el orden de los hechos. Caused expresa una afirmación más fuerte.",
+            "fr": "La fréquentation a augmenté après le changement, mais les données ne permettent pas d’établir que le changement a provoqué cette hausse. After indique l’ordre des événements. Caused exprime une affirmation plus forte.",
+            "de": "Nach der Änderung stieg die Teilnehmerzahl, doch die Daten belegen nicht, dass die Änderung den Anstieg verursacht hat. After gibt die Reihenfolge der Ereignisse an. Caused drückt eine stärkere Behauptung aus."
+          },
+          "ipa": {
+            "us": "/əˈtɛndəns roʊz ˈæftɚ ðə tʃeɪndʒ bʌt ðə ˈdeɪtə du nɑt ɪˈstæblɪʃ ðæt ðə tʃeɪndʒ kɔzd ðə raɪz. ˈæftɚ ɡɪvz ði ˈɔrdɚ əv ɪˈvɛnts. kɔzd meɪks ə ˈstrɔŋɡɚ kleɪm./",
+            "uk": "/əˈtendəns rəʊz ˈɑːftə ðə tʃeɪndʒ bʌt ðə ˈdeɪtə duː nɒt ɪˈstæblɪʃ ðæt ðə tʃeɪndʒ kɔːzd ðə raɪz. ˈɑːftə ɡɪvz ði ˈɔːdər əv ɪˈvents. kɔːzd meɪks ə ˈstrɒŋɡə kleɪm./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "The results show that attendance rose after the change, but they do not establish that the change caused the rise. Give the actual finding before naming the stronger claim that remains open."
+        "heading": "What remains open",
+        "text": "A second change took place in the same week. This gives another possible explanation. Does not establish leaves the original explanation open.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Điều còn bỏ ngỏ",
+            "es": "Lo que queda por aclarar",
+            "fr": "Ce qui reste à établir",
+            "de": "Was offenbleibt"
+          },
+          "ipa": {
+            "us": "/wʌt rɪˈmeɪnz ˈoʊpən/",
+            "uk": "/wɒt rɪˈmeɪnz ˈəʊpən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Một thay đổi khác diễn ra trong cùng tuần. Điều này đưa ra một cách giải thích khác có thể đúng. Does not establish vẫn để ngỏ khả năng cách giải thích ban đầu đúng.",
+            "es": "Esa misma semana se produjo otro cambio. Esto ofrece otra posible explicación. Does not establish deja abierta la posibilidad de que la explicación inicial sea correcta.",
+            "fr": "Un autre changement a eu lieu la même semaine. Cela fournit une autre explication possible. Does not establish laisse ouverte la possibilité que l’explication initiale soit juste.",
+            "de": "In derselben Woche gab es eine zweite Änderung. Das liefert eine weitere mögliche Erklärung. Does not establish lässt offen, ob die ursprüngliche Erklärung zutrifft."
+          },
+          "ipa": {
+            "us": "/ə ˈsɛkənd tʃeɪndʒ tʊk pleɪs ɪn ðə seɪm wik. ðɪs ɡɪvz əˈnʌðɚ ˈpɑsəbəl ˌɛkspləˈneɪʃən. dʌz nɑt ɪˈstæblɪʃ livz ði əˈrɪdʒənəl ˌɛkspləˈneɪʃən ˈoʊpən./",
+            "uk": "/ə ˈsekənd tʃeɪndʒ tʊk pleɪs ɪn ðə seɪm wiːk. ðɪs ɡɪvz əˈnʌðə ˈpɒsəbəl ˌekspləˈneɪʃən. dʌz nɒt ɪˈstæblɪʃ liːvz ði əˈrɪdʒɪnəl ˌekspləˈneɪʃən ˈəʊpən./"
+          }
+        }
       }
     ],
-    "prompt": "Rewrite The policy improved retention using the observation that more employees stayed after the change without a comparison group.",
-    "answer": "More employees stayed after the policy changed, but without a comparison group the figures do not establish that the policy improved retention."
+    "title_annotations": {
+      "translations": {
+        "vi": "Kết quả và giới hạn suy luận nhân quả",
+        "es": "Resultados y límites causales",
+        "fr": "Résultats et limites de l’inférence causale",
+        "de": "Befunde und Grenzen kausaler Schlüsse"
+      },
+      "ipa": {
+        "us": "/ˈfaɪndɪŋz ænd ˈkɔzəl ˈlɪməts/",
+        "uk": "/ˈfaɪndɪŋz ænd ˈkɔːzəl ˈlɪmɪts/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Tách điều dữ liệu cho thấy khỏi điều cần thêm bằng chứng.",
+        "es": "Distingue lo que muestran los datos de lo que exigiría más pruebas.",
+        "fr": "Distinguez ce que montrent les données de ce qui demanderait davantage de preuves.",
+        "de": "Trenne, was die Daten zeigen, von dem, was weitere Belege erfordern würde."
+      },
+      "ipa": {
+        "us": "/ˈsɛpəˌreɪt wʌt ðə ˈdeɪtə ʃoʊ frəm wʌt wʊd rɪˈkwaɪr mɔr ˈɛvədəns/",
+        "uk": "/ˈsepəreɪt wɒt ðə ˈdeɪtə ʃəʊ frəm wɒt wʊd rɪˈkwaɪə mɔː ˈevɪdəns/"
+      }
+    }
   },
   {
     "id": "sentences_dense_revision",
     "area": "sentences",
     "level": "C2",
     "order": 18,
-    "title": "Untangle a sentence with competing attachments",
-    "summary": "Place modifiers beside the phrase they modify and repeat an actor where ambiguity remains.",
+    "title": "Modifier attachment",
+    "summary": "A modifier can sometimes be read as describing more than one part of a sentence.",
     "sections": [
       {
-        "heading": "When to use it",
-        "text": "Place modifiers beside the phrase they modify and repeat an actor where ambiguity remains."
+        "heading": "Two readings",
+        "text": "I saw the guard with binoculars. With binoculars can describe how I saw the guard or what the guard was carrying.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Hai cách hiểu",
+            "es": "Dos interpretaciones",
+            "fr": "Deux interprétations",
+            "de": "Zwei Lesarten"
+          },
+          "ipa": {
+            "us": "/tu ˈridɪŋz/",
+            "uk": "/tuː ˈriːdɪŋz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi nhìn thấy người bảo vệ với chiếc ống nhòm. With binoculars có thể chỉ cách tôi nhìn thấy người bảo vệ hoặc vật mà người bảo vệ mang theo.",
+            "es": "Vi al guardia con unos prismáticos. With binoculars puede indicar cómo vi al guardia o qué llevaba el guardia.",
+            "fr": "J’ai vu le garde avec des jumelles. With binoculars peut indiquer comment j’ai vu le garde ou ce que le garde portait.",
+            "de": "Ich sah den Wachmann mit einem Fernglas. With binoculars kann angeben, wie ich den Wachmann sah oder was der Wachmann bei sich hatte."
+          },
+          "ipa": {
+            "us": "/aɪ sɔ ðə ɡɑrd wɪð bəˈnɑkjəlɚz. wɪð bəˈnɑkjəlɚz kæn dɪˈskraɪb haʊ aɪ sɔ ðə ɡɑrd ɔr wʌt ðə ɡɑrd wəz ˈkæriɪŋ./",
+            "uk": "/aɪ sɔː ðə ɡɑːd wɪð bɪˈnɒkjələz. wɪð bɪˈnɒkjələz kæn dɪˈskraɪb haʊ aɪ sɔː ðə ɡɑːd ɔː wɒt ðə ɡɑːd wəz ˈkæriɪŋ./"
+          }
+        }
       },
       {
-        "heading": "Forms in context",
-        "text": "The managers discussed the audit with staff who arrived late locates the lateness with staff. If the managers arrived late, say The managers arrived late, then discussed the audit with staff."
+        "heading": "Making the link explicit",
+        "text": "I used binoculars to see the guard. Here I use the binoculars. I saw the guard who was carrying binoculars. Here the relative clause identifies the guard as the person carrying them.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Làm rõ quan hệ bổ nghĩa",
+            "es": "Aclarar la relación",
+            "fr": "Clarifier le rattachement",
+            "de": "Den Bezug verdeutlichen"
+          },
+          "ipa": {
+            "us": "/ˈmeɪkɪŋ ðə lɪŋk ɪkˈsplɪsɪt/",
+            "uk": "/ˈmeɪkɪŋ ðə lɪŋk ɪkˈsplɪsɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi dùng ống nhòm để nhìn người bảo vệ. Trong câu này, tôi là người dùng ống nhòm. Tôi nhìn thấy người bảo vệ đang mang ống nhòm. Trong câu này, mệnh đề quan hệ xác định người bảo vệ là người mang ống nhòm.",
+            "es": "Usé unos prismáticos para ver al guardia. Aquí soy yo quien usa los prismáticos. Vi al guardia que llevaba unos prismáticos. Aquí la oración de relativo identifica al guardia como la persona que los llevaba.",
+            "fr": "J’ai utilisé des jumelles pour voir le garde. Ici, c’est moi qui utilise les jumelles. J’ai vu le garde qui portait des jumelles. Ici, la proposition relative indique que c’est le garde qui les portait.",
+            "de": "Ich benutzte ein Fernglas, um den Wachmann zu sehen. Hier benutze ich das Fernglas. Ich sah den Wachmann, der ein Fernglas bei sich hatte. Hier zeigt der Relativsatz, dass der Wachmann das Fernglas bei sich hatte."
+          },
+          "ipa": {
+            "us": "/aɪ juzd bəˈnɑkjəlɚz tə si ðə ɡɑrd. hɪr aɪ juz ðə bəˈnɑkjəlɚz. aɪ sɔ ðə ɡɑrd hu wəz ˈkæriɪŋ bəˈnɑkjəlɚz. hɪr ðə ˈrɛlətɪv klɔz aɪˈdɛntəfaɪz ðə ɡɑrd æz ðə ˈpɝsən ˈkæriɪŋ ðɛm./",
+            "uk": "/aɪ juːzd bɪˈnɒkjələz tə siː ðə ɡɑːd. hɪər aɪ juːz ðə bɪˈnɒkjələz. aɪ sɔː ðə ɡɑːd huː wəz ˈkæriɪŋ bɪˈnɒkjələz. hɪə ðə ˈrelətɪv klɔːz aɪˈdentɪfaɪz ðə ɡɑːd æz ðə ˈpɜːsən ˈkæriɪŋ ðem./"
+          }
+        }
       }
     ],
-    "prompt": "Rewrite We reviewed the contracts with the lawyers that were signed last week so it clearly modifies contracts.",
-    "answer": "With the lawyers, we reviewed the contracts that were signed last week."
+    "title_annotations": {
+      "translations": {
+        "vi": "Thành phần được bổ nghĩa",
+        "es": "Vinculación de los modificadores",
+        "fr": "Rattachement des modificateurs",
+        "de": "Bezug von Modifikatoren"
+      },
+      "ipa": {
+        "us": "/ˈmɑdəˌfaɪɚ əˈtætʃmənt/",
+        "uk": "/ˈmɒdɪfaɪər əˈtætʃmənt/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Đôi khi, một thành phần bổ nghĩa có thể được hiểu là mô tả nhiều phần khác nhau của câu.",
+        "es": "A veces, un modificador puede interpretarse como referido a más de una parte de la oración.",
+        "fr": "Un modificateur peut parfois se rapporter, selon l’interprétation, à plusieurs parties de la phrase.",
+        "de": "Ein Modifikator kann sich je nach Lesart auf verschiedene Teile eines Satzes beziehen."
+      },
+      "ipa": {
+        "us": "/ə ˈmɑdəˌfaɪɚ kæn ˈsʌmtaɪmz bi rɛd æz dɪˈskraɪbɪŋ mɔr ðæn wʌn pɑrt əv ə ˈsɛntəns/",
+        "uk": "/ə ˈmɒdɪfaɪə kæn ˈsʌmtaɪmz biː red æz dɪˈskraɪbɪŋ mɔː ðæn wʌn pɑːt əv ə ˈsentəns/"
+      }
+    }
   },
   {
     "id": "sentences_available_objects",
     "area": "sentences",
     "level": "A1",
     "order": 19,
-    "title": "Say what is available",
-    "summary": "Use there is and there are to introduce items.",
+    "title": "There is and there are",
+    "summary": "These patterns introduce what is present or available.",
     "sections": [
       {
-        "heading": "Pattern",
-        "text": "Use There is + a singular noun or an uncountable noun. Use There are + a plural noun. For questions, move is or are before there."
+        "heading": "Agreement and questions",
+        "text": "There is goes with a singular or uncountable noun. There are goes with a plural noun. In a question, is or are comes before there.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Sự hòa hợp và câu hỏi",
+            "es": "Concordancia y preguntas",
+            "fr": "Accord et questions",
+            "de": "Kongruenz und Fragen"
+          },
+          "ipa": {
+            "us": "/əˈɡrimənt ænd ˈkwɛstʃənz/",
+            "uk": "/əˈɡriːmənt ænd ˈkwestʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "There is đi với danh từ số ít hoặc danh từ không đếm được. There are đi với danh từ số nhiều. Trong câu hỏi, is hoặc are đứng trước there.",
+            "es": "There is se usa con un sustantivo singular o incontable. There are se usa con un sustantivo plural. En las preguntas, is o are va delante de there.",
+            "fr": "There is s’emploie avec un nom singulier ou indénombrable. There are s’emploie avec un nom pluriel. Dans une question, is ou are précède there.",
+            "de": "There is steht bei einem Substantiv im Singular oder einem nicht zählbaren Substantiv. There are steht bei einem Substantiv im Plural. In einer Frage steht is oder are vor there."
+          },
+          "ipa": {
+            "us": "/ðɛr ɪz ɡoʊz wɪð ə ˈsɪŋɡjəlɚ ɔr ʌnˈkaʊntəbəl naʊn. ðɛr ɑr ɡoʊz wɪð ə ˈplʊrəl naʊn. ɪn ə ˈkwɛstʃən ɪz ɔr ɑr kʌmz bɪˈfɔr ðɛr./",
+            "uk": "/ðeər ɪz ɡəʊz wɪð ə ˈsɪŋɡjələ ɔːr ʌnˈkaʊntəbəl naʊn. ðeər ɑː ɡəʊz wɪð ə ˈplʊərəl naʊn. ɪn ə ˈkwestʃən ɪz ɔːr ɑː kʌmz bɪˈfɔː ðeə./"
+          }
+        }
       },
       {
-        "heading": "Worked examples",
-        "text": "There is a kettle in the kitchen. There is some tea next to it. There are two cups on the shelf. Are there any spoons?"
+        "heading": "In the kitchen",
+        "text": "There is a kettle in the kitchen. There is some tea next to it. There are two cups on the shelf. Are there any spoons? No, there aren't.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trong bếp",
+            "es": "En la cocina",
+            "fr": "Dans la cuisine",
+            "de": "In der Küche"
+          },
+          "ipa": {
+            "us": "/ɪn ðə ˈkɪtʃən/",
+            "uk": "/ɪn ðə ˈkɪtʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trong bếp có một ấm đun nước. Cạnh ấm có một ít trà. Trên kệ có hai chiếc cốc. Có thìa không? Không, không có.",
+            "es": "Hay un hervidor en la cocina. Al lado hay un poco de té. Hay dos tazas en el estante. ¿Hay cucharas? No, no hay.",
+            "fr": "Il y a une bouilloire dans la cuisine. Il y a du thé à côté. Il y a deux tasses sur l’étagère. Est-ce qu’il y a des cuillères ? Non, il n’y en a pas.",
+            "de": "In der Küche steht ein Wasserkocher. Daneben steht etwas Tee. Auf dem Regal stehen zwei Tassen. Gibt es Löffel? Nein, es gibt keine."
+          },
+          "ipa": {
+            "us": "/ðɛr ɪz ə ˈkɛtəl ɪn ðə ˈkɪtʃən. ðɛr ɪz səm ti nɛkst tə ɪt. ðɛr ɑr tu kʌps ɑn ðə ʃɛlf. ɑr ðɛr ˈɛni spunz? noʊ ðɛr ɑrnt./",
+            "uk": "/ðeər ɪz ə ˈketəl ɪn ðə ˈkɪtʃən. ðeər ɪz səm tiː nekst tə ɪt. ðeər ɑː tuː kʌps ɒn ðə ʃelf. ɑː ðeər ˈeni spuːnz? nəʊ ðeər ɑːnt./"
+          }
+        }
       }
     ],
-    "prompt": "Ask whether the room has two chairs.",
-    "answer": "Are there two chairs in the room?"
+    "title_annotations": {
+      "translations": {
+        "vi": "Cấu trúc there is và there are",
+        "es": "Construcciones con there is y there are",
+        "fr": "Les constructions there is et there are",
+        "de": "Die Konstruktionen there is und there are"
+      },
+      "ipa": {
+        "us": "/ðɛr ɪz ænd ðɛr ɑr/",
+        "uk": "/ðeər ɪz ænd ðeər ɑː/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Các cấu trúc này cho biết có gì hoặc có sẵn thứ gì.",
+        "es": "Estas construcciones indican qué hay o qué está disponible.",
+        "fr": "Ces constructions indiquent ce qui se trouve quelque part ou ce qui est disponible.",
+        "de": "Diese Konstruktionen geben an, was vorhanden oder verfügbar ist."
+      },
+      "ipa": {
+        "us": "/ðiz ˈpætɚnz ˌɪntrəˈdus wʌt ɪz ˈprɛzənt ɔr əˈveɪləbəl/",
+        "uk": "/ðiːz ˈpætənz ˌɪntrəˈdjuːs wɒt ɪz ˈprezənt ɔːr əˈveɪləbəl/"
+      }
+    }
   },
   {
     "id": "sentences_alternative_suggestions",
     "area": "sentences",
     "level": "A2",
     "order": 20,
-    "title": "Offer options and make a suggestion",
-    "summary": "Use everyday patterns for proposing and comparing options.",
+    "title": "Suggestions and choices",
+    "summary": "These patterns help people discuss what to do next.",
     "sections": [
       {
-        "heading": "Pattern",
-        "text": "How about takes a noun or an -ing form. We could takes the plain verb. Would you rather takes a plain verb and can put two alternatives on either side of or."
+        "heading": "Making a suggestion",
+        "text": "How about taking the bus? How about takes a noun or an ing form. We could walk if the weather improves. Could takes the base form of the verb.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đưa ra gợi ý",
+            "es": "Hacer una sugerencia",
+            "fr": "Faire une suggestion",
+            "de": "Einen Vorschlag machen"
+          },
+          "ipa": {
+            "us": "/ˈmeɪkɪŋ ə səˈdʒɛstʃən/",
+            "uk": "/ˈmeɪkɪŋ ə səˈdʒestʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Hay là đi xe buýt nhé? Sau how about có thể dùng danh từ hoặc dạng đuôi ing. Chúng ta có thể đi bộ nếu thời tiết tốt lên. Sau could dùng động từ nguyên mẫu.",
+            "es": "¿Qué tal si tomamos el autobús? How about va seguido de un sustantivo o una forma en ing. Podríamos ir a pie si mejora el tiempo. Después de could se usa la forma base del verbo.",
+            "fr": "Et si on prenait le bus ? How about est suivi d’un nom ou d’une forme en ing. On pourrait marcher si le temps s’améliore. Could est suivi du verbe à la forme de base.",
+            "de": "Wie wäre es, wenn wir den Bus nehmen? Auf how about folgt ein Substantiv oder eine ing-Form. Wenn das Wetter besser wird, könnten wir zu Fuß gehen. Auf could folgt das Verb in der Grundform."
+          },
+          "ipa": {
+            "us": "/haʊ əˈbaʊt ˈteɪkɪŋ ðə bʌs? haʊ əˈbaʊt teɪks ə naʊn ɔr ən ɪŋ fɔrm. wi kʊd wɔk ɪf ðə ˈwɛðɚ ɪmˈpruvz. kʊd teɪks ðə beɪs fɔrm əv ðə vɝb./",
+            "uk": "/haʊ əˈbaʊt ˈteɪkɪŋ ðə bʌs? haʊ əˈbaʊt teɪks ə naʊn ɔːr ən ɪŋ fɔːm. wiː kʊd wɔːk ɪf ðə ˈweðər ɪmˈpruːvz. kʊd teɪks ðə beɪs fɔːm əv ðə vɜːb./"
+          }
+        }
       },
       {
-        "heading": "Worked examples",
-        "text": "How about taking the bus? We could walk if the weather improves. Would you rather leave now or wait ten minutes?"
+        "heading": "Asking about a preference",
+        "text": "Would you rather leave now or wait ten minutes? Both leave and wait are base forms. Or separates the two options.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Hỏi người nghe thích phương án nào",
+            "es": "Preguntar por una preferencia",
+            "fr": "Demander une préférence",
+            "de": "Nach einer Vorliebe fragen"
+          },
+          "ipa": {
+            "us": "/ˈæskɪŋ əˈbaʊt ə ˈprɛfərəns/",
+            "uk": "/ˈɑːskɪŋ əˈbaʊt ə ˈprefərəns/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Bạn muốn đi ngay hay đợi mười phút nữa? Cả leave và wait đều ở dạng nguyên mẫu. Or phân cách hai lựa chọn.",
+            "es": "¿Prefieres salir ahora o esperar diez minutos? Tanto leave como wait están en su forma base. Or separa las dos opciones.",
+            "fr": "Tu préfères partir maintenant ou attendre dix minutes ? Leave et wait sont tous deux à la forme de base. Or sépare les deux options.",
+            "de": "Möchtest du lieber jetzt gehen oder noch zehn Minuten warten? Leave und wait stehen beide in der Grundform. Or trennt die beiden Möglichkeiten."
+          },
+          "ipa": {
+            "us": "/wʊd ju ˈræðɚ liv naʊ ɔr weɪt tɛn ˈmɪnəts? boʊθ liv ænd weɪt ɑr beɪs fɔrmz. ɔr ˈsɛpəˌreɪts ðə tu ˈɑpʃənz./",
+            "uk": "/wʊd juː ˈrɑːðə liːv naʊ ɔː weɪt ten ˈmɪnɪts? bəʊθ liːv ænd weɪt ɑː beɪs fɔːmz. ɔː ˈsepəreɪts ðə tuː ˈɒpʃənz./"
+          }
+        }
       }
     ],
-    "prompt": "Suggest meeting on Saturday with How about, then offer Sunday as another option.",
-    "answer": "How about meeting on Saturday? We could meet on Sunday instead."
+    "title_annotations": {
+      "translations": {
+        "vi": "Đề xuất và lựa chọn",
+        "es": "Sugerencias y opciones",
+        "fr": "Suggestions et choix",
+        "de": "Vorschläge und Wahlmöglichkeiten"
+      },
+      "ipa": {
+        "us": "/səˈdʒɛstʃənz ænd ˈtʃɔɪsɪz/",
+        "uk": "/səˈdʒestʃənz ænd ˈtʃɔɪsɪz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Các mẫu câu này giúp mọi người bàn xem nên làm gì tiếp theo.",
+        "es": "Estas estructuras ayudan a decidir qué hacer a continuación.",
+        "fr": "Ces structures servent à discuter de la suite.",
+        "de": "Mit diesen Mustern lässt sich besprechen, was als Nächstes zu tun ist."
+      },
+      "ipa": {
+        "us": "/ðiz ˈpætɚnz hɛlp ˈpipəl dɪˈskʌs wʌt tə du nɛkst/",
+        "uk": "/ðiːz ˈpætənz help ˈpiːpəl dɪˈskʌs wɒt tə duː nekst/"
+      }
+    }
   },
   {
     "id": "sentences_report_requests",
     "area": "sentences",
     "level": "B1",
     "order": 21,
-    "title": "Report advice, instructions and requests",
-    "summary": "Choose sentence patterns that preserve who should act.",
+    "title": "Reporting requests and instructions",
+    "summary": "The reporting verb shows whether the speaker made a request, gave an instruction or offered advice.",
     "sections": [
       {
-        "heading": "Pattern",
-        "text": "Tell, ask and advise can take a person and a to-infinitive. Use not to before the verb for a negative instruction. Say usually introduces the reported words or a clause, as in She said that the door should stay closed."
+        "heading": "Verb patterns",
+        "text": "Ask, tell and advise can take an object followed by a to-infinitive. The object names the person expected to act. For a negative instruction, put not before to.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cấu trúc với động từ",
+            "es": "Construcciones verbales",
+            "fr": "Constructions verbales",
+            "de": "Verbkonstruktionen"
+          },
+          "ipa": {
+            "us": "/vɝb ˈpætɚnz/",
+            "uk": "/vɜːb ˈpætənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Ask, tell và advise có thể đi với tân ngữ rồi đến động từ nguyên mẫu có to. Tân ngữ chỉ người được yêu cầu, chỉ dẫn hoặc khuyên làm việc đó. Với chỉ dẫn phủ định, đặt not trước to.",
+            "es": "Ask, tell y advise pueden llevar un complemento directo seguido de un infinitivo con to. El complemento indica quién debe actuar. Para una instrucción negativa, se coloca not antes de to.",
+            "fr": "Ask, tell et advise peuvent être suivis d’un complément d’objet puis d’un infinitif avec to. Le complément désigne la personne censée agir. Pour une consigne négative, on place not avant to.",
+            "de": "Auf ask, tell und advise kann ein Objekt mit einem to-Infinitiv folgen. Das Objekt nennt die Person, die handeln soll. Bei einer negativen Anweisung steht not vor to."
+          },
+          "ipa": {
+            "us": "/æsk tɛl ænd ədˈvaɪz kæn teɪk ən ˈɑbdʒɪkt ˈfɑloʊd baɪ ə tu ɪnˈfɪnətɪv. ði ˈɑbdʒɪkt neɪmz ðə ˈpɝsən ɪkˈspɛktɪd tə ækt. fər ə ˈnɛɡətɪv ɪnˈstrʌkʃən pʊt nɑt bɪˈfɔr tu./",
+            "uk": "/ɑːsk tel ænd ədˈvaɪz kæn teɪk ən ˈɒbdʒɪkt ˈfɒləʊd baɪ ə tuː ɪnˈfɪnətɪv. ði ˈɒbdʒɪkt neɪmz ðə ˈpɜːsən ɪkˈspektɪd tə ækt. fər ə ˈneɡətɪv ɪnˈstrʌkʃən pʊt nɒt bɪˈfɔː tuː./"
+          }
+        }
       },
       {
-        "heading": "Worked examples",
-        "text": "â€˜Please bring your ID,â€™ the clerk said. â†’ The clerk asked us to bring our ID.\nâ€˜Donâ€™t open that door,â€™ the guard said. â†’ The guard told us not to open that door."
+        "heading": "Examples in context",
+        "text": "The clerk asked us to bring our identification. The guard told us not to open the door. The guide advised us to arrive early.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ trong ngữ cảnh",
+            "es": "Ejemplos en contexto",
+            "fr": "Exemples en contexte",
+            "de": "Beispiele im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪɡˈzæmpəlz ɪn ˈkɑntɛkst/",
+            "uk": "/ɪɡˈzɑːmpəlz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nhân viên đề nghị chúng tôi mang giấy tờ tùy thân. Bảo vệ dặn chúng tôi không mở cửa. Hướng dẫn viên khuyên chúng tôi đến sớm.",
+            "es": "El empleado nos pidió que lleváramos un documento de identidad. El guardia nos dijo que no abriéramos la puerta. El guía nos aconsejó llegar temprano.",
+            "fr": "L’employé nous a demandé d’apporter une pièce d’identité. Le gardien nous a dit de ne pas ouvrir la porte. Le guide nous a conseillé d’arriver tôt.",
+            "de": "Der Mitarbeiter bat uns, einen Ausweis mitzubringen. Der Wachmann wies uns an, die Tür nicht zu öffnen. Der Reiseleiter riet uns, früh anzukommen."
+          },
+          "ipa": {
+            "us": "/ðə klɝk æskt ʌs tə brɪŋ aʊr aɪˌdɛntəfəˈkeɪʃən. ðə ɡɑrd toʊld ʌs nɑt tə ˈoʊpən ðə dɔr. ðə ɡaɪd ədˈvaɪzd ʌs tə əˈraɪv ˈɝli./",
+            "uk": "/ðə klɑːk ɑːskt ʌs tə brɪŋ aʊər aɪˌdentɪfɪˈkeɪʃən. ðə ɡɑːd təʊld ʌs nɒt tə ˈəʊpən ðə dɔː. ðə ɡaɪd ədˈvaɪzd ʌs tə əˈraɪv ˈɜːli./"
+          }
+        }
       }
     ],
-    "prompt": "Report the trainer's advice to two new colleagues: â€˜You should save a backup before editing.â€™",
-    "answer": "The trainer advised the two new colleagues to save a backup before editing."
+    "title_annotations": {
+      "translations": {
+        "vi": "Tường thuật lời yêu cầu và chỉ dẫn",
+        "es": "Referir peticiones e instrucciones",
+        "fr": "Rapporter des demandes et des consignes",
+        "de": "Bitten und Anweisungen wiedergeben"
+      },
+      "ipa": {
+        "us": "/rɪˈpɔrtɪŋ rɪˈkwɛsts ænd ɪnˈstrʌkʃənz/",
+        "uk": "/rɪˈpɔːtɪŋ rɪˈkwests ænd ɪnˈstrʌkʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Động từ tường thuật cho biết người nói đã đưa ra yêu cầu, chỉ dẫn hay lời khuyên.",
+        "es": "El verbo introductor indica si la persona hizo una petición, dio una instrucción u ofreció un consejo.",
+        "fr": "Le verbe introducteur indique si la personne a formulé une demande, donné une consigne ou offert un conseil.",
+        "de": "Das einleitende Verb zeigt, ob jemand eine Bitte, eine Anweisung oder einen Rat ausgesprochen hat."
+      },
+      "ipa": {
+        "us": "/ðə rɪˈpɔrtɪŋ vɝb ʃoʊz ˈwɛðɚ ðə ˈspikɚ meɪd ə rɪˈkwɛst ɡeɪv ən ɪnˈstrʌkʃən ɔr ˈɔfɚd ədˈvaɪs/",
+        "uk": "/ðə rɪˈpɔːtɪŋ vɜːb ʃəʊz ˈweðə ðə ˈspiːkə meɪd ə rɪˈkwest ɡeɪv ən ɪnˈstrʌkʃən ɔːr ˈɒfəd ədˈvaɪs/"
+      }
+    }
   },
   {
     "id": "sentences_hedged_complaints",
     "area": "sentences",
     "level": "B2",
     "order": 22,
-    "title": "Raise a concern and request a remedy",
-    "summary": "Separate an observation, its impact and the requested action.",
+    "title": "Raising a concern",
+    "summary": "A clear complaint states the facts, explains the concern and asks for a specific action.",
     "sections": [
       {
-        "heading": "Pattern",
-        "text": "Start with a verifiable event. Use This means that â€¦ to give its impact, or Iâ€™m concerned that â€¦ to flag a possible impact. Use Would it be possible to â€¦? to request a specific action when appropriate."
+        "heading": "Facts and uncertainty",
+        "text": "This means that introduces a known consequence. I’m concerned that introduces a possible problem. May can signal that the cause is still uncertain.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Sự việc và điều chưa chắc chắn",
+            "es": "Hechos e incertidumbre",
+            "fr": "Faits et incertitude",
+            "de": "Fakten und Unsicherheit"
+          },
+          "ipa": {
+            "us": "/fækts ænd ʌnˈsɝtənti/",
+            "uk": "/fækts ænd ʌnˈsɜːtənti/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "This means that dẫn vào một hệ quả đã biết. I’m concerned that nêu một vấn đề có thể xảy ra. May có thể cho biết nguyên nhân vẫn chưa chắc chắn.",
+            "es": "This means that introduce una consecuencia conocida. I’m concerned that plantea un posible problema. May puede indicar que la causa aún es incierta.",
+            "fr": "This means that introduit une conséquence connue. I’m concerned that signale un problème possible. May peut indiquer que la cause reste incertaine.",
+            "de": "This means that leitet eine bekannte Folge ein. I’m concerned that weist auf ein mögliches Problem hin. May kann zeigen, dass die Ursache noch unklar ist."
+          },
+          "ipa": {
+            "us": "/ðɪs minz ðæt ˌɪntrəˈdusɪz ə noʊn ˈkɑnsəkwɛns. aɪm kənˈsɝnd ðæt ˌɪntrəˈdusɪz ə ˈpɑsəbəl ˈprɑbləm. meɪ kæn ˈsɪɡnəl ðæt ðə kɔz ɪz stɪl ʌnˈsɝtən./",
+            "uk": "/ðɪs miːnz ðæt ˌɪntrəˈdjuːsɪz ə nəʊn ˈkɒnsɪkwəns. aɪm kənˈsɜːnd ðæt ˌɪntrəˈdjuːsɪz ə ˈpɒsəbəl ˈprɒbləm. meɪ kæn ˈsɪɡnəl ðæt ðə kɔːz ɪz stɪl ʌnˈsɜːtən./"
+          }
+        }
       },
       {
-        "heading": "Worked examples",
-        "text": "The invoice includes two charges for delivery. Iâ€™m concerned that the second charge may be a duplicate. Would it be possible to check the order and send a corrected invoice if necessary?"
+        "heading": "Requesting a correction",
+        "text": "The invoice includes two delivery charges. I’m concerned that the second charge may be a duplicate. Would it be possible to check the order and send a corrected invoice if necessary?",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đề nghị sửa sai",
+            "es": "Pedir una corrección",
+            "fr": "Demander une correction",
+            "de": "Um eine Korrektur bitten"
+          },
+          "ipa": {
+            "us": "/rɪˈkwɛstɪŋ ə kəˈrɛkʃən/",
+            "uk": "/rɪˈkwestɪŋ ə kəˈrekʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Hóa đơn có hai khoản phí giao hàng. Tôi lo rằng khoản thứ hai có thể bị tính trùng. Anh chị có thể kiểm tra đơn hàng và gửi lại hóa đơn đã sửa nếu cần được không?",
+            "es": "La factura incluye dos cargos de envío. Me preocupa que el segundo esté duplicado. ¿Podrían revisar el pedido y enviar una factura corregida si es necesario?",
+            "fr": "La facture comporte deux frais de livraison. Je crains que le second ait été facturé en double. Serait-il possible de vérifier la commande et d’envoyer une facture corrigée si nécessaire ?",
+            "de": "Auf der Rechnung stehen zwei Liefergebühren. Ich vermute, dass die zweite Gebühr doppelt berechnet wurde. Könnten Sie die Bestellung prüfen und mir bei Bedarf eine korrigierte Rechnung schicken?"
+          },
+          "ipa": {
+            "us": "/ði ˈɪnvɔɪs ɪnˈkludz tu dɪˈlɪvəri ˈtʃɑrdʒɪz. aɪm kənˈsɝnd ðæt ðə ˈsɛkənd tʃɑrdʒ meɪ bi ə ˈdupləkət. wʊd ɪt bi ˈpɑsəbəl tə tʃɛk ði ˈɔrdɚ ænd sɛnd ə kəˈrɛktɪd ˈɪnvɔɪs ɪf ˈnɛsəˌsɛri?/",
+            "uk": "/ði ˈɪnvɔɪs ɪnˈkluːdz tuː dɪˈlɪvəri ˈtʃɑːdʒɪz. aɪm kənˈsɜːnd ðæt ðə ˈsekənd tʃɑːdʒ meɪ biː ə ˈdjuːplɪkət. wʊd ɪt biː ˈpɒsəbəl tə tʃek ði ˈɔːdər ænd send ə kəˈrektɪd ˈɪnvɔɪs ɪf ˈnesəsəri?/"
+          }
+        }
       }
     ],
-    "prompt": "Write a short message about a booking confirmation that lists the wrong date. Request a correction.",
-    "answer": "The confirmation lists 12 May, but I booked for 21 May. Iâ€™m concerned that the room may be held for the wrong night. Could you check the booking and send an updated confirmation?"
+    "title_annotations": {
+      "translations": {
+        "vi": "Nêu vấn đề cần xem xét",
+        "es": "Plantear una inquietud",
+        "fr": "Signaler un problème",
+        "de": "Ein Anliegen vorbringen"
+      },
+      "ipa": {
+        "us": "/ˈreɪzɪŋ ə kənˈsɝn/",
+        "uk": "/ˈreɪzɪŋ ə kənˈsɜːn/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Một lời khiếu nại rõ ràng nêu sự việc, giải thích điều đáng lo và đề nghị một hành động cụ thể.",
+        "es": "Una reclamación clara expone los hechos, explica la inquietud y solicita una medida concreta.",
+        "fr": "Une réclamation claire expose les faits, explique la préoccupation et demande une action précise.",
+        "de": "Eine klare Beschwerde schildert die Fakten, erklärt das Anliegen und bittet um eine konkrete Maßnahme."
+      },
+      "ipa": {
+        "us": "/ə klɪr kəmˈpleɪnt steɪts ðə fækts ɪkˈspleɪnz ðə kənˈsɝn ænd æsks fər ə spəˈsɪfɪk ˈækʃən/",
+        "uk": "/ə klɪə kəmˈpleɪnt steɪts ðə fækts ɪkˈspleɪnz ðə kənˈsɜːn ænd ɑːsks fər ə spəˈsɪfɪk ˈækʃən/"
+      }
+    }
   },
   {
     "id": "sentences_emphatic_inversion",
     "area": "sentences",
     "level": "C1",
     "order": 23,
-    "title": "Emphasise a condition with inversion",
-    "summary": "Front a restrictive expression where emphasis suits the register.",
+    "title": "Inversion after only",
+    "summary": "A restrictive phrase at the start can emphasise a condition or a time.",
     "sections": [
       {
-        "heading": "Pattern",
-        "text": "After fronted only when, reverse the subject and auxiliary in the main clause. Keep normal order inside the when-clause. If the main clause has no auxiliary, use do, does or did and the plain form of the main verb."
+        "heading": "Word order",
+        "text": "After initial only when or only after, put the auxiliary before the subject of the main clause. Keep normal word order inside the time clause. Add do, does or did if the main clause needs an auxiliary.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trật tự từ",
+            "es": "Orden de las palabras",
+            "fr": "Ordre des mots",
+            "de": "Wortstellung"
+          },
+          "ipa": {
+            "us": "/wɝd ˈɔrdɚ/",
+            "uk": "/wɜːd ˈɔːdə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Khi only when hoặc only after đứng đầu câu, đặt trợ động từ trước chủ ngữ của mệnh đề chính. Giữ trật tự từ bình thường trong mệnh đề chỉ thời gian. Thêm do, does hoặc did nếu mệnh đề chính cần trợ động từ.",
+            "es": "Si only when u only after van al comienzo, coloca el auxiliar antes del sujeto de la oración principal. Mantén el orden habitual en la subordinada temporal. Añade do, does o did si la oración principal necesita un auxiliar.",
+            "fr": "Lorsque only when ou only after figure en tête de phrase, placez l’auxiliaire avant le sujet de la principale. Gardez l’ordre habituel dans la subordonnée temporelle. Ajoutez do, does ou did si la principale a besoin d’un auxiliaire.",
+            "de": "Steht only when oder only after am Satzanfang, steht das Hilfsverb vor dem Subjekt des Hauptsatzes. Im Temporalsatz bleibt die normale Wortstellung erhalten. Falls im Hauptsatz ein Hilfsverb nötig ist, fügt man do, does oder did hinzu."
+          },
+          "ipa": {
+            "us": "/ˈæftɚ ɪˈnɪʃəl ˈoʊnli wɛn ɔr ˈoʊnli ˈæftɚ pʊt ði ɔɡˈzɪljəri bɪˈfɔr ðə ˈsʌbdʒɪkt əv ðə meɪn klɔz. kip ˈnɔrməl wɝd ˈɔrdɚ ɪnˈsaɪd ðə taɪm klɔz. æd du dʌz ɔr dɪd ɪf ðə meɪn klɔz nidz ən ɔɡˈzɪljəri./",
+            "uk": "/ˈɑːftər ɪˈnɪʃəl ˈəʊnli wen ɔːr ˈəʊnli ˈɑːftə pʊt ði ɔːɡˈzɪliəri bɪˈfɔː ðə ˈsʌbdʒɪkt əv ðə meɪn klɔːz. kiːp ˈnɔːməl wɜːd ˈɔːdər ɪnˈsaɪd ðə taɪm klɔːz. æd duː dʌz ɔː dɪd ɪf ðə meɪn klɔːz niːdz ən ɔːɡˈzɪliəri./"
+          }
+        }
       },
       {
-        "heading": "Worked examples",
-        "text": "The team released the figures only after the audit ended. â†’ Only after the audit ended did the team release the figures.\nWe will redraw the boundary only when the new measurements are available. â†’ Only when the new measurements are available will we redraw the boundary."
+        "heading": "Examples with did and will",
+        "text": "Only after the audit ended did the team release the figures. Did carries the past tense, so release stays in the base form. Only when the results are ready will we publish them. Will moves before we.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ với did và will",
+            "es": "Ejemplos con did y will",
+            "fr": "Exemples avec did et will",
+            "de": "Beispiele mit did und will"
+          },
+          "ipa": {
+            "us": "/ɪɡˈzæmpəlz wɪð dɪd ænd wɪl/",
+            "uk": "/ɪɡˈzɑːmpəlz wɪð dɪd ænd wɪl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chỉ sau khi cuộc kiểm toán kết thúc, nhóm mới công bố số liệu. Did mang dấu hiệu quá khứ nên release giữ dạng nguyên mẫu. Chỉ khi có kết quả, chúng tôi mới công bố. Will chuyển lên trước we.",
+            "es": "Solo después de terminar la auditoría, el equipo publicó las cifras. Did marca el pasado, por lo que release conserva la forma base. Solo cuando estén listos los resultados los publicaremos. Will se coloca delante de we.",
+            "fr": "Ce n’est qu’après la fin de l’audit que l’équipe a publié les chiffres. Did marque le passé, donc release reste à la forme de base. Nous ne publierons les résultats que lorsqu’ils seront prêts. Will passe devant we.",
+            "de": "Erst nach Abschluss der Prüfung veröffentlichte das Team die Zahlen. Did markiert die Vergangenheit, deshalb bleibt release in der Grundform. Erst wenn die Ergebnisse vorliegen, werden wir sie veröffentlichen. Will rückt vor we."
+          },
+          "ipa": {
+            "us": "/ˈoʊnli ˈæftɚ ði ˈɔdɪt ˈɛndɪd dɪd ðə tim rɪˈlis ðə ˈfɪɡjɚz. dɪd ˈkæriz ðə pæst tɛns soʊ rɪˈlis steɪz ɪn ðə beɪs fɔrm. ˈoʊnli wɛn ðə rɪˈzʌlts ɑr ˈrɛdi wɪl wi ˈpʌblɪʃ ðɛm. wɪl muvz bɪˈfɔr wi./",
+            "uk": "/ˈəʊnli ˈɑːftər ði ˈɔːdɪt ˈendɪd dɪd ðə tiːm rɪˈliːs ðə ˈfɪɡəz. dɪd ˈkæriz ðə pɑːst tens səʊ rɪˈliːs steɪz ɪn ðə beɪs fɔːm. ˈəʊnli wen ðə rɪˈzʌlts ɑː ˈredi wɪl wiː ˈpʌblɪʃ ðem. wɪl muːvz bɪˈfɔː wiː./"
+          }
+        }
       }
     ],
-    "prompt": "Rewrite starting with Only after: The registrar approved the change only after both parties signed.",
-    "answer": "Only after both parties signed did the registrar approve the change."
+    "title_annotations": {
+      "translations": {
+        "vi": "Đảo ngữ sau cụm từ có only",
+        "es": "Inversión tras expresiones con only",
+        "fr": "Inversion après une expression avec only",
+        "de": "Inversion nach Ausdrücken mit only"
+      },
+      "ipa": {
+        "us": "/ɪnˈvɝʒən ˈæftɚ ˈoʊnli/",
+        "uk": "/ɪnˈvɜːʃən ˈɑːftər ˈəʊnli/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Cụm từ giới hạn ở đầu câu có thể nhấn mạnh một điều kiện hoặc thời điểm.",
+        "es": "Una expresión restrictiva al comienzo puede destacar una condición o un momento.",
+        "fr": "Une expression restrictive en tête de phrase peut mettre en relief une condition ou un moment.",
+        "de": "Ein einschränkender Ausdruck am Satzanfang kann eine Bedingung oder einen Zeitpunkt hervorheben."
+      },
+      "ipa": {
+        "us": "/ə rɪˈstrɪktɪv freɪz æt ðə stɑrt kæn ˈɛmfəˌsaɪz ə kənˈdɪʃən ɔr ə taɪm/",
+        "uk": "/ə rɪˈstrɪktɪv freɪz æt ðə stɑːt kæn ˈemfəsaɪz ə kənˈdɪʃən ɔːr ə taɪm/"
+      }
+    }
   },
   {
     "id": "sentences_attribution_scope",
     "area": "sentences",
     "level": "C2",
     "order": 24,
-    "title": "Make the source and scope of a claim explicit",
-    "summary": "Distinguish reported findings, author interpretation and present inference.",
+    "title": "Attributing claims",
+    "summary": "Clear attribution shows who reported a finding and who interpreted it.",
     "sections": [
       {
-        "heading": "Pattern",
-        "text": "An attribution at the start of a sentence normally frames the proposition that follows. If the next proposition belongs to you or another source, mark the shift or start a new sentence. Use may account for to express a plausible mechanism while preserving uncertainty."
+        "heading": "Scope and source changes",
+        "text": "According to the team can appear to cover both claims in a sentence. A new sentence with a named source makes a change of attribution explicit.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Phạm vi quy chiếu và chuyển nguồn",
+            "es": "Alcance y cambios de fuente",
+            "fr": "Portée de l’attribution et changements de source",
+            "de": "Geltungsbereich und Quellenwechsel"
+          },
+          "ipa": {
+            "us": "/skoʊp ænd sɔrs ˈtʃeɪndʒɪz/",
+            "uk": "/skəʊp ænd sɔːs ˈtʃeɪndʒɪz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "According to the team có thể được hiểu là áp dụng cho cả hai nhận định trong một câu. Bắt đầu câu mới và nêu tên nguồn giúp làm rõ sự chuyển nguồn.",
+            "es": "According to the team puede parecer aplicable a ambas afirmaciones de una oración. Una oración nueva que identifique la fuente hace explícito el cambio de atribución.",
+            "fr": "According to the team peut sembler s’appliquer aux deux affirmations d’une phrase. Une nouvelle phrase qui nomme la source rend explicite le changement d’attribution.",
+            "de": "According to the team kann so verstanden werden, dass es sich auf beide Aussagen eines Satzes bezieht. Ein neuer Satz mit ausdrücklicher Quellenangabe macht den Wechsel deutlich."
+          },
+          "ipa": {
+            "us": "/əˈkɔrdɪŋ tə ðə tim kæn əˈpɪr tə ˈkʌvɚ boʊθ kleɪmz ɪn ə ˈsɛntəns. ə nu ˈsɛntəns wɪð ə neɪmd sɔrs meɪks ə tʃeɪndʒ əv ˌætrəˈbjuʃən ɪkˈsplɪsɪt./",
+            "uk": "/əˈkɔːdɪŋ tə ðə tiːm kæn əˈpɪə tə ˈkʌvə bəʊθ kleɪmz ɪn ə ˈsentəns. ə njuː ˈsentəns wɪð ə neɪmd sɔːs meɪks ə tʃeɪndʒ əv ˌætrɪˈbjuːʃən ɪkˈsplɪsɪt./"
+          }
+        }
       },
       {
-        "heading": "Worked examples",
-        "text": "Unclear: According to the team, use declined and rising costs explain the decline.\nClear: The team reported that use declined. An independent review suggested that rising costs may account for part of the decline."
+        "heading": "Findings and explanations",
+        "text": "The team reported that usage declined. An independent review suggested that rising costs may account for part of the decline. May marks uncertainty, and part limits the claim.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Kết quả và cách giải thích",
+            "es": "Resultados y explicaciones",
+            "fr": "Résultats et explications",
+            "de": "Befunde und Erklärungen"
+          },
+          "ipa": {
+            "us": "/ˈfaɪndɪŋz ænd ˌɛkspləˈneɪʃənz/",
+            "uk": "/ˈfaɪndɪŋz ænd ˌekspləˈneɪʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nhóm báo cáo rằng mức sử dụng đã giảm. Một đánh giá độc lập cho rằng chi phí tăng có thể giải thích một phần mức suy giảm. May thể hiện sự chưa chắc chắn, còn part giới hạn phạm vi nhận định.",
+            "es": "El equipo informó de que el uso disminuyó. Una evaluación independiente sugirió que el aumento de los costes podría explicar parte de la caída. May indica incertidumbre y part limita el alcance de la afirmación.",
+            "fr": "L’équipe a signalé une baisse de l’utilisation. Une évaluation indépendante a suggéré que la hausse des coûts pourrait expliquer une partie de cette baisse. May marque l’incertitude et part limite la portée de l’affirmation.",
+            "de": "Das Team berichtete, dass die Nutzung zurückging. Eine unabhängige Überprüfung kam zu dem Schluss, dass steigende Kosten einen Teil des Rückgangs erklären könnten. May zeigt Unsicherheit an, und part begrenzt die Aussage."
+          },
+          "ipa": {
+            "us": "/ðə tim rɪˈpɔrtɪd ðæt ˈjusɪdʒ dɪˈklaɪnd. ən ˌɪndɪˈpɛndənt rɪˈvju səˈdʒɛstɪd ðæt ˈraɪzɪŋ kɔsts meɪ əˈkaʊnt fər pɑrt əv ðə dɪˈklaɪn. meɪ mɑrks ʌnˈsɝtənti ænd pɑrt ˈlɪməts ðə kleɪm./",
+            "uk": "/ðə tiːm rɪˈpɔːtɪd ðæt ˈjuːsɪdʒ dɪˈklaɪnd. ən ˌɪndɪˈpendənt rɪˈvjuː səˈdʒestɪd ðæt ˈraɪzɪŋ kɒsts meɪ əˈkaʊnt fə pɑːt əv ðə dɪˈklaɪn. meɪ mɑːks ʌnˈsɜːtənti ænd pɑːt ˈlɪmɪts ðə kleɪm./"
+          }
+        }
       }
     ],
-    "prompt": "A city report documents fewer bus journeys. A separate survey suggests longer waiting times may be one reason. Write two sentences without implying that causation was proved.",
-    "answer": "The city report documents a decline in bus journeys. A separate survey suggests that longer waiting times may have contributed to it."
+    "title_annotations": {
+      "translations": {
+        "vi": "Ghi nguồn nhận định",
+        "es": "Atribución de afirmaciones",
+        "fr": "Attribution des affirmations",
+        "de": "Aussagen einer Quelle zuordnen"
+      },
+      "ipa": {
+        "us": "/əˈtrɪbjətɪŋ kleɪmz/",
+        "uk": "/əˈtrɪbjʊtɪŋ kleɪmz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Ghi nguồn rõ ràng cho biết ai công bố kết quả và ai diễn giải kết quả đó.",
+        "es": "Una atribución clara indica quién comunicó el resultado y quién lo interpretó.",
+        "fr": "Une attribution claire indique qui a communiqué un résultat et qui l’a interprété.",
+        "de": "Eine klare Quellenangabe zeigt, wer einen Befund gemeldet und wer ihn interpretiert hat."
+      },
+      "ipa": {
+        "us": "/klɪr ˌætrəˈbjuʃən ʃoʊz hu rɪˈpɔrtɪd ə ˈfaɪndɪŋ ænd hu ɪnˈtɝprətɪd ɪt/",
+        "uk": "/klɪə ˌætrɪˈbjuːʃən ʃəʊz huː rɪˈpɔːtɪd ə ˈfaɪndɪŋ ænd huː ɪnˈtɜːprɪtɪd ɪt/"
+      }
+    }
   }
 ]

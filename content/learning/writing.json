@@ -4,60 +4,270 @@
     "area": "writing",
     "level": "A1",
     "order": 1,
-    "title": "Write a short practical message",
-    "summary": "Include the event, time and next action.",
+    "title": "Short practical messages",
+    "summary": "Give the reader enough context to act.",
     "sections": [
       {
-        "heading": "Key idea",
-        "text": "Name the event first. Use a simple time expression and one request."
+        "heading": "Context and request",
+        "text": "At the front door gives the location. Can you let me in asks for one action. Add a time if the reader needs to know when to act.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Bối cảnh và lời nhờ",
+            "es": "Contexto y petición",
+            "fr": "Contexte et demande",
+            "de": "Kontext und Bitte"
+          },
+          "ipa": {
+            "us": "/ˈkɑntɛkst ænd rɪˈkwɛst/",
+            "uk": "/ˈkɒntekst ænd rɪˈkwest/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "At the front door cho biết vị trí. Can you let me in là lời nhờ mở cửa cho vào. Thêm mốc thời gian nếu người đọc cần biết khi nào phải làm việc đó.",
+            "es": "At the front door indica el lugar. Can you let me in pide una acción concreta. Añade una hora si el lector necesita saber cuándo actuar.",
+            "fr": "At the front door indique le lieu. Can you let me in demande une action précise. Ajoutez une heure si le destinataire doit savoir quand agir.",
+            "de": "At the front door nennt den Ort. Can you let me in bittet um eine konkrete Handlung. Ergänze eine Uhrzeit, wenn die lesende Person wissen muss, wann sie handeln soll."
+          },
+          "ipa": {
+            "us": "/æt ðə frʌnt dɔr ɡɪvz ðə loʊˈkeɪʃən. kæn ju lɛt mi ɪn æsks fər wʌn ˈækʃən. æd ə taɪm ɪf ðə ˈridɚ nidz tə noʊ wɛn tə ækt./",
+            "uk": "/æt ðə frʌnt dɔː ɡɪvz ðə ləʊˈkeɪʃən. kæn juː let miː ɪn ɑːsks fə wʌn ˈækʃən. æd ə taɪm ɪf ðə ˈriːdə niːdz tə nəʊ wen tə ækt./"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Hi Sam, I’m at the front door. Can you let me in? Thanks!"
+        "heading": "A message from the front door",
+        "text": "Hi Sam, I'm at the front door. Can you let me in? Thanks!",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Tin nhắn khi đến trước cửa",
+            "es": "Un mensaje desde la entrada",
+            "fr": "Un message envoyé depuis l’entrée",
+            "de": "Eine Nachricht von der Haustür"
+          },
+          "ipa": {
+            "us": "/ə ˈmɛsɪdʒ frəm ðə frʌnt dɔr/",
+            "uk": "/ə ˈmesɪdʒ frəm ðə frʌnt dɔː/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Sam ơi, mình đang ở trước cửa. Bạn mở cửa cho mình vào được không? Cảm ơn nhé!",
+            "es": "Hola, Sam. Estoy en la puerta principal. ¿Me abres? ¡Gracias!",
+            "fr": "Salut Sam, je suis devant la porte d’entrée. Tu peux m’ouvrir ? Merci !",
+            "de": "Hi Sam, ich stehe vor der Haustür. Kannst du mich reinlassen? Danke!"
+          },
+          "ipa": {
+            "us": "/haɪ sæm aɪm æt ðə frʌnt dɔr. kæn ju lɛt mi ɪn? θæŋks!/",
+            "uk": "/haɪ sæm aɪm æt ðə frʌnt dɔː. kæn juː let miː ɪn? θæŋks!/"
+          }
+        }
       }
     ],
-    "prompt": "Tell a friend you will be ten minutes late and say where to meet.",
-    "answer": "Hi Sam, I’m ten minutes late. Please meet me by the front door."
+    "title_annotations": {
+      "translations": {
+        "vi": "Tin nhắn ngắn trong đời thường",
+        "es": "Mensajes prácticos breves",
+        "fr": "Messages pratiques courts",
+        "de": "Kurze Alltagsnachrichten"
+      },
+      "ipa": {
+        "us": "/ʃɔrt ˈpræktɪkəl ˈmɛsɪdʒɪz/",
+        "uk": "/ʃɔːt ˈpræktɪkəl ˈmesɪdʒɪz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Cung cấp đủ thông tin để người đọc biết cần làm gì.",
+        "es": "Da al lector el contexto necesario para actuar.",
+        "fr": "Donnez au destinataire assez de contexte pour agir.",
+        "de": "Gib der lesenden Person genug Kontext, damit sie handeln kann."
+      },
+      "ipa": {
+        "us": "/ɡɪv ðə ˈridɚ ɪˈnʌf ˈkɑntɛkst tə ækt/",
+        "uk": "/ɡɪv ðə ˈriːdər ɪˈnʌf ˈkɒntekst tə ækt/"
+      }
+    }
   },
   {
     "id": "writing_email",
     "area": "writing",
     "level": "A2",
     "order": 2,
-    "title": "Write a clear request email",
-    "summary": "Give the recipient a clear action and deadline.",
+    "title": "Request emails",
+    "summary": "A clear request names what you need and when you need it.",
     "sections": [
       {
-        "heading": "Structure",
-        "text": "Open with your reason for writing. Make one specific request. Give any deadline or useful detail. Close politely."
+        "heading": "Request, deadline and reason",
+        "text": "Could you send me makes a polite request. By Friday sets the deadline. A short reason tells the reader why the timing matters.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đề nghị, hạn chót và lý do",
+            "es": "Petición, plazo y motivo",
+            "fr": "Demande, échéance et raison",
+            "de": "Bitte, Frist und Grund"
+          },
+          "ipa": {
+            "us": "/rɪˈkwɛst ˈdɛdˌlaɪn ænd ˈrizən/",
+            "uk": "/rɪˈkwest ˈdedlaɪn ænd ˈriːzən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Could you send me mở đầu lời đề nghị lịch sự. By Friday đặt hạn chót vào thứ Sáu. Một lời giải thích ngắn giúp người đọc hiểu vì sao cần đúng hạn.",
+            "es": "Could you send me formula una petición cortés. By Friday fija el viernes como fecha límite. Un motivo breve aclara por qué importa el plazo.",
+            "fr": "Could you send me formule une demande polie. By Friday fixe l’échéance à vendredi. Une courte explication indique pourquoi le délai compte.",
+            "de": "Could you send me formuliert eine höfliche Bitte. By Friday setzt Freitag als Frist. Eine kurze Begründung erklärt, warum der Termin wichtig ist."
+          },
+          "ipa": {
+            "us": "/kʊd ju sɛnd mi meɪks ə pəˈlaɪt rɪˈkwɛst. baɪ ˈfraɪdeɪ sɛts ðə ˈdɛdˌlaɪn. ə ʃɔrt ˈrizən tɛlz ðə ˈridɚ waɪ ðə ˈtaɪmɪŋ ˈmætɚz./",
+            "uk": "/kʊd juː send miː meɪks ə pəˈlaɪt rɪˈkwest. baɪ ˈfraɪdeɪ sets ðə ˈdedlaɪn. ə ʃɔːt ˈriːzən telz ðə ˈriːdə waɪ ðə ˈtaɪmɪŋ ˈmætəz./"
+          }
+        }
       },
       {
-        "heading": "Model",
-        "text": "Hi Sam, could you send me the updated timetable by Friday? I need it to confirm the room bookings. Thanks, Emma"
+        "heading": "Requesting an updated timetable",
+        "text": "Hi Sam,\nCould you send me the updated timetable by Friday? I need it to confirm the room bookings.\nThanks,\nEmma",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Xin lịch đã cập nhật",
+            "es": "Pedir un horario actualizado",
+            "fr": "Demander un planning à jour",
+            "de": "Um einen aktualisierten Zeitplan bitten"
+          },
+          "ipa": {
+            "us": "/rɪˈkwɛstɪŋ ən ʌpˈdeɪtɪd ˈtaɪmˌteɪbəl/",
+            "uk": "/rɪˈkwestɪŋ ən ʌpˈdeɪtɪd ˈtaɪmteɪbəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chào Sam,\nBạn gửi giúp mình lịch đã cập nhật chậm nhất vào thứ Sáu được không? Mình cần lịch để xác nhận việc đặt phòng.\nCảm ơn bạn,\nEmma",
+            "es": "Hola, Sam:\n¿Podrías enviarme el horario actualizado para el viernes? Lo necesito para confirmar las reservas de las salas.\nGracias,\nEmma",
+            "fr": "Bonjour Sam,\nPourrais-tu m’envoyer le planning à jour d’ici vendredi ? J’en ai besoin pour confirmer les réservations de salles.\nMerci,\nEmma",
+            "de": "Hallo Sam,\nkönntest du mir bis Freitag den aktualisierten Zeitplan schicken? Ich brauche ihn, um die Raumreservierungen zu bestätigen.\nDanke,\nEmma"
+          },
+          "ipa": {
+            "us": "/haɪ sæm,\nkʊd ju sɛnd mi ði ʌpˈdeɪtɪd ˈtaɪmˌteɪbəl baɪ ˈfraɪdeɪ? aɪ nid ɪt tə kənˈfɝm ðə rum ˈbʊkɪŋz.\nθæŋks,\nˈɛmə/",
+            "uk": "/haɪ sæm,\nkʊd juː send miː ði ʌpˈdeɪtɪd ˈtaɪmteɪbəl baɪ ˈfraɪdeɪ? aɪ niːd ɪt tə kənˈfɜːm ðə ruːm ˈbʊkɪŋz.\nθæŋks,\nˈemə/"
+          }
+        }
       }
     ],
-    "prompt": "Write a short email asking for the meeting notes by Tuesday.",
-    "answer": "Hi Alex, could you send me the meeting notes by Tuesday? I need them to prepare the project update. Thanks, Jordan."
+    "title_annotations": {
+      "translations": {
+        "vi": "Email đề nghị",
+        "es": "Correos de solicitud",
+        "fr": "Courriels de demande",
+        "de": "E-Mails mit einer Bitte"
+      },
+      "ipa": {
+        "us": "/rɪˈkwɛst ˈiˌmeɪlz/",
+        "uk": "/rɪˈkwest ˈiːmeɪlz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Một lời đề nghị rõ ràng nêu bạn cần gì và cần vào lúc nào.",
+        "es": "Una petición clara indica qué necesitas y para cuándo.",
+        "fr": "Une demande claire précise ce dont vous avez besoin et pour quand.",
+        "de": "Eine klare Bitte nennt, was du brauchst und bis wann."
+      },
+      "ipa": {
+        "us": "/ə klɪr rɪˈkwɛst neɪmz wʌt ju nid ænd wɛn ju nid ɪt/",
+        "uk": "/ə klɪə rɪˈkwest neɪmz wɒt juː niːd ænd wen juː niːd ɪt/"
+      }
+    }
   },
   {
     "id": "writing_complaint",
     "area": "writing",
     "level": "B1",
     "order": 3,
-    "title": "Write a constructive complaint",
-    "summary": "Separate the problem, its effect and the remedy.",
+    "title": "Writing a complaint",
+    "summary": "State the problem, explain its effect and ask for a remedy.",
     "sections": [
       {
-        "heading": "Key idea",
-        "text": "State the facts, including a date or reference. Explain the effect without attacking the recipient. Ask for a specific remedy."
+        "heading": "Details that help the recipient",
+        "text": "An order number helps the recipient find the record. A date explains when the problem occurred. A specific request tells them how they can resolve it.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Chi tiết giúp người nhận xử lý",
+            "es": "Datos útiles para el destinatario",
+            "fr": "Détails utiles au destinataire",
+            "de": "Hilfreiche Angaben für den Empfänger"
+          },
+          "ipa": {
+            "us": "/dɪˈteɪlz ðæt hɛlp ðə rɪˈsɪpiənt/",
+            "uk": "/ˈdiːteɪlz ðæt help ðə rɪˈsɪpiənt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mã đơn hàng giúp người nhận tra cứu đơn. Ngày tháng cho biết sự cố xảy ra khi nào. Một yêu cầu cụ thể giúp họ biết cách khắc phục.",
+            "es": "El número de pedido ayuda al destinatario a localizar el registro. Una fecha indica cuándo ocurrió el problema. Una petición concreta le dice cómo resolverlo.",
+            "fr": "Le numéro de commande aide le destinataire à retrouver le dossier. Une date précise quand le problème est survenu. Une demande concrète indique comment le résoudre.",
+            "de": "Eine Bestellnummer hilft, den Vorgang zu finden. Ein Datum zeigt, wann das Problem auftrat. Eine konkrete Bitte macht deutlich, wie es behoben werden kann."
+          },
+          "ipa": {
+            "us": "/ən ˈɔrdɚ ˈnʌmbɚ hɛlps ðə rɪˈsɪpiənt faɪnd ðə ˈrɛkɚd. ə deɪt ɪkˈspleɪnz wɛn ðə ˈprɑbləm əˈkɝd. ə spəˈsɪfɪk rɪˈkwɛst tɛlz ðɛm haʊ ðeɪ kæn rɪˈzɑlv ɪt./",
+            "uk": "/ən ˈɔːdə ˈnʌmbə helps ðə rɪˈsɪpiənt faɪnd ðə ˈrekɔːd. ə deɪt ɪkˈspleɪnz wen ðə ˈprɒbləm əˈkɜːd. ə spəˈsɪfɪk rɪˈkwest telz ðem haʊ ðeɪ kæn rɪˈzɒlv ɪt./"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "I received order 184 on Tuesday, but two parts were missing. I cannot assemble the shelf. Could you send the missing parts this week?"
+        "heading": "Requesting missing parts",
+        "text": "I received order 184 on Tuesday, but two parts were missing. I cannot assemble the shelf without them. Could you send the missing parts this week?",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Yêu cầu gửi linh kiện còn thiếu",
+            "es": "Solicitar las piezas que faltan",
+            "fr": "Demander les pièces manquantes",
+            "de": "Fehlende Teile anfordern"
+          },
+          "ipa": {
+            "us": "/rɪˈkwɛstɪŋ ˈmɪsɪŋ pɑrts/",
+            "uk": "/rɪˈkwestɪŋ ˈmɪsɪŋ pɑːts/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi nhận được đơn hàng 184 vào thứ Ba, nhưng còn thiếu hai linh kiện. Tôi không thể lắp kệ nếu thiếu chúng. Anh chị có thể gửi những linh kiện còn thiếu trong tuần này được không?",
+            "es": "Recibí el pedido 184 el martes, pero faltaban dos piezas. Sin ellas no puedo montar la estantería. ¿Podrían enviarme las piezas que faltan esta semana?",
+            "fr": "J’ai reçu la commande 184 mardi, mais il manquait deux pièces. Je ne peux pas monter l’étagère sans elles. Pourriez-vous m’envoyer les pièces manquantes cette semaine ?",
+            "de": "Ich habe die Bestellung 184 am Dienstag erhalten, aber zwei Teile fehlten. Ohne sie kann ich das Regal nicht aufbauen. Könnten Sie mir die fehlenden Teile noch diese Woche schicken?"
+          },
+          "ipa": {
+            "us": "/aɪ rɪˈsivd ˈɔrdɚ wʌn eɪt fɔr ɑn ˈtuzdeɪ bʌt tu pɑrts wɚ ˈmɪsɪŋ. aɪ ˈkænɑt əˈsɛmbəl ðə ʃɛlf wɪˈðaʊt ðɛm. kʊd ju sɛnd ðə ˈmɪsɪŋ pɑrts ðɪs wik?/",
+            "uk": "/aɪ rɪˈsiːvd ˈɔːdə wʌn eɪt fɔːr ɒn ˈtjuːzdeɪ bʌt tuː pɑːts wə ˈmɪsɪŋ. aɪ ˈkænɒt əˈsembəl ðə ʃelf wɪˈðaʊt ðem. kʊd juː send ðə ˈmɪsɪŋ pɑːts ðɪs wiːk?/"
+          }
+        }
       }
     ],
-    "prompt": "Describe a damaged delivery and request a replacement.",
-    "answer": "My parcel arrived on Monday with a cracked lid. Could you send a replacement lid or confirm how I can exchange the item?"
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết thư khiếu nại",
+        "es": "Redactar una reclamación",
+        "fr": "Rédiger une réclamation",
+        "de": "Eine Beschwerde schreiben"
+      },
+      "ipa": {
+        "us": "/ˈraɪtɪŋ ə kəmˈpleɪnt/",
+        "uk": "/ˈraɪtɪŋ ə kəmˈpleɪnt/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nêu vấn đề, giải thích ảnh hưởng và đề nghị cách khắc phục.",
+        "es": "Expón el problema, explica sus consecuencias y pide una solución.",
+        "fr": "Exposez le problème, expliquez ses conséquences et demandez une solution.",
+        "de": "Beschreibe das Problem und seine Folgen und bitte um Abhilfe."
+      },
+      "ipa": {
+        "us": "/steɪt ðə ˈprɑbləm ɪkˈspleɪn ɪts ɪˈfɛkt ænd æsk fər ə ˈrɛmədi/",
+        "uk": "/steɪt ðə ˈprɒbləm ɪkˈspleɪn ɪts ɪˈfekt ænd ɑːsk fər ə ˈremədi/"
+      }
+    }
   },
   {
     "id": "writing_argument_paragraph",
@@ -69,15 +279,85 @@
     "sections": [
       {
         "heading": "Structure",
-        "text": "State the claim clearly. Give evidence and explain how it supports the claim. Add a limitation if the evidence is narrow."
+        "text": "State the claim clearly. Give evidence and explain how it supports the claim. Add a limitation if the evidence is narrow. Distinguish what you observed from what you infer.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cấu trúc",
+            "es": "Estructura",
+            "fr": "Structure",
+            "de": "Aufbau"
+          },
+          "ipa": {
+            "us": "/ˈstɹʌktʃɚ/",
+            "uk": "/ˈstrʌktʃə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nêu rõ luận điểm. Đưa bằng chứng và giải thích nó củng cố luận điểm ra sao. Chỉ rõ giới hạn nếu bằng chứng có phạm vi hẹp. Tách điều quan sát được khỏi điều suy ra.",
+            "es": "Expón la tesis con claridad. Aporta pruebas y explica cómo respaldan la tesis. Señala una limitación si las pruebas tienen un alcance reducido. Distingue lo observado de lo que deduces.",
+            "fr": "Énoncez clairement la thèse. Apportez des preuves et expliquez en quoi elles l’appuient. Signalez une limite si leur portée est restreinte. Distinguez vos observations de vos déductions.",
+            "de": "Formuliere die These klar. Führe Belege an und erkläre, wie sie die These stützen. Benenne eine Einschränkung, wenn die Belege nur begrenzt aussagekräftig sind. Unterscheide Beobachtungen von Schlussfolgerungen."
+          },
+          "ipa": {
+            "us": "/steɪt ðə kleɪm ˈklɪɹli. ɡɪv ˈɛvədəns ænd ɪkˈspleɪn haʊ ɪt səˈpɔɹts ðə kleɪm. æd ə ˌlɪməˈteɪʃən ɪf ði ˈɛvədəns ɪz ˈnæɹoʊ. dɪˈstɪŋɡwɪʃ wʌt ju əbˈzɝvd fɹəm wʌt ju ɪnˈfɝ/",
+            "uk": "/steɪt ðə kleɪm ˈklɪəli. ɡɪv ˈevɪdəns ænd ɪkˈspleɪn haʊ ɪt səˈpɔːts ðə kleɪm. æd ə ˌlɪmɪˈteɪʃən ɪf ði ˈevɪdəns ɪz ˈnærəʊ. dɪˈstɪŋɡwɪʃ wɒt juː əbˈzɜːvd frəm wɒt juː ɪnˈfɜː/"
+          }
+        }
       },
       {
         "heading": "Model",
-        "text": "A quiet study room can make group work easier to organise. In our trial, teams finished planning sooner when they booked a quiet room. The improvement may reflect fewer interruptions, although the trial involved only two classes."
+        "text": "A quiet study room can make group work easier to organise. In our trial, teams finished planning sooner when they booked a quiet room. The improvement may reflect fewer interruptions, although the trial involved only two classes.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn văn tham khảo",
+            "es": "Texto de referencia",
+            "fr": "Paragraphe de référence",
+            "de": "Beispielabsatz"
+          },
+          "ipa": {
+            "us": "/ˈmɑdəl/",
+            "uk": "/ˈmɒdəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Một phòng học yên tĩnh có thể giúp việc tổ chức làm việc nhóm dễ dàng hơn. Trong đợt thử nghiệm, các nhóm lên kế hoạch nhanh hơn khi đặt phòng yên tĩnh. Có thể họ làm việc nhanh hơn nhờ ít bị gián đoạn, dù thử nghiệm chỉ có hai lớp tham gia.",
+            "es": "Una sala de estudio tranquila puede facilitar la organización del trabajo en grupo. En nuestra prueba, los equipos terminaron antes de planificar cuando reservaron una sala tranquila. Es posible que la mejora se deba a que hubo menos interrupciones, aunque solo participaron dos clases.",
+            "fr": "Une salle d’étude calme peut faciliter l’organisation du travail en groupe. Lors de notre essai, les équipes ont terminé leur planification plus tôt lorsqu’elles avaient réservé une salle calme. Cette amélioration peut s’expliquer par des interruptions moins fréquentes, même si l’essai n’a concerné que deux classes.",
+            "de": "Ein ruhiger Lernraum kann die Organisation von Gruppenarbeit erleichtern. In unserem Versuch waren die Teams früher mit der Planung fertig, wenn sie einen ruhigen Raum gebucht hatten. Das könnte an weniger Unterbrechungen liegen, allerdings nahmen nur zwei Klassen am Versuch teil."
+          },
+          "ipa": {
+            "us": "/ə ˈkwaɪət ˈstʌdi ɹum kæn meɪk ɡɹup wɝk ˈiziɚ tə ˈɔɹɡənaɪz. ɪn aʊɚ ˈtɹaɪəl, timz ˈfɪnɪʃt ˈplænɪŋ ˈsunɚ wɛn ðeɪ bʊkt ə ˈkwaɪət ɹum. ði ɪmˈpɹuvmənt meɪ ɹɪˈflɛkt ˈfjuɚ ˌɪntəˈɹʌpʃənz, ɔlˈðoʊ ðə ˈtɹaɪəl ɪnˈvɑlvd ˈoʊnli tu ˈklæsɪz/",
+            "uk": "/ə ˈkwaɪət ˈstʌdi ruːm kən meɪk ɡruːp wɜːk ˈiːziə tə ˈɔːɡənaɪz. ɪn aʊə ˈtraɪəl, tiːmz ˈfɪnɪʃt ˈplænɪŋ ˈsuːnə wen ðeɪ bʊkt ə ˈkwaɪət ruːm. ði ɪmˈpruːvmənt meɪ rɪˈflekt ˈfjuːər ˌɪntəˈrʌpʃənz, ɔːlˈðəʊ ðə ˈtraɪəl ɪnˈvɒlvd ˈəʊnli tuː ˈklɑːsɪz/"
+          }
+        }
       }
     ],
-    "prompt": "Draft a paragraph arguing for a later library closing time. Avoid inventing statistics.",
-    "answer": "Later opening could support students with daytime jobs. A two-week pilot would allow the library to measure evening attendance and check whether demand justifies additional staffing."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết đoạn văn lập luận có căn cứ",
+        "es": "Redactar un párrafo argumentativo fundamentado",
+        "fr": "Rédiger un paragraphe argumentatif étayé",
+        "de": "Einen fundierten argumentativen Absatz schreiben"
+      },
+      "ipa": {
+        "us": "/bɪld ə səˈpɔɹtɪd ˈɑɹɡjəmənt ˈpæɹəˌɡɹæf/",
+        "uk": "/bɪld ə səˈpɔːtɪd ˈɑːɡjəmənt ˈpærəɡrɑːf/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nêu luận điểm, đưa bằng chứng, giải thích và chỉ rõ giới hạn.",
+        "es": "Formula una tesis, aporta pruebas, interprétalas y matiza la conclusión.",
+        "fr": "Formulez une thèse, apportez des preuves, interprétez-les et nuancez votre conclusion.",
+        "de": "Formuliere eine These, führe Belege an, deute sie und schränke die Schlussfolgerung ein."
+      },
+      "ipa": {
+        "us": "/juz ə kleɪm, ˈɛvədəns, ɪnˌtɝpɹəˈteɪʃən ænd ˌkwɑləfəˈkeɪʃən/",
+        "uk": "/juːz ə kleɪm, ˈevɪdəns, ɪnˌtɜːprɪˈteɪʃən ænd ˌkwɒlɪfɪˈkeɪʃən/"
+      }
+    }
   },
   {
     "id": "writing_synthesis",
@@ -88,16 +368,86 @@
     "summary": "Organise the paragraph around points of agreement and difference.",
     "sections": [
       {
-        "heading": "Key idea",
-        "text": "Use one sentence to identify the common question. Report each source in comparable terms. End by explaining what the overlap or gap means."
+        "heading": "Comparing evidence",
+        "text": "Use one sentence to identify the common question. Report each source in comparable terms. Distinguish a difference in findings from a difference in what the studies measure. Explain what the overlap or gap means.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đối chiếu bằng chứng",
+            "es": "Comparación de pruebas",
+            "fr": "Comparaison des éléments de preuve",
+            "de": "Belege vergleichen"
+          },
+          "ipa": {
+            "us": "/kəmˈpɛɹɪŋ ˈɛvədəns/",
+            "uk": "/kəmˈpeərɪŋ ˈevɪdəns/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng một câu để nêu câu hỏi chung. Trình bày hai nguồn theo cùng tiêu chí để dễ đối chiếu. Phân biệt kết quả khác nhau với việc hai nghiên cứu đo những yếu tố khác nhau. Giải thích ý nghĩa của điểm tương đồng hoặc khoảng trống.",
+            "es": "Dedica una frase a plantear la pregunta común. Presenta ambas fuentes con criterios comparables. Distingue las diferencias en los resultados de las diferencias en lo que mide cada estudio. Explica qué significa la coincidencia o el vacío.",
+            "fr": "Formulez la question commune en une phrase. Présentez les deux sources selon des critères comparables. Distinguez une divergence de résultats d’une différence dans ce que mesurent les études. Expliquez la portée du recoupement ou de la lacune.",
+            "de": "Benenne die gemeinsame Frage in einem Satz. Stelle beide Quellen anhand vergleichbarer Kriterien dar. Unterscheide abweichende Ergebnisse von Unterschieden bei den Messgrößen. Erkläre, was die Überschneidung oder die Lücke bedeutet."
+          },
+          "ipa": {
+            "us": "/juz wʌn ˈsɛntəns tə aɪˈdɛntəˌfaɪ ðə ˈkɑmən ˈkwɛstʃən. ɹɪˈpɔɹt itʃ sɔɹs ɪn ˈkɑmpəɹəbəl tɝmz. dɪˈstɪŋɡwɪʃ ə ˈdɪfəɹəns ɪn ˈfaɪndɪŋz fɹəm ə ˈdɪfəɹəns ɪn wʌt ðə ˈstʌdiz ˈmɛʒɚ. ɪkˈspleɪn wʌt ði ˈoʊvɚˌlæp ɔɹ ɡæp minz/",
+            "uk": "/juːz wʌn ˈsentəns tə aɪˈdentɪfaɪ ðə ˈkɒmən ˈkwestʃən. rɪˈpɔːt iːtʃ sɔːs ɪn ˈkɒmpərəbəl tɜːmz. dɪˈstɪŋɡwɪʃ ə ˈdɪfərəns ɪn ˈfaɪndɪŋz frəm ə ˈdɪfərəns ɪn wɒt ðə ˈstʌdiz ˈmeʒə. ɪkˈspleɪn wɒt ði ˈəʊvəlæp ɔː ɡæp miːnz/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Both studies examine work interruptions. The first measures time lost, while the second measures perceived stress. Taken together, they suggest that interruptions can affect both efficiency and wellbeing."
+        "heading": "Model synthesis",
+        "text": "Both studies examine work interruptions. The first measures time lost, while the second measures perceived stress. Taken together, they suggest that interruptions can affect both efficiency and wellbeing.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn tổng hợp tham khảo",
+            "es": "Síntesis de referencia",
+            "fr": "Exemple de synthèse",
+            "de": "Beispiel einer Synthese"
+          },
+          "ipa": {
+            "us": "/ˈmɑdəl ˈsɪnθəsəs/",
+            "uk": "/ˈmɒdəl ˈsɪnθəsɪs/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Cả hai nghiên cứu đều xem xét sự gián đoạn trong công việc. Nghiên cứu thứ nhất đo thời gian bị mất, còn nghiên cứu thứ hai đo mức căng thẳng do người tham gia tự đánh giá. Xét chung, hai nghiên cứu gợi ý rằng sự gián đoạn có thể ảnh hưởng đến cả hiệu suất và trạng thái tinh thần.",
+            "es": "Ambos estudios examinan las interrupciones en el trabajo. El primero mide el tiempo perdido y el segundo, el estrés percibido. En conjunto, sugieren que las interrupciones pueden afectar tanto a la eficiencia como al bienestar.",
+            "fr": "Les deux études portent sur les interruptions au travail. La première mesure le temps perdu, tandis que la seconde mesure le stress perçu. Ensemble, elles suggèrent que les interruptions peuvent nuire à la fois à l’efficacité et au bien-être.",
+            "de": "Beide Studien untersuchen Unterbrechungen bei der Arbeit. Die erste misst den Zeitverlust, die zweite den wahrgenommenen Stress. Zusammengenommen deuten sie darauf hin, dass Unterbrechungen sowohl die Effizienz als auch das Wohlbefinden beeinflussen können."
+          },
+          "ipa": {
+            "us": "/boʊθ ˈstʌdiz ɪɡˈzæmɪn wɝk ˌɪntəˈɹʌpʃənz. ðə fɝst ˈmɛʒɚz taɪm lɔst, waɪl ðə ˈsɛkənd ˈmɛʒɚz pɚˈsivd stɹɛs. ˈteɪkən təˈɡɛðɚ, ðeɪ səˈdʒɛst ðæt ˌɪntəˈɹʌpʃənz kæn əˈfɛkt boʊθ ɪˈfɪʃənsi ænd ˈwɛlˌbiɪŋ/",
+            "uk": "/bəʊθ ˈstʌdiz ɪɡˈzæmɪn wɜːk ˌɪntəˈrʌpʃənz. ðə fɜːst ˈmeʒəz taɪm lɒst, waɪl ðə ˈsekənd ˈmeʒəz pəˈsiːvd stres. ˈteɪkən təˈɡeðə, ðeɪ səˈdʒest ðæt ˌɪntəˈrʌpʃənz kən əˈfekt bəʊθ ɪˈfɪʃənsi ænd ˈwelbiːɪŋ/"
+          }
+        }
       }
     ],
-    "prompt": "Synthesize one source on exam scores and another on attendance.",
-    "answer": "Both sources evaluate the new timetable. One reports stable exam scores, while the other reports better attendance. The timetable may improve participation without an immediate change in scores."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết đoạn tổng hợp hai nguồn",
+        "es": "Redactar una síntesis de dos fuentes",
+        "fr": "Rédiger une synthèse de deux sources",
+        "de": "Eine Synthese aus zwei Quellen schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ˈsɪnθəsəs əv tu ˈsɔɹsəz/",
+        "uk": "/raɪt ə ˈsɪnθəsɪs əv tuː ˈsɔːsɪz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Tổ chức đoạn văn theo những điểm tương đồng và khác biệt.",
+        "es": "Organiza el párrafo en torno a las coincidencias y diferencias.",
+        "fr": "Structurez le paragraphe autour des convergences et des divergences.",
+        "de": "Gliedere den Absatz nach Gemeinsamkeiten und Unterschieden."
+      },
+      "ipa": {
+        "us": "/ˈɔɹɡənaɪz ðə ˈpæɹəˌɡɹæf əˈɹaʊnd pɔɪnts əv əˈɡɹimənt ænd ˈdɪfəɹəns/",
+        "uk": "/ˈɔːɡənaɪz ðə ˈpærəɡrɑːf əˈraʊnd pɔɪnts əv əˈɡriːmənt ænd ˈdɪfərəns/"
+      }
+    }
   },
   {
     "id": "writing_executive_summary",
@@ -108,16 +458,86 @@
     "summary": "Make the recommendation actionable while preserving material uncertainty.",
     "sections": [
       {
-        "heading": "Key idea",
-        "text": "Open with the decision and rationale. Summarise material evidence and name the strongest constraint. State the next step, the owner and the review point where available."
+        "heading": "Decision and review criteria",
+        "text": "Open with the decision and rationale. Summarise material evidence and name the strongest constraint. State the next step, who owns it and when to review it. Explain what finding would change the decision.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Quyết định và tiêu chí đánh giá",
+            "es": "Decisión y criterios de revisión",
+            "fr": "Décision et critères de réexamen",
+            "de": "Entscheidung und Überprüfungskriterien"
+          },
+          "ipa": {
+            "us": "/dɪˈsɪʒən ænd ɹɪˈvju kɹaɪˈtɪɹiə/",
+            "uk": "/dɪˈsɪʒən ænd rɪˈvjuː kraɪˈtɪəriə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mở đầu bằng quyết định và lý do. Tóm tắt bằng chứng có ảnh hưởng đến quyết định và nêu giới hạn lớn nhất. Xác định bước tiếp theo, người phụ trách và thời điểm đánh giá. Giải thích kết quả nào sẽ khiến bạn thay đổi quyết định.",
+            "es": "Empieza por la decisión y su justificación. Resume las pruebas relevantes y señala la principal limitación. Indica el siguiente paso, quién se encarga y cuándo se revisará. Explica qué hallazgo cambiaría la decisión.",
+            "fr": "Commencez par la décision et sa justification. Résumez les éléments déterminants et nommez la contrainte principale. Précisez la prochaine étape, qui en est responsable et quand elle sera évaluée. Expliquez quel constat ferait changer la décision.",
+            "de": "Beginne mit der Entscheidung und ihrer Begründung. Fasse die entscheidungsrelevanten Belege zusammen und benenne die wichtigste Einschränkung. Nenne den nächsten Schritt, die zuständige Person und den Prüftermin. Erkläre, welches Ergebnis die Entscheidung ändern würde."
+          },
+          "ipa": {
+            "us": "/ˈoʊpən wɪð ðə dɪˈsɪʒən ænd ˌɹæʃəˈnæl. ˈsʌməˌɹaɪz məˈtɪɹiəl ˈɛvədəns ænd neɪm ðə ˈstɹɔŋɡəst kənˈstɹeɪnt. steɪt ðə nɛkst stɛp, hu oʊnz ɪt ænd wɛn tə ɹɪˈvju ɪt. ɪkˈspleɪn wʌt ˈfaɪndɪŋ wʊd tʃeɪndʒ ðə dɪˈsɪʒən/",
+            "uk": "/ˈəʊpən wɪð ðə dɪˈsɪʒən ænd ˌræʃəˈnɑːl. ˈsʌməraɪz məˈtɪəriəl ˈevɪdəns ænd neɪm ðə ˈstrɒŋɡɪst kənˈstreɪnt. steɪt ðə nekst step, huː əʊnz ɪt ænd wen tə rɪˈvjuː ɪt. ɪkˈspleɪn wɒt ˈfaɪndɪŋ wʊd tʃeɪndʒ ðə dɪˈsɪʒən/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Approve the two-site pilot for one month. Demand is credible, but training capacity is limited. Operations should review adoption and incident data before considering wider rollout."
+        "heading": "Model summary",
+        "text": "Approve the two-site pilot for one month. Demand is credible, but training capacity is limited. Operations should review adoption and incident data before considering wider rollout. If incidents exceed the agreed limit, extend the pilot before adding sites.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Bản tóm tắt tham khảo",
+            "es": "Resumen de referencia",
+            "fr": "Exemple de synthèse",
+            "de": "Beispielzusammenfassung"
+          },
+          "ipa": {
+            "us": "/ˈmɑdəl ˈsʌməɹi/",
+            "uk": "/ˈmɒdəl ˈsʌməri/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Phê duyệt thử nghiệm tại hai địa điểm trong một tháng. Có cơ sở để tin rằng nhu cầu có thật, nhưng khả năng đào tạo còn hạn chế. Bộ phận vận hành nên xem xét mức độ sử dụng và dữ liệu sự cố trước khi cân nhắc triển khai rộng hơn. Nếu số sự cố vượt ngưỡng đã thống nhất, hãy kéo dài thử nghiệm trước khi mở thêm địa điểm.",
+            "es": "Aprueben el piloto de un mes en dos centros. Hay indicios sólidos de demanda, pero la capacidad de formación es limitada. El equipo de operaciones debe revisar los datos de uso y de incidentes antes de valorar un despliegue más amplio. Si los incidentes superan el límite acordado, prolonguen el piloto antes de incorporar otros centros.",
+            "fr": "Approuvez le projet pilote d’un mois sur deux sites. La demande paraît bien établie, mais les capacités de formation sont limitées. L’équipe opérationnelle devrait examiner les données d’utilisation et les incidents avant d’envisager un déploiement plus large. Si les incidents dépassent le seuil convenu, prolongez le pilote avant d’ajouter des sites.",
+            "de": "Genehmigen Sie den einmonatigen Pilotversuch an zwei Standorten. Es gibt glaubhafte Hinweise auf Nachfrage, doch die Schulungskapazität ist begrenzt. Das Betriebsteam sollte Nutzungs- und Vorfalldaten auswerten, bevor eine breitere Einführung erwogen wird. Überschreitet die Zahl der Vorfälle den vereinbarten Grenzwert, verlängern Sie den Pilotversuch, bevor weitere Standorte hinzukommen."
+          },
+          "ipa": {
+            "us": "/əˈpɹuv ðə ˈtuˌsaɪt ˈpaɪlət fɔɹ wʌn mʌnθ. dɪˈmænd ɪz ˈkɹɛdəbəl, bʌt ˈtɹeɪnɪŋ kəˈpæsəti ɪz ˈlɪmətɪd. ˌɑpəˈɹeɪʃənz ʃʊd ɹɪˈvju əˈdɑpʃən ænd ˈɪnsədənt ˈdeɪtə bɪˈfɔɹ kənˈsɪdəɹɪŋ ˈwaɪdɚ ˈɹoʊlˌaʊt. ɪf ˈɪnsədənts ɪkˈsid ði əˈɡɹid ˈlɪmət, ɪkˈstɛnd ðə ˈpaɪlət bɪˈfɔɹ ˈædɪŋ saɪts/",
+            "uk": "/əˈpruːv ðə ˈtuːsaɪt ˈpaɪlət fə wʌn mʌnθ. dɪˈmɑːnd ɪz ˈkredəbəl, bət ˈtreɪnɪŋ kəˈpæsəti ɪz ˈlɪmɪtɪd. ˌɒpəˈreɪʃənz ʃʊd rɪˈvjuː əˈdɒpʃən ænd ˈɪnsɪdənt ˈdeɪtə bɪˈfɔː kənˈsɪdərɪŋ ˈwaɪdə ˈrəʊlaʊt. ɪf ˈɪnsɪdənts ɪkˈsiːd ði əˈɡriːd ˈlɪmɪt, ɪkˈstend ðə ˈpaɪlət bɪˈfɔːr ˈædɪŋ saɪts/"
+          }
+        }
       }
     ],
-    "prompt": "Summarise a pilot proposal with promising early data and uncertain costs.",
-    "answer": "Approve a limited pilot with a cost cap. Early evidence supports continuing, but procurement should verify the unit cost before expansion. Review the result after one month."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết bản tóm tắt điều hành nêu rõ các đánh đổi",
+        "es": "Redactar un resumen ejecutivo que exponga las ventajas y los costes",
+        "fr": "Rédiger une synthèse décisionnelle qui expose les compromis",
+        "de": "Eine Entscheidungsvorlage mit Zielkonflikten zusammenfassen"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ən ɪɡˈzɛkjətɪv ˈsʌməɹi wɪð ˈtɹeɪdˌɔfs/",
+        "uk": "/raɪt ən ɪɡˈzekjətɪv ˈsʌməri wɪð ˈtreɪdɒfs/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Đưa ra đề xuất có thể thực hiện và nêu rõ những điều chưa chắc chắn có thể ảnh hưởng đến quyết định.",
+        "es": "Formula una recomendación aplicable y explicita las incertidumbres que pueden afectar a la decisión.",
+        "fr": "Formulez une recommandation concrète en précisant les incertitudes qui peuvent peser sur la décision.",
+        "de": "Formuliere eine umsetzbare Empfehlung und benenne die Unsicherheiten, die für die Entscheidung relevant sind."
+      },
+      "ipa": {
+        "us": "/meɪk ðə ˌɹɛkəmənˈdeɪʃən ˈækʃənəbəl waɪl pɹɪˈzɝvɪŋ məˈtɪɹiəl ʌnˈsɝtənti/",
+        "uk": "/meɪk ðə ˌrekəmenˈdeɪʃən ˈækʃənəbəl waɪl prɪˈzɜːvɪŋ məˈtɪəriəl ʌnˈsɜːtənti/"
+      }
+    }
   },
   {
     "id": "writing_invitation",
@@ -129,15 +549,85 @@
     "sections": [
       {
         "heading": "Writing strategy",
-        "text": "Start with a greeting and invite the reader with Would you like to...? Give the details in the order someone needs to find you."
+        "text": "Start with a greeting. Use ‘Would you like to’ and a verb to invite the reader. Give the day, time and meeting place. End with a question the reader can answer easily.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách viết lời mời",
+            "es": "Cómo redactar la invitación",
+            "fr": "Comment rédiger l’invitation",
+            "de": "So formulierst du die Einladung"
+          },
+          "ipa": {
+            "us": "/ˈɹaɪtɪŋ ˈstɹætədʒi/",
+            "uk": "/ˈraɪtɪŋ ˈstrætədʒi/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mở đầu bằng lời chào. Dùng ‘Would you like to’ kèm động từ để mời người đọc. Nêu ngày, giờ và địa điểm gặp. Kết thúc bằng một câu hỏi dễ trả lời.",
+            "es": "Empieza con un saludo. Usa «Would you like to» seguido de un verbo para invitar a la otra persona. Indica el día, la hora y el punto de encuentro. Termina con una pregunta fácil de responder.",
+            "fr": "Commencez par saluer votre destinataire. Utilisez « Would you like to » suivi d’un verbe pour l’inviter. Indiquez le jour, l’heure et le lieu du rendez-vous. Terminez par une question à laquelle il est facile de répondre.",
+            "de": "Beginne mit einer Begrüßung. Verwende „Would you like to“ mit einem Verb, um die Person einzuladen. Gib den Tag, die Uhrzeit und den Treffpunkt an. Schließe mit einer Frage ab, die sich leicht beantworten lässt."
+          },
+          "ipa": {
+            "us": "/stɑɹt wɪð ə ˈɡɹitɪŋ. juz wʊd ju laɪk tə ænd ə vɝb tə ɪnˈvaɪt ðə ˈɹidɚ. ɡɪv ðə deɪ, taɪm ænd ˈmitɪŋ pleɪs. ɛnd wɪð ə ˈkwɛstʃən ðə ˈɹidɚ kæn ˈænsɚ ˈizəli/",
+            "uk": "/stɑːt wɪð ə ˈɡriːtɪŋ. juːz wʊd juː laɪk tə ænd ə vɜːb tə ɪnˈvaɪt ðə ˈriːdə. ɡɪv ðə deɪ, taɪm ænd ˈmiːtɪŋ pleɪs. end wɪð ə ˈkwestʃən ðə ˈriːdə kən ˈɑːnsə ˈiːzɪli/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Hi Jo! Would you like to play tennis on Saturday? Let's meet at ten at the sports centre. Can you come? — Lea"
+        "heading": "Sample invitation",
+        "text": "Hi Jo! Would you like to play tennis on Saturday? Let's meet at ten at the sports centre. Can you come? — Lea",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Lời mời tham khảo",
+            "es": "Ejemplo de invitación",
+            "fr": "Exemple d’invitation",
+            "de": "Beispieleinladung"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ˌɪnvəˈteɪʃən/",
+            "uk": "/ˈsɑːmpəl ˌɪnvɪˈteɪʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chào Jo! Thứ Bảy bạn có muốn chơi quần vợt không? Mình gặp nhau lúc mười giờ ở trung tâm thể thao nhé. Bạn đến được không? — Lea",
+            "es": "¡Hola, Jo! ¿Te apetece jugar al tenis el sábado? Quedemos a las diez en el centro deportivo. ¿Puedes venir? — Lea",
+            "fr": "Salut Jo ! Tu veux jouer au tennis samedi ? Retrouvons-nous à dix heures au centre sportif. Tu peux venir ? — Lea",
+            "de": "Hallo Jo! Möchtest du am Samstag Tennis spielen? Treffen wir uns um zehn im Sportzentrum. Kannst du kommen? — Lea"
+          },
+          "ipa": {
+            "us": "/haɪ dʒoʊ. wʊd ju laɪk tə pleɪ ˈtɛnəs ɑn ˈsætɚdeɪ. lɛts mit æt tɛn æt ðə spɔɹts ˈsɛntɚ. kæn ju kʌm. ˈliə/",
+            "uk": "/haɪ dʒəʊ. wʊd juː laɪk tə pleɪ ˈtenɪs ɒn ˈsætədeɪ. lets miːt æt ten æt ðə spɔːts ˈsentə. kən juː kʌm. ˈliːə/"
+          }
+        }
       }
     ],
-    "prompt": "Invite a classmate to a picnic on Sunday at noon in Green Park.",
-    "answer": "Hi Ana! Would you like to come to a picnic on Sunday? Let's meet at noon in Green Park. Can you come?"
+    "title_annotations": {
+      "translations": {
+        "vi": "Mời ai đó và đề nghị họ trả lời",
+        "es": "Invitar a alguien y pedir una respuesta",
+        "fr": "Inviter quelqu’un et lui demander de répondre",
+        "de": "Jemanden einladen und um eine Antwort bitten"
+      },
+      "ipa": {
+        "us": "/ɪnˈvaɪt ˈsʌmwʌn ænd æsk fɔɹ ə ɹɪˈplaɪ/",
+        "uk": "/ɪnˈvaɪt ˈsʌmwʌn ænd ɑːsk fər ə rɪˈplaɪ/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Trong lời mời ngắn, hãy nêu hoạt động, thời gian và địa điểm.",
+        "es": "Incluye la actividad, la hora y el lugar en una invitación breve.",
+        "fr": "Dans une invitation courte, indiquez l’activité, l’heure et le lieu.",
+        "de": "Nenne in einer kurzen Einladung die Aktivität, die Uhrzeit und den Ort."
+      },
+      "ipa": {
+        "us": "/ɪnˈklud ən ækˈtɪvəti, taɪm ænd pleɪs ɪn ə ʃɔɹt ˌɪnvəˈteɪʃən/",
+        "uk": "/ɪnˈkluːd ən ækˈtɪvəti, taɪm ænd pleɪs ɪn ə ʃɔːt ˌɪnvɪˈteɪʃən/"
+      }
+    }
   },
   {
     "id": "writing_personal_profile",
@@ -149,15 +639,85 @@
     "sections": [
       {
         "heading": "Writing strategy",
-        "text": "Use one sentence for each idea. Join two closely related activities with and. Check capital letters in names, places and I."
+        "text": "Use one sentence for each idea. Join related activities with ‘and’. After ‘like’, use the same verb form for both activities. Capitalise names, place names and the pronoun ‘I’.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách viết đoạn giới thiệu",
+            "es": "Cómo redactar la presentación",
+            "fr": "Comment structurer la présentation",
+            "de": "So baust du die Vorstellung auf"
+          },
+          "ipa": {
+            "us": "/ˈɹaɪtɪŋ ˈstɹætədʒi/",
+            "uk": "/ˈraɪtɪŋ ˈstrætədʒi/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mỗi câu trình bày một ý. Nối các hoạt động liên quan bằng ‘and’. Sau ‘like’, dùng cùng một dạng động từ cho cả hai hoạt động. Viết hoa tên người, địa danh và đại từ ‘I’.",
+            "es": "Dedica una frase a cada idea. Une las actividades relacionadas con «and». Después de «like», usa la misma forma verbal para ambas actividades. Escribe con mayúscula inicial los nombres propios y los topónimos, y escribe el pronombre «I» siempre con mayúscula.",
+            "fr": "Consacrez une phrase à chaque idée. Reliez les activités qui vont ensemble avec « and ». Après « like », employez la même forme verbale pour les deux activités. Mettez une majuscule aux noms de personnes, aux noms de lieux et au pronom « I ».",
+            "de": "Verwende für jeden Gedanken einen eigenen Satz. Verbinde zusammengehörige Aktivitäten mit „and“. Verwende nach „like“ für beide Aktivitäten dieselbe Verbform. Schreibe Personen- und Ortsnamen sowie das Pronomen „I“ groß."
+          },
+          "ipa": {
+            "us": "/juz wʌn ˈsɛntəns fɔɹ itʃ aɪˈdiə. dʒɔɪn ɹɪˈleɪtɪd ækˈtɪvətiz wɪð ænd. ˈæftɚ laɪk, juz ðə seɪm vɝb fɔɹm fɔɹ boʊθ ækˈtɪvətiz. ˈkæpətəˌlaɪz neɪmz, pleɪs neɪmz ænd ðə ˈpɹoʊˌnaʊn aɪ/",
+            "uk": "/juːz wʌn ˈsentəns fər iːtʃ aɪˈdɪə. dʒɔɪn rɪˈleɪtɪd ækˈtɪvətiz wɪð ænd. ˈɑːftə laɪk, juːz ðə seɪm vɜːb fɔːm fə bəʊθ ækˈtɪvətiz. ˈkæpɪtəlaɪz neɪmz, pleɪs neɪmz ænd ðə ˈprəʊnaʊn aɪ/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "My name is Noor. I live in Brighton. I work in a café. I like cooking and playing football."
+        "heading": "Sample profile",
+        "text": "My name is Noor. I live in Brighton. I work in a café. I like cooking and playing football.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn giới thiệu tham khảo",
+            "es": "Ejemplo de presentación",
+            "fr": "Exemple de présentation",
+            "de": "Beispielprofil"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ˈpɹoʊfaɪl/",
+            "uk": "/ˈsɑːmpəl ˈprəʊfaɪl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi tên là Noor. Tôi sống ở Brighton. Tôi làm việc tại một quán cà phê. Tôi thích nấu ăn và chơi bóng đá.",
+            "es": "Me llamo Noor. Vivo en Brighton. Trabajo en una cafetería. Me gusta cocinar y jugar al fútbol.",
+            "fr": "Je m’appelle Noor. J’habite à Brighton. Je travaille dans un café. J’aime cuisiner et jouer au football.",
+            "de": "Ich heiße Noor. Ich wohne in Brighton. Ich arbeite in einem Café. Ich koche gern und spiele gern Fußball."
+          },
+          "ipa": {
+            "us": "/maɪ neɪm ɪz nʊɹ. aɪ lɪv ɪn ˈbɹaɪtən. aɪ wɝk ɪn ə kæˈfeɪ. aɪ laɪk ˈkʊkɪŋ ænd ˈpleɪɪŋ ˈfʊtˌbɔl/",
+            "uk": "/maɪ neɪm ɪz nʊə. aɪ lɪv ɪn ˈbraɪtən. aɪ wɜːk ɪn ə ˈkæfeɪ. aɪ laɪk ˈkʊkɪŋ ænd ˈpleɪɪŋ ˈfʊtbɔːl/"
+          }
+        }
       }
     ],
-    "prompt": "Write a profile for a student called Eli who lives in Bristol and enjoys drawing and cycling.",
-    "answer": "My name is Eli. I live in Bristol. I am a student. I like drawing and cycling."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết đoạn giới thiệu ngắn về bản thân",
+        "es": "Escribir una breve presentación personal",
+        "fr": "Rédiger une courte présentation personnelle",
+        "de": "Ein kurzes persönliches Profil schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ʃɔɹt ˈpɝsənəl ˈpɹoʊfaɪl/",
+        "uk": "/raɪt ə ʃɔːt ˈpɜːsənəl ˈprəʊfaɪl/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Dùng câu đơn giản để nói về nơi ở, công việc và sở thích.",
+        "es": "Usa frases sencillas para contar dónde vives, a qué te dedicas y qué te gusta hacer.",
+        "fr": "Utilisez des phrases simples pour dire où vous habitez, ce que vous faites et ce que vous aimez.",
+        "de": "Schreibe in einfachen Sätzen, wo du wohnst, was du machst und was dir Spaß macht."
+      },
+      "ipa": {
+        "us": "/juz ˈsɪmpəl ˈsɛntənsəz əˈbaʊt wɛɹ ju lɪv, wʌt ju du ænd wʌt ju ɪnˈdʒɔɪ/",
+        "uk": "/juːz ˈsɪmpəl ˈsentənsɪz əˈbaʊt weə juː lɪv, wɒt juː duː ænd wɒt juː ɪnˈdʒɔɪ/"
+      }
+    }
   },
   {
     "id": "writing_sequence",
@@ -168,16 +728,86 @@
     "summary": "Write instructions someone can follow without asking for missing information.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Put each action in the order it happens. Use the base verb to start steps and add checks or warnings only where needed."
+        "heading": "Sequencing and precision",
+        "text": "Put the steps in the order the reader should follow. Begin each step with a base verb. Specify quantities and timing where they affect the result. Place warnings before the action they apply to.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trình tự và độ chính xác",
+            "es": "Orden y precisión",
+            "fr": "Ordre et précision",
+            "de": "Reihenfolge und Genauigkeit"
+          },
+          "ipa": {
+            "us": "/ˈsikwənsɪŋ ænd pɹɪˈsɪʒən/",
+            "uk": "/ˈsiːkwənsɪŋ ænd prɪˈsɪʒən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Xếp các bước theo thứ tự người đọc cần thực hiện. Bắt đầu mỗi bước bằng động từ nguyên mẫu không có ‘to’. Nêu rõ lượng và thời gian nếu chúng ảnh hưởng đến kết quả. Đặt cảnh báo trước thao tác liên quan.",
+            "es": "Ordena los pasos tal como debe realizarlos el lector. Empieza cada paso con un verbo en su forma base. Especifica las cantidades y los tiempos cuando influyan en el resultado. Coloca cada advertencia antes de la acción correspondiente.",
+            "fr": "Présentez les étapes dans l’ordre où le lecteur doit les suivre. Commencez chaque étape par une base verbale. Précisez les quantités et les durées lorsqu’elles influencent le résultat. Placez les avertissements avant l’action concernée.",
+            "de": "Ordne die Schritte so an, wie sie ausgeführt werden sollen. Beginne jeden Schritt mit einem Verb in der Grundform. Gib Mengen und Zeiten an, wenn sie das Ergebnis beeinflussen. Setze Warnhinweise vor den betreffenden Schritt."
+          },
+          "ipa": {
+            "us": "/pʊt ðə stɛps ɪn ði ˈɔɹdɚ ðə ˈɹidɚ ʃʊd ˈfɑloʊ. bɪˈɡɪn itʃ stɛp wɪð ə beɪs vɝb. ˈspɛsəˌfaɪ ˈkwɑntətiz ænd ˈtaɪmɪŋ wɛɹ ðeɪ əˈfɛkt ðə ɹɪˈzʌlt. pleɪs ˈwɔɹnɪŋz bɪˈfɔɹ ði ˈækʃən ðeɪ əˈplaɪ tu/",
+            "uk": "/pʊt ðə steps ɪn ði ˈɔːdə ðə ˈriːdə ʃʊd ˈfɒləʊ. bɪˈɡɪn iːtʃ step wɪð ə beɪs vɜːb. ˈspesɪfaɪ ˈkwɒntɪtiz ænd ˈtaɪmɪŋ weə ðeɪ əˈfekt ðə rɪˈzʌlt. pleɪs ˈwɔːnɪŋz bɪˈfɔːr ði ˈækʃən ðeɪ əˈplaɪ tuː/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "First, wash the jar. Next, fill it halfway with water and add the flower stems. Change the water every two days. Keep the jar away from direct heat."
+        "heading": "Sample instructions",
+        "text": "First, wash the jar. Next, fill it halfway with water and add the flower stems. Change the water every two days. Keep the jar away from direct heat.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Hướng dẫn tham khảo",
+            "es": "Ejemplo de instrucciones",
+            "fr": "Exemple de consignes",
+            "de": "Beispielanleitung"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ɪnˈstɹʌkʃənz/",
+            "uk": "/ˈsɑːmpəl ɪnˈstrʌkʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Đầu tiên, rửa sạch lọ. Sau đó, đổ nước đến nửa lọ rồi cắm hoa vào. Thay nước hai ngày một lần. Để lọ cách xa nguồn nhiệt trực tiếp.",
+            "es": "Primero, lava el tarro. Después, llénalo de agua hasta la mitad y coloca los tallos de las flores. Cambia el agua cada dos días. Mantén el tarro alejado de fuentes directas de calor.",
+            "fr": "Lavez d’abord le bocal. Remplissez-le ensuite d’eau à moitié et placez-y les tiges des fleurs. Changez l’eau tous les deux jours. Gardez le bocal à l’écart des sources directes de chaleur.",
+            "de": "Wasche zuerst das Glas aus. Fülle es dann zur Hälfte mit Wasser und stelle die Blumen hinein. Wechsle das Wasser alle zwei Tage. Halte das Glas von direkten Wärmequellen fern."
+          },
+          "ipa": {
+            "us": "/fɝst, wɑʃ ðə dʒɑɹ. nɛkst, fɪl ɪt ˌhæfˈweɪ wɪð ˈwɔtɚ ænd æd ðə ˈflaʊɚ stɛmz. tʃeɪndʒ ðə ˈwɔtɚ ˈɛvɹi tu deɪz. kip ðə dʒɑɹ əˈweɪ fɹəm dəˈɹɛkt hit/",
+            "uk": "/fɜːst, wɒʃ ðə dʒɑː. nekst, fɪl ɪt ˌhɑːfˈweɪ wɪð ˈwɔːtər ænd æd ðə ˈflaʊə stemz. tʃeɪndʒ ðə ˈwɔːtər ˈevri tuː deɪz. kiːp ðə dʒɑːr əˈweɪ frəm dɪˈrekt hiːt/"
+          }
+        }
       }
     ],
-    "prompt": "Write four steps for returning a book at a library desk, including how to check the return was recorded.",
-    "answer": "Take the book to the returns desk. Give it to a member of staff. Ask for a return receipt. Check that the title appears on the receipt."
+    "title_annotations": {
+      "translations": {
+        "vi": "Mô tả quy trình theo trình tự",
+        "es": "Describir un proceso paso a paso",
+        "fr": "Décrire un processus étape par étape",
+        "de": "Einen Ablauf Schritt für Schritt beschreiben"
+      },
+      "ipa": {
+        "us": "/dɪˈskɹaɪb ə ˈpɹɑsɛs ɪn ˈɔɹdɚ/",
+        "uk": "/dɪˈskraɪb ə ˈprəʊses ɪn ˈɔːdə/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Viết hướng dẫn đủ rõ để người đọc làm theo mà không phải hỏi thêm.",
+        "es": "Redacta instrucciones que se puedan seguir sin tener que pedir información adicional.",
+        "fr": "Rédigez des consignes que le lecteur peut suivre sans avoir à demander de précisions.",
+        "de": "Schreibe eine Anleitung, die sich ohne Rückfragen befolgen lässt."
+      },
+      "ipa": {
+        "us": "/ɹaɪt ɪnˈstɹʌkʃənz ˈsʌmwʌn kæn ˈfɑloʊ wɪˈðaʊt ˈæskɪŋ fɔɹ ˈmɪsɪŋ ˌɪnfɚˈmeɪʃən/",
+        "uk": "/raɪt ɪnˈstrʌkʃənz ˈsʌmwʌn kən ˈfɒləʊ wɪˈðaʊt ˈɑːskɪŋ fə ˈmɪsɪŋ ˌɪnfəˈmeɪʃən/"
+      }
+    }
   },
   {
     "id": "writing_past_recount",
@@ -188,16 +818,86 @@
     "summary": "Sequence a past experience and finish with a reaction.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Use a time phrase to establish when the event happened. Use past-simple verbs for the main events, then end with the result or your reaction."
+        "heading": "Time, sequence and reaction",
+        "text": "Open with a time phrase. Use the past simple for completed events. Use ‘so’ for a result and ‘when’ to connect events in time. Close with the outcome or how you felt.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Thời điểm, trình tự và cảm nghĩ",
+            "es": "Tiempo, secuencia y reacción",
+            "fr": "Repères temporels, déroulement et réaction",
+            "de": "Zeit, Ablauf und Reaktion"
+          },
+          "ipa": {
+            "us": "/taɪm, ˈsikwəns ænd ɹiˈækʃən/",
+            "uk": "/taɪm, ˈsiːkwəns ænd riˈækʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mở đầu bằng cụm từ chỉ thời gian. Dùng thì quá khứ đơn cho các sự việc đã kết thúc. Dùng ‘so’ để nêu kết quả và ‘when’ để nối các sự việc theo thời gian. Kết bằng kết cục hoặc cảm nghĩ của bạn.",
+            "es": "Empieza con una expresión de tiempo. Usa el pasado simple para hechos terminados. Usa «so» para indicar un resultado y «when» para relacionar hechos en el tiempo. Termina con el desenlace o con cómo te sentiste.",
+            "fr": "Commencez par un repère temporel. Employez le prétérit simple pour les faits achevés. Utilisez « so » pour introduire une conséquence et « when » pour relier les événements dans le temps. Terminez par le dénouement ou par ce que vous avez ressenti.",
+            "de": "Beginne mit einer Zeitangabe. Verwende das Simple Past für abgeschlossene Ereignisse. Nutze „so“ für eine Folge und „when“, um Ereignisse zeitlich zu verknüpfen. Schließe mit dem Ausgang oder mit deinen Gefühlen ab."
+          },
+          "ipa": {
+            "us": "/ˈoʊpən wɪð ə taɪm fɹeɪz. juz ðə pæst ˈsɪmpəl fɔɹ kəmˈplitɪd ɪˈvɛnts. juz soʊ fɔɹ ə ɹɪˈzʌlt ænd wɛn tə kəˈnɛkt ɪˈvɛnts ɪn taɪm. kloʊz wɪð ði ˈaʊtˌkʌm ɔɹ haʊ ju fɛlt/",
+            "uk": "/ˈəʊpən wɪð ə taɪm freɪz. juːz ðə pɑːst ˈsɪmpəl fə kəmˈpliːtɪd ɪˈvents. juːz səʊ fər ə rɪˈzʌlt ænd wen tə kəˈnekt ɪˈvents ɪn taɪm. kləʊz wɪð ði ˈaʊtkʌm ɔː haʊ juː felt/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Last Saturday, we took a bus to the coast. It started to rain, so we ate lunch indoors. When the sky cleared, we walked along the beach. I was glad we stayed."
+        "heading": "Model recount",
+        "text": "Last Saturday, we took a bus to the coast. It started to rain, so we ate lunch indoors. When the sky cleared, we walked along the beach. I was glad we stayed.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn kể tham khảo",
+            "es": "Relato de referencia",
+            "fr": "Exemple de récit",
+            "de": "Beispielbericht"
+          },
+          "ipa": {
+            "us": "/ˈmɑdəl ˈɹiˌkaʊnt/",
+            "uk": "/ˈmɒdəl ˈriːkaʊnt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Thứ Bảy tuần trước, chúng tôi đi xe buýt ra bờ biển. Trời bắt đầu mưa nên chúng tôi ăn trưa trong nhà. Khi trời quang, chúng tôi đi dạo dọc bãi biển. Tôi thấy vui vì cả nhóm đã ở lại.",
+            "es": "El sábado pasado tomamos un autobús a la costa. Empezó a llover, así que comimos bajo techo. Cuando se despejó el cielo, paseamos por la playa. Me alegré de que nos quedáramos.",
+            "fr": "Samedi dernier, nous avons pris le bus pour aller sur la côte. Il s’est mis à pleuvoir, alors nous avons déjeuné à l’intérieur. Quand le ciel s’est dégagé, nous avons longé la plage à pied. J’étais content que nous soyons restés.",
+            "de": "Letzten Samstag fuhren wir mit dem Bus an die Küste. Es fing an zu regnen, also aßen wir drinnen zu Mittag. Als der Himmel aufklarte, gingen wir am Strand entlang. Ich war froh, dass wir geblieben waren."
+          },
+          "ipa": {
+            "us": "/læst ˈsætɚdeɪ, wi tʊk ə bʌs tə ðə koʊst. ɪt ˈstɑɹtɪd tə ɹeɪn, soʊ wi eɪt lʌntʃ ˌɪnˈdɔɹz. wɛn ðə skaɪ klɪɹd, wi wɔkt əˈlɔŋ ðə bitʃ. aɪ wəz ɡlæd wi steɪd/",
+            "uk": "/lɑːst ˈsætədeɪ, wiː tʊk ə bʌs tə ðə kəʊst. ɪt ˈstɑːtɪd tə reɪn, səʊ wiː eɪt lʌntʃ ˌɪnˈdɔːz. wen ðə skaɪ klɪəd, wiː wɔːkt əˈlɒŋ ðə biːtʃ. aɪ wəz ɡlæd wiː steɪd/"
+          }
+        }
       }
     ],
-    "prompt": "Describe a visit that started with a problem and ended well in four sentences.",
-    "answer": "Yesterday, I went to the market with my cousin. We missed our bus, so we walked there. We arrived in time to buy the last basket of strawberries. I was glad we didn't turn back."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết đoạn ngắn kể lại một sự kiện",
+        "es": "Escribir un relato breve de un acontecimiento",
+        "fr": "Rédiger un court récit d’un événement",
+        "de": "Einen kurzen Bericht über ein Ereignis schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ʃɔɹt əˈkaʊnt əv ən ɪˈvɛnt/",
+        "uk": "/raɪt ə ʃɔːt əˈkaʊnt əv ən ɪˈvent/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Kể lại trải nghiệm theo trình tự rồi kết bằng cảm nghĩ.",
+        "es": "Narra una experiencia pasada en orden y termina con tu reacción.",
+        "fr": "Racontez une expérience passée dans l’ordre et terminez par votre réaction.",
+        "de": "Erzähle ein vergangenes Erlebnis der Reihe nach und schließe mit deiner Reaktion ab."
+      },
+      "ipa": {
+        "us": "/ˈsikwəns ə pæst ɪkˈspɪɹiəns ænd ˈfɪnɪʃ wɪð ə ɹiˈækʃən/",
+        "uk": "/ˈsiːkwəns ə pɑːst ɪkˈspɪəriəns ænd ˈfɪnɪʃ wɪð ə riˈækʃən/"
+      }
+    }
   },
   {
     "id": "writing_meeting_minutes",
@@ -208,16 +908,86 @@
     "summary": "Summarise a decision and capture the owner and deadline for each action.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Separate topics discussed from decisions reached. Record each agreed action with an owner and date. Leave unresolved questions open explicitly."
+        "heading": "Decisions, actions and open questions",
+        "text": "Separate discussion from decisions. Start each action with a verb and record who will do it and by when. If the group has yet to agree on a point, label it as an open question.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Quyết định, đầu việc và câu hỏi còn bỏ ngỏ",
+            "es": "Decisiones, tareas y cuestiones pendientes",
+            "fr": "Décisions, actions et questions en suspens",
+            "de": "Beschlüsse, Aufgaben und offene Fragen"
+          },
+          "ipa": {
+            "us": "/dɪˈsɪʒənz, ˈækʃənz ænd ˈoʊpən ˈkwɛstʃənz/",
+            "uk": "/dɪˈsɪʒənz, ˈækʃənz ænd ˈəʊpən ˈkwestʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tách nội dung thảo luận khỏi các quyết định đã chốt. Bắt đầu mỗi đầu việc bằng một động từ rồi ghi rõ ai làm và hạn chót. Nếu nhóm chưa thống nhất một vấn đề, đánh dấu đó là câu hỏi còn bỏ ngỏ.",
+            "es": "Separa lo debatido de lo decidido. Empieza cada tarea con un verbo y anota quién la hará y para cuándo. Si el grupo aún no se ha puesto de acuerdo sobre algún punto, márcalo como pendiente.",
+            "fr": "Distinguez les sujets discutés des décisions prises. Commencez chaque action par un verbe, puis indiquez qui s’en charge et pour quand. Si le groupe n’a pas encore trouvé d’accord sur un point, signalez-le comme une question en suspens.",
+            "de": "Trenne besprochene Themen von gefassten Beschlüssen. Beginne jede Aufgabe mit einem Verb und halte fest, wer sie bis wann erledigt. Wenn sich die Gruppe in einem Punkt noch nicht geeinigt hat, kennzeichne ihn als offene Frage."
+          },
+          "ipa": {
+            "us": "/ˈsɛpəˌɹeɪt dɪˈskʌʃən fɹəm dɪˈsɪʒənz. stɑɹt itʃ ˈækʃən wɪð ə vɝb ænd ɹɪˈkɔɹd hu wɪl du ɪt ænd baɪ wɛn. ɪf ðə ɡɹup hæz jɛt tə əˈɡɹi ɑn ə pɔɪnt, ˈleɪbəl ɪt æz ən ˈoʊpən ˈkwɛstʃən/",
+            "uk": "/ˈsepəreɪt dɪˈskʌʃən frəm dɪˈsɪʒənz. stɑːt iːtʃ ˈækʃən wɪð ə vɜːb ænd rɪˈkɔːd huː wɪl duː ɪt ænd baɪ wen. ɪf ðə ɡruːp hæz jet tə əˈɡriː ɒn ə pɔɪnt, ˈleɪbəl ɪt æz ən ˈəʊpən ˈkwestʃən/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Decision: Replace the welcome leaflet next month. Action: Priya will send draft copy by 14 May. Open question: The group still needs to choose a printer."
+        "heading": "Sample meeting notes",
+        "text": "Decision: Replace the welcome leaflet next month. Action: Priya will send draft copy by 14 May. Open question: The group still needs to choose a printer.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Biên bản họp tham khảo",
+            "es": "Ejemplo de acta",
+            "fr": "Exemple de compte rendu",
+            "de": "Beispielprotokoll"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ˈmitɪŋ noʊts/",
+            "uk": "/ˈsɑːmpəl ˈmiːtɪŋ nəʊts/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Quyết định: Thay tờ giới thiệu chào mừng vào tháng tới. Đầu việc: Priya sẽ gửi bản thảo nội dung chậm nhất ngày 14 tháng 5. Vấn đề còn bỏ ngỏ: Nhóm vẫn cần chọn một đơn vị in.",
+            "es": "Decisión: Sustituir el folleto de bienvenida el mes que viene. Tarea: Priya enviará un borrador del texto a más tardar el 14 de mayo. Cuestión pendiente: El grupo aún tiene que elegir una imprenta.",
+            "fr": "Décision : remplacer le dépliant de bienvenue le mois prochain. Action : Priya enverra une première version du texte au plus tard le 14 mai. Question en suspens : le groupe doit encore choisir un imprimeur.",
+            "de": "Beschluss: Den Willkommensflyer nächsten Monat ersetzen. Aufgabe: Priya schickt bis zum 14. Mai einen Textentwurf. Offene Frage: Die Gruppe muss noch eine Druckerei auswählen."
+          },
+          "ipa": {
+            "us": "/dɪˈsɪʒən, ɹɪˈpleɪs ðə ˈwɛlkəm ˈliflət nɛkst mʌnθ. ˈækʃən, ˈpɹijə wɪl sɛnd dɹæft ˈkɑpi baɪ ðə ˌfɔɹˈtinθ əv meɪ. ˈoʊpən ˈkwɛstʃən, ðə ɡɹup stɪl nidz tə tʃuz ə ˈpɹɪntɚ/",
+            "uk": "/dɪˈsɪʒən, rɪˈpleɪs ðə ˈwelkəm ˈliːflət nekst mʌnθ. ˈækʃən, ˈpriːjə wɪl send drɑːft ˈkɒpi baɪ ðə ˌfɔːˈtiːnθ əv meɪ. ˈəʊpən ˈkwestʃən, ðə ɡruːp stɪl niːdz tə tʃuːz ə ˈprɪntə/"
+          }
+        }
       }
     ],
-    "prompt": "Record this outcome: The event stays on 6 June. Tom will book a room by Thursday. Catering is undecided.",
-    "answer": "Decision: Keep the event on 6 June. Action: Tom will book a room by Thursday. Open question: Catering arrangements remain undecided."
+    "title_annotations": {
+      "translations": {
+        "vi": "Ghi biên bản họp để mọi người biết cần làm gì",
+        "es": "Redactar un acta de reunión que facilite el seguimiento",
+        "fr": "Rédiger un compte rendu de réunion qui facilite le suivi",
+        "de": "Ein Besprechungsprotokoll mit klaren nächsten Schritten schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ˈmitɪŋ noʊts ˈpipəl kæn ækt ɑn/",
+        "uk": "/raɪt ˈmiːtɪŋ nəʊts ˈpiːpəl kən ækt ɒn/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Tóm tắt quyết định và ghi rõ người phụ trách, hạn chót cho từng việc.",
+        "es": "Resume la decisión e indica quién se encarga de cada tarea y para cuándo debe completarla.",
+        "fr": "Résumez une décision et précisez, pour chaque action, la personne responsable et l’échéance.",
+        "de": "Fasse einen Beschluss zusammen und halte für jede Aufgabe fest, wer sie bis wann erledigt."
+      },
+      "ipa": {
+        "us": "/ˈsʌməˌɹaɪz ə dɪˈsɪʒən ænd ˈkæptʃɚ ði ˈoʊnɚ ænd ˈdɛdˌlaɪn fɔɹ itʃ ˈækʃən/",
+        "uk": "/ˈsʌməraɪz ə dɪˈsɪʒən ænd ˈkæptʃər ði ˈəʊnər ænd ˈdedlaɪn fər iːtʃ ˈækʃən/"
+      }
+    }
   },
   {
     "id": "writing_compare_options",
@@ -228,16 +998,86 @@
     "summary": "Compare options against the same criteria and give a reasoned recommendation.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Choose two or three criteria that matter to the reader. Give comparable information for both choices and explain which criterion drives your recommendation."
+        "heading": "Choosing criteria",
+        "text": "Choose two or three criteria that matter to the reader. Give comparable information for both choices. Say which criterion determines the recommendation and whether it is a requirement or a preference.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Chọn tiêu chí",
+            "es": "Elección de criterios",
+            "fr": "Choix des critères",
+            "de": "Kriterien auswählen"
+          },
+          "ipa": {
+            "us": "/ˈtʃuzɪŋ kɹaɪˈtɪɹiə/",
+            "uk": "/ˈtʃuːzɪŋ kraɪˈtɪəriə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chọn hai hoặc ba tiêu chí quan trọng với người đọc. Cung cấp thông tin có thể đối chiếu cho cả hai phương án. Nêu tiêu chí quyết định đề xuất và cho biết đó là điều kiện bắt buộc hay chỉ là ưu tiên.",
+            "es": "Elige dos o tres criterios relevantes para el lector. Presenta información comparable sobre ambas opciones. Indica qué criterio determina la recomendación y si es un requisito o una preferencia.",
+            "fr": "Choisissez deux ou trois critères qui comptent pour le lecteur. Donnez des informations comparables pour les deux options. Indiquez quel critère détermine la recommandation et s’il s’agit d’une exigence ou d’une préférence.",
+            "de": "Wähle zwei oder drei Kriterien, die für die Lesenden wichtig sind. Gib zu beiden Optionen vergleichbare Informationen. Erkläre, welches Kriterium den Ausschlag gibt und ob es eine Anforderung oder eine Präferenz ist."
+          },
+          "ipa": {
+            "us": "/tʃuz tu ɔɹ θɹi kɹaɪˈtɪɹiə ðæt ˈmætɚ tə ðə ˈɹidɚ. ɡɪv ˈkɑmpəɹəbəl ˌɪnfɚˈmeɪʃən fɔɹ boʊθ ˈtʃɔɪsəz. seɪ wɪtʃ kɹaɪˈtɪɹiən dɪˈtɝmənz ðə ˌɹɛkəmənˈdeɪʃən ænd ˈwɛðɚ ɪt ɪz ə ɹɪˈkwaɪɚmənt ɔɹ ə ˈpɹɛfəɹəns/",
+            "uk": "/tʃuːz tuː ɔː θriː kraɪˈtɪəriə ðæt ˈmætə tə ðə ˈriːdə. ɡɪv ˈkɒmpərəbəl ˌɪnfəˈmeɪʃən fə bəʊθ ˈtʃɔɪsɪz. seɪ wɪtʃ kraɪˈtɪəriən dɪˈtɜːmɪnz ðə ˌrekəmenˈdeɪʃən ænd ˈweðər ɪt ɪz ə rɪˈkwaɪəmənt ɔːr ə ˈprefərəns/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "The station hall is cheaper, but it has no lift. The civic centre costs more and has step-free access. I recommend the civic centre because every invited guest needs to be able to enter independently."
+        "heading": "Sample comparison",
+        "text": "The station hall is cheaper, but it has no lift. The civic centre costs more and has step-free access. I recommend the civic centre because every invited guest needs to be able to enter independently.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn so sánh tham khảo",
+            "es": "Ejemplo de comparación",
+            "fr": "Exemple de comparaison",
+            "de": "Beispielvergleich"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl kəmˈpæɹəsən/",
+            "uk": "/ˈsɑːmpəl kəmˈpærɪsən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Sảnh nhà ga rẻ hơn nhưng không có thang máy. Trung tâm sinh hoạt cộng đồng đắt hơn và có lối vào không bậc. Tôi đề xuất chọn trung tâm vì mọi khách mời đều cần có thể tự vào.",
+            "es": "El salón de la estación es más barato, pero no tiene ascensor. El centro cívico cuesta más y tiene un acceso sin escalones. Recomiendo el centro cívico porque todos los invitados deben poder entrar sin ayuda.",
+            "fr": "La salle de la gare est moins chère, mais elle n’a pas d’ascenseur. Le centre municipal coûte plus cher et dispose d’un accès sans marches. Je recommande le centre municipal parce que chaque invité doit pouvoir y entrer sans aide.",
+            "de": "Die Halle am Bahnhof ist günstiger, hat aber keinen Aufzug. Das Bürgerzentrum kostet mehr und bietet einen stufenlosen Zugang. Ich empfehle das Bürgerzentrum, weil alle eingeladenen Gäste selbstständig hineinkommen können müssen."
+          },
+          "ipa": {
+            "us": "/ðə ˈsteɪʃən hɔl ɪz ˈtʃipɚ, bʌt ɪt hæz noʊ lɪft. ðə ˈsɪvɪk ˈsɛntɚ kɔsts mɔɹ ænd hæz ˌstɛpˈfɹi ˈæksɛs. aɪ ˌɹɛkəˈmɛnd ðə ˈsɪvɪk ˈsɛntɚ bɪˈkɔz ˈɛvɹi ɪnˈvaɪtɪd ɡɛst nidz tə bi ˈeɪbəl tə ˈɛntɚ ˌɪndɪˈpɛndəntli/",
+            "uk": "/ðə ˈsteɪʃən hɔːl ɪz ˈtʃiːpə, bət ɪt hæz nəʊ lɪft. ðə ˈsɪvɪk ˈsentə kɒsts mɔːr ænd hæz ˌstepˈfriː ˈækses. aɪ ˌrekəˈmend ðə ˈsɪvɪk ˈsentə bɪˈkɒz ˈevri ɪnˈvaɪtɪd ɡest niːdz tə biː ˈeɪbəl tə ˈentər ˌɪndɪˈpendəntli/"
+          }
+        }
       }
     ],
-    "prompt": "Recommend a route given that the direct bus costs five dollars and arrives at ten, while the train costs eight dollars and arrives at nine thirty. The meeting starts at nine forty-five.",
-    "answer": "The direct bus costs five dollars but arrives after the meeting starts. The train costs eight dollars and arrives fifteen minutes early. I recommend taking the train because arriving on time matters more than saving three dollars."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết bài so sánh để chọn phương án",
+        "es": "Redactar una comparación para elegir entre opciones",
+        "fr": "Rédiger une comparaison pour aider à choisir",
+        "de": "Einen Vergleich als Entscheidungshilfe schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ˈpɹæktɪkəl kəmˈpæɹəsən/",
+        "uk": "/raɪt ə ˈpræktɪkəl kəmˈpærɪsən/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "So sánh các phương án theo cùng tiêu chí và giải thích lý do chọn.",
+        "es": "Compara las opciones con los mismos criterios y justifica tu recomendación.",
+        "fr": "Comparez les options selon les mêmes critères et justifiez votre recommandation.",
+        "de": "Vergleiche die Optionen anhand derselben Kriterien und begründe deine Empfehlung."
+      },
+      "ipa": {
+        "us": "/kəmˈpɛɹ ˈɑpʃənz əˈɡɛnst ðə seɪm kɹaɪˈtɪɹiə ænd ɡɪv ə ˈɹizənd ˌɹɛkəmənˈdeɪʃən/",
+        "uk": "/kəmˈpeər ˈɒpʃənz əˈɡenst ðə seɪm kraɪˈtɪəriə ænd ɡɪv ə ˈriːzənd ˌrekəmenˈdeɪʃən/"
+      }
+    }
   },
   {
     "id": "writing_data_commentary",
@@ -248,16 +1088,86 @@
     "summary": "Describe the pattern and avoid claiming more than the figures show.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Select the main change and use one comparison to explain it. Name the measured quantity and its units. Treat possible causes as interpretations unless you have independent evidence."
+        "heading": "Measurement and interpretation",
+        "text": "Describe the main change and state the unit and time period. Use a comparison to put the change in context. A change that follows an event may have several causes. Use independent evidence before attributing it to that event.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Phép đo và cách diễn giải",
+            "es": "Medición e interpretación",
+            "fr": "Mesure et interprétation",
+            "de": "Messung und Interpretation"
+          },
+          "ipa": {
+            "us": "/ˈmɛʒɚmənt ænd ɪnˌtɝpɹəˈteɪʃən/",
+            "uk": "/ˈmeʒəmənt ænd ɪnˌtɜːprɪˈteɪʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mô tả thay đổi chính và nêu đơn vị đo cùng khoảng thời gian. Đặt thay đổi vào bối cảnh bằng một phép so sánh. Một thay đổi xảy ra sau một sự kiện có thể do nhiều nguyên nhân. Cần có bằng chứng độc lập trước khi quy thay đổi đó cho sự kiện.",
+            "es": "Describe el cambio principal e indica la unidad y el periodo. Usa una comparación para poner el cambio en contexto. Un cambio posterior a un acontecimiento puede deberse a varias causas. Busca pruebas independientes antes de atribuírselo a ese acontecimiento.",
+            "fr": "Décrivez l’évolution principale en précisant l’unité et la période. Utilisez une comparaison pour la mettre en contexte. Un changement qui suit un événement peut avoir plusieurs causes. Appuyez-vous sur des éléments indépendants avant de l’attribuer à cet événement.",
+            "de": "Beschreibe die wichtigste Veränderung und nenne die Einheit sowie den Zeitraum. Ordne die Veränderung durch einen Vergleich ein. Eine Veränderung nach einem Ereignis kann mehrere Ursachen haben. Stütze dich auf unabhängige Belege, bevor du sie diesem Ereignis zuschreibst."
+          },
+          "ipa": {
+            "us": "/dɪˈskɹaɪb ðə meɪn tʃeɪndʒ ænd steɪt ðə ˈjunət ænd taɪm ˈpɪɹiəd. juz ə kəmˈpæɹəsən tə pʊt ðə tʃeɪndʒ ɪn ˈkɑntɛkst. ə tʃeɪndʒ ðæt ˈfɑloʊz ən ɪˈvɛnt meɪ hæv ˈsɛvɹəl ˈkɔzəz. juz ˌɪndɪˈpɛndənt ˈɛvədəns bɪˈfɔɹ əˈtɹɪbjətɪŋ ɪt tə ðæt ɪˈvɛnt/",
+            "uk": "/dɪˈskraɪb ðə meɪn tʃeɪndʒ ænd steɪt ðə ˈjuːnɪt ænd taɪm ˈpɪəriəd. juːz ə kəmˈpærɪsən tə pʊt ðə tʃeɪndʒ ɪn ˈkɒntekst. ə tʃeɪndʒ ðæt ˈfɒləʊz ən ɪˈvent meɪ hæv ˈsevrəl ˈkɔːzɪz. juːz ˌɪndɪˈpendənt ˈevɪdəns bɪˈfɔːr əˈtrɪbjuːtɪŋ ɪt tə ðæt ɪˈvent/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Weekend visits rose from 400 to 520 per month, while weekday visits remained near 600. The change occurred after Saturday hours were extended. The figures do not show how much of the rise can be attributed to the longer hours."
+        "heading": "Sample commentary",
+        "text": "Weekend visits rose from 400 to 520 per month, while weekday visits remained near 600. The change occurred after Saturday hours were extended. The figures do not show how much of the rise can be attributed to the longer hours.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn nhận xét tham khảo",
+            "es": "Ejemplo de comentario",
+            "fr": "Exemple de commentaire",
+            "de": "Beispielkommentar"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ˈkɑmənˌtɛɹi/",
+            "uk": "/ˈsɑːmpəl ˈkɒməntri/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Lượt ghé thăm cuối tuần tăng từ 400 lên 520 lượt mỗi tháng, trong khi lượt ghé vào các ngày trong tuần vẫn quanh mức 600. Thay đổi diễn ra sau khi giờ mở cửa thứ Bảy được kéo dài. Các số liệu chưa cho biết việc mở cửa lâu hơn đóng góp bao nhiêu vào mức tăng.",
+            "es": "Las visitas de fin de semana subieron de 400 a 520 al mes, mientras que las de entre semana se mantuvieron cerca de 600. El cambio se produjo después de ampliar el horario de los sábados. Las cifras no indican qué parte del aumento se debe al horario ampliado.",
+            "fr": "Les visites du week-end sont passées de 400 à 520 par mois, tandis que celles de la semaine sont restées proches de 600. Cette évolution a suivi l’allongement des horaires du samedi. Les chiffres ne permettent pas de déterminer quelle part de la hausse tient à cet allongement.",
+            "de": "Die Besuche am Wochenende stiegen von 400 auf 520 pro Monat, während sie an Wochentagen bei etwa 600 blieben. Die Veränderung trat ein, nachdem die Öffnungszeiten am Samstag verlängert worden waren. Die Zahlen zeigen nicht, welcher Anteil des Anstiegs auf die längeren Öffnungszeiten zurückgeht."
+          },
+          "ipa": {
+            "us": "/ˈwikˌɛnd ˈvɪzəts ɹoʊz fɹəm fɔɹ ˈhʌndɹəd tə faɪv ˈhʌndɹəd ˈtwɛnti pɚ mʌnθ, waɪl ˈwikˌdeɪ ˈvɪzəts ɹɪˈmeɪnd nɪɹ sɪks ˈhʌndɹəd. ðə tʃeɪndʒ əˈkɝd ˈæftɚ ˈsætɚdeɪ ˈaʊɚz wɚ ɪkˈstɛndɪd. ðə ˈfɪɡjɚz du nɑt ʃoʊ haʊ mʌtʃ əv ðə ɹaɪz kæn bi əˈtɹɪbjətɪd tə ðə ˈlɔŋɡɚ ˈaʊɚz/",
+            "uk": "/ˌwiːkˈend ˈvɪzɪts rəʊz frəm fɔː ˈhʌndrəd tə faɪv ˈhʌndrəd ænd ˈtwenti pə mʌnθ, waɪl ˈwiːkdeɪ ˈvɪzɪts rɪˈmeɪnd nɪə sɪks ˈhʌndrəd. ðə tʃeɪndʒ əˈkɜːd ˈɑːftə ˈsætədeɪ ˈaʊəz wər ɪkˈstendɪd. ðə ˈfɪɡəz duː nɒt ʃəʊ haʊ mʌtʃ əv ðə raɪz kən biː əˈtrɪbjuːtɪd tə ðə ˈlɒŋɡər ˈaʊəz/"
+          }
+        }
       }
     ],
-    "prompt": "Summarise: Average delivery time went from five to four days. Late arrivals increased from 3 percent to 7 percent.",
-    "answer": "Average delivery time fell by one day, from five to four days. However, the share of late deliveries increased by four percentage points, from 3 percent to 7 percent. Deliveries became faster on average while lateness became more common."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết đoạn nhận xét số liệu",
+        "es": "Redactar un comentario breve sobre datos",
+        "fr": "Rédiger un bref commentaire de données",
+        "de": "Einen kurzen Datenkommentar schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ʃɔɹt ˈdeɪtə ˈkɑmənˌtɛɹi/",
+        "uk": "/raɪt ə ʃɔːt ˈdeɪtə ˈkɒməntri/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Mô tả xu hướng và giới hạn kết luận trong phạm vi số liệu cho phép.",
+        "es": "Describe la tendencia y limita tus conclusiones a lo que muestran las cifras.",
+        "fr": "Décrivez la tendance et limitez vos conclusions à ce que montrent les chiffres.",
+        "de": "Beschreibe den Trend und ziehe nur Schlussfolgerungen, die durch die Zahlen gedeckt sind."
+      },
+      "ipa": {
+        "us": "/dɪˈskɹaɪb ðə ˈpætɚn ænd əˈvɔɪd ˈkleɪmɪŋ mɔɹ ðæn ðə ˈfɪɡjɚz ʃoʊ/",
+        "uk": "/dɪˈskraɪb ðə ˈpætən ænd əˈvɔɪd ˈkleɪmɪŋ mɔː ðən ðə ˈfɪɡəz ʃəʊ/"
+      }
+    }
   },
   {
     "id": "writing_instructions_warnings",
@@ -268,16 +1178,86 @@
     "summary": "Place conditions and warnings where a reader needs them.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Start with the desired outcome and any prerequisite. Put a warning before the risky step. Describe how to verify success and what to do if verification fails."
+        "heading": "Prerequisites and verification",
+        "text": "Start with the desired outcome and any prerequisite. Put a warning before the risky step. Give an observable sign of success. Explain how to restore the previous state if the check fails.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Điều kiện tiên quyết và cách kiểm tra",
+            "es": "Requisitos previos y verificación",
+            "fr": "Prérequis et vérification",
+            "de": "Voraussetzungen und Überprüfung"
+          },
+          "ipa": {
+            "us": "/pɹiˈɹɛkwəzəts ænd ˌvɛɹəfəˈkeɪʃən/",
+            "uk": "/ˌpriːˈrekwɪzɪts ænd ˌverɪfɪˈkeɪʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mở đầu bằng kết quả cần đạt và các điều kiện tiên quyết. Đặt cảnh báo trước bước có rủi ro. Nêu dấu hiệu cụ thể để nhận biết đã thành công. Giải thích cách khôi phục trạng thái trước đó nếu kết quả kiểm tra không đạt.",
+            "es": "Empieza por el resultado esperado y los requisitos previos. Coloca la advertencia antes del paso que implica un riesgo. Indica una señal observable de que el proceso ha funcionado. Explica cómo restaurar el estado anterior si la comprobación falla.",
+            "fr": "Commencez par le résultat attendu et les éventuels prérequis. Placez l’avertissement avant l’étape qui présente un risque. Donnez un signe observable de réussite. Expliquez comment revenir à l’état précédent si la vérification échoue.",
+            "de": "Nenne zuerst das gewünschte Ergebnis und etwaige Voraussetzungen. Setze einen Warnhinweis vor den riskanten Schritt. Gib ein sichtbares Zeichen dafür an, dass der Vorgang erfolgreich war. Erkläre, wie der vorherige Zustand wiederhergestellt werden kann, falls die Prüfung fehlschlägt."
+          },
+          "ipa": {
+            "us": "/stɑɹt wɪð ðə dɪˈzaɪɚd ˈaʊtˌkʌm ænd ˈɛni pɹiˈɹɛkwəzət. pʊt ə ˈwɔɹnɪŋ bɪˈfɔɹ ðə ˈɹɪski stɛp. ɡɪv ən əbˈzɝvəbəl saɪn əv səkˈsɛs. ɪkˈspleɪn haʊ tə ɹɪˈstɔɹ ðə ˈpɹiviəs steɪt ɪf ðə tʃɛk feɪlz/",
+            "uk": "/stɑːt wɪð ðə dɪˈzaɪəd ˈaʊtkʌm ænd ˈeni ˌpriːˈrekwɪzɪt. pʊt ə ˈwɔːnɪŋ bɪˈfɔː ðə ˈrɪski step. ɡɪv ən əbˈzɜːvəbəl saɪn əv səkˈses. ɪkˈspleɪn haʊ tə rɪˈstɔː ðə ˈpriːviəs steɪt ɪf ðə tʃek feɪlz/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Before changing the profile, save a copy of the current one. Apply the new profile, then reopen Settings to check that its name appears. If Settings still shows the old name, restore your saved profile and contact support."
+        "heading": "Sample instructions",
+        "text": "Before changing the profile, save a copy of the current one. Apply the new profile, then reopen Settings to check that its name appears. If Settings still shows the old name, restore your saved profile and contact support.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Hướng dẫn tham khảo",
+            "es": "Ejemplo de instrucciones",
+            "fr": "Exemple de consignes",
+            "de": "Beispielanleitung"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ɪnˈstɹʌkʃənz/",
+            "uk": "/ˈsɑːmpəl ɪnˈstrʌkʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trước khi đổi cấu hình, hãy lưu một bản sao của cấu hình hiện tại. Áp dụng cấu hình mới rồi mở lại Cài đặt để kiểm tra xem tên mới đã xuất hiện chưa. Nếu Cài đặt vẫn hiển thị tên cũ, hãy khôi phục bản đã lưu và liên hệ bộ phận hỗ trợ.",
+            "es": "Antes de cambiar el perfil, guarda una copia del actual. Aplica el perfil nuevo y vuelve a abrir Ajustes para comprobar que aparece su nombre. Si Ajustes sigue mostrando el nombre anterior, restaura el perfil guardado y contacta con el servicio de asistencia.",
+            "fr": "Avant de changer de profil, enregistrez une copie du profil actuel. Appliquez le nouveau profil, puis rouvrez les Paramètres pour vérifier que son nom s’affiche. Si les Paramètres affichent toujours l’ancien nom, rétablissez le profil sauvegardé et contactez l’assistance.",
+            "de": "Speichere vor dem Profilwechsel eine Kopie des aktuellen Profils. Aktiviere das neue Profil und öffne die Einstellungen erneut, um zu prüfen, ob sein Name angezeigt wird. Wenn dort weiterhin der alte Name steht, stelle das gespeicherte Profil wieder her und wende dich an den Support."
+          },
+          "ipa": {
+            "us": "/bɪˈfɔɹ ˈtʃeɪndʒɪŋ ðə ˈpɹoʊfaɪl, seɪv ə ˈkɑpi əv ðə ˈkɝənt wʌn. əˈplaɪ ðə nu ˈpɹoʊfaɪl, ðɛn ɹiˈoʊpən ˈsɛtɪŋz tə tʃɛk ðæt ɪts neɪm əˈpɪɹz. ɪf ˈsɛtɪŋz stɪl ʃoʊz ði oʊld neɪm, ɹɪˈstɔɹ jɚ seɪvd ˈpɹoʊfaɪl ænd ˈkɑnˌtækt səˈpɔɹt/",
+            "uk": "/bɪˈfɔː ˈtʃeɪndʒɪŋ ðə ˈprəʊfaɪl, seɪv ə ˈkɒpi əv ðə ˈkʌrənt wʌn. əˈplaɪ ðə njuː ˈprəʊfaɪl, ðen riːˈəʊpən ˈsetɪŋz tə tʃek ðæt ɪts neɪm əˈpɪəz. ɪf ˈsetɪŋz stɪl ʃəʊz ði əʊld neɪm, rɪˈstɔː jə seɪvd ˈprəʊfaɪl ænd ˈkɒntækt səˈpɔːt/"
+          }
+        }
       }
     ],
-    "prompt": "Explain how to export a draft and confirm the export before removing the draft from the editor.",
-    "answer": "Save the draft, then choose Export and select a folder. Open the exported file and confirm that the final paragraph is present. Remove the draft from the editor only after you have verified the export. If the file is incomplete, keep the draft and try exporting again."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết hướng dẫn kỹ thuật rõ ràng",
+        "es": "Redactar instrucciones técnicas claras",
+        "fr": "Rédiger des consignes techniques claires",
+        "de": "Klare technische Anleitungen schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt klɪɹ ˈtɛknɪkəl ɪnˈstɹʌkʃənz/",
+        "uk": "/raɪt klɪə ˈteknɪkəl ɪnˈstrʌkʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Đặt điều kiện và cảnh báo ở đúng bước người đọc cần biết.",
+        "es": "Coloca las condiciones y las advertencias en el paso en que el lector las necesita.",
+        "fr": "Placez les conditions et les avertissements à l’étape où le lecteur en a besoin.",
+        "de": "Platziere Bedingungen und Warnhinweise bei dem Schritt, an dem sie gebraucht werden."
+      },
+      "ipa": {
+        "us": "/pleɪs kənˈdɪʃənz ænd ˈwɔɹnɪŋz wɛɹ ə ˈɹidɚ nidz ðɛm/",
+        "uk": "/pleɪs kənˈdɪʃənz ænd ˈwɔːnɪŋz weər ə ˈriːdə niːdz ðem/"
+      }
+    }
   },
   {
     "id": "writing_proposal",
@@ -288,16 +1268,86 @@
     "summary": "Connect a problem, proposed intervention and evaluation.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Describe the current problem in observable terms. Make the requested decision explicit. Name at least one success measure and a condition for ending or revising the pilot."
+        "heading": "Measures and stopping rules",
+        "text": "Describe the current problem in observable terms. State what you want approved. For each measure, define a baseline and a review date. Explain when to stop, revise or expand the pilot.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Chỉ số và điều kiện dừng",
+            "es": "Indicadores y criterios de suspensión",
+            "fr": "Indicateurs et critères d’arrêt",
+            "de": "Kennzahlen und Abbruchkriterien"
+          },
+          "ipa": {
+            "us": "/ˈmɛʒɚz ænd ˈstɑpɪŋ ɹulz/",
+            "uk": "/ˈmeʒəz ænd ˈstɒpɪŋ ruːlz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mô tả vấn đề hiện tại bằng những gì có thể quan sát. Nêu rõ nội dung cần phê duyệt. Với mỗi chỉ số, xác định mức ban đầu để đối chiếu và ngày đánh giá. Giải thích khi nào nên dừng, điều chỉnh hoặc mở rộng thử nghiệm.",
+            "es": "Describe el problema actual en términos observables. Indica qué quieres que se apruebe. Para cada indicador, fija un valor de referencia y una fecha de revisión. Explica cuándo detener, modificar o ampliar el piloto.",
+            "fr": "Décrivez le problème actuel en termes observables. Précisez ce que vous souhaitez faire approuver. Pour chaque indicateur, fixez une valeur de référence et une date de réexamen. Expliquez dans quels cas arrêter, modifier ou élargir le projet pilote.",
+            "de": "Beschreibe das aktuelle Problem anhand beobachtbarer Fakten. Nenne, was genehmigt werden soll. Lege für jede Kennzahl einen Ausgangswert und einen Prüftermin fest. Erkläre, wann der Versuch beendet, angepasst oder ausgeweitet werden soll."
+          },
+          "ipa": {
+            "us": "/dɪˈskɹaɪb ðə ˈkɝənt ˈpɹɑbləm ɪn əbˈzɝvəbəl tɝmz. steɪt wʌt ju wɑnt əˈpɹuvd. fɔɹ itʃ ˈmɛʒɚ, dɪˈfaɪn ə ˈbeɪsˌlaɪn ænd ə ɹɪˈvju deɪt. ɪkˈspleɪn wɛn tə stɑp, ɹɪˈvaɪz ɔɹ ɪkˈspænd ðə ˈpaɪlət/",
+            "uk": "/dɪˈskraɪb ðə ˈkʌrənt ˈprɒbləm ɪn əbˈzɜːvəbəl tɜːmz. steɪt wɒt juː wɒnt əˈpruːvd. fər iːtʃ ˈmeʒə, dɪˈfaɪn ə ˈbeɪslaɪn ænd ə rɪˈvjuː deɪt. ɪkˈspleɪn wen tə stɒp, rɪˈvaɪz ɔːr ɪkˈspænd ðə ˈpaɪlət/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Approve a six-week evening clinic at one site. Compare completed appointments and staff overtime with the previous six weeks, broken down by appointment time. Review the pilot before expanding if overtime rises above the agreed limit."
+        "heading": "Sample proposal",
+        "text": "Approve a six-week evening clinic at one site. Compare completed appointments and staff overtime with the previous six weeks, broken down by appointment time. Review the pilot before expanding if overtime rises above the agreed limit.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đề xuất tham khảo",
+            "es": "Ejemplo de propuesta",
+            "fr": "Exemple de proposition",
+            "de": "Beispielvorschlag"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl pɹəˈpoʊzəl/",
+            "uk": "/ˈsɑːmpəl prəˈpəʊzəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Phê duyệt thử nghiệm khám buổi tối trong sáu tuần tại một cơ sở. So sánh số lượt khám đã thực hiện và số giờ làm thêm của nhân viên với sáu tuần trước đó, theo từng khung giờ hẹn. Nếu số giờ làm thêm vượt ngưỡng đã thống nhất, hãy đánh giá lại thử nghiệm trước khi mở rộng.",
+            "es": "Aprueben seis semanas de consultas vespertinas en un solo centro. Comparen las citas atendidas y las horas extra del personal con las seis semanas anteriores, por franja horaria. Si las horas extra superan el límite acordado, revisen el piloto antes de ampliarlo.",
+            "fr": "Approuvez six semaines de consultations en soirée sur un seul site. Comparez le nombre de rendez-vous honorés et les heures supplémentaires du personnel aux six semaines précédentes, par créneau horaire. Si les heures supplémentaires dépassent le seuil convenu, réévaluez le projet avant de l’élargir.",
+            "de": "Genehmigen Sie sechs Wochen Abendsprechstunde an einem Standort. Vergleichen Sie die wahrgenommenen Termine und die Überstunden des Personals nach Terminzeit mit den sechs Wochen davor. Überschreiten die Überstunden den vereinbarten Grenzwert, bewerten Sie den Versuch vor einer Ausweitung erneut."
+          },
+          "ipa": {
+            "us": "/əˈpɹuv ə ˈsɪksˌwik ˈivnɪŋ ˈklɪnɪk æt wʌn saɪt. kəmˈpɛɹ kəmˈplitɪd əˈpɔɪntmənts ænd stæf ˈoʊvɚˌtaɪm wɪð ðə ˈpɹiviəs sɪks wiks, ˈbɹoʊkən daʊn baɪ əˈpɔɪntmənt taɪm. ɹɪˈvju ðə ˈpaɪlət bɪˈfɔɹ ɪkˈspændɪŋ ɪf ˈoʊvɚˌtaɪm ˈɹaɪzəz əˈbʌv ði əˈɡɹid ˈlɪmət/",
+            "uk": "/əˈpruːv ə ˈsɪkswiːk ˈiːvnɪŋ ˈklɪnɪk æt wʌn saɪt. kəmˈpeə kəmˈpliːtɪd əˈpɔɪntmənts ænd stɑːf ˈəʊvətaɪm wɪð ðə ˈpriːviəs sɪks wiːks, ˈbrəʊkən daʊn baɪ əˈpɔɪntmənt taɪm. rɪˈvjuː ðə ˈpaɪlət bɪˈfɔːr ɪkˈspændɪŋ ɪf ˈəʊvətaɪm ˈraɪzɪz əˈbʌv ði əˈɡriːd ˈlɪmɪt/"
+          }
+        }
       }
     ],
-    "prompt": "Propose a pilot to reduce abandoned help requests, including a measure and a stopping condition.",
-    "answer": "Run a four-week callback pilot during the busiest afternoon hours. Compare abandonment rates and median callback times with the preceding four weeks. Pause the pilot if callback queues regularly extend past closing time, and use the review to adjust staffing before relaunching."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết đề xuất thử nghiệm có tiêu chí đo lường",
+        "es": "Redactar una propuesta con un piloto evaluable",
+        "fr": "Rédiger une proposition de projet pilote assortie de critères mesurables",
+        "de": "Einen Vorschlag für einen messbaren Pilotversuch schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə pɹəˈpoʊzəl wɪð ə ˈmɛʒɚəbəl ˈpaɪlət/",
+        "uk": "/raɪt ə prəˈpəʊzəl wɪð ə ˈmeʒərəbəl ˈpaɪlət/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Liên kết vấn đề, biện pháp đề xuất và cách đánh giá.",
+        "es": "Relaciona el problema, la intervención propuesta y la evaluación.",
+        "fr": "Reliez le problème, l’intervention proposée et son évaluation.",
+        "de": "Verknüpfe das Problem, die vorgeschlagene Maßnahme und ihre Bewertung."
+      },
+      "ipa": {
+        "us": "/kəˈnɛkt ə ˈpɹɑbləm, pɹəˈpoʊzd ˌɪntɚˈvɛnʃən ænd ɪˌvæljuˈeɪʃən/",
+        "uk": "/kəˈnekt ə ˈprɒbləm, prəˈpəʊzd ˌɪntəˈvenʃən ænd ɪˌvæljuˈeɪʃən/"
+      }
+    }
   },
   {
     "id": "writing_revise_register",
@@ -308,16 +1358,86 @@
     "summary": "Keep the same facts while changing detail, tone and terminology.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Identify what each audience needs to know or do. Keep uncertainty, dates and conditions consistent. Define technical terms only where they help the reader act."
+        "heading": "Audience and register",
+        "text": "Identify what each audience needs to know or do. Keep dates, conditions and uncertainty consistent. In a public message, distinguish the time of the next update from the time you expect to resolve the issue.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Người đọc và cách diễn đạt",
+            "es": "Público y registro",
+            "fr": "Public et registre de langue",
+            "de": "Zielgruppe und Sprachregister"
+          },
+          "ipa": {
+            "us": "/ˈɔdiəns ænd ˈɹɛdʒəstɚ/",
+            "uk": "/ˈɔːdiəns ænd ˈredʒɪstə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Xác định mỗi nhóm cần biết gì hoặc làm gì. Giữ nhất quán ngày giờ, điều kiện và mức độ chắc chắn. Trong thông báo công khai, phân biệt thời điểm cập nhật thông tin tiếp theo với thời điểm dự kiến khắc phục sự cố.",
+            "es": "Determina qué necesita saber o hacer cada público. Mantén las mismas fechas, condiciones y el mismo grado de certeza. En un mensaje público, distingue la hora de la próxima actualización de la hora prevista para resolver la incidencia.",
+            "fr": "Déterminez ce que chaque public doit savoir ou faire. Gardez les mêmes échéances, conditions et degrés de certitude. Dans un message public, distinguez l’heure de la prochaine communication de celle à laquelle vous pensez résoudre le problème.",
+            "de": "Kläre, was jede Zielgruppe wissen oder tun muss. Halte Termine, Bedingungen und den Grad der Gewissheit konsistent. Unterscheide in einer öffentlichen Nachricht den Zeitpunkt der nächsten Meldung vom voraussichtlichen Zeitpunkt der Problemlösung."
+          },
+          "ipa": {
+            "us": "/aɪˈdɛntəˌfaɪ wʌt itʃ ˈɔdiəns nidz tə noʊ ɔɹ du. kip deɪts, kənˈdɪʃənz ænd ʌnˈsɝtənti kənˈsɪstənt. ɪn ə ˈpʌblɪk ˈmɛsɪdʒ, dɪˈstɪŋɡwɪʃ ðə taɪm əv ðə nɛkst ˈʌpˌdeɪt fɹəm ðə taɪm ju ɪkˈspɛkt tə ɹɪˈzɑlv ði ˈɪʃu/",
+            "uk": "/aɪˈdentɪfaɪ wɒt iːtʃ ˈɔːdiəns niːdz tə nəʊ ɔː duː. kiːp deɪts, kənˈdɪʃənz ænd ʌnˈsɜːtənti kənˈsɪstənt. ɪn ə ˈpʌblɪk ˈmesɪdʒ, dɪˈstɪŋɡwɪʃ ðə taɪm əv ðə nekst ˈʌpdeɪt frəm ðə taɪm juː ɪkˈspekt tə rɪˈzɒlv ði ˈɪʃuː/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Internal: The email queue is retrying failed deliveries. Monitor the retry count until 4 p.m. Public: Some emails are delayed. We expect to post an update by 4 p.m. You do not need to send your request again."
+        "heading": "Two versions of an update",
+        "text": "Internal: The email queue is retrying failed deliveries. Monitor the retry count until four in the afternoon. Public: Some emails are delayed. We expect to post an update by four in the afternoon. You do not need to send your request again.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Hai cách thông báo cùng một sự cố",
+            "es": "Dos versiones de un aviso",
+            "fr": "Deux versions d’une communication",
+            "de": "Zwei Fassungen einer Statusmeldung"
+          },
+          "ipa": {
+            "us": "/tu ˈvɝʒənz əv ən ˈʌpˌdeɪt/",
+            "uk": "/tuː ˈvɜːʃənz əv ən ˈʌpdeɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nội bộ: Hệ thống đang thử gửi lại các email không gửi thành công. Theo dõi số lần gửi lại đến 4 giờ chiều. Công khai: Một số email đang được gửi chậm. Chúng tôi dự kiến sẽ thông báo tình hình chậm nhất vào 4 giờ chiều. Bạn không cần gửi lại yêu cầu.",
+            "es": "Interno: El sistema está reintentando los envíos de correo fallidos. Vigila el número de reintentos hasta las cuatro de la tarde. Público: Algunos correos se están retrasando. Esperamos publicar una actualización a más tardar a las cuatro de la tarde. No hace falta que vuelvas a enviar tu solicitud.",
+            "fr": "Interne : le système tente de renvoyer les courriels dont l’envoi a échoué. Surveillez le nombre de nouvelles tentatives jusqu’à seize heures. Public : certains courriels sont retardés. Nous prévoyons de publier un point de situation au plus tard à seize heures. Il est inutile de renvoyer votre demande.",
+            "de": "Intern: Das System versucht erneut, fehlgeschlagene E-Mails zuzustellen. Beobachte die Zahl der erneuten Zustellversuche bis 16 Uhr. Öffentlich: Bei einigen E-Mails kommt es zu Verzögerungen. Wir rechnen damit, bis 16 Uhr einen neuen Status zu veröffentlichen. Sie müssen Ihre Anfrage nicht erneut senden."
+          },
+          "ipa": {
+            "us": "/ɪnˈtɝnəl. ði ˈiˌmeɪl kju ɪz ɹiˈtɹaɪɪŋ feɪld dɪˈlɪvəɹiz. ˈmɑnətɚ ðə ˈɹiˌtɹaɪ kaʊnt ənˈtɪl fɔɹ ɪn ði ˌæftɚˈnun. ˈpʌblɪk. sʌm ˈiˌmeɪlz ɑɹ dɪˈleɪd. wi ɪkˈspɛkt tə poʊst ən ˈʌpˌdeɪt baɪ fɔɹ ɪn ði ˌæftɚˈnun. ju du nɑt nid tə sɛnd jɚ ɹɪˈkwɛst əˈɡɛn/",
+            "uk": "/ɪnˈtɜːnəl. ði ˈiːmeɪl kjuː ɪz riːˈtraɪɪŋ feɪld dɪˈlɪvəriz. ˈmɒnɪtə ðə ˈriːtraɪ kaʊnt ənˈtɪl fɔːr ɪn ði ˌɑːftəˈnuːn. ˈpʌblɪk. sʌm ˈiːmeɪlz ɑː dɪˈleɪd. wiː ɪkˈspekt tə pəʊst ən ˈʌpdeɪt baɪ fɔːr ɪn ði ˌɑːftəˈnuːn. juː duː nɒt niːd tə send jə rɪˈkwest əˈɡen/"
+          }
+        }
       }
     ],
-    "prompt": "Write one sentence for technicians and one for affected users when a search index is being rebuilt. Search may omit new records until 7 p.m.",
-    "answer": "Technicians: Rebuild the search index and check that newly created records are returned by 7 p.m. Users: Recent records may be missing from search results until 7 p.m.; you can still open them directly."
+    "title_annotations": {
+      "translations": {
+        "vi": "Điều chỉnh thông báo cho hai nhóm người đọc",
+        "es": "Adaptar un mensaje a dos públicos",
+        "fr": "Adapter un message à deux publics",
+        "de": "Eine Nachricht für zwei Zielgruppen formulieren"
+      },
+      "ipa": {
+        "us": "/əˈdæpt ə ˈmɛsɪdʒ fɔɹ tu ˈɔdiənsəz/",
+        "uk": "/əˈdæpt ə ˈmesɪdʒ fə tuː ˈɔːdiənsɪz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Giữ nguyên sự việc, điều chỉnh mức độ chi tiết, giọng điệu và thuật ngữ.",
+        "es": "Mantén los mismos hechos y adapta el nivel de detalle, el tono y la terminología.",
+        "fr": "Conservez les mêmes faits et adaptez le niveau de détail, le ton et les termes employés.",
+        "de": "Behalte dieselben Fakten bei und passe Detailgrad, Ton und Wortwahl an."
+      },
+      "ipa": {
+        "us": "/kip ðə seɪm fækts waɪl ˈtʃeɪndʒɪŋ dɪˈteɪl, toʊn ænd ˌtɝməˈnɑlədʒi/",
+        "uk": "/kiːp ðə seɪm fækts waɪl ˈtʃeɪndʒɪŋ ˈdiːteɪl, təʊn ænd ˌtɜːmɪˈnɒlədʒi/"
+      }
+    }
   },
   {
     "id": "writing_qualification",
@@ -328,16 +1448,86 @@
     "summary": "Calibrate certainty without making the conclusion evasive.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Specify the population, comparison and outcome. Replace causal language if the design only supports an association. Include a material limitation alongside what the evidence does support."
+        "heading": "Scope of inference",
+        "text": "Specify the population, comparison and outcome. If the design supports only an association, describe that association directly. Name a limitation that changes what the reader can conclude.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Phạm vi suy luận",
+            "es": "Alcance de la inferencia",
+            "fr": "Portée de l’inférence",
+            "de": "Reichweite der Schlussfolgerung"
+          },
+          "ipa": {
+            "us": "/skoʊp əv ˈɪnfəɹəns/",
+            "uk": "/skəʊp əv ˈɪnfərəns/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nêu rõ đối tượng nghiên cứu, nội dung so sánh và kết quả đo được. Nếu thiết kế nghiên cứu chỉ cho thấy một mối liên hệ, hãy mô tả trực tiếp mối liên hệ đó. Chỉ ra một hạn chế ảnh hưởng đến kết luận mà người đọc có thể rút ra.",
+            "es": "Especifica la población, la comparación y el resultado. Si el diseño solo permite identificar una asociación, descríbela directamente. Señala una limitación que afecte a lo que el lector puede concluir.",
+            "fr": "Précisez la population, la comparaison et le résultat observé. Si le protocole permet seulement d’établir une association, décrivez-la directement. Indiquez une limite qui modifie ce que le lecteur peut en conclure.",
+            "de": "Benenne die untersuchte Gruppe, den Vergleich und das Ergebnis. Wenn das Studiendesign nur einen Zusammenhang erkennen lässt, beschreibe diesen direkt. Nenne eine Einschränkung, die beeinflusst, welche Schlüsse sich ziehen lassen."
+          },
+          "ipa": {
+            "us": "/ˈspɛsəˌfaɪ ðə ˌpɑpjəˈleɪʃən, kəmˈpæɹəsən ænd ˈaʊtˌkʌm. ɪf ðə dɪˈzaɪn səˈpɔɹts ˈoʊnli ən əˌsoʊsiˈeɪʃən, dɪˈskɹaɪb ðæt əˌsoʊsiˈeɪʃən dəˈɹɛktli. neɪm ə ˌlɪməˈteɪʃən ðæt ˈtʃeɪndʒəz wʌt ðə ˈɹidɚ kæn kənˈklud/",
+            "uk": "/ˈspesɪfaɪ ðə ˌpɒpjʊˈleɪʃən, kəmˈpærɪsən ænd ˈaʊtkʌm. ɪf ðə dɪˈzaɪn səˈpɔːts ˈəʊnli ən əˌsəʊsiˈeɪʃən, dɪˈskraɪb ðæt əˌsəʊsiˈeɪʃən dɪˈrektli. neɪm ə ˌlɪmɪˈteɪʃən ðæt ˈtʃeɪndʒɪz wɒt ðə ˈriːdə kən kənˈkluːd/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Employees who opted into the new schedule reported fewer interruptions over four weeks. Because the groups were self-selected, the survey cannot establish whether the schedule caused the difference."
+        "heading": "Sample conclusion",
+        "text": "Employees who opted into the new schedule reported fewer interruptions over four weeks. Because the groups were self-selected, the survey cannot establish whether the schedule caused the difference.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Kết luận tham khảo",
+            "es": "Ejemplo de conclusión",
+            "fr": "Exemple de conclusion",
+            "de": "Beispielschlussfolgerung"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl kənˈkluʒən/",
+            "uk": "/ˈsɑːmpəl kənˈkluːʒən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trong bốn tuần, những nhân viên tự nguyện chuyển sang lịch làm việc mới cho biết họ ít bị gián đoạn hơn. Vì nhân viên tự chọn nhóm, khảo sát không thể xác định liệu lịch mới có tạo ra khác biệt đó hay không.",
+            "es": "Durante cuatro semanas, los empleados que eligieron el nuevo horario declararon haber sufrido menos interrupciones. Como cada empleado eligió su grupo, la encuesta no permite determinar si el horario causó la diferencia.",
+            "fr": "Sur quatre semaines, les employés qui ont choisi le nouvel horaire ont signalé moins d’interruptions. Comme chacun a choisi son groupe, l’enquête ne permet pas d’établir si l’horaire est à l’origine de cette différence.",
+            "de": "Über vier Wochen meldeten Beschäftigte, die sich für den neuen Arbeitsplan entschieden hatten, weniger Unterbrechungen. Da die Beschäftigten ihre Gruppe selbst wählten, lässt sich aus der Befragung nicht ableiten, ob der Arbeitsplan den Unterschied verursacht hat."
+          },
+          "ipa": {
+            "us": "/ɪmˈplɔɪiz hu ˈɑptɪd ˈɪntu ðə nu ˈskɛdʒul ɹɪˈpɔɹtɪd ˈfjuɚ ˌɪntəˈɹʌpʃənz ˈoʊvɚ fɔɹ wiks. bɪˈkɔz ðə ɡɹups wɚ ˌsɛlfsəˈlɛktɪd, ðə ˈsɝˌveɪ ˈkænɑt ɪˈstæblɪʃ ˈwɛðɚ ðə ˈskɛdʒul kɔzd ðə ˈdɪfəɹəns/",
+            "uk": "/ɪmˈplɔɪiːz huː ˈɒptɪd ˈɪntuː ðə njuː ˈʃedjuːl rɪˈpɔːtɪd ˈfjuːər ˌɪntəˈrʌpʃənz ˈəʊvə fɔː wiːks. bɪˈkɒz ðə ɡruːps wə ˌselfsɪˈlektɪd, ðə ˈsɜːveɪ ˈkænɒt ɪˈstæblɪʃ ˈweðə ðə ˈʃedjuːl kɔːzd ðə ˈdɪfərəns/"
+          }
+        }
       }
     ],
-    "prompt": "Revise The new booking form eliminated missed appointments. In one clinic, the rate fell from 12 percent to 8 percent after rollout, with no comparison clinic.",
-    "answer": "Missed appointments at the clinic fell from 12 percent to 8 percent after the new form was introduced. The reduction is encouraging, but the absence of a comparison clinic limits what can be attributed to the form."
+    "title_annotations": {
+      "translations": {
+        "vi": "Chỉnh lại kết luận khẳng định quá mức",
+        "es": "Revisar conclusiones demasiado categóricas",
+        "fr": "Réviser des conclusions trop catégoriques",
+        "de": "Zu kategorische Schlussfolgerungen überarbeiten"
+      },
+      "ipa": {
+        "us": "/ɹɪˈvaɪz ˌoʊvɚˈkɑnfədənt kənˈkluʒənz/",
+        "uk": "/rɪˈvaɪz ˌəʊvəˈkɒnfɪdənt kənˈkluːʒənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Điều chỉnh mức độ chắc chắn mà vẫn giữ kết luận rõ ràng.",
+        "es": "Ajusta el grado de certeza sin que la conclusión resulte evasiva.",
+        "fr": "Ajustez le degré de certitude tout en gardant une conclusion claire.",
+        "de": "Passe den Grad der Gewissheit an, ohne die Aussage ausweichend zu formulieren."
+      },
+      "ipa": {
+        "us": "/ˈkæləˌbɹeɪt ˈsɝtənti wɪˈðaʊt ˈmeɪkɪŋ ðə kənˈkluʒən ɪˈveɪsɪv/",
+        "uk": "/ˈkælɪbreɪt ˈsɜːtənti wɪˈðaʊt ˈmeɪkɪŋ ðə kənˈkluːʒən ɪˈveɪsɪv/"
+      }
+    }
   },
   {
     "id": "writing_policy_response",
@@ -348,16 +1538,86 @@
     "summary": "Address the substance of an objection and state the residual trade-off.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "State the objection in terms its proponents would recognize. Explain what change would address it, how you would test that change and what uncertainty remains."
+        "heading": "Objection, response and remaining cost",
+        "text": "State the objection in terms its proponents would recognise. Explain what change would address it and how you would measure the effect. Name the cost, risk or uncertainty that remains after the change.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Phản biện, cách xử lý và chi phí còn lại",
+            "es": "Objeción, respuesta y coste restante",
+            "fr": "Objection, réponse et coût résiduel",
+            "de": "Einwand, Antwort und verbleibende Kosten"
+          },
+          "ipa": {
+            "us": "/əbˈdʒɛkʃən, ɹɪˈspɑns ænd ɹɪˈmeɪnɪŋ kɔst/",
+            "uk": "/əbˈdʒekʃən, rɪˈspɒns ænd rɪˈmeɪnɪŋ kɒst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Diễn đạt phản biện sao cho người nêu ra thấy đúng với ý của họ. Giải thích thay đổi nào có thể xử lý vấn đề và bạn sẽ đo tác động ra sao. Nêu chi phí, rủi ro hoặc điều chưa chắc chắn còn lại sau thay đổi.",
+            "es": "Formula la objeción de modo que quienes la plantean se reconozcan en ella. Explica qué cambio la atendería y cómo medirías su efecto. Indica qué coste, riesgo o incertidumbre persiste tras el cambio.",
+            "fr": "Formulez l’objection de manière à ce que ses auteurs s’y reconnaissent. Expliquez quel changement permettrait d’y répondre et comment vous en mesureriez l’effet. Précisez le coût, le risque ou l’incertitude qui subsisterait après ce changement.",
+            "de": "Formuliere den Einwand so, dass diejenigen, die ihn vorbringen, ihre Position wiedererkennen. Erkläre, welche Änderung darauf eingehen würde und wie du ihre Wirkung messen würdest. Benenne die Kosten, Risiken oder Unsicherheiten, die nach der Änderung bestehen bleiben."
+          },
+          "ipa": {
+            "us": "/steɪt ði əbˈdʒɛkʃən ɪn tɝmz ɪts pɹəˈpoʊnənts wʊd ˈɹɛkəɡˌnaɪz. ɪkˈspleɪn wʌt tʃeɪndʒ wʊd əˈdɹɛs ɪt ænd haʊ ju wʊd ˈmɛʒɚ ði ɪˈfɛkt. neɪm ðə kɔst, ɹɪsk ɔɹ ʌnˈsɝtənti ðæt ɹɪˈmeɪnz ˈæftɚ ðə tʃeɪndʒ/",
+            "uk": "/steɪt ði əbˈdʒekʃən ɪn tɜːmz ɪts prəˈpəʊnənts wʊd ˈrekəɡnaɪz. ɪkˈspleɪn wɒt tʃeɪndʒ wʊd əˈdres ɪt ænd haʊ juː wʊd ˈmeʒər ði ɪˈfekt. neɪm ðə kɒst, rɪsk ɔːr ʌnˈsɜːtənti ðæt rɪˈmeɪnz ˈɑːftə ðə tʃeɪndʒ/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "A digital-only process could exclude residents who share devices. Keep a staffed telephone route and publish completion rates by channel. The city would save some processing time, but running two channels would reduce the projected savings."
+        "heading": "Sample response",
+        "text": "A digital-only process could exclude residents who share devices. Keep a staffed telephone route and publish completion rates by channel. The city would save some processing time, but running two channels would reduce the projected savings.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn phản hồi tham khảo",
+            "es": "Ejemplo de respuesta",
+            "fr": "Exemple de réponse",
+            "de": "Beispielantwort"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ɹɪˈspɑns/",
+            "uk": "/ˈsɑːmpəl rɪˈspɒns/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Quy trình chỉ thực hiện trực tuyến có thể khiến những cư dân dùng chung thiết bị khó tiếp cận dịch vụ. Hãy duy trì đường dây có nhân viên tiếp nhận và công bố tỷ lệ hoàn tất theo từng kênh. Thành phố sẽ tiết kiệm được một phần thời gian xử lý, nhưng vận hành hai kênh sẽ làm giảm mức tiết kiệm dự kiến.",
+            "es": "Un trámite exclusivamente digital podría dejar fuera a los vecinos que comparten dispositivos. Mantengan una vía telefónica atendida por personal y publiquen el porcentaje de trámites completados por canal. La ciudad ahorraría algo de tiempo de gestión, pero mantener dos canales reduciría el ahorro previsto.",
+            "fr": "Une démarche exclusivement numérique pourrait exclure les habitants qui partagent un appareil. Maintenez un accueil téléphonique assuré par des agents et publiez le taux de démarches menées à terme par canal. La ville gagnerait du temps de traitement, mais le maintien de deux canaux réduirait les économies prévues.",
+            "de": "Ein rein digitales Verfahren könnte Menschen ausschließen, die sich Geräte teilen. Behalte einen betreuten Telefonkanal bei und veröffentliche die Abschlussquote je Kanal. Die Stadt würde etwas Bearbeitungszeit sparen, doch der Betrieb zweier Kanäle würde die erwarteten Einsparungen verringern."
+          },
+          "ipa": {
+            "us": "/ə ˈdɪdʒətəl ˈoʊnli ˈpɹɑsɛs kʊd ɪkˈsklud ˈɹɛzədənts hu ʃɛɹ dɪˈvaɪsəz. kip ə stæft ˈtɛləˌfoʊn ɹut ænd ˈpʌblɪʃ kəmˈpliʃən ɹeɪts baɪ ˈtʃænəl. ðə ˈsɪti wʊd seɪv sʌm ˈpɹɑsɛsɪŋ taɪm, bʌt ˈɹʌnɪŋ tu ˈtʃænəlz wʊd ɹɪˈdus ðə pɹəˈdʒɛktɪd ˈseɪvɪŋz/",
+            "uk": "/ə ˈdɪdʒɪtəl ˈəʊnli ˈprəʊses kʊd ɪkˈskluːd ˈrezɪdənts huː ʃeə dɪˈvaɪsɪz. kiːp ə stɑːft ˈtelɪfəʊn ruːt ænd ˈpʌblɪʃ kəmˈpliːʃən reɪts baɪ ˈtʃænəl. ðə ˈsɪti wʊd seɪv sʌm ˈprəʊsesɪŋ taɪm, bət ˈrʌnɪŋ tuː ˈtʃænəlz wʊd rɪˈdjuːs ðə prəˈdʒektɪd ˈseɪvɪŋz/"
+          }
+        }
       }
     ],
-    "prompt": "Respond to the objection that evening roadworks would shift noise onto residents who cannot move away during the works.",
-    "answer": "Evening works could concentrate noise on residents who are at home and cannot readily leave. Limit the loudest tasks to earlier hours, publish a daily work window and track noise complaints by street. These safeguards would reduce exposure but may extend the works, so the revised schedule should disclose the expected delay."
+    "title_annotations": {
+      "translations": {
+        "vi": "Phản hồi một phản biện xác đáng trong bản tóm tắt chính sách",
+        "es": "Responder a una objeción de peso en un informe de políticas",
+        "fr": "Répondre à une objection solide dans une note de politique publique",
+        "de": "Auf einen gewichtigen Einwand in einem Politikbriefing eingehen"
+      },
+      "ipa": {
+        "us": "/ɹɪˈspɑnd tə ə stɹɔŋ əbˈdʒɛkʃən ɪn ə ˈpɑləsi bɹif/",
+        "uk": "/rɪˈspɒnd tə ə strɒŋ əbˈdʒekʃən ɪn ə ˈpɒləsi briːf/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Giải quyết nội dung chính của phản biện và nói rõ phần đánh đổi còn lại.",
+        "es": "Aborda el fondo de la objeción y señala qué coste o desventaja persiste.",
+        "fr": "Répondez au fond de l’objection et précisez le compromis qui subsiste.",
+        "de": "Gehe auf den Kern des Einwands ein und benenne den verbleibenden Zielkonflikt."
+      },
+      "ipa": {
+        "us": "/əˈdɹɛs ðə ˈsʌbstəns əv ən əbˈdʒɛkʃən ænd steɪt ðə ɹɪˈzɪdʒuəl ˈtɹeɪdˌɔf/",
+        "uk": "/əˈdres ðə ˈsʌbstəns əv ən əbˈdʒekʃən ænd steɪt ðə rɪˈzɪdjuəl ˈtreɪdɒf/"
+      }
+    }
   },
   {
     "id": "writing_lost_item_notice",
@@ -368,20 +1628,86 @@
     "summary": "Describe an item and give a clear way to return it.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Start with Lost and the item. Add one distinguishing detail, the last place you saw it, and a place to leave it. Place and time can go together in a short sentence."
+        "heading": "What to include",
+        "text": "Start with ‘Lost’ and name the item. Say where and when you last saw it. Add a detail that helps identify it, then tell the reader where to leave it.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Thông tin cần nêu",
+            "es": "Qué incluir",
+            "fr": "Informations à inclure",
+            "de": "Welche Angaben dazugehören"
+          },
+          "ipa": {
+            "us": "/wʌt tə ɪnˈklud/",
+            "uk": "/wɒt tə ɪnˈkluːd/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mở đầu bằng ‘Lost’ rồi nêu tên món đồ. Cho biết lần cuối bạn thấy nó ở đâu và khi nào. Thêm một đặc điểm dễ nhận ra, rồi chỉ dẫn nơi người nhặt được có thể gửi lại.",
+            "es": "Empieza con «Lost» y nombra el objeto. Di dónde y cuándo lo viste por última vez. Añade un detalle que ayude a identificarlo e indica dónde dejarlo.",
+            "fr": "Commencez par « Lost » et nommez l’objet. Indiquez où et quand vous l’avez vu pour la dernière fois. Ajoutez un détail qui aide à le reconnaître, puis précisez où le déposer.",
+            "de": "Beginne mit „Lost“ und nenne den Gegenstand. Sag, wo und wann du ihn zuletzt gesehen hast. Gib ein Erkennungsmerkmal an und nenne eine Stelle, an der man ihn abgeben kann."
+          },
+          "ipa": {
+            "us": "/stɑɹt wɪð lɔst ænd neɪm ði ˈaɪtəm. seɪ wɛɹ ænd wɛn ju læst sɔ ɪt. æd ə dɪˈteɪl ðæt hɛlps aɪˈdɛntəˌfaɪ ɪt, ðɛn tɛl ðə ˈɹidɚ wɛɹ tə liv ɪt/",
+            "uk": "/stɑːt wɪð lɒst ænd neɪm ði ˈaɪtəm. seɪ weər ænd wen juː lɑːst sɔːr ɪt. æd ə ˈdiːteɪl ðæt helps aɪˈdentɪfaɪ ɪt, ðen tel ðə ˈriːdə weə tə liːv ɪt/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Lost: blue lunch bag\nI left it in Room 4 after lunch on Tuesday. It has a red zip. Please leave it at the school office."
-      },
-      {
-        "heading": "Self-check",
-        "text": "Can the reader identify the item and return it without asking for more information?"
+        "heading": "Sample notice",
+        "text": "Lost: blue lunch bag\nI left it in Room 4 after lunch on Tuesday. It has a red zip. Please leave it at the school office.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Thông báo tham khảo",
+            "es": "Ejemplo de aviso",
+            "fr": "Exemple d’avis",
+            "de": "Beispielaushang"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ˈnoʊtəs/",
+            "uk": "/ˈsɑːmpəl ˈnəʊtɪs/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Thất lạc: túi đựng đồ ăn trưa màu xanh dương\nTôi để quên túi ở phòng số 4 sau bữa trưa thứ Ba. Túi có khóa kéo màu đỏ. Nếu nhặt được, xin gửi lại tại văn phòng trường.",
+            "es": "Perdido: bolsa azul para el almuerzo\nLa dejé en el aula 4 después de comer el martes. Tiene una cremallera roja. Por favor, déjala en la secretaría del centro.",
+            "fr": "Perdu : sac-repas bleu\nJe l’ai laissé dans la salle 4 mardi après le déjeuner. Il a une fermeture éclair rouge. Merci de le déposer au secrétariat de l’école.",
+            "de": "Verloren: blaue Lunch-Tasche\nIch habe sie am Dienstag nach dem Mittagessen in Raum 4 liegen lassen. Sie hat einen roten Reißverschluss. Bitte gib sie im Schulsekretariat ab."
+          },
+          "ipa": {
+            "us": "/lɔst, blu lʌntʃ bæɡ. aɪ lɛft ɪt ɪn ɹum fɔɹ ˈæftɚ lʌntʃ ɑn ˈtuzdeɪ. ɪt hæz ə ɹɛd zɪp. pliz liv ɪt æt ðə skul ˈɔfəs/",
+            "uk": "/lɒst, bluː lʌntʃ bæɡ. aɪ left ɪt ɪn ruːm fɔːr ˈɑːftə lʌntʃ ɒn ˈtjuːzdeɪ. ɪt hæz ə red zɪp. pliːz liːv ɪt æt ðə skuːl ˈɒfɪs/"
+          }
+        }
       }
     ],
-    "prompt": "Write a notice for a black umbrella with a yellow handle. You last saw it by the library door on Monday. Ask the finder to take it to reception.",
-    "answer": "Lost: black umbrella\nI left it by the library door on Monday. It has a yellow handle. Please take it to reception."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết thông báo tìm đồ thất lạc",
+        "es": "Redactar un aviso de objeto perdido",
+        "fr": "Rédiger un avis de perte",
+        "de": "Einen Aushang für einen verlorenen Gegenstand schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ˈlɔst ˌaɪtəm ˈnoʊtəs/",
+        "uk": "/raɪt ə ˈlɒst ˌaɪtəm ˈnəʊtɪs/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Mô tả món đồ và chỉ rõ cách trả lại.",
+        "es": "Describe el objeto e indica claramente cómo devolverlo.",
+        "fr": "Décrivez l’objet et indiquez clairement comment le rendre.",
+        "de": "Beschreibe den Gegenstand und erkläre, wie man ihn zurückgeben kann."
+      },
+      "ipa": {
+        "us": "/dɪˈskɹaɪb ən ˈaɪtəm ænd ɡɪv ə klɪɹ weɪ tə ɹɪˈtɝn ɪt/",
+        "uk": "/dɪˈskraɪb ən ˈaɪtəm ænd ɡɪv ə klɪə weɪ tə rɪˈtɜːn ɪt/"
+      }
+    }
   },
   {
     "id": "writing_simple_review",
@@ -392,20 +1718,86 @@
     "summary": "Give one specific positive point and one limitation.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Name the place or item and say when you used it. Give reasons with because or add a contrast with but. Finish with advice for someone who might use it."
+        "heading": "Reasons and practical advice",
+        "text": "Name the place or product and say when you tried it. Use ‘because’ to give a reason and ‘but’ to introduce a contrast. End with advice that follows from your experience.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Lý do và lời khuyên thiết thực",
+            "es": "Razones y consejos prácticos",
+            "fr": "Justification et conseils pratiques",
+            "de": "Begründung und praktische Tipps"
+          },
+          "ipa": {
+            "us": "/ˈɹizənz ænd ˈpɹæktɪkəl ədˈvaɪs/",
+            "uk": "/ˈriːzənz ænd ˈpræktɪkəl ədˈvaɪs/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nêu tên địa điểm hoặc sản phẩm và cho biết bạn đã trải nghiệm khi nào. Dùng ‘because’ để nêu lý do và ‘but’ để chuyển sang ý tương phản. Kết bằng lời khuyên dựa trên trải nghiệm của bạn.",
+            "es": "Indica el nombre del lugar o producto y cuándo lo probaste. Usa «because» para dar una razón y «but» para introducir un contraste. Termina con un consejo basado en tu experiencia.",
+            "fr": "Nommez le lieu ou le produit et précisez quand vous y êtes allé ou quand vous l’avez essayé. Utilisez « because » pour donner une raison et « but » pour introduire un contraste. Terminez par un conseil tiré de votre expérience.",
+            "de": "Nenne den Ort oder das Produkt und sag, wann du dort warst oder es ausprobiert hast. Verwende „because“ für eine Begründung und „but“ für einen Gegensatz. Schließe mit einem Tipp aus deiner Erfahrung."
+          },
+          "ipa": {
+            "us": "/neɪm ðə pleɪs ɔɹ ˈpɹɑdəkt ænd seɪ wɛn ju tɹaɪd ɪt. juz bɪˈkɔz tə ɡɪv ə ˈɹizən ænd bʌt tə ˌɪntɹəˈdus ə ˈkɑntɹæst. ɛnd wɪð ədˈvaɪs ðæt ˈfɑloʊz fɹəm jɚ ɪkˈspɪɹiəns/",
+            "uk": "/neɪm ðə pleɪs ɔː ˈprɒdʌkt ænd seɪ wen juː traɪd ɪt. juːz bɪˈkɒz tə ɡɪv ə ˈriːzən ænd bʌt tə ˌɪntrəˈdjuːs ə ˈkɒntrɑːst. end wɪð ədˈvaɪs ðæt ˈfɒləʊz frəm jər ɪkˈspɪəriəns/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "I visited River CafÃ© on Friday. I liked the soup because it was hot and fresh. The cafÃ© was noisy at lunchtime, but we found a quiet table outside. Go before noon if you want to sit indoors."
-      },
-      {
-        "heading": "Self-check",
-        "text": "Does each opinion have a concrete reason or example?"
+        "heading": "Sample review",
+        "text": "I visited River Café on Friday. I liked the soup because it was hot and fresh. The café was noisy at lunchtime, but we found a quiet table outside. Go before noon if you want to sit indoors.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đoạn nhận xét tham khảo",
+            "es": "Ejemplo de reseña",
+            "fr": "Exemple d’avis",
+            "de": "Beispielbewertung"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ɹɪˈvju/",
+            "uk": "/ˈsɑːmpəl rɪˈvjuː/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi ghé River Café hôm thứ Sáu. Tôi thích món súp vì súp còn nóng và mới nấu. Quán khá ồn vào giờ trưa, nhưng chúng tôi tìm được một bàn yên tĩnh ngoài trời. Nếu muốn ngồi trong nhà, bạn nên đến trước 12 giờ trưa.",
+            "es": "El viernes fui a River Café. Me gustó la sopa porque estaba caliente y recién hecha. A la hora de comer había mucho ruido en el local, pero encontramos una mesa tranquila fuera. Ve antes del mediodía si quieres sentarte dentro.",
+            "fr": "Vendredi, je suis allé au River Café. J’ai aimé la soupe parce qu’elle était chaude et venait d’être préparée. Le café était bruyant à l’heure du déjeuner, mais nous avons trouvé une table au calme dehors. Allez-y avant midi si vous voulez vous asseoir à l’intérieur.",
+            "de": "Am Freitag war ich im River Café. Die Suppe hat mir geschmeckt, weil sie heiß und frisch war. Zur Mittagszeit war es im Café laut, aber draußen fanden wir einen ruhigen Tisch. Geh vor zwölf Uhr hin, wenn du drinnen sitzen möchtest."
+          },
+          "ipa": {
+            "us": "/aɪ ˈvɪzətɪd ˈɹɪvɚ kæˈfeɪ ɑn ˈfɹaɪdeɪ. aɪ laɪkt ðə sup bɪˈkɔz ɪt wəz hɑt ænd fɹɛʃ. ðə kæˈfeɪ wəz ˈnɔɪzi æt ˈlʌntʃˌtaɪm, bʌt wi faʊnd ə ˈkwaɪət ˈteɪbəl ˌaʊtˈsaɪd. ɡoʊ bɪˈfɔɹ nun ɪf ju wɑnt tə sɪt ˌɪnˈdɔɹz/",
+            "uk": "/aɪ ˈvɪzɪtɪd ˈrɪvə ˈkæfeɪ ɒn ˈfraɪdeɪ. aɪ laɪkt ðə suːp bɪˈkɒz ɪt wəz hɒt ænd freʃ. ðə ˈkæfeɪ wəz ˈnɔɪzi æt ˈlʌntʃtaɪm, bət wiː faʊnd ə ˈkwaɪət ˈteɪbəl ˌaʊtˈsaɪd. ɡəʊ bɪˈfɔː nuːn ɪf juː wɒnt tə sɪt ˌɪnˈdɔːz/"
+          }
+        }
       }
     ],
-    "prompt": "Review a small museum that you liked for its models. The labels were hard to read. Suggest an improvement.",
-    "answer": "I visited the town museum on Sunday. I liked the models because they showed how the old boats worked. Some labels were hard to read. Larger print would help visitors."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết nhận xét có nêu lý do",
+        "es": "Escribir una reseña razonada",
+        "fr": "Rédiger un avis motivé",
+        "de": "Eine Bewertung mit Begründung schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ɹɪˈvju wɪð ə ˈɹizən/",
+        "uk": "/raɪt ə rɪˈvjuː wɪð ə ˈriːzən/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nêu một điểm tốt cụ thể và một hạn chế.",
+        "es": "Señala un punto positivo concreto y una limitación.",
+        "fr": "Relevez un point positif précis et une limite.",
+        "de": "Nenne einen konkreten Pluspunkt und eine Einschränkung."
+      },
+      "ipa": {
+        "us": "/ɡɪv wʌn spəˈsɪfɪk ˈpɑzətɪv pɔɪnt ænd wʌn ˌlɪməˈteɪʃən/",
+        "uk": "/ɡɪv wʌn spəˈsɪfɪk ˈpɒzətɪv pɔɪnt ænd wʌn ˌlɪmɪˈteɪʃən/"
+      }
+    }
   },
   {
     "id": "writing_application_cover_email",
@@ -416,20 +1808,86 @@
     "summary": "Connect a requirement to evidence from your own experience.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Name what you are applying for in the first sentence. Match a concrete example to something the reader needs. Say when you are available or what you have attached. Use a short closing appropriate to the reader."
+        "heading": "Role, evidence and availability",
+        "text": "Name the role in the first sentence. Match a concrete example to one requirement. Describe what you did so the reader can see the connection. State your availability or mention the documents you attached.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Vị trí, kinh nghiệm và thời gian có thể làm việc",
+            "es": "Puesto, experiencia y disponibilidad",
+            "fr": "Poste, expérience et disponibilité",
+            "de": "Stelle, Erfahrung und Verfügbarkeit"
+          },
+          "ipa": {
+            "us": "/ɹoʊl, ˈɛvədəns ænd əˌveɪləˈbɪləti/",
+            "uk": "/rəʊl, ˈevɪdəns ænd əˌveɪləˈbɪləti/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nêu tên vị trí ngay câu đầu. Chọn một ví dụ cụ thể phù hợp với một yêu cầu. Mô tả việc bạn đã làm để người đọc thấy được sự phù hợp. Nêu thời gian bạn có thể làm việc hoặc cho biết bạn đã đính kèm những giấy tờ nào.",
+            "es": "Menciona el puesto en la primera frase. Relaciona un ejemplo concreto con uno de los requisitos. Describe lo que hiciste para que el lector vea la relación. Indica tu disponibilidad o menciona los documentos adjuntos.",
+            "fr": "Nommez le poste dès la première phrase. Reliez un exemple concret à l’une des exigences. Décrivez ce que vous avez fait pour que le lecteur comprenne le lien. Indiquez vos disponibilités ou mentionnez les documents joints.",
+            "de": "Nenne die Stelle im ersten Satz. Verknüpfe ein konkretes Beispiel mit einer Anforderung. Beschreibe, was du getan hast, damit der Zusammenhang deutlich wird. Gib deine Verfügbarkeit an oder erwähne die beigefügten Unterlagen."
+          },
+          "ipa": {
+            "us": "/neɪm ðə ɹoʊl ɪn ðə fɝst ˈsɛntəns. mætʃ ə ˈkɑnˌkɹit ɪɡˈzæmpəl tə wʌn ɹɪˈkwaɪɚmənt. dɪˈskɹaɪb wʌt ju dɪd soʊ ðə ˈɹidɚ kæn si ðə kəˈnɛkʃən. steɪt jɚ əˌveɪləˈbɪləti ɔɹ ˈmɛnʃən ðə ˈdɑkjəmənts ju əˈtætʃt/",
+            "uk": "/neɪm ðə rəʊl ɪn ðə fɜːst ˈsentəns. mætʃ ə ˈkɒŋkriːt ɪɡˈzɑːmpəl tə wʌn rɪˈkwaɪəmənt. dɪˈskraɪb wɒt juː dɪd səʊ ðə ˈriːdə kən siː ðə kəˈnekʃən. steɪt jər əˌveɪləˈbɪləti ɔː ˈmenʃən ðə ˈdɒkjʊmənts juː əˈtætʃt/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Iâ€™m applying for the Saturday welcome desk role. At my college open day, I greeted visitors and helped them find their rooms. I can work on Saturdays from April. Thank you for considering my application."
-      },
-      {
-        "heading": "Self-check",
-        "text": "Does the example show a skill the role actually needs?"
+        "heading": "Sample application email",
+        "text": "I’m applying for the Saturday welcome desk role. At my college open day, I greeted visitors and helped them find their rooms. I can work on Saturdays from April. Thank you for considering my application.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Email ứng tuyển tham khảo",
+            "es": "Ejemplo de correo de candidatura",
+            "fr": "Exemple de courriel de candidature",
+            "de": "Beispiel für eine Bewerbungs-E-Mail"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ˌæpləˈkeɪʃən ˈiˌmeɪl/",
+            "uk": "/ˈsɑːmpəl ˌæplɪˈkeɪʃən ˈiːmeɪl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi muốn ứng tuyển vị trí trực quầy đón tiếp vào thứ Bảy. Trong ngày hội tham quan trường, tôi đã đón khách và giúp họ tìm đúng phòng. Tôi có thể làm việc vào các ngày thứ Bảy từ tháng Tư. Cảm ơn anh chị đã xem xét hồ sơ của tôi.",
+            "es": "Me presento al puesto de atención en la recepción los sábados. En la jornada de puertas abiertas de mi centro educativo, di la bienvenida a los visitantes y los ayudé a encontrar las salas que buscaban. Puedo trabajar los sábados a partir de abril. Gracias por considerar mi candidatura.",
+            "fr": "Je souhaite postuler au poste d’accueil du samedi. Lors de la journée portes ouvertes de mon établissement, j’ai accueilli les visiteurs et les ai aidés à trouver les salles qu’ils cherchaient. Je peux travailler le samedi à partir d’avril. Merci d’examiner ma candidature.",
+            "de": "Ich bewerbe mich für die Stelle am Empfang am Samstag. Beim Tag der offenen Tür an meiner Bildungseinrichtung habe ich Gäste begrüßt und ihnen geholfen, die richtigen Räume zu finden. Ab April kann ich samstags arbeiten. Vielen Dank, dass Sie meine Bewerbung berücksichtigen."
+          },
+          "ipa": {
+            "us": "/aɪm əˈplaɪɪŋ fɔɹ ðə ˈsætɚdeɪ ˈwɛlkəm dɛsk ɹoʊl. æt maɪ ˈkɑlɪdʒ ˈoʊpən deɪ, aɪ ˈɡɹitɪd ˈvɪzətɚz ænd hɛlpt ðɛm faɪnd ðɛɹ ɹumz. aɪ kæn wɝk ɑn ˈsætɚdeɪz fɹəm ˈeɪpɹəl. θæŋk ju fɔɹ kənˈsɪdəɹɪŋ maɪ ˌæpləˈkeɪʃən/",
+            "uk": "/aɪm əˈplaɪɪŋ fə ðə ˈsætədeɪ ˈwelkəm desk rəʊl. æt maɪ ˈkɒlɪdʒ ˈəʊpən deɪ, aɪ ˈɡriːtɪd ˈvɪzɪtəz ænd helpt ðem faɪnd ðeə ruːmz. aɪ kən wɜːk ɒn ˈsætədeɪz frəm ˈeɪprəl. θæŋk juː fə kənˈsɪdərɪŋ maɪ ˌæplɪˈkeɪʃən/"
+          }
+        }
       }
     ],
-    "prompt": "Apply to volunteer at a weekend book fair. You have sorted donations before and can work Sunday mornings.",
-    "answer": "Dear Book Fair Team,\nIâ€™m applying for the volunteer role at the weekend book fair. I have sorted book donations for my local library, so I can help organise the stock. Iâ€™m available on Sunday mornings.\nBest wishes,\nSam"
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết email ứng tuyển ngắn gọn",
+        "es": "Redactar un correo breve de candidatura",
+        "fr": "Rédiger un court courriel de candidature",
+        "de": "Eine kurze Bewerbungs-E-Mail schreiben"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ʃɔɹt ˌæpləˈkeɪʃən ˈiˌmeɪl/",
+        "uk": "/raɪt ə ʃɔːt ˌæplɪˈkeɪʃən ˈiːmeɪl/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Dùng một ví dụ từ kinh nghiệm của bạn để cho thấy bạn đáp ứng một yêu cầu của vị trí.",
+        "es": "Relaciona un requisito con un ejemplo de tu propia experiencia.",
+        "fr": "Reliez une exigence du poste à un exemple tiré de votre expérience.",
+        "de": "Zeige anhand eines Beispiels aus deiner Erfahrung, dass du eine Anforderung erfüllst."
+      },
+      "ipa": {
+        "us": "/kəˈnɛkt ə ɹɪˈkwaɪɚmənt tə ˈɛvədəns fɹəm jɚ oʊn ɪkˈspɪɹiəns/",
+        "uk": "/kəˈnekt ə rɪˈkwaɪəmənt tə ˈevɪdəns frəm jər əʊn ɪkˈspɪəriəns/"
+      }
+    }
   },
   {
     "id": "writing_incident_report",
@@ -440,20 +1898,86 @@
     "summary": "Distinguish observation, reports from others and actions taken.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Record the order of events. Attribute anything you did not observe. Use times where known and leave a cause open when evidence is missing. End with the action already taken or a specific recommendation."
+        "heading": "Timeline and sources",
+        "text": "Record events in order and give times where known. Identify the source of any second-hand detail. Leave the cause open if evidence is missing. End with the action taken and any follow-up still needed.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trình tự và nguồn thông tin",
+            "es": "Cronología y fuentes",
+            "fr": "Chronologie et sources",
+            "de": "Zeitlicher Ablauf und Quellen"
+          },
+          "ipa": {
+            "us": "/ˈtaɪmˌlaɪn ænd ˈsɔɹsəz/",
+            "uk": "/ˈtaɪmlaɪn ænd ˈsɔːsɪz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Ghi các sự việc theo trình tự và nêu giờ nếu biết. Chỉ rõ nguồn của thông tin bạn nghe lại. Để ngỏ nguyên nhân nếu chưa đủ bằng chứng. Kết thúc bằng biện pháp đã thực hiện và những việc vẫn cần theo dõi.",
+            "es": "Registra los hechos en orden e indica la hora cuando se conozca. Identifica la fuente de cualquier dato indirecto. Deja abierta la causa si faltan pruebas. Termina con las medidas tomadas y el seguimiento que aún haga falta.",
+            "fr": "Consignez les faits dans l’ordre et indiquez l’heure lorsqu’elle est connue. Précisez la source de tout élément rapporté par un tiers. Laissez la cause ouverte en l’absence de preuves. Terminez par les mesures prises et les suites encore nécessaires.",
+            "de": "Halte die Ereignisse in ihrer Reihenfolge fest und gib bekannte Uhrzeiten an. Nenne die Quelle aller Angaben aus zweiter Hand. Lass die Ursache offen, wenn Belege fehlen. Schließe mit den ergriffenen Maßnahmen und dem weiteren Handlungsbedarf ab."
+          },
+          "ipa": {
+            "us": "/ɹɪˈkɔɹd ɪˈvɛnts ɪn ˈɔɹdɚ ænd ɡɪv taɪmz wɛɹ noʊn. aɪˈdɛntəˌfaɪ ðə sɔɹs əv ˈɛni ˌsɛkəndˈhænd dɪˈteɪl. liv ðə kɔz ˈoʊpən ɪf ˈɛvədəns ɪz ˈmɪsɪŋ. ɛnd wɪð ði ˈækʃən ˈteɪkən ænd ˈɛni ˈfɑloʊˌʌp stɪl ˈnidɪd/",
+            "uk": "/rɪˈkɔːd ɪˈvents ɪn ˈɔːdər ænd ɡɪv taɪmz weə nəʊn. aɪˈdentɪfaɪ ðə sɔːs əv ˈeni ˌsekəndˈhænd ˈdiːteɪl. liːv ðə kɔːz ˈəʊpən ɪf ˈevɪdəns ɪz ˈmɪsɪŋ. end wɪð ði ˈækʃən ˈteɪkən ænd ˈeni ˈfɒləʊʌp stɪl ˈniːdɪd/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "At 10:20, I saw water on the floor near the lift. A visitor said the area had been dry five minutes earlier. I placed a warning sign by the lift and called maintenance. The source of the water had not been identified when I left."
-      },
-      {
-        "heading": "Self-check",
-        "text": "Is each reported detail clearly attributed? Have you avoided turning a possible cause into a finding?"
+        "heading": "Sample incident report",
+        "text": "At 10:20, I saw water on the floor near the lift. A visitor said the area had been dry five minutes earlier. I placed a warning sign by the lift and called maintenance. The source of the water had not been identified when I left.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Báo cáo sự cố tham khảo",
+            "es": "Ejemplo de informe de incidente",
+            "fr": "Exemple de rapport d’incident",
+            "de": "Beispiel für einen Vorfallbericht"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ˈɪnsədənt ɹɪˈpɔɹt/",
+            "uk": "/ˈsɑːmpəl ˈɪnsɪdənt rɪˈpɔːt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Lúc 10 giờ 20, tôi thấy nước trên sàn gần thang máy. Một khách cho biết khu vực đó vẫn khô ráo năm phút trước. Tôi đặt biển cảnh báo cạnh thang máy và gọi bộ phận bảo trì. Khi tôi rời đi, vẫn chưa xác định được nước chảy từ đâu.",
+            "es": "A las 10:20 vi agua en el suelo cerca del ascensor. Un visitante dijo que la zona estaba seca cinco minutos antes. Puse una señal de advertencia junto al ascensor y llamé a mantenimiento. Cuando me fui, aún no se había identificado el origen del agua.",
+            "fr": "À 10 h 20, j’ai vu de l’eau sur le sol près de l’ascenseur. Un visiteur a dit que le sol était sec cinq minutes plus tôt. J’ai placé un panneau d’avertissement près de l’ascenseur et appelé le service de maintenance. À mon départ, l’origine de l’eau n’avait pas été déterminée.",
+            "de": "Um 10:20 Uhr sah ich Wasser auf dem Boden in der Nähe des Aufzugs. Ein Besucher sagte, der Bereich sei fünf Minuten zuvor trocken gewesen. Ich stellte ein Warnschild neben den Aufzug und rief den technischen Dienst. Als ich ging, war die Herkunft des Wassers noch ungeklärt."
+          },
+          "ipa": {
+            "us": "/æt tɛn ˈtwɛnti, aɪ sɔ ˈwɔtɚ ɑn ðə flɔɹ nɪɹ ðə lɪft. ə ˈvɪzətɚ sɛd ði ˈɛɹiə hæd bɪn dɹaɪ faɪv ˈmɪnəts ˈɝliɚ. aɪ pleɪst ə ˈwɔɹnɪŋ saɪn baɪ ðə lɪft ænd kɔld ˈmeɪntənəns. ðə sɔɹs əv ðə ˈwɔtɚ hæd nɑt bɪn aɪˈdɛntəˌfaɪd wɛn aɪ lɛft/",
+            "uk": "/æt ten ˈtwenti, aɪ sɔː ˈwɔːtər ɒn ðə flɔː nɪə ðə lɪft. ə ˈvɪzɪtə sed ði ˈeəriə hæd bɪn draɪ faɪv ˈmɪnɪts ˈɜːliə. aɪ pleɪst ə ˈwɔːnɪŋ saɪn baɪ ðə lɪft ænd kɔːld ˈmeɪntənəns. ðə sɔːs əv ðə ˈwɔːtə hæd nɒt bɪn aɪˈdentɪfaɪd wen aɪ left/"
+          }
+        }
       }
     ],
-    "prompt": "Write a report. At 14:05 you found a rear door open. A colleague said she heard a loud noise earlier. You closed the door and asked security to check the latch.",
-    "answer": "At 14:05, I found the rear door open. A colleague reported hearing a loud noise earlier. I closed the door and asked security to check the latch. The reason the door was open had not been established."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết báo cáo sự cố từ ghi chép",
+        "es": "Redactar un informe de incidente a partir de notas",
+        "fr": "Rédiger un rapport d’incident à partir de notes",
+        "de": "Aus Notizen einen Vorfallbericht erstellen"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ən ˈɪnsədənt ɹɪˈpɔɹt fɹəm noʊts/",
+        "uk": "/raɪt ən ˈɪnsɪdənt rɪˈpɔːt frəm nəʊts/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Phân biệt điều bạn quan sát, thông tin do người khác cung cấp và biện pháp đã thực hiện.",
+        "es": "Distingue lo que observaste, lo que te contaron otras personas y las medidas tomadas.",
+        "fr": "Distinguez les faits observés, les témoignages et les mesures prises.",
+        "de": "Unterscheide eigene Beobachtungen, Aussagen anderer und ergriffene Maßnahmen."
+      },
+      "ipa": {
+        "us": "/dɪˈstɪŋɡwɪʃ ˌɑbzɚˈveɪʃən, ɹɪˈpɔɹts fɹəm ˈʌðɚz ænd ˈækʃənz ˈteɪkən/",
+        "uk": "/dɪˈstɪŋɡwɪʃ ˌɒbzəˈveɪʃən, rɪˈpɔːts frəm ˈʌðəz ænd ˈækʃənz ˈteɪkən/"
+      }
+    }
   },
   {
     "id": "writing_rebuttal_letter",
@@ -464,20 +1988,86 @@
     "summary": "Show what changed and justify any decision to retain wording.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "Answer each point separately. Identify the revision and its location. If you retain wording, acknowledge the concern and explain the evidence or scope that supports it. Quote revised text only when it helps the editor verify the change."
+        "heading": "Point-by-point response",
+        "text": "Answer each point separately. State what you changed and where the editor can find it. If you keep the original wording, acknowledge the concern and explain why the evidence supports that wording.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Phản hồi theo từng góp ý",
+            "es": "Respuesta punto por punto",
+            "fr": "Réponse point par point",
+            "de": "Punktweise Antwort"
+          },
+          "ipa": {
+            "us": "/ˈpɔɪnt baɪ ˈpɔɪnt ɹɪˈspɑns/",
+            "uk": "/ˈpɔɪnt baɪ ˈpɔɪnt rɪˈspɒns/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trả lời riêng từng góp ý. Nêu nội dung đã sửa và vị trí để biên tập viên dễ kiểm tra. Nếu giữ nguyên cách diễn đạt, hãy ghi nhận mối lo ngại và giải thích vì sao bằng chứng ủng hộ cách viết đó.",
+            "es": "Responde a cada observación por separado. Indica qué cambiaste y dónde puede encontrarlo el editor. Si mantienes la redacción original, reconoce la preocupación y explica por qué las pruebas respaldan esa formulación.",
+            "fr": "Répondez séparément à chaque remarque. Précisez ce que vous avez modifié et où l’équipe éditoriale peut le trouver. Si vous conservez la formulation initiale, reconnaissez la difficulté soulevée et expliquez pourquoi les éléments disponibles justifient ce choix.",
+            "de": "Beantworte jeden Punkt einzeln. Nenne die Änderung und die Stelle, an der die Redaktion sie findet. Wenn du die ursprüngliche Formulierung beibehältst, gehe auf das Bedenken ein und erkläre, warum die Belege diese Wortwahl stützen."
+          },
+          "ipa": {
+            "us": "/ˈænsɚ itʃ pɔɪnt ˈsɛpəɹətli. steɪt wʌt ju tʃeɪndʒd ænd wɛɹ ði ˈɛdətɚ kæn faɪnd ɪt. ɪf ju kip ði əˈɹɪdʒənəl ˈwɝdɪŋ, əkˈnɑlɪdʒ ðə kənˈsɝn ænd ɪkˈspleɪn waɪ ði ˈɛvədəns səˈpɔɹts ðæt ˈwɝdɪŋ/",
+            "uk": "/ˈɑːnsər iːtʃ pɔɪnt ˈsepərətli. steɪt wɒt juː tʃeɪndʒd ænd weər ði ˈedɪtə kən faɪnd ɪt. ɪf juː kiːp ði əˈrɪdʒɪnəl ˈwɜːdɪŋ, əkˈnɒlɪdʒ ðə kənˈsɜːn ænd ɪkˈspleɪn waɪ ði ˈevɪdəns səˈpɔːts ðæt ˈwɜːdɪŋ/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "Comment: Clarify the sample.\nResponse: We now state in paragraph 2 that the survey covered weekday visitors at two branches. We also narrowed the conclusion to those visitors."
-      },
-      {
-        "heading": "Self-check",
-        "text": "Can the reader locate the change and understand why you kept the table?"
+        "heading": "Sample reply",
+        "text": "Comment: Clarify the sample.\nResponse: We now state in paragraph 2 that the survey covered weekday visitors at two branches. We also narrowed the conclusion to those visitors.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Phản hồi tham khảo",
+            "es": "Ejemplo de respuesta",
+            "fr": "Exemple de réponse",
+            "de": "Beispielantwort"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl ɹɪˈplaɪ/",
+            "uk": "/ˈsɑːmpəl rɪˈplaɪ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Góp ý: Làm rõ mẫu khảo sát.\nPhản hồi: Đoạn 2 nay ghi rõ khảo sát chỉ gồm khách đến hai chi nhánh vào các ngày trong tuần. Chúng tôi cũng đã giới hạn kết luận trong phạm vi nhóm khách đó.",
+            "es": "Comentario: Aclaren la composición de la muestra.\nRespuesta: Ahora indicamos en el párrafo 2 que la encuesta incluyó a las personas que visitaron dos sucursales entre semana. También limitamos la conclusión a esas personas.",
+            "fr": "Remarque : précisez la composition de l’échantillon.\nRéponse : nous précisons désormais au paragraphe 2 que l’enquête portait sur les personnes venues en semaine dans deux agences. Nous avons également limité la conclusion à ces personnes.",
+            "de": "Anmerkung: Präzisieren Sie die Stichprobe.\nAntwort: In Absatz 2 steht jetzt, dass die Befragung Menschen erfasste, die zwei Filialen an Wochentagen besuchten. Wir haben auch die Schlussfolgerung auf diese Personen beschränkt."
+          },
+          "ipa": {
+            "us": "/ˈkɑmɛnt, ˈklɛɹəˌfaɪ ðə ˈsæmpəl. ɹɪˈspɑns, wi naʊ steɪt ɪn ˈpæɹəˌɡɹæf tu ðæt ðə ˈsɝˌveɪ ˈkʌvɚd ˈwikˌdeɪ ˈvɪzətɚz æt tu ˈbɹæntʃəz. wi ˈɔlsoʊ ˈnæɹoʊd ðə kənˈkluʒən tə ðoʊz ˈvɪzətɚz/",
+            "uk": "/ˈkɒment, ˈklærɪfaɪ ðə ˈsɑːmpəl. rɪˈspɒns, wiː naʊ steɪt ɪn ˈpærəɡrɑːf tuː ðæt ðə ˈsɜːveɪ ˈkʌvəd ˈwiːkdeɪ ˈvɪzɪtəz æt tuː ˈbrɑːntʃɪz. wiː ˈɔːlsəʊ ˈnærəʊd ðə kənˈkluːʒən tə ðəʊz ˈvɪzɪtəz/"
+          }
+        }
       }
     ],
-    "prompt": "The editor asks you to distinguish survey responses from attendance records and to remove the month-by-month table. Explain that you clarified the sources and kept the table because the annual total masks a closure.",
-    "answer": "We have clarified in Methods that satisfaction comes from survey responses and monthly visit counts come from attendance records. We retained the monthly table because the annual total masks the closure period. The caption now identifies the closure months so readers can interpret those figures."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết thư phản hồi góp ý biên tập",
+        "es": "Redactar una respuesta a los comentarios editoriales",
+        "fr": "Rédiger une réponse aux remarques éditoriales",
+        "de": "Auf redaktionelle Rückmeldungen antworten"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə ɹɪˈspɑns tə ˌɛdəˈtɔɹiəl ˈfidˌbæk/",
+        "uk": "/raɪt ə rɪˈspɒns tə ˌedɪˈtɔːriəl ˈfiːdbæk/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nêu rõ những gì đã sửa và giải thích lý do nếu giữ nguyên cách diễn đạt.",
+        "es": "Indica qué cambió y justifica cualquier decisión de mantener la redacción.",
+        "fr": "Indiquez ce qui a changé et justifiez toute décision de conserver une formulation.",
+        "de": "Zeige, was sich geändert hat, und begründe, warum eine Formulierung gegebenenfalls bestehen bleibt."
+      },
+      "ipa": {
+        "us": "/ʃoʊ wʌt tʃeɪndʒd ænd ˈdʒʌstəˌfaɪ ˈɛni dɪˈsɪʒən tə ɹɪˈteɪn ˈwɝdɪŋ/",
+        "uk": "/ʃəʊ wɒt tʃeɪndʒd ænd ˈdʒʌstɪfaɪ ˈeni dɪˈsɪʒən tə rɪˈteɪn ˈwɜːdɪŋ/"
+      }
+    }
   },
   {
     "id": "writing_evidence_correction",
@@ -488,19 +2078,85 @@
     "summary": "Correct the record and explain which conclusions are affected.",
     "sections": [
       {
-        "heading": "Writing strategy",
-        "text": "State the original error and corrected result up front. Explain its cause if established. Trace the correction through each affected conclusion and state what evidence still supports any conclusion you retain. Give enough detail for someone who used the original figure to repair their own work."
+        "heading": "Error, correction and impact",
+        "text": "State the error and the corrected result first. Explain the cause if known. Identify which conclusions change and which still hold. Name the tables or charts you updated so readers can revise work based on the original figures.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Sai sót, đính chính và ảnh hưởng",
+            "es": "Error, corrección e impacto",
+            "fr": "Erreur, rectification et conséquences",
+            "de": "Fehler, Korrektur und Auswirkungen"
+          },
+          "ipa": {
+            "us": "/ˈɛɹɚ, kəˈɹɛkʃən ænd ˈɪmpækt/",
+            "uk": "/ˈerə, kəˈrekʃən ænd ˈɪmpækt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nêu sai sót và kết quả đã sửa ngay từ đầu. Giải thích nguyên nhân nếu đã xác định được. Chỉ rõ kết luận nào thay đổi và kết luận nào vẫn đúng. Nêu những bảng hoặc biểu đồ đã cập nhật để người đọc có thể sửa phần việc dựa trên số liệu cũ.",
+            "es": "Indica primero el error y el resultado corregido. Explica la causa si se conoce. Señala qué conclusiones cambian y cuáles siguen siendo válidas. Identifica las tablas o gráficos actualizados para que los lectores puedan revisar sus trabajos basados en las cifras originales.",
+            "fr": "Indiquez d’abord l’erreur et le résultat corrigé. Expliquez la cause si elle est connue. Précisez quelles conclusions changent et lesquelles restent valables. Nommez les tableaux ou graphiques mis à jour pour que les lecteurs puissent réviser leurs travaux fondés sur les chiffres initiaux.",
+            "de": "Nenne zuerst den Fehler und das korrigierte Ergebnis. Erkläre die Ursache, sofern sie bekannt ist. Gib an, welche Schlussfolgerungen sich ändern und welche weiterhin gelten. Nenne die aktualisierten Tabellen oder Diagramme, damit Leser ihre Berechnungen auf Basis der ursprünglichen Zahlen korrigieren können."
+          },
+          "ipa": {
+            "us": "/steɪt ði ˈɛɹɚ ænd ðə kəˈɹɛktɪd ɹɪˈzʌlt fɝst. ɪkˈspleɪn ðə kɔz ɪf noʊn. aɪˈdɛntəˌfaɪ wɪtʃ kənˈkluʒənz tʃeɪndʒ ænd wɪtʃ stɪl hoʊld. neɪm ðə ˈteɪbəlz ɔɹ tʃɑɹts ju ʌpˈdeɪtɪd soʊ ˈɹidɚz kæn ɹɪˈvaɪz wɝk beɪst ɑn ði əˈɹɪdʒənəl ˈfɪɡjɚz/",
+            "uk": "/steɪt ði ˈerər ænd ðə kəˈrektɪd rɪˈzʌlt fɜːst. ɪkˈspleɪn ðə kɔːz ɪf nəʊn. aɪˈdentɪfaɪ wɪtʃ kənˈkluːʒənz tʃeɪndʒ ænd wɪtʃ stɪl həʊld. neɪm ðə ˈteɪbəlz ɔː tʃɑːts juː ʌpˈdeɪtɪd səʊ ˈriːdəz kən rɪˈvaɪz wɜːk beɪst ɒn ði əˈrɪdʒɪnəl ˈfɪɡəz/"
+          }
+        }
       },
       {
-        "heading": "Worked example",
-        "text": "In the original briefing, we reported 68 completed applications. The correct count is 61 because seven duplicate records were included. This lowers the completion rate from 68% to 61%; completion is still above the 50% benchmark. Table 2 and the chart have been updated."
-      },
-      {
-        "heading": "Self-check",
-        "text": "Are the count, percentage and benchmark conclusion mutually consistent?"
+        "heading": "Sample correction",
+        "text": "In the original briefing, we reported 68 completed applications out of 100. The correct count is 61 because seven duplicate records were included. The corrected rate is 61%, which remains above the 50% benchmark. We have updated Table 2 and the chart.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Đính chính tham khảo",
+            "es": "Ejemplo de corrección",
+            "fr": "Exemple de rectificatif",
+            "de": "Beispielberichtigung"
+          },
+          "ipa": {
+            "us": "/ˈsæmpəl kəˈɹɛkʃən/",
+            "uk": "/ˈsɑːmpəl kəˈrekʃən/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trong báo cáo ban đầu, chúng tôi ghi nhận 68 trong số 100 hồ sơ đã hoàn tất. Con số đúng là 61 vì đã tính nhầm bảy bản ghi trùng. Tỷ lệ sau đính chính là 61%, vẫn cao hơn mốc 50%. Chúng tôi đã cập nhật Bảng 2 và biểu đồ.",
+            "es": "En el informe original indicamos que se habían completado 68 de 100 solicitudes. La cifra correcta es 61 porque se incluyeron siete registros duplicados. La tasa corregida es del 61 %, aún por encima del umbral de referencia del 50 %. Hemos actualizado la tabla 2 y el gráfico.",
+            "fr": "Dans la note initiale, nous indiquions que 68 demandes sur 100 avaient été complétées. Le chiffre exact est de 61, car sept doublons avaient été comptabilisés. Le taux corrigé est de 61 %, toujours au-dessus du seuil de référence de 50 %. Nous avons mis à jour le tableau 2 et le graphique.",
+            "de": "Im ursprünglichen Bericht gaben wir an, dass 68 von 100 Anträgen vollständig eingereicht worden waren. Die richtige Zahl ist 61, da sieben doppelte Einträge mitgezählt wurden. Die korrigierte Quote liegt bei 61 % und damit weiterhin über dem Richtwert von 50 %. Wir haben Tabelle 2 und die Grafik aktualisiert."
+          },
+          "ipa": {
+            "us": "/ɪn ði əˈɹɪdʒənəl ˈbɹifɪŋ, wi ɹɪˈpɔɹtɪd ˌsɪksti ˈeɪt kəmˈplitɪd ˌæpləˈkeɪʃənz aʊt əv wʌn ˈhʌndɹəd. ðə kəˈɹɛkt kaʊnt ɪz ˌsɪksti ˈwʌn bɪˈkɔz ˈsɛvən ˈdupləkət ˈɹɛkɚdz wɚ ɪnˈkludɪd. ðə kəˈɹɛktɪd ɹeɪt ɪz ˌsɪksti ˈwʌn pɚˈsɛnt, wɪtʃ ɹɪˈmeɪnz əˈbʌv ðə ˈfɪfti pɚˈsɛnt ˈbɛntʃˌmɑɹk. wi hæv ʌpˈdeɪtɪd ˈteɪbəl tu ænd ðə tʃɑɹt/",
+            "uk": "/ɪn ði əˈrɪdʒɪnəl ˈbriːfɪŋ, wiː rɪˈpɔːtɪd ˌsɪksti ˈeɪt kəmˈpliːtɪd ˌæplɪˈkeɪʃənz aʊt əv wʌn ˈhʌndrəd. ðə kəˈrekt kaʊnt ɪz ˌsɪksti ˈwʌn bɪˈkɒz ˈsevən ˈdjuːplɪkət ˈrekɔːdz wər ɪnˈkluːdɪd. ðə kəˈrektɪd reɪt ɪz ˌsɪksti ˈwʌn pəˈsent, wɪtʃ rɪˈmeɪnz əˈbʌv ðə ˈfɪfti pəˈsent ˈbentʃmɑːk. wiː hæv ʌpˈdeɪtɪd ˈteɪbəl tuː ænd ðə tʃɑːt/"
+          }
+        }
       }
     ],
-    "prompt": "A report claimed 34 of 40 sites met a target, including four sites whose records were provisional. Verification found that two of those four fell short. The benchmark was 80%. Draft a correction.",
-    "answer": "Our report stated that 34 of 40 sites met the target. Two sites counted on provisional records fell short on verification, bringing the confirmed count to 32 of 40. The corrected rate is 80%, so the group met the benchmark exactly. The original claim that it exceeded the benchmark has been corrected."
+    "title_annotations": {
+      "translations": {
+        "vi": "Viết đính chính rõ ràng cho kết quả đã công bố",
+        "es": "Redactar una corrección transparente de un resultado publicado",
+        "fr": "Rédiger un rectificatif transparent pour un résultat publié",
+        "de": "Ein veröffentlichtes Ergebnis nachvollziehbar korrigieren"
+      },
+      "ipa": {
+        "us": "/ɹaɪt ə tɹænsˈpɛɹənt kəˈɹɛkʃən tə ə ˈpʌblɪʃt ɹɪˈzʌlt/",
+        "uk": "/raɪt ə trænsˈpærənt kəˈrekʃən tə ə ˈpʌblɪʃt rɪˈzʌlt/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Đính chính thông tin đã công bố và giải thích những kết luận nào bị ảnh hưởng.",
+        "es": "Corrige la información publicada y explica qué conclusiones se ven afectadas.",
+        "fr": "Corrigez les informations publiées et précisez quelles conclusions sont touchées.",
+        "de": "Berichtige die veröffentlichten Angaben und erläutere, welche Schlussfolgerungen betroffen sind."
+      },
+      "ipa": {
+        "us": "/kəˈɹɛkt ðə ˈɹɛkɚd ænd ɪkˈspleɪn wɪtʃ kənˈkluʒənz ɑɹ əˈfɛktɪd/",
+        "uk": "/kəˈrekt ðə ˈrekɔːd ænd ɪkˈspleɪn wɪtʃ kənˈkluːʒənz ɑːr əˈfektɪd/"
+      }
+    }
   }
 ]

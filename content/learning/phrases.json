@@ -9,15 +9,85 @@
     "sections": [
       {
         "heading": "Key idea",
-        "text": "Good morning and Hi suit different registers. Reply to Nice to meet you with Nice to meet you too."
+        "text": "Good morning and Hi suit different registers. Reply to Nice to meet you with Nice to meet you too.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Điểm chính",
+            "es": "Idea principal",
+            "fr": "Idée principale",
+            "de": "Grundidee"
+          },
+          "ipa": {
+            "us": "/ki aɪˈdiə/",
+            "uk": "/kiː aɪˈdɪə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Good morning và Hi phù hợp với các mức độ trang trọng khác nhau. Khi ai đó nói Nice to meet you (Rất vui được gặp bạn), có thể đáp Nice to meet you too (Tôi cũng rất vui được gặp bạn).",
+            "es": "Good morning y Hi corresponden a distintos grados de formalidad. Responde a Nice to meet you (Encantado de conocerte) con Nice to meet you too (Igualmente).",
+            "fr": "Good morning et Hi conviennent à des registres différents. Répondez à Nice to meet you (Ravi de vous rencontrer) par Nice to meet you too (Moi aussi).",
+            "de": "Good morning und Hi passen zu unterschiedlichen Gesprächssituationen. Auf Nice to meet you (Schön, dich kennenzulernen) kannst du mit Nice to meet you too (Freut mich auch) antworten."
+          },
+          "ipa": {
+            "us": "/ɡʊd ˈmɔɹnɪŋ ənd haɪ sut ˈdɪfɹənt ˈɹɛdʒɪstɚz. ɹɪˈplaɪ tə naɪs tə mit ju wɪð naɪs tə mit ju tu/",
+            "uk": "/ɡʊd ˈmɔːnɪŋ ənd haɪ suːt ˈdɪfrənt ˈredʒɪstəz. rɪˈplaɪ tə naɪs tə miːt juː wɪð naɪs tə miːt juː tuː/"
+          }
+        }
       },
       {
         "heading": "Worked example",
-        "text": "Reply to Thank you with You’re welcome or No problem in a casual setting. As a polite reply to an apology, try That’s all right."
+        "text": "Reply to Thank you with You’re welcome or No problem in a casual setting. As a polite reply to an apology, try That’s all right.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ minh họa",
+            "es": "Ejemplo comentado",
+            "fr": "Exemple commenté",
+            "de": "Erläutertes Beispiel"
+          },
+          "ipa": {
+            "us": "/wɝkt ɪɡˈzæmpəl/",
+            "uk": "/wɜːkt ɪɡˈzɑːmpəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Khi nghe Thank you, có thể đáp You’re welcome (Không có gì) hoặc No problem (Không sao đâu) trong tình huống thân mật. Để đáp lại lời xin lỗi một cách lịch sự, có thể nói That’s all right (Không sao đâu).",
+            "es": "Responde a Thank you con You’re welcome (De nada) o, en un contexto informal, No problem (No hay problema). Para aceptar una disculpa con cortesía, puedes decir That’s all right (No pasa nada).",
+            "fr": "Répondez à Thank you par You’re welcome (Je vous en prie) ou, dans un cadre familier, No problem (Pas de souci). Pour répondre poliment à des excuses, vous pouvez dire That’s all right (Ce n’est pas grave).",
+            "de": "Antworte auf Thank you mit You’re welcome (Gern geschehen) oder in lockerer Runde mit No problem (Kein Problem). Auf eine Entschuldigung kannst du höflich mit That’s all right (Schon gut) reagieren."
+          },
+          "ipa": {
+            "us": "/ɹɪˈplaɪ tə θæŋk ju wɪð jɚ ˈwɛlkəm ɔɹ noʊ ˈpɹɑbləm ɪn ə ˈkæʒuəl ˈsɛtɪŋ. æz ə pəˈlaɪt ɹɪˈplaɪ tə ən əˈpɑlədʒi, tɹaɪ ðæts ɔl ɹaɪt/",
+            "uk": "/rɪˈplaɪ tə θæŋk juː wɪð jə ˈwelkəm ɔː nəʊ ˈprɒbləm ɪn ə ˈkæʒuəl ˈsetɪŋ. æz ə pəˈlaɪt rɪˈplaɪ tə ən əˈpɒlədʒi, traɪ ðæts ɔːl raɪt/"
+          }
+        }
       }
     ],
-    "prompt": "Respond to: Thanks for showing me the room.",
-    "answer": "You’re welcome."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cách chào hỏi và đáp lời thường ngày",
+        "es": "Fórmulas sociales cotidianas",
+        "fr": "Formules de politesse au quotidien",
+        "de": "Alltägliche Gruß- und Höflichkeitsformeln"
+      },
+      "ipa": {
+        "us": "/ˈɛvriˌdeɪ ˈsoʊʃəl ɪkˈsprɛʃənz/",
+        "uk": "/ˈevrideɪ ˈsəʊʃəl ɪkˈspreʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Đáp lại lời chào và lời cảm ơn một cách tự nhiên.",
+        "es": "Responde con naturalidad a los saludos y agradecimientos.",
+        "fr": "Répondez naturellement aux salutations et aux remerciements.",
+        "de": "Reagiere natürlich auf Begrüßungen und Dank."
+      },
+      "ipa": {
+        "us": "/rɪˈspɑnd ˈnætʃərəli tə ˈɡritɪŋz ənd θæŋks/",
+        "uk": "/rɪˈspɒnd ˈnætʃərəli tə ˈɡriːtɪŋz ənd θæŋks/"
+      }
+    }
   },
   {
     "id": "phrases_collocations",
@@ -29,15 +99,85 @@
     "sections": [
       {
         "heading": "Natural combinations",
-        "text": "Make a decision, take a break, do homework and have a chat are common combinations. Learn the verb and its noun as a unit."
+        "text": "Make a decision, take a break, do homework and have a chat are common combinations. Learn the verb and its noun as a unit.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Kết hợp tự nhiên",
+            "es": "Combinaciones naturales",
+            "fr": "Associations naturelles",
+            "de": "Geläufige Kombinationen"
+          },
+          "ipa": {
+            "us": "/ˈnætʃərəl ˌkɑmbəˈneɪʃənz/",
+            "uk": "/ˈnætʃərəl ˌkɒmbɪˈneɪʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Make a decision (đưa ra quyết định), take a break (nghỉ giải lao), do homework (làm bài tập về nhà) và have a chat (trò chuyện) là những cách kết hợp thường gặp. Hãy ghi nhớ động từ cùng với danh từ đi kèm.",
+            "es": "Make a decision (tomar una decisión), take a break (hacer una pausa), do homework (hacer los deberes) y have a chat (charlar) son combinaciones frecuentes. Aprende el verbo junto con su sustantivo.",
+            "fr": "Make a decision (prendre une décision), take a break (faire une pause), do homework (faire ses devoirs) et have a chat (bavarder) sont des associations courantes. Retenez le verbe et le nom qui l’accompagne comme un ensemble.",
+            "de": "Make a decision (eine Entscheidung treffen), take a break (eine Pause machen), do homework (Hausaufgaben machen) und have a chat (sich unterhalten) sind geläufige Kombinationen. Lerne das Verb zusammen mit seinem Nomen."
+          },
+          "ipa": {
+            "us": "/meɪk ə dɪˈsɪʒən, teɪk ə bɹeɪk, du ˈhoʊmˌwɝk ənd hæv ə tʃæt ɑɹ ˈkɑmən ˌkɑmbəˈneɪʃənz. lɝn ðə vɝb ənd ɪts naʊn əz ə ˈjunɪt/",
+            "uk": "/meɪk ə dɪˈsɪʒən, teɪk ə breɪk, duː ˈhəʊmwɜːk ənd hæv ə tʃæt ɑː ˈkɒmən ˌkɒmbɪˈneɪʃənz. lɜːn ðə vɜːb ənd ɪts naʊn əz ə ˈjuːnɪt/"
+          }
+        }
       },
       {
         "heading": "Whole expressions",
-        "text": "We made a decision after lunch. Let's take a short break. Can we have a quick chat? Adjectives such as short and quick can fit between the verb and noun."
+        "text": "We made a decision after lunch. Let's take a short break. Can we have a quick chat? Adjectives such as short and quick can fit between the verb and noun.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Dùng cả cụm trong câu",
+            "es": "Expresiones en contexto",
+            "fr": "Expressions en contexte",
+            "de": "Wendungen im Satz"
+          },
+          "ipa": {
+            "us": "/hoʊl ɪkˈsprɛʃənz/",
+            "uk": "/həʊl ɪkˈspreʃənz/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chúng tôi đã đưa ra quyết định sau bữa trưa. Nghỉ giải lao một lát nhé. Chúng ta nói chuyện một chút được không? Trong take a short break và have a quick chat, short và quick bổ nghĩa cho danh từ đi kèm.",
+            "es": "Tomamos una decisión después de comer. Hagamos una pausa breve. ¿Podemos hablar un momento? En take a short break y have a quick chat, short y quick modifican al sustantivo correspondiente.",
+            "fr": "Nous avons pris une décision après le déjeuner. Faisons une petite pause. On peut discuter un instant ? Dans take a short break et have a quick chat, short et quick qualifient le nom qui suit.",
+            "de": "Nach dem Mittagessen trafen wir eine Entscheidung. Machen wir eine kurze Pause. Können wir kurz reden? In take a short break und have a quick chat beschreiben short und quick das jeweilige Nomen näher."
+          },
+          "ipa": {
+            "us": "/wi meɪd ə dɪˈsɪʒən ˈæftɚ lʌntʃ. lɛts teɪk ə ʃɔɹt bɹeɪk. kæn wi hæv ə kwɪk tʃæt? ˈædʒɪktɪvz sʌtʃ əz ʃɔɹt ənd kwɪk kən fɪt bɪˈtwin ðə vɝb ənd naʊn/",
+            "uk": "/wiː meɪd ə dɪˈsɪʒən ˈɑːftə lʌntʃ. lets teɪk ə ʃɔːt breɪk. kæn wiː hæv ə kwɪk tʃæt? ˈædʒɪktɪvz sʌtʃ əz ʃɔːt ənd kwɪk kən fɪt bɪˈtwiːn ðə vɜːb ənd naʊn/"
+          }
+        }
       }
     ],
-    "prompt": "Choose the verbs: ___ a decision and ___ a break.",
-    "answer": "make a decision; take a break."
+    "title_annotations": {
+      "translations": {
+        "vi": "Các kết hợp động từ và danh từ thường gặp",
+        "es": "Colocaciones frecuentes de verbo y sustantivo",
+        "fr": "Collocations courantes entre verbe et nom",
+        "de": "Häufige Verb-Nomen-Kollokationen"
+      },
+      "ipa": {
+        "us": "/ˈkɑmən vɝb naʊn ˌkɑləˈkeɪʃənz/",
+        "uk": "/ˈkɒmən vɜːb naʊn ˌkɒləˈkeɪʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nhận biết những từ thường đi cùng nhau.",
+        "es": "Reconoce qué palabras suelen aparecer juntas.",
+        "fr": "Repérez les mots qui s’emploient souvent ensemble.",
+        "de": "Erkenne, welche Wörter häufig zusammen vorkommen."
+      },
+      "ipa": {
+        "us": "/lɝn wɪtʃ wɝdz ˈrɛɡjələrli əˈpɪr təˈɡɛðər/",
+        "uk": "/lɜːn wɪtʃ wɜːdz ˈreɡjələli əˈpɪə təˈɡeðə/"
+      }
+    }
   },
   {
     "id": "phrases_phrasal_verbs",
@@ -49,15 +189,85 @@
     "sections": [
       {
         "heading": "Separable",
-        "text": "Turn off the lights and turn the lights off are both possible. With an object pronoun, use turn them off."
+        "text": "Turn off the lights and turn the lights off are both possible. With an object pronoun, use turn them off.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Tách được",
+            "es": "Separable",
+            "fr": "Séparable",
+            "de": "Trennbar"
+          },
+          "ipa": {
+            "us": "/ˈsɛpərəbəl/",
+            "uk": "/ˈsepərəbəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Turn off the lights và turn the lights off đều có nghĩa là tắt đèn. Khi thay the lights bằng đại từ them, dùng turn them off.",
+            "es": "Turn off the lights y turn the lights off significan «apaga las luces» y ambas formas son posibles. Con el pronombre them, usa turn them off.",
+            "fr": "Turn off the lights et turn the lights off signifient « éteignez les lumières » et sont tous deux possibles. Avec le pronom them, employez turn them off.",
+            "de": "Turn off the lights und turn the lights off sind beide möglich und bedeuten „Mach das Licht aus“. Mit dem Pronomen them verwendest du turn them off."
+          },
+          "ipa": {
+            "us": "/tɝn ɔf ðə laɪts ənd tɝn ðə laɪts ɔf ɑɹ boʊθ ˈpɑsəbəl. wɪð ən ˈɑbdʒɛkt ˈpɹoʊnaʊn, juz tɝn ðəm ɔf/",
+            "uk": "/tɜːn ɒf ðə laɪts ənd tɜːn ðə laɪts ɒf ɑː bəʊθ ˈpɒsəbəl. wɪð ən ˈɒbdʒɪkt ˈprəʊnaʊn, juːz tɜːn ðəm ɒf/"
+          }
+        }
       },
       {
         "heading": "Inseparable",
-        "text": "Look after the dog becomes look after it. The pronoun stays after after. Learn position with each sense."
+        "text": "Look after the dog becomes look after it. The pronoun stays after after. Learn position with each sense.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Không tách được",
+            "es": "Inseparable",
+            "fr": "Inséparable",
+            "de": "Nicht trennbar"
+          },
+          "ipa": {
+            "us": "/ɪnˈsɛpərəbəl/",
+            "uk": "/ɪnˈsepərəbəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Khi thay the dog bằng it trong look after the dog (chăm sóc con chó), dùng look after it. Đại từ vẫn đứng sau after. Hãy ghi nhớ vị trí tân ngữ theo từng nghĩa của cụm động từ.",
+            "es": "Al sustituir the dog por it en look after the dog (cuidar del perro), se obtiene look after it. El pronombre queda detrás de after. Aprende la posición del objeto con cada significado.",
+            "fr": "En remplaçant the dog par it dans look after the dog (s’occuper du chien), on obtient look after it. Le pronom reste après after. Retenez la place du complément pour chaque sens.",
+            "de": "Ersetzt du the dog in look after the dog (sich um den Hund kümmern) durch it, ergibt sich look after it. Das Pronomen bleibt hinter after. Lerne die Objektstellung für jede Bedeutung."
+          },
+          "ipa": {
+            "us": "/lʊk ˈæftɚ ðə dɔɡ bɪˈkʌmz lʊk ˈæftɚ ɪt. ðə ˈpɹoʊnaʊn steɪz ˈæftɚ ˈæftɚ. lɝn pəˈzɪʃən wɪð itʃ sɛns/",
+            "uk": "/lʊk ˈɑːftə ðə dɒɡ bɪˈkʌmz lʊk ˈɑːftər ɪt. ðə ˈprəʊnaʊn steɪz ˈɑːftər ˈɑːftə. lɜːn pəˈzɪʃən wɪð iːtʃ sens/"
+          }
+        }
       }
     ],
-    "prompt": "Replace the objects with pronouns: turn off the lights; look after the dog.",
-    "answer": "turn them off; look after it."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm động từ và vị trí tân ngữ",
+        "es": "Verbos frasales y posición del objeto",
+        "fr": "Verbes à particule et place du complément",
+        "de": "Phrasal Verbs und die Stellung des Objekts"
+      },
+      "ipa": {
+        "us": "/ˈfreɪzəl vɝbz ənd ˈɑbdʒɛkt pəˈzɪʃən/",
+        "uk": "/ˈfreɪzəl vɜːbz ənd ˈɒbdʒekt pəˈzɪʃən/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Đặt tân ngữ đúng vị trí với cụm động từ tách được và không tách được.",
+        "es": "Coloca el objeto correctamente con los verbos frasales separables e inseparables.",
+        "fr": "Placez correctement le complément avec les verbes à particule séparables et inséparables.",
+        "de": "Setze das Objekt bei trennbaren und nicht trennbaren Phrasal Verbs an die richtige Stelle."
+      },
+      "ipa": {
+        "us": "/juz ˈsɛpərəbəl ənd ɪnˈsɛpərəbəl ˈfreɪzəl vɝbz ˈækjərətli/",
+        "uk": "/juːz ˈsepərəbəl ənd ɪnˈsepərəbəl ˈfreɪzəl vɜːbz ˈækjərətli/"
+      }
+    }
   },
   {
     "id": "phrases_idioms",
@@ -69,15 +279,85 @@
     "sections": [
       {
         "heading": "Figurative meaning",
-        "text": "Break the ice means make people feel comfortable at the start of a social encounter. It does not describe breaking anything in that use."
+        "text": "Break the ice means make people feel comfortable at the start of a social encounter. It does not describe breaking anything in that use.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Nghĩa bóng",
+            "es": "Sentido figurado",
+            "fr": "Sens figuré",
+            "de": "Übertragene Bedeutung"
+          },
+          "ipa": {
+            "us": "/ˈfɪɡjərətɪv ˈminɪŋ/",
+            "uk": "/ˈfɪɡərətɪv ˈmiːnɪŋ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Break the ice nghĩa là giúp mọi người bớt ngại ngùng khi mới gặp nhau. Trong cách dùng này, cụm từ mang nghĩa bóng.",
+            "es": "Break the ice equivale a «romper el hielo»: hacer que la gente se sienta más cómoda al comenzar un encuentro. Se usa en sentido figurado.",
+            "fr": "Break the ice signifie « briser la glace », c’est-à-dire mettre les gens à l’aise au début d’une rencontre. L’expression s’emploie ici au sens figuré.",
+            "de": "Break the ice heißt, zu Beginn einer Begegnung die Stimmung aufzulockern und anderen die Scheu zu nehmen. Die Wendung ist hier bildlich gemeint."
+          },
+          "ipa": {
+            "us": "/bɹeɪk ði aɪs minz meɪk ˈpipəl fil ˈkʌmftɚbəl ət ðə stɑɹt əv ə ˈsoʊʃəl ɪnˈkaʊntɚ. ɪt dʌz nɑt dɪˈskɹaɪb ˈbɹeɪkɪŋ ˈɛniθɪŋ ɪn ðæt jus/",
+            "uk": "/breɪk ði aɪs miːnz meɪk ˈpiːpəl fiːl ˈkʌmftəbəl ət ðə stɑːt əv ə ˈsəʊʃəl ɪnˈkaʊntə. ɪt dʌz nɒt dɪˈskraɪb ˈbreɪkɪŋ ˈeniθɪŋ ɪn ðæt juːs/"
+          }
+        }
       },
       {
         "heading": "Appropriate register",
-        "text": "Under the weather is a casual way to say you feel unwell. In a clinical report use precise symptoms instead."
+        "text": "Under the weather is a casual way to say you feel unwell. In a clinical report use precise symptoms instead.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Mức độ trang trọng phù hợp",
+            "es": "Registro adecuado",
+            "fr": "Registre approprié",
+            "de": "Passendes Sprachregister"
+          },
+          "ipa": {
+            "us": "/əˈproʊpriət ˈrɛdʒəstər/",
+            "uk": "/əˈprəʊpriət ˈredʒɪstə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Under the weather là cách nói thân mật khi bạn thấy trong người không khỏe. Trong báo cáo lâm sàng, hãy ghi rõ các triệu chứng cụ thể.",
+            "es": "Under the weather es una forma coloquial de decir que no te encuentras bien. En un informe clínico, describe los síntomas con precisión.",
+            "fr": "Under the weather est une façon familière de dire qu’on ne se sent pas bien. Dans un compte rendu clinique, décrivez précisément les symptômes.",
+            "de": "Under the weather ist eine umgangssprachliche Wendung dafür, dass man sich unwohl fühlt. Beschreibe in einem klinischen Bericht die konkreten Symptome."
+          },
+          "ipa": {
+            "us": "/ˈʌndɚ ðə ˈwɛðɚ ɪz ə ˈkæʒuəl weɪ tə seɪ ju fil ʌnˈwɛl. ɪn ə ˈklɪnɪkəl ɹɪˈpɔɹt juz pɹɪˈsaɪs ˈsɪmptəmz ɪnˈstɛd/",
+            "uk": "/ˈʌndə ðə ˈweðər ɪz ə ˈkæʒuəl weɪ tə seɪ juː fiːl ʌnˈwel. ɪn ə ˈklɪnɪkəl rɪˈpɔːt juːz prɪˈsaɪs ˈsɪmptəmz ɪnˈsted/"
+          }
+        }
       }
     ],
-    "prompt": "Interpret: The host asked a simple question to break the ice.",
-    "answer": "The question helped the group relax and begin talking."
+    "title_annotations": {
+      "translations": {
+        "vi": "Thành ngữ trong ngữ cảnh",
+        "es": "Modismos en contexto",
+        "fr": "Expressions idiomatiques en contexte",
+        "de": "Redewendungen im Kontext"
+      },
+      "ipa": {
+        "us": "/ˈɪdiəmz ɪn ˈkɑntɛkst/",
+        "uk": "/ˈɪdiəmz ɪn ˈkɒntekst/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Hiểu nghĩa bóng của thành ngữ dựa vào tình huống và mức độ trang trọng.",
+        "es": "Interpreta las expresiones figuradas según el contexto y el registro.",
+        "fr": "Interprétez les expressions figurées selon le contexte et le registre.",
+        "de": "Erschließe die übertragene Bedeutung aus dem Kontext und dem Sprachregister."
+      },
+      "ipa": {
+        "us": "/ɪnˈtɝprət ˈfɪɡjərətɪv ɪkˈsprɛʃənz frəm ˈkɑntɛkst ənd ˈrɛdʒəstər/",
+        "uk": "/ɪnˈtɜːprɪt ˈfɪɡərətɪv ɪkˈspreʃənz frəm ˈkɒntekst ənd ˈredʒɪstə/"
+      }
+    }
   },
   {
     "id": "phrases_fixed_pairs",
@@ -89,15 +369,85 @@
     "sections": [
       {
         "heading": "Key idea",
-        "text": "English tends to use fixed sequences: sooner or later, safe and sound, and trial and error. Reversing them often sounds unnatural."
+        "text": "English tends to use fixed sequences: sooner or later, safe and sound, and trial and error. Reversing them often sounds unnatural.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Điểm chính",
+            "es": "Idea principal",
+            "fr": "Idée principale",
+            "de": "Grundidee"
+          },
+          "ipa": {
+            "us": "/ki aɪˈdiə/",
+            "uk": "/kiː aɪˈdɪə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tiếng Anh thường giữ nguyên trật tự trong những cặp như sooner or later (sớm hay muộn), safe and sound (bình an vô sự) và trial and error (thử và sai). Đảo vị trí hai vế thường nghe thiếu tự nhiên.",
+            "es": "En inglés, pares como sooner or later (tarde o temprano), safe and sound (sano y salvo) y trial and error (ensayo y error) suelen mantener un orden fijo. Invertirlo suele sonar poco natural.",
+            "fr": "En anglais, l’ordre est généralement fixe dans sooner or later (tôt ou tard), safe and sound (sain et sauf) et trial and error (essais et erreurs). Inverser les éléments sonne souvent peu naturel.",
+            "de": "Im Englischen haben Wortpaare wie sooner or later (früher oder später), safe and sound (wohlbehalten) und trial and error (Versuch und Irrtum) meist eine feste Reihenfolge. Die umgekehrte Reihenfolge klingt oft ungewohnt."
+          },
+          "ipa": {
+            "us": "/ˈɪŋɡlɪʃ tɛndz tə juz fɪkst ˈsikwənsɪz: ˈsunɚ ɔɹ ˈleɪtɚ, seɪf ənd saʊnd, ənd ˈtɹaɪəl ənd ˈɛɹɚ. ɹɪˈvɝsɪŋ ðəm ˈɔfən saʊndz ʌnˈnætʃəɹəl/",
+            "uk": "/ˈɪŋɡlɪʃ tendz tə juːz fɪkst ˈsiːkwənsɪz: ˈsuːnər ɔː ˈleɪtə, seɪf ənd saʊnd, ənd ˈtraɪəl ənd ˈerə. rɪˈvɜːsɪŋ ðəm ˈɒfən saʊndz ʌnˈnætʃərəl/"
+          }
+        }
       },
       {
         "heading": "Worked example",
-        "text": "The team found a solution by trial and error. All the hikers came back safe and sound."
+        "text": "The team found a solution by trial and error. All the hikers came back safe and sound.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ minh họa",
+            "es": "Ejemplos",
+            "fr": "Exemples",
+            "de": "Beispiele"
+          },
+          "ipa": {
+            "us": "/wɝkt ɪɡˈzæmpəl/",
+            "uk": "/wɜːkt ɪɡˈzɑːmpəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nhóm đã tìm ra giải pháp bằng cách thử nhiều phương án và rút kinh nghiệm từ những lần sai. Tất cả những người đi bộ đường dài đều trở về bình an vô sự.",
+            "es": "El equipo encontró una solución por ensayo y error. Todos los senderistas regresaron sanos y salvos.",
+            "fr": "L’équipe a trouvé une solution par tâtonnements. Tous les randonneurs sont rentrés sains et saufs.",
+            "de": "Das Team fand durch Versuch und Irrtum eine Lösung. Alle Wanderer kamen wohlbehalten zurück."
+          },
+          "ipa": {
+            "us": "/ðə tim faʊnd ə səˈluʃən baɪ ˈtɹaɪəl ənd ˈɛɹɚ. ɔl ðə ˈhaɪkɚz keɪm bæk seɪf ənd saʊnd/",
+            "uk": "/ðə tiːm faʊnd ə səˈluːʃən baɪ ˈtraɪəl ənd ˈerə. ɔːl ðə ˈhaɪkəz keɪm bæk seɪf ənd saʊnd/"
+          }
+        }
       }
     ],
-    "prompt": "Reorder: sound and safe.",
-    "answer": "safe and sound"
+    "title_annotations": {
+      "translations": {
+        "vi": "Các cặp từ có trật tự cố định",
+        "es": "Pares de palabras de orden fijo",
+        "fr": "Paires de mots à ordre fixe",
+        "de": "Feste Wortpaare"
+      },
+      "ipa": {
+        "us": "/fɪkst wɝd pɛrz ənd baɪˈnoʊmiəlz/",
+        "uk": "/fɪkst wɜːd peəz ənd baɪˈnəʊmiəlz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nhận biết trật tự theo quy ước của các cặp từ cố định.",
+        "es": "Reconoce el orden habitual de los elementos en los pares fijos.",
+        "fr": "Repérez l’ordre conventionnel des mots dans les paires figées.",
+        "de": "Erkenne die übliche Reihenfolge der Wörter in festen Paaren."
+      },
+      "ipa": {
+        "us": "/ˈrɛkəɡˌnaɪz kənˈvɛnʃənəl wɝd ˈɔrdər ɪn fɪkst pɛrz/",
+        "uk": "/ˈrekəɡnaɪz kənˈvenʃənəl wɜːd ˈɔːdər ɪn fɪkst peəz/"
+      }
+    }
   },
   {
     "id": "phrases_academic_bundles",
@@ -109,15 +459,85 @@
     "sections": [
       {
         "heading": "Key idea",
-        "text": "Use is consistent with for evidence compatible with an interpretation. Use demonstrates only where the evidence directly establishes the claim."
+        "text": "Use is consistent with for evidence compatible with an interpretation. Use demonstrates only where the evidence directly establishes the claim.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Điểm chính",
+            "es": "Idea principal",
+            "fr": "Idée principale",
+            "de": "Grundidee"
+          },
+          "ipa": {
+            "us": "/ki aɪˈdiə/",
+            "uk": "/kiː aɪˈdɪə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng is consistent with (phù hợp với) khi bằng chứng tương thích với một cách giải thích. Chỉ dùng demonstrates (chứng minh) khi bằng chứng trực tiếp xác lập nhận định đó.",
+            "es": "Usa is consistent with (es compatible con) cuando la evidencia concuerda con una interpretación. Reserva demonstrates (demuestra) para cuando la evidencia permite establecer la afirmación de manera directa.",
+            "fr": "Employez is consistent with (est compatible avec) lorsque les données concordent avec une interprétation. Réservez demonstrates (démontre) aux cas où les éléments établissent directement l’affirmation.",
+            "de": "Verwende is consistent with (steht im Einklang mit), wenn die Befunde mit einer Deutung vereinbar sind. Verwende demonstrates (belegt) nur, wenn die Belege die Aussage unmittelbar stützen."
+          },
+          "ipa": {
+            "us": "/juz ɪz kənˈsɪstənt wɪð fɚ ˈɛvədəns kəmˈpætəbəl wɪð ən ɪnˌtɝpɹəˈteɪʃən. juz ˈdɛmənˌstɹeɪts ˈoʊnli wɛɹ ði ˈɛvədəns dəˈɹɛktli ɪˈstæblɪʃɪz ðə kleɪm/",
+            "uk": "/juːz ɪz kənˈsɪstənt wɪð fər ˈevɪdəns kəmˈpætəbəl wɪð ən ɪnˌtɜːprɪˈteɪʃən. juːz ˈdemənstreɪts ˈəʊnli weər ði ˈevɪdəns dɪˈrektli ɪˈstæblɪʃɪz ðə kleɪm/"
+          }
+        }
       },
       {
         "heading": "Worked example",
-        "text": "The increase is consistent with a seasonal effect. A plausible alternative is improved data collection."
+        "text": "The increase is consistent with a seasonal effect. A plausible alternative is improved data collection.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ minh họa",
+            "es": "Ejemplo",
+            "fr": "Exemple",
+            "de": "Beispiel"
+          },
+          "ipa": {
+            "us": "/wɝkt ɪɡˈzæmpəl/",
+            "uk": "/wɜːkt ɪɡˈzɑːmpəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mức tăng này phù hợp với cách giải thích dựa trên yếu tố mùa vụ. Một cách giải thích hợp lý khác là quy trình thu thập dữ liệu đã được cải thiện.",
+            "es": "El aumento es compatible con un efecto estacional. Otra explicación plausible es que haya mejorado la recogida de datos.",
+            "fr": "La hausse est compatible avec un effet saisonnier. Une autre explication plausible serait une amélioration de la collecte des données.",
+            "de": "Der Anstieg lässt sich mit einem saisonalen Effekt in Einklang bringen. Eine weitere plausible Erklärung ist eine verbesserte Datenerhebung."
+          },
+          "ipa": {
+            "us": "/ði ˈɪnkɹis ɪz kənˈsɪstənt wɪð ə ˈsizənəl ɪˈfɛkt. ə ˈplɔzəbəl ɔlˈtɝnətɪv ɪz ɪmˈpɹuvd ˈdeɪtə kəˈlɛkʃən/",
+            "uk": "/ði ˈɪŋkriːs ɪz kənˈsɪstənt wɪð ə ˈsiːzənəl ɪˈfekt. ə ˈplɔːzəbəl ɔːlˈtɜːnətɪv ɪz ɪmˈpruːvd ˈdeɪtə kəˈlekʃən/"
+          }
+        }
       }
     ],
-    "prompt": "Write a cautious version of: The increase proves that the policy worked.",
-    "answer": "The increase is consistent with an effect of the policy."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ thường dùng trong văn viết học thuật",
+        "es": "Expresiones recurrentes en la escritura académica",
+        "fr": "Expressions consacrées dans les écrits universitaires",
+        "de": "Feste Wendungen im wissenschaftlichen Schreiben"
+      },
+      "ipa": {
+        "us": "/ˌækəˈdɛmɪk freɪz ˈbʌndəlz/",
+        "uk": "/ˌækəˈdemɪk freɪz ˈbʌndəlz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Chọn cách diễn đạt phù hợp với mức độ bằng chứng hỗ trợ nhận định.",
+        "es": "Elige fórmulas que reflejen la solidez de la evidencia.",
+        "fr": "Choisissez des formulations qui reflètent la solidité des preuves.",
+        "de": "Wähle Formulierungen, die zeigen, wie stark die Belege eine Aussage stützen."
+      },
+      "ipa": {
+        "us": "/tʃuz ˌfɔrmjəˈleɪɪk ˈfreɪzɪz ðət steɪt ðə strɛŋθ əv ˈɛvədəns/",
+        "uk": "/tʃuːz ˌfɔːmjəˈleɪɪk ˈfreɪzɪz ðət steɪt ðə streŋθ əv ˈevɪdəns/"
+      }
+    }
   },
   {
     "id": "phrases_idiom_register",
@@ -129,15 +549,85 @@
     "sections": [
       {
         "heading": "Key idea",
-        "text": "Moving the goalposts accuses someone of changing requirements after the work has begun. It is a stronger accusation than revising the criteria."
+        "text": "Moving the goalposts accuses someone of changing requirements after the work has begun. It is a stronger accusation than revising the criteria.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Điểm chính",
+            "es": "Idea principal",
+            "fr": "Idée principale",
+            "de": "Grundidee"
+          },
+          "ipa": {
+            "us": "/ki aɪˈdiə/",
+            "uk": "/kiː aɪˈdɪə/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Moving the goalposts hàm ý chỉ trích ai đó thay đổi yêu cầu sau khi công việc đã bắt đầu. Cụm này mang sắc thái buộc tội mạnh hơn revising the criteria (điều chỉnh tiêu chí).",
+            "es": "Moving the goalposts acusa a alguien de cambiar los requisitos una vez iniciado el trabajo. Es una acusación más fuerte que revising the criteria (revisar los criterios).",
+            "fr": "Moving the goalposts reproche à quelqu’un d’avoir changé les exigences après le début du travail. L’accusation est plus forte qu’avec revising the criteria (réviser les critères).",
+            "de": "Moving the goalposts wirft jemandem vor, die Anforderungen nach Arbeitsbeginn geändert zu haben. Der Vorwurf ist stärker als bei revising the criteria (die Kriterien überarbeiten)."
+          },
+          "ipa": {
+            "us": "/ˈmuvɪŋ ðə ˈɡoʊlˌpoʊsts əˈkjuzɪz ˈsʌmˌwʌn əv ˈtʃeɪndʒɪŋ ɹɪˈkwaɪɚmənts ˈæftɚ ðə wɝk hæz bɪˈɡʌn. ɪt ɪz ə ˈstɹɔŋɡɚ ˌækjəˈzeɪʃən ðæn ɹɪˈvaɪzɪŋ ðə kɹaɪˈtɪɹiə/",
+            "uk": "/ˈmuːvɪŋ ðə ˈɡəʊlpəʊsts əˈkjuːzɪz ˈsʌmwʌn əv ˈtʃeɪndʒɪŋ rɪˈkwaɪəmənts ˈɑːftə ðə wɜːk hæz bɪˈɡʌn. ɪt ɪz ə ˈstrɒŋɡər ˌækjʊˈzeɪʃən ðæn rɪˈvaɪzɪŋ ðə kraɪˈtɪəriə/"
+          }
+        }
       },
       {
         "heading": "Worked example",
-        "text": "In a neutral report, write The approval criteria changed after submission. In opinion writing, moving the goalposts can communicate the writer’s stance."
+        "text": "In a neutral report, write The approval criteria changed after submission. In opinion writing, moving the goalposts can communicate the writer’s stance.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Ví dụ minh họa",
+            "es": "Ejemplo",
+            "fr": "Exemple",
+            "de": "Beispiel"
+          },
+          "ipa": {
+            "us": "/wɝkt ɪɡˈzæmpəl/",
+            "uk": "/wɜːkt ɪɡˈzɑːmpəl/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Trong báo cáo trung lập, có thể viết The approval criteria changed after submission (Tiêu chí phê duyệt thay đổi sau khi hồ sơ được nộp). Trong bài bình luận, moving the goalposts có thể cho thấy tác giả coi việc thay đổi đó là bất công.",
+            "es": "En un informe neutral, escribe The approval criteria changed after submission (Los criterios de aprobación cambiaron tras la presentación). En un artículo de opinión, moving the goalposts puede comunicar la postura de quien escribe.",
+            "fr": "Dans un rapport neutre, écrivez The approval criteria changed after submission (Les critères d’approbation ont changé après le dépôt du dossier). Dans un article d’opinion, moving the goalposts peut exprimer la position de l’auteur.",
+            "de": "In einem neutralen Bericht kannst du The approval criteria changed after submission schreiben (Die Genehmigungskriterien änderten sich nach der Einreichung). In einem Meinungsbeitrag kann moving the goalposts die Haltung der schreibenden Person ausdrücken."
+          },
+          "ipa": {
+            "us": "/ɪn ə ˈnutɹəl ɹɪˈpɔɹt, ɹaɪt ði əˈpɹuvəl kɹaɪˈtɪɹiə tʃeɪndʒd ˈæftɚ səbˈmɪʃən. ɪn əˈpɪnjən ˈɹaɪtɪŋ, ˈmuvɪŋ ðə ˈɡoʊlˌpoʊsts kən kəˈmjunəˌkeɪt ðə ˈɹaɪtɚz stæns/",
+            "uk": "/ɪn ə ˈnjuːtrəl rɪˈpɔːt, raɪt ði əˈpruːvəl kraɪˈtɪəriə tʃeɪndʒd ˈɑːftə səbˈmɪʃən. ɪn əˈpɪnjən ˈraɪtɪŋ, ˈmuːvɪŋ ðə ˈɡəʊlpəʊsts kən kəˈmjuːnɪkeɪt ðə ˈraɪtəz stɑːns/"
+          }
+        }
       }
     ],
-    "prompt": "Give a neutral version of: They moved the goalposts again.",
-    "answer": "They revised the assessment criteria again after the assessment started."
+    "title_annotations": {
+      "translations": {
+        "vi": "Thành ngữ, lập trường và văn phong",
+        "es": "Modismos, postura y registro",
+        "fr": "Expressions idiomatiques, prise de position et registre",
+        "de": "Redewendungen, Haltung und Sprachregister"
+      },
+      "ipa": {
+        "us": "/ˈɪdiəmz, stæns ənd ˈrɛdʒəstər/",
+        "uk": "/ˈɪdiəmz, stɑːns ənd ˈredʒɪstə/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nhận biết cách ngôn ngữ hình tượng định hướng cách người đọc nhìn nhận một tranh chấp.",
+        "es": "Observa cómo el lenguaje figurado condiciona la forma de presentar una disputa.",
+        "fr": "Repérez comment le langage figuré oriente la présentation d’un désaccord.",
+        "de": "Erkenne, wie bildhafte Sprache die Darstellung eines Konflikts prägt."
+      },
+      "ipa": {
+        "us": "/ˈnoʊtəs ˈfɪɡjərətɪv ˈlæŋɡwɪdʒ ðət freɪmz ə dɪˈspjut/",
+        "uk": "/ˈnəʊtɪs ˈfɪɡərətɪv ˈlæŋɡwɪdʒ ðət freɪmz ə dɪˈspjuːt/"
+      }
+    }
   },
   {
     "id": "phrases_daily_routines",
@@ -149,15 +639,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Learn common verb and noun combinations as whole units."
+        "text": "Learn common verb and noun combinations as whole units.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào dùng",
+            "es": "Cuándo se usa",
+            "fr": "Quand les employer",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Ghi nhớ các kết hợp động từ và danh từ thường gặp theo cả cụm.",
+            "es": "Aprende como unidades las combinaciones frecuentes de verbo y sustantivo.",
+            "fr": "Mémorisez ensemble les verbes et les noms qui s’emploient couramment l’un avec l’autre.",
+            "de": "Lerne häufige Kombinationen aus Verb und Nomen als Einheit."
+          },
+          "ipa": {
+            "us": "/lɝn ˈkɑmən vɝb ənd naʊn ˌkɑmbəˈneɪʃənz əz hoʊl ˈjunɪts/",
+            "uk": "/lɜːn ˈkɒmən vɜːb ənd naʊn ˌkɒmbɪˈneɪʃənz əz həʊl ˈjuːnɪts/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Say have breakfast, take a shower, get dressed and go to bed. In many British contexts, have a shower is equally natural."
+        "text": "Say have breakfast, take a shower, get dressed and go to bed. In many British contexts, have a shower is equally natural.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng trong ngữ cảnh",
+            "es": "Formas en contexto",
+            "fr": "Formes en contexte",
+            "de": "Formen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng have breakfast (ăn sáng), take a shower (tắm vòi sen), get dressed (mặc quần áo) và go to bed (đi ngủ). Trong nhiều tình huống giao tiếp ở Anh, have a shower cũng tự nhiên như take a shower.",
+            "es": "Usa have breakfast (desayunar), take a shower (ducharse), get dressed (vestirse) y go to bed (acostarse). En muchos contextos del inglés británico, have a shower suena igual de natural.",
+            "fr": "Employez have breakfast (prendre le petit-déjeuner), take a shower (prendre une douche), get dressed (s’habiller) et go to bed (aller se coucher). Dans bien des contextes en anglais britannique, have a shower est tout aussi naturel.",
+            "de": "Verwende have breakfast (frühstücken), take a shower (duschen), get dressed (sich anziehen) und go to bed (ins Bett gehen). In vielen britischen Kontexten klingt have a shower ebenso natürlich."
+          },
+          "ipa": {
+            "us": "/seɪ hæv ˈbɹɛkfəst, teɪk ə ˈʃaʊɚ, ɡɛt dɹɛst ənd ɡoʊ tə bɛd. ɪn ˈmɛni ˈbɹɪtɪʃ ˈkɑntɛksts, hæv ə ˈʃaʊɚ ɪz ˈikwəli ˈnætʃəɹəl/",
+            "uk": "/seɪ hæv ˈbrekfəst, teɪk ə ˈʃaʊə, ɡet drest ənd ɡəʊ tə bed. ɪn ˈmeni ˈbrɪtɪʃ ˈkɒnteksts, hæv ə ˈʃaʊər ɪz ˈiːkwəli ˈnætʃərəl/"
+          }
+        }
       }
     ],
-    "prompt": "Complete: I usually ___ dressed before I ___ breakfast.",
-    "answer": "get; have."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ chỉ sinh hoạt hằng ngày",
+        "es": "Colocaciones de la rutina diaria",
+        "fr": "Collocations de la vie quotidienne",
+        "de": "Typische Wortverbindungen für den Tagesablauf"
+      },
+      "ipa": {
+        "us": "/ˈdeɪli ruˈtin ˌkɑləˈkeɪʃənz/",
+        "uk": "/ˈdeɪli ruːˈtiːn ˌkɒləˈkeɪʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Ghi nhớ các kết hợp động từ và danh từ thường gặp theo cả cụm.",
+        "es": "Aprende como unidades las combinaciones frecuentes de verbo y sustantivo.",
+        "fr": "Mémorisez ensemble les verbes et les noms qui s’emploient couramment l’un avec l’autre.",
+        "de": "Lerne häufige Kombinationen aus Verb und Nomen als Einheit."
+      },
+      "ipa": {
+        "us": "/lɝn ˈkɑmən vɝb ənd naʊn ˌkɑmbəˈneɪʃənz æz hoʊl ˈjunəts/",
+        "uk": "/lɜːn ˈkɒmən vɜːb ənd naʊn ˌkɒmbɪˈneɪʃənz æz həʊl ˈjuːnɪts/"
+      }
+    }
   },
   {
     "id": "phrases_time_chunks",
@@ -169,15 +729,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Learn patterns that tell someone when to act."
+        "text": "Learn patterns that tell someone when to act.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào dùng",
+            "es": "Cuándo se usa",
+            "fr": "Quand les employer",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng các mẫu sau để cho người khác biết khi nào cần làm một việc.",
+            "es": "Usa estas fórmulas para indicar cuándo hay que hacer algo.",
+            "fr": "Utilisez ces tournures pour indiquer à quel moment agir.",
+            "de": "Verwende diese Wendungen, um zu sagen, wann etwas geschehen soll."
+          },
+          "ipa": {
+            "us": "/lɝn ˈpætɚnz ðət tɛl ˈsʌmˌwʌn wɛn tə ækt/",
+            "uk": "/lɜːn ˈpætənz ðət tel ˈsʌmwʌn wen tə ækt/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Say at noon for an exact time, around noon for an approximate time, and by noon for a deadline. I'll be there by noon allows an earlier arrival."
+        "text": "Say at noon for an exact time, around noon for an approximate time, and by noon for a deadline. I'll be there by noon allows an earlier arrival.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng trong ngữ cảnh",
+            "es": "Formas en contexto",
+            "fr": "Formes en contexte",
+            "de": "Formen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "At noon nghĩa là đúng 12 giờ trưa. Around noon nghĩa là khoảng 12 giờ trưa. By noon nghĩa là chậm nhất vào 12 giờ trưa. I’ll be there by noon nghĩa là tôi sẽ có mặt muộn nhất vào 12 giờ trưa và có thể đến sớm hơn.",
+            "es": "At noon indica una hora exacta: a las doce del mediodía. Around noon significa alrededor del mediodía. By noon fija un límite: a más tardar al mediodía. I’ll be there by noon permite llegar antes.",
+            "fr": "At noon indique une heure précise : à midi. Around noon signifie vers midi. By noon fixe une échéance : au plus tard à midi. Avec I’ll be there by noon, on peut arriver avant midi.",
+            "de": "At noon bedeutet genau um zwölf Uhr mittags. Around noon bedeutet gegen Mittag. By noon setzt eine Frist: spätestens um zwölf Uhr. I’ll be there by noon lässt auch eine frühere Ankunft zu."
+          },
+          "ipa": {
+            "us": "/seɪ ət nun fɚ ən ɪɡˈzækt taɪm, əˈɹaʊnd nun fɚ ən əˈpɹɑksəmət taɪm, ənd baɪ nun fɚ ə ˈdɛdˌlaɪn. aɪl bi ðɛɹ baɪ nun əˈlaʊz ən ˈɝliɚ əˈɹaɪvəl/",
+            "uk": "/seɪ ət nuːn fər ən ɪɡˈzækt taɪm, əˈraʊnd nuːn fər ən əˈprɒksɪmət taɪm, ənd baɪ nuːn fər ə ˈdedlaɪn. aɪl biː ðeə baɪ nuːn əˈlaʊz ən ˈɜːliər əˈraɪvəl/"
+          }
+        }
       }
     ],
-    "prompt": "Which phrase gives the latest acceptable time: at noon, around noon or by noon?",
-    "answer": "By noon."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ chỉ thời điểm và hạn chót",
+        "es": "Expresiones para indicar horas y plazos",
+        "fr": "Expressions pour indiquer l’heure ou une échéance",
+        "de": "Wendungen für Uhrzeiten und Fristen"
+      },
+      "ipa": {
+        "us": "/ˈjusfəl ɪkˈsprɛʃənz fər ˈtɛlɪŋ taɪm/",
+        "uk": "/ˈjuːsfəl ɪkˈspreʃənz fə ˈtelɪŋ taɪm/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Dùng các mẫu sau để cho người khác biết khi nào cần làm một việc.",
+        "es": "Usa estas fórmulas para indicar cuándo hay que hacer algo.",
+        "fr": "Utilisez ces tournures pour indiquer à quel moment agir.",
+        "de": "Verwende diese Wendungen, um zu sagen, wann etwas geschehen soll."
+      },
+      "ipa": {
+        "us": "/lɝn ˈpætərnz ðət tɛl ˈsʌmwʌn wɛn tu ækt/",
+        "uk": "/lɜːn ˈpætənz ðət tel ˈsʌmwʌn wen tu ækt/"
+      }
+    }
   },
   {
     "id": "phrases_travel_chunks",
@@ -189,15 +819,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Combine travel verbs with the things they naturally take."
+        "text": "Combine travel verbs with the things they naturally take.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào dùng",
+            "es": "Cuándo se usa",
+            "fr": "Quand les employer",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Kết hợp động từ chỉ việc đi lại với những danh từ thường đi cùng chúng.",
+            "es": "Combina los verbos de viaje con los sustantivos que suelen acompañarlos.",
+            "fr": "Associez les verbes de déplacement aux noms qui les accompagnent naturellement.",
+            "de": "Verbinde Verben rund ums Reisen mit den Nomen, die typischerweise zu ihnen passen."
+          },
+          "ipa": {
+            "us": "/kəmˈbaɪn ˈtɹævəl vɝbz wɪð ðə θɪŋz ðeɪ ˈnætʃəɹəli teɪk/",
+            "uk": "/kəmˈbaɪn ˈtrævəl vɜːbz wɪð ðə θɪŋz ðeɪ ˈnætʃərəli teɪk/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Catch a bus means board it in time; miss a bus means fail to catch it. You can book a seat, get on a bus, get off at a stop, and change trains."
+        "text": "Catch a bus means board it in time; miss a bus means fail to catch it. You can book a seat, get on a bus, get off at a stop, and change trains.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng trong ngữ cảnh",
+            "es": "Formas en contexto",
+            "fr": "Formes en contexte",
+            "de": "Formen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Catch a bus nghĩa là đón kịp xe buýt. Miss a bus nghĩa là lỡ chuyến xe buýt. Dùng book a seat để nói đặt chỗ, get on a bus để nói lên xe buýt, get off at a stop để nói xuống ở một trạm và change trains để nói đổi tàu.",
+            "es": "Catch a bus significa alcanzar el autobús a tiempo. Miss a bus significa perderlo. Puedes usar book a seat para reservar un asiento, get on a bus para subir al autobús, get off at a stop para bajar en una parada y change trains para cambiar de tren.",
+            "fr": "Catch a bus signifie attraper un bus à temps. Miss a bus signifie le rater. Employez book a seat pour réserver une place, get on a bus pour monter dans un bus, get off at a stop pour descendre à un arrêt et change trains pour changer de train.",
+            "de": "Catch a bus bedeutet, einen Bus rechtzeitig zu erreichen. Miss a bus bedeutet, ihn zu verpassen. Book a seat heißt einen Sitzplatz reservieren, get on a bus in einen Bus einsteigen, get off at a stop an einer Haltestelle aussteigen und change trains in einen anderen Zug umsteigen."
+          },
+          "ipa": {
+            "us": "/kætʃ ə bʌs minz bɔɹd ɪt ɪn taɪm; mɪs ə bʌs minz feɪl tə kætʃ ɪt. ju kən bʊk ə sit, ɡɛt ɑn ə bʌs, ɡɛt ɔf ət ə stɑp, ənd tʃeɪndʒ tɹeɪnz/",
+            "uk": "/kætʃ ə bʌs miːnz bɔːd ɪt ɪn taɪm; mɪs ə bʌs miːnz feɪl tə kætʃ ɪt. juː kən bʊk ə siːt, ɡet ɒn ə bʌs, ɡet ɒf ət ə stɒp, ənd tʃeɪndʒ treɪnz/"
+          }
+        }
       }
     ],
-    "prompt": "Complete: We ___ the first train, so we had to ___ trains at York instead.",
-    "answer": "missed; change."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ thường dùng khi đi lại",
+        "es": "Colocaciones habituales para viajar",
+        "fr": "Collocations courantes dans les déplacements",
+        "de": "Häufige Wortverbindungen rund ums Reisen"
+      },
+      "ipa": {
+        "us": "/ˈkɑmən ˈtrævəl ˌkɑləˈkeɪʃənz/",
+        "uk": "/ˈkɒmən ˈtrævəl ˌkɒləˈkeɪʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Kết hợp động từ chỉ việc đi lại với những danh từ thường đi cùng chúng.",
+        "es": "Combina los verbos de viaje con los sustantivos que suelen acompañarlos.",
+        "fr": "Associez les verbes de déplacement aux noms qui les accompagnent naturellement.",
+        "de": "Verbinde Verben rund ums Reisen mit den Nomen, die typischerweise zu ihnen passen."
+      },
+      "ipa": {
+        "us": "/kəmˈbaɪn ˈtrævəl vɝbz wɪð ðə θɪŋz ðeɪ ˈnætʃərəli teɪk/",
+        "uk": "/kəmˈbaɪn ˈtrævəl vɜːbz wɪð ðə θɪŋz ðeɪ ˈnætʃərəli teɪk/"
+      }
+    }
   },
   {
     "id": "phrases_household_particles",
@@ -205,19 +905,89 @@
     "level": "A2",
     "order": 11,
     "title": "Phrasal verbs for household tasks",
-    "summary": "Practise particles and pronoun placement.",
+    "summary": "See where object pronouns go in separable phrasal verbs.",
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Practise particles and pronoun placement."
+        "text": "See where object pronouns go in separable phrasal verbs.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào dùng",
+            "es": "Cuándo se usa",
+            "fr": "Quand les employer",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Xem vị trí của đại từ tân ngữ trong cụm động từ tách được.",
+            "es": "Observa dónde va el pronombre de objeto en los verbos frasales separables.",
+            "fr": "Repérez la place du pronom complément avec un verbe à particule séparable.",
+            "de": "Sieh dir an, wo das Objektpronomen bei trennbaren Phrasal Verbs steht."
+          },
+          "ipa": {
+            "us": "/si wɛɹ ˈɑbdʒɛkt ˈpɹoʊnaʊnz ɡoʊ ɪn ˈsɛpəɹəbəl ˈfɹeɪzəl vɝbz/",
+            "uk": "/siː weər ˈɒbdʒɪkt ˈprəʊnaʊnz ɡəʊ ɪn ˈsepərəbəl ˈfreɪzəl vɜːbz/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Turn the light off and turn off the light both work. With it, say turn it off. Put the books away follows the same pattern: put them away."
+        "text": "Turn the light off and turn off the light both work. With it, say turn it off. Put the books away follows the same pattern: put them away.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng trong ngữ cảnh",
+            "es": "Formas en contexto",
+            "fr": "Formes en contexte",
+            "de": "Formen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Turn the light off và turn off the light đều có nghĩa là tắt đèn. Khi dùng đại từ it, nói turn it off. Put the books away (cất sách đi) theo cùng mẫu: put them away.",
+            "es": "Turn the light off y turn off the light significan «apaga la luz». Con el pronombre it, di turn it off. Put the books away (guarda los libros) sigue el mismo patrón: put them away.",
+            "fr": "Turn the light off et turn off the light signifient « éteins la lumière ». Avec le pronom it, dites turn it off. Put the books away (range les livres) suit le même modèle : put them away.",
+            "de": "Turn the light off und turn off the light bedeuten beide „Mach das Licht aus“. Mit it heißt es turn it off. Put the books away (Räum die Bücher weg) folgt demselben Muster: put them away."
+          },
+          "ipa": {
+            "us": "/tɝn ðə laɪt ɔf ənd tɝn ɔf ðə laɪt boʊθ wɝk. wɪð ɪt, seɪ tɝn ɪt ɔf. pʊt ðə bʊks əˈweɪ ˈfɑloʊz ðə seɪm ˈpætɚn: pʊt ðəm əˈweɪ/",
+            "uk": "/tɜːn ðə laɪt ɒf ənd tɜːn ɒf ðə laɪt bəʊθ wɜːk. wɪð ɪt, seɪ tɜːn ɪt ɒf. pʊt ðə bʊks əˈweɪ ˈfɒləʊz ðə seɪm ˈpætən: pʊt ðəm əˈweɪ/"
+          }
+        }
       }
     ],
-    "prompt": "Replace the noun with a pronoun: Take out the rubbish.",
-    "answer": "Take it out."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm động từ chỉ việc nhà",
+        "es": "Verbos frasales para las tareas domésticas",
+        "fr": "Verbes à particule pour les tâches ménagères",
+        "de": "Phrasal Verbs für Hausarbeiten"
+      },
+      "ipa": {
+        "us": "/ˈfreɪzəl vɝbz fər ˈhaʊsˌhoʊld tæsks/",
+        "uk": "/ˈfreɪzəl vɜːbz fə ˈhaʊshəʊld tɑːsks/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Xem vị trí của đại từ tân ngữ trong cụm động từ tách được.",
+        "es": "Observa dónde va el pronombre de objeto en los verbos frasales separables.",
+        "fr": "Repérez la place du pronom complément avec un verbe à particule séparable.",
+        "de": "Sieh dir an, wo das Objektpronomen bei trennbaren Phrasal Verbs steht."
+      },
+      "ipa": {
+        "us": "/si wɛr ˈɑbdʒɛkt ˈproʊnaʊnz ɡoʊ ɪn ˈsɛpərəbəl ˈfreɪzəl vɝbz/",
+        "uk": "/siː weər ˈɒbdʒekt ˈprəʊnaʊnz ɡəʊ ɪn ˈsepərəbəl ˈfreɪzəl vɜːbz/"
+      }
+    }
   },
   {
     "id": "phrases_look_patterns",
@@ -225,19 +995,89 @@
     "level": "B1",
     "order": 12,
     "title": "Look after, look into and look up",
-    "summary": "Distinguish meanings and test which objects can move.",
+    "summary": "Compare the meanings and object positions of three expressions with look.",
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Distinguish meanings and test which objects can move."
+        "text": "Compare the meanings and object positions of three expressions with look.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào dùng",
+            "es": "Cuándo se usa",
+            "fr": "Quand les employer",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "So sánh nghĩa và vị trí tân ngữ trong ba cụm từ với look.",
+            "es": "Compara los significados y la posición del objeto en tres expresiones con look.",
+            "fr": "Comparez le sens et la place du complément dans trois expressions avec look.",
+            "de": "Vergleiche die Bedeutungen und die Objektstellung in drei Wendungen mit look."
+          },
+          "ipa": {
+            "us": "/kəmˈpɛɹ ðə ˈminɪŋz ənd ˈɑbdʒɛkt pəˈzɪʃənz əv θɹi ɪkˈspɹɛʃənz wɪð lʊk/",
+            "uk": "/kəmˈpeə ðə ˈmiːnɪŋz ənd ˈɒbdʒɪkt pəˈzɪʃənz əv θriː ɪkˈspreʃənz wɪð lʊk/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Look after the children means care for them. Look into a complaint means investigate it. Look up a word means search for its meaning, and look it up moves the pronoun. Say look after them and look into it."
+        "text": "Look after the children means care for them. Look into a complaint means investigate it. Look up a word means search for its meaning, and look it up moves the pronoun. Say look after them and look into it.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng trong ngữ cảnh",
+            "es": "Formas en contexto",
+            "fr": "Formes en contexte",
+            "de": "Formen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Look after the children nghĩa là trông nom các em. Look into a complaint nghĩa là xem xét một khiếu nại. Look up a word nghĩa là tra nghĩa của một từ. Khi thay a word bằng it, đặt it giữa look và up: look it up. Với look after them và look into it, đại từ đứng sau after hoặc into.",
+            "es": "Look after the children significa cuidar a los niños. Look into a complaint significa investigar una queja. Look up a word significa buscar el significado de una palabra. Con it, el pronombre va entre look y up: look it up. En look after them y look into it, queda después de after o into.",
+            "fr": "Look after the children signifie s’occuper des enfants. Look into a complaint signifie examiner une plainte. Look up a word signifie chercher le sens d’un mot. Avec it, le pronom se place entre look et up : look it up. Dans look after them et look into it, il reste après after ou into.",
+            "de": "Look after the children bedeutet, sich um die Kinder zu kümmern. Look into a complaint bedeutet, einer Beschwerde nachzugehen. Look up a word bedeutet, die Bedeutung eines Wortes nachzuschlagen. Mit it steht das Pronomen zwischen look und up: look it up. In look after them und look into it steht es hinter after beziehungsweise into."
+          },
+          "ipa": {
+            "us": "/lʊk ˈæftɚ ðə ˈtʃɪldɹən minz kɛɹ fɚ ðɛm. lʊk ˈɪntu ə kəmˈpleɪnt minz ɪnˈvɛstəˌɡeɪt ɪt. lʊk ʌp ə wɝd minz sɝtʃ fɚ ɪts ˈminɪŋ, ənd lʊk ɪt ʌp muvz ðə ˈpɹoʊnaʊn. seɪ lʊk ˈæftɚ ðɛm ənd lʊk ˈɪntu ɪt/",
+            "uk": "/lʊk ˈɑːftə ðə ˈtʃɪldrən miːnz keə fə ðem. lʊk ˈɪntuː ə kəmˈpleɪnt miːnz ɪnˈvestɪɡeɪt ɪt. lʊk ʌp ə wɜːd miːnz sɜːtʃ fər ɪts ˈmiːnɪŋ, ənd lʊk ɪt ʌp muːvz ðə ˈprəʊnaʊn. seɪ lʊk ˈɑːftə ðem ənd lʊk ˈɪntuː ɪt/"
+          }
+        }
       }
     ],
-    "prompt": "Replace the object with a pronoun: The council will look into the complaint.",
-    "answer": "The council will look into it."
+    "title_annotations": {
+      "translations": {
+        "vi": "Look after, look into và look up",
+        "es": "Look after, look into y look up",
+        "fr": "Look after, look into et look up",
+        "de": "Look after, look into und look up"
+      },
+      "ipa": {
+        "us": "/lʊk ˈæftər, lʊk ˈɪntu ənd lʊk ʌp/",
+        "uk": "/lʊk ˈɑːftə, lʊk ˈɪntuː ənd lʊk ʌp/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "So sánh nghĩa và vị trí tân ngữ trong ba cụm từ với look.",
+        "es": "Compara los significados y la posición del objeto en tres expresiones con look.",
+        "fr": "Comparez le sens et la place du complément dans trois expressions avec look.",
+        "de": "Vergleiche die Bedeutungen und die Objektstellung in drei Wendungen mit look."
+      },
+      "ipa": {
+        "us": "/kəmˈpɛr ðə ˈminɪŋz ənd ˈɑbdʒɛkt pəˈzɪʃənz əv θri ɪkˈsprɛʃənz wɪð lʊk/",
+        "uk": "/kəmˈpeə ðə ˈmiːnɪŋz ənd ˈɒbdʒekt pəˈzɪʃənz əv θriː ɪkˈspreʃənz wɪð lʊk/"
+      }
+    }
   },
   {
     "id": "phrases_deadline_idioms",
@@ -249,15 +1089,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Infer meaning from the outcome described around an idiom."
+        "text": "Infer meaning from the outcome described around an idiom.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào dùng",
+            "es": "Cuándo se usa",
+            "fr": "Quand les employer",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dựa vào kết quả được mô tả trong ngữ cảnh để suy ra nghĩa của thành ngữ.",
+            "es": "Deduce el significado del modismo a partir del resultado descrito en el contexto.",
+            "fr": "Déduisez le sens de l’expression à partir du résultat décrit dans le contexte.",
+            "de": "Erschließe die Bedeutung der Redewendung aus dem Ergebnis, das im Kontext beschrieben wird."
+          },
+          "ipa": {
+            "us": "/ɪnˈfɝ ˈminɪŋ fɹəm ði ˈaʊtˌkʌm dɪˈskɹaɪbd əˈɹaʊnd ən ˈɪdiəm/",
+            "uk": "/ɪnˈfɜː ˈmiːnɪŋ frəm ði ˈaʊtkʌm dɪˈskraɪbd əˈraʊnd ən ˈɪdiəm/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Cut corners means skip steps, usually to save time or money. Work against the clock means work with very limited time. Keep someone in the loop means continue giving them updates."
+        "text": "Cut corners means skip steps, usually to save time or money. Work against the clock means work with very limited time. Keep someone in the loop means continue giving them updates.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng trong ngữ cảnh",
+            "es": "Formas en contexto",
+            "fr": "Formes en contexte",
+            "de": "Formen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Cut corners nghĩa là bỏ qua các bước cần thiết, thường để tiết kiệm thời gian hoặc tiền bạc. Work against the clock nghĩa là chạy đua với thời gian. Keep someone in the loop nghĩa là tiếp tục cập nhật tình hình cho người đó.",
+            "es": "Cut corners significa saltarse pasos, normalmente para ahorrar tiempo o dinero. Work against the clock significa trabajar contrarreloj. Keep someone in the loop significa mantener a alguien al tanto de las novedades.",
+            "fr": "Cut corners signifie sauter des étapes, généralement pour gagner du temps ou économiser de l’argent. Work against the clock signifie travailler contre la montre. Keep someone in the loop signifie continuer à tenir quelqu’un au courant.",
+            "de": "Cut corners bedeutet, Arbeitsschritte auszulassen, meist um Zeit oder Geld zu sparen. Work against the clock heißt, gegen die Uhr zu arbeiten. Keep someone in the loop bedeutet, jemanden auf dem Laufenden zu halten."
+          },
+          "ipa": {
+            "us": "/kʌt ˈkɔɹnɚz minz skɪp stɛps, ˈjuʒuəli tə seɪv taɪm ɔɹ ˈmʌni. wɝk əˈɡɛnst ðə klɑk minz wɝk wɪð ˈvɛɹi ˈlɪmətɪd taɪm. kip ˈsʌmˌwʌn ɪn ðə lup minz kənˈtɪnju ˈɡɪvɪŋ ðɛm ˈʌpˌdeɪts/",
+            "uk": "/kʌt ˈkɔːnəz miːnz skɪp steps, ˈjuːʒuəli tə seɪv taɪm ɔː ˈmʌni. wɜːk əˈɡenst ðə klɒk miːnz wɜːk wɪð ˈveri ˈlɪmɪtɪd taɪm. kiːp ˈsʌmwʌn ɪn ðə luːp miːnz kənˈtɪnjuː ˈɡɪvɪŋ ðem ˈʌpdeɪts/"
+          }
+        }
       }
     ],
-    "prompt": "Which phrase fits a team that skipped a quality check to save time?",
-    "answer": "They cut corners."
+    "title_annotations": {
+      "translations": {
+        "vi": "Thành ngữ về công việc dưới áp lực",
+        "es": "Modismos sobre el trabajo bajo presión",
+        "fr": "Expressions idiomatiques sur le travail sous pression",
+        "de": "Redewendungen für die Arbeit unter Druck"
+      },
+      "ipa": {
+        "us": "/ˈɪdiəmz əˈbaʊt wɝk ˈʌndər ˈprɛʃər/",
+        "uk": "/ˈɪdiəmz əˈbaʊt wɜːk ˈʌndə ˈpreʃə/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Dựa vào kết quả được mô tả trong ngữ cảnh để suy ra nghĩa của thành ngữ.",
+        "es": "Deduce el significado del modismo a partir del resultado descrito en el contexto.",
+        "fr": "Déduisez le sens de l’expression à partir du résultat décrit dans le contexte.",
+        "de": "Erschließe die Bedeutung der Redewendung aus dem Ergebnis, das im Kontext beschrieben wird."
+      },
+      "ipa": {
+        "us": "/ɪnˈfɝ ˈminɪŋ frəm ði ˈaʊtˌkʌm dɪˈskraɪbd əˈraʊnd ən ˈɪdiəm/",
+        "uk": "/ɪnˈfɜː ˈmiːnɪŋ frəm ði ˈaʊtkʌm dɪˈskraɪbd əˈraʊnd ən ˈɪdiəm/"
+      }
+    }
   },
   {
     "id": "phrases_evidence_collocations",
@@ -269,15 +1179,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Use combinations that convey different strengths of support."
+        "text": "Use combinations that convey different strengths of support.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào dùng",
+            "es": "Cuándo se usa",
+            "fr": "Quand les employer",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng cụm từ phù hợp với mức độ bằng chứng hỗ trợ nhận định.",
+            "es": "Usa combinaciones que reflejen distintos grados de respaldo.",
+            "fr": "Utilisez des associations de mots qui expriment différents degrés d’appui.",
+            "de": "Verwende Wortverbindungen, die zeigen, wie stark die Belege eine Aussage stützen."
+          },
+          "ipa": {
+            "us": "/juz ˌkɑmbəˈneɪʃənz ðət kənˈveɪ ˈdɪfɹənt stɹɛŋkθs əv səˈpɔɹt/",
+            "uk": "/juːz ˌkɒmbɪˈneɪʃənz ðət kənˈveɪ ˈdɪfrənt streŋkθs əv səˈpɔːt/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Evidence may support a claim, cast doubt on a claim, or rule out an explanation. Draw a conclusion describes the reasoning step. Strong evidence and conclusive evidence differ in certainty."
+        "text": "Evidence may support a claim, cast doubt on a claim, or rule out an explanation. Draw a conclusion describes the reasoning step. Strong evidence and conclusive evidence differ in certainty.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng trong ngữ cảnh",
+            "es": "Formas en contexto",
+            "fr": "Formes en contexte",
+            "de": "Formen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Bằng chứng có thể củng cố một nhận định (support a claim), khiến người đọc nghi ngờ nhận định đó (cast doubt on a claim) hoặc loại trừ một cách giải thích (rule out an explanation). Draw a conclusion là rút ra kết luận từ lập luận hoặc bằng chứng. Strong evidence là bằng chứng có sức thuyết phục cao, còn conclusive evidence đủ để đi đến kết luận dứt khoát.",
+            "es": "Las pruebas pueden respaldar una afirmación (support a claim), ponerla en duda (cast doubt on a claim) o descartar una explicación (rule out an explanation). Draw a conclusion significa extraer una conclusión. Strong evidence designa pruebas sólidas. Conclusive evidence designa pruebas que permiten resolver la cuestión de forma concluyente.",
+            "fr": "Les éléments de preuve peuvent étayer une affirmation (support a claim), la mettre en doute (cast doubt on a claim) ou écarter une explication (rule out an explanation). Draw a conclusion signifie tirer une conclusion. Strong evidence désigne des preuves solides et conclusive evidence des preuves suffisantes pour trancher.",
+            "de": "Belege können eine Behauptung stützen (support a claim), Zweifel an ihr wecken (cast doubt on a claim) oder eine Erklärung ausschließen (rule out an explanation). Draw a conclusion heißt, eine Schlussfolgerung zu ziehen. Strong evidence sind starke Belege. Conclusive evidence reicht aus, um die Frage abschließend zu klären."
+          },
+          "ipa": {
+            "us": "/ˈɛvədəns meɪ səˈpɔɹt ə kleɪm, kæst daʊt ɑn ə kleɪm, ɔɹ ɹul aʊt ən ˌɛkspləˈneɪʃən. dɹɔ ə kənˈkluʒən dɪˈskɹaɪbz ðə ˈɹizənɪŋ stɛp. stɹɔŋ ˈɛvədəns ənd kənˈklusɪv ˈɛvədəns ˈdɪfɚ ɪn ˈsɝtənti/",
+            "uk": "/ˈevɪdəns meɪ səˈpɔːt ə kleɪm, kɑːst daʊt ɒn ə kleɪm, ɔː ruːl aʊt ən ˌekspləˈneɪʃən. drɔː ə kənˈkluːʒən dɪˈskraɪbz ðə ˈriːzənɪŋ step. strɒŋ ˈevɪdəns ənd kənˈkluːsɪv ˈevɪdəns ˈdɪfər ɪn ˈsɜːtənti/"
+          }
+        }
       }
     ],
-    "prompt": "Choose a phrase for new data that make an explanation impossible.",
-    "answer": "The new data rule out the explanation."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ về bằng chứng và kết luận",
+        "es": "Colocaciones sobre pruebas y conclusiones",
+        "fr": "Collocations sur les preuves et les conclusions",
+        "de": "Wortverbindungen zu Belegen und Schlussfolgerungen"
+      },
+      "ipa": {
+        "us": "/ˌkɑləˈkeɪʃənz fər ˈɛvədəns ənd kənˈkluʒənz/",
+        "uk": "/ˌkɒləˈkeɪʃənz fə ˈevɪdəns ənd kənˈkluːʒənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Dùng cụm từ phù hợp với mức độ bằng chứng hỗ trợ nhận định.",
+        "es": "Usa combinaciones que reflejen distintos grados de respaldo.",
+        "fr": "Utilisez des associations de mots qui expriment différents degrés d’appui.",
+        "de": "Verwende Wortverbindungen, die zeigen, wie stark die Belege eine Aussage stützen."
+      },
+      "ipa": {
+        "us": "/juz ˌkɑmbəˈneɪʃənz ðət kənˈveɪ ˈdɪfərənt strɛŋθs əv səˈpɔrt/",
+        "uk": "/juːz ˌkɒmbɪˈneɪʃənz ðət kənˈveɪ ˈdɪfərənt streŋθs əv səˈpɔːt/"
+      }
+    }
   },
   {
     "id": "phrases_discussion_organizers",
@@ -289,15 +1269,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Choose a phrase that fits a turn in a meeting."
+        "text": "Choose a phrase that fits a turn in a meeting.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào nên dùng",
+            "es": "Cuándo usarla",
+            "fr": "Quand l’utiliser",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chọn cụm từ phù hợp với lượt phát biểu trong cuộc họp.",
+            "es": "Elige una expresión adecuada para tu intervención en una reunión.",
+            "fr": "Choisissez une expression adaptée à votre prise de parole en réunion.",
+            "de": "Wähle eine Wendung, die zu deinem Redebeitrag in einer Besprechung passt."
+          },
+          "ipa": {
+            "us": "/tʃuz ə freɪz ðət fɪts ə tɝn ɪn ə ˈmitɪŋ/",
+            "uk": "/tʃuːz ə freɪz ðət fɪts ə tɜːn ɪn ə ˈmiːtɪŋ/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "To pick up on that adds to a previous contribution. Before we move on brings attention to an unfinished point. On that note can move a discussion to a closely related point or conclude it."
+        "text": "To pick up on that adds to a previous contribution. Before we move on brings attention to an unfinished point. On that note can move a discussion to a closely related point or conclude it.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Các cách nói trong ngữ cảnh",
+            "es": "Expresiones en contexto",
+            "fr": "Formules en contexte",
+            "de": "Wendungen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "To pick up on that dùng để nói tiếp ý người trước vừa nêu. Before we move on hướng sự chú ý về một điểm chưa bàn xong. On that note có thể chuyển cuộc thảo luận sang một điểm liên quan chặt chẽ hoặc khép lại cuộc thảo luận.",
+            "es": "To pick up on that retoma una aportación anterior. Before we move on llama la atención sobre un punto pendiente. On that note puede llevar la conversación a un punto estrechamente relacionado o darla por concluida.",
+            "fr": "To pick up on that permet de rebondir sur une intervention précédente. Before we move on attire l’attention sur un point encore en suspens. On that note permet de passer à un point étroitement lié ou de conclure la discussion.",
+            "de": "To pick up on that knüpft an einen früheren Beitrag an. Before we move on lenkt die Aufmerksamkeit auf einen noch offenen Punkt. On that note kann zu einem eng verwandten Punkt überleiten oder die Diskussion abschließen."
+          },
+          "ipa": {
+            "us": "/tə pɪk ʌp ɑn ðæt ædz tə ə ˈpriviəs ˌkɑntrəˈbjuʃən. bɪˈfɔr wi muv ɑn brɪŋz əˈtɛnʃən tu ən ʌnˈfɪnɪʃt pɔɪnt. ɑn ðæt noʊt kən muv ə dɪˈskʌʃən tu ə ˈkloʊsli rɪˈleɪtəd pɔɪnt ɔr kənˈklud ɪt/",
+            "uk": "/tə pɪk ʌp ɒn ðæt ædz tə ə ˈpriːviəs ˌkɒntrɪˈbjuːʃən. bɪˈfɔː wi muːv ɒn brɪŋz əˈtenʃən tu ən ʌnˈfɪnɪʃt pɔɪnt. ɒn ðæt nəʊt kən muːv ə dɪˈskʌʃən tu ə ˈkləʊsli rɪˈleɪtɪd pɔɪnt ɔː kənˈkluːd ɪt/"
+          }
+        }
       }
     ],
-    "prompt": "Ask to settle an unresolved budget question before the next topic.",
-    "answer": "Before we move on, can we settle the budget question?"
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ dẫn dắt cuộc thảo luận",
+        "es": "Expresiones para guiar un debate",
+        "fr": "Expressions pour guider une discussion",
+        "de": "Wendungen zur Gesprächsführung"
+      },
+      "ipa": {
+        "us": "/ɪkˈsprɛʃənz fər ˈstɪrɪŋ ə dɪˈskʌʃən/",
+        "uk": "/ɪkˈspreʃənz fə ˈstɪərɪŋ ə dɪˈskʌʃən/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Chọn cụm từ phù hợp với lượt phát biểu trong cuộc họp.",
+        "es": "Elige una expresión adecuada para tu intervención en una reunión.",
+        "fr": "Choisissez une expression adaptée à votre prise de parole en réunion.",
+        "de": "Wähle eine Wendung, die zu deinem Redebeitrag in einer Besprechung passt."
+      },
+      "ipa": {
+        "us": "/tʃuz ə freɪz ðət fɪts ə tɝn ɪn ə ˈmitɪŋ/",
+        "uk": "/tʃuːz ə freɪz ðət fɪts ə tɜːn ɪn ə ˈmiːtɪŋ/"
+      }
+    }
   },
   {
     "id": "phrases_institutional_collocations",
@@ -309,15 +1359,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Use established combinations in work and policy contexts."
+        "text": "Use established combinations in work and policy contexts.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào nên dùng",
+            "es": "Cuándo usarla",
+            "fr": "Quand l’utiliser",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng các tổ hợp từ thông dụng trong công việc và thảo luận chính sách.",
+            "es": "Usa combinaciones habituales en el ámbito laboral y en debates sobre políticas.",
+            "fr": "Employez des associations de mots consacrées dans le monde du travail et les débats sur les politiques.",
+            "de": "Verwende geläufige Wortverbindungen im Arbeitsumfeld und bei politischen oder organisatorischen Grundsatzfragen."
+          },
+          "ipa": {
+            "us": "/juz ɪˈstæblɪʃt ˌkɑmbəˈneɪʃənz ɪn wɝk ənd ˈpɑləsi ˈkɑntɛksts/",
+            "uk": "/juːz ɪˈstæblɪʃt ˌkɒmbɪˈneɪʃənz ɪn wɜːk ənd ˈpɒləsi ˈkɒnteksts/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "People reach a consensus, allocate resources, delegate authority and accept responsibility. Hold someone accountable describes what others do; take responsibility describes what the person does."
+        "text": "People reach a consensus, allocate resources, delegate authority and accept responsibility. Hold someone accountable describes what others do; take responsibility describes what the person does.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Các cách nói trong ngữ cảnh",
+            "es": "Expresiones en contexto",
+            "fr": "Formules en contexte",
+            "de": "Wendungen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Người ta đạt được đồng thuận (reach a consensus), phân bổ nguồn lực (allocate resources), giao quyền hạn (delegate authority) và chấp nhận trách nhiệm (accept responsibility). Hold someone accountable là yêu cầu người khác giải trình; take responsibility là tự đứng ra nhận trách nhiệm.",
+            "es": "Se llega a un consenso (reach a consensus), se asignan recursos (allocate resources), se delega autoridad (delegate authority) y se acepta la responsabilidad (accept responsibility). Hold someone accountable significa exigirle cuentas a alguien; take responsibility significa asumir uno mismo la responsabilidad.",
+            "fr": "On parvient à un consensus (reach a consensus), on alloue des ressources (allocate resources), on délègue des pouvoirs (delegate authority) et on accepte une responsabilité (accept responsibility). Hold someone accountable signifie demander des comptes à quelqu’un ; take responsibility signifie prendre soi-même ses responsabilités.",
+            "de": "Man erzielt einen Konsens (reach a consensus), weist Ressourcen zu (allocate resources), überträgt Befugnisse (delegate authority) und erklärt sich bereit, Verantwortung zu tragen (accept responsibility). Hold someone accountable bedeutet, jemanden zur Rechenschaft zu ziehen; take responsibility bedeutet, selbst Verantwortung zu übernehmen."
+          },
+          "ipa": {
+            "us": "/ˈpipəl ritʃ ə kənˈsɛnsəs, ˈæləˌkeɪt ˈrisɔrsɪz, ˈdɛləˌɡeɪt əˈθɔrəti ənd əkˈsɛpt rɪˌspɑnsəˈbɪləti. hoʊld ˈsʌmwʌn əˈkaʊntəbəl dɪˈskraɪbz wʌt ˈʌðərz du. teɪk rɪˌspɑnsəˈbɪləti dɪˈskraɪbz wʌt ðə ˈpɝsən dʌz/",
+            "uk": "/ˈpiːpəl riːtʃ ə kənˈsensəs, ˈæləkeɪt rɪˈzɔːsɪz, ˈdelɪɡeɪt ɔːˈθɒrəti ənd əkˈsept rɪˌspɒnsəˈbɪləti. həʊld ˈsʌmwʌn əˈkaʊntəbəl dɪˈskraɪbz wɒt ˈʌðəz duː. teɪk rɪˌspɒnsəˈbɪləti dɪˈskraɪbz wɒt ðə ˈpɜːsən dʌz/"
+          }
+        }
       }
     ],
-    "prompt": "Write a sentence contrasting authority and accountability.",
-    "answer": "The board delegated authority to the director but continued to hold the director accountable for the outcome."
+    "title_annotations": {
+      "translations": {
+        "vi": "Các cụm từ về ra quyết định và trách nhiệm giải trình",
+        "es": "Colocaciones sobre la toma de decisiones y la rendición de cuentas",
+        "fr": "Collocations liées aux décisions et à l’obligation de rendre des comptes",
+        "de": "Kollokationen zu Entscheidungen und Rechenschaftspflicht"
+      },
+      "ipa": {
+        "us": "/ˌkɑləˈkeɪʃənz fər dɪˈsɪʒənz ənd əˌkaʊntəˈbɪləti/",
+        "uk": "/ˌkɒləˈkeɪʃənz fə dɪˈsɪʒənz ənd əˌkaʊntəˈbɪləti/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Dùng các tổ hợp từ thông dụng trong công việc và thảo luận chính sách.",
+        "es": "Usa combinaciones habituales en el ámbito laboral y en debates sobre políticas.",
+        "fr": "Employez des associations de mots consacrées dans le monde du travail et les débats sur les politiques.",
+        "de": "Verwende geläufige Wortverbindungen im Arbeitsumfeld und bei politischen oder organisatorischen Grundsatzfragen."
+      },
+      "ipa": {
+        "us": "/juz ɪˈstæblɪʃt ˌkɑmbəˈneɪʃənz ɪn wɝk ənd ˈpɑləsi ˈkɑntɛksts/",
+        "uk": "/juːz ɪˈstæblɪʃt ˌkɒmbɪˈneɪʃənz ɪn wɜːk ənd ˈpɒləsi ˈkɒnteksts/"
+      }
+    }
   },
   {
     "id": "phrases_strategic_idioms",
@@ -329,15 +1449,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Tell apart idioms that describe testing, avoidance and long-term plans."
+        "text": "Tell apart idioms that describe testing, avoidance and long-term plans.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào nên dùng",
+            "es": "Cuándo usarla",
+            "fr": "Quand l’utiliser",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Phân biệt các thành ngữ diễn tả việc thử nghiệm, né tránh và lập kế hoạch dài hạn.",
+            "es": "Distingue los modismos que describen pruebas, evasivas y planes a largo plazo.",
+            "fr": "Distinguez les expressions qui évoquent un essai, une façon d’éluder un problème ou un projet à long terme.",
+            "de": "Unterscheide Redewendungen für das Ausprobieren, das Ausweichen und langfristige Vorhaben."
+          },
+          "ipa": {
+            "us": "/tɛl əˈpɑrt ˈɪdiəmz ðət dɪˈskraɪb ˈtɛstɪŋ, əˈvɔɪdəns ənd ˌlɔŋˈtɝm plænz/",
+            "uk": "/tel əˈpɑːt ˈɪdiəmz ðət dɪˈskraɪb ˈtestɪŋ, əˈvɔɪdəns ənd ˌlɒŋˈtɜːm plænz/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Test the waters means try something on a small scale. Hedge your bets means protect against more than one outcome. Kick the can down the road criticises deferring an unresolved problem."
+        "text": "Test the waters means try something on a small scale. Hedge your bets means protect against more than one outcome. Kick the can down the road criticises deferring an unresolved problem.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Các cách nói trong ngữ cảnh",
+            "es": "Expresiones en contexto",
+            "fr": "Formules en contexte",
+            "de": "Wendungen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Test the waters nghĩa là thử ở quy mô nhỏ để thăm dò. Hedge your bets nghĩa là phòng ngừa rủi ro bằng cách chuẩn bị cho nhiều kết quả. Kick the can down the road mang ý phê phán việc trì hoãn giải quyết một vấn đề còn tồn đọng.",
+            "es": "Test the waters significa probar algo a pequeña escala. Hedge your bets significa cubrirse ante varios resultados posibles. Kick the can down the road critica que se posponga la solución de un problema pendiente.",
+            "fr": "Test the waters signifie essayer quelque chose à petite échelle. Hedge your bets signifie se prémunir contre plusieurs issues possibles. Kick the can down the road critique le fait de repousser le règlement d’un problème encore en suspens.",
+            "de": "Test the waters bedeutet, etwas im kleinen Rahmen auszuprobieren. Hedge your bets bedeutet, sich für mehrere mögliche Ausgänge abzusichern. Kick the can down the road kritisiert, dass man die Lösung eines offenen Problems aufschiebt."
+          },
+          "ipa": {
+            "us": "/tɛst ðə ˈwɔtərz minz traɪ ˈsʌmθɪŋ ɑn ə smɔl skeɪl. hɛdʒ jər bɛts minz prəˈtɛkt əˈɡɛnst mɔr ðən wʌn ˈaʊtˌkʌm. kɪk ðə kæn daʊn ðə roʊd ˈkrɪtəˌsaɪzɪz dɪˈfɝɪŋ ən ˌʌnrɪˈzɑlvd ˈprɑbləm/",
+            "uk": "/test ðə ˈwɔːtəz miːnz traɪ ˈsʌmθɪŋ ɒn ə smɔːl skeɪl. hedʒ jə bets miːnz prəˈtekt əˈɡenst mɔː ðən wʌn ˈaʊtkʌm. kɪk ðə kæn daʊn ðə rəʊd ˈkrɪtɪsaɪzɪz dɪˈfɜːrɪŋ ən ˌʌnrɪˈzɒlvd ˈprɒbləm/"
+          }
+        }
       }
     ],
-    "prompt": "Which idiom fits a team that tries a service in one neighbourhood before deciding whether to expand?",
-    "answer": "They are testing the waters."
+    "title_annotations": {
+      "translations": {
+        "vi": "Thành ngữ về rủi ro và phương án lựa chọn",
+        "es": "Modismos sobre riesgos y opciones",
+        "fr": "Expressions idiomatiques liées aux risques et aux choix",
+        "de": "Redewendungen zu Risiken und Handlungsoptionen"
+      },
+      "ipa": {
+        "us": "/ˈɪdiəmz fər rɪsk ənd ˈɑpʃənz/",
+        "uk": "/ˈɪdiəmz fə rɪsk ənd ˈɒpʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Phân biệt các thành ngữ diễn tả việc thử nghiệm, né tránh và lập kế hoạch dài hạn.",
+        "es": "Distingue los modismos que describen pruebas, evasivas y planes a largo plazo.",
+        "fr": "Distinguez les expressions qui évoquent un essai, une façon d’éluder un problème ou un projet à long terme.",
+        "de": "Unterscheide Redewendungen für das Ausprobieren, das Ausweichen und langfristige Vorhaben."
+      },
+      "ipa": {
+        "us": "/tɛl əˈpɑrt ˈɪdiəmz ðət dɪˈskraɪb ˈtɛstɪŋ, əˈvɔɪdəns ənd ˌlɔŋˈtɝm plænz/",
+        "uk": "/tel əˈpɑːt ˈɪdiəmz ðət dɪˈskraɪb ˈtestɪŋ, əˈvɔɪdəns ənd ˌlɒŋˈtɜːm plænz/"
+      }
+    }
   },
   {
     "id": "phrases_formal_concession",
@@ -349,15 +1539,85 @@
     "sections": [
       {
         "heading": "When to use it",
-        "text": "Select a phrase that grants a point without conceding the conclusion."
+        "text": "Select a phrase that grants a point without conceding the conclusion.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Khi nào nên dùng",
+            "es": "Cuándo usarla",
+            "fr": "Quand l’utiliser",
+            "de": "Wann man sie verwendet"
+          },
+          "ipa": {
+            "us": "/wɛn tə juz ɪt/",
+            "uk": "/wen tə juːz ɪt/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chọn cụm từ giúp thừa nhận một luận điểm mà vẫn giữ lập trường về kết luận.",
+            "es": "Elige una expresión que permita admitir un punto sin aceptar la conclusión.",
+            "fr": "Choisissez une formule qui concède un point sans pour autant admettre la conclusion.",
+            "de": "Wähle eine Wendung, mit der du einen Punkt zugestehen kannst, ohne die Schlussfolgerung zu akzeptieren."
+          },
+          "ipa": {
+            "us": "/səˈlɛkt ə freɪz ðət ɡrænts ə pɔɪnt wɪˈðaʊt kənˈsidɪŋ ðə kənˈkluʒən/",
+            "uk": "/sɪˈlekt ə freɪz ðət ɡrɑːnts ə pɔɪnt wɪˈðaʊt kənˈsiːdɪŋ ðə kənˈkluːʒən/"
+          }
+        }
       },
       {
         "heading": "Forms in context",
-        "text": "Be that as it may accepts a point provisionally and turns back to another concern, often with a dismissive tone. Even granting that is more explicit about the assumption. That being said introduces a qualification."
+        "text": "Be that as it may accepts a point provisionally and turns back to another concern, often with a dismissive tone. Even granting that is more explicit about the assumption. That being said introduces a qualification.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Các cách nói trong ngữ cảnh",
+            "es": "Expresiones en contexto",
+            "fr": "Formules en contexte",
+            "de": "Wendungen im Kontext"
+          },
+          "ipa": {
+            "us": "/fɔrmz ɪn ˈkɑntɛkst/",
+            "uk": "/fɔːmz ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Be that as it may tạm thừa nhận một điểm rồi quay lại vấn đề khác, thường với giọng xem nhẹ ý vừa nêu. Even granting that nêu giả định rõ hơn. That being said mở đầu một ý bổ sung để giới hạn hoặc làm rõ nhận định trước.",
+            "es": "Be that as it may concede un punto de forma provisional y vuelve a otra cuestión, a menudo con un tono desdeñoso. Even granting that hace más explícita la premisa. That being said introduce una matización.",
+            "fr": "Be that as it may concède provisoirement un point avant de revenir à une autre préoccupation, souvent sur un ton qui minimise le point concédé. Even granting that rend l’hypothèse plus explicite. That being said introduit une nuance.",
+            "de": "Be that as it may räumt einen Punkt vorläufig ein und wendet sich wieder einem anderen Anliegen zu, oft in einem abweisenden Ton. Even granting that macht die Annahme deutlicher. That being said leitet eine Einschränkung ein."
+          },
+          "ipa": {
+            "us": "/bi ðæt æz ɪt meɪ ækˈsɛpts ə pɔɪnt prəˈvɪʒənəli ənd tɝnz bæk tu əˈnʌðər kənˈsɝn, ˈɔfən wɪð ə dɪsˈmɪsɪv toʊn. ˈivən ˈɡræntɪŋ ðæt ɪz mɔr ɪkˈsplɪsət əˈbaʊt ði əˈsʌmpʃən. ðæt ˈbiɪŋ sɛd ˌɪntrəˈdusɪz ə ˌkwɑləfəˈkeɪʃən/",
+            "uk": "/biː ðæt æz ɪt meɪ əkˈsepts ə pɔɪnt prəˈvɪʒənəli ənd tɜːnz bæk tu əˈnʌðə kənˈsɜːn, ˈɒfən wɪð ə dɪsˈmɪsɪv təʊn. ˈiːvən ˈɡrɑːntɪŋ ðæt ɪz mɔːr ɪkˈsplɪsɪt əˈbaʊt ði əˈsʌmpʃən. ðæt ˈbiːɪŋ sed ˌɪntrəˈdjuːsɪz ə ˌkwɒlɪfɪˈkeɪʃən/"
+          }
+        }
       }
     ],
-    "prompt": "Grant that a plan is inexpensive while arguing that cost does not settle its merits.",
-    "answer": "Even granting that the plan is inexpensive, the long-term maintenance burden still needs to be assessed."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ nhượng bộ trong lập luận trang trọng",
+        "es": "Expresiones concesivas en la argumentación formal",
+        "fr": "Formules de concession dans l’argumentation formelle",
+        "de": "Konzessive Wendungen in der formellen Argumentation"
+      },
+      "ipa": {
+        "us": "/kənˈsɛsɪv ɪkˈsprɛʃənz ɪn ˈfɔrməl ˈɑrɡjəmənt/",
+        "uk": "/kənˈsesɪv ɪkˈspreʃənz ɪn ˈfɔːməl ˈɑːɡjəmənt/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Chọn cụm từ giúp thừa nhận một luận điểm mà vẫn giữ lập trường về kết luận.",
+        "es": "Elige una expresión que permita admitir un punto sin aceptar la conclusión.",
+        "fr": "Choisissez une formule qui concède un point sans pour autant admettre la conclusion.",
+        "de": "Wähle eine Wendung, mit der du einen Punkt zugestehen kannst, ohne die Schlussfolgerung zu akzeptieren."
+      },
+      "ipa": {
+        "us": "/səˈlɛkt ə freɪz ðət ɡrænts ə pɔɪnt wɪˈðaʊt kənˈsidɪŋ ðə kənˈkluʒən/",
+        "uk": "/sɪˈlekt ə freɪz ðət ɡrɑːnts ə pɔɪnt wɪˈðaʊt kənˈsiːdɪŋ ðə kənˈkluːʒən/"
+      }
+    }
   },
   {
     "id": "phrases_polite_shop_requests",
@@ -369,15 +1629,85 @@
     "sections": [
       {
         "heading": "Usage",
-        "text": "Can I have â€¦, please? is a natural way to order. Do you have â€¦? asks whether an item is available. No, thanks politely declines an offer. At a counter, For here, please and To take away, please answer where you want to eat."
+        "text": "Can I have …, please? is a natural way to order. Do you have …? asks whether an item is available. No, thanks politely declines an offer. At a counter, For here, please and To take away, please answer where you want to eat.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng",
+            "es": "Uso",
+            "fr": "Usage",
+            "de": "Gebrauch"
+          },
+          "ipa": {
+            "us": "/ˈjusɪdʒ/",
+            "uk": "/ˈjuːsɪdʒ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Can I have …, please? là cách gọi món tự nhiên. Do you have …? dùng để hỏi cửa hàng có món đó không. No, thanks là cách từ chối lịch sự. Tại quầy, For here, please và To take away, please cho biết bạn sẽ ăn tại chỗ hay mang đi.",
+            "es": "Can I have …, please? es una forma natural de pedir algo. Do you have …? sirve para preguntar si queda un producto. No, thanks rechaza un ofrecimiento con cortesía. En el mostrador, For here, please y To take away, please indican si quieres comer allí o llevarte el pedido.",
+            "fr": "Can I have …, please? est une façon naturelle de commander. Do you have …? permet de demander si un produit est disponible. No, thanks sert à décliner poliment une offre. Au comptoir, For here, please et To take away, please indiquent si vous mangez sur place ou prenez à emporter.",
+            "de": "Can I have …, please? ist eine natürliche Art zu bestellen. Mit Do you have …? fragst du, ob etwas verfügbar ist. Mit No, thanks lehnst du höflich ab. An der Theke sagst du mit For here, please oder To take away, please, ob du vor Ort essen oder die Bestellung mitnehmen willst."
+          },
+          "ipa": {
+            "us": "/kæn aɪ hæv, pliz, ɪz ə ˈnætʃərəl weɪ tu ˈɔrdər. du ju hæv æsks ˈwɛðər ən ˈaɪtəm ɪz əˈveɪləbəl. noʊ, θæŋks pəˈlaɪtli dɪˈklaɪnz ən ˈɔfər. æt ə ˈkaʊntər, fər hɪr, pliz ənd tə teɪk əˈweɪ, pliz ˈænsər wɛr ju wɑnt tu it/",
+            "uk": "/kæn aɪ hæv, pliːz, ɪz ə ˈnætʃərəl weɪ tu ˈɔːdə. duː juː hæv ɑːsks ˈweðər ən ˈaɪtəm ɪz əˈveɪləbəl. nəʊ, θæŋks pəˈlaɪtli dɪˈklaɪnz ən ˈɒfə. æt ə ˈkaʊntə, fə hɪə, pliːz ənd tə teɪk əˈweɪ, pliːz ˈɑːnsə weə ju wɒnt tu iːt/"
+          }
+        }
       },
       {
         "heading": "In context",
-        "text": "Customer: Can I have a cheese sandwich, please?\nServer: For here or to take away?\nCustomer: For here, please.\nServer: Would you like anything to drink?\nCustomer: No, thanks."
+        "text": "Customer: Can I have a cheese sandwich, please?\nServer: For here or to take away?\nCustomer: For here, please.\nServer: Would you like anything to drink?\nCustomer: No, thanks.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trong ngữ cảnh",
+            "es": "En contexto",
+            "fr": "En contexte",
+            "de": "Im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪn ˈkɑntɛkst/",
+            "uk": "/ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Khách: Cho tôi một bánh mì kẹp phô mai nhé.\nNhân viên: Dùng tại chỗ hay mang đi ạ?\nKhách: Dùng tại chỗ nhé.\nNhân viên: Bạn có muốn uống gì không ạ?\nKhách: Không, cảm ơn.",
+            "es": "Cliente: ¿Me pone un sándwich de queso, por favor?\nDependiente: ¿Para tomar aquí o para llevar?\nCliente: Para aquí, por favor.\nDependiente: ¿Quiere algo de beber?\nCliente: No, gracias.",
+            "fr": "Client : Je voudrais un sandwich au fromage, s’il vous plaît.\nEmployé : Sur place ou à emporter ?\nClient : Sur place, s’il vous plaît.\nEmployé : Vous désirez quelque chose à boire ?\nClient : Non, merci.",
+            "de": "Kunde: Kann ich bitte ein Käsesandwich haben?\nBedienung: Zum Hieressen oder zum Mitnehmen?\nKunde: Zum Hieressen, bitte.\nBedienung: Möchten Sie etwas trinken?\nKunde: Nein, danke."
+          },
+          "ipa": {
+            "us": "/ˈkʌstəmər: kæn aɪ hæv ə tʃiz ˈsændwɪtʃ, pliz? ˈsɝvər: fər hɪr ɔr tə teɪk əˈweɪ? ˈkʌstəmər: fər hɪr, pliz. ˈsɝvər: wʊd ju laɪk ˈɛniθɪŋ tə drɪŋk? ˈkʌstəmər: noʊ, θæŋks/",
+            "uk": "/ˈkʌstəmə: kæn aɪ hæv ə tʃiːz ˈsænwɪdʒ, pliːz? ˈsɜːvə: fə hɪər ɔː tə teɪk əˈweɪ? ˈkʌstəmə: fə hɪə, pliːz. ˈsɜːvə: wʊd ju laɪk ˈeniθɪŋ tə drɪŋk? ˈkʌstəmə: nəʊ, θæŋks/"
+          }
+        }
       }
     ],
-    "prompt": "How would you politely ask whether the shop has oat milk?",
-    "answer": "Do you have oat milk?"
+    "title_annotations": {
+      "translations": {
+        "vi": "Cách yêu cầu lịch sự trong cửa hàng",
+        "es": "Peticiones corteses en una tienda",
+        "fr": "Demandes polies dans un commerce",
+        "de": "Höfliche Bitten im Geschäft"
+      },
+      "ipa": {
+        "us": "/pəˈlaɪt rɪˈkwɛsts ɪn ə ʃɑp/",
+        "uk": "/pəˈlaɪt rɪˈkwests ɪn ə ʃɒp/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Dùng những câu ngắn để yêu cầu món gì đó hoặc từ chối lời mời.",
+        "es": "Usa expresiones breves para pedir algo o rechazar un ofrecimiento.",
+        "fr": "Utilisez de courtes formules pour demander quelque chose ou décliner une offre.",
+        "de": "Verwende kurze Wendungen, um um etwas zu bitten oder ein Angebot abzulehnen."
+      },
+      "ipa": {
+        "us": "/juz ʃɔrt ɪkˈsprɛʃənz tu æsk fər ˈsʌmθɪŋ ɔr tə dɪˈklaɪn ən ˈɔfər/",
+        "uk": "/juːz ʃɔːt ɪkˈspreʃənz tu ɑːsk fə ˈsʌmθɪŋ ɔː tə dɪˈklaɪn ən ˈɒfə/"
+      }
+    }
   },
   {
     "id": "phrases_inseparable_phrasal_verbs",
@@ -389,15 +1719,85 @@
     "sections": [
       {
         "heading": "Usage",
-        "text": "With look for, run into and get over, put the object after the particle or preposition, even when that object is a pronoun. With separable put away, a pronoun goes in the middle. Learn each pattern with an example."
+        "text": "With look for, run into and get over, put the object after the particle or preposition, even when that object is a pronoun. With separable put away, a pronoun goes in the middle. Learn each pattern with an example.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng",
+            "es": "Uso",
+            "fr": "Usage",
+            "de": "Gebrauch"
+          },
+          "ipa": {
+            "us": "/ˈjusɪdʒ/",
+            "uk": "/ˈjuːsɪdʒ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Với look for, run into và get over, tân ngữ đứng sau tiểu từ hoặc giới từ, kể cả khi là đại từ. Với cụm có thể tách như put away, đại từ đứng giữa động từ và tiểu từ. Mỗi ví dụ dưới đây minh họa một cấu trúc.",
+            "es": "Con look for, run into y get over, el complemento va después de la partícula o la preposición, incluso si es un pronombre. Con el verbo separable put away, el pronombre va en medio. Cada ejemplo ilustra una estructura.",
+            "fr": "Avec look for, run into et get over, le complément se place après la particule ou la préposition, même s’il s’agit d’un pronom. Avec le verbe séparable put away, le pronom se place entre le verbe et la particule. Chaque exemple illustre une construction.",
+            "de": "Bei look for, run into und get over steht das Objekt hinter der Partikel oder Präposition, auch wenn es ein Pronomen ist. Beim trennbaren put away steht ein Pronomen dazwischen. Jedes Beispiel veranschaulicht ein Satzmuster."
+          },
+          "ipa": {
+            "us": "/wɪð lʊk fɔr, rʌn ˈɪntu ənd ɡɛt ˈoʊvər, pʊt ði ˈɑbdʒɛkt ˈæftər ðə ˈpɑrtɪkəl ɔr ˌprɛpəˈzɪʃən, ˈivən wɛn ðæt ˈɑbdʒɛkt ɪz ə ˈproʊnaʊn. wɪð ˈsɛpərəbəl pʊt əˈweɪ, ə ˈproʊnaʊn ɡoʊz ɪn ðə ˈmɪdəl. lɝn itʃ ˈpætərn wɪð ən ɪɡˈzæmpəl/",
+            "uk": "/wɪð lʊk fɔː, rʌn ˈɪntuː ənd ɡet ˈəʊvə, pʊt ði ˈɒbdʒekt ˈɑːftə ðə ˈpɑːtɪkəl ɔː ˌprepəˈzɪʃən, ˈiːvən wen ðæt ˈɒbdʒekt ɪz ə ˈprəʊnaʊn. wɪð ˈsepərəbəl pʊt əˈweɪ, ə ˈprəʊnaʊn ɡəʊz ɪn ðə ˈmɪdəl. lɜːn iːtʃ ˈpætən wɪð ən ɪɡˈzɑːmpəl/"
+          }
+        }
       },
       {
         "heading": "In context",
-        "text": "I looked for my keys. I looked for them.\nI ran into Maya. I ran into her.\nHe got over the cold. He got over it.\nPut the books away. Put them away."
+        "text": "I looked for my keys. I looked for them.\nI ran into Maya. I ran into her.\nHe got over the cold. He got over it.\nPut the books away. Put them away.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trong ngữ cảnh",
+            "es": "En contexto",
+            "fr": "En contexte",
+            "de": "Im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪn ˈkɑntɛkst/",
+            "uk": "/ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Tôi tìm chìa khóa của mình. Tôi tìm chúng.\nTôi tình cờ gặp Maya. Tôi tình cờ gặp cô ấy.\nAnh ấy đã khỏi cảm. Anh ấy đã khỏi bệnh đó.\nCất sách đi. Cất chúng đi.",
+            "es": "Busqué mis llaves. Las busqué.\nMe encontré con Maya por casualidad. Me encontré con ella por casualidad.\nSe recuperó del resfriado. Se recuperó de él.\nGuarda los libros. Guárdalos.",
+            "fr": "J’ai cherché mes clés. Je les ai cherchées.\nJ’ai croisé Maya par hasard. Je l’ai croisée par hasard.\nIl s’est remis de son rhume. Il s’en est remis.\nRange les livres. Range-les.",
+            "de": "Ich habe meine Schlüssel gesucht. Ich habe sie gesucht.\nIch bin Maya zufällig begegnet. Ich bin ihr zufällig begegnet.\nEr hat sich von der Erkältung erholt. Er hat sich davon erholt.\nRäum die Bücher weg. Räum sie weg."
+          },
+          "ipa": {
+            "us": "/aɪ lʊkt fər maɪ kiz. aɪ lʊkt fər ðɛm. aɪ ræn ˈɪntu ˈmaɪə. aɪ ræn ˈɪntu hɝ. hi ɡɑt ˈoʊvər ðə koʊld. hi ɡɑt ˈoʊvər ɪt. pʊt ðə bʊks əˈweɪ. pʊt ðɛm əˈweɪ/",
+            "uk": "/aɪ lʊkt fə maɪ kiːz. aɪ lʊkt fə ðem. aɪ ræn ˈɪntuː ˈmaɪə. aɪ ræn ˈɪntuː hɜː. hi ɡɒt ˈəʊvə ðə kəʊld. hi ɡɒt ˈəʊvər ɪt. pʊt ðə bʊks əˈweɪ. pʊt ðem əˈweɪ/"
+          }
+        }
       }
     ],
-    "prompt": "Replace my headphones with them in Iâ€™m looking for my headphones.",
-    "answer": "Iâ€™m looking for them."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm động từ có vị trí tân ngữ cố định",
+        "es": "Verbos frasales con posición fija del complemento",
+        "fr": "Verbes à particule dont le complément occupe une position fixe",
+        "de": "Phrasal Verbs mit fester Objektposition"
+      },
+      "ipa": {
+        "us": "/ˈfreɪzəl vɝbz wɪð fɪkst ˈɑbdʒɛkt pəˈzɪʃən/",
+        "uk": "/ˈfreɪzəl vɜːbz wɪð fɪkst ˈɒbdʒekt pəˈzɪʃən/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Phân biệt cụm động từ có vị trí tân ngữ cố định với cụm động từ có thể tách.",
+        "es": "Distingue los verbos frasales con posición fija de los separables.",
+        "fr": "Distinguez les verbes à particule dont le complément occupe une position fixe des verbes séparables.",
+        "de": "Unterscheide Phrasal Verbs mit fester Objektposition von trennbaren Phrasal Verbs."
+      },
+      "ipa": {
+        "us": "/dɪˈstɪŋɡwɪʃ fɪkst pəˈzɪʃən ˈfreɪzəl vɝbz frəm ˈsɛpərəbəl wʌnz/",
+        "uk": "/dɪˈstɪŋɡwɪʃ fɪkst pəˈzɪʃən ˈfreɪzəl vɜːbz frəm ˈsepərəbəl wʌnz/"
+      }
+    }
   },
   {
     "id": "phrases_make_take_do_collocations",
@@ -405,19 +1805,89 @@
     "level": "B1",
     "order": 21,
     "title": "Make, take and do in everyday collocations",
-    "summary": "Learn common verbâ€“noun pairs as complete units.",
+    "summary": "Learn common verb–noun pairs as complete units.",
     "sections": [
       {
         "heading": "Usage",
-        "text": "Use make with a decision, an effort and a mistake. Use take with a break, a seat and responsibility for something. Use do with research, the dishes and someone a favour. Keep the usual article or preposition when learning the chunk."
+        "text": "Use make with a decision, an effort and a mistake. Use take with a break, a seat and responsibility for something. Use do with research, the dishes and someone a favour. Keep the usual article or preposition when learning the chunk.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng",
+            "es": "Uso",
+            "fr": "Usage",
+            "de": "Gebrauch"
+          },
+          "ipa": {
+            "us": "/ˈjusɪdʒ/",
+            "uk": "/ˈjuːsɪdʒ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Dùng make trong make a decision (đưa ra quyết định), make an effort (cố gắng) và make a mistake (mắc lỗi). Dùng take trong take a break (nghỉ một lát), take a seat (ngồi xuống) và take responsibility for something (chịu trách nhiệm về việc gì đó). Dùng do trong do research (nghiên cứu), do the dishes (rửa bát) và do someone a favour (giúp ai một việc). Khi học cả cụm, hãy giữ mạo từ hoặc giới từ thường đi kèm.",
+            "es": "Usa make en make a decision (tomar una decisión), make an effort (hacer un esfuerzo) y make a mistake (cometer un error). Usa take en take a break (hacer una pausa), take a seat (sentarse) y take responsibility for something (asumir la responsabilidad de algo). Usa do en do research (investigar), do the dishes (lavar los platos) y do someone a favour (hacerle un favor a alguien). Aprende cada expresión con su artículo o preposición habitual.",
+            "fr": "Utilisez make dans make a decision (prendre une décision), make an effort (faire un effort) et make a mistake (faire une erreur). Utilisez take dans take a break (faire une pause), take a seat (prendre place) et take responsibility for something (assumer la responsabilité de quelque chose). Utilisez do dans do research (faire des recherches), do the dishes (faire la vaisselle) et do someone a favour (rendre service à quelqu’un). Apprenez chaque expression avec son article ou sa préposition habituels.",
+            "de": "Verwende make in make a decision (eine Entscheidung treffen), make an effort (sich bemühen) und make a mistake (einen Fehler machen). Verwende take in take a break (eine Pause machen), take a seat (Platz nehmen) und take responsibility for something (Verantwortung für etwas übernehmen). Verwende do in do research (recherchieren), do the dishes (das Geschirr spülen) und do someone a favour (jemandem einen Gefallen tun). Lerne die Wendung mit dem üblichen Artikel oder der üblichen Präposition."
+          },
+          "ipa": {
+            "us": "/juz meɪk wɪð ə dɪˈsɪʒən, ən ˈɛfərt ənd ə məˈsteɪk. juz teɪk wɪð ə breɪk, ə sit ənd rɪˌspɑnsəˈbɪləti fər ˈsʌmθɪŋ. juz du wɪð ˈrisɝtʃ, ðə ˈdɪʃɪz ənd ˈsʌmwʌn ə ˈfeɪvər. kip ðə ˈjuʒuəl ˈɑrtɪkəl ɔr ˌprɛpəˈzɪʃən wɛn ˈlɝnɪŋ ðə tʃʌŋk/",
+            "uk": "/juːz meɪk wɪð ə dɪˈsɪʒən, ən ˈefət ənd ə mɪˈsteɪk. juːz teɪk wɪð ə breɪk, ə siːt ənd rɪˌspɒnsəˈbɪləti fə ˈsʌmθɪŋ. juːz duː wɪð rɪˈsɜːtʃ, ðə ˈdɪʃɪz ənd ˈsʌmwʌn ə ˈfeɪvə. kiːp ðə ˈjuːʒuəl ˈɑːtɪkəl ɔː ˌprepəˈzɪʃən wen ˈlɜːnɪŋ ðə tʃʌŋk/"
+          }
+        }
       },
       {
         "heading": "In context",
-        "text": "Letâ€™s take a break before we make a decision.\nCould you do me a favour and take the dishes downstairs?\nI did some research before I made an offer."
+        "text": "Let’s take a break before we make a decision.\nCould you do me a favour and take the dishes downstairs?\nI did some research before I made an offer.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trong ngữ cảnh",
+            "es": "En contexto",
+            "fr": "En contexte",
+            "de": "Im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪn ˈkɑntɛkst/",
+            "uk": "/ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Mình nghỉ một lát rồi hãy quyết định nhé.\nBạn giúp tôi mang bát đĩa xuống tầng dưới được không?\nTôi đã tìm hiểu trước khi đưa ra lời đề nghị.",
+            "es": "Hagamos una pausa antes de tomar una decisión.\n¿Me haces el favor de bajar los platos?\nInvestigué un poco antes de hacer una oferta.",
+            "fr": "Faisons une pause avant de prendre une décision.\nTu pourrais me rendre service et descendre la vaisselle ?\nJ’ai fait quelques recherches avant de faire une offre.",
+            "de": "Lass uns eine Pause machen, bevor wir eine Entscheidung treffen.\nKönntest du mir einen Gefallen tun und das Geschirr nach unten bringen?\nIch habe ein wenig recherchiert, bevor ich ein Angebot gemacht habe."
+          },
+          "ipa": {
+            "us": "/lɛts teɪk ə breɪk bɪˈfɔr wi meɪk ə dɪˈsɪʒən. kʊd ju du mi ə ˈfeɪvər ənd teɪk ðə ˈdɪʃɪz ˌdaʊnˈstɛrz? aɪ dɪd səm ˈrisɝtʃ bɪˈfɔr aɪ meɪd ən ˈɔfər/",
+            "uk": "/lets teɪk ə breɪk bɪˈfɔː wi meɪk ə dɪˈsɪʒən. kʊd ju duː miː ə ˈfeɪvər ənd teɪk ðə ˈdɪʃɪz ˌdaʊnˈsteəz? aɪ dɪd səm rɪˈsɜːtʃ bɪˈfɔːr aɪ meɪd ən ˈɒfə/"
+          }
+        }
       }
     ],
-    "prompt": "Complete the sentence with two different verbs: We need to ___ some research before we ___ a decision.",
-    "answer": "Do some research and make a decision."
+    "title_annotations": {
+      "translations": {
+        "vi": "Make, take và do trong các cụm từ hằng ngày",
+        "es": "Make, take y do en colocaciones cotidianas",
+        "fr": "Make, take et do dans les collocations du quotidien",
+        "de": "Make, take und do in alltäglichen Kollokationen"
+      },
+      "ipa": {
+        "us": "/meɪk, teɪk ənd du ɪn ˈɛvriˌdeɪ ˌkɑləˈkeɪʃənz/",
+        "uk": "/meɪk, teɪk ənd duː ɪn ˈevrideɪ ˌkɒləˈkeɪʃənz/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Học các cặp động từ và danh từ thường gặp theo cả cụm.",
+        "es": "Aprende las combinaciones habituales de verbo y sustantivo como unidades completas.",
+        "fr": "Apprenez les associations courantes de verbes et de noms comme des unités à part entière.",
+        "de": "Lerne gängige Verb-Nomen-Verbindungen als ganze Einheiten."
+      },
+      "ipa": {
+        "us": "/lɝn ˈkɑmən vɝb naʊn pɛrz æz kəmˈplit ˈjunəts/",
+        "uk": "/lɜːn ˈkɒmən vɜːb naʊn peəz æz kəmˈpliːt ˈjuːnɪts/"
+      }
+    }
   },
   {
     "id": "phrases_figurative_progress",
@@ -429,15 +1899,85 @@
     "sections": [
       {
         "heading": "Usage",
-        "text": "Get the ball rolling means start a process. Hit a snag means encounter an unexpected difficulty. Be back to square one means restart because earlier progress no longer helps. Be on track means be progressing towards the intended result or schedule."
+        "text": "Get the ball rolling means start a process. Hit a snag means encounter an unexpected difficulty. Be back to square one means restart because earlier progress no longer helps. Be on track means be progressing towards the intended result or schedule.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng",
+            "es": "Uso",
+            "fr": "Usage",
+            "de": "Gebrauch"
+          },
+          "ipa": {
+            "us": "/ˈjusɪdʒ/",
+            "uk": "/ˈjuːsɪdʒ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Get the ball rolling nghĩa là bắt tay khởi động công việc. Hit a snag nghĩa là gặp trở ngại bất ngờ. Be back to square one nghĩa là phải làm lại từ đầu vì tiến triển trước đó không còn giúp ích. Be on track nghĩa là vẫn đang đi đúng hướng để đạt kết quả hoặc kịp tiến độ dự kiến.",
+            "es": "Get the ball rolling significa poner en marcha un proceso. Hit a snag significa toparse con una dificultad imprevista. Be back to square one significa volver a empezar porque lo avanzado ya no sirve. Be on track significa avanzar según lo previsto, hacia el resultado o dentro del plazo fijado.",
+            "fr": "Get the ball rolling signifie lancer le processus. Hit a snag signifie rencontrer un obstacle imprévu. Be back to square one signifie repartir de zéro parce que les progrès accomplis ne servent plus. Be on track signifie être en bonne voie pour atteindre le résultat prévu ou respecter le calendrier.",
+            "de": "Get the ball rolling bedeutet, etwas in Gang zu bringen. Hit a snag bedeutet, auf eine unerwartete Schwierigkeit zu stoßen. Be back to square one bedeutet, wieder von vorn anfangen zu müssen, weil der bisherige Fortschritt nicht mehr hilft. Be on track bedeutet, auf dem richtigen Weg zum geplanten Ergebnis zu sein oder im Zeitplan zu liegen."
+          },
+          "ipa": {
+            "us": "/ɡɛt ðə bɔl ˈroʊlɪŋ minz stɑrt ə ˈprɑsɛs. hɪt ə snæɡ minz ɪnˈkaʊntər ən ˌʌnɪkˈspɛktəd ˈdɪfɪˌkʌlti. bi bæk tə skwɛr wʌn minz ˌriˈstɑrt bɪˈkɔz ˈɝliər ˈprɑɡrɛs noʊ ˈlɔŋɡər hɛlps. bi ɑn træk minz bi prəˈɡrɛsɪŋ təˈwɔrdz ði ɪnˈtɛndəd rɪˈzʌlt ɔr ˈskɛdʒul/",
+            "uk": "/ɡet ðə bɔːl ˈrəʊlɪŋ miːnz stɑːt ə ˈprəʊses. hɪt ə snæɡ miːnz ɪnˈkaʊntər ən ˌʌnɪkˈspektɪd ˈdɪfɪkəlti. biː bæk tə skweə wʌn miːnz ˌriːˈstɑːt bɪˈkɒz ˈɜːliə ˈprəʊɡres nəʊ ˈlɒŋɡə helps. biː ɒn træk miːnz biː prəˈɡresɪŋ təˈwɔːdz ði ɪnˈtendɪd rɪˈzʌlt ɔː ˈʃedjuːl/"
+          }
+        }
       },
       {
         "heading": "In context",
-        "text": "We got the ball rolling on Tuesday but hit a snag when the venue cancelled. We kept the speakers, so weâ€™re still on track for May rather than back to square one."
+        "text": "We got the ball rolling on Tuesday but hit a snag when the venue cancelled. We kept the speakers, so we’re still on track for May rather than back to square one.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trong ngữ cảnh",
+            "es": "En contexto",
+            "fr": "En contexte",
+            "de": "Im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪn ˈkɑntɛkst/",
+            "uk": "/ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Chúng tôi khởi động công việc vào thứ Ba, rồi gặp trục trặc khi bên địa điểm báo hủy. Các diễn giả vẫn tham gia, nên chúng tôi vẫn kịp kế hoạch tháng Năm và không phải làm lại từ đầu.",
+            "es": "Pusimos todo en marcha el martes, pero surgió un contratiempo cuando el recinto canceló la reserva. Los ponentes mantuvieron su compromiso, así que seguimos en condiciones de llegar a mayo según lo previsto, sin volver a empezar de cero.",
+            "fr": "Nous avons lancé les préparatifs mardi, puis nous avons rencontré un obstacle quand la salle a annulé la réservation. Les intervenants ont maintenu leur participation, si bien que nous sommes toujours dans les temps pour mai et n’avons pas à repartir de zéro.",
+            "de": "Wir haben am Dienstag alles ins Rollen gebracht, sind aber auf ein Problem gestoßen, als der Veranstaltungsort absagte. Die Vortragenden haben ihre Zusage aufrechterhalten, sodass wir für Mai im Zeitplan liegen und nicht wieder von vorn anfangen müssen."
+          },
+          "ipa": {
+            "us": "/wi ɡɑt ðə bɔl ˈroʊlɪŋ ɑn ˈtuzdeɪ bət hɪt ə snæɡ wɛn ðə ˈvɛnju ˈkænsəld. wi kɛpt ðə ˈspikərz, soʊ wɪr stɪl ɑn træk fər meɪ ˈræðər ðən bæk tə skwɛr wʌn/",
+            "uk": "/wi ɡɒt ðə bɔːl ˈrəʊlɪŋ ɒn ˈtjuːzdeɪ bət hɪt ə snæɡ wen ðə ˈvenjuː ˈkænsəld. wi kept ðə ˈspiːkəz, səʊ wɪə stɪl ɒn træk fə meɪ ˈrɑːðə ðən bæk tə skweə wʌn/"
+          }
+        }
       }
     ],
-    "prompt": "A supplier is late, but the delivery deadline can still be met. Which two idioms describe the difficulty and overall situation?",
-    "answer": "We hit a snag, but weâ€™re still on track."
+    "title_annotations": {
+      "translations": {
+        "vi": "Thành ngữ về tiến độ và trở ngại",
+        "es": "Modismos sobre avances y contratiempos",
+        "fr": "Expressions imagées pour parler des progrès et des contretemps",
+        "de": "Redewendungen für Fortschritte und Rückschläge"
+      },
+      "ipa": {
+        "us": "/ˈɪdiəmz fər ˈprɑɡrɛs ənd ˈsɛtˌbæks/",
+        "uk": "/ˈɪdiəmz fə ˈprəʊɡres ənd ˈsetbæks/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Nhận diện cách nói bóng trong trao đổi về dự án và chọn cách diễn đạt trực tiếp.",
+        "es": "Reconoce el lenguaje figurado al hablar de proyectos y elige una alternativa directa.",
+        "fr": "Repérez les formulations imagées dans les discussions de projet et trouvez une façon plus directe de les exprimer.",
+        "de": "Erkenne bildhafte Sprache in Projektbesprechungen und wähle eine direkte Formulierung."
+      },
+      "ipa": {
+        "us": "/ˈrɛkəɡˌnaɪz ˈfɪɡjərətɪv ˈlæŋɡwɪdʒ ɪn ˈprɑdʒɛkt dɪˈskʌʃənz ənd tʃuz ə pleɪn ɔlˈtɝnətɪv/",
+        "uk": "/ˈrekəɡnaɪz ˈfɪɡərətɪv ˈlæŋɡwɪdʒ ɪn ˈprɒdʒekt dɪˈskʌʃənz ənd tʃuːz ə pleɪn ɔːlˈtɜːnətɪv/"
+      }
+    }
   },
   {
     "id": "phrases_research_collocations",
@@ -449,15 +1989,85 @@
     "sections": [
       {
         "heading": "Usage",
-        "text": "Evidence may support a claim, corroborate an account, cast doubt on a conclusion, or rule out an explanation. Corroborate implies an independent contribution that strengthens existing evidence. Rule out is stronger than cast doubt on and needs a basis for exclusion."
+        "text": "Evidence may support a claim, corroborate an account, cast doubt on a conclusion, or rule out an explanation. Corroborate implies an independent contribution that strengthens existing evidence. Rule out is stronger than cast doubt on and needs a basis for exclusion.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng",
+            "es": "Uso",
+            "fr": "Usage",
+            "de": "Gebrauch"
+          },
+          "ipa": {
+            "us": "/ˈjusɪdʒ/",
+            "uk": "/ˈjuːsɪdʒ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Bằng chứng có thể ủng hộ một nhận định, củng cố một lời tường thuật, khiến người ta nghi ngờ một kết luận hoặc loại trừ một cách giải thích. Corroborate hàm ý có thêm bằng chứng độc lập củng cố bằng chứng hiện có. Rule out mạnh hơn cast doubt on và đòi hỏi căn cứ để loại trừ.",
+            "es": "La evidencia puede respaldar una afirmación, corroborar un relato, poner en duda una conclusión o descartar una explicación. Corroborate implica una aportación independiente que refuerza la evidencia disponible. Rule out es más contundente que cast doubt on y requiere motivos para descartar algo.",
+            "fr": "Des éléments de preuve peuvent étayer une affirmation, corroborer un récit, mettre une conclusion en doute ou écarter une explication. Corroborate suppose un apport indépendant qui renforce les éléments existants. Rule out est plus fort que cast doubt on et suppose des raisons d’écarter une possibilité.",
+            "de": "Belege können eine Behauptung stützen, eine Schilderung erhärten, eine Schlussfolgerung infrage stellen oder eine Erklärung ausschließen. Corroborate setzt einen unabhängigen Beitrag voraus, der vorhandene Belege stärkt. Rule out ist stärker als cast doubt on und setzt Gründe für den Ausschluss voraus."
+          },
+          "ipa": {
+            "us": "/ˈɛvədəns meɪ səˈpɔrt ə kleɪm, kəˈrɑbəˌreɪt ən əˈkaʊnt, kæst daʊt ɑn ə kənˈkluʒən, ɔr rul aʊt ən ˌɛkspləˈneɪʃən. kəˈrɑbəˌreɪt ɪmˈplaɪz ən ˌɪndɪˈpɛndənt ˌkɑntrəˈbjuʃən ðət ˈstrɛŋθənz ɪɡˈzɪstɪŋ ˈɛvədəns. rul aʊt ɪz ˈstrɔŋɡər ðən kæst daʊt ɑn ənd nidz ə ˈbeɪsəs fər ɪkˈskluʒən/",
+            "uk": "/ˈevɪdəns meɪ səˈpɔːt ə kleɪm, kəˈrɒbəreɪt ən əˈkaʊnt, kɑːst daʊt ɒn ə kənˈkluːʒən, ɔː ruːl aʊt ən ˌekspləˈneɪʃən. kəˈrɒbəreɪt ɪmˈplaɪz ən ˌɪndɪˈpendənt ˌkɒntrɪˈbjuːʃən ðət ˈstreŋθənz ɪɡˈzɪstɪŋ ˈevɪdəns. ruːl aʊt ɪz ˈstrɒŋɡə ðən kɑːst daʊt ɒn ənd niːdz ə ˈbeɪsɪs fər ɪkˈskluːʒən/"
+          }
+        }
       },
       {
         "heading": "In context",
-        "text": "The second interview corroborated her account of the meeting. The time stamps cast doubt on the proposed timeline, but they did not rule out a delay in uploading the files."
+        "text": "The second interview corroborated her account of the meeting. The time stamps cast doubt on the proposed timeline, but they did not rule out a delay in uploading the files.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trong ngữ cảnh",
+            "es": "En contexto",
+            "fr": "En contexte",
+            "de": "Im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪn ˈkɑntɛkst/",
+            "uk": "/ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Cuộc phỏng vấn thứ hai củng cố lời kể của cô ấy về cuộc họp. Các dấu thời gian khiến trình tự sự kiện được đề xuất trở nên đáng ngờ, nhưng vẫn chưa loại trừ khả năng các tệp được tải lên muộn.",
+            "es": "La segunda entrevista corroboró su relato de la reunión. Las marcas de tiempo pusieron en duda la cronología propuesta, pero no descartaron un retraso en la subida de los archivos.",
+            "fr": "Le deuxième entretien a corroboré son récit de la réunion. Les horodatages ont jeté le doute sur la chronologie proposée, sans écarter un retard dans le téléversement des fichiers.",
+            "de": "Das zweite Interview erhärtete ihre Schilderung der Besprechung. Die Zeitstempel weckten Zweifel an der vorgeschlagenen zeitlichen Abfolge, schlossen aber eine Verzögerung beim Hochladen der Dateien nicht aus."
+          },
+          "ipa": {
+            "us": "/ðə ˈsɛkənd ˈɪntərˌvju kəˈrɑbəˌreɪtəd hər əˈkaʊnt əv ðə ˈmitɪŋ. ðə taɪm stæmps kæst daʊt ɑn ðə prəˈpoʊzd ˈtaɪmˌlaɪn, bət ðeɪ dɪd nɑt rul aʊt ə dɪˈleɪ ɪn ˌʌpˈloʊdɪŋ ðə faɪlz/",
+            "uk": "/ðə ˈsekənd ˈɪntəvjuː kəˈrɒbəreɪtɪd hər əˈkaʊnt əv ðə ˈmiːtɪŋ. ðə taɪm stæmps kɑːst daʊt ɒn ðə prəˈpəʊzd ˈtaɪmlaɪn, bət ðeɪ dɪd nɒt ruːl aʊt ə dɪˈleɪ ɪn ˌʌpˈləʊdɪŋ ðə faɪlz/"
+          }
+        }
       }
     ],
-    "prompt": "A second, independent device produced readings consistent with the first. Write a sentence describing what the second set does.",
-    "answer": "The second set of readings corroborates the first."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ dùng khi đánh giá bằng chứng nghiên cứu",
+        "es": "Colocaciones para evaluar la evidencia científica",
+        "fr": "Collocations pour évaluer les éléments de preuve en recherche",
+        "de": "Kollokationen zur Bewertung von Forschungsbelegen"
+      },
+      "ipa": {
+        "us": "/ˌkɑləˈkeɪʃənz fər əˈsɛsɪŋ ˈrisɝtʃ ˈɛvədəns/",
+        "uk": "/ˌkɒləˈkeɪʃənz fə əˈsesɪŋ rɪˈsɜːtʃ ˈevɪdəns/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Chọn động từ phản ánh đúng vai trò của bằng chứng.",
+        "es": "Elige verbos que reflejen la función real de la evidencia.",
+        "fr": "Choisissez des verbes qui expriment ce que les éléments de preuve permettent réellement d’établir.",
+        "de": "Wähle Verben, die ausdrücken, was die Belege tatsächlich leisten."
+      },
+      "ipa": {
+        "us": "/tʃuz vɝbz ðət rɪˈflɛkt wʌt ˈɛvədəns ˈæktʃuəli dʌz/",
+        "uk": "/tʃuːz vɜːbz ðət rɪˈflekt wɒt ˈevɪdəns ˈæktʃuəli dʌz/"
+      }
+    }
   },
   {
     "id": "phrases_fixed_expressions_legal_register",
@@ -469,14 +2079,84 @@
     "sections": [
       {
         "heading": "Usage",
-        "text": "Subject to means the statement depends on another condition or provision. Notwithstanding means despite another provision. For the avoidance of doubt introduces a clarification. Without prejudice to signals that another right or position is preserved, with its effect depending on context."
+        "text": "Subject to means the statement depends on another condition or provision. Notwithstanding means despite another provision. For the avoidance of doubt introduces a clarification. Without prejudice to signals that another right or position is preserved, with its effect depending on context.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Cách dùng",
+            "es": "Uso",
+            "fr": "Usage",
+            "de": "Gebrauch"
+          },
+          "ipa": {
+            "us": "/ˈjusɪdʒ/",
+            "uk": "/ˈjuːsɪdʒ/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Subject to cho biết nội dung phụ thuộc vào một điều kiện hoặc điều khoản khác. Notwithstanding có nghĩa là bất kể quy định ở điều khoản khác. For the avoidance of doubt mở đầu một lời làm rõ. Without prejudice to cho biết một quyền hoặc lập trường khác được bảo lưu, với hiệu lực tùy ngữ cảnh.",
+            "es": "Subject to indica que lo dispuesto depende de otra condición o cláusula. Notwithstanding significa a pesar de lo dispuesto en otra cláusula. For the avoidance of doubt introduce una aclaración. Without prejudice to indica que se preserva otro derecho o posición, con efectos que dependen del contexto.",
+            "fr": "Subject to indique que la disposition dépend d’une autre condition ou clause. Notwithstanding signifie malgré une autre disposition. For the avoidance of doubt introduit une précision. Without prejudice to indique qu’un autre droit ou une autre position est préservé, avec un effet qui dépend du contexte.",
+            "de": "Subject to bedeutet, dass die Aussage von einer anderen Bedingung oder Bestimmung abhängt. Notwithstanding bedeutet trotz einer anderen Bestimmung. For the avoidance of doubt leitet eine Klarstellung ein. Without prejudice to signalisiert, dass ein anderes Recht oder eine andere Position unberührt bleibt, wobei die Wirkung vom Kontext abhängt."
+          },
+          "ipa": {
+            "us": "/ˈsʌbdʒɛkt tə minz ðə ˈsteɪtmənt dɪˈpɛndz ɑn əˈnʌðər kənˈdɪʃən ɔr prəˈvɪʒən. ˌnɑtwɪθˈstændɪŋ minz dɪˈspaɪt əˈnʌðər prəˈvɪʒən. fər ði əˈvɔɪdəns əv daʊt ˌɪntrəˈdusɪz ə ˌklɛrəfəˈkeɪʃən. wɪˈðaʊt ˈprɛdʒədɪs tə ˈsɪɡnəlz ðət əˈnʌðər raɪt ɔr pəˈzɪʃən ɪz prɪˈzɝvd, wɪð ɪts ɪˈfɛkt dɪˈpɛndɪŋ ɑn ˈkɑntɛkst/",
+            "uk": "/ˈsʌbdʒekt tə miːnz ðə ˈsteɪtmənt dɪˈpendz ɒn əˈnʌðə kənˈdɪʃən ɔː prəˈvɪʒən. ˌnɒtwɪθˈstændɪŋ miːnz dɪˈspaɪt əˈnʌðə prəˈvɪʒən. fə ði əˈvɔɪdəns əv daʊt ˌɪntrəˈdjuːsɪz ə ˌklærɪfɪˈkeɪʃən. wɪˈðaʊt ˈpredʒədɪs tə ˈsɪɡnəlz ðət əˈnʌðə raɪt ɔː pəˈzɪʃən ɪz prɪˈzɜːvd, wɪð ɪts ɪˈfekt dɪˈpendɪŋ ɒn ˈkɒntekst/"
+          }
+        }
       },
       {
         "heading": "In context",
-        "text": "Subject to written approval, the archive may lend selected items. Notwithstanding this permission, items listed in Schedule B may not leave the building. For the avoidance of doubt, on-site access remains available."
+        "text": "Subject to written approval, the archive may lend selected items. Notwithstanding this permission, items listed in Schedule B may not leave the building. For the avoidance of doubt, on-site access remains available.",
+        "heading_annotations": {
+          "translations": {
+            "vi": "Trong ngữ cảnh",
+            "es": "En contexto",
+            "fr": "En contexte",
+            "de": "Im Kontext"
+          },
+          "ipa": {
+            "us": "/ɪn ˈkɑntɛkst/",
+            "uk": "/ɪn ˈkɒntekst/"
+          }
+        },
+        "text_annotations": {
+          "translations": {
+            "vi": "Nếu có phê duyệt bằng văn bản, cơ quan lưu trữ có thể cho mượn một số hiện vật. Dù được phép cho mượn, các hiện vật nêu tại Phụ lục B không được đưa ra khỏi tòa nhà. Để tránh hiểu nhầm, người dùng vẫn có thể tiếp cận hiện vật tại chỗ.",
+            "es": "Previa autorización por escrito, el archivo podrá prestar determinados materiales. Pese a esta autorización, los materiales del anexo B no podrán salir del edificio. Para evitar dudas, se mantiene el acceso en el lugar.",
+            "fr": "Sous réserve d’une autorisation écrite, le service d’archives peut prêter certaines pièces. Malgré cette autorisation, les pièces figurant à l’annexe B ne peuvent pas quitter le bâtiment. Pour éviter toute ambiguïté, la consultation sur place reste possible.",
+            "de": "Vorbehaltlich einer schriftlichen Genehmigung darf das Archiv ausgewählte Objekte ausleihen. Ungeachtet dieser Erlaubnis dürfen die in Anhang B aufgeführten Objekte das Gebäude nicht verlassen. Zur Klarstellung wird darauf hingewiesen, dass die Einsichtnahme vor Ort weiterhin möglich ist."
+          },
+          "ipa": {
+            "us": "/ˈsʌbdʒɛkt tə ˈrɪtən əˈpruvəl, ði ˈɑrkaɪv meɪ lɛnd səˈlɛktəd ˈaɪtəmz. ˌnɑtwɪθˈstændɪŋ ðɪs pərˈmɪʃən, ˈaɪtəmz ˈlɪstəd ɪn ˈskɛdʒul bi meɪ nɑt liv ðə ˈbɪldɪŋ. fər ði əˈvɔɪdəns əv daʊt, ˈɑnˌsaɪt ˈæksɛs rɪˈmeɪnz əˈveɪləbəl/",
+            "uk": "/ˈsʌbdʒekt tə ˈrɪtən əˈpruːvəl, ði ˈɑːkaɪv meɪ lend sɪˈlektɪd ˈaɪtəmz. ˌnɒtwɪθˈstændɪŋ ðɪs pəˈmɪʃən, ˈaɪtəmz ˈlɪstɪd ɪn ˈʃedjuːl biː meɪ nɒt liːv ðə ˈbɪldɪŋ. fə ði əˈvɔɪdəns əv daʊt, ˈɒnsaɪt ˈækses rɪˈmeɪnz əˈveɪləbəl/"
+          }
+        }
       }
     ],
-    "prompt": "Can approval alone permit the loan of a Schedule B item in this passage? Which expression tells you?",
-    "answer": "No. Notwithstanding introduces a restriction that applies despite the general permission."
+    "title_annotations": {
+      "translations": {
+        "vi": "Cụm từ cố định trong quy định và thỏa thuận trang trọng",
+        "es": "Fórmulas fijas en reglamentos y acuerdos formales",
+        "fr": "Formules consacrées dans les règlements et accords formels",
+        "de": "Feste Wendungen in formellen Regelungen und Vereinbarungen"
+      },
+      "ipa": {
+        "us": "/fɪkst ɪkˈsprɛʃənz ɪn ˈfɔrməl rulz ənd əˈɡrimənts/",
+        "uk": "/fɪkst ɪkˈspreʃənz ɪn ˈfɔːməl ruːlz ənd əˈɡriːmənts/"
+      }
+    },
+    "summary_annotations": {
+      "translations": {
+        "vi": "Hiểu các công thức diễn đạt phạm vi áp dụng, ngoại lệ và bảo lưu.",
+        "es": "Interpreta las fórmulas que delimitan el alcance, las excepciones y las reservas.",
+        "fr": "Interprétez les formules qui fixent le champ d’application, les exceptions et les réserves.",
+        "de": "Deute formelhafte Wendungen, die Geltungsbereich, Ausnahmen und Vorbehalte festlegen."
+      },
+      "ipa": {
+        "us": "/ɪnˈtɝprət ˌfɔrmjəˈleɪɪk ɪkˈsprɛʃənz ðət sɛt skoʊp, ɪkˈsɛpʃənz ənd ˌrɛzərˈveɪʃənz/",
+        "uk": "/ɪnˈtɜːprɪt ˌfɔːmjəˈleɪɪk ɪkˈspreʃənz ðət set skəʊp, ɪkˈsepʃənz ənd ˌrezəˈveɪʃənz/"
+      }
+    }
   }
 ]

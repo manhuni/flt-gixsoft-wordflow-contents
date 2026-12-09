@@ -183,11 +183,35 @@ LEARNING_AREAS = {
 LEARNING_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 
 
+def validate_learning_annotations(record, fields, lesson_id):
+    for field in fields:
+        key = f"{field}_annotations"
+        if field not in record:
+            if key in record:
+                raise ValueError(f"{lesson_id}: unexpected {key}")
+            continue
+        annotations = record.get(key)
+        if not isinstance(annotations, dict) or set(annotations) != {"translations", "ipa"}:
+            raise ValueError(f"{lesson_id}: invalid {key}")
+        for kind, values in annotations.items():
+            if kind not in {"translations", "ipa"} or not isinstance(values, dict) or not values:
+                raise ValueError(f"{lesson_id}: invalid {key}.{kind}")
+            required_tags = {"vi", "es", "fr", "de"} if kind == "translations" else {"us", "uk"}
+            if required_tags - values.keys():
+                raise ValueError(f"{lesson_id}: missing locales in {key}.{kind}")
+            pattern = r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*" if kind == "translations" else r"us|uk"
+            for tag, text in values.items():
+                if not re.fullmatch(pattern, tag) or not isinstance(text, str) or not text.strip():
+                    raise ValueError(f"{lesson_id}: invalid {key}.{kind}.{tag}")
+                if kind == "ipa" and not re.fullmatch(r"/[^/]+/", text):
+                    raise ValueError(f"{lesson_id}: expected IPA between slashes in {key}.{tag}")
+
+
 def read_learning_lessons():
     lessons = []
     seen = set()
     coverage = {area: set() for area in LEARNING_AREAS}
-    required = {"id", "area", "level", "order", "title", "summary", "sections", "prompt", "answer"}
+    required = {"id", "area", "level", "order", "title", "summary", "sections"}
     for path in sorted((CONTENT / "learning").glob("*.json")):
         records = read(path)
         if not isinstance(records, list):
@@ -199,13 +223,15 @@ def read_learning_lessons():
             if not re.fullmatch(r"[a-z][a-z0-9_]+", lesson_id) or lesson_id in seen:
                 raise ValueError(f"{path}: invalid or duplicate lesson ID {lesson_id}")
             seen.add(lesson_id)
+            if {"prompt", "answer"} & lesson.keys():
+                raise ValueError(f"{lesson_id}: remove exercise prompt and answer fields")
             if lesson["area"] not in LEARNING_AREAS or lesson["area"] != path.stem:
                 raise ValueError(f"{lesson_id}: wrong lesson area")
             if lesson["level"] not in LEARNING_LEVELS:
                 raise ValueError(f"{lesson_id}: invalid CEFR level")
             if type(lesson["order"]) is not int or lesson["order"] < 1:
                 raise ValueError(f"{lesson_id}: invalid display order")
-            for field in ("title", "summary", "prompt", "answer"):
+            for field in ("title", "summary"):
                 if not isinstance(lesson[field], str) or not lesson[field].strip():
                     raise ValueError(f"{lesson_id}: missing {field}")
             sections = lesson["sections"]
@@ -217,10 +243,12 @@ def read_learning_lessons():
                     for field in ("heading", "text")
                 ):
                     raise ValueError(f"{lesson_id}: incomplete section")
+                validate_learning_annotations(section, ("heading", "text"), lesson_id)
             if "transcript" in lesson or lesson["area"] == "listening":
                 transcript = lesson.get("transcript")
                 if not isinstance(transcript, str) or not transcript.strip():
                     raise ValueError(f"{lesson_id}: missing transcript")
+            validate_learning_annotations(lesson, ("title", "summary", "transcript"), lesson_id)
             lessons.append(lesson)
             coverage[lesson["area"]].add(lesson["level"])
     for area, levels in sorted(coverage.items()):
