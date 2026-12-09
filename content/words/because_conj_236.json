@@ -5,7 +5,8 @@
   "frequency": 50,
   "forms": [],
   "topic_ids": [
-    "topic_field_36_weather_climate_disasters"
+    "topic_field_36_weather_climate_disasters",
+    "topic_scenario_airport"
   ],
   "senses": [
     {
