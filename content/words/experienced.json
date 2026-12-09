@@ -5,7 +5,8 @@
   "frequency": 50,
   "forms": [],
   "topic_ids": [
-    "topic_field_09_medical_first_aid"
+    "topic_field_09_medical_first_aid",
+    "topic_scenario_airport"
   ],
   "senses": [
     {

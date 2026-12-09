@@ -9,7 +9,8 @@
     "enforcing"
   ],
   "topic_ids": [
-    "topic_field_18_transport_driving"
+    "topic_field_18_transport_driving",
+    "topic_scenario_museum"
   ],
   "senses": [
     {
