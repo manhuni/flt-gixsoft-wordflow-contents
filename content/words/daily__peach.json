@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_peach",
+  "text": "peach",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/pitʃ/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "peaches"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_peach_1",
+      "pos": "noun",
+      "definition": "a soft, juicy fruit with fuzzy skin and a hard pit in the center",
+      "definition_language": "en",
+      "cefr": "A1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_peach_1",
+          "sentence": "This peach is soft enough to eat.",
+          "target": "peach",
+          "ipa": "/ðɪs pitʃ ɪz sɔft ɪˈnʌf tə it/",
+          "ipa_accent": "en-US",
+          "cefr": "A1"
+        }
+      ]
+    }
+  ]
+}

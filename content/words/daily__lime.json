@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_lime",
+  "text": "lime",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/laɪm/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "limes"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_lime_1",
+      "pos": "noun",
+      "definition": "a small citrus fruit, usually green, with sour juice",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_lime_1",
+          "sentence": "Squeeze a lime over the fish.",
+          "target": "lime",
+          "ipa": "/skwiz ə laɪm ˈoʊ.vɚ ðə fɪʃ/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

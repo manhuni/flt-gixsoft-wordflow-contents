@@ -1,0 +1,36 @@
+{
+  "id": "lx_daily_crunchy",
+  "text": "crunchy",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈkɹʌn.tʃi/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "crunchier",
+    "crunchiest"
+  ],
+  "topic_ids": [
+    "topic_daily_taste"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_crunchy_1",
+      "pos": "adjective",
+      "definition": "firm and making a loud, crisp sound when bitten",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_crunchy_1",
+          "sentence": "These carrots are still crunchy.",
+          "target": "crunchy",
+          "ipa": "/ðiz ˈkæɹ.əts ɑɹ stɪl ˈkɹʌn.tʃi/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

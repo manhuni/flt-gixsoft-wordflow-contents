@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_plum",
+  "text": "plum",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/plʌm/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "plums"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_plum_1",
+      "pos": "noun",
+      "definition": "a small, smooth-skinned fruit with a hard pit and juicy flesh",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_plum_1",
+          "sentence": "Try a plum from the basket.",
+          "target": "plum",
+          "ipa": "/tɹaɪ ə plʌm fɹəm ðə ˈbæs.kət/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

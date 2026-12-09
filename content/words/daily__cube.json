@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_cube",
+  "text": "cube",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/kjub/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "cubes"
+  ],
+  "topic_ids": [
+    "topic_daily_shape"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_cube_1",
+      "pos": "noun",
+      "definition": "a solid shape with six equal square faces",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_cube_1",
+          "sentence": "Cut the cheese into a small cube.",
+          "target": "cube",
+          "ipa": "/kʌt ðə tʃiz ˈɪn.tu ə smɔl kjub/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

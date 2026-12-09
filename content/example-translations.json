@@ -84623,5 +84623,685 @@
   {"example_id": "ex_letter_z_2", "locale": "vi", "text": "chữ cái Z trong bảng chữ cái tiếng Anh, đứng thứ 26."},
   {"example_id": "ex_letter_z_2", "locale": "es", "text": "la letra Z del alfabeto inglés, en la posición 26."},
   {"example_id": "ex_letter_z_2", "locale": "fr", "text": "la lettre Z de l’alphabet anglais, en position 26."},
-  {"example_id": "ex_letter_z_2", "locale": "de", "text": "der Buchstabe Z im englischen Alphabet an der Stelle 26."}
+  {"example_id": "ex_letter_z_2", "locale": "de", "text": "der Buchstabe Z im englischen Alphabet an der Stelle 26."},
+  {
+    "example_id": "ex_daily_pear_1",
+    "locale": "vi",
+    "text": "Tôi mang theo một quả lê để ăn trưa."
+  },
+  {
+    "example_id": "ex_daily_pear_1",
+    "locale": "es",
+    "text": "Me llevé una pera para el almuerzo."
+  },
+  {
+    "example_id": "ex_daily_pear_1",
+    "locale": "fr",
+    "text": "J’ai emporté une poire pour le déjeuner."
+  },
+  {
+    "example_id": "ex_daily_pear_1",
+    "locale": "de",
+    "text": "Ich habe eine Birne fürs Mittagessen eingepackt."
+  },
+  {
+    "example_id": "ex_daily_mango_1",
+    "locale": "vi",
+    "text": "Cắt xoài để ăn sáng nhé."
+  },
+  {
+    "example_id": "ex_daily_mango_1",
+    "locale": "es",
+    "text": "Corta el mango para el desayuno."
+  },
+  {
+    "example_id": "ex_daily_mango_1",
+    "locale": "fr",
+    "text": "Coupe la mangue pour le petit-déjeuner."
+  },
+  {
+    "example_id": "ex_daily_mango_1",
+    "locale": "de",
+    "text": "Schneide die Mango fürs Frühstück auf."
+  },
+  {
+    "example_id": "ex_daily_pineapple_1",
+    "locale": "vi",
+    "text": "Chúng tôi cho dứa vào món salad trái cây."
+  },
+  {
+    "example_id": "ex_daily_pineapple_1",
+    "locale": "es",
+    "text": "Le pusimos piña a la ensalada de frutas."
+  },
+  {
+    "example_id": "ex_daily_pineapple_1",
+    "locale": "fr",
+    "text": "On a mis de l’ananas dans la salade de fruits."
+  },
+  {
+    "example_id": "ex_daily_pineapple_1",
+    "locale": "de",
+    "text": "Wir haben Ananas in den Obstsalat gegeben."
+  },
+  {
+    "example_id": "ex_daily_watermelon_1",
+    "locale": "vi",
+    "text": "Dưa hấu mát lạnh và ngọt."
+  },
+  {
+    "example_id": "ex_daily_watermelon_1",
+    "locale": "es",
+    "text": "La sandía está fría y dulce."
+  },
+  {
+    "example_id": "ex_daily_watermelon_1",
+    "locale": "fr",
+    "text": "La pastèque est froide et sucrée."
+  },
+  {
+    "example_id": "ex_daily_watermelon_1",
+    "locale": "de",
+    "text": "Die Wassermelone ist kalt und süß."
+  },
+  {
+    "example_id": "ex_daily_peach_1",
+    "locale": "vi",
+    "text": "Quả đào này đủ mềm để ăn rồi."
+  },
+  {
+    "example_id": "ex_daily_peach_1",
+    "locale": "es",
+    "text": "Este melocotón ya está lo bastante blando para comerlo."
+  },
+  {
+    "example_id": "ex_daily_peach_1",
+    "locale": "fr",
+    "text": "Cette pêche est assez tendre pour être mangée."
+  },
+  {
+    "example_id": "ex_daily_peach_1",
+    "locale": "de",
+    "text": "Dieser Pfirsich ist weich genug zum Essen."
+  },
+  {
+    "example_id": "ex_daily_plum_1",
+    "locale": "vi",
+    "text": "Thử một quả mận trong giỏ đi."
+  },
+  {
+    "example_id": "ex_daily_plum_1",
+    "locale": "es",
+    "text": "Prueba una ciruela de la cesta."
+  },
+  {
+    "example_id": "ex_daily_plum_1",
+    "locale": "fr",
+    "text": "Goûte une prune du panier."
+  },
+  {
+    "example_id": "ex_daily_plum_1",
+    "locale": "de",
+    "text": "Probier eine Pflaume aus dem Korb."
+  },
+  {
+    "example_id": "ex_daily_lime_1",
+    "locale": "vi",
+    "text": "Vắt một quả chanh xanh lên cá."
+  },
+  {
+    "example_id": "ex_daily_lime_1",
+    "locale": "es",
+    "text": "Exprime una lima sobre el pescado."
+  },
+  {
+    "example_id": "ex_daily_lime_1",
+    "locale": "fr",
+    "text": "Presse un citron vert sur le poisson."
+  },
+  {
+    "example_id": "ex_daily_lime_1",
+    "locale": "de",
+    "text": "Presse eine Limette über dem Fisch aus."
+  },
+  {
+    "example_id": "ex_daily_cherry_1",
+    "locale": "vi",
+    "text": "Đặt một quả anh đào lên mỗi chiếc bánh."
+  },
+  {
+    "example_id": "ex_daily_cherry_1",
+    "locale": "es",
+    "text": "Pon una cereza sobre cada pastel."
+  },
+  {
+    "example_id": "ex_daily_cherry_1",
+    "locale": "fr",
+    "text": "Mets une cerise sur chaque gâteau."
+  },
+  {
+    "example_id": "ex_daily_cherry_1",
+    "locale": "de",
+    "text": "Setz auf jeden Kuchen eine Kirsche."
+  },
+  {
+    "example_id": "ex_daily_avocado_1",
+    "locale": "vi",
+    "text": "Tôi nghiền một quả bơ để phết lên bánh mì nướng."
+  },
+  {
+    "example_id": "ex_daily_avocado_1",
+    "locale": "es",
+    "text": "Aplasté un aguacate para ponerlo en la tostada."
+  },
+  {
+    "example_id": "ex_daily_avocado_1",
+    "locale": "fr",
+    "text": "J’ai écrasé un avocat pour garnir le pain grillé."
+  },
+  {
+    "example_id": "ex_daily_avocado_1",
+    "locale": "de",
+    "text": "Ich habe eine Avocado für den Toast zerdrückt."
+  },
+  {
+    "example_id": "ex_daily_coconut_1",
+    "locale": "vi",
+    "text": "Chúng tôi mua một quả dừa ở chợ."
+  },
+  {
+    "example_id": "ex_daily_coconut_1",
+    "locale": "es",
+    "text": "Compramos un coco en el mercado."
+  },
+  {
+    "example_id": "ex_daily_coconut_1",
+    "locale": "fr",
+    "text": "On a acheté une noix de coco au marché."
+  },
+  {
+    "example_id": "ex_daily_coconut_1",
+    "locale": "de",
+    "text": "Wir haben auf dem Markt eine Kokosnuss gekauft."
+  },
+  {
+    "example_id": "ex_daily_papaya_1",
+    "locale": "vi",
+    "text": "Dọn đu đủ ăn cùng sữa chua."
+  },
+  {
+    "example_id": "ex_daily_papaya_1",
+    "locale": "es",
+    "text": "Sirve la papaya con yogur."
+  },
+  {
+    "example_id": "ex_daily_papaya_1",
+    "locale": "fr",
+    "text": "Sers la papaye avec du yaourt."
+  },
+  {
+    "example_id": "ex_daily_papaya_1",
+    "locale": "de",
+    "text": "Serviere die Papaya mit Joghurt."
+  },
+  {
+    "example_id": "ex_daily_dragon_fruit_1",
+    "locale": "vi",
+    "text": "Bổ đôi quả thanh long."
+  },
+  {
+    "example_id": "ex_daily_dragon_fruit_1",
+    "locale": "es",
+    "text": "Corta la pitahaya por la mitad."
+  },
+  {
+    "example_id": "ex_daily_dragon_fruit_1",
+    "locale": "fr",
+    "text": "Coupe le fruit du dragon en deux."
+  },
+  {
+    "example_id": "ex_daily_dragon_fruit_1",
+    "locale": "de",
+    "text": "Schneide die Drachenfrucht in zwei Hälften."
+  },
+  {
+    "example_id": "ex_daily_lychee_1",
+    "locale": "vi",
+    "text": "Bóc vỏ quả vải trước khi ăn."
+  },
+  {
+    "example_id": "ex_daily_lychee_1",
+    "locale": "es",
+    "text": "Pela el lichi antes de comértelo."
+  },
+  {
+    "example_id": "ex_daily_lychee_1",
+    "locale": "fr",
+    "text": "Épluche le litchi avant de le manger."
+  },
+  {
+    "example_id": "ex_daily_lychee_1",
+    "locale": "de",
+    "text": "Schäle die Litschi, bevor du sie isst."
+  },
+  {
+    "example_id": "ex_daily_savory_1",
+    "locale": "vi",
+    "text": "Tôi muốn ăn món gì đó mặn, không muốn ăn bánh quy."
+  },
+  {
+    "example_id": "ex_daily_savory_1",
+    "locale": "es",
+    "text": "Quiero algo salado para picar, no una galleta."
+  },
+  {
+    "example_id": "ex_daily_savory_1",
+    "locale": "fr",
+    "text": "J’ai envie de grignoter quelque chose de salé, pas un biscuit."
+  },
+  {
+    "example_id": "ex_daily_savory_1",
+    "locale": "de",
+    "text": "Ich möchte einen herzhaften Snack, keinen Keks."
+  },
+  {
+    "example_id": "ex_daily_tangy_1",
+    "locale": "vi",
+    "text": "Nước trộn salad có vị chua nhẹ dễ chịu."
+  },
+  {
+    "example_id": "ex_daily_tangy_1",
+    "locale": "es",
+    "text": "El aderezo tiene un toque ácido muy agradable."
+  },
+  {
+    "example_id": "ex_daily_tangy_1",
+    "locale": "fr",
+    "text": "La vinaigrette a un goût agréablement acidulé."
+  },
+  {
+    "example_id": "ex_daily_tangy_1",
+    "locale": "de",
+    "text": "Das Dressing schmeckt angenehm säuerlich."
+  },
+  {
+    "example_id": "ex_daily_bland_1",
+    "locale": "vi",
+    "text": "Không có muối thì súp nhạt nhẽo."
+  },
+  {
+    "example_id": "ex_daily_bland_1",
+    "locale": "es",
+    "text": "Sin sal, la sopa está sosa."
+  },
+  {
+    "example_id": "ex_daily_bland_1",
+    "locale": "fr",
+    "text": "Sans sel, la soupe est fade."
+  },
+  {
+    "example_id": "ex_daily_bland_1",
+    "locale": "de",
+    "text": "Ohne Salz schmeckt die Suppe fade."
+  },
+  {
+    "example_id": "ex_daily_crunchy_1",
+    "locale": "vi",
+    "text": "Mấy củ cà rốt này vẫn giòn."
+  },
+  {
+    "example_id": "ex_daily_crunchy_1",
+    "locale": "es",
+    "text": "Estas zanahorias aún están crujientes."
+  },
+  {
+    "example_id": "ex_daily_crunchy_1",
+    "locale": "fr",
+    "text": "Ces carottes sont encore croquantes."
+  },
+  {
+    "example_id": "ex_daily_crunchy_1",
+    "locale": "de",
+    "text": "Diese Karotten sind noch knackig."
+  },
+  {
+    "example_id": "ex_daily_chewy_1",
+    "locale": "vi",
+    "text": "Phần giữa bánh quy mềm dai."
+  },
+  {
+    "example_id": "ex_daily_chewy_1",
+    "locale": "es",
+    "text": "El centro de la galleta tiene una textura blanda y elástica."
+  },
+  {
+    "example_id": "ex_daily_chewy_1",
+    "locale": "fr",
+    "text": "Le cœur du biscuit reste tendre et légèrement élastique."
+  },
+  {
+    "example_id": "ex_daily_chewy_1",
+    "locale": "de",
+    "text": "Das Innere des Kekses ist weich und leicht zäh."
+  },
+  {
+    "example_id": "ex_daily_juicy_1",
+    "locale": "vi",
+    "text": "Quả cam này rất mọng nước."
+  },
+  {
+    "example_id": "ex_daily_juicy_1",
+    "locale": "es",
+    "text": "La naranja está muy jugosa."
+  },
+  {
+    "example_id": "ex_daily_juicy_1",
+    "locale": "fr",
+    "text": "L’orange est vraiment juteuse."
+  },
+  {
+    "example_id": "ex_daily_juicy_1",
+    "locale": "de",
+    "text": "Die Orange ist richtig saftig."
+  },
+  {
+    "example_id": "ex_daily_unripe_1",
+    "locale": "vi",
+    "text": "Cứ để trái cây chưa chín trên mặt bàn bếp."
+  },
+  {
+    "example_id": "ex_daily_unripe_1",
+    "locale": "es",
+    "text": "Deja la fruta que aún no está madura en la encimera."
+  },
+  {
+    "example_id": "ex_daily_unripe_1",
+    "locale": "fr",
+    "text": "Laisse les fruits encore verts sur le plan de travail."
+  },
+  {
+    "example_id": "ex_daily_unripe_1",
+    "locale": "de",
+    "text": "Lass das unreife Obst auf der Arbeitsplatte liegen."
+  },
+  {
+    "example_id": "ex_daily_beige_1",
+    "locale": "vi",
+    "text": "Cô ấy mặc áo khoác màu be."
+  },
+  {
+    "example_id": "ex_daily_beige_1",
+    "locale": "es",
+    "text": "Llevaba un abrigo beige."
+  },
+  {
+    "example_id": "ex_daily_beige_1",
+    "locale": "fr",
+    "text": "Elle portait un manteau beige."
+  },
+  {
+    "example_id": "ex_daily_beige_1",
+    "locale": "de",
+    "text": "Sie trug einen beigen Mantel."
+  },
+  {
+    "example_id": "ex_daily_teal_1",
+    "locale": "vi",
+    "text": "Chúng tôi sơn cửa màu xanh lam pha lục."
+  },
+  {
+    "example_id": "ex_daily_teal_1",
+    "locale": "es",
+    "text": "Pintamos la puerta de verde azulado."
+  },
+  {
+    "example_id": "ex_daily_teal_1",
+    "locale": "fr",
+    "text": "On a peint la porte en bleu canard."
+  },
+  {
+    "example_id": "ex_daily_teal_1",
+    "locale": "de",
+    "text": "Wir haben die Tür blaugrün gestrichen."
+  },
+  {
+    "example_id": "ex_daily_maroon_1",
+    "locale": "vi",
+    "text": "Tôi mua một chiếc áo len màu đỏ nâu sẫm."
+  },
+  {
+    "example_id": "ex_daily_maroon_1",
+    "locale": "es",
+    "text": "Compré un suéter granate."
+  },
+  {
+    "example_id": "ex_daily_maroon_1",
+    "locale": "fr",
+    "text": "J’ai acheté un pull bordeaux."
+  },
+  {
+    "example_id": "ex_daily_maroon_1",
+    "locale": "de",
+    "text": "Ich habe einen dunkelrotbraunen Pullover gekauft."
+  },
+  {
+    "example_id": "ex_daily_cube_1",
+    "locale": "vi",
+    "text": "Cắt phô mai thành một khối vuông nhỏ."
+  },
+  {
+    "example_id": "ex_daily_cube_1",
+    "locale": "es",
+    "text": "Corta un cubito de queso."
+  },
+  {
+    "example_id": "ex_daily_cube_1",
+    "locale": "fr",
+    "text": "Découpe un petit cube de fromage."
+  },
+  {
+    "example_id": "ex_daily_cube_1",
+    "locale": "de",
+    "text": "Schneide aus dem Käse einen kleinen Würfel."
+  },
+  {
+    "example_id": "ex_daily_sphere_1",
+    "locale": "vi",
+    "text": "Vo bột thành một viên tròn."
+  },
+  {
+    "example_id": "ex_daily_sphere_1",
+    "locale": "es",
+    "text": "Haz una bola con la masa."
+  },
+  {
+    "example_id": "ex_daily_sphere_1",
+    "locale": "fr",
+    "text": "Forme une boule avec la pâte."
+  },
+  {
+    "example_id": "ex_daily_sphere_1",
+    "locale": "de",
+    "text": "Rolle den Teig zu einer Kugel."
+  },
+  {
+    "example_id": "ex_daily_kilogram_1",
+    "locale": "vi",
+    "text": "Chúng ta cần một ký gạo."
+  },
+  {
+    "example_id": "ex_daily_kilogram_1",
+    "locale": "es",
+    "text": "Necesitamos un kilogramo de arroz."
+  },
+  {
+    "example_id": "ex_daily_kilogram_1",
+    "locale": "fr",
+    "text": "Il nous faut un kilogramme de riz."
+  },
+  {
+    "example_id": "ex_daily_kilogram_1",
+    "locale": "de",
+    "text": "Wir brauchen ein Kilogramm Reis."
+  },
+  {
+    "example_id": "ex_daily_lightweight_1",
+    "locale": "vi",
+    "text": "Mang theo áo khoác nhẹ cho chuyến đi nhé."
+  },
+  {
+    "example_id": "ex_daily_lightweight_1",
+    "locale": "es",
+    "text": "Lleva una chaqueta ligera para el viaje."
+  },
+  {
+    "example_id": "ex_daily_lightweight_1",
+    "locale": "fr",
+    "text": "Prends une veste légère pour le voyage."
+  },
+  {
+    "example_id": "ex_daily_lightweight_1",
+    "locale": "de",
+    "text": "Nimm eine leichte Jacke für die Reise mit."
+  },
+  {
+    "example_id": "ex_daily_guava_1",
+    "locale": "vi",
+    "text": "Tôi cắt một quả ổi để ăn nhẹ."
+  },
+  {
+    "example_id": "ex_daily_guava_1",
+    "locale": "es",
+    "text": "Corté una guayaba para picar algo."
+  },
+  {
+    "example_id": "ex_daily_guava_1",
+    "locale": "fr",
+    "text": "J’ai coupé une goyave pour le goûter."
+  },
+  {
+    "example_id": "ex_daily_guava_1",
+    "locale": "de",
+    "text": "Ich habe eine Guave als Snack aufgeschnitten."
+  },
+  {
+    "example_id": "ex_daily_raspberry_1",
+    "locale": "vi",
+    "text": "Đặt một quả mâm xôi lên trên sữa chua."
+  },
+  {
+    "example_id": "ex_daily_raspberry_1",
+    "locale": "es",
+    "text": "Pon una frambuesa encima del yogur."
+  },
+  {
+    "example_id": "ex_daily_raspberry_1",
+    "locale": "fr",
+    "text": "Mets une framboise sur le yaourt."
+  },
+  {
+    "example_id": "ex_daily_raspberry_1",
+    "locale": "de",
+    "text": "Leg eine Himbeere auf den Joghurt."
+  },
+  {
+    "example_id": "ex_daily_orange_1",
+    "locale": "vi",
+    "text": "Bóc vỏ cam trước khi dọn ra nhé."
+  },
+  {
+    "example_id": "ex_daily_orange_1",
+    "locale": "es",
+    "text": "Pela la naranja antes de servirla."
+  },
+  {
+    "example_id": "ex_daily_orange_1",
+    "locale": "fr",
+    "text": "Épluche l’orange avant de la servir."
+  },
+  {
+    "example_id": "ex_daily_orange_1",
+    "locale": "de",
+    "text": "Schäle die Orange, bevor du sie servierst."
+  },
+  {
+    "example_id": "ex_daily_umami_1",
+    "locale": "vi",
+    "text": "Nấm làm súp có vị umami đậm hơn."
+  },
+  {
+    "example_id": "ex_daily_umami_1",
+    "locale": "es",
+    "text": "Los champiñones le dan más umami a la sopa."
+  },
+  {
+    "example_id": "ex_daily_umami_1",
+    "locale": "fr",
+    "text": "Les champignons donnent plus d’umami à la soupe."
+  },
+  {
+    "example_id": "ex_daily_umami_1",
+    "locale": "de",
+    "text": "Die Pilze geben der Suppe mehr Umami."
+  },
+  {
+    "example_id": "ex_daily_navy_blue_1",
+    "locale": "vi",
+    "text": "Anh ấy mặc áo sơ mi xanh navy."
+  },
+  {
+    "example_id": "ex_daily_navy_blue_1",
+    "locale": "es",
+    "text": "Llevaba una camisa azul marino."
+  },
+  {
+    "example_id": "ex_daily_navy_blue_1",
+    "locale": "fr",
+    "text": "Il portait une chemise bleu marine."
+  },
+  {
+    "example_id": "ex_daily_navy_blue_1",
+    "locale": "de",
+    "text": "Er trug ein marineblaues Hemd."
+  },
+  {
+    "example_id": "ex_daily_cone_1",
+    "locale": "vi",
+    "text": "Gấp tờ giấy thành hình nón."
+  },
+  {
+    "example_id": "ex_daily_cone_1",
+    "locale": "es",
+    "text": "Dobla el papel hasta formar un cono."
+  },
+  {
+    "example_id": "ex_daily_cone_1",
+    "locale": "fr",
+    "text": "Plie le papier pour former un cône."
+  },
+  {
+    "example_id": "ex_daily_cone_1",
+    "locale": "de",
+    "text": "Falte das Papier zu einem Kegel."
+  },
+  {
+    "example_id": "ex_daily_scale_1",
+    "locale": "vi",
+    "text": "Đặt bột mì lên cân."
+  },
+  {
+    "example_id": "ex_daily_scale_1",
+    "locale": "es",
+    "text": "Pon la harina en la báscula."
+  },
+  {
+    "example_id": "ex_daily_scale_1",
+    "locale": "fr",
+    "text": "Mets la farine sur la balance."
+  },
+  {
+    "example_id": "ex_daily_scale_1",
+    "locale": "de",
+    "text": "Stell das Mehl auf die Waage."
+  }
 ]

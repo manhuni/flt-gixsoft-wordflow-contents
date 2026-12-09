@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_coconut",
+  "text": "coconut",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈkoʊ.kəˌnʌt/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "coconuts"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_coconut_1",
+      "pos": "noun",
+      "definition": "a large tropical fruit with a hard shell, white flesh, and clear liquid inside",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_coconut_1",
+          "sentence": "We bought a coconut at the market.",
+          "target": "coconut",
+          "ipa": "/wi bɔt ə ˈkoʊ.kəˌnʌt æt ðə ˈmɑɹ.kət/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "lx_daily_teal",
+  "text": "teal",
+  "type": "WORD",
+  "frequency": 250,
+  "ipa": "/til/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_daily_color"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_teal_1",
+      "pos": "adjective",
+      "definition": "a strong blue-green color",
+      "definition_language": "en",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_teal_1",
+          "sentence": "We painted the door teal.",
+          "target": "teal",
+          "ipa": "/wi ˈpeɪn.təd ðə dɔɹ til/",
+          "ipa_accent": "en-US",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

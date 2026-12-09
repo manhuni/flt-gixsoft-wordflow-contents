@@ -1,0 +1,36 @@
+{
+  "id": "lx_daily_tangy",
+  "text": "tangy",
+  "type": "WORD",
+  "frequency": 250,
+  "ipa": "/ˈtæŋ.i/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "tangier",
+    "tangiest"
+  ],
+  "topic_ids": [
+    "topic_daily_taste"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_tangy_1",
+      "pos": "adjective",
+      "definition": "having a pleasantly sharp, slightly sour taste",
+      "definition_language": "en",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_tangy_1",
+          "sentence": "The dressing tastes tangy.",
+          "target": "tangy",
+          "ipa": "/ðə ˈdɹɛ.sɪŋ teɪsts ˈtæŋ.i/",
+          "ipa_accent": "en-US",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

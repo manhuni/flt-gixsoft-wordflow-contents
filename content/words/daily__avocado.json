@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_avocado",
+  "text": "avocado",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˌæv.əˈkɑ.doʊ/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "avocados"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_avocado_1",
+      "pos": "noun",
+      "definition": "a fruit with creamy green flesh and a large round pit",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_avocado_1",
+          "sentence": "I mashed an avocado for the toast.",
+          "target": "avocado",
+          "ipa": "/aɪ mæʃt ən ˌæv.əˈkɑ.doʊ fɚ ðə toʊst/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

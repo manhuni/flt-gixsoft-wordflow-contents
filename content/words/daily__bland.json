@@ -1,0 +1,36 @@
+{
+  "id": "lx_daily_bland",
+  "text": "bland",
+  "type": "WORD",
+  "frequency": 250,
+  "ipa": "/blænd/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "blander",
+    "blandest"
+  ],
+  "topic_ids": [
+    "topic_daily_taste"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_bland_1",
+      "pos": "adjective",
+      "definition": "having very little flavor or seasoning",
+      "definition_language": "en",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_bland_1",
+          "sentence": "The soup is bland without salt.",
+          "target": "bland",
+          "ipa": "/ðə sup ɪz blænd wɪˈðaʊt sɔlt/",
+          "ipa_accent": "en-US",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

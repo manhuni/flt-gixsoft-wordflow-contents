@@ -1,0 +1,36 @@
+{
+  "id": "lx_daily_juicy",
+  "text": "juicy",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈdʒu.si/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "juicier",
+    "juiciest"
+  ],
+  "topic_ids": [
+    "topic_daily_taste"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_juicy_1",
+      "pos": "adjective",
+      "definition": "containing plenty of juice or moisture",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_juicy_1",
+          "sentence": "The orange is really juicy.",
+          "target": "juicy",
+          "ipa": "/ði ˈɔɹ.əndʒ ɪz ˈɹi.ə.li ˈdʒu.si/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

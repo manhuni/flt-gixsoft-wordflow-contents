@@ -26376,5 +26376,35 @@
     "layer": "topic",
     "parent_id": "topic_vocab_350_change_development",
     "subfield_id": "topic_vocab_350_change_development__subfield_advanced"
+  },
+  {
+    "id": "topic_daily_fruit",
+    "name": "Fruit and Ripeness",
+    "parent_id": "topic_field_06_cuisine_cooking",
+    "layer": "subfield"
+  },
+  {
+    "id": "topic_daily_taste",
+    "name": "Taste, Flavor and Food Texture",
+    "parent_id": "topic_field_06_cuisine_cooking",
+    "layer": "subfield"
+  },
+  {
+    "id": "topic_daily_color",
+    "name": "Colors in Daily Life",
+    "parent_id": "topic_vocab_181_colors_color_theory",
+    "layer": "subfield"
+  },
+  {
+    "id": "topic_daily_shape",
+    "name": "Shapes and Sizes",
+    "parent_id": "topic_vocab_001_basic_vocabulary",
+    "layer": "subfield"
+  },
+  {
+    "id": "topic_daily_weight",
+    "name": "Weight and Weighing",
+    "parent_id": "topic_field_14_measurement_units_distance",
+    "layer": "subfield"
   }
 ]

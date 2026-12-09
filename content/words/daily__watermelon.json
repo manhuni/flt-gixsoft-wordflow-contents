@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_watermelon",
+  "text": "watermelon",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈwɔ.tɚˌmɛ.lən/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "watermelons"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_watermelon_1",
+      "pos": "noun",
+      "definition": "a large fruit with a green rind and juicy flesh, usually red or pink",
+      "definition_language": "en",
+      "cefr": "A1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_watermelon_1",
+          "sentence": "The watermelon is cold and sweet.",
+          "target": "watermelon",
+          "ipa": "/ðə ˈwɔ.tɚˌmɛ.lən ɪz koʊld ænd swit/",
+          "ipa_accent": "en-US",
+          "cefr": "A1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_raspberry",
+  "text": "raspberry",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈɹæzˌbɛɹ.i/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "raspberries"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_raspberry_1",
+      "pos": "noun",
+      "definition": "a soft red or dark berry made up of many small juicy sections",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_raspberry_1",
+          "sentence": "Put a raspberry on top of the yogurt.",
+          "target": "raspberry",
+          "ipa": "/pʊt ə ˈɹæzˌbɛɹ.i ɑn tɑp əv ðə ˈjoʊ.ɡɚt/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

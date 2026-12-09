@@ -307905,5 +307905,957 @@
   {"id": "tr_sn_letter_z_symbol_vi", "sense_id": "sn_letter_z_symbol", "locale": "vi", "text": "chữ cái Z trong bảng chữ cái tiếng Anh, đứng thứ 26", "rank": 1},
   {"id": "tr_sn_letter_z_symbol_es", "sense_id": "sn_letter_z_symbol", "locale": "es", "text": "la letra Z del alfabeto inglés, en la posición 26", "rank": 1},
   {"id": "tr_sn_letter_z_symbol_fr", "sense_id": "sn_letter_z_symbol", "locale": "fr", "text": "la lettre Z de l’alphabet anglais, en position 26", "rank": 1},
-  {"id": "tr_sn_letter_z_symbol_de", "sense_id": "sn_letter_z_symbol", "locale": "de", "text": "der Buchstabe Z im englischen Alphabet an der Stelle 26", "rank": 1}
+  {"id": "tr_sn_letter_z_symbol_de", "sense_id": "sn_letter_z_symbol", "locale": "de", "text": "der Buchstabe Z im englischen Alphabet an der Stelle 26", "rank": 1},
+  {
+    "id": "tr_sn_daily_pear_1_vi_1",
+    "sense_id": "sn_daily_pear_1",
+    "locale": "vi",
+    "text": "quả lê",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_pear_1_es_1",
+    "sense_id": "sn_daily_pear_1",
+    "locale": "es",
+    "text": "pera",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_pear_1_fr_1",
+    "sense_id": "sn_daily_pear_1",
+    "locale": "fr",
+    "text": "poire",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_pear_1_de_1",
+    "sense_id": "sn_daily_pear_1",
+    "locale": "de",
+    "text": "Birne",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_mango_1_vi_1",
+    "sense_id": "sn_daily_mango_1",
+    "locale": "vi",
+    "text": "quả xoài",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_mango_1_es_1",
+    "sense_id": "sn_daily_mango_1",
+    "locale": "es",
+    "text": "mango",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_mango_1_fr_1",
+    "sense_id": "sn_daily_mango_1",
+    "locale": "fr",
+    "text": "mangue",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_mango_1_de_1",
+    "sense_id": "sn_daily_mango_1",
+    "locale": "de",
+    "text": "Mango",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_pineapple_1_vi_1",
+    "sense_id": "sn_daily_pineapple_1",
+    "locale": "vi",
+    "text": "quả dứa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_pineapple_1_es_1",
+    "sense_id": "sn_daily_pineapple_1",
+    "locale": "es",
+    "text": "piña",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_pineapple_1_fr_1",
+    "sense_id": "sn_daily_pineapple_1",
+    "locale": "fr",
+    "text": "ananas",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_pineapple_1_de_1",
+    "sense_id": "sn_daily_pineapple_1",
+    "locale": "de",
+    "text": "Ananas",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_watermelon_1_vi_1",
+    "sense_id": "sn_daily_watermelon_1",
+    "locale": "vi",
+    "text": "quả dưa hấu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_watermelon_1_es_1",
+    "sense_id": "sn_daily_watermelon_1",
+    "locale": "es",
+    "text": "sandía",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_watermelon_1_fr_1",
+    "sense_id": "sn_daily_watermelon_1",
+    "locale": "fr",
+    "text": "pastèque",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_watermelon_1_de_1",
+    "sense_id": "sn_daily_watermelon_1",
+    "locale": "de",
+    "text": "Wassermelone",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_peach_1_vi_1",
+    "sense_id": "sn_daily_peach_1",
+    "locale": "vi",
+    "text": "quả đào",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_peach_1_es_1",
+    "sense_id": "sn_daily_peach_1",
+    "locale": "es",
+    "text": "melocotón",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_peach_1_fr_1",
+    "sense_id": "sn_daily_peach_1",
+    "locale": "fr",
+    "text": "pêche",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_peach_1_de_1",
+    "sense_id": "sn_daily_peach_1",
+    "locale": "de",
+    "text": "Pfirsich",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_plum_1_vi_1",
+    "sense_id": "sn_daily_plum_1",
+    "locale": "vi",
+    "text": "quả mận",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_plum_1_es_1",
+    "sense_id": "sn_daily_plum_1",
+    "locale": "es",
+    "text": "ciruela",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_plum_1_fr_1",
+    "sense_id": "sn_daily_plum_1",
+    "locale": "fr",
+    "text": "prune",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_plum_1_de_1",
+    "sense_id": "sn_daily_plum_1",
+    "locale": "de",
+    "text": "Pflaume",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lime_1_vi_1",
+    "sense_id": "sn_daily_lime_1",
+    "locale": "vi",
+    "text": "quả chanh xanh",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lime_1_es_1",
+    "sense_id": "sn_daily_lime_1",
+    "locale": "es",
+    "text": "lima",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lime_1_fr_1",
+    "sense_id": "sn_daily_lime_1",
+    "locale": "fr",
+    "text": "citron vert",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lime_1_de_1",
+    "sense_id": "sn_daily_lime_1",
+    "locale": "de",
+    "text": "Limette",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cherry_1_vi_1",
+    "sense_id": "sn_daily_cherry_1",
+    "locale": "vi",
+    "text": "quả anh đào",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cherry_1_es_1",
+    "sense_id": "sn_daily_cherry_1",
+    "locale": "es",
+    "text": "cereza",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cherry_1_fr_1",
+    "sense_id": "sn_daily_cherry_1",
+    "locale": "fr",
+    "text": "cerise",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cherry_1_de_1",
+    "sense_id": "sn_daily_cherry_1",
+    "locale": "de",
+    "text": "Kirsche",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_avocado_1_vi_1",
+    "sense_id": "sn_daily_avocado_1",
+    "locale": "vi",
+    "text": "quả bơ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_avocado_1_es_1",
+    "sense_id": "sn_daily_avocado_1",
+    "locale": "es",
+    "text": "aguacate",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_avocado_1_fr_1",
+    "sense_id": "sn_daily_avocado_1",
+    "locale": "fr",
+    "text": "avocat",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_avocado_1_de_1",
+    "sense_id": "sn_daily_avocado_1",
+    "locale": "de",
+    "text": "Avocado",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_coconut_1_vi_1",
+    "sense_id": "sn_daily_coconut_1",
+    "locale": "vi",
+    "text": "quả dừa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_coconut_1_es_1",
+    "sense_id": "sn_daily_coconut_1",
+    "locale": "es",
+    "text": "coco",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_coconut_1_fr_1",
+    "sense_id": "sn_daily_coconut_1",
+    "locale": "fr",
+    "text": "noix de coco",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_coconut_1_de_1",
+    "sense_id": "sn_daily_coconut_1",
+    "locale": "de",
+    "text": "Kokosnuss",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_papaya_1_vi_1",
+    "sense_id": "sn_daily_papaya_1",
+    "locale": "vi",
+    "text": "quả đu đủ",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_papaya_1_es_1",
+    "sense_id": "sn_daily_papaya_1",
+    "locale": "es",
+    "text": "papaya",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_papaya_1_fr_1",
+    "sense_id": "sn_daily_papaya_1",
+    "locale": "fr",
+    "text": "papaye",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_papaya_1_de_1",
+    "sense_id": "sn_daily_papaya_1",
+    "locale": "de",
+    "text": "Papaya",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_dragon_fruit_1_vi_1",
+    "sense_id": "sn_daily_dragon_fruit_1",
+    "locale": "vi",
+    "text": "quả thanh long",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_dragon_fruit_1_es_1",
+    "sense_id": "sn_daily_dragon_fruit_1",
+    "locale": "es",
+    "text": "pitahaya",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_dragon_fruit_1_fr_1",
+    "sense_id": "sn_daily_dragon_fruit_1",
+    "locale": "fr",
+    "text": "fruit du dragon",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_dragon_fruit_1_de_1",
+    "sense_id": "sn_daily_dragon_fruit_1",
+    "locale": "de",
+    "text": "Drachenfrucht",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lychee_1_vi_1",
+    "sense_id": "sn_daily_lychee_1",
+    "locale": "vi",
+    "text": "quả vải",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lychee_1_es_1",
+    "sense_id": "sn_daily_lychee_1",
+    "locale": "es",
+    "text": "lichi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lychee_1_fr_1",
+    "sense_id": "sn_daily_lychee_1",
+    "locale": "fr",
+    "text": "litchi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lychee_1_de_1",
+    "sense_id": "sn_daily_lychee_1",
+    "locale": "de",
+    "text": "Litschi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_savory_1_vi_1",
+    "sense_id": "sn_daily_savory_1",
+    "locale": "vi",
+    "text": "có vị mặn hoặc đậm đà, không ngọt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_savory_1_es_1",
+    "sense_id": "sn_daily_savory_1",
+    "locale": "es",
+    "text": "salado, no dulce",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_savory_1_fr_1",
+    "sense_id": "sn_daily_savory_1",
+    "locale": "fr",
+    "text": "salé, par opposition à sucré",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_savory_1_de_1",
+    "sense_id": "sn_daily_savory_1",
+    "locale": "de",
+    "text": "herzhaft",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_tangy_1_vi_1",
+    "sense_id": "sn_daily_tangy_1",
+    "locale": "vi",
+    "text": "có vị chua nhẹ, dễ chịu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_tangy_1_es_1",
+    "sense_id": "sn_daily_tangy_1",
+    "locale": "es",
+    "text": "ácido y agradable",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_tangy_1_fr_1",
+    "sense_id": "sn_daily_tangy_1",
+    "locale": "fr",
+    "text": "agréablement acidulé",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_tangy_1_de_1",
+    "sense_id": "sn_daily_tangy_1",
+    "locale": "de",
+    "text": "angenehm säuerlich",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_bland_1_vi_1",
+    "sense_id": "sn_daily_bland_1",
+    "locale": "vi",
+    "text": "nhạt nhẽo, thiếu vị",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_bland_1_es_1",
+    "sense_id": "sn_daily_bland_1",
+    "locale": "es",
+    "text": "soso",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_bland_1_fr_1",
+    "sense_id": "sn_daily_bland_1",
+    "locale": "fr",
+    "text": "fade",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_bland_1_de_1",
+    "sense_id": "sn_daily_bland_1",
+    "locale": "de",
+    "text": "fade",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_crunchy_1_vi_1",
+    "sense_id": "sn_daily_crunchy_1",
+    "locale": "vi",
+    "text": "giòn rụm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_crunchy_1_es_1",
+    "sense_id": "sn_daily_crunchy_1",
+    "locale": "es",
+    "text": "crujiente",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_crunchy_1_fr_1",
+    "sense_id": "sn_daily_crunchy_1",
+    "locale": "fr",
+    "text": "croquant",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_crunchy_1_de_1",
+    "sense_id": "sn_daily_crunchy_1",
+    "locale": "de",
+    "text": "knackig",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_chewy_1_vi_1",
+    "sense_id": "sn_daily_chewy_1",
+    "locale": "vi",
+    "text": "dai, phải nhai nhiều",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_chewy_1_es_1",
+    "sense_id": "sn_daily_chewy_1",
+    "locale": "es",
+    "text": "de textura correosa o gomosa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_chewy_1_fr_1",
+    "sense_id": "sn_daily_chewy_1",
+    "locale": "fr",
+    "text": "qui demande de la mastication",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_chewy_1_de_1",
+    "sense_id": "sn_daily_chewy_1",
+    "locale": "de",
+    "text": "zäh oder elastisch beim Kauen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_juicy_1_vi_1",
+    "sense_id": "sn_daily_juicy_1",
+    "locale": "vi",
+    "text": "mọng nước",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_juicy_1_es_1",
+    "sense_id": "sn_daily_juicy_1",
+    "locale": "es",
+    "text": "jugoso",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_juicy_1_fr_1",
+    "sense_id": "sn_daily_juicy_1",
+    "locale": "fr",
+    "text": "juteux",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_juicy_1_de_1",
+    "sense_id": "sn_daily_juicy_1",
+    "locale": "de",
+    "text": "saftig",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_unripe_1_vi_1",
+    "sense_id": "sn_daily_unripe_1",
+    "locale": "vi",
+    "text": "chưa chín",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_unripe_1_es_1",
+    "sense_id": "sn_daily_unripe_1",
+    "locale": "es",
+    "text": "inmaduro",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_unripe_1_fr_1",
+    "sense_id": "sn_daily_unripe_1",
+    "locale": "fr",
+    "text": "pas encore mûr",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_unripe_1_de_1",
+    "sense_id": "sn_daily_unripe_1",
+    "locale": "de",
+    "text": "unreif",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_beige_1_vi_1",
+    "sense_id": "sn_daily_beige_1",
+    "locale": "vi",
+    "text": "màu be",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_beige_1_es_1",
+    "sense_id": "sn_daily_beige_1",
+    "locale": "es",
+    "text": "beige",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_beige_1_fr_1",
+    "sense_id": "sn_daily_beige_1",
+    "locale": "fr",
+    "text": "beige",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_beige_1_de_1",
+    "sense_id": "sn_daily_beige_1",
+    "locale": "de",
+    "text": "beige",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_teal_1_vi_1",
+    "sense_id": "sn_daily_teal_1",
+    "locale": "vi",
+    "text": "màu xanh lam pha lục",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_teal_1_es_1",
+    "sense_id": "sn_daily_teal_1",
+    "locale": "es",
+    "text": "verde azulado",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_teal_1_fr_1",
+    "sense_id": "sn_daily_teal_1",
+    "locale": "fr",
+    "text": "bleu canard",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_teal_1_de_1",
+    "sense_id": "sn_daily_teal_1",
+    "locale": "de",
+    "text": "blaugrün",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_maroon_1_vi_1",
+    "sense_id": "sn_daily_maroon_1",
+    "locale": "vi",
+    "text": "màu đỏ nâu sẫm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_maroon_1_es_1",
+    "sense_id": "sn_daily_maroon_1",
+    "locale": "es",
+    "text": "granate",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_maroon_1_fr_1",
+    "sense_id": "sn_daily_maroon_1",
+    "locale": "fr",
+    "text": "bordeaux",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_maroon_1_de_1",
+    "sense_id": "sn_daily_maroon_1",
+    "locale": "de",
+    "text": "dunkelrotbraun",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cube_1_vi_1",
+    "sense_id": "sn_daily_cube_1",
+    "locale": "vi",
+    "text": "khối lập phương",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cube_1_es_1",
+    "sense_id": "sn_daily_cube_1",
+    "locale": "es",
+    "text": "cubo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cube_1_fr_1",
+    "sense_id": "sn_daily_cube_1",
+    "locale": "fr",
+    "text": "cube",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cube_1_de_1",
+    "sense_id": "sn_daily_cube_1",
+    "locale": "de",
+    "text": "Würfel",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_sphere_1_vi_1",
+    "sense_id": "sn_daily_sphere_1",
+    "locale": "vi",
+    "text": "hình cầu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_sphere_1_es_1",
+    "sense_id": "sn_daily_sphere_1",
+    "locale": "es",
+    "text": "esfera",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_sphere_1_fr_1",
+    "sense_id": "sn_daily_sphere_1",
+    "locale": "fr",
+    "text": "sphère",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_sphere_1_de_1",
+    "sense_id": "sn_daily_sphere_1",
+    "locale": "de",
+    "text": "Kugel",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_kilogram_1_vi_1",
+    "sense_id": "sn_daily_kilogram_1",
+    "locale": "vi",
+    "text": "kilôgam; ký",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_kilogram_1_es_1",
+    "sense_id": "sn_daily_kilogram_1",
+    "locale": "es",
+    "text": "kilogramo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_kilogram_1_fr_1",
+    "sense_id": "sn_daily_kilogram_1",
+    "locale": "fr",
+    "text": "kilogramme",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_kilogram_1_de_1",
+    "sense_id": "sn_daily_kilogram_1",
+    "locale": "de",
+    "text": "Kilogramm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lightweight_1_vi_1",
+    "sense_id": "sn_daily_lightweight_1",
+    "locale": "vi",
+    "text": "nhẹ, dễ mang theo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lightweight_1_es_1",
+    "sense_id": "sn_daily_lightweight_1",
+    "locale": "es",
+    "text": "ligero",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lightweight_1_fr_1",
+    "sense_id": "sn_daily_lightweight_1",
+    "locale": "fr",
+    "text": "léger",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_lightweight_1_de_1",
+    "sense_id": "sn_daily_lightweight_1",
+    "locale": "de",
+    "text": "leicht",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_guava_1_vi_1",
+    "sense_id": "sn_daily_guava_1",
+    "locale": "vi",
+    "text": "quả ổi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_guava_1_es_1",
+    "sense_id": "sn_daily_guava_1",
+    "locale": "es",
+    "text": "guayaba",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_guava_1_fr_1",
+    "sense_id": "sn_daily_guava_1",
+    "locale": "fr",
+    "text": "goyave",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_guava_1_de_1",
+    "sense_id": "sn_daily_guava_1",
+    "locale": "de",
+    "text": "Guave",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_raspberry_1_vi_1",
+    "sense_id": "sn_daily_raspberry_1",
+    "locale": "vi",
+    "text": "quả mâm xôi",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_raspberry_1_es_1",
+    "sense_id": "sn_daily_raspberry_1",
+    "locale": "es",
+    "text": "frambuesa",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_raspberry_1_fr_1",
+    "sense_id": "sn_daily_raspberry_1",
+    "locale": "fr",
+    "text": "framboise",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_raspberry_1_de_1",
+    "sense_id": "sn_daily_raspberry_1",
+    "locale": "de",
+    "text": "Himbeere",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_orange_1_vi_1",
+    "sense_id": "sn_daily_orange_1",
+    "locale": "vi",
+    "text": "quả cam",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_orange_1_es_1",
+    "sense_id": "sn_daily_orange_1",
+    "locale": "es",
+    "text": "naranja",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_orange_1_fr_1",
+    "sense_id": "sn_daily_orange_1",
+    "locale": "fr",
+    "text": "orange",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_orange_1_de_1",
+    "sense_id": "sn_daily_orange_1",
+    "locale": "de",
+    "text": "Orange",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_umami_1_vi_1",
+    "sense_id": "sn_daily_umami_1",
+    "locale": "vi",
+    "text": "vị umami, vị đậm đà tự nhiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_umami_1_es_1",
+    "sense_id": "sn_daily_umami_1",
+    "locale": "es",
+    "text": "umami",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_umami_1_fr_1",
+    "sense_id": "sn_daily_umami_1",
+    "locale": "fr",
+    "text": "umami",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_umami_1_de_1",
+    "sense_id": "sn_daily_umami_1",
+    "locale": "de",
+    "text": "Umami",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_navy_blue_1_vi_1",
+    "sense_id": "sn_daily_navy_blue_1",
+    "locale": "vi",
+    "text": "xanh navy, xanh lam rất đậm",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_navy_blue_1_es_1",
+    "sense_id": "sn_daily_navy_blue_1",
+    "locale": "es",
+    "text": "azul marino",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_navy_blue_1_fr_1",
+    "sense_id": "sn_daily_navy_blue_1",
+    "locale": "fr",
+    "text": "bleu marine",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_navy_blue_1_de_1",
+    "sense_id": "sn_daily_navy_blue_1",
+    "locale": "de",
+    "text": "marineblau",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cone_1_vi_1",
+    "sense_id": "sn_daily_cone_1",
+    "locale": "vi",
+    "text": "hình nón",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cone_1_es_1",
+    "sense_id": "sn_daily_cone_1",
+    "locale": "es",
+    "text": "cono",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cone_1_fr_1",
+    "sense_id": "sn_daily_cone_1",
+    "locale": "fr",
+    "text": "cône",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_cone_1_de_1",
+    "sense_id": "sn_daily_cone_1",
+    "locale": "de",
+    "text": "Kegel",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_scale_1_vi_1",
+    "sense_id": "sn_daily_scale_1",
+    "locale": "vi",
+    "text": "cái cân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_scale_1_es_1",
+    "sense_id": "sn_daily_scale_1",
+    "locale": "es",
+    "text": "báscula",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_scale_1_fr_1",
+    "sense_id": "sn_daily_scale_1",
+    "locale": "fr",
+    "text": "balance",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_daily_scale_1_de_1",
+    "sense_id": "sn_daily_scale_1",
+    "locale": "de",
+    "text": "Waage",
+    "rank": 1
+  }
 ]

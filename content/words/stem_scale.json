@@ -9,7 +9,8 @@
     "scales"
   ],
   "topic_ids": [
-    "topic_measurement_study"
+    "topic_measurement_study",
+    "topic_daily_weight"
   ],
   "senses": [
     {
@@ -31,6 +32,25 @@
       "grammar": {
         "countability": "countable or uncountable"
       }
+    },
+    {
+      "id": "sn_daily_scale_1",
+      "pos": "noun",
+      "definition": "a device used to measure how much something weighs",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 2,
+      "examples": [
+        {
+          "id": "ex_daily_scale_1",
+          "sentence": "Put the flour on the scale.",
+          "target": "scale",
+          "ipa": "/pʊt ðə flaʊɚ ɑn ðə skeɪl/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
     }
   ],
   "etymology": {

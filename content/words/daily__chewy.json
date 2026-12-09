@@ -1,0 +1,36 @@
+{
+  "id": "lx_daily_chewy",
+  "text": "chewy",
+  "type": "WORD",
+  "frequency": 250,
+  "ipa": "/ˈtʃu.i/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "chewier",
+    "chewiest"
+  ],
+  "topic_ids": [
+    "topic_daily_taste"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_chewy_1",
+      "pos": "adjective",
+      "definition": "firm or elastic enough to require repeated chewing",
+      "definition_language": "en",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_chewy_1",
+          "sentence": "The center of the cookie is chewy.",
+          "target": "chewy",
+          "ipa": "/ðə ˈsɛn.tɚ əv ðə ˈkʊ.ki ɪz ˈtʃu.i/",
+          "ipa_accent": "en-US",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

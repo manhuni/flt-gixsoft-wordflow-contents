@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_pear",
+  "text": "pear",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/pɛɹ/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "pears"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_pear_1",
+      "pos": "noun",
+      "definition": "a sweet fruit that is narrow near the stem and wider at the bottom",
+      "definition_language": "en",
+      "cefr": "A1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_pear_1",
+          "sentence": "I packed a pear for lunch.",
+          "target": "pear",
+          "ipa": "/aɪ pækt ə pɛɹ fɚ lʌntʃ/",
+          "ipa_accent": "en-US",
+          "cefr": "A1"
+        }
+      ]
+    }
+  ]
+}

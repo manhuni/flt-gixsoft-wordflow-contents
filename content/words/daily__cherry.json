@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_cherry",
+  "text": "cherry",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈtʃɛɹ.i/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "cherries"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_cherry_1",
+      "pos": "noun",
+      "definition": "a small round fruit with a long stem and a single hard pit",
+      "definition_language": "en",
+      "cefr": "A1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_cherry_1",
+          "sentence": "Put one cherry on each cake.",
+          "target": "cherry",
+          "ipa": "/pʊt wʌn ˈtʃɛɹ.i ɑn itʃ keɪk/",
+          "ipa_accent": "en-US",
+          "cefr": "A1"
+        }
+      ]
+    }
+  ]
+}

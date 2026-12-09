@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_cone",
+  "text": "cone",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/koʊn/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "cones"
+  ],
+  "topic_ids": [
+    "topic_daily_shape"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_cone_1",
+      "pos": "noun",
+      "definition": "a solid shape with a circular base that narrows to a point",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_cone_1",
+          "sentence": "Fold the paper into a cone.",
+          "target": "cone",
+          "ipa": "/foʊld ðə ˈpeɪ.pɚ ˈɪn.tu ə koʊn/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

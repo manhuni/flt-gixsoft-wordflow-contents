@@ -5,7 +5,8 @@
   "frequency": 50,
   "forms": [],
   "topic_ids": [
-    "topic_field_14_measurement_units_distance"
+    "topic_field_14_measurement_units_distance",
+    "topic_daily_shape"
   ],
   "senses": [
     {

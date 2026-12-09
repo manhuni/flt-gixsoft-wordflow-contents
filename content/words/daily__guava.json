@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_guava",
+  "text": "guava",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈɡwɑ.və/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "guavas"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_guava_1",
+      "pos": "noun",
+      "definition": "a tropical fruit with fragrant flesh that can be white, pink, or red",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_guava_1",
+          "sentence": "I sliced a guava for a snack.",
+          "target": "guava",
+          "ipa": "/aɪ slaɪst ə ˈɡwɑ.və fɚ ə snæk/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

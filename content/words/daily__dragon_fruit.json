@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_dragon_fruit",
+  "text": "dragon fruit",
+  "type": "PHRASE",
+  "frequency": 450,
+  "ipa": "/ˈdɹæ.ɡən fɹut/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "dragon fruits"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_dragon_fruit_1",
+      "pos": "noun",
+      "definition": "a cactus fruit with thick skin and flesh dotted with tiny black seeds",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_dragon_fruit_1",
+          "sentence": "Cut the dragon fruit in half.",
+          "target": "dragon fruit",
+          "ipa": "/kʌt ðə ˈdɹæ.ɡən fɹut ɪn hæf/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}

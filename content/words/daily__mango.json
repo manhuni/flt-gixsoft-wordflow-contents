@@ -1,0 +1,36 @@
+{
+  "id": "lx_daily_mango",
+  "text": "mango",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/ˈmæŋ.ɡoʊ/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "mangoes",
+    "mangos"
+  ],
+  "topic_ids": [
+    "topic_daily_fruit"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_mango_1",
+      "pos": "noun",
+      "definition": "a tropical fruit with sweet yellow or orange flesh and a large flat pit",
+      "definition_language": "en",
+      "cefr": "A1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_mango_1",
+          "sentence": "Slice the mango for breakfast.",
+          "target": "mango",
+          "ipa": "/slaɪs ðə ˈmæŋ.ɡoʊ fɚ ˈbɹɛk.fəst/",
+          "ipa_accent": "en-US",
+          "cefr": "A1"
+        }
+      ]
+    }
+  ]
+}

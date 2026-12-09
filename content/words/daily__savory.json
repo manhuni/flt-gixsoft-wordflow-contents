@@ -1,0 +1,35 @@
+{
+  "id": "lx_daily_savory",
+  "text": "savory",
+  "type": "WORD",
+  "frequency": 250,
+  "ipa": "/ˈseɪ.vɚ.i/",
+  "ipa_accent": "en-US",
+  "forms": [
+    "savoury"
+  ],
+  "topic_ids": [
+    "topic_daily_taste"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_savory_1",
+      "pos": "adjective",
+      "definition": "having a salty, spicy, or rich flavor rather than a sweet one; also spelled savoury",
+      "definition_language": "en",
+      "cefr": "B1",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_savory_1",
+          "sentence": "I want a savory snack, not a cookie.",
+          "target": "savory",
+          "ipa": "/aɪ wɑnt ə ˈseɪ.vɚ.i snæk nɑt ə ˈkʊ.ki/",
+          "ipa_accent": "en-US",
+          "cefr": "B1"
+        }
+      ]
+    }
+  ]
+}

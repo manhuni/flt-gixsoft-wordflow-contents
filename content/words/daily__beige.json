@@ -1,0 +1,33 @@
+{
+  "id": "lx_daily_beige",
+  "text": "beige",
+  "type": "WORD",
+  "frequency": 450,
+  "ipa": "/beɪʒ/",
+  "ipa_accent": "en-US",
+  "forms": [],
+  "topic_ids": [
+    "topic_daily_color"
+  ],
+  "senses": [
+    {
+      "id": "sn_daily_beige_1",
+      "pos": "adjective",
+      "definition": "a pale, warm brown color similar to sand",
+      "definition_language": "en",
+      "cefr": "A2",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_daily_beige_1",
+          "sentence": "She wore a beige coat.",
+          "target": "beige",
+          "ipa": "/ʃi wɔɹ ə beɪʒ koʊt/",
+          "ipa_accent": "en-US",
+          "cefr": "A2"
+        }
+      ]
+    }
+  ]
+}
