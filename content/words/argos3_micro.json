@@ -1,0 +1,6 @@
+{
+  "id":"lx_argos3_micro","text":"micro","type":"WORD","frequency":80,"forms":[],"topic_ids":["topic_global_multilingual_expansion"],
+  "senses":[{"id":"sn_argos3_micro_1","pos":"prefix","definition":"used at the beginning of words to mean very small","definition_language":"en","register":"neutral","rank":1,"examples":[{"id":"ex_argos3_micro_1","sentence":"We observed the cells under a microscope.","target":"micro","ipa":"/ə/","ipa_accent":"en-US"},{"id":"ex_argos3_micro_2","sentence":"Our dog has a microchip so we can find it if it gets lost.","target":"micro","ipa":"/ə/","ipa_accent":"en-US"}]}],
+  "ipa":"/ˈmaɪkɹoʊ/","ipa_accent":"en-US",
+  "etymology":{"status":"UNCERTAIN","origin_language":"Greek","historical_forms":[],"explanation_en":"A sourced etymology has not yet been established for this entry.","explanation_vi":"Chưa xác lập được nguồn gốc có trích dẫn cho mục này.","sources":[],"confidence_note":"Report an issue if stronger evidence is available."}
+}
