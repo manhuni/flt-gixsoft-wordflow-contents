@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_alexander_the_great",
+  "text": "alexander the great",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_alexander_the_great_1",
+      "pos": "n",
+      "definition": "king of Macedon; conqueror of Greece and Egypt and Persia; founder of Alexandria (356-323 BC)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_alexander_the_great_1",
+          "sentence": "The study examines the word alexander the great in a clear and practical context.",
+          "target": "alexander the great",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

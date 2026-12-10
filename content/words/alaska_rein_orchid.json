@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_alaska_rein_orchid",
+  "text": "alaska rein orchid",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_alaska_rein_orchid_1",
+      "pos": "n",
+      "definition": "similar to coastal rein orchid but with smaller flowers; Alaska to Baja California and east to the Dakotas and Colorado",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_alaska_rein_orchid_1",
+          "sentence": "The study examines the word alaska rein orchid in a clear and practical context.",
+          "target": "alaska rein orchid",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

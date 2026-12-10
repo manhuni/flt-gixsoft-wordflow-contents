@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_alexandre_emile_jean_yersin",
+  "text": "alexandre emile jean yersin",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_alexandre_emile_jean_yersin_1",
+      "pos": "n",
+      "definition": "French bacteriologist born in Switzerland; was a student of Pasteur; discovered the plague bacillus (1863-1943)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_alexandre_emile_jean_yersin_1",
+          "sentence": "The study examines the word alexandre emile jean yersin in a clear and practical context.",
+          "target": "alexandre emile jean yersin",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

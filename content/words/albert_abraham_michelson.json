@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_albert_abraham_michelson",
+  "text": "albert abraham michelson",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_albert_abraham_michelson_1",
+      "pos": "n",
+      "definition": "United States physicist (born in Germany) who collaborated with Morley in the Michelson-Morley experiment (1852-1931)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_albert_abraham_michelson_1",
+          "sentence": "The study examines the word albert abraham michelson in a clear and practical context.",
+          "target": "albert abraham michelson",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

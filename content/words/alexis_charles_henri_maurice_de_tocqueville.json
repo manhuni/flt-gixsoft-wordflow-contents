@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_alexis_charles_henri_maurice_de_tocqueville",
+  "text": "alexis charles henri maurice de tocqueville",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_alexis_charles_henri_maurice_de_tocqueville_1",
+      "pos": "n",
+      "definition": "French political writer noted for his analysis of American institutions (1805-1859)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_alexis_charles_henri_maurice_de_tocqueville_1",
+          "sentence": "The study examines the word alexis charles henri maurice de tocqueville in a clear and practical context.",
+          "target": "alexis charles henri maurice de tocqueville",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}
