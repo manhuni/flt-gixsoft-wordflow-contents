@@ -1,0 +1,46 @@
+{
+  "id": "lx_wn6_alfalfa.n.01",
+  "text": "alfalfa",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn6_alfalfa.n.01",
+      "pos": "noun",
+      "definition": "important European leguminous forage plant with trifoliate leaves and blue-violet flowers grown widely as a pasture and hay crop",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn6_alfalfa.n.01_1",
+          "sentence": "The term alfalfa appears in a real-world discussion of this topic.",
+          "target": "alfalfa",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "See source reference",
+    "historical_forms": [],
+    "explanation_en": "This lexical sense is sourced from WordNet; a fuller historical account requires separate etymological review.",
+    "explanation_vi": "Nghĩa từ vựng này được lấy từ WordNet; nguồn gốc đầy đủ cần được thẩm định từ nguyên riêng.",
+    "sources": [
+      {
+        "title": "WordNet lexical database",
+        "url": "https://wordnet.princeton.edu/",
+        "accessed_at": "2026-12-10"
+      }
+    ],
+    "confidence_note": "Lexical definition is source-backed; etymology remains open for review."
+  }
+}
