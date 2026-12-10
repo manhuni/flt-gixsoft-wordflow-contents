@@ -39,6 +39,10 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # publish.py preserves stable intent-alias IDs from the previous pack.
+          # The raw database is intentionally not tracked, so restore it from
+          # the compressed live artifact before rebuilding the next version.
+          gzip -dc wordflow_core_en.sqlite.gz > wordflow_core_en.sqlite
           for attempt in 1 2 3; do
             git fetch --no-tags origin main
             git checkout --detach FETCH_HEAD
