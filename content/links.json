@@ -435889,5 +435889,14 @@
     "provenance": "wordflow-core-en",
     "confidence": 0.7,
     "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_contributive_1__sn_wn14_contributory_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_contributive_1",
+    "target_sense_id": "sn_wn14_contributory_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
   }
 ]
