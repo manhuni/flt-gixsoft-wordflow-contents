@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_aba_transit_number",
+  "text": "aba transit number",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_aba_transit_number_1",
+      "pos": "n",
+      "definition": "an identification number consisting of a two-part code assigned to banks and savings associations; the first part shows the location and the second identifies the bank itself",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_aba_transit_number_1",
+          "sentence": "The study examines the word aba transit number in a clear and practical context.",
+          "target": "aba transit number",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

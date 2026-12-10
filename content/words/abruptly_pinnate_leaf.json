@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_abruptly_pinnate_leaf",
+  "text": "abruptly-pinnate leaf",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_abruptly_pinnate_leaf_1",
+      "pos": "n",
+      "definition": "a pinnate leaf with a pair of leaflets at the apex",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_abruptly_pinnate_leaf_1",
+          "sentence": "The study examines the word abruptly-pinnate leaf in a clear and practical context.",
+          "target": "abruptly-pinnate leaf",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

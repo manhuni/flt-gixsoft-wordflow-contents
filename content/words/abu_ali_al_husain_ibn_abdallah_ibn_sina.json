@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_abu_ali_al_husain_ibn_abdallah_ibn_sina",
+  "text": "abu ali al-husain ibn abdallah ibn sina",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_abu_ali_al_husain_ibn_abdallah_ibn_sina_1",
+      "pos": "n",
+      "definition": "Arabian physician and influential Islamic philosopher; his interpretation of Aristotle influenced St. Thomas Aquinas; writings on medicine were important for almost 500 years (980-1037)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_abu_ali_al_husain_ibn_abdallah_ibn_sina_1",
+          "sentence": "The study examines the word abu ali al-husain ibn abdallah ibn sina in a clear and practical context.",
+          "target": "abu ali al-husain ibn abdallah ibn sina",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}
