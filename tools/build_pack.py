@@ -518,6 +518,11 @@ def _write_database(connection: sqlite3.Connection, corpus: dict) -> tuple[str, 
         ),
     )
 
+    # IPA validation is performed and verified before building; the audit rows
+    # are source-side diagnostics and are not needed by the runtime pack.
+    cursor.execute("DELETE FROM ipa_validation")
+    connection.commit()
+    connection.execute("VACUUM")
     broken_reference = cursor.execute("PRAGMA foreign_key_check").fetchone()
     if broken_reference is not None:
         raise ValueError(f"Broken reference: {broken_reference}")
