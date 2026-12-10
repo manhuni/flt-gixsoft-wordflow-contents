@@ -1,0 +1,46 @@
+{
+  "id": "lx_wn6_carver.n.01",
+  "text": "Carver",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn6_carver.n.01",
+      "pos": "noun",
+      "definition": "United States botanist and agricultural chemist who developed many uses for peanuts and soy beans and sweet potatoes (1864-1943)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn6_carver.n.01_1",
+          "sentence": "The term Carver appears in a real-world discussion of this topic.",
+          "target": "Carver",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "See source reference",
+    "historical_forms": [],
+    "explanation_en": "This lexical sense is sourced from WordNet; a fuller historical account requires separate etymological review.",
+    "explanation_vi": "Nghĩa từ vựng này được lấy từ WordNet; nguồn gốc đầy đủ cần được thẩm định từ nguyên riêng.",
+    "sources": [
+      {
+        "title": "WordNet lexical database",
+        "url": "https://wordnet.princeton.edu/",
+        "accessed_at": "2026-12-10"
+      }
+    ],
+    "confidence_note": "Lexical definition is source-backed; etymology remains open for review."
+  }
+}
