@@ -1,9 +1,9 @@
 {
   "packId": "wordflow-core-en",
-  "version": "1.0.55",
+  "version": "1.0.56",
   "schemaVersion": 1,
-  "bytes": 59830272,
-  "sha256": "79933479dbf12351976ff6c0f2e256b103f6516d01eb8307cef6ee524b3c4fe4",
+  "bytes": 62504960,
+  "sha256": "4c57312b33a03921cf732ed22caf5fc6550e06de6ed647a8e132167929d0a7b4",
   "locale": "en",
   "license": "Authored in-house by GIXSOFT",
   "attribution": "WordFlow core English content",
