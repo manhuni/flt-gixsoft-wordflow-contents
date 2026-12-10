@@ -6,6 +6,7 @@ from contextlib import closing
 import hashlib
 import json
 import sqlite3
+import gzip
 from pathlib import Path
 
 SCHEMA = """
@@ -256,12 +257,21 @@ def build(corpus: dict, output: Path) -> int:
         pack_id, meta = _write_database(connection, corpus)
 
     digest = hashlib.sha256(pack_file.read_bytes()).hexdigest()
+    compressed_file = output / "wordflow_core_en.sqlite.gz"
+    with pack_file.open("rb") as source, gzip.open(compressed_file, "wb", compresslevel=9) as target:
+        while chunk := source.read(1024 * 1024):
+            target.write(chunk)
+    compressed_digest = hashlib.sha256(compressed_file.read_bytes()).hexdigest()
     manifest = {
         "packId": pack_id,
         "version": meta["content_version"],
         "schemaVersion": int(meta["schema_version"]),
         "bytes": pack_file.stat().st_size,
         "sha256": digest,
+        "downloadFile": "wordflow_core_en.sqlite.gz",
+        "compression": "gzip",
+        "compressedBytes": compressed_file.stat().st_size,
+        "compressedSha256": compressed_digest,
         "locale": "en",
         "license": meta["license"],
         "attribution": meta["attribution"],

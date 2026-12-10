@@ -382,7 +382,7 @@ def main():
             if build(assemble(version), output) != 0:
                 raise ValueError("SQLite integrity check failed")
             if args.publish:
-                for name in (DATABASE, MANIFEST):
+                for name in (DATABASE, f"{DATABASE}.gz", MANIFEST):
                     shutil.copyfile(output / name, ROOT / name)
     except (AttributeError, ValueError, KeyError, TypeError, OSError, SqliteError) as error:
         parser.exit(1, f"Content validation failed: {error}\n")
