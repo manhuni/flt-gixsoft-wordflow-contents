@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn11_four_year_old",
+  "text": "four-year-old",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn11_four_year_old_1",
+      "pos": "s",
+      "definition": "four years of age",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn11_four_year_old_1",
+          "sentence": "The study examines four-year-old in a clear and practical context.",
+          "target": "four-year-old",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}
