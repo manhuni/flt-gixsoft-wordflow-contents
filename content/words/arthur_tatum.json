@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_arthur_tatum",
+  "text": "arthur tatum",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_arthur_tatum_1",
+      "pos": "n",
+      "definition": "United States jazz pianist who was almost completely blind; his innovations influenced many other jazz musicians (1910-1956)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_arthur_tatum_1",
+          "sentence": "The study examines the word arthur tatum in a clear and practical context.",
+          "target": "arthur tatum",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

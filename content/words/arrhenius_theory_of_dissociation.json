@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_arrhenius_theory_of_dissociation",
+  "text": "arrhenius theory of dissociation",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_arrhenius_theory_of_dissociation_1",
+      "pos": "n",
+      "definition": "(chemistry) theory that describes aqueous solutions in terms of acids (which dissociate to give hydrogen ions) and bases (which dissociate to give hydroxyl ions); the product of an acid and a base is a salt and water",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_arrhenius_theory_of_dissociation_1",
+          "sentence": "The study examines the word arrhenius theory of dissociation in a clear and practical context.",
+          "target": "arrhenius theory of dissociation",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

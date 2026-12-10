@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_antonio_lopez_de_santa_ana",
+  "text": "antonio lopez de santa ana",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_antonio_lopez_de_santa_ana_1",
+      "pos": "n",
+      "definition": "Mexican general who tried to crush the Texas revolt and who lost battles to Winfield Scott and Zachary Taylor in the Mexican War (1795-1876)",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_antonio_lopez_de_santa_ana_1",
+          "sentence": "The study examines the word antonio lopez de santa ana in a clear and practical context.",
+          "target": "antonio lopez de santa ana",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

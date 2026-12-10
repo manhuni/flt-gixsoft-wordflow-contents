@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_articulated_lorry",
+  "text": "articulated lorry",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_articulated_lorry_1",
+      "pos": "n",
+      "definition": "a truck consisting of a tractor and trailer together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_articulated_lorry_1",
+          "sentence": "The study examines the word articulated lorry in a clear and practical context.",
+          "target": "articulated lorry",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

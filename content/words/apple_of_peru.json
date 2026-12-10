@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_apple_of_peru",
+  "text": "apple of peru",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_apple_of_peru_1",
+      "pos": "n",
+      "definition": "coarse South American herb grown for its blue-and-white flowers followed by a bladderlike fruit enclosing a dry berry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_apple_of_peru_1",
+          "sentence": "The study examines the word apple of peru in a clear and practical context.",
+          "target": "apple of peru",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

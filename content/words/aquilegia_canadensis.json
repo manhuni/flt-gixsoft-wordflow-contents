@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_aquilegia_canadensis",
+  "text": "aquilegia canadensis",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_aquilegia_canadensis_1",
+      "pos": "n",
+      "definition": "columbine of eastern North America having long-spurred red flowers",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_aquilegia_canadensis_1",
+          "sentence": "The study examines the word aquilegia canadensis in a clear and practical context.",
+          "target": "aquilegia canadensis",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

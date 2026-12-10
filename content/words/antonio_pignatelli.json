@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_antonio_pignatelli",
+  "text": "antonio pignatelli",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_antonio_pignatelli_1",
+      "pos": "n",
+      "definition": "Italian pope from 1691 to 1700 who abolished nepotism within the church hierarchy and was universally loved for his charity and piety",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_antonio_pignatelli_1",
+          "sentence": "The study examines the word antonio pignatelli in a clear and practical context.",
+          "target": "antonio pignatelli",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}

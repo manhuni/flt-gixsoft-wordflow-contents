@@ -1,0 +1,40 @@
+{
+  "id": "lx_wn14_ark_of_the_covenant",
+  "text": "ark of the covenant",
+  "type": "PHRASE",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_ark_of_the_covenant_1",
+      "pos": "n",
+      "definition": "(Judaism) sacred chest where the ancient Hebrews kept the two tablets containing the Ten Commandments",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_ark_of_the_covenant_1",
+          "sentence": "The study examines the word ark of the covenant in a clear and practical context.",
+          "target": "ark of the covenant",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Not yet established",
+    "historical_forms": [],
+    "explanation_en": "A sourced etymology has not yet been established for this entry.",
+    "explanation_vi": "Chưa xác lập được nguồn gốc có trích dẫn cho mục này.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger evidence is available."
+  }
+}
