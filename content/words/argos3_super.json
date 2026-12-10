@@ -1,0 +1,40 @@
+{
+  "id": "lx_argos3_super",
+  "text": "super",
+  "type": "WORD",
+  "frequency": 80,
+  "forms": [],
+  "topic_ids": ["topic_global_multilingual_expansion"],
+  "senses": [{
+    "id": "sn_argos3_super_1",
+    "pos": "prefix",
+    "definition": "added to a noun or adjective to mean more, larger, stronger, or better than usual",
+    "definition_language": "en",
+    "register": "neutral",
+    "rank": 1,
+    "examples": [{
+      "id": "ex_argos3_super_1",
+      "sentence": "She became a superstar after her first album.",
+      "target": "super",
+      "ipa": "/ə/",
+      "ipa_accent": "en-US"
+    }, {
+      "id": "ex_argos3_super_2",
+      "sentence": "The country wants to become a superpower.",
+      "target": "super",
+      "ipa": "/ə/",
+      "ipa_accent": "en-US"
+    }]
+  }],
+  "ipa": "/ˈsuːpəɹ/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Latin",
+    "historical_forms": ["super"],
+    "explanation_en": "From Latin super, meaning above or beyond.",
+    "explanation_vi": "Từ tiếng Latin super, nghĩa là ở trên hoặc vượt quá.",
+    "sources": [],
+    "confidence_note": "Report an issue if stronger historical evidence is available."
+  }
+}
