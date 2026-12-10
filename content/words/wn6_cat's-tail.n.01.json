@@ -1,0 +1,46 @@
+{
+  "id": "lx_wn6_cat's-tail.n.01",
+  "text": "bullrush",
+  "type": "WORD",
+  "frequency": 20,
+  "forms": [],
+  "topic_ids": [
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn6_cat's-tail.n.01",
+      "pos": "noun",
+      "definition": "tall marsh plant with cylindrical seed heads that explode when mature shedding large quantities of down; its long flat leaves are used for making mats and chair seats; of North America, Europe, Asia and North Africa",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn6_cat's-tail.n.01_1",
+          "sentence": "The term bullrush appears in a real-world discussion of this topic.",
+          "target": "bullrush",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "See source reference",
+    "historical_forms": [],
+    "explanation_en": "This lexical sense is sourced from WordNet; a fuller historical account requires separate etymological review.",
+    "explanation_vi": "Nghĩa từ vựng này được lấy từ WordNet; nguồn gốc đầy đủ cần được thẩm định từ nguyên riêng.",
+    "sources": [
+      {
+        "title": "WordNet lexical database",
+        "url": "https://wordnet.princeton.edu/",
+        "accessed_at": "2026-12-10"
+      }
+    ],
+    "confidence_note": "Lexical definition is source-backed; etymology remains open for review."
+  }
+}
