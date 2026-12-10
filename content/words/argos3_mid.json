@@ -1,0 +1,20 @@
+{
+  "id": "lx_argos3_mid",
+  "text": "mid",
+  "type": "WORD",
+  "frequency": 80,
+  "forms": [],
+  "topic_ids": ["topic_global_multilingual_expansion"],
+  "senses": [{
+    "id": "sn_argos3_mid_1",
+    "pos": "prefix",
+    "definition": "used at the beginning of words to mean in the middle of a time, place, or activity",
+    "definition_language": "en",
+    "register": "neutral",
+    "rank": 1,
+    "examples": [{"id":"ex_argos3_mid_1","sentence":"We will be on vacation until mid-July.","target":"mid","ipa":"/ə/","ipa_accent":"en-US"},{"id":"ex_argos3_mid_2","sentence":"The bird caught the insect in midair.","target":"mid","ipa":"/ə/","ipa_accent":"en-US"}]
+  }],
+  "ipa": "/mɪd/",
+  "ipa_accent": "en-US",
+  "etymology": {"status":"UNCERTAIN","origin_language":"Old English","historical_forms":[],"explanation_en":"A sourced etymology has not yet been established for this entry.","explanation_vi":"Chưa xác lập được nguồn gốc có trích dẫn cho mục này.","sources":[],"confidence_note":"Report an issue if stronger evidence is available."}
+}
