@@ -1401685,5 +1401685,509 @@
     "locale": "de",
     "text": "(Anatomie) der Verbindungspunkt zwischen zwei Knochen oder Elementen eines Skeletts (insbesondere wenn es Bewegung ermöglicht)",
     "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_coxae_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_coxae_1",
+    "locale": "vi",
+    "text": "cái khớp bóng và túi giữa cái đầu đùi và con cánh kiến",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_cubiti_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_cubiti_1",
+    "locale": "vi",
+    "text": "móc nối giữa cánh tay và cánh tay trên và khớp tương ứng trong forelimb của một bốn chân",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_genus_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_genus_1",
+    "locale": "vi",
+    "text": "móc nối giữa chân người và xương đòn với xương đùi và được bảo vệ phía trước bởi patella",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_humeri_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_humeri_1",
+    "locale": "vi",
+    "text": "một khớp bóng và va vào nhau giữa đầu của chiếc xe kéo và một hốc của cái lưới",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_plana_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_plana_1",
+    "locale": "vi",
+    "text": "một liên kết tự do di chuyển trong đó các nghệ thuật chỉ cho phép nhảy múa chuyển động",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_radiocarpea_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_radiocarpea_1",
+    "locale": "vi",
+    "text": "một khớp giữa đầu vô thức của bán kính và hàng trán xương cổ tay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_spheroidea_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_spheroidea_1",
+    "locale": "vi",
+    "text": "một khớp tự do di chuyển trong đó một hình cầu trên đầu của một xương phù hợp với một khoang tròn trong xương khác",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_synovialis_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_synovialis_1",
+    "locale": "vi",
+    "text": "Một khớp nối để di chuyển tự do",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_talocruralis_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_talocruralis_1",
+    "locale": "vi",
+    "text": "một khớp nối giữa hai đầu của xương sống và xương sọ và đầu talus",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_temporomandibularis_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_temporomandibularis_1",
+    "locale": "vi",
+    "text": "khớp giữa đầu hàm dưới và xương thời gian",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_trochoidea_1_vi_1",
+    "sense_id": "sn_wn14_articulatio_trochoidea_1",
+    "locale": "vi",
+    "text": "một khớp tự do di chuyển trong đó di chuyển giới hạn quay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artie_shaw_1_vi_1",
+    "sense_id": "sn_wn14_artie_shaw_1",
+    "locale": "vi",
+    "text": "Hoa Kỳ clarinetist và lãnh đạo của một ban nhạc xích đu (1910- 2004)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artifice_1_vi_1",
+    "sense_id": "sn_wn14_artifice_1",
+    "locale": "vi",
+    "text": "một mưu kế lừa đảo (đặc biệt là để tránh bị bắt)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificer_1_vi_1",
+    "sense_id": "sn_wn14_artificer_1",
+    "locale": "vi",
+    "text": "Ai đó là người đầu tiên nghĩ ra hoặc làm một cái gì đó",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_additive_1_vi_1",
+    "sense_id": "sn_wn14_artificial_additive_1",
+    "locale": "vi",
+    "text": "một sự bổ sung cho thức ăn nhằm cải thiện hương vị hay vẻ bề ngoài hay cuộc sống kệ.",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_blood_1_vi_1",
+    "sense_id": "sn_wn14_artificial_blood_1",
+    "locale": "vi",
+    "text": "một chất lỏng có thể mang một lượng lớn oxy và có thể thay thế tạm thời cho máu",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_flower_1_vi_1",
+    "sense_id": "sn_wn14_artificial_flower_1",
+    "locale": "vi",
+    "text": "Một bông hoa làm bằng tay",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_heart_1_vi_1",
+    "sense_id": "sn_wn14_artificial_heart_1",
+    "locale": "vi",
+    "text": "một cái bơm để thay thế trái tim tự nhiên",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_coxae_1_es_1",
+    "sense_id": "sn_wn14_articulatio_coxae_1",
+    "locale": "es",
+    "text": "la articulación de bolas y bolsillos entre la cabeza del fémur y el acetabulum",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_cubiti_1_es_1",
+    "sense_id": "sn_wn14_articulatio_cubiti_1",
+    "locale": "es",
+    "text": "articulación de bisagra entre el antebrazo y el brazo superior y la articulación correspondiente en la antebrazo de una cuadrupción",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_genus_1_es_1",
+    "sense_id": "sn_wn14_articulatio_genus_1",
+    "locale": "es",
+    "text": "articulación de bisagra en la pierna humana que conecta la tibia y la fibula con el fémur y protegido delante de la patella",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_humeri_1_es_1",
+    "sense_id": "sn_wn14_articulatio_humeri_1",
+    "locale": "es",
+    "text": "una articulación entre la cabeza del humerus y una cavidad de la escapula",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_plana_1_es_1",
+    "sense_id": "sn_wn14_articulatio_plana_1",
+    "locale": "es",
+    "text": "una articulación libremente en movimiento en la que las articulaciones permiten solamente movimientos de deslizamiento",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_radiocarpea_1_es_1",
+    "sense_id": "sn_wn14_articulatio_radiocarpea_1",
+    "locale": "es",
+    "text": "una articulación entre el extremo distal del radio y la fila proximal de los huesos carpianos",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_spheroidea_1_es_1",
+    "sense_id": "sn_wn14_articulatio_spheroidea_1",
+    "locale": "es",
+    "text": "una articulación libremente en movimiento en la que una esfera sobre la cabeza de un hueso encaja en una cavidad redondeada en el otro hueso",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_synovialis_1_es_1",
+    "sense_id": "sn_wn14_articulatio_synovialis_1",
+    "locale": "es",
+    "text": "una articulación tan articulada como para moverse libremente",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_talocruralis_1_es_1",
+    "sense_id": "sn_wn14_articulatio_talocruralis_1",
+    "locale": "es",
+    "text": "un gliding articula entre los extremos distal de la tibia y la fibula y el extremo proximal del talus",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_temporomandibularis_1_es_1",
+    "sense_id": "sn_wn14_articulatio_temporomandibularis_1",
+    "locale": "es",
+    "text": "la articulación entre la cabeza de la mandíbula inferior y el hueso temporal",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_trochoidea_1_es_1",
+    "sense_id": "sn_wn14_articulatio_trochoidea_1",
+    "locale": "es",
+    "text": "una articulación libremente en movimiento en la que el movimiento se limita a la rotación",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artie_shaw_1_es_1",
+    "sense_id": "sn_wn14_artie_shaw_1",
+    "locale": "es",
+    "text": "United States clarinetist and leader of a swing band (1910-2004)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artifice_1_es_1",
+    "sense_id": "sn_wn14_artifice_1",
+    "locale": "es",
+    "text": "una maniobra engañosa (especialmente para evitar la captura)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificer_1_es_1",
+    "sense_id": "sn_wn14_artificer_1",
+    "locale": "es",
+    "text": "alguien que es el primero en pensar o hacer algo",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_additive_1_es_1",
+    "sense_id": "sn_wn14_artificial_additive_1",
+    "locale": "es",
+    "text": "un aditivo a la comida destinada a mejorar su sabor o apariencia o estante-vida",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_blood_1_es_1",
+    "sense_id": "sn_wn14_artificial_blood_1",
+    "locale": "es",
+    "text": "un líquido que puede transportar grandes cantidades de oxígeno y puede servir como sustituto temporal de la sangre",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_flower_1_es_1",
+    "sense_id": "sn_wn14_artificial_flower_1",
+    "locale": "es",
+    "text": "una imitación hecha a mano de una flor",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_heart_1_es_1",
+    "sense_id": "sn_wn14_artificial_heart_1",
+    "locale": "es",
+    "text": "una bomba que sustituye al corazón natural",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_coxae_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_coxae_1",
+    "locale": "fr",
+    "text": "l'articulation de la balle et de la poche entre la tête du fémur et l'acétabulum",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_cubiti_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_cubiti_1",
+    "locale": "fr",
+    "text": "joint de charnière entre l'avant-bras et le bras supérieur et l'articulation correspondante dans l'avant-bras d'un quadrupède",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_genus_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_genus_1",
+    "locale": "fr",
+    "text": "joint de charnière dans la jambe humaine reliant le tibia et la fibula au fémur et protégé devant par la rotule",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_humeri_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_humeri_1",
+    "locale": "fr",
+    "text": "un joint de balle et de poche entre la tête de l'humérus et une cavité de l'omoplate",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_plana_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_plana_1",
+    "locale": "fr",
+    "text": "un joint en mouvement libre dans lequel les articulations ne permettent que des mouvements de glisse",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_radiocarpea_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_radiocarpea_1",
+    "locale": "fr",
+    "text": "une articulation entre l'extrémité distale du rayon et la rangée proximale d'os carpiens",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_spheroidea_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_spheroidea_1",
+    "locale": "fr",
+    "text": "une articulation en mouvement libre dans laquelle une sphère sur la tête d'un os s'insère dans une cavité arrondie de l'autre os",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_synovialis_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_synovialis_1",
+    "locale": "fr",
+    "text": "un joint articulé de manière à se déplacer librement",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_talocruralis_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_talocruralis_1",
+    "locale": "fr",
+    "text": "une articulation plane entre les extrémités distales du tibia et du fibula et l'extrémité proximale du talus",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_temporomandibularis_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_temporomandibularis_1",
+    "locale": "fr",
+    "text": "l'articulation entre la tête de la mâchoire inférieure et l'os temporal",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_trochoidea_1_fr_1",
+    "sense_id": "sn_wn14_articulatio_trochoidea_1",
+    "locale": "fr",
+    "text": "un joint en mouvement libre dans lequel le mouvement est limité à la rotation",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artie_shaw_1_fr_1",
+    "sense_id": "sn_wn14_artie_shaw_1",
+    "locale": "fr",
+    "text": "Clarinetiste des États-Unis et leader d'un groupe swing (1910-2004)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artifice_1_fr_1",
+    "sense_id": "sn_wn14_artifice_1",
+    "locale": "fr",
+    "text": "une manœuvre trompeuse (surtout pour éviter la capture)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificer_1_fr_1",
+    "sense_id": "sn_wn14_artificer_1",
+    "locale": "fr",
+    "text": "quelqu'un qui est le premier à penser ou à faire quelque chose",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_additive_1_fr_1",
+    "sense_id": "sn_wn14_artificial_additive_1",
+    "locale": "fr",
+    "text": "un additif aux aliments destiné à améliorer sa saveur, son aspect ou sa durée de conservation",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_blood_1_fr_1",
+    "sense_id": "sn_wn14_artificial_blood_1",
+    "locale": "fr",
+    "text": "un liquide pouvant transporter de grandes quantités d'oxygène et servir de substitut temporaire au sang",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_flower_1_fr_1",
+    "sense_id": "sn_wn14_artificial_flower_1",
+    "locale": "fr",
+    "text": "une imitation artisanale d'une fleur",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_heart_1_fr_1",
+    "sense_id": "sn_wn14_artificial_heart_1",
+    "locale": "fr",
+    "text": "une pompe qui remplace le cœur naturel",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_coxae_1_de_1",
+    "sense_id": "sn_wn14_articulatio_coxae_1",
+    "locale": "de",
+    "text": "das Kugelgelenk zwischen dem Oberschenkelknochen und dem Hüftgelenk",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_cubiti_1_de_1",
+    "sense_id": "sn_wn14_articulatio_cubiti_1",
+    "locale": "de",
+    "text": "Scharniergelenk zwischen Unterarm und Oberarm und dem entsprechenden Gelenk im Vorderschenkel eines Vierbeines",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_genus_1_de_1",
+    "sense_id": "sn_wn14_articulatio_genus_1",
+    "locale": "de",
+    "text": "Scharniergelenk im menschlichen Bein, das die Tibia und Fibula mit dem Femur verbindet und vorne durch die Patella geschützt ist",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_humeri_1_de_1",
+    "sense_id": "sn_wn14_articulatio_humeri_1",
+    "locale": "de",
+    "text": "ein Kugelgelenk zwischen dem Kopf des Humerus und einer Schulterblatthöhle",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_plana_1_de_1",
+    "sense_id": "sn_wn14_articulatio_plana_1",
+    "locale": "de",
+    "text": "ein frei bewegliches Gelenk, bei dem die Gelenke nur Gleitbewegungen zulassen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_radiocarpea_1_de_1",
+    "sense_id": "sn_wn14_articulatio_radiocarpea_1",
+    "locale": "de",
+    "text": "ein Gelenk zwischen dem distalen Ende des Radius und der proximalen Reihe von Karpalknochen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_spheroidea_1_de_1",
+    "sense_id": "sn_wn14_articulatio_spheroidea_1",
+    "locale": "de",
+    "text": "ein frei bewegliches Gelenk, bei dem eine Kugel am Kopf des einen Knochens in einen abgerundeten Hohlraum des anderen Knochens passt",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_synovialis_1_de_1",
+    "sense_id": "sn_wn14_articulatio_synovialis_1",
+    "locale": "de",
+    "text": "ein frei bewegliches Gelenk",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_talocruralis_1_de_1",
+    "sense_id": "sn_wn14_articulatio_talocruralis_1",
+    "locale": "de",
+    "text": "eine Gleitverbindung zwischen den distalen Enden der Tibia und der Fibula und dem proximalen Ende des Talus",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_temporomandibularis_1_de_1",
+    "sense_id": "sn_wn14_articulatio_temporomandibularis_1",
+    "locale": "de",
+    "text": "Gelenk zwischen dem Kopf des Unterkiefers und dem Schläfenknochen",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_articulatio_trochoidea_1_de_1",
+    "sense_id": "sn_wn14_articulatio_trochoidea_1",
+    "locale": "de",
+    "text": "ein frei bewegliches Gelenk, bei dem die Bewegung auf die Rotation beschränkt ist",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artie_shaw_1_de_1",
+    "sense_id": "sn_wn14_artie_shaw_1",
+    "locale": "de",
+    "text": "US-Klarinettist und Anführer einer Swingband (1910-2004)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artifice_1_de_1",
+    "sense_id": "sn_wn14_artifice_1",
+    "locale": "de",
+    "text": "ein trügerisches Manöver (besonders um eine Erfassung zu vermeiden)",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificer_1_de_1",
+    "sense_id": "sn_wn14_artificer_1",
+    "locale": "de",
+    "text": "Jemand, der als Erster an etwas denkt oder etwas macht",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_additive_1_de_1",
+    "sense_id": "sn_wn14_artificial_additive_1",
+    "locale": "de",
+    "text": "Lebensmittelzusatzstoffe zur Verbesserung ihres Geschmacks, Aussehens oder ihrer Haltbarkeit",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_blood_1_de_1",
+    "sense_id": "sn_wn14_artificial_blood_1",
+    "locale": "de",
+    "text": "eine Flüssigkeit, die große Mengen Sauerstoff transportieren kann und als vorübergehender Ersatz für Blut dienen kann",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_flower_1_de_1",
+    "sense_id": "sn_wn14_artificial_flower_1",
+    "locale": "de",
+    "text": "Eine handgemachte Imitation einer Blüte",
+    "rank": 1
+  },
+  {
+    "id": "tr_sn_wn14_artificial_heart_1_de_1",
+    "sense_id": "sn_wn14_artificial_heart_1",
+    "locale": "de",
+    "text": "Eine Pumpe, die das natürliche Herz ersetzt",
+    "rank": 1
   }
 ]

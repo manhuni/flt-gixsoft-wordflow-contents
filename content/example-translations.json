@@ -1195818,5 +1195818,365 @@
     "example_id": "ex_wn14_articulatio_1",
     "locale": "de",
     "text": "Die Studie untersucht das Wort articulatio in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_coxae_1",
+    "locale": "vi",
+    "text": "Nghiên cứu xem xét từ iiciulatio coxae trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_cubiti_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ iiciculatio chili trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_genus_1",
+    "locale": "vi",
+    "text": "Nghiên cứu này xem xét từ iiciulatio chi theo một ngữ cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_humeri_1",
+    "locale": "vi",
+    "text": "Nghiên cứu xem xét từ iiciulatio humeri trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_plana_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ iiciulatio plana trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_radiocarpea_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ iiculatio radiocarpea trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_spheroidea_1",
+    "locale": "vi",
+    "text": "Nghiên cứu xem xét từ iiciulatio sproidea trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_synovialis_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ iiciulatio Synovialis trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_talocruralis_1",
+    "locale": "vi",
+    "text": "Nghiên cứu xem xét từ iiciculatio talocuralis trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_temporomandibularis_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ iiciulatio nhịp độ của động mạch chủ trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_trochoidea_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ iiculatio trochoidea trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_artie_shaw_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ inie shaw trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_artifice_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ ngữ khéo léo trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_artificer_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ ificier trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_artificial_additive_1",
+    "locale": "vi",
+    "text": "Nghiên cứu xem xét từ nhân tạo thêm vào trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_artificial_blood_1",
+    "locale": "vi",
+    "text": "Nghiên cứu xem xét từ máu nhân tạo trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_artificial_flower_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ hoa nhân tạo trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_artificial_heart_1",
+    "locale": "vi",
+    "text": "Cuộc nghiên cứu xem xét từ “lòng nhân tạo ” trong một bối cảnh rõ ràng và thực tế."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_coxae_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio coxae en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_cubiti_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio cubiti en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_genus_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio genus en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_humeri_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio humeri en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_plana_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio plana en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_radiocarpea_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio radiocarpea en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_spheroidea_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio spheroidea en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_synovialis_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio synovialis en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_talocruralis_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio talocruralis en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_temporomandibularis_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio temporomandibularis en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_trochoidea_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra articulatio trochoidea en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_artie_shaw_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra artie shaw en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_artifice_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra artificio en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_artificer_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra artificio en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_artificial_additive_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra aditivo artificial en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_artificial_blood_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra sangre artificial en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_artificial_flower_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra flor artificial en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_artificial_heart_1",
+    "locale": "es",
+    "text": "El estudio examina la palabra corazón artificial en un contexto claro y práctico."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_coxae_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio coxae dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_cubiti_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio cubiti dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_genus_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot genre articulatio dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_humeri_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio humeri dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_plana_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio plana dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_radiocarpea_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio radiocarpea dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_spheroidea_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio sphéroïdea dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_synovialis_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio synovialis dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_talocruralis_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio talocruralis dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_temporomandibularis_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio temporomandibularis dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_trochoidea_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot articulatio trochoïdea dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_artie_shaw_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot artie shaw dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_artifice_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot artifice dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_artificer_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot artifice dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_artificial_additive_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot additif artificiel dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_artificial_blood_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot sang artificiel dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_artificial_flower_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot fleur artificielle dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_artificial_heart_1",
+    "locale": "fr",
+    "text": "L'étude examine le mot cœur artificiel dans un contexte clair et pratique."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_coxae_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio coxae in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_cubiti_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio cubiti in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_genus_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio genus in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_humeri_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio humeri in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_plana_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio plana in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_radiocarpea_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio radiocarpea in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_spheroidea_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio spheroidea in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_synovialis_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio synovialis in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_talocruralis_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio talocruralis in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_temporomandibularis_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio temporomandibularis in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_articulatio_trochoidea_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort articulatio trochoidea in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_artie_shaw_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort artie shaw in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_artifice_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort artifice in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_artificer_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort Kunsthandwerker in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_artificial_additive_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort künstlicher Zusatzstoff in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_artificial_blood_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort künstliches Blut in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_artificial_flower_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort künstliche Blume in einem klaren und praktischen Kontext."
+  },
+  {
+    "example_id": "ex_wn14_artificial_heart_1",
+    "locale": "de",
+    "text": "Die Studie untersucht das Wort künstliches Herz in einem klaren und praktischen Kontext."
   }
 ]

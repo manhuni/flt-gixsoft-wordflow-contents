@@ -561772,5 +561772,158 @@
     "weight": 0.35,
     "reason": "These entries were added together as adjacent vocabulary for contextual study.",
     "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_coxae_1__sn_wn14_articulatio_cubiti_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_coxae_1",
+    "target_sense_id": "sn_wn14_articulatio_cubiti_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_cubiti_1__sn_wn14_articulatio_genus_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_cubiti_1",
+    "target_sense_id": "sn_wn14_articulatio_genus_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_genus_1__sn_wn14_articulatio_humeri_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_genus_1",
+    "target_sense_id": "sn_wn14_articulatio_humeri_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_humeri_1__sn_wn14_articulatio_plana_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_humeri_1",
+    "target_sense_id": "sn_wn14_articulatio_plana_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_plana_1__sn_wn14_articulatio_radiocarpea_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_plana_1",
+    "target_sense_id": "sn_wn14_articulatio_radiocarpea_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_radiocarpea_1__sn_wn14_articulatio_spheroidea_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_radiocarpea_1",
+    "target_sense_id": "sn_wn14_articulatio_spheroidea_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_spheroidea_1__sn_wn14_articulatio_synovialis_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_spheroidea_1",
+    "target_sense_id": "sn_wn14_articulatio_synovialis_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_synovialis_1__sn_wn14_articulatio_talocruralis_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_synovialis_1",
+    "target_sense_id": "sn_wn14_articulatio_talocruralis_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_talocruralis_1__sn_wn14_articulatio_temporomandibularis_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_talocruralis_1",
+    "target_sense_id": "sn_wn14_articulatio_temporomandibularis_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_temporomandibularis_1__sn_wn14_articulatio_trochoidea_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_temporomandibularis_1",
+    "target_sense_id": "sn_wn14_articulatio_trochoidea_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_articulatio_trochoidea_1__sn_wn14_artie_shaw_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_articulatio_trochoidea_1",
+    "target_sense_id": "sn_wn14_artie_shaw_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_artie_shaw_1__sn_wn14_artifice_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_artie_shaw_1",
+    "target_sense_id": "sn_wn14_artifice_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_artifice_1__sn_wn14_artificer_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_artifice_1",
+    "target_sense_id": "sn_wn14_artificer_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_artificer_1__sn_wn14_artificial_additive_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_artificer_1",
+    "target_sense_id": "sn_wn14_artificial_additive_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_artificial_additive_1__sn_wn14_artificial_blood_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_artificial_additive_1",
+    "target_sense_id": "sn_wn14_artificial_blood_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_artificial_blood_1__sn_wn14_artificial_flower_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_artificial_blood_1",
+    "target_sense_id": "sn_wn14_artificial_flower_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
+  },
+  {
+    "id": "rl_sn_wn14_artificial_flower_1__sn_wn14_artificial_heart_1__CONTEXTUAL",
+    "source_sense_id": "sn_wn14_artificial_flower_1",
+    "target_sense_id": "sn_wn14_artificial_heart_1",
+    "type": "CONTEXTUAL",
+    "weight": 0.35,
+    "reason": "These entries were added together as adjacent vocabulary for contextual study.",
+    "tier": "free"
   }
 ]
