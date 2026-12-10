@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_bits",
+  "text": "bits",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bits_1",
+      "pos": "noun",
+      "definition": "the smallest unit of information that a computer can store or use, which is either 0 or 1",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bits_1",
+          "sentence": "The study examines bits in a clear and practical context.",
+          "target": "bits",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bit"
+    ],
+    "explanation_en": "Morphological form of bit.",
+    "explanation_vi": "Dạng biến hình của bit.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

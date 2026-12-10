@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_appears",
+  "text": "appears",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars",
+    "topic_everyday_essentials",
+    "topic_scenario_concert",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_appears_1",
+      "pos": "noun",
+      "definition": "come into sight",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_appears_1",
+          "sentence": "The study examines appears in a clear and practical context.",
+          "target": "appears",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "appear"
+    ],
+    "explanation_en": "Morphological form of appear.",
+    "explanation_vi": "Dạng biến hình của appear.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

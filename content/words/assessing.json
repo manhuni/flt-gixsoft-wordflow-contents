@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_assessing",
+  "text": "assessing",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_13_arithmetic_statistics_probability",
+    "topic_everyday_essentials",
+    "topic_scenario_airport",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_assessing_1",
+      "pos": "noun",
+      "definition": "think carefully about something in order to make a judgment about it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_assessing_1",
+          "sentence": "The study examines assessing in a clear and practical context.",
+          "target": "assessing",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "assess"
+    ],
+    "explanation_en": "Morphological form of assess.",
+    "explanation_vi": "Dạng biến hình của assess.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

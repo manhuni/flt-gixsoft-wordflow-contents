@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_clumsiest",
+  "text": "clumsiest",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_19_airports_international_travel",
+    "topic_everyday_essentials",
+    "topic_scenario_school",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_clumsiest_1",
+      "pos": "noun",
+      "definition": "moving in an awkward way, so that you often drop things, knock things over, or hurt yourself",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_clumsiest_1",
+          "sentence": "The study examines clumsiest in a clear and practical context.",
+          "target": "clumsiest",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "clumsy"
+    ],
+    "explanation_en": "Morphological form of clumsy.",
+    "explanation_vi": "Dạng biến hình của clumsy.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

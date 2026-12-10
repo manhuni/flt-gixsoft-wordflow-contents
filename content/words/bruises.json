@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_bruises",
+  "text": "bruises",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bruises_1",
+      "pos": "noun",
+      "definition": "a dark mark on the skin where it has been hit, caused by blood under the skin",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bruises_1",
+          "sentence": "The study examines bruises in a clear and practical context.",
+          "target": "bruises",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bruise"
+    ],
+    "explanation_en": "Morphological form of bruise.",
+    "explanation_vi": "Dạng biến hình của bruise.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

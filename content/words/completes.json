@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_completes",
+  "text": "completes",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel",
+    "topic_everyday_essentials",
+    "topic_scenario_airport"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_completes_1",
+      "pos": "verb",
+      "definition": "finish doing or making something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_completes_1",
+          "sentence": "The study examines completes in a clear and practical context.",
+          "target": "completes",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "complete"
+    ],
+    "explanation_en": "Morphological form of complete.",
+    "explanation_vi": "Dạng biến hình của complete.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_coats",
+  "text": "coats",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care",
+    "topic_everyday_essentials",
+    "topic_scenario_museum",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_coats_1",
+      "pos": "noun",
+      "definition": "a piece of clothing with long sleeves that you wear over your other clothes when you go outside, to keep warm or dry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_coats_1",
+          "sentence": "The study examines coats in a clear and practical context.",
+          "target": "coats",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "coat"
+    ],
+    "explanation_en": "Morphological form of coat.",
+    "explanation_vi": "Dạng biến hình của coat.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_cashes",
+  "text": "cashes",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_cashes_1",
+      "pos": "verb",
+      "definition": "exchange a check or another written order to pay for money in the form of coins and paper money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_cashes_1",
+          "sentence": "The study examines cashes in a clear and practical context.",
+          "target": "cashes",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "cash"
+    ],
+    "explanation_en": "Morphological form of cash.",
+    "explanation_vi": "Dạng biến hình của cash.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

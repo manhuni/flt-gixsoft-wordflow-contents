@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_cleanest",
+  "text": "cleanest",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_daily",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_cleanest_1",
+      "pos": "verb",
+      "definition": "to wash or wipe something so that no dirt is left",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_cleanest_1",
+          "sentence": "The study examines cleanest in a clear and practical context.",
+          "target": "cleanest",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "clean"
+    ],
+    "explanation_en": "Morphological form of clean.",
+    "explanation_vi": "Dạng biến hình của clean.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

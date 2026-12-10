@@ -1,0 +1,46 @@
+{
+  "id": "lx_wn14_form_brownest",
+  "text": "brownest",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music",
+    "topic_daily_color",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_brownest_1",
+      "pos": "noun",
+      "definition": "having the color of earth, wood, or coffee",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_brownest_1",
+          "sentence": "The study examines brownest in a clear and practical context.",
+          "target": "brownest",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "brown"
+    ],
+    "explanation_en": "Morphological form of brown.",
+    "explanation_vi": "Dạng biến hình của brown.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

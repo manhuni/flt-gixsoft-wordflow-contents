@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_caused",
+  "text": "caused",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_caused_1",
+      "pos": "verb",
+      "definition": "make something happen, especially something bad",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_caused_1",
+          "sentence": "The study examines caused in a clear and practical context.",
+          "target": "caused",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "cause"
+    ],
+    "explanation_en": "Morphological form of cause.",
+    "explanation_vi": "Dạng biến hình của cause.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

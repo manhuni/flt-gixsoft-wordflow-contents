@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_bravest",
+  "text": "bravest",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bravest_1",
+      "pos": "noun",
+      "definition": "willing to do things that are dangerous, painful, or frightening, without showing fear",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bravest_1",
+          "sentence": "The study examines bravest in a clear and practical context.",
+          "target": "bravest",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "brave"
+    ],
+    "explanation_en": "Morphological form of brave.",
+    "explanation_vi": "Dạng biến hình của brave.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

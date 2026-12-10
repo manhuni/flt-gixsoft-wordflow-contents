@@ -1,0 +1,48 @@
+{
+  "id": "lx_wn14_form_balances",
+  "text": "balances",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_money",
+    "topic_daily",
+    "topic_health",
+    "topic_field_13_arithmetic_statistics_probability",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_balances_1",
+      "pos": "noun",
+      "definition": "the amount of money in an account at a particular time",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_balances_1",
+          "sentence": "The study examines balances in a clear and practical context.",
+          "target": "balances",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "balance"
+    ],
+    "explanation_en": "Morphological form of balance.",
+    "explanation_vi": "Dạng biến hình của balance.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

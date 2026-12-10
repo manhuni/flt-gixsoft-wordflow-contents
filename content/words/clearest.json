@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_clearest",
+  "text": "clearest",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_clearest_1",
+      "pos": "noun",
+      "definition": "easy to understand, so that there is no doubt about the meaning",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_clearest_1",
+          "sentence": "The study examines clearest in a clear and practical context.",
+          "target": "clearest",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "clear"
+    ],
+    "explanation_en": "Morphological form of clear.",
+    "explanation_vi": "Dạng biến hình của clear.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

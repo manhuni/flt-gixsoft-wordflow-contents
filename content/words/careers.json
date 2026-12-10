@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_careers",
+  "text": "careers",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars",
+    "topic_everyday_essentials",
+    "topic_scenario_airport",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_careers_1",
+      "pos": "noun",
+      "definition": "a job or kind of work that you do for a long time, with chances to move to better positions",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_careers_1",
+          "sentence": "The study examines careers in a clear and practical context.",
+          "target": "careers",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "career"
+    ],
+    "explanation_en": "Morphological form of career.",
+    "explanation_vi": "Dạng biến hình của career.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

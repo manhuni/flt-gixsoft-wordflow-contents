@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_consonants",
+  "text": "consonants",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_consonants_1",
+      "pos": "noun",
+      "definition": "a speech sound made by stopping or partly stopping the air with the tongue, the lips, or the teeth, such as the first sound of **bed** or **sun**",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_consonants_1",
+          "sentence": "The study examines consonants in a clear and practical context.",
+          "target": "consonants",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "consonant"
+    ],
+    "explanation_en": "Morphological form of consonant.",
+    "explanation_vi": "Dạng biến hình của consonant.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_bunching",
+  "text": "bunching",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bunching_1",
+      "pos": "verb",
+      "definition": "come together into a tight group, or put things together in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bunching_1",
+          "sentence": "The study examines bunching in a clear and practical context.",
+          "target": "bunching",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bunch"
+    ],
+    "explanation_en": "Morphological form of bunch.",
+    "explanation_vi": "Dạng biến hình của bunch.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

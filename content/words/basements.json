@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_basements",
+  "text": "basements",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_basements_1",
+      "pos": "noun",
+      "definition": "a room or rooms in a building that are partly or completely below the level of the ground",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_basements_1",
+          "sentence": "The study examines basements in a clear and practical context.",
+          "target": "basements",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "basement"
+    ],
+    "explanation_en": "Morphological form of basement.",
+    "explanation_vi": "Dạng biến hình của basement.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

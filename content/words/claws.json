@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_claws",
+  "text": "claws",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_34_law_civic_administration",
+    "topic_everyday_essentials",
+    "topic_scenario_concert",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_claws_1",
+      "pos": "noun",
+      "definition": "one of the sharp, curved nails on the foot of an animal or a bird",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_claws_1",
+          "sentence": "The study examines claws in a clear and practical context.",
+          "target": "claws",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "claw"
+    ],
+    "explanation_en": "Morphological form of claw.",
+    "explanation_vi": "Dạng biến hình của claw.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

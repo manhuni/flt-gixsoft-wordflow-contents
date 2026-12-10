@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_conferences",
+  "text": "conferences",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_conferences_1",
+      "pos": "noun",
+      "definition": "a large formal meeting, often lasting a few days, where many people with the same kind of work or interest come to give and hear talks and to share ideas",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_conferences_1",
+          "sentence": "The study examines conferences in a clear and practical context.",
+          "target": "conferences",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "conference"
+    ],
+    "explanation_en": "Morphological form of conference.",
+    "explanation_vi": "Dạng biến hình của conference.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

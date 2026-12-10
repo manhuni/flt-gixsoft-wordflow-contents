@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_bands",
+  "text": "bands",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music",
+    "topic_everyday_essentials",
+    "topic_scenario_concert",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bands_1",
+      "pos": "noun",
+      "definition": "a group of musicians who play music together, especially popular music or jazz",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bands_1",
+          "sentence": "The study examines bands in a clear and practical context.",
+          "target": "bands",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "band"
+    ],
+    "explanation_en": "Morphological form of band.",
+    "explanation_vi": "Dạng biến hình của band.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

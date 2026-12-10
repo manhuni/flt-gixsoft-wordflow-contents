@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_assembled",
+  "text": "assembled",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_11_education",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_assembled_1",
+      "pos": "noun",
+      "definition": "come together in one place as a group, or bring people together as a group",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_assembled_1",
+          "sentence": "The study examines assembled in a clear and practical context.",
+          "target": "assembled",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "assemble"
+    ],
+    "explanation_en": "Morphological form of assemble.",
+    "explanation_vi": "Dạng biến hình của assemble.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

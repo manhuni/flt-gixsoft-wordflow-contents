@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_beards",
+  "text": "beards",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music",
+    "topic_everyday_essentials",
+    "topic_scenario_concert",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_beards_1",
+      "pos": "noun",
+      "definition": "hair that grows on the chin, the cheeks, and the lower part of a man's face",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_beards_1",
+          "sentence": "The study examines beards in a clear and practical context.",
+          "target": "beards",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "beard"
+    ],
+    "explanation_en": "Morphological form of beard.",
+    "explanation_vi": "Dạng biến hình của beard.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_claimed",
+  "text": "claimed",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_claimed_1",
+      "pos": "verb",
+      "definition": "say that something is true, although it has not been proved and other people may not believe it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_claimed_1",
+          "sentence": "The study examines claimed in a clear and practical context.",
+          "target": "claimed",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "claim"
+    ],
+    "explanation_en": "Morphological form of claim.",
+    "explanation_vi": "Dạng biến hình của claim.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

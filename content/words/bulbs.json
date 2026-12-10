@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_bulbs",
+  "text": "bulbs",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bulbs_1",
+      "pos": "noun",
+      "definition": "a glass object with a thin wire or other part inside that gives light when electricity passes through it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bulbs_1",
+          "sentence": "The study examines bulbs in a clear and practical context.",
+          "target": "bulbs",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bulb"
+    ],
+    "explanation_en": "Morphological form of bulb.",
+    "explanation_vi": "Dạng biến hình của bulb.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

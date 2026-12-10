@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_consumed",
+  "text": "consumed",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_consumed_1",
+      "pos": "noun",
+      "definition": "use energy, time, or a supply of something, so that less of it is left",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_consumed_1",
+          "sentence": "The study examines consumed in a clear and practical context.",
+          "target": "consumed",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "consume"
+    ],
+    "explanation_en": "Morphological form of consume.",
+    "explanation_vi": "Dạng biến hình của consume.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

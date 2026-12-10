@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_contexts",
+  "text": "contexts",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_10_mental_health_sleep",
+    "topic_everyday_essentials",
+    "topic_scenario_airport",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_contexts_1",
+      "pos": "noun",
+      "definition": "the situation or events around something, which help you to understand it",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_contexts_1",
+          "sentence": "The study examines contexts in a clear and practical context.",
+          "target": "contexts",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "context"
+    ],
+    "explanation_en": "Morphological form of context.",
+    "explanation_vi": "Dạng biến hình của context.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

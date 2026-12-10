@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_basketballs",
+  "text": "basketballs",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_basketballs_1",
+      "pos": "noun",
+      "definition": "a game played by two teams of five players, who score points by throwing a large ball through a high open net fixed to a ring",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_basketballs_1",
+          "sentence": "The study examines basketballs in a clear and practical context.",
+          "target": "basketballs",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "basketball"
+    ],
+    "explanation_en": "Morphological form of basketball.",
+    "explanation_vi": "Dạng biến hình của basketball.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

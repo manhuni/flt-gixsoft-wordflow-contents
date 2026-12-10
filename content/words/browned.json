@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_browned",
+  "text": "browned",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management",
+    "topic_everyday_essentials",
+    "topic_scenario_airport"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_browned_1",
+      "pos": "verb",
+      "definition": "cook food until its outside becomes darker in color, or become darker in this way while cooking",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_browned_1",
+          "sentence": "The study examines browned in a clear and practical context.",
+          "target": "browned",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "brown"
+    ],
+    "explanation_en": "Morphological form of brown.",
+    "explanation_vi": "Dạng biến hình của brown.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

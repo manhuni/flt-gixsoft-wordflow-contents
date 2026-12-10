@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_browsers",
+  "text": "browsers",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_27_internet_privacy_digital_safety",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_browsers_1",
+      "pos": "noun",
+      "definition": "a computer program that you use to find and look at pages on the internet",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_browsers_1",
+          "sentence": "The study examines browsers in a clear and practical context.",
+          "target": "browsers",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "browser"
+    ],
+    "explanation_en": "Morphological form of browser.",
+    "explanation_vi": "Dạng biến hình của browser.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

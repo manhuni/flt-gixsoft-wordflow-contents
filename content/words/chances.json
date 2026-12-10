@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_chances",
+  "text": "chances",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_chances_1",
+      "pos": "noun",
+      "definition": "the possibility that something will happen",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_chances_1",
+          "sentence": "The study examines chances in a clear and practical context.",
+          "target": "chances",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "chance"
+    ],
+    "explanation_en": "Morphological form of chance.",
+    "explanation_vi": "Dạng biến hình của chance.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

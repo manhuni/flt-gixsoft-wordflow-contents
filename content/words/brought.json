@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_brought",
+  "text": "brought",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing",
+    "topic_everyday_essentials",
+    "topic_scenario_museum",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_brought_1",
+      "pos": "noun",
+      "definition": "take something or someone with you to a place",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_brought_1",
+          "sentence": "The study examines brought in a clear and practical context.",
+          "target": "brought",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bring"
+    ],
+    "explanation_en": "Morphological form of bring.",
+    "explanation_vi": "Dạng biến hình của bring.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

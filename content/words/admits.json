@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_admits",
+  "text": "admits",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_admits_1",
+      "pos": "noun",
+      "definition": "agree, often without wanting to, that something is true",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_admits_1",
+          "sentence": "The study examines admits in a clear and practical context.",
+          "target": "admits",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "admit"
+    ],
+    "explanation_en": "Morphological form of admit.",
+    "explanation_vi": "Dạng biến hình của admit.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

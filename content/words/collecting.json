@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_collecting",
+  "text": "collecting",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_collecting_1",
+      "pos": "noun",
+      "definition": "bring things together from different places or people",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_collecting_1",
+          "sentence": "The study examines collecting in a clear and practical context.",
+          "target": "collecting",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "collect"
+    ],
+    "explanation_en": "Morphological form of collect.",
+    "explanation_vi": "Dạng biến hình của collect.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

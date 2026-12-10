@@ -1,0 +1,46 @@
+{
+  "id": "lx_wn14_form_circles",
+  "text": "circles",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_14_measurement_units_distance",
+    "topic_daily_shape",
+    "topic_everyday_essentials",
+    "topic_scenario_airport",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_circles_1",
+      "pos": "noun",
+      "definition": "a round, flat shape like the letter O, whose edge is the same distance from the center all the way around",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_circles_1",
+          "sentence": "The study examines circles in a clear and practical context.",
+          "target": "circles",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "circle"
+    ],
+    "explanation_en": "Morphological form of circle.",
+    "explanation_vi": "Dạng biến hình của circle.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

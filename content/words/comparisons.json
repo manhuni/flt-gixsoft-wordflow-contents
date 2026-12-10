@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_comparisons",
+  "text": "comparisons",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing",
+    "topic_everyday_essentials",
+    "topic_scenario_museum",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_comparisons_1",
+      "pos": "noun",
+      "definition": "the process of looking at two or more things to see how they are the same or different",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_comparisons_1",
+          "sentence": "The study examines comparisons in a clear and practical context.",
+          "target": "comparisons",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "comparison"
+    ],
+    "explanation_en": "Morphological form of comparison.",
+    "explanation_vi": "Dạng biến hình của comparison.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_axed",
+  "text": "axed",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_32_journalism_social_media",
+    "topic_everyday_essentials",
+    "topic_scenario_school"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_axed_1",
+      "pos": "verb",
+      "definition": "suddenly end a plan, a service, or a number of jobs, especially to save money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_axed_1",
+          "sentence": "The study examines axed in a clear and practical context.",
+          "target": "axed",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "axe"
+    ],
+    "explanation_en": "Morphological form of axe.",
+    "explanation_vi": "Dạng biến hình của axe.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

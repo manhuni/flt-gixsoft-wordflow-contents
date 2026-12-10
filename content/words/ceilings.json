@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_ceilings",
+  "text": "ceilings",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_ceilings_1",
+      "pos": "noun",
+      "definition": "the inside surface at the top of a room",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_ceilings_1",
+          "sentence": "The study examines ceilings in a clear and practical context.",
+          "target": "ceilings",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "ceiling"
+    ],
+    "explanation_en": "Morphological form of ceiling.",
+    "explanation_vi": "Dạng biến hình của ceiling.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

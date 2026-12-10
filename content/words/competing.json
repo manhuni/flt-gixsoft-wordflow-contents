@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_competing",
+  "text": "competing",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_30_construction_infrastructure",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_competing_1",
+      "pos": "noun",
+      "definition": "try to be more successful than other people or groups, or try to get something that others also want",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_competing_1",
+          "sentence": "The study examines competing in a clear and practical context.",
+          "target": "competing",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "compete"
+    ],
+    "explanation_en": "Morphological form of compete.",
+    "explanation_vi": "Dạng biến hình của compete.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

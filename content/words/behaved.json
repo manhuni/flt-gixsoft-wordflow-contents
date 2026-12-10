@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_behaved",
+  "text": "behaved",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_behaved_1",
+      "pos": "noun",
+      "definition": "act in a particular way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_behaved_1",
+          "sentence": "The study examines behaved in a clear and practical context.",
+          "target": "behaved",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "behave"
+    ],
+    "explanation_en": "Morphological form of behave.",
+    "explanation_vi": "Dạng biến hình của behave.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

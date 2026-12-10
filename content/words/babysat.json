@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_babysat",
+  "text": "babysat",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_babysat_1",
+      "pos": "noun",
+      "definition": "look after children in their home while their parents are out for a time, often for money",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_babysat_1",
+          "sentence": "The study examines babysat in a clear and practical context.",
+          "target": "babysat",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "babysit"
+    ],
+    "explanation_en": "Morphological form of babysit.",
+    "explanation_vi": "Dạng biến hình của babysit.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

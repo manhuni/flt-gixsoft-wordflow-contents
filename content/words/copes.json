@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_copes",
+  "text": "copes",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting",
+    "topic_everyday_essentials",
+    "topic_scenario_school",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_copes_1",
+      "pos": "noun",
+      "definition": "deal successfully with a difficult situation or problem",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_copes_1",
+          "sentence": "The study examines copes in a clear and practical context.",
+          "target": "copes",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "cope"
+    ],
+    "explanation_en": "Morphological form of cope.",
+    "explanation_vi": "Dạng biến hình của cope.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

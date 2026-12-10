@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_adapting",
+  "text": "adapting",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment",
+    "topic_everyday_essentials",
+    "topic_scenario_concert",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_adapting_1",
+      "pos": "noun",
+      "definition": "change the way you behave or think so that you can deal with a new situation",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_adapting_1",
+          "sentence": "The study examines adapting in a clear and practical context.",
+          "target": "adapting",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "adapt"
+    ],
+    "explanation_en": "Morphological form of adapt.",
+    "explanation_vi": "Dạng biến hình của adapt.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

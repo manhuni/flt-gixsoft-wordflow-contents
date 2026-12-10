@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_contesting",
+  "text": "contesting",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_16_dates_time_calendars",
+    "topic_everyday_essentials",
+    "topic_scenario_school"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_contesting_1",
+      "pos": "verb",
+      "definition": "say formally that a decision, a result, or a claim is wrong, and try to have it changed",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_contesting_1",
+          "sentence": "The study examines contesting in a clear and practical context.",
+          "target": "contesting",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "contest"
+    ],
+    "explanation_en": "Morphological form of contest.",
+    "explanation_vi": "Dạng biến hình của contest.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

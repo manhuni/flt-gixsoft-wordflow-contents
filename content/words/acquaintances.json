@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_acquaintances",
+  "text": "acquaintances",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_acquaintances_1",
+      "pos": "noun",
+      "definition": "a person you have met and know a little, but who is not a close friend",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_acquaintances_1",
+          "sentence": "The study examines acquaintances in a clear and practical context.",
+          "target": "acquaintances",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "acquaintance"
+    ],
+    "explanation_en": "Morphological form of acquaintance.",
+    "explanation_vi": "Dạng biến hình của acquaintance.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_banners",
+  "text": "banners",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research",
+    "topic_everyday_essentials",
+    "topic_scenario_airport",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_banners_1",
+      "pos": "noun",
+      "definition": "a long piece of cloth or paper with words or a picture on it, carried or hung up for people to see",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_banners_1",
+          "sentence": "The study examines banners in a clear and practical context.",
+          "target": "banners",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "banner"
+    ],
+    "explanation_en": "Morphological form of banner.",
+    "explanation_vi": "Dạng biến hình của banner.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

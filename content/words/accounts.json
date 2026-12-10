@@ -1,0 +1,46 @@
+{
+  "id": "lx_wn14_form_accounts",
+  "text": "accounts",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_technology",
+    "topic_money",
+    "topic_everyday_essentials",
+    "topic_scenario_museum",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_accounts_1",
+      "pos": "noun",
+      "definition": "a record of what belongs to one person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_accounts_1",
+          "sentence": "The study examines accounts in a clear and practical context.",
+          "target": "accounts",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "account"
+    ],
+    "explanation_en": "Morphological form of account.",
+    "explanation_vi": "Dạng biến hình của account.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

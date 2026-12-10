@@ -1,0 +1,46 @@
+{
+  "id": "lx_wn14_form_celebrities",
+  "text": "celebrities",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_life_22_arts_sports_entertainment",
+    "topic_field_31_celebrities_entertainment",
+    "topic_everyday_essentials",
+    "topic_scenario_concert",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_celebrities_1",
+      "pos": "noun",
+      "definition": "A famous person, especially someone known through entertainment, sport, or the media",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_celebrities_1",
+          "sentence": "The study examines celebrities in a clear and practical context.",
+          "target": "celebrities",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "celebrity"
+    ],
+    "explanation_en": "Morphological form of celebrity.",
+    "explanation_vi": "Dạng biến hình của celebrity.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

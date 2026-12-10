@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_animals",
+  "text": "animals",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_animals_1",
+      "pos": "noun",
+      "definition": "a living creature such as a dog, a bird, a fish, or an insect, as opposed to a plant or a person",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_animals_1",
+          "sentence": "The study examines animals in a clear and practical context.",
+          "target": "animals",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "animal"
+    ],
+    "explanation_en": "Morphological form of animal.",
+    "explanation_vi": "Dạng biến hình của animal.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

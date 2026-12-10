@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_bruised",
+  "text": "bruised",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_24_tax_insurance_investment",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bruised_1",
+      "pos": "verb",
+      "definition": "hurt a part of the body so that a dark mark appears on the skin, or get such a mark",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bruised_1",
+          "sentence": "The study examines bruised in a clear and practical context.",
+          "target": "bruised",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bruise"
+    ],
+    "explanation_en": "Morphological form of bruise.",
+    "explanation_vi": "Dạng biến hình của bruise.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

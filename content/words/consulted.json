@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_consulted",
+  "text": "consulted",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_09_medical_first_aid",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_consulted_1",
+      "pos": "noun",
+      "definition": "ask a person who knows a lot about a subject, such as a doctor or a lawyer, for advice or information",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_consulted_1",
+          "sentence": "The study examines consulted in a clear and practical context.",
+          "target": "consulted",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "consult"
+    ],
+    "explanation_en": "Morphological form of consult.",
+    "explanation_vi": "Dạng biến hình của consult.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

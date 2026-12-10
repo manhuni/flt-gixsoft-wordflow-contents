@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_contrasts",
+  "text": "contrasts",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_contrasts_1",
+      "pos": "noun",
+      "definition": "a clear difference between two or more people or things when you compare them",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_contrasts_1",
+          "sentence": "The study examines contrasts in a clear and practical context.",
+          "target": "contrasts",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "contrast"
+    ],
+    "explanation_en": "Morphological form of contrast.",
+    "explanation_vi": "Dạng biến hình của contrast.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

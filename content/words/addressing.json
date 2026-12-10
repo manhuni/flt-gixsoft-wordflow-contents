@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_addressing",
+  "text": "addressing",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_addressing_1",
+      "pos": "verb",
+      "definition": "deal with or discuss a problem or question",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_addressing_1",
+          "sentence": "The study examines addressing in a clear and practical context.",
+          "target": "addressing",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "address"
+    ],
+    "explanation_en": "Morphological form of address.",
+    "explanation_vi": "Dạng biến hình của address.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_bumping",
+  "text": "bumping",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms",
+    "topic_everyday_essentials",
+    "topic_scenario_school",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bumping_1",
+      "pos": "noun",
+      "definition": "hit against something by accident, usually not very hard, or hit a part of your body against something in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bumping_1",
+          "sentence": "The study examines bumping in a clear and practical context.",
+          "target": "bumping",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bump"
+    ],
+    "explanation_en": "Morphological form of bump.",
+    "explanation_vi": "Dạng biến hình của bump.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

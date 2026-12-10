@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_civilians",
+  "text": "civilians",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_civilians_1",
+      "pos": "noun",
+      "definition": "a person who is not a member of the army, navy, air force, or police",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_civilians_1",
+          "sentence": "The study examines civilians in a clear and practical context.",
+          "target": "civilians",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "civilian"
+    ],
+    "explanation_en": "Morphological form of civilian.",
+    "explanation_vi": "Dạng biến hình của civilian.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

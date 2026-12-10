@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_amuses",
+  "text": "amuses",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_amuses_1",
+      "pos": "noun",
+      "definition": "make someone laugh or smile",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_amuses_1",
+          "sentence": "The study examines amuses in a clear and practical context.",
+          "target": "amuses",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "amuse"
+    ],
+    "explanation_en": "Morphological form of amuse.",
+    "explanation_vi": "Dạng biến hình của amuse.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

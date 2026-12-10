@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_cooperates",
+  "text": "cooperates",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_23_personal_finance_banking",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_cooperates_1",
+      "pos": "noun",
+      "definition": "work together with someone else to reach a shared aim",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_cooperates_1",
+          "sentence": "The study examines cooperates in a clear and practical context.",
+          "target": "cooperates",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "cooperate"
+    ],
+    "explanation_en": "Morphological form of cooperate.",
+    "explanation_vi": "Dạng biến hình của cooperate.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

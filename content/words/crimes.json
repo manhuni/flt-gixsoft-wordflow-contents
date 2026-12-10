@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_crimes",
+  "text": "crimes",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_18_transport_driving",
+    "topic_everyday_essentials",
+    "topic_scenario_school",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_crimes_1",
+      "pos": "noun",
+      "definition": "an action that is against the law",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_crimes_1",
+          "sentence": "The study examines crimes in a clear and practical context.",
+          "target": "crimes",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "crime"
+    ],
+    "explanation_en": "Morphological form of crime.",
+    "explanation_vi": "Dạng biến hình của crime.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

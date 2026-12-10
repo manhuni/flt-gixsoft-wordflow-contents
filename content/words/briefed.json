@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_briefed",
+  "text": "briefed",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_12_academic_research",
+    "topic_everyday_essentials",
+    "topic_scenario_concert"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_briefed_1",
+      "pos": "verb",
+      "definition": "give someone the information or instructions they need about something, especially before they do a job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_briefed_1",
+          "sentence": "The study examines briefed in a clear and practical context.",
+          "target": "briefed",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "brief"
+    ],
+    "explanation_en": "Morphological form of brief.",
+    "explanation_vi": "Dạng biến hình của brief.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

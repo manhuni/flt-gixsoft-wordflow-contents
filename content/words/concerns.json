@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_concerns",
+  "text": "concerns",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_concerns_1",
+      "pos": "noun",
+      "definition": "a feeling of worry about something, or a thing that makes you worry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_concerns_1",
+          "sentence": "The study examines concerns in a clear and practical context.",
+          "target": "concerns",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "concern"
+    ],
+    "explanation_en": "Morphological form of concern.",
+    "explanation_vi": "Dạng biến hình của concern.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

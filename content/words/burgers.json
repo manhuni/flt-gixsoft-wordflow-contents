@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_burgers",
+  "text": "burgers",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_06_cuisine_cooking",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_burgers_1",
+      "pos": "noun",
+      "definition": "a flat, round piece of cooked meat, usually beef, served between two halves of a round piece of bread",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_burgers_1",
+          "sentence": "The study examines burgers in a clear and practical context.",
+          "target": "burgers",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "burger"
+    ],
+    "explanation_en": "Morphological form of burger.",
+    "explanation_vi": "Dạng biến hình của burger.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

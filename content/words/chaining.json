@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_chaining",
+  "text": "chaining",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_05_clothing_personal_care",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_chaining_1",
+      "pos": "verb",
+      "definition": "fasten someone or something to something with a chain",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_chaining_1",
+          "sentence": "The study examines chaining in a clear and practical context.",
+          "target": "chaining",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "chain"
+    ],
+    "explanation_en": "Morphological form of chain.",
+    "explanation_vi": "Dạng biến hình của chain.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

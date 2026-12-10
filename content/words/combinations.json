@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_combinations",
+  "text": "combinations",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_03_housework_repairs",
+    "topic_everyday_essentials",
+    "topic_scenario_school",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_combinations_1",
+      "pos": "noun",
+      "definition": "two or more different things, qualities, or people that are put or used together, or the act of putting them together",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_combinations_1",
+          "sentence": "The study examines combinations in a clear and practical context.",
+          "target": "combinations",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "combination"
+    ],
+    "explanation_en": "Morphological form of combination.",
+    "explanation_vi": "Dạng biến hình của combination.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_advertisements",
+  "text": "advertisements",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_04_shopping_services",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_advertisements_1",
+      "pos": "noun",
+      "definition": "a notice, picture, film, or recording that tells people about a product, a service, or a job",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_advertisements_1",
+          "sentence": "The study examines advertisements in a clear and practical context.",
+          "target": "advertisements",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "advertisement"
+    ],
+    "explanation_en": "Morphological form of advertisement.",
+    "explanation_vi": "Dạng biến hình của advertisement.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

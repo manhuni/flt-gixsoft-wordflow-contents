@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_carrots",
+  "text": "carrots",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_carrots_1",
+      "pos": "noun",
+      "definition": "a long, thin, orange vegetable that grows under the ground",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_carrots_1",
+          "sentence": "The study examines carrots in a clear and practical context.",
+          "target": "carrots",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "carrot"
+    ],
+    "explanation_en": "Morphological form of carrot.",
+    "explanation_vi": "Dạng biến hình của carrot.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

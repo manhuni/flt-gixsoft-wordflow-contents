@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_backyards",
+  "text": "backyards",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_02_home_appliances",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_backyards_1",
+      "pos": "noun",
+      "definition": "an area of land behind a house, usually with grass, where people can sit or play",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_backyards_1",
+          "sentence": "The study examines backyards in a clear and practical context.",
+          "target": "backyards",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "backyard"
+    ],
+    "explanation_en": "Morphological form of backyard.",
+    "explanation_vi": "Dạng biến hình của backyard.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

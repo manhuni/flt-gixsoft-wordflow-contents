@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_allows",
+  "text": "allows",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_36_weather_climate_disasters",
+    "topic_everyday_essentials",
+    "topic_scenario_school",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_allows_1",
+      "pos": "noun",
+      "definition": "give someone permission to do something, or say that something is acceptable",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_allows_1",
+          "sentence": "The study examines allows in a clear and practical context.",
+          "target": "allows",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "allow"
+    ],
+    "explanation_en": "Morphological form of allow.",
+    "explanation_vi": "Dạng biến hình của allow.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

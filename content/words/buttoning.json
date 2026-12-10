@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_buttoning",
+  "text": "buttoning",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_01_family_relatives",
+    "topic_everyday_essentials",
+    "topic_scenario_airport"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_buttoning_1",
+      "pos": "verb",
+      "definition": "close a piece of clothing with its buttons, or be closed in this way",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_buttoning_1",
+          "sentence": "The study examines buttoning in a clear and practical context.",
+          "target": "buttoning",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "button"
+    ],
+    "explanation_en": "Morphological form of button.",
+    "explanation_vi": "Dạng biến hình của button.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

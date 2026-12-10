@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_averages",
+  "text": "averages",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_22_office_project_management",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_averages_1",
+      "pos": "noun",
+      "definition": "the number you get when you add several amounts together and then divide the total by how many amounts there are",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_averages_1",
+          "sentence": "The study examines averages in a clear and practical context.",
+          "target": "averages",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "average"
+    ],
+    "explanation_en": "Morphological form of average.",
+    "explanation_vi": "Dạng biến hình của average.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

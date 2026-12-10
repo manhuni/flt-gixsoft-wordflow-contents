@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_colds",
+  "text": "colds",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_31_celebrities_entertainment",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_colds_1",
+      "pos": "noun",
+      "definition": "a low temperature, especially in the air or the weather, or the feeling that this causes",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_colds_1",
+          "sentence": "The study examines colds in a clear and practical context.",
+          "target": "colds",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "cold"
+    ],
+    "explanation_en": "Morphological form of cold.",
+    "explanation_vi": "Dạng biến hình của cold.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

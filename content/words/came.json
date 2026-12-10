@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_came",
+  "text": "came",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_20_lodging_local_travel",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_came_1",
+      "pos": "noun",
+      "definition": "move or travel toward the person who is speaking or listening, or to the place they are talking about",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_came_1",
+          "sentence": "The study examines came in a clear and practical context.",
+          "target": "came",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "come"
+    ],
+    "explanation_en": "Morphological form of come.",
+    "explanation_vi": "Dạng biến hình của come.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

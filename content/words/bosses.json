@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_bosses",
+  "text": "bosses",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_33_arts_literature_music",
+    "topic_everyday_essentials",
+    "topic_scenario_cinema",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bosses_1",
+      "pos": "noun",
+      "definition": "the person who is in charge of you at work and tells you what to do",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bosses_1",
+          "sentence": "The study examines bosses in a clear and practical context.",
+          "target": "bosses",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "boss"
+    ],
+    "explanation_en": "Morphological form of boss.",
+    "explanation_vi": "Dạng biến hình của boss.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

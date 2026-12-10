@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_bitten",
+  "text": "bitten",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_35_social_relations_communication",
+    "topic_everyday_essentials",
+    "topic_scenario_shopping"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_bitten_1",
+      "pos": "verb",
+      "definition": "use your teeth to cut, hold, or hurt something",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_bitten_1",
+          "sentence": "The study examines bitten in a clear and practical context.",
+          "target": "bitten",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "bite"
+    ],
+    "explanation_en": "Morphological form of bite.",
+    "explanation_vi": "Dạng biến hình của bite.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_charities",
+  "text": "charities",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_08_body_symptoms",
+    "topic_everyday_essentials",
+    "topic_scenario_school",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_charities_1",
+      "pos": "noun",
+      "definition": "an organization that collects money and uses it to help people in need or animals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_charities_1",
+          "sentence": "The study examines charities in a clear and practical context.",
+          "target": "charities",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "charity"
+    ],
+    "explanation_en": "Morphological form of charity.",
+    "explanation_vi": "Dạng biến hình của charity.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

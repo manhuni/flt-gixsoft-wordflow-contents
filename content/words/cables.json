@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_cables",
+  "text": "cables",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_29_electricity_mechanics_manufacturing",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_cables_1",
+      "pos": "noun",
+      "definition": "a set of wires, covered in plastic or rubber, that carries electricity or signals",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_cables_1",
+          "sentence": "The study examines cables in a clear and practical context.",
+          "target": "cables",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "cable"
+    ],
+    "explanation_en": "Morphological form of cable.",
+    "explanation_vi": "Dạng biến hình của cable.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

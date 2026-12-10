@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_capturing",
+  "text": "capturing",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_37_animals_plants_ecosystems",
+    "topic_everyday_essentials",
+    "topic_scenario_exhibition",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_capturing_1",
+      "pos": "noun",
+      "definition": "catch a person or an animal and keep them so that they cannot escape",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_capturing_1",
+          "sentence": "The study examines capturing in a clear and practical context.",
+          "target": "capturing",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "capture"
+    ],
+    "explanation_en": "Morphological form of capture.",
+    "explanation_vi": "Dạng biến hình của capture.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

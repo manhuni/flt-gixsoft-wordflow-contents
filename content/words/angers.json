@@ -1,0 +1,44 @@
+{
+  "id": "lx_wn14_form_angers",
+  "text": "angers",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_26_devices_troubleshooting",
+    "topic_everyday_essentials",
+    "topic_scenario_museum"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_angers_1",
+      "pos": "verb",
+      "definition": "make someone angry",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_angers_1",
+          "sentence": "The study examines angers in a clear and practical context.",
+          "target": "angers",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "anger"
+    ],
+    "explanation_en": "Morphological form of anger.",
+    "explanation_vi": "Dạng biến hình của anger.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

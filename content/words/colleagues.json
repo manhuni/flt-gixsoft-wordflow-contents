@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_colleagues",
+  "text": "colleagues",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_work",
+    "topic_everyday_essentials",
+    "topic_scenario_aviation",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_colleagues_1",
+      "pos": "noun",
+      "definition": "a person who works with you",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_colleagues_1",
+          "sentence": "The study examines colleagues in a clear and practical context.",
+          "target": "colleagues",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "colleague"
+    ],
+    "explanation_en": "Morphological form of colleague.",
+    "explanation_vi": "Dạng biến hình của colleague.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}

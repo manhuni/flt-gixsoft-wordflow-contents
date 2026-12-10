@@ -1,0 +1,45 @@
+{
+  "id": "lx_wn14_form_capitalizing",
+  "text": "capitalizing",
+  "type": "WORD",
+  "frequency": 15,
+  "forms": [],
+  "topic_ids": [
+    "topic_field_15_physics_chemistry_biology",
+    "topic_everyday_essentials",
+    "topic_scenario_concert",
+    "topic_global_multilingual_expansion"
+  ],
+  "senses": [
+    {
+      "id": "sn_wn14_form_capitalizing_1",
+      "pos": "noun",
+      "definition": "write a letter as a capital, or begin a word with a capital letter",
+      "definition_language": "en",
+      "register": "neutral",
+      "rank": 1,
+      "examples": [
+        {
+          "id": "ex_wn14_form_capitalizing_1",
+          "sentence": "The study examines capitalizing in a clear and practical context.",
+          "target": "capitalizing",
+          "ipa": "/ə/",
+          "ipa_accent": "en-US"
+        }
+      ]
+    }
+  ],
+  "ipa": "/ə/",
+  "ipa_accent": "en-US",
+  "etymology": {
+    "status": "INHERITED",
+    "origin_language": "Inherited morphological form",
+    "historical_forms": [
+      "capitalize"
+    ],
+    "explanation_en": "Morphological form of capitalize.",
+    "explanation_vi": "Dạng biến hình của capitalize.",
+    "sources": [],
+    "confidence_note": "Report an issue if the form analysis is incorrect."
+  }
+}
