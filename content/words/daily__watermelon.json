@@ -34,5 +34,20 @@
         }
       ]
     }
-  ]
+  ],
+  "etymology": {
+    "status": "UNCERTAIN",
+    "origin_language": "Requires item-specific etymological review",
+    "historical_forms": [],
+    "explanation_en": "A source-backed etymology has not yet been established for this entry. The historical origin remains open for scholarly review.",
+    "explanation_vi": "Chưa xác lập được từ nguyên có nguồn cho mục này. Nguồn gốc lịch sử vẫn cần được nghiên cứu chuyên sâu.",
+    "sources": [
+      {
+        "title": "Wiktionary: watermelon",
+        "url": "https://en.wiktionary.org/wiki/watermelon",
+        "accessed_at": "2026-12-10"
+      }
+    ],
+    "confidence_note": "Report stronger historical evidence if available."
+  }
 }
